@@ -38,6 +38,8 @@ Only the drawing tools need Python packages. The site itself is plain HTML, CSS 
 
 After that, publishing a change is: build, commit, push.
 
+To add a watch with Claude Code, open the repository and type `/add-watch Maker Model`. The steps it follows are in `.claude/skills/add-watch/SKILL.md`.
+
 The custom domain is set by `site/CNAME`, which the build copies into `docs/`. To change the address, edit that file and the DNS record.
 
 ## Adding watches and groups
