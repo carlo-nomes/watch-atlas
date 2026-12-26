@@ -7,134 +7,139 @@
  "type": "dress",
  "tagline": "Japan’s answer to Swiss precision",
  "family": "",
- "version": "Modern SBGA011 as in the photo, titanium, white dial",
- "summary": "A round titanium watch with a white dial that has a fine texture like fresh snow. The hands and markers are silver with sharp edges, and the thin seconds hand is blue. A small fan-shaped power gauge sits at the lower left. This is a modern model, not the first one from 1960.",
+ "version": "The first Grand Seiko, calibre 3180, case J14070, about 1960. 14 carat gold-filled case, silver-white dial with the carved name and a small star, brown leather strap.",
+ "summary": "A plain round dress watch of 35 mm in yellow gold-filled metal with a silver-white dial. Twelve raised gold bars mark the hours, and the one at 12 is twice as wide. The gold hands are long, sharp triangles, with a thin gold seconds hand from the centre. There is no date and no small dial. A small eight-pointed star sits above 6. The strap is brown leather.",
  "identify": [
-  "Snow white dial with a blue seconds hand",
-  "Fan-shaped power gauge at the lower left and wedge markers at 12, 6 and 9",
-  "The 1960 watch has no date and no power gauge. The SBGA211 looks nearly the same"
+  "Gold bars with grooves along their length, a double-width bar at 12, and long sharp gold hands on a plain silver-white dial.",
+  "No date and no small dial. A small eight-pointed star above 6, under a thin line of lettering.",
+  "A plain polished gold back with one round medallion set into the middle."
  ],
  "facts": {
-  "ring": "No scale, a smooth polished ring",
-  "markers": "Faceted bars, wide wedges at 12, 6 and 9",
-  "hands": "Pointed silver hands, blue seconds hand",
-  "small_dials": "Power gauge between 7 and 9",
-  "date": "At 3, in a double silver frame",
-  "crown_buttons": "Large ridged crown at 3"
+  "ring": "Slim, smooth, sloping gold ring, no scale",
+  "markers": "Twelve raised gold bars with grooves, double width at 12",
+  "hands": "Long sharp gold triangles (dauphine), thin gold seconds hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small round ridged gold crown at 3, no guards, no buttons"
  },
  "parts": [
   {
    "name": "Case",
-   "text": "Round, titanium, 41 mm. Silver grey, with polished and brushed surfaces.",
+   "text": "Round, 35 mm wide, gold-filled: a thick layer of 14 carat gold over base metal. From the front only a narrow edge shows around the ring.",
    "at": [
-    44,
-    200
-   ]
-  },
-  {
-   "name": "Ring",
-   "text": "Plain polished metal ring, no numbers.",
-   "at": [
-    100,
-    76
-   ]
-  },
-  {
-   "name": "Glass",
-   "text": "Slightly curved sapphire glass.",
-   "at": [
-    142,
-    98
-   ]
-  },
-  {
-   "name": "Dial",
-   "text": "White with a fine uneven texture like snow. Plain bars stand in for the lettering: a silver one under 12, and a short silver, a dark and a blue one above 6.",
-   "at": [
-    125,
-    150
-   ]
-  },
-  {
-   "name": "Minute track",
-   "text": "Short black lines at the edge, one for each minute.",
-   "at": [
-    52,
-    170
-   ]
-  },
-  {
-   "name": "Hour markers",
-   "text": "Raised silver bars with sharp edges. Those at 12, 6 and 9 are wide wedges that get narrower towards the centre. There is only a short black mark at 3.",
-   "at": [
-    100,
-    93
-   ]
-  },
-  {
-   "name": "Hour hand",
-   "text": "Silver, long pointed diamond shape with a light and a dark half. It has a short pointed tail.",
-   "at": [
-    84,
-    127
-   ]
-  },
-  {
-   "name": "Minute hand",
-   "text": "Same shape as the hour hand, longer and slimmer, up to the minute lines.",
-   "at": [
-    125,
-    121
-   ]
-  },
-  {
-   "name": "Seconds hand",
-   "text": "Thin blue needle from the centre, with a thick blue tail. It is drawn near 43 seconds to keep the gauge clear.",
-   "at": [
-    60,
-    148
-   ]
-  },
-  {
-   "name": "Date",
-   "text": "White window at 3 with black figures, in a raised double silver frame.",
-   "at": [
-    142,
-    140
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "No small dials, only the power gauge.",
-   "at": null
-  },
-  {
-   "name": "Power gauge",
-   "text": "A quarter fan between 7 and 9 with fine lines and a small silver hand. It shows how long the watch will still run.",
-   "at": [
-    80,
-    160
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large ridged crown at 3. No buttons.",
-   "at": [
-    178,
-    140
+    32,
+    143
    ]
   },
   {
    "name": "Lugs",
-   "text": "Four long lugs with a slanted outer edge. They hold the bracelet between them.",
+   "text": "Four short, thick lugs that stand almost straight up and down, with a flat end and a polished facet along the inner edge. They are 18 mm apart.",
    "at": [
-    55,
-    65
+    59,
+    68
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A slim, smooth gold ring that slopes up to the glass. No numbers.",
+   "at": [
+    100,
+    74
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Tall domed plastic glass. Its edge shows as a pale band between the gold ring and the dial.",
+   "at": [
+    149,
+    99
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Silver-white with a soft sheen and no pattern.",
+   "at": [
+    128,
+    172
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Under 12, a plain bar stands for the name, which is carved into the dial in old-style Gothic letters on the real watch. Below it is the word Chronometer in slanted script. Above 6, a thin bar stands for one fine line about the shock protection and the 25 jewels.",
+   "at": [
+    100,
+    116
+   ]
+  },
+  {
+   "name": "Star",
+   "text": "A small dark eight-pointed star above 6. One dealer reads it as the mark of a dial with solid gold markers.",
+   "at": [
+    100,
+    165
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Very fine short dark lines at the edge of the dial, one for each minute.",
+   "at": [
+    41,
+    156
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve raised bars of polished gold, all the same length, with grooves along their length. The bar at 12 is twice as wide as the others.",
+   "at": [
+    100,
+    90
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A long, sharp gold triangle with a light and a dark half and a short pointed tail.",
+   "at": [
+    80,
+    126
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape, longer and slimmer. Its tip reaches the outer ends of the bars.",
+   "at": [
+    128,
+    118
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "A thin gold needle from the centre with a short tail. It is drawn near 21 seconds to keep the lettering clear.",
+   "at": [
+    130,
+    164
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small round gold crown at 3 with fine ridges and a domed end. No guards and no buttons.",
+   "at": [
+    175,
+    140
    ]
   },
   {
    "name": "Band",
-   "text": "Titanium bracelet. Wide side links and a wide centre link, with a thin polished strip on both sides of the centre.",
+   "text": "Brown grained leather strap, 18 mm wide at the case, with one short stitch at each corner near the lugs. It follows the watch in the Phillips photos. The watch in the other photos has a black strap.",
    "at": [
     100,
     30
@@ -142,16 +147,16 @@
   },
   {
    "name": "Join",
-   "text": "A metal end link fills the space between the lugs and follows the round case.",
+   "text": "The strap sits on a pin between the lugs and ends in a straight line at the case. A little of the background shows at the corners.",
    "at": [
-    80,
-    60
+    69,
+    77
    ]
   }
  ],
  "views": {
-  "back": "Screw-down titanium back with six notches and a large window. It shows a silver movement with straight stripes, a wide swinging weight with two cut-outs, gold lettering and a few red stones.",
-  "side": "12.5 mm thick. The lugs flow out of the flat case side in one long curve and drop below the back. A tall polished ring lies on top, with a slightly domed glass.",
+  "back": "A plain, polished, gently domed gold back that snaps on, with a thin seam at the edge. A round medallion, about two fifths as wide as the back, is set into the middle. On the real watch the medallion shows a lion in relief with the name around it. It is drawn as a plain disc. The strap shows its pale lining, with the brown leather folded round the pin.",
+  "side": "About a third as thick as it is wide. A low upright case side, a slim ring that slopes inward, and a tall domed glass that takes up more than a third of the height. The short thick lugs slope down to just below the back. The small round crown sits at 3.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -159,128 +164,124 @@
  },
  "traits": {
   "case_shape": "round",
-  "case_colour": "steel",
-  "material": "titanium",
-  "dial_colour": "white",
+  "case_colour": "yellow-gold",
+  "material": "plated",
+  "dial_colour": "silver",
   "display": "analog",
   "ring": "plain",
   "markers": "bars",
   "hands": "dauphine",
   "small_dials": 0,
-  "features": [
-   "date",
-   "power-gauge",
-   "see-through-back",
-   "screw-down-crown"
-  ],
-  "band": "steel-bracelet",
-  "band_colour": "steel",
-  "movement": "spring-drive",
+  "features": [],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "hand-wound",
   "country": "Japan"
  },
  "specs": {
   "width_mm": {
-   "v": 41.0,
-   "src": 1,
-   "note": "One dealer's table says 40 mm. Its own text and the reviews say 41 mm."
+   "v": 35,
+   "src": 3
   },
   "thickness_mm": {
-   "v": 12.5,
-   "src": 1
+   "v": 11.4,
+   "src": 3,
+   "note": "With the domed glass."
   },
   "lug_to_lug_mm": {
-   "v": 49,
-   "src": 2
-  },
-  "water_resistance_m": {
-   "v": 100,
-   "src": 1
+   "v": 43,
+   "src": "est",
+   "note": "Measured on dealer photos."
   },
   "movement": {
-   "v": "Spring Drive, calibre 9R65, 72 hours",
-   "src": 1
+   "v": "Hand-wound, calibre 3180, 25 jewels",
+   "src": 2
   },
   "reference": {
-   "v": "SBGA011",
+   "v": "J14070 (case), known by its calibre number 3180",
+   "src": 2
+  },
+  "made": {
+   "v": "1960 to 1963",
    "src": 3
   },
   "glass": {
-   "v": "Sapphire, slightly curved",
-   "src": 1
-  },
-  "made": {
-   "v": "From 2010",
-   "src": 2
+   "v": "Domed plastic",
+   "src": "est",
+   "note": "Judged from the photos."
   }
  },
- "story": "Grand Seiko began in 1960 as Seiko's attempt to build the best watch it could. According to the maker, the first one passed an in-house test as strict as the top Swiss chronometer standard. The watch drawn here is a much later model: the SBGA011 of 2010, nicknamed the Snowflake. Its white dial has a rough texture, said to be inspired by snow lying outside the design studio in the hills of Japan. Inside is a Spring Drive movement. A mainspring powers it, as in a mechanical watch, and a quartz crystal controls the speed through a magnetic brake, so it needs no battery. It is rated to about one second per day and runs for 72 hours. The titanium case is about 30 percent lighter than steel.",
+ "story": "On 18 December 1960 Seiko put its best watch on sale in Japan under a new name, Grand Seiko. It was made by Suwa Seikosha. The hand-wound calibre 3180 has 25 jewels and a large balance wheel, and it was built to run between 12 seconds fast and 3 seconds slow per day. The maker tested the watches itself, to a standard meant to equal the top grade of the Swiss chronometer offices, and the dial carries the word Chronometer. The case is not solid gold but gold-filled, with a thick layer of 14 carat gold over base metal. A medallion with a lion is set into the back. The watch stayed on sale for about three years, and at most about 36,000 were made. Collectors simply call it the First.",
  "lookalikes": [
   {
-   "id": 8,
-   "differs": "The Rolex Datejust has a fluted ring and a magnifier over the date, and no power gauge on the dial."
-  },
-  {
-   "id": 36,
-   "differs": "The Seiko 5 shows the weekday next to the date and has its crown at 4, and it has no power gauge."
+   "id": 9,
+   "differs": "The Calatrava drawn here is steel and has a small seconds dial at 6. The first Grand Seiko is gold-coloured with its seconds hand in the centre."
   },
   {
    "id": 34,
-   "differs": "The Omega Constellation has a small star above 6 and arrowhead markers, and no power gauge."
+   "differs": "The Constellation has arrowhead markers on a dial with a sloping edge, and a small star above 6 that is its emblem. The Grand Seiko has straight bars on a plain dial."
+  },
+  {
+   "id": 14,
+   "differs": "The Seiko Astron has a wide cushion-shaped gold case with a rough, bark-like surface. The Grand Seiko has a plain round case."
+  },
+  {
+   "id": 36,
+   "differs": "The Seiko 5 is steel, shows the weekday and date at 3 and has its crown near 4. The first Grand Seiko has no date at all."
   }
  ],
  "price": {
-  "range": "€2,800–3,800",
-  "covers": "pre-owned SBGA011, from two US listings at $2,999 and $3,995",
+  "range": "€4,100–20,700",
+  "covers": "gold-filled examples at auction: 37,500 Hong Kong dollars at Antiquorum in October 2018 for a worn one, and 19,050 Swiss francs at Phillips for a fine early one. Converted at the rate Phillips shows",
   "estimate": true,
   "date": "2026-12",
-  "link": "https://www.bobswatches.com/grand-seiko/pre-owned-grand-seiko-heritage-collection-ref-sbga011-titanium.html"
+  "link": "https://www.phillips.com/detail/grand-seiko/232803"
  },
  "photo": null,
  "sources": [
   {
-   "title": "Grand Seiko SBGA011, Escapement Magazine",
-   "url": "https://escapementmagazine.com/articles/grand-seiko-sbga011/"
+   "title": "Grand Seiko: History",
+   "url": "https://www.grand-seiko.com/be-en/about/history"
   },
   {
-   "title": "Review: Grand Seiko SBGA211 Snowflake, Worn & Wound (search result)",
-   "url": "https://wornandwound.com/review/review-the-grand-seiko-sbga211-snowflake/"
+   "title": "Phillips, Geneva Watch Auction XXIII, lot 50: Grand Seiko “The First” ref. J14070 (angled front and back photos)",
+   "url": "https://www.phillips.com/detail/grand-seiko/232803"
   },
   {
-   "title": "Grand Seiko SBGA011, European Watch Company",
-   "url": "https://www.europeanwatch.com/watch/grand-seiko-sbga011-spring-drive-snowflake-titanium-34348"
+   "title": "Time Anagram, Grand Seiko J14070 no. 23895 (straight front and side photos, sizes)",
+   "url": "https://timeanagram.com/products/23895"
   },
   {
-   "title": "History, Grand Seiko",
-   "url": "https://www.grand-seiko.com/global-en/about/history"
+   "title": "The Grand Seiko Guy: A guide to the Grand Seiko “First” dial variations",
+   "url": "https://thegrandseikoguy.substack.com/p/a-guide-to-the-grand-seiko-first-dial-variations"
   },
   {
-   "title": "Pre-owned Grand Seiko SBGA011, Bob's Watches",
-   "url": "https://www.bobswatches.com/grand-seiko/pre-owned-grand-seiko-heritage-collection-ref-sbga011-titanium.html"
-  },
-  {
-   "title": "Grand Seiko Snowflake SBGA011 listing, WatchPatrol",
-   "url": "https://watchpatrol.net/listing/2034507"
+   "title": "Antiquorum, lot 200: Seiko ref. J14070 Grand Seiko Chronometer",
+   "url": "https://catalog.antiquorum.swiss/en/lots/seiko-ref-j-14-070-grand-seiko-chronometer-lot-316-200?page=0"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. Lug curve and see-through back match the dealer photos.",
-  "facts": "Size, thickness, water resistance, calibre, accuracy and power reserve checked in two reviews. Photo licence confirmed on Wikimedia Commons (Faustine seiko, CC BY-SA 3.0). Price now covers the drawn model, from two pre-owned listings.",
+  "front": "Redrawn on 26 December 2026 as the first Grand Seiko of 1960, after a straight dealer photo (Time Anagram no. 23895) and the angled Phillips photo. Case, lugs, ring, markers, hands, lettering and crown were measured on the straight photo. The brown strap follows the Phillips watch.",
+  "views": "Side and top redrawn after two straight side photos of the Time Anagram watch. Back redrawn after the Phillips back photo. The medallion is drawn as a plain disc on purpose, because its picture is an emblem.",
+  "facts": "Sale date, maker, daily rate, years on sale and number made from the Grand Seiko Guy guide. Calibre and test standard from Grand Seiko’s history page. Case, size and thickness from the Time Anagram listing. Auction results from Phillips and Antiquorum.",
   "open": [
-   "The drawing shows the 2010 SBGA011, not the first Grand Seiko of 1960 named in the title."
+   "The straight photos show a watch of 1961 and the angled photos one of about 1960. Small details differ between dial versions: early dials have hands with a ridge, later ones flat hands.",
+   "We do not know which strap the watch was sold on. The glass material is judged from photos.",
+   "The small star and the word CHRONOMETER are drawn. The name and the lion are not.",
+   "The side heights are close but not exact: the sloping ring is drawn a little tall and the case band a little low."
   ],
-  "by": "care pass",
+  "by": "redraw, checked by a second reader",
   "date": "2026-12-26",
   "notes": [
+   "Until 26 December 2026 this entry showed the 2010 Grand Seiko SBGA011 in titanium, with a power gauge, a date and a steel bracelet.",
    "The Commons photo was marked as own work but looked like a press picture, so its licence was doubted.",
-   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot.",
-   "Settled by the owner on 26 December 2026: The power gauge is not counted as a small dial."
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
   ]
  },
  "collections": [],
  "also_similar": [
-  "Grand Seiko SBGA211",
-  "Grand Seiko SBGA413",
-  "Grand Seiko SBGW231"
+  "King Seiko (first model)",
+  "Grand Seiko 57GS",
+  "Seiko Crown"
  ]
 }

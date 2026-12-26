@@ -10,7 +10,7 @@
  "version": "hand-wound type, steel, silver dial with numerals",
  "summary": "A round steel watch with a pale silver dial that reaches almost to the edge. Thin upright numerals 1 to 12 sit inside a circle of fine lines, with small minute numbers outside. A few green dots and a plain tan strap add the only colour.",
  "identify": [
-  "Glance: thin upright numerals, a second ring of small minute numbers, and almost no rim.",
+  "Glance: thin, wide upright numerals with a 4 that is open at the top, a second ring of small minute numbers, and almost no rim.",
   "Easily confused with the Nomos Tangente, which has a small seconds dial and turned numerals. Some Max Bills have only lines.",
   "A high domed glass, and green glowing dots at 12, 3, 6 and 9."
  ],
@@ -54,7 +54,7 @@
   },
   {
    "name": "Minute track",
-   "text": "Thin lines, longer at each five. Small grey numbers 5 to 60 stand upright outside them.",
+   "text": "Thin lines, longer at each five. The lines at 12, 3, 6 and 9 sit further in, to leave room for the green dots. Small grey numbers 5 to 60 stand upright outside them, in the same shapes as the hour numerals.",
    "at": [
     152,
     170
@@ -62,7 +62,7 @@
   },
   {
    "name": "Hour markers",
-   "text": "Thin black upright numerals 1 to 12. The real figures have rounder shapes than the plain ones drawn here.",
+   "text": "Thin black upright numerals 1 to 12, as wide as they are high. The 1 is a plain stroke, the 0 is a circle, and the 4 is open at the top, like a small u with a stem on the right. The 6 and 9 have round bowls.",
    "at": [
     79,
     104
@@ -247,16 +247,17 @@
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Numerals redrawn on 26 December 2026 as shapes, traced by eye from the dealer's straight front photo of ref. 027/3701.02. That covers the hour numerals and the small minute numbers. Their size and distance from the centre were measured on the same photo. The minute lines and eight of the hour lines were moved out to the measured places, because the wider numerals touched them. The rest of the front is unchanged.",
   "views": "Compared with the dealer's straight photos of the back and the side. The smooth domed back with two small holes, the high domed glass and the short bent lugs match.",
   "facts": "Size, thickness, water resistance, calibre and solid back checked on the Exquisite Timepieces listing. History checked on Wikipedia. Photo licence checked on Commons.",
-  "by": "care pass",
+  "by": "redraw, no second reader yet",
   "date": "2026-12-26",
   "open": [
-   "The numerals are drawn in a plain font. The real ones are rounder."
+   "The numeral shapes were traced by eye from one photo. Small curves can differ a little from the real print."
   ],
   "notes": [
-   "Sources 1 and 2 were the same page. One entry was removed."
+   "Sources 1 and 2 were the same page. One entry was removed.",
+   "Before this redraw the hour numerals and minute numbers were plain font text, larger and narrower than the real ones."
   ]
  },
  "collections": [],

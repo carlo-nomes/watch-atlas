@@ -33,26 +33,26 @@
   },
   {
    "name": "Lugs",
-   "text": "Long and plain, bending well down towards the wrist. Fixed steel bars run between them, so the strap cannot fall off if one bar fails. The bar ends show as small round dots on the outside of the lugs.",
+   "text": "Long and slim, narrowing towards the tip and bending down towards the wrist. Fixed steel bars run between them, so the strap cannot fall off if one bar fails. The bar ends show as small round dots on the outside of the lugs.",
    "at": [
-    57,
-    66
+    61,
+    64
    ]
   },
   {
    "name": "Ring",
-   "text": "A flat, fairly wide ring of polished steel around the glass. It does not turn and has no scale.",
+   "text": "A flat ring of polished steel around the glass, reaching to the edge of the case. It does not turn and has no scale.",
    "at": [
     100,
-    77
+    74
    ]
   },
   {
    "name": "Glass",
    "text": "Tall domed plastic glass. Its edge shows as a dark band between the steel ring and the dial.",
    "at": [
-    143,
-    97
+    142,
+    98
    ]
   },
   {
@@ -76,12 +76,12 @@
    "text": "Solid cream triangle pointing up, where the 12 would be. The first dials, until about 1952, had a 12 instead.",
    "at": [
     100,
-    101
+    107
    ]
   },
   {
    "name": "Hour markers",
-   "text": "White upright numerals from 1 to 11 in a plain bold type. Outside them runs a track of short white lines for the minutes, with longer lines at the hours. At 12, 3, 6 and 9 a cream block that glows replaces the line.",
+   "text": "White upright numerals from 1 to 11 in a plain, even type; the 1 is a simple stroke. Outside them runs a track of short white lines for the minutes, with longer lines at the hours. At 12, 3, 6 and 9 a cream block that glows replaces the line and almost touches the numeral. A black margin is left between the track and the edge of the dial.",
    "at": [
     136,
     140
@@ -123,15 +123,15 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "One large ridged steel crown at 3, easy to grip, without guards. No pushers.",
+   "text": "One large ridged steel crown at 3, almost a fifth as wide as the case, sitting close against it. No guards, no pushers.",
    "at": [
-    178,
+    176,
     140
    ]
   },
   {
    "name": "Band",
-   "text": "A one-piece grey woven fabric strap, 18 mm wide. The watch was first issued on a steel bracelet, later on a fabric strap like this one.",
+   "text": "A one-piece grey woven fabric strap, 18 mm wide, half the width of the case. The watch was first issued on a steel bracelet, later on a fabric strap like this one.",
    "at": [
     100,
     30
@@ -147,7 +147,7 @@
   }
  ],
  "views": {
-  "back": "A flat steel back screwed into the case, with six small square notches around its edge for the opening tool. Engraved on the plate are the broad arrow, the store number 6B/346, and below them a serial number with the year of the order, drawn here as a bar. The strap that normally runs across the back is left out to show the engraving.",
+  "back": "A flat steel back screwed into the case, with six small square notches around its edge for the opening tool. Three engravings stand under each other in the middle: the broad arrow, the store number 6B/346, and a serial number with a year, drawn here as a bar. The strap that normally runs across the back is left out to show the engraving.",
   "side": "About a third as thick as it is wide. A plain upright case side, a flat steel ring with a small step, and a tall domed glass on top. The lugs bend down in a long curve to below the back, each with the round end of a fixed bar near the tip. The large crown sits at 3.",
   "basis": {
    "back": "photo",
@@ -178,7 +178,7 @@
   "thickness_mm": {
    "v": 12.5,
    "src": 2,
-   "note": "With the domed glass."
+   "note": "With the domed glass. Another dealer lists 11.5 mm."
   },
   "water_resistance_m": {
    "v": 6,
@@ -200,6 +200,10 @@
   "glass": {
    "v": "Plastic (acrylic)",
    "src": 3
+  },
+  "lug_to_lug_mm": {
+   "v": 46,
+   "src": 6
   }
  },
  "story": "In the late 1940s the British Ministry of Defence set a new standard for a navigator’s watch, with the store number 6B/346. It asked for a black dial of soft iron, very steady timekeeping, a seconds hand that stops for setting, and a shell that keeps magnetism out. IWC and Jaeger-LeCoultre won the order, and the watches were issued from 1949. IWC built nearly 8,000 between 1949 and 1953, with the hand-wound calibre 89. Each watch was tested at the Royal Greenwich Observatory before issue and again every year. Around 1952 the 12 gave way to a triangle, and around 1962 a circled T marked new tritium paint. The RAF kept the watch until 1981. Its plain dial is the model for IWC’s later Mark watches, from the Mark XII of 1994 on.",
@@ -214,12 +218,12 @@
   },
   {
    "id": 25,
-   "differs": "The Explorer only has the numerals 3, 6 and 9, bars at the other hours and a steel bracelet."
+   "differs": "The Explorer only has the numerals 3, 6 and 9, with bars at the other hours, and comes on a steel bracelet."
   }
  ],
  "price": {
-  "range": "€7,000–9,500",
-  "covers": "RAF-issued example from a dealer, converted from one dealer price of 8,500 dollars and one of 7,500 pounds (2022)",
+  "range": "€4,600–8,700",
+  "covers": "RAF-issued examples at dealers, 2022 to 2026: sold or offered at 3,950 pounds, 7,650 dollars, 8,500 dollars and 7,500 pounds. Converted at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",
   "link": "https://hairspring.com/blogs/finds/raf-iwc-mark-xi-6b-346"
@@ -245,17 +249,21 @@
   {
    "title": "Hairspring: RAF IWC Mark XI 6B/346",
    "url": "https://hairspring.com/blogs/finds/raf-iwc-mark-xi-6b-346"
+  },
+  {
+   "title": "Kibble Watches, 1952 IWC Mark XI 6B/346 (straight front, dial close-up, back, sizes)",
+   "url": "https://kibblewatches.co.uk/products/1952-iwc-mark-xi-6b-346-raf-military-watch-36mm-cal-89"
   }
  ],
  "review": {
-  "front": "Redrawn on 26 December 2026 as the 1948 Mark 11 itself, after two dealer photos of a watch from about 1951. Before, the drawing showed the 1999 Mark XV.",
-  "views": "Side, top and back redrawn after straight dealer photos of a second watch (case back dated 1952).",
-  "facts": "History, order details and numbers checked on Worn & Wound. Size and thickness from the European Watch Company listing. Price from the Hairspring article of 2022, not rechecked against a current listing.",
-  "by": "redraw, no second reader yet",
+  "front": "Redrawn on 26 December 2026 as the 1948 Mark 11 itself. A second reader then compared it with photos of three watches from three dealers, and the lugs, ring, minute track, triangle, numerals, hands and crown were corrected to those photos.",
+  "views": "Side, top and back drawn after straight dealer photos, then checked by the second reader. The back engraving was rearranged into three lines after two back photos.",
+  "facts": "History, order details and numbers checked on Worn & Wound and WatchTime by the second reader. Sizes from two dealer listings. Prices from four dealer listings, 2022 to 2026.",
+  "by": "redraw, checked by a second reader",
   "date": "2026-12-26",
   "open": [
-   "Redrawn in one pass and not yet checked by a second reader.",
-   "The price is from 2022."
+   "The corrections after the second reading were not looked at by a third person.",
+   "Sources give 1962 or 1963 for the circled T."
   ],
   "notes": [
    "Until 26 December 2026 this entry showed the 1999 Mark XV. The Commons photo of a Mark XV was removed with the redraw.",

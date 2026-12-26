@@ -155,10 +155,10 @@
   }
  ],
  "views": {
-  "back": "A gold rim with six screws and raised lettering, shown as bars, around a large window. The movement is a mirror image left and right: two big toothed wheels at the top and two golden balance wheels side by side at the bottom. This is the silver-coloured brass movement of the first watches. The 2006 watch drawn on the front has a rose gold movement with one large plate at the top.",
-  "side": "Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4. Drawn from an earlier rose gold watch with the same case design.",
+  "back": "A gold rim with six evenly spaced screws around a large window. Engraved lettering on the rim is shown as bars between the screws. The movement is rose gold with fine stripes. One large plate covers the top half, with a steel winding wheel in a round opening near 12. A wavy channel separates it from two side bridges. Below, a bridge shaped like an upside-down V holds two golden balance wheels side by side. Pink jewels and steel screws are spread in a mirror image left and right.",
+  "side": "Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4. The shape follows dealer photos of other rose gold watches of this model, not this exact watch.",
   "basis": {
-   "back": "research",
+   "back": "photo",
    "side": "research"
   }
  },
@@ -191,9 +191,9 @@
    "note": "The first watches of this model were 38 mm."
   },
   "thickness_mm": {
-   "v": 8.8,
-   "src": 3,
-   "note": "Listed for an earlier rose gold watch with a salmon dial."
+   "v": 9.1,
+   "src": 7,
+   "note": "Given for the 40 mm watch with calibre 1499.2. Phillips gives no thickness. A dealer lists 8.8 mm for another 40 mm rose gold watch."
   },
   "movement": {
    "v": "Hand-wound, calibre 1499.2 in rose gold, two balance wheels, 40 hours of power",
@@ -255,23 +255,33 @@
   {
    "title": "Phillips, F.P. Journe Chronomètre à Résonance, black mother-of-pearl, New York 2025",
    "url": "https://www.phillips.com/detail/fp-journe/226437"
+  },
+  {
+   "title": "European Watch Company, Chronometre a Resonance 40 mm rose gold (side photos, size)",
+   "url": "https://europeanwatch.com/watch/f-p-journe-chronometre-resonance-chronometre-resonance-18k-rose-g-35044"
+  },
+  {
+   "title": "Master Horologer, Chronomètre à Résonance 40 mm in platinum and red gold (size, calibre)",
+   "url": "https://masterhorologer.com/2008/08/02/f-p-journe-chronometre-a-resonance-40mm-versions-in-platinum-and-red-gold/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Compared with Phillips photos of the black mother-of-pearl watch of 2006. The front matches. The back does not: it was drawn from an earlier watch with a brass movement, and the 2006 watch has a rose gold movement with a different layout. Not redrawn in this pass, so the back and side now count as drawn from a related watch.",
+  "views": "Back redrawn on 26 December 2026 for the 2006 watch, from the Phillips photos of its back (the 2022 and 2025 lots show the same watch). The angled photo was straightened on the six rim screws and measured: window size, screw places, plate outline, winding wheel, balance wheels and jewels. The model now uses 40 mm and 9.1 mm. The side was compared with dealer photos of a 40 mm rose gold watch with a gold movement, and the shape matches.",
   "facts": "Checked size, thickness, calibre, power reserve, what each crown does and the history against the dealer listing and the European Watch Company review. Photo author and licence confirmed on Flickr. Later pass: the version was pinned down with two Phillips lots. Phillips says a black dial in a pink gold case was otherwise not made before 2010, so the photographed watch with its mother-of-pearl dial fits the edition of ten made for Sincere in 2006.",
-  "by": "care pass",
+  "by": "redraw, no second reader yet",
   "date": "2026-12-26",
   "open": [
-   "The back shows the silver-coloured movement of the first watches. The 2006 watch drawn here has a rose gold movement that looks different.",
-   "The side was drawn from an earlier rose gold watch, not from this exact version."
+   "The back was measured on one angled photo that was straightened, so small parts can be a little off.",
+   "The side follows photos of other rose gold watches of this model, not this exact watch.",
+   "Sources give 9.1 mm and 8.8 mm for the thickness of the 40 mm watch. The drawing uses 9.1 mm."
   ],
   "notes": [
    "The dealer listing of the earlier rose gold watch says 38 mm in the text and 40 mm in its table. The width now follows Phillips: 40 mm for the 2006 watch.",
    "The power gauge runs 0 to 40. The dealer listing confirms 40 hours of power.",
    "Price before this pass was €215,000–11.8 million at auction. No source for 11.8 million was found.",
-   "Settled by the owner on 26 December 2026: The photo licence is CC BY-NC 2.0: free, but not for commercial use."
+   "Settled by the owner on 26 December 2026: The photo licence is CC BY-NC 2.0: free, but not for commercial use.",
+   "Before this redraw the back showed the silver-coloured brass movement of the first watches, and the model was scaled as 38 mm wide and 8.8 mm thick."
   ]
  },
  "collections": [],

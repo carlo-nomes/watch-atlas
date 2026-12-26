@@ -105,7 +105,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "No crown. One flat, oblong steel button on the right side, about level with the middle of the window. Later P2 versions with a date have a second button on the left.",
+   "text": "No crown. One flat, oblong steel button on the right side, about level with the middle of the window. The left side is plain. The P2 with a date has a second button on the left.",
    "at": [
     177,
     144
@@ -235,17 +235,28 @@
   {
    "title": "James Bond Watches, Pulsar P2",
    "url": "https://jamesbondwatches.com/?p=1333"
+  },
+  {
+   "title": "Hamilton Pulsar P2 2900, James Bond Lifestyle",
+   "url": "https://jamesbondlifestyle.com/node/854"
+  },
+  {
+   "title": "Pulsar P3 Time Computer LED 1973",
+   "url": "https://crazywatches.pl/pulsar-p3-time-computer-led-1973"
   }
  ],
  "review": {
-  "front": "Checked against the Commons photo and Analog:Shift photos, no change.",
-  "views": "Side checked against an Analog:Shift photo, no change. No new photo of the back was found, so the back was not checked again.",
-  "facts": "Checked dates, prices and the Bond film in Wikipedia and Two Broke Watch Snobs, and the 40 mm size at Analog:Shift. Corrected the version year: the steel P2 is from 1973, the gold P1 from 1972. Photo licence confirmed. Thickness now comes from a dealer listing. The first price of the steel P2 differs per source and is given that way in the story.",
+  "front": "Checked against the Commons photo and Analog:Shift photos, no change. Button count checked again on 2026-12-26: one button, on the right, no change.",
+  "views": "Side checked against an Analog:Shift photo, no change. That watch is the version with a second button on the left, so only its right side matches the drawing. No new photo of the back was found, so the back was not checked again.",
+  "facts": "Checked dates, prices and the Bond film in Wikipedia and Two Broke Watch Snobs, and the 40 mm size at Analog:Shift. Corrected the version year: the steel P2 is from 1973, the gold P1 from 1972. Photo licence confirmed. Thickness now comes from a dealer listing. The first price of the steel P2 differs per source and is given that way in the story. Button count: a straight front photo of the Prop Store auction watch and a second owner photo, both on the James Bond Lifestyle page, show a button on the right and a plain left edge. The Crazy Watches photos of an early P2 show the same. Crazy Watches writes that the P2 with a date has an added left button, and its photo of that version shows a button on each side, like the Analog:Shift watch.",
   "open": [
-   "A dealer’s P2 has a button on each side. The drawing shows one button, on the right, and the photo used hides both sides."
+   "The plain left side is confirmed on front and angled photos of two watches, not on a straight photo of the left side."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "Before this check the open point read: a dealer’s P2 has a button on each side, the drawing shows one. That dealer watch is the two-button version, not the one drawn."
+  ]
  },
  "also_similar": [
   "Hamilton PSR",

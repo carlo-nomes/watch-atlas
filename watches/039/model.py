@@ -19,6 +19,22 @@ half=table([(56,37),(90,37),(143,33.8)])
 b=Band([(58,17.5),(66,16.8),(76,14.6),(84,11.6),(90,8)]+[(90+d,8-.6*d-.006*d*d) for d in range(4,56,4)],half,7.5,M,M,None,F,[0,1],s_=1.6)
 b.sh=[q for q in b.sh if not(q[1] and max(abs(x) for x,y in q[0])>38.5)]
 parts+=band_parts(b,(90,104,122.5))
+def rivets(b,ds,r=2.2):
+    """domed rivet heads on the edge of the bracelet, one at every joint, as on the dealer's side photo"""
+    E=Polygon(b.C+b.IN()[::-1]).buffer(-.5)
+    def one(v):
+        def fn(V):
+            h=1 if V.v[0]>.01 else -1 if V.v[0]<-.01 else 0;o=''
+            if h:
+                for d in ds:
+                    dz=(b.z(d+1)-b.z(d-1))/2;l=hypot(1,dz);c=(d+dz/l*b.t/2,b.z(d)-b.t/2/l)
+                    for q,fill,w in((r,ML,.9),(r*.45,'#e4e4e2',0)):
+                        g=Point(c[0]-(r-q)*.3,c[1]+(r-q)*.3).buffer(q,12).intersection(E)
+                        if not g.is_empty and g.geom_type=='Polygon':o+=path(pd([V.pr(h*b.half(y),v*y,z) for y,z in list(g.exterior.coords)[:-1]]),fill,w,DK if w<1 and fill!=ML else INK)
+            return o
+        m=(b.C[0][0]+b.end)/2;return free(fn,(0,v*m,b.z(m)),bias=.02)
+    return [one(-1),one(1)]
+parts+=rivets(b,(95.5,108,122.5))  # the first one sits just clear of the lug tip, as on the photo
 if __name__=='__main__':
     o=C_(68,M,1.7)+C_(65,ML,1.1)+C_(50,M,1.4)+ticks(46.8,49.6,130,.8,DK)+C_(46.2,'#bfc0c0',1)
     o+=''.join(arcbar(40,a,e,3.4,DK) for a,e in((-68,-26),(-19,28),(36,66),(74,90),(98,128),(142,172),(182,246)))+arcbar(40,258,264,3.4,DK)

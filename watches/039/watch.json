@@ -139,7 +139,7 @@
   },
   {
    "name": "Band",
-   "text": "Three-row steel bracelet with short flat links and a slightly lighter middle row. The real bracelet is riveted. Small rivet heads sit along its edges and show only from the side. They are not drawn.",
+   "text": "Three-row steel bracelet with short flat links and a slightly lighter middle row. The bracelet is riveted: a small round rivet head sits on its edge at every link. The heads show in the side and turned views. From the front they are too small to draw.",
    "at": [
     100,
     25
@@ -156,7 +156,7 @@
  ],
  "views": {
   "back": "A plain steel screwed back with a ring of fine grooves. Lettering runs in a circle just inside it, shown as curved bars. The middle is empty. The end pieces of the bracelet show a curved inner edge.",
-  "side": "A slim case side with a finely toothed ring and a high domed glass. Two pointed shoulders stand beside the crown at 3. The lugs have small pin holes.",
+  "side": "A slim case side with a finely toothed ring and a high domed glass. Two pointed shoulders stand beside the crown at 3. The lugs have small pin holes. Round rivet heads sit on the edge of the bracelet, the first one just past the lug tip.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -266,11 +266,16 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. Front compared with a dealer photo of a 7928. Back and side not compared again.",
+  "views": "Rivet heads added on the edge of the bracelet in the side and turned views, from the straight side photo and the clasp photo of the 1965 watch at European Watch Company. On the straight front photo of the same watch the heads stick out by a fraction of a millimetre, too little to draw, so the front is unchanged. Front compared with a dealer photo of a 7928. Back not compared again.",
   "facts": "Width, depth rating, calibre, crown guard shapes and years checked on the Tudor history page. Thickness, domed glass and riveted bracelet checked on the dealer listing. French Navy use checked on Tudor’s own page. Photo author and licence confirmed on Wikimedia Commons.",
-  "open": [],
-  "by": "care pass",
-  "date": "2026-12-26"
+  "open": [
+   "The rivet heads are drawn at three joints of the bracelet. Their size and spacing are read from one dealer watch."
+  ],
+  "by": "redraw, no second reader yet",
+  "date": "2026-12-26",
+  "notes": [
+   "Before this fix the text named the riveted bracelet but said the rivet heads were not drawn."
+  ]
  },
  "collections": [
   "military-issue"

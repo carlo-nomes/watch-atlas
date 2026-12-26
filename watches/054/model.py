@@ -1,31 +1,24 @@
-# Grand Seiko SBGA011. Case 144 units = 41 mm, so 1 mm = 3.5 units. 12.5 mm = 44 units thick.
-import sys,os,json;V=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,V+"/051")
-from more import *
-F=Front('054/front.svg');lg=lin([(22,68.4),(45,61),(73,53),(82,49),(86,44.5)])
-out=lambda y:max((72**2-y*y)**.5 if abs(y)<22 else 0,lg(y) if abs(y)>=22 else 0)
-top=lin([(0,24),(28,24),(48,22),(70,15),(86,5.5)]);bot=lin([(0,4.5),(30,4.5),(55,1.6),(74,-2.5),(86,-4.5)])
-def facet(V):  # polished upper bevel of the flat case side
-    o=''
-    for h in(-1,1):
-        if V.v[0]*h>.05:o+=path(pd([V.pr(h*out(y),y,top(y)-5.5+4*abs(y)/86) for y in [-85+170*i/40 for i in range(41)]],False),s=.9,c=LIN)
-    return o
-parts=[body(circle(61),[(-6,0),(-1,.8),(0,4.6)],SL,bottom=SL,bias=-24),body(circle(71.5),[(0,4.4),(0,24)],SL,bias=-22),
- flank(1,86,38.5,out,top,bot,ST,SL,SD,(79.5,.6,1.9),[11,13],F),flank(-1,86,38.5,out,top,bot,ST,SL,SD,(79.5,.6,1.9),[15,17],F),free(facet,(63,0,13),SIDES[:2]+('turned30','turned50')),
- body(circle(72),[(-1,24),(0,25),(0,32.5),(-2.6,36.2),(-9,38.4),(-12.4,38.6)],SW,cap=ST,layer=1),
- flat(F,(19,68),38.7),
- body(circle(59.6),[(0,38.5),(-.5,40.8),(-6,42.8),(-22,44)],GL,s=1.2,layer=1,views=SIDES,bias=5),
- turned_part(90,[(68,12.5),(85,12.5),(87,10.8)],13.5,SL,SL,ridges=24,rr=(72,85,12.5),bias=-3,ring=.78)]
-curve=smooth([(50,20),(63,17.5),(74,13.6),(84,8),(94,1.5),(104,-6),(114,-15),(127,-28)])
-parts+=Bracelet(curve,plin([(60,37.5),(140,34)]),10,ST,SL,None,F,(0,7),joints=(86,118)).parts()
+# First Grand Seiko (calibre 3180, case J14070). Case 35 mm = 138 units, so 1 mm = 3.94 units. 11.4 mm thick with the domed glass = 45 units.
+# The front comes from draw.py. Side after two straight dealer photos, back after the Phillips photo: plain domed snap back with a round medallion.
+import sys,os;sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'091'))
+from common import *
+G,GL_,GD,GE='#d7b15c','#edd391','#b08a3c','#8f6d2a';S,SE,LI='#6f4a33','#553726','#a89c8c'
+F=Front('054/front.svg');w=contour(pts(F,9));N=len(F.kids)-1
+top=[(0,19),(46,19)]+smooth([(52,18.4),(61,15.5),(70,10.5),(78,5),(84.5,-.5)])
+low=[(0,8),(50,8)]+smooth([(57,7),(66,3.6),(76,-1),(84.2,-4)])
+parts=[body(circle(66),[(-42,0),(-26,.8),(-12,2.6),(-4,5.4),(0,8.5)],G,bottom=G,bias=-6),      # smooth domed snap back
+ body(circle(67.5),[(0,8),(0,17)],G,s=1.5,bias=-3),                                            # low upright case side
+ body(circle(69),[(-1.5,16.5),(0,18),(0,20),(-2,24),(-4.6,27)],GL_,cap=GL_,layer=1),          # slim sloping ring
+ flat(F,(12,N),27),
+ body(circle(64.4),[(0,27),(-.6,32),(-3.5,38),(-11,42.6),(-28,45)],GL,s=1.1,layer=1,views=SIDES,bias=5), # tall domed plastic glass
+ turned_part(90,[(66,3.2),(70,3.2),(70.3,7.4),(71.2,8.4),(75,8.4),(77.4,6.8),(78.6,3.6)],10.5,G,GL_,ridges=22,rr=(71.2,75,8.4),ring=.5)]
+parts+=plank2(top,low,35.5,w,w,GL_,G,GD)
+curve=smooth([(66.5,.5),(68,4.6),(72,5.8),(79,3.6),(88,-2.4),(98,-10.5),(110,-21.5),(124,-36),(142,-58)])
+parts+=Band(curve,35.3,4.2,S,SE,LI,F,(0,5)).parts()
 if __name__=='__main__':
-    a=plate(38,60,84,14)+C(61,ST,1.5)+C(57.5,SL,.9)
-    for i in range(6):a+=f'<rect x="-3.6" y="-60" width="7.2" height="7" fill="{SD}" stroke="{INK}" stroke-width="1" transform="translate(100 140) rotate({30+60*i})"/>'
-    a+=arcbar(54.2,-22,22,2,SD)+arcbar(54.2,68,82,2,SD)+arcbar(54.2,160,200,2,SD)
-    a+=C(49.5,'#b7bcc0',1.1)+teeth(46.5,49,72,s=.6)+C(46,'#e9ebec',1.2)
-    a+='<clipPath id="g54"><circle cx="100" cy="140" r="45"/></clipPath><g clip-path="url(#g54)">'
-    a+=P(''.join(f'M{40+9*i} 200L{75+9*i} 80' for i in range(11)),'none',.8,'#c5cacd')
-    a+=C(16,'#c9b27a',1,x=132,y=113)+C(10,'#aab0b4',.9,x=132,y=113)+C(2,'#a8386b',.6,x=132,y=113)+C(10,'#6d6a63',1,x=62,y=146)+C(4.6,'#d9a531',.8,x=66,y=146)+C(2,'#a8386b',.6,x=66,y=146)
-    a+=arcbar(36,-52,-8,2.4,'#c79a45')+arcbar(29,-48,-10,2.2,'#c79a45')
-    a+=P('M55.5 150Q100 118 144.5 150A45.5 45.5 0 0 1 55.5 150Z M72 158Q80 150 88 152L84 162Q76 164 72 158Z M128 158Q120 150 112 152L116 162Q124 164 128 158Z','#dfe3e5',1.3,INK,'fill-rule="evenodd"')+'</g>'
-    a+=C(7.5,SL,1.1)+C(1.4,'#4a4e53',0,y=136)+C(1.4,'#4a4e53',0,x=96.6,y=142)+C(1.4,'#4a4e53',0,x=103.4,y=142)+P('M91 166H109','none',4,'#6b76a0','stroke-linecap="round"')+P('M84 174H116','none',2.6,'#6b76a0','stroke-linecap="round"')
-    back(54,'0-8 9 10 12 14 16 18',a);sheet(54,parts)
+    # underside of the strap: pale lining, the brown leather folded round the pin, one short stitch at each corner
+    a=strap_back(66.5,lambda d:35.5,LI,S,9)
+    for v in(-1,1):a+=f'<path d="M-30.5 {v*79}V{v*86}M30.5 {v*79}V{v*86}" fill="none" stroke="{SE}" stroke-width="1.1" stroke-linecap="butt"/>'
+    # plain polished domed back, a thin seam at the edge, and the round medallion as a plain disc
+    b=C_(69,G,2)+C_(66,G,1.3)+C_(63.2,GL_,.8,c=GE)+C_(26.5,GD,1.3)+C_(25,'#c7a566',.7,c=GE)
+    write_back(54,[6,7,8,9],b,F,before=a);sheet(54,parts)
