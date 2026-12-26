@@ -8,6 +8,10 @@
  "tagline": "The humble digital watch worn everywhere",
  "family": "",
  "version": "standard black version, blue line",
+ "drawn": {
+  "what": "standard black version",
+  "when": "1989 to today"
+ },
  "summary": "A small, light, black plastic digital watch with cut corners. A blue eight-sided line frames the front, and a pale green-grey screen with dark digits sits in the middle. The strap is plain black resin.",
  "identify": [
   "Blue eight-sided line on black, with a red WR mark at the bottom.",

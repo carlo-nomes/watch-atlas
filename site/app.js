@@ -29,6 +29,7 @@ const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } cat
 const label = (key, v) => (v === undefined || v === null || v === '' ? '' : (V[key]?.[String(v)] || String(v)).split(' (')[0]);
 const colours = (w) => `--bg:${TYPE[w.type][0]};--fg:${TYPE[w.type][1]}`;
 const name = (w) => `${w.brand} ${w.model}`;
+const drawn = (w) => (w.drawn ? w.drawn.what + (w.drawn.when ? `, ${w.drawn.when}` : '') : '');
 const tile = (w, rank) => `<a class="tile" href="#w-${w.slug}" style="${colours(w)}">${rank ? `<span class="rk">${rank}</span>` : ''}<span class="pic"><img loading="lazy" src="${front(w)}" alt=""></span><span class="nm"><b>${esc(w.model)}</b><small>${esc(w.brand)}, ${esc(w.year)}</small></span></a>`;
 const grid = (list, ranks) => (list.length ? `<div class="grid">${list.map((w, i) => tile(w, ranks ? ranks[i] : w.rank)).join('')}</div>` : '<p class="empty">No watch matches. Remove a word or a filter.</p>');
 
@@ -47,7 +48,7 @@ function browse() {
   const types = Object.keys(V.type).filter((t) => W.some((w) => w.type === t));
   app.innerHTML = `<div class="stack"><div><h1>Recognise a watch</h1><p class="lead">${W.length} well-known watches as simplified drawings without logos. Open one to turn it, see its back and learn its parts.</p></div>
   <div class="bar"><label class="field">Search<input id="q" type="search" autocomplete="off" placeholder="blue dial, octagon, moon phase" value="${esc(state.q)}"></label>
-  <label class="field">Sort by<select id="sort"><option value="rank">Rank</option><option value="year">Year</option><option value="maker">Maker</option></select></label></div>
+  <label class="field">Sort by<select id="sort"><option value="rank">Rank</option><option value="year">Model since</option><option value="maker">Maker</option></select></label></div>
   <div class="chips" role="group" aria-label="Type of watch">${types.map((t) => `<button class="chip" data-type="${t}" aria-pressed="${state.type === t}"><i style="background:${TYPE[t][0]}"></i>${esc(V.type[t])}</button>`).join('')}</div>
   <p class="status" role="status" id="st"></p><div id="res"></div></div>`;
   $('#sort').value = state.sort;
@@ -114,7 +115,7 @@ async function watch(slug) {
   const at = seq.indexOf(w.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
   const pager = (cls) => `<nav class="pager ${cls}" aria-label="Previous and next watch">${prev ? `<a class="chip" rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(prev.model)}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a class="chip" rel="next" href="#w-${next.slug}"><span class="pn">${esc(next.model)}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>`;
   app.innerHTML = `<article class="stack" style="${colours(w)}">
-  <header class="wh"><p class="crumb"><a href="#browse">All watches</a> / <a href="#g-type-${w.type}">${esc(V.type[w.type])}</a>${idx.rank ? ` / No. ${idx.rank} in the Top 100` : ''}</p><h1>${esc(w.model)}</h1><p class="sub">${esc(w.brand)}, ${esc(w.year)}. ${esc(w.tagline)}</p></header>
+  <header class="wh"><p class="crumb"><a href="#browse">All watches</a> / <a href="#g-type-${w.type}">${esc(V.type[w.type])}</a>${idx.rank ? ` / No. ${idx.rank} in the Top 100` : ''}</p><h1>${esc(w.model)}</h1><p class="sub">${esc(w.brand)}. ${esc(w.tagline)}</p><p class="since"><span><b>Model since</b> ${esc(w.year)}</span>${w.drawn ? `<span><b>Drawn here</b> ${esc(w.drawn.what)}${w.drawn.when ? `, ${esc(w.drawn.when)}` : ''}</span>` : ''}</p></header>
   ${pager('first')}
   <div class="wgrid">
     <section class="viewer" aria-label="Drawing you can turn">
@@ -196,7 +197,7 @@ function quiz() {
     }
     const w = byId[z.deck[z.i]]; z.opts ||= options(w);
     const head = `<p class="status" role="status">Card ${z.i + 1} of ${z.deck.length}. ${z.right} of ${z.done} ${state.quizMode === 'choice' ? 'right' : 'known'} so far.</p>`;
-    const after = `<p><b>${esc(name(w))}</b>, ${esc(w.year)}. ${esc(w.tagline)}. <a href="#w-${w.slug}">Open its page</a></p>`;
+    const after = `<p><b>${esc(name(w))}</b>, since ${esc(w.year)}. ${esc(w.tagline)}. <a href="#w-${w.slug}">Open its page</a></p>`;
     const body = state.quizMode === 'choice'
       ? `<h2>Which watch is this?</h2><div class="opts">${z.opts.map((i) => `<button class="opt${z.answered ? (i === w.id ? ' right' : i === z.answered ? ' wrong' : '') : ''}" data-id="${i}" ${z.answered ? 'disabled' : ''}>${esc(name(byId[i]))}</button>`).join('')}</div>${z.answered ? `<p role="status"><b>${z.answered === w.id ? 'Right.' : 'Not this one.'}</b></p>${after}<p><button class="btn" id="next">Next watch</button></p>` : ''}`
       : `<h2>Name this watch</h2>${z.answered ? `${after}<div class="bar"><button class="btn" id="knew">I knew it</button><button class="btn ghost" id="didnt">I did not</button></div>` : '<p><button class="btn" id="flip">Show the answer</button></p>'}`;
@@ -225,7 +226,7 @@ async function compare(a, b) {
   const [da, db, sa, sb] = await Promise.all([detail(A), detail(B), turnSvg(A), turnSvg(B)]);
   if (location.hash.slice(1) !== `compare-${a}-${b}`) return;
   const tells = [...(da.lookalikes || []).filter((l) => l.id === b), ...(db.lookalikes || []).filter((l) => l.id === a)].map((l) => l.differs);
-  const rows = [['Year', A.year, B.year], ['Type', V.type[A.type], V.type[B.type]], ...DIFF.map(([k, n]) => [n, label(k, A.traits?.[k]), label(k, B.traits?.[k])]), ['Features', (A.traits?.features || []).map((f) => label('features', f)).join(', '), (B.traits?.features || []).map((f) => label('features', f)).join(', ')], ['Width', da.specs?.width_mm?.v ? da.specs.width_mm.v + ' mm' : '', db.specs?.width_mm?.v ? db.specs.width_mm.v + ' mm' : '']].filter((r) => r[1] || r[2]);
+  const rows = [['Model since', A.year, B.year], ['Drawn here', drawn(da), drawn(db)], ['Type', V.type[A.type], V.type[B.type]], ...DIFF.map(([k, n]) => [n, label(k, A.traits?.[k]), label(k, B.traits?.[k])]), ['Features', (A.traits?.features || []).map((f) => label('features', f)).join(', '), (B.traits?.features || []).map((f) => label('features', f)).join(', ')], ['Width', da.specs?.width_mm?.v ? da.specs.width_mm.v + ' mm' : '', db.specs?.width_mm?.v ? db.specs.width_mm.v + ' mm' : '']].filter((r) => r[1] || r[2]);
   const pick = (id, side) => `<label class="field">${side} watch<select data-side="${side}">${[...W].sort(sorters.maker).map((w) => `<option value="${w.id}" ${w.id === id ? 'selected' : ''}>${esc(name(w))}</option>`).join('')}</select></label>`;
   app.innerHTML = `<div class="stack"><div><h1>Side by side</h1><p class="lead">Both drawings turn together. Rows marked ≠ differ.</p></div>
   <div class="bar">${pick(a, 'Left')}${pick(b, 'Right')}</div>

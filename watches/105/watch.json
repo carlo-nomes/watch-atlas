@@ -3,52 +3,283 @@
  "status": "draft",
  "slug": "cartier-tank-louis-cartier",
  "brand": "Cartier",
- "model": "Tank Louis Cartier",
- "year": "1922",
+ "model": "Tank Louis Cartier (WGTA0011)",
+ "year": "2017",
  "type": "dress",
- "tagline": "",
+ "tagline": "Today’s version of the softened Tank, first shown in 1922",
  "family": "",
  "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "version": "Large model, ref. WGTA0011, launched in 2017 for the hundredth birthday of the Tank: rose gold, 33.7 by 25.5 mm, silvered dial with a patterned centre, hand-wound, on a brown alligator strap.",
+ "summary": "This is the version of 2017, not a watch from the 1920s. An upright rectangular watch in rose gold on a dark brown alligator strap. Two rounded bars run down the sides and stick out past the top and bottom, and the strap sits between their ends. The dial is silvered, with large black Roman numerals that fan out from the centre. Inside the numerals is a small rectangular minute track around a finely patterned centre. The two hands are slim blue swords, and the beaded crown narrows to a pointed blue stone.",
+ "identify": [
+  "Two rounded side bars that run on past the dial, with the strap held between their ends.",
+  "Black Roman numerals fanning out around a small rectangular minute track, with IIII for 4.",
+  "Slim blue sword hands and a beaded crown with a pointed blue stone. No seconds hand and no date."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "None. Two side bars and two cross rails frame the glass.",
+  "markers": "Black Roman numerals at all twelve hours, feet towards the centre, 4 written IIII. Rectangular railway minute track inside them.",
+  "hands": "Two slim blued-steel sword hands, no seconds hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Beaded rose gold crown at 3 with a pointed blue sapphire, no pushers"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Rose gold, 25.5 mm wide and 33.7 mm long over the bars, and only 6.6 mm thick. It is built from two long side bars joined by two flat cross rails above and below the dial.",
+   "at": [
+    100,
+    87
+   ]
+  },
+  {
+   "name": "Side bars",
+   "text": "Two long bars with softly rounded tops and rounded ends, each about a ninth of the width of the watch. They run on past the dial at the top and bottom and take the place of lugs. The rounded edges are what set this model apart from the first, more angular Tank.",
+   "at": [
+    51,
+    170
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "A flat rectangular mineral glass, standing a little higher than the cross rails.",
+   "at": [
+    134,
+    96
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Silvered. The centre, inside the minute track, has a fine engine-turned pattern of wavy rings, drawn here as a few faint lines.",
+   "at": [
+    100,
+    160
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A small rectangle of two thin lines with a short line for every minute and a black block at every hour, like a railway track. It lies inside the numerals, far from the edge of the dial.",
+   "at": [
+    120.5,
+    153
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Large black Roman numerals at all twelve hours, with thick and thin strokes and fine serifs. They stand with their feet towards the centre and widen towards the edge, so the ones in the corners lean. The 4 is written IIII. On the real dial the maker name is hidden in a stroke of the VII.",
+   "at": [
+    131,
+    140
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "One plain bar under the XII, inside the minute track, stands for the maker name. SWISS MADE stands in small letters under the VI.",
+   "at": [
+    100,
+    122.5
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A slim sword of blued steel: it widens slowly from the centre to just before the tip and ends in a short point at the minute track.",
+   "at": [
+    88,
+    133
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same sword shape, longer and reaching the numerals.",
+   "at": [
+    117,
+    129.5
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small rose gold crown at 3 with a ring of beads and a smooth collar that narrows to a blue sapphire with a rounded point. No pushers.",
+   "at": [
+    166,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Semi-matt dark brown alligator leather with large uneven scales in the middle and small ones along the sides. Stitching in the same brown runs along both edges. The strap is about three quarters as wide as the watch.",
+   "at": [
+    100,
+    36
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap sits on a pin between the ends of the side bars and reaches up to the cross rail, with almost no gap.",
+   "at": [
+    100,
+    199
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "A flat brushed rose gold plate covers the whole back, held by eight small screws, four along each long side. Its edges are bevelled. The engraving stands in the middle: the maker name in script and lines of small print, drawn here as bars, with SWISS MADE between them. The rounded ends of the side bars stick out above and below, with the pale lining of the strap between them.",
+  "side": "Very flat, about a quarter as thick as it is wide. The side bar is one long rounded strip with a rounded end at the top and bottom and two small screw heads. The back plate stands out a little below it, and the glass a little above. From 3 you look onto the round blue stone of the crown inside its beaded rim. The strap leaves from between the bar ends and bends down.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "photo",
+   "side": "photo"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "rectangle",
+  "case_colour": "rose-gold",
+  "material": "rose-gold",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "none",
+  "markers": "roman",
+  "hands": "sword",
+  "small_dials": 0,
+  "features": [],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "hand-wound",
+  "country": "France"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 25.5,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 6.6,
+   "src": 1
+  },
+  "lug_to_lug_mm": {
+   "v": 33.7,
+   "src": 1,
+   "note": "Length of the case over the side bars."
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 1
+  },
+  "movement": {
+   "v": "Hand-wound, calibre 1917 MC, about 38 hours of running time",
+   "src": 2,
+   "note": "A launch report from 2017 names calibre 8971 MC instead."
+  },
+  "reference": {
+   "v": "WGTA0011",
+   "src": 2
+  },
+  "made": {
+   "v": "Since 2017. The first Tank Louis Cartier came out in 1922.",
+   "src": 6,
+   "note": "Launch in September 2017. The year 1922 is from Analog:Shift; Sotheby’s only says the early 1920s."
+  },
+  "glass": {
+   "v": "Mineral",
+   "src": 1
+  }
+ },
+ "story": "The watch drawn here came out in 2017, when the Tank turned one hundred, but its shape is much older. Louis Cartier drew the first Tank in 1917, with an eye on the Renault FT-17 tank of the First World War. That first watch was nearly square, with sharp-edged bars. In 1922 Cartier reworked it into the Tank Louis Cartier: a longer rectangle with rounded bars and a more delicate look. The 2017 version keeps that form, with Roman numerals, a railway minute track, blued hands and a blue stone in the crown. One source traces its size to a large Tank of 1974. A surviving platinum watch from about 1925 is smaller, 31 by 23 mm, and its hands have small rings near the tips. Andy Warhol, Jackie Kennedy and Yves Saint Laurent all wore a Tank Louis Cartier.",
+ "lookalikes": [
+  {
+   "id": 3,
+   "differs": "The Tank drawn there is an older, smaller Louis Cartier in yellow gold with a plain cream dial, on a gold bracelet of tiny links instead of a leather strap."
+  },
+  {
+   "id": 12,
+   "differs": "The Reverso has three grooves across the case above and below the dial, bars instead of numerals, and no side bars that stick out."
+  },
+  {
+   "id": 108,
+   "differs": "The Reverso Duoface has ridges across the case, blue pointed bars instead of Roman numerals and a small seconds dial at 6."
+  },
+  {
+   "id": 65,
+   "differs": "The Cape Cod has a square dial with large outlined numerals between two bars, and a small tab above and below the dial."
+  }
+ ],
+ "also_similar": [
+  "Cartier Tank Must",
+  "Cartier Tank Normale",
+  "Cartier Tank Américaine",
+  "Cartier Tank Française"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "about €15,400",
+  "covers": "List price including VAT shown by one German dealer for the new watch. A US dealer shows 15,800 dollars.",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://www.wempe.com/en-int/watches/cartier/tank-de-cartier/tank-louis-cartier-large-model-wgta0011"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "Cartier, Tank Louis Cartier watch CRWGTA0011 (sizes and materials)",
+   "url": "https://www.cartier.com/en-ch/product/CRWGTA0011"
+  },
+  {
+   "title": "Wempe, Tank Louis Cartier large model WGTA0011 (movement, price)",
+   "url": "https://www.wempe.com/en-int/watches/cartier/tank-de-cartier/tank-louis-cartier-large-model-wgta0011"
+  },
+  {
+   "title": "Watches of Switzerland, Cartier Tank Louis Cartier WGTA0011 (straight front, back and side pictures)",
+   "url": "https://www.watchesofswitzerland.com/en-int/collections/watches/products/cartier-tank-louis-cartier-wgta0011-17311388"
+  },
+  {
+   "title": "Analog:Shift: The Definitive Guide to the Cartier Tank",
+   "url": "https://www.analogshift.com/blogs/transmissions/cartier-tank-buying-guide-history"
+  },
+  {
+   "title": "Sotheby’s: The Essential Guide to the Cartier Tank",
+   "url": "https://sothebys.com/en/articles/the-essential-guide-to-the-cartier-tank"
+  },
+  {
+   "title": "SJX Watches, September 2017: Introducing the Cartier Tank Louis Cartier 100th Anniversary (launch, sizes, first movement name)",
+   "url": "https://watchesbysjx.com/2017/09/introducing-the-cartier-tank-louis-cartier-100th-anniversary-with-specs-prices.html"
+  },
+  {
+   "title": "Grymrkt: Cartier Tank WGTA0011, 2017 to present (launch month, size history)",
+   "url": "https://grymrkt.co/watches/cartier/tank/wgta0011"
+  },
+  {
+   "title": "European Watch Company, WGTA0011 of 2018 (straight front and back photos of a real watch)",
+   "url": "https://www.europeanwatch.com/watch/cartier-wgta0011-wgta0011-tank-louis-cartier-large-18k-rose-gold-68249"
+  },
+  {
+   "title": "Sotheby’s, Tank Louis Cartier in platinum, about 1925 (size and front of an early watch)",
+   "url": "https://www.sothebys.com/en/buy/auction/2025/arcade-new-york/tank-louis-cartier-a-platinum-and-pink-gold"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 after the straight official front picture of ref. WGTA0011 shown by Watches of Switzerland (image 1). Bars, rails, dial opening, minute track, the place and size of every numeral, hands, crown and strap width were measured on it. Second reading on the same day against a straight photo of a real watch of 2018 (European Watch Company, image 1). Corrected: the crown now has its smooth collar between beads and stone, the numerals have thicker strokes, the hands are widest near the tip, and the corners of the side bars are rounder.",
+  "views": "Back after the straight back picture of the same reference (image 3). Side after the straight side picture (image 5) and an angled picture (image 2). These are the maker's product pictures, which look like renderings, not photos of one worn watch. The back was compared with a photo of the 2018 watch (image 4) and agrees. The crown was corrected in all views.",
+  "facts": "Sizes, glass, water resistance and materials from Cartier. Movement name and price from Wempe. Launch in 2017 from SJX and Grymrkt. History and wearers from Analog:Shift and Sotheby’s. The year was changed from 1922 to 2017, because the drawing shows the 2017 version.",
+  "by": "first draw, checked and corrected by a second reader",
+  "date": "2026-12-26",
+  "open": [
+   "No early watch could be drawn: for a Tank Louis Cartier of the 1920s only a straight front photo was found, no back or side.",
+   "Sources name the first year differently: 1922 (Analog:Shift) or the early 1920s (Sotheby’s).",
+   "The pattern in the dial centre is only hinted at with a few wavy rings.",
+   "Corrections made after the second reading were not checked by a third person."
+  ]
  }
 }

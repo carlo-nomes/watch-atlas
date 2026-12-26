@@ -8,6 +8,10 @@
  "tagline": "An unapologetic deep-sea tool",
  "family": "seamaster",
  "version": "Seamaster 600, ref. 166.077, steel on mesh",
+ "drawn": {
+  "what": "ref. 166.077",
+  "when": "from 1970 or 1971"
+ },
  "summary": "A wide, blocky steel dive watch that looks different on every side. The crown sits in a square block on the left. A red button stands on the upper right shoulder. The dial and turning ring are black, and the big minute hand is orange. It is on a steel mesh band.",
  "identify": [
   "Red button at the top right and the crown on the left.",

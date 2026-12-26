@@ -8,6 +8,10 @@
  "tagline": "A phone book on your wrist",
  "family": "",
  "version": "1984 metal model, CD-401",
+ "drawn": {
+  "what": "CD-401, metal",
+  "when": "from 1984"
+ },
  "summary": "An almost rectangular metal watch with rounded corners. Three black panels sit on the shiny front: a pill shape with four keys, a screen, and a keypad with twelve silver oval keys. Four small buttons stick out on each side. The band is metal.",
  "identify": [
   "Twelve oval keys below the screen and four more in a pill-shaped panel above it.",

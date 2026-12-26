@@ -8,6 +8,10 @@
  "tagline": "A pocket watch with 24 complications",
  "family": "",
  "version": "gold pocket watch, side with normal time",
+ "drawn": {
+  "what": "the only one made",
+  "when": "delivered 1933"
+ },
  "summary": "A large, heavy gold pocket watch with a loop at the top. This side has a white enamel dial with black Roman numerals and blue hands. Two small dials sit left and right above the middle and a larger one at the bottom. A moon window lies under 12, and small windows at 3 and 9 show month and weekday. The other side has a star chart.",
  "identify": [
   "Very thick gold pocket watch with a dial and a glass on both sides",

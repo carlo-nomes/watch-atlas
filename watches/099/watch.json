@@ -8,6 +8,10 @@
  "tagline": "Television on the wrist, decades early",
  "family": "",
  "version": "T001 wrist unit from 1982, without the cable plug",
+ "drawn": {
+  "what": "T001 wrist unit",
+  "when": "1982 to 1983"
+ },
  "summary": "A square steel digital watch with two screens in one black panel. The narrow top screen shows the time in dark figures. Below it is a much larger blue-grey screen for television. The bracelet is made of wide steel steps. A separate receiver was joined by cable.",
  "identify": [
   "Two screens: a thin one for time and a large blue one for pictures.",

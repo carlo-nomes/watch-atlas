@@ -7,7 +7,7 @@ slug=re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFD',f'{brand} {model}').en
 for i in ids:
     if json.load(open(f'{R}/watches/{i:03d}/watch.json'))['slug']==slug:sys.exit(f'{slug} already exists as {i:03d}. A second version needs its own model name, for example "Submariner Date".')
 d=f'{R}/watches/{n:03d}';os.makedirs(d)
-w=dict(id=n,status='draft',slug=slug,brand=brand,model=model,year=year,type=typ,tagline='',family='',collections=[],version='',summary='',identify=[],
+w=dict(id=n,status='draft',slug=slug,brand=brand,model=model,year=year,type=typ,tagline='',family='',collections=[],version='',drawn=dict(what='',when=''),summary='',identify=[],
  facts=dict(ring='',markers='',hands='',small_dials='',date='',crown_buttons=''),parts=[],views=dict(back='',side='',basis=dict(back='',side='')),
  traits={},specs={},story='',lookalikes=[],also_similar=[],price=dict(range='',covers='',estimate=True,date='',link=''),photo=None,sources=[],
  review=dict(front='',views='',facts='',by='',date='',open=[]))

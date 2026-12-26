@@ -8,6 +8,10 @@
  "tagline": "Racing-car engineering in a tourbillon",
  "family": "",
  "version": "RM 001 Tourbillon, white gold, black strap",
+ "drawn": {
+  "what": "RM 001 Tourbillon",
+  "when": "2001"
+ },
  "summary": "A tall barrel-shaped watch in pale metal with a wide flat front ring and eight small screws. There is no closed dial. You look straight at a dark movement, with a turning tourbillon cage at the bottom and two fan-shaped gauges at the top. White numerals and dots sit around the edge.",
  "identify": [
   "Barrel case with eight ring screws, and a movement in full view.",

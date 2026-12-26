@@ -33,3 +33,12 @@ Every group is one file in `groups/`:
 - For a new collection that should be set per watch, add the word to `"collections"` in `vocab.json` and list it in the `collections` of each watch it applies to.
 - For a new trait or feature, add the word to `vocab.json`, set it on every watch it applies to, and run `python3 tools/check.py`.
 - A family is two or more watches with the same `family` value.
+
+## Year and drawn version
+
+Two fields, shown side by side at the top of every page:
+
+- `year`: when the model line in the title began ("Model since 1972").
+- `drawn`: `{"what": "ref. 15202ST", "when": "2000 to 2021"}`: the exact version in the drawing and when it was made. Leave `when` empty if no source gives it. Never guess.
+
+If the title names a reference, `year` is the start of that reference.

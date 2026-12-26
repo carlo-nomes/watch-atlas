@@ -8,6 +8,10 @@
  "tagline": "Took the smartwatch mainstream",
  "family": "",
  "version": "first generation, 42 mm, grey aluminium",
+ "drawn": {
+  "what": "first generation, 42 mm",
+  "when": "2015 to 2016"
+ },
  "summary": "A tall rectangle with very round corners in grey aluminium. The black glass covers almost the whole front. A small ridged crown and one flat button sit on the right side. The strap is smooth, dark grey rubber.",
  "identify": [
   "Rounded rectangle with black glass, a crown at the upper right and a flat button below.",

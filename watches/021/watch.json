@@ -8,6 +8,10 @@
  "tagline": "The first digital watch, with a glowing red display",
  "family": "",
  "version": "P2 type, steel, 1973",
+ "drawn": {
+  "what": "P2 type",
+  "when": "from 1973"
+ },
  "summary": "A wide, pillow-shaped steel watch with bulging sides and no visible lugs. A dark, barrel-shaped window sits in the middle. Small red digits show 10:09 in it. There is no dial and there are no hands.",
  "identify": [
   "Red digits in a dark barrel window, set in a smooth steel cushion.",

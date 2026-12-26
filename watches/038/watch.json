@@ -8,6 +8,10 @@
  "tagline": "A helium valve for saturation divers",
  "family": "submariner",
  "version": "ref. 16600, 40 mm, steel",
+ "drawn": {
+  "what": "ref. 16600",
+  "when": "about 1988 to 2008"
+ },
  "summary": "A steel dive watch with a black turning ring and a black dial with large white dots. It looks like a Submariner with a date, but there is no magnifier over the date. A small gas valve sits in the left side of the case.",
  "identify": [
   "A Submariner look with a date but no magnifier, and a valve in the left side.",

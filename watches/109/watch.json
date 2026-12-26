@@ -6,49 +6,281 @@
  "model": "Casiotron",
  "year": "1974",
  "type": "electronic",
- "tagline": "",
+ "tagline": "Casio’s first watch, the one that knew the date",
  "family": "",
- "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "collections": [
+  "first-of-kind"
+ ],
+ "version": "TRN-50-2A of 2024, Casio’s own re-creation of the first Casiotron of 1974: steel, dark blue striped dial, steel bracelet, limited to 4,000 pieces. It has four buttons and a modern screen.",
+ "summary": "A steel digital watch with a round body and a broad hood at the top and bottom that narrows in straight lines to the bracelet. A wide flat steel ring surrounds the glass. Under the glass is a finely fluted ring, and inside it a dark blue dial with level stripes that are lighter in the middle. A grey screen in a polished steel frame with rounded corners sits in the centre and shows the weekday and date above a large time. Two small round buttons stick out on each side. The drawing shows the 2024 re-creation, which copies the case of the 1974 watch.",
+ "identify": [
+  "Round body with two broad hoods that narrow in straight lines to the bracelet, and a wide flat steel ring.",
+  "A finely fluted ring under the glass, around a dark blue dial with level stripes.",
+  "A grey screen with rounded corners in a polished frame, with a raised name bar above and below it."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "Wide, flat brushed steel with a polished inner slope, fixed, no scale. A finely fluted ring lies under the glass.",
+  "markers": "None",
+  "hands": "None. The time is shown in dark digits on a grey screen.",
+  "small_dials": "None",
+  "date": "Weekday and date in the top row of the screen",
+  "crown_buttons": "No crown. Four small round buttons, two on each side, at about 2, 4, 8 and 10"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Steel, 39.1 mm wide and 42.7 mm long. The body is round. The top is brushed in a circular grain and the sides are polished.",
+   "at": [
+    58,
+    201
+   ]
+  },
+  {
+   "name": "Hoods",
+   "text": "There are no separate lugs. A broad hood at the top and bottom runs out of the round body and narrows in two straight lines to the width of the bracelet. Each hood slopes down towards the wrist and ends in a polished face.",
+   "at": [
+    130,
+    69
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A wide, flat steel ring with a fine circular grain, about a fifteenth of the width of the watch on each side, with a polished slope on the inside. It does not turn.",
+   "at": [
+    100,
+    75.5
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Flat round mineral glass that stands a little above the steel ring.",
+   "at": [
+    140,
+    100
+   ]
+  },
+  {
+   "name": "Fluted ring",
+   "text": "A bright ring with about 120 fine ridges lies under the glass, between the steel ring and the dial. Casio calls it a knurled flange and copied it from the 1974 watch.",
+   "at": [
+    137,
+    177
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Dark blue with broad level stripes. The stripes are darkest at the top and bottom and turn to a lighter blue in the middle, beside the screen.",
+   "at": [
+    72,
+    177
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two raised steel bars stand for the applied maker name above the screen and the model name below it. The word JAPAN stands in small letters at the bottom.",
+   "at": [
+    100,
+    175.6
+   ]
+  },
+  {
+   "name": "Screen",
+   "text": "A grey liquid crystal screen, about half as wide as the watch, in a polished steel frame with rounded corners. A thin line divides it into an upper and a lower half, and a pale strip with fine lines runs along the foot.",
+   "at": [
+    70.5,
+    154
+   ]
+  },
+  {
+   "name": "Day and date",
+   "text": "The upper half of the screen shows the weekday in two letters, here SU, and the date as month and day, here 6.30. Under them is a row of six small flags with pointed ends, and tiny words such as ALM and SIG that say which function is on.",
+   "at": [
+    112,
+    123.6
+   ]
+  },
+  {
+   "name": "Time",
+   "text": "The lower half shows the time in large dark digits built from segments, here 10:58, with smaller seconds to the right and a P for the afternoon on the left.",
+   "at": [
+    100,
+    150.8
+   ]
+  },
+  {
+   "name": "Hands",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown. Four small round polished buttons, two on each side, stick straight out of the case. Casio lists the four buttons among the things it added in 2024.",
+   "at": [
+    169,
+    165
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Steel bracelet, a little narrower than the end of the hood. Wide links in the middle take more than half the width, and narrow links along both sides sit half a link further. Brushed and polished surfaces alternate.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The first links sit under the end of the hood, with no gap and no visible lugs.",
+   "at": [
+    100,
+    216
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "A round steel back screwed into the case, with six notches around its rim. The centre is a disc of dark glass with white print along its edge, drawn here as curved bars, and a pale badge in the middle with the anniversary emblem, drawn as a plain disc with a bar. The buttons show on both sides, and the bracelet runs out from under the hoods.",
+  "side": "About a third as thick as it is wide. A low screwed back, a polished upright case side with two round button ends, then the flat steel ring and a flat glass that stands above it. The hoods slope down from the ring to the bracelet at the top and bottom.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "photo",
+   "side": "photo"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "blue",
+  "display": "digital",
+  "ring": "plain",
+  "markers": "none",
+  "hands": "none",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "day",
+   "alarm",
+   "stopwatch",
+   "world-time",
+   "light",
+   "pushers"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "solar",
+  "country": "Japan"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 39.1,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 12.3,
+   "src": 1
+  },
+  "lug_to_lug_mm": {
+   "v": 42.7,
+   "src": 1,
+   "note": "Length of the case over both hoods."
+  },
+  "water_resistance_m": {
+   "v": 50,
+   "src": 1
+  },
+  "movement": {
+   "v": "Solar quartz, module 3542, set by radio signal or by phone",
+   "src": 4
+  },
+  "reference": {
+   "v": "TRN-50-2A",
+   "src": 5
+  },
+  "made": {
+   "v": "2024, 4,000 pieces. The first Casiotron came out in 1974.",
+   "src": 1
+  },
+  "glass": {
+   "v": "Mineral",
+   "src": 4
+  },
+  "weight_g": {
+   "v": 111,
+   "src": 1
+  }
+ },
+ "story": "Casio built calculators before it built watches. In 1974 it used the chips from that business for its first watch, the Casiotron. The idea was that a watch simply adds up seconds. Casio calls it the first digital watch with an automatic calendar: it showed the month, date and weekday and knew which months are long and short, though not the leap day. It cost 58,000 yen, nearly a month of starting pay for a graduate. For the fiftieth birthday in 2024 Casio made it again as the TRN-50. The old drawings were lost, so the team scanned an original watch in 3D to copy the case, the fluted ring and the finishes. Solar power, radio time, a phone link and four buttons are new. The 4,000 pieces again cost 58,000 yen in Japan.",
+ "lookalikes": [
+  {
+   "id": 21,
+   "differs": "The Pulsar is a wide steel cushion with one dark window and red digits; it has no round ring, no blue dial and no grey screen."
+  },
+  {
+   "id": 99,
+   "differs": "The Seiko TV Watch is square, with two screens in one black panel."
+  },
+  {
+   "id": 23,
+   "differs": "The F-91W is small black plastic with cut corners and a resin strap."
+  },
+  {
+   "id": 44,
+   "differs": "The Databank is rectangular, with rows of small keys under its screen."
+  }
+ ],
+ "also_similar": [
+  "Casio Casiotron QW02 (1974)",
+  "Casio Casiotron TRN-50ZE",
+  "Casio Casiotron X-1"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "about €440",
+  "covers": "Launch price of 500 US dollars in February 2024, converted at about 0.88 euro per dollar. In Japan it cost 58,000 yen before tax. The edition of 4,000 is limited, so used prices can differ.",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://watchesbysjx.com/2024/02/casio-casiotron-50th-anniversary-trn-50-2adr.html"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "Casio news release, 15 February 2024: TRN-50 (straight front picture, sizes, weight)",
+   "url": "https://www.casio.com/intl/news/2024/0215-trn-50/"
+  },
+  {
+   "title": "Casio: 50 years of watches, the 1970s (the 1974 Casiotron, price)",
+   "url": "https://www.casio.com/intl/watches/50th/Heritage/1970s/"
+  },
+  {
+   "title": "Casio 50th anniversary magazine: Casiotron TRN-50 (how the original was copied)",
+   "url": "https://www.casio.com/in/watches/50th/mag/casiotron-trn-50/"
+  },
+  {
+   "title": "SJX Watches: The Retro Digital Casiotron Makes a Comeback (dial close-up, angled side and back photos)",
+   "url": "https://watchesbysjx.com/2024/02/casio-casiotron-50th-anniversary-trn-50-2adr.html"
+  },
+  {
+   "title": "Casio, TRN-50-2A product page (functions, angled back picture)",
+   "url": "https://www.casio.com/europe/watches/casio/casiotron/trn-50-2a/"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 after the straight official front picture of the TRN-50 in the Casio news release (img01) and the straight dial close-up at SJX. Case outline, hoods, ring, fluted ring, dial stripes, screen frame, the place of every row on the screen, name bars, buttons and bracelet links were measured on them.",
+  "views": "Back after two angled pictures of the same reference (SJX caseback photo and Casio feature-02). Side after the angled side photo at SJX and the listed thickness. No fully straight side or back picture was found.",
+  "facts": "Sizes, weight, water resistance and edition from the Casio news release. Glass, module number and dollar price from SJX. History, the 1974 price and the 3D scan from the two Casio anniversary pages.",
+  "by": "first draw, no second reader yet",
+  "date": "2026-12-26",
+  "open": [
+   "No second reader has compared the drawing with the pictures yet.",
+   "The drawing shows the 2024 re-creation, not a watch made in 1974. Casio says it copies the size, case and design of the original, but it has four buttons and a different screen layout.",
+   "Casio’s own history page shows another 1974 Casiotron: round case, silver dial with a pattern of small squares, one button, a screen with a weekday row, marked 02-501. Only a front picture of it was found. The owner may prefer that version.",
+   "Side and back come from angled pictures; the heights of the layers and the slope of the hoods are estimates.",
+   "The count of 120 ridges on the fluted ring is an estimate.",
+   "The print on the back and the anniversary emblem are reduced to bars.",
+   "The price in euros is converted from the US launch price; no European list price was found."
+  ]
  }
 }

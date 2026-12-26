@@ -8,6 +8,10 @@
  "tagline": "Bright orange, for legibility underwater",
  "family": "",
  "version": "1967 Professional, orange dial, steel",
+ "drawn": {
+  "what": "Professional, orange dial",
+  "when": "from 1967"
+ },
  "summary": "A wide steel dive watch with a barrel-shaped case and a rather small bright orange dial. The steel ring has coarse teeth and two scales, black for minutes and red-orange for depth. The minute hand is much longer than the hour hand, and the seconds hand carries a black square. The bracelet has rows of long rounded beads.",
  "identify": [
   "Orange dial with a black square on the seconds hand",

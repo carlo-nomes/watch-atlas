@@ -4,51 +4,303 @@
  "slug": "breguet-classique-5157",
  "brand": "Breguet",
  "model": "Classique 5157",
- "year": "2007",
+ "year": "2005",
  "type": "dress",
- "tagline": "",
+ "tagline": "Two centuries of Breguet style in a very thin watch",
  "family": "",
  "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "version": "Reference 5157BB/11/9V6: white gold case of 38 mm, silvered gold dial engraved by hand, blued steel hands, black alligator strap.",
+ "summary": "A very thin round dress watch in white gold, 38 mm wide and only about 5.5 mm thick. A narrow polished rim surrounds a wide silver dial that is engraved by hand. The middle is covered with a fine hobnail pattern and a brushed ring around it carries slim black Roman numerals. Two slender blue hands each have an open ring near the tip. There is no seconds hand and no date. The lugs are thin straight bars and the case side is finely fluted, which shows from the side. The strap is black alligator.",
+ "identify": [
+  "Slim blue hands with an open ring near the tip, and no seconds hand.",
+  "A silver dial engraved in rings: a fine hobnail pattern in the middle, a brushed ring with black Roman numerals, and a row of dots for the minutes.",
+  "Thin straight lugs on a very flat case with a finely fluted side, and a small plate with the watch's own number above the 6."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "No separate ring, only a narrow rounded polished rim",
+  "markers": "Slim black Roman numerals on a brushed ring, IIII for the 4, a dot for every minute and a small pearl at each hour",
+  "hands": "Blued steel, very slim, each with an open ring near the tip. No seconds hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small flat ridged crown at 3, not screwed down, no pushers"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round, in 18 carat white gold, 38 mm wide and about 5.5 mm thick. The side is finely fluted all the way round, like the edge of a coin. From the front you only see a narrow polished rim.",
+   "at": [
+    53.3,
+    186.7
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four thin, straight bars that are soldered to the case side and slope down a little. The strap is held between them by a bar with screws, not by a spring bar. The small screw head shows on the outer side of each lug.",
+   "at": [
+    60.2,
+    66
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "There is no separate ring. The rim round the glass is narrow, rounded and polished.",
+   "at": [
+    146.7,
+    93.3
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Sapphire, almost flat, reaching close to the edge of the case.",
+   "at": [
+    130.2,
+    192.2
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Solid gold with a silver coating, engraved by hand on a rose engine. The middle carries a fine hobnail pattern, drawn here as a diagonal grid. Narrow beaded bands separate the zones of the dial.",
+   "at": [
+    118,
+    160
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A curved plate under the 12 is cut out of the pattern and carries the maker name, drawn as a bar. Left and right of the 12 two faint bars stand for a tiny signature scratched into the dial, which you only see when the light falls across it. A thin line at the bottom edge stands for three small words about the hand engraving.",
+   "at": [
+    100,
+    99.6
+   ]
+  },
+  {
+   "name": "Individual number",
+   "text": "A second curved plate above the 6 carries the number of this single watch. It is drawn as a bar.",
+   "at": [
+    100,
+    180.2
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve slim black Roman numerals on a brushed ring. They turn with the dial, so their feet always point to the centre and the VI stands upside down. The 4 is written IIII.",
+   "at": [
+    149.5,
+    140
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A ring of small black dots outside the numerals, one for every minute. At each hour a tiny raised pearl takes the place of the dot.",
+   "at": [
+    51.2,
+    111.8
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Blued steel, very slim, with an open ring near the tip that sits a little off-centre towards the point. It is almost as long as the minute hand and reaches the foot of the numerals.",
+   "at": [
+    71.9,
+    121.9
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape with a smaller ring. Its fine point reaches the row of dots.",
+   "at": [
+    131.8,
+    110.9
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small, flat white gold crown at 3 with fine ridges. It does not screw down. Its end carries the maker's initial, which is not drawn. No pushers.",
+   "at": [
+    172,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "A black alligator strap with a few large scales in the middle and small ones along the sides. It closes with a white gold pin buckle.",
+   "at": [
+    100,
+    22
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap sits between the thin lugs on a screwed bar and runs up to the case with almost no gap.",
+   "at": [
+    100,
+    70
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "A white gold rim with a sapphire window. The rim is engraved: two bands of wavy lines at the sides, the reference at the top and the maker name with the watch number at the bottom, both drawn as bars. Behind the glass are striped plates and a ring, set a little off-centre, in which a half-round gold winding weight turns. The weight is engine-turned and fills the lower half. Above it you see the balance wheel, a striped bridge with four red stones and a gold wheel. The pale lining of the strap shows, with the black leather folded round the bars.",
+  "side": "Very thin, about a seventh as thick as it is wide. The case side is one band of fine upright flutes under a narrow rounded rim, with an almost flat glass. The lugs are thin straight bars that slope down slightly, each with a small screw head near its round tip. The small crown shows as a ridged disc at 3, almost as tall as the case.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "photo",
+   "side": "photo"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "white-gold",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "none",
+  "markers": "roman",
+  "hands": "breguet",
+  "small_dials": 0,
+  "features": [
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 38,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 5.5,
+   "src": 1,
+   "note": "Reviews give 5.4 or 5.45 mm."
+  },
+  "lug_to_lug_mm": {
+   "v": 44,
+   "src": 2,
+   "note": "Measured by a reviewer on the rose gold version, which has the same case."
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 1
+  },
+  "movement": {
+   "v": "Automatic, calibre 502.3, 2.4 mm thick, runs for 45 hours",
+   "src": 1
+  },
+  "reference": {
+   "v": "5157BB/11/9V6",
+   "src": 1
+  },
+  "made": {
+   "v": "Since 2005",
+   "src": 2
+  },
+  "glass": {
+   "v": "Sapphire, front and back",
+   "src": 3
+  }
+ },
+ "story": "Abraham-Louis Breguet set the look of his watches more than two hundred years ago. He had dials engraved by hand from 1786, drew slim hands with an open ring near the tip around 1783, and from 1795 hid a tiny signature in the dial against forgers. The Classique 5157 brings all of that to the wrist. It came out in 2005 as the successor to the smaller reference 5130. The gold case is 38 mm wide and only about 5.5 mm thick, with a finely fluted side and thin lugs soldered to it. Screws hold the strap, not spring bars. Inside runs the calibre 502.3, an automatic movement just 2.4 mm thick, with a winding weight of 22 carat gold that sits off-centre. A rose gold version joined the white and yellow gold ones in 2018.",
+ "lookalikes": [
+  {
+   "id": 30,
+   "differs": "The Marie-Antoinette is a gold pocket watch with a clear dial that shows the movement, a loop at the top and many small scales. It shares the hands with open rings and the Roman numerals."
+  },
+  {
+   "id": 71,
+   "differs": "The Simplicity is rose gold with a small seconds dial at 6, wedge markers with numerals only at 12, 3 and 9, and faceted pointed hands."
+  },
+  {
+   "id": 9,
+   "differs": "The Calatrava has faceted bar markers, wide pointed hands and a small seconds dial at 6 on a plain dial."
+  },
+  {
+   "id": 3,
+   "differs": "The Tank also has black Roman numerals and blue hands, but in an upright rectangular case, with plain sword-shaped hands."
+  }
+ ],
+ "also_similar": [
+  "Breguet Classique 5177",
+  "Breguet Classique 7147",
+  "Breguet Classique 5130",
+  "Vacheron Constantin Patrimony"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "about €18,300",
+  "covers": "List price of this white gold version in 2018, on the strap. The rose gold version was listed at 18,400 euros in 2020. The maker's page gives no price today.",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://monochrome-watches.com/hands-on-breguet-classique-extra-plate-5157-pink-gold-specs-price/"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "Breguet: Classique 5157, reference 5157BB/11/9V6, with sizes and movement data",
+   "url": "https://www.breguet.com/en/watches/classique/classique-5157/5157bb119v6"
+  },
+  {
+   "title": "Fratello: Breguet Classique 5157 review, 22 October 2020",
+   "url": "https://fratellowatches.com/breguet-classique-5157-review"
+  },
+  {
+   "title": "Monochrome: Hands-on, Breguet Classique Extra-Plate 5157 in pink gold, 13 July 2018",
+   "url": "https://monochrome-watches.com/hands-on-breguet-classique-extra-plate-5157-pink-gold-specs-price/"
+  },
+  {
+   "title": "European Watch Company: Breguet 5157BB/11/9V6, listing with photos from both sides",
+   "url": "https://www.europeanwatch.com/watch/breguet-5157bb-11-9v6-5157bb-classique-18k-white-gold-silver-dial-68426"
+  },
+  {
+   "title": "Webchronos: The story of Breguet and the Classique 5157, 3 April 2021",
+   "url": "https://en.webchronos.net/features/47032/"
+  },
+  {
+   "title": "Breguet: straight photo of the front, 2688 x 3840 pixels",
+   "url": "https://www.breguet.com/sites/default/files/images/5157BB_11_9V6_face_rvb.png"
+  },
+  {
+   "title": "Breguet: straight photo of the back",
+   "url": "https://www.breguet.com/sites/default/files/images/5157BB119V6_DOS.png"
+  },
+  {
+   "title": "European Watch Company: photo from the left",
+   "url": "https://images.europeanwatch.com/images/68/68426-3.jpg"
+  },
+  {
+   "title": "European Watch Company: photo from the right, with the crown",
+   "url": "https://images.europeanwatch.com/images/68/68426-4.jpg"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 from the maker's straight photo of the front of 5157BB/11/9V6. Rim, dial zones, numerals, plates, hands, crown, lugs and strap were measured on it against the case width.",
+  "views": "Back drawn from the maker's straight photo of the back. Sides, top and bottom follow the listed 5.5 mm and two dealer photos taken from the left and the right at a steep angle.",
+  "facts": "Sizes, materials and movement data from the maker's page. Launch year, predecessor, lug to lug and the years 1786 and 1783 from Fratello. The year 1795, the lugs, the gold dial, the glass and the 2018 prices from Monochrome.",
+  "by": "first draw, no second reader yet",
+  "date": "2026-12-26",
+  "open": [
+   "The list gave 2007 as the year. Fratello says the 5157 came out in 2005, so the year was set to 2005. Only this one source was found for it.",
+   "No straight side photo was found. The heights of the back, the fluted band and the rim are worked out from angled photos and the listed thickness.",
+   "The hobnail pattern is drawn as a diagonal grid. Its direction and the direction of the stripes on the movement were not measured.",
+   "The movement behind the glass is simplified to a few large shapes. The exact outline of the bridges is approximate.",
+   "The bottom lugs come out about 3 units longer than the top ones on the photo, probably from the camera angle. They are drawn equal.",
+   "The strap stitching is hardly visible on the photo and is drawn faintly.",
+   "The euro price is the list price of 2018. Today's price is not on the maker's page.",
+   "The numerals are set in a common serif typeface and squeezed to the measured widths. Their exact letter shapes differ a little from the watch."
+  ]
  }
 }

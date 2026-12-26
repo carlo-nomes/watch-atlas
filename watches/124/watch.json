@@ -6,49 +6,254 @@
  "model": "Fifty Fathoms Bathyscaphe",
  "year": "1956",
  "type": "dive",
- "tagline": "",
+ "tagline": "The small Fifty Fathoms for everyday divers",
  "family": "",
  "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "version": "Early 34 mm version without date, hand-wound calibre 1187, steel, glossy black dial with a large 12, black turning ring, on a black rubber Tropic strap. The watch drawn is not dated by its seller; this version was made until 1967.",
+ "summary": "A small steel dive watch of 34 mm with a black turning ring that is wider than the case below it. The ring carries a cream triangle at 12 and the numbers 15, 30 and 45. The glossy black dial has a large cream 12, three cream triangles at 3, 6 and 9 that point to the centre, and round dots with a gold rim at the other hours. The hands are broad lances. Four straight bevelled lugs hold a black rubber strap with a woven pattern.",
+ "identify": [
+  "Black ring with only a triangle, 15, 30 and 45 and plain lines between; the 30 stands upside down, 15 and 45 stand upright.",
+  "Large cream 12, triangles at 3, 6 and 9 that point inwards, gold-rimmed dots elsewhere. No date.",
+  "Small case that is narrower than its ring, with straight lugs that have a long bevel on the outside."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "Black, turns both ways, finely milled steel edge; cream triangle at 12, numbers 15, 30, 45, a line at every other five minutes",
+  "markers": "Large 12, triangles at 3, 6 and 9, round dots with a gold rim at the other hours",
+  "hands": "Broad lance-shaped hour and minute hands with cream filling, thin seconds hand with a small arrowhead",
+  "small_dials": "None",
+  "date": "None on this version",
+  "crown_buttons": "Wide, flat ridged crown at 3, no guards, no pushers"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Steel, sharply angled, and a little narrower than the ring, so from the front only the lugs and a sliver of case show.",
+   "at": [
+    151,
+    180
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four straight lugs that spread towards the case. Each has a long polished bevel along its outer edge and a hole for the strap pin.",
+   "at": [
+    58,
+    75
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A black turning ring, 34 mm across, with a finely milled steel edge. The insert is an early plastic that cracks easily. It shows a cream triangle at 12, the numbers 15, 30 and 45 and a short line at each other five minutes. The 15 and 45 stand upright; the 30 is upside down, facing outwards.",
+   "at": [
+    129,
+    90
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Domed plastic glass. Its edge shows as a dark band between the ring and the dial.",
+   "at": [
+    62,
+    105
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Glossy black with gold-coloured print. A fine track of lines for the minutes runs at the edge.",
+   "at": [
+    118,
+    160
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "The model name above the centre and the maker name below are drawn as bars. The small word BREVET, French for patent, stands above the lower bar.",
+   "at": [
+    100,
+    119
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "A large cream 12 at the top. At 3, 6 and 9 a cream triangle with its point to the centre. Round cream dots with a thin gold rim at the other eight hours.",
+   "at": [
+    100,
+    104
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A thin stem that opens into a broad blade with cream filling and a sharp point.",
+   "at": [
+    83,
+    129
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same lance shape, longer and slimmer, reaching the minute track.",
+   "at": [
+    124,
+    122
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "A thin pale needle with a small cream arrowhead at the tip and a short tail.",
+   "at": [
+    78,
+    170
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None. Later, larger versions have a date at 3.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A wide, flat, ridged steel crown at 3 on a short neck. No guards.",
+   "at": [
+    170,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Black rubber strap of the Tropic type, 18 mm wide, with a woven pattern and diamond-shaped holes.",
+   "at": [
+    100,
+    36
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap sits on a pin between the lugs and disappears under the overhanging ring.",
+   "at": [
+    100,
+    72
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "A round steel back screwed into the case, with six small notches for the tool. Words run around a brushed centre: WATERPROOF, ANTIMAGNETIC, SHOCK PROTECTED. A maker line and a number are drawn as bars.",
+  "side": "The ring overhangs the case like the brim of a hat, with its milled edge showing. A domed glass stands on top. The case below is low and the lugs bend down, each with a pin hole.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "photo",
+   "side": "photo"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "dive-scale",
+  "markers": "mixed",
+  "hands": "sword",
+  "small_dials": 0,
+  "features": [
+   "turning-ring"
+  ],
+  "band": "rubber",
+  "band_colour": "black",
+  "movement": "hand-wound",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 34,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 11,
+   "src": "est",
+   "note": "Estimated from a side photo; not listed."
+  },
+  "movement": {
+   "v": "Hand-wound, calibre 1187",
+   "src": 1
+  },
+  "made": {
+   "v": "From 1956; this calibre until 1967",
+   "src": 1,
+   "note": "Launch year from sources 3 and 4."
+  },
+  "glass": {
+   "v": "Plastic (acrylic), domed",
+   "src": 1
+  }
+ },
+ "story": "Blancpain’s Fifty Fathoms of 1953 was a large tool for navy divers. As diving became a hobby, the firm added a second line in 1956: the Bathyscaphe, a smaller dive watch for civilians that could be worn every day. The early version is only 34 mm wide and wound by hand, with a turning ring of early plastic that often cracked. Later versions grew to about 37 mm and gained a date. The watch was also sold under other names, among them Waltham in the United States, and through diving shops such as Aqua Lung. In the early 1960s the glowing paint was changed to a less radioactive kind. The name returned in 2013 on a modern watch, and in 2026 on a copy of a 1968 model.",
+ "lookalikes": [
+  {
+   "id": 18,
+   "differs": "The Fifty Fathoms is much larger, with a wide ring full of numbers, a moisture disc above 6 and a fabric strap."
+  },
+  {
+   "id": 95,
+   "differs": "The Sea Wolf also has triangle markers, but a pale metal ring, a blue-grey dial, a date and a steel bracelet."
+  },
+  {
+   "id": 1,
+   "differs": "The Submariner has a ring numbered 10 to 50, a triangle at 12 on the dial instead of a numeral, and a steel bracelet."
+  },
+  {
+   "id": 87,
+   "differs": "The Seamaster 300 has the numerals 3, 6, 9 and a triangle at 12 on the dial, and a wide ring with many numbers."
+  }
+ ],
+ "also_similar": [
+  "Waltham Bathyscaphe",
+  "Blancpain Bathyscaphe MC4",
+  "Moeris Bathyscaphe Diver"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "€25,000",
+  "covers": "Only one result found, and for a rarer, later version: a 37 mm automatic of 1964 sold for 215,900 Hong Kong dollars at Phillips in September 2024, converted at the rate Phillips shows. No price for the 34 mm version was found",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://www.phillips.com/detail/blancpain/207712"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "Analog:Shift, Blancpain Bathyscaphe AS00956 (straight front, side and back photos, size, calibre)",
+   "url": "https://analogshift.com/products/blancpain-bathyscaphe-as00956"
+  },
+  {
+   "title": "Analog:Shift, Blancpain Bathyscaphe AS03506 (the later 37 mm version with date, for comparison)",
+   "url": "https://www.analogshift.com/products/blancpain-bathyscaphe-as03506"
+  },
+  {
+   "title": "SJX: Blancpain revisits the 1968 Bathyscaphe (history)",
+   "url": "https://watchesbysjx.com/2026/08/blancpain-fifty-fathoms-bathyscaphe-70-anniversary.html"
+  },
+  {
+   "title": "Phillips, Hong Kong online auction 2024, lot 8056: Bathyscaphe of 1964 (history, result)",
+   "url": "https://www.phillips.com/detail/blancpain/207712"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 after the straight front photo of Analog:Shift AS00956. Ring, insert, dial, markers, lettering, hands, crown and lugs were measured on it.",
+  "views": "Side and bottom after the straight photo of the same watch seen from 6. Back after an angled photo of the same watch; its lettering was read from that photo and is partly unclear.",
+  "facts": "Size, calibre, ring material and other brand names from Analog:Shift. Launch year and purpose from SJX and Phillips. Later sizes, diving shops and the change of glowing paint from Phillips and the second Analog:Shift page.",
+  "by": "first draw, no second reader yet",
+  "date": "2026-12-26",
+  "open": [
+   "No second reader has compared the drawing with the photos yet.",
+   "The seller does not date the watch drawn. It is the early 34 mm type, but may be from the 1960s, not from 1956.",
+   "Thickness is estimated from the side photo; no listing gives it.",
+   "The back lettering was read from an angled photo; the order and number of words may differ.",
+   "The seller says the dial was uncovered during a restoration.",
+   "The price is one result for a different, rarer version.",
+   "The Fifty Fathoms (18) and this watch could share a family value; none is set yet."
+  ]
  }
 }

@@ -73,6 +73,7 @@ main { padding: clamp(18px, 3vw, 36px) clamp(16px, 4vw, 40px) 60px; max-width: 1
 .wh { display: grid; gap: 2px; padding: 12px 20px 16px; background: var(--bg); color: var(--fg); border-radius: 12px; }
 .wh a { color: inherit; }
 .wh .sub { font-size: 19px; }
+.wh .since { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 4px; font-size: 15px; }
 .wgrid { display: grid; grid-template-columns: minmax(0, min(520px, max(300px, calc(52vh * 0.806)))) minmax(0, 1fr); gap: 26px; align-items: start; }
 @media (max-width: 860px) { .wgrid { grid-template-columns: minmax(0, 1fr); } }
 .viewer { display: grid; gap: 10px; min-width: 0; }

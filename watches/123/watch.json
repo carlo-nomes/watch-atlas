@@ -3,52 +3,264 @@
  "status": "draft",
  "slug": "swatch-gb001-gent",
  "brand": "Swatch",
- "model": "GB001 Gent",
+ "model": "GB001 (Gent)",
  "year": "1983",
  "type": "everyday",
- "tagline": "",
+ "tagline": "One of the first twelve Swatches, in plain black and white",
  "family": "",
- "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "collections": [
+  "under-500"
+ ],
+ "version": "Model code GB001 of the first collection, 1983: black plastic case and strap, white dial with black numerals 1 to 12, two hands, no date.",
+ "summary": "A light round watch in black plastic, 34 mm wide. Case and strap have the same colour and flow into each other without lugs. The white dial has black upright numerals from 1 to 12, a ring of small black dots for the minutes and two thin black hands. There is no seconds hand and no date. A thin white line runs under the edge of the glass.",
+ "identify": [
+  "Black plastic case that flows into a black plastic strap, with two small tabs at each end instead of lugs.",
+  "White dial with black upright numerals 1 to 12 and a ring of dots, larger at the hours.",
+  "Only two thin black hands with short tails: no seconds hand, no date window."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "No separate ring; the black case edge holds the glass",
+  "markers": "Black upright Arabic numerals 1 to 12, and a ring of dots that are larger at the hours",
+  "hands": "Two thin black bars with short tails, no seconds hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small grey ridged crown at 3, no pushers"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Black plastic, 34 mm wide and 8.75 mm thick, made in one piece with the back. It is round and narrows at the top and bottom to the width of the strap.",
+   "at": [
+    36,
+    112
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. At each end the case has two small tabs that grip the strap pin.",
+   "at": [
+    79,
+    57
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Clear plastic that stands up from the case with a thick edge. Under its rim runs a thin white line with a small gap at 6.",
+   "at": [
+    150,
+    189
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Plain white, with a black wall around it.",
+   "at": [
+    78,
+    160
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Sixty black dots near the edge; every fifth one, at the hours, is larger.",
+   "at": [
+    129,
+    90
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black upright numerals 1 to 12 in a plain, rounded type. On the watch the type is narrower than in the drawing.",
+   "at": [
+    100,
+    93
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A bar under 12 stands for the maker name, with QUARTZ below it. SWISS stands above 6.",
+   "at": [
+    100,
+    120
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A thin black bar with a short tail behind the centre.",
+   "at": [
+    82,
+    128
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same thin black bar, long enough to reach the numerals.",
+   "at": [
+    125,
+    125
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None on this model.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small grey ridged crown at 3. No pushers.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Black plastic strap that narrows slightly away from the case, with a plastic buckle.",
+   "at": [
+    100,
+    25
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap is hinged on a pin between the tabs of the case. A fine line shows where the two meet.",
+   "at": [
+    100,
+    53
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "A closed black plastic back that is part of the case, without screws. Only the round metal battery cover at the lower right opens; it has a slot for a coin. Lines of moulded text are drawn as bars.",
+  "side": "A low plastic case that bends down and runs into the strap without lugs. The clear glass stands up with a thick edge. The crown at 3 is small and ridged.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "research",
+   "side": "research"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "black",
+  "material": "resin",
+  "dial_colour": "white",
+  "display": "analog",
+  "ring": "none",
+  "markers": "arabic",
+  "hands": "baton",
+  "small_dials": 0,
+  "features": [],
+  "band": "resin",
+  "band_colour": "black",
+  "movement": "quartz",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 34,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 8.75,
+   "src": 1
+  },
+  "lug_to_lug_mm": {
+   "v": 39.2,
+   "src": 1
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 1,
+   "note": "Listed as 3 bar."
+  },
+  "movement": {
+   "v": "Quartz",
+   "src": 1
+  },
+  "reference": {
+   "v": "GB001",
+   "src": 1
+  },
+  "glass": {
+   "v": "Plastic",
+   "src": 1
+  }
+ },
+ "story": "The first Swatch collection, twelve models, was shown in Zürich on 1 March 1983. The project was started by Ernst Thomke, then head of the movement maker ETA, and the engineering team was led by Elmar Mock and Jacques Müller. The watch was Switzerland’s answer to cheap quartz watches from abroad: a case of synthetic material, closed with a new ultrasonic welding process, at a price of 39.90 to 49.90 Swiss francs, later set at 50. The early models had code marks instead of names. GB001 is the plainest of them: black case, black strap, white dial, black numerals. The goal for 1983 was one million watches, and 2.5 million for the year after.",
+ "lookalikes": [
+  {
+   "id": 15,
+   "differs": "The olive green early Swatch has the same case, but a dark green dial with Roman numerals and a window for day and date at 3."
+  },
+  {
+   "id": 89,
+   "differs": "The Max Bill also has a pale dial with thin numerals 1 to 12, but in a steel case with thin lugs and a leather strap."
+  },
+  {
+   "id": 23,
+   "differs": "The F-91W is also black plastic, but rectangular with a digital screen."
+  },
+  {
+   "id": 122,
+   "differs": "The plastic Formula 1 has a turning ring with numbers, a black dial with a red ring and a date."
+  }
+ ],
+ "also_similar": [
+  "Swatch GB101",
+  "Swatch GN100",
+  "Swatch Once Again"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "€40–460",
+  "covers": "New, the first Swatches cost 39.90 to 49.90 Swiss francs. One 1983 watch of the same case in blue was offered by a dealer for 459 euros. No sale of a GB001 itself was found",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://vintageradar.com/products/1983-swatch-standards-gn400"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "Swatch: GB001 1983 Gent Originals (straight front picture, sizes)",
+   "url": "https://www.swatch.com/en-en/gb001-1983-gent-originals-gb001/GB001.html"
+  },
+  {
+   "title": "Swatch, product picture of GB001 (front)",
+   "url": "https://static.swatch.com/images/product/GB001/sa200/GB001_sa200_er005.png"
+  },
+  {
+   "title": "Wikipedia: Swatch (launch, price, people)",
+   "url": "https://en.wikipedia.org/wiki/Swatch"
+  },
+  {
+   "title": "Vintage Radar, 1983 Swatch GN400 (same case in blue, sizes, price)",
+   "url": "https://vintageradar.com/products/1983-swatch-standards-gn400"
+  },
+  {
+   "title": "Google Arts & Culture, Museum of Arts and Crafts Zagreb: Swatch GN 700E, 1983 (code marks, first models)",
+   "url": "https://artsandculture.google.com/asset/bgHQ8Pb2g8dXQw"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 after the maker's own straight front picture of GB001. Dial, dots, numerals, lettering, hands, glass line and crown were measured on it. The case outline is the Gent shell already used for watch 15 and matches the picture.",
+  "views": "No back or side photo of a GB001 was found. Back, side and angled views follow the Gent case of watch 15, which has the same mould, in black.",
+  "facts": "Sizes, materials and colours from the maker's product page. Launch date, number of first models, price and names from Wikipedia. The remark on code marks from the museum page.",
+  "by": "first draw, no second reader yet",
+  "date": "2026-12-26",
+  "open": [
+   "No second reader has compared the drawing with the picture yet.",
+   "Back and side are not drawn from photos of this model, but from the shared Gent case.",
+   "The maker's picture may show a later archive photo; a watch in the hand from 1983 was not seen.",
+   "The numerals are set in a standard type; the real ones are narrower with a plain stroke for the 1.",
+   "The price range is very rough: launch price and one dealer price for a sister model.",
+   "Watch 15 and this one could share a family value; none is set yet."
+  ]
  }
 }

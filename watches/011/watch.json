@@ -8,6 +8,10 @@
  "tagline": "Made for a pilot who needed both hands",
  "family": "",
  "version": "Santos de Cartier, large model, steel, white dial",
+ "drawn": {
+  "what": "Santos de Cartier, large model",
+  "when": "modern version"
+ },
  "summary": "A square steel watch with soft corners. A flat steel plate with eight visible screws frames a white square dial with large black Roman numerals. The hands are blue, and the crown holds a blue stone. The steel bracelet has two screws in every link, so the screws run on from the case into the band.",
  "identify": [
   "Eight screws on a square steel plate, and screws in every bracelet link.",

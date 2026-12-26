@@ -6,49 +6,256 @@
  "model": "44GS",
  "year": "1967",
  "type": "dress",
- "tagline": "",
+ "tagline": "The case that set the Grand Seiko style",
  "family": "",
  "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "version": "Reference 4420-9000, made in November 1967, steel, silver dial of the later type with a small symbol under the name instead of a word. Shown on a dark brown crocodile strap, which is not original.",
+ "summary": "A steel dress watch of about 38 mm with a silver dial and no date. The case is its mark: wide, flat lugs with straight flanks that slant away sharply, and a broad, flat polished ring around a tall plastic glass. Twelve wide raised steel bars mark the hours, with a double bar at 12. The hands are broad, sharp triangles, and a thin seconds hand turns from the centre. The large crown sits half sunk into the case side at 3.",
+ "identify": [
+  "Wide flat lugs with straight flanks, so the case looks like a barrel with cut corners, not a circle with four legs.",
+  "A broad, flat, mirror-polished ring around the glass, almost as wide as the case at 3 and 9.",
+  "Wide raised steel bars with bevelled sides at every hour, a double bar at 12, and broad sharp triangle hands. No date."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "Wide, flat, polished steel, no scale",
+  "markers": "Twelve wide raised steel bars with bevelled sides, double at 12",
+  "hands": "Broad faceted dauphine hands, thin steel seconds hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Large ridged crown at 3, half sunk into the case side, no guards, no pushers"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Steel, about 38 mm wide. From above it is a barrel with cut corners: the flanks run in straight lines from the lug tips and curve only in the middle. The sides slant sharply inwards towards the wrist and are polished flat like mirrors.",
+   "at": [
+    35,
+    140
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Wide and short, part of the case and not added legs. Between them lies a flat brushed surface, a little wider than the strap. Outside its straight edge each lug has one large, flat, polished facet. The tips are cut off at a slant. Each lug has a small pin hole on its outer side.",
+   "at": [
+    59,
+    70
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A broad, flat, polished steel ring around the glass. It does not turn and has no scale. At 3 and 9 it reaches almost to the edge of the case.",
+   "at": [
+    100,
+    77
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Plastic, shaped like a low box with a tall upright edge. The edge shows as a grey band between the ring and the dial.",
+   "at": [
+    142,
+    98
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Silver with a faint sunburst and no pattern. A fine black minute track runs well inside the edge, with a slightly thicker line just beyond each hour bar.",
+   "at": [
+    128,
+    170
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A raised steel bar under 12 stands for the maker name, which is a separate metal piece on the real dial. Below the centre are a short bar for the emblem, a bar for the printed name and a very short bar for a small symbol. Early dials had a word in place of that symbol.",
+   "at": [
+    100,
+    164
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve raised steel bars, wide for their length, each with a flat top and bevelled sides that catch the light. The one at 12 is twice as wide and has a groove down the middle.",
+   "at": [
+    143,
+    140
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A broad, sharp triangle of polished steel with a ridge down the middle, one half bright and one half dark. It has a short tail with a blunt end.",
+   "at": [
+    84,
+    129
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, longer and a little slimmer. Its tip reaches the inner end of the minute track.",
+   "at": [
+    124,
+    120
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "A thin steel needle from the centre with a longer tail.",
+   "at": [
+    128,
+    161
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One large ridged steel crown at 3. Its inner end sits in a hollow in the case side, so it sticks out less than its size suggests. No guards, no pushers.",
+   "at": [
+    174,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "A dark brown crocodile strap, 18 mm wide, with dark stitching along the sides. Dealers fit straps like this one. The original strap is rarely still on the watch.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap sits on a pin between the lugs, close to the straight end of the case.",
+   "at": [
+    100,
+    70
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "A steel back screwed into the case, with six small square notches in its sloping edge. The flat centre carries a round gold medallion, drawn plain with two bars for the names on it. Around the medallion are the words STAINLESS STEEL and WATER PROOF, the reference 4420-9000 and a serial number, drawn as a bar.",
+  "side": "About a quarter as thick as it is wide. The case side slants inwards from the top edge to the back. A flat ring and a box-shaped plastic glass sit on top. The lugs slope down only a little. The round end of the large crown shows at 3.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "photo",
+   "side": "estimate"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "tonneau",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "bars",
+  "hands": "dauphine",
+  "small_dials": 0,
+  "features": [],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "hand-wound",
+  "country": "Japan"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 37.9,
+   "src": 1,
+   "note": "Phillips lists 37 mm, a dealer 38 mm."
+  },
+  "thickness_mm": {
+   "v": 9,
+   "src": 1,
+   "note": "Given as roughly 9 mm."
+  },
+  "movement": {
+   "v": "Hand-wound, calibre 4420B, 27 jewels, 18,000 beats per hour",
+   "src": 1,
+   "note": "Fratello writes 4420; Phillips gives 4420-B."
+  },
+  "reference": {
+   "v": "4420-9000",
+   "src": 2
+  },
+  "made": {
+   "v": "1967 to 1969",
+   "src": 1
+  },
+  "glass": {
+   "v": "Plastic (acrylic)",
+   "src": 1
+  }
+ },
+ "story": "The 44GS came out in 1967, seven years after the first Grand Seiko. It was built at the Daini factory and made for only about two years. Its hand-wound calibre 4420 beats 18,000 times an hour. What lasted was the case. It is often named as the purest example of the design rules of Taro Tanaka, known as the Grammar of Design. The 44GS has flat, distortion-free surfaces, sharp edges, a mirror-polished ring, wide faceted markers and hands, and a crown set partly into the case. Grand Seiko calls this look the Grand Seiko Style and says the 44GS established it. The shape has returned in many modern models. Early dials carry a word under the name; later ones, like the dial drawn here, show a small symbol instead.",
+ "lookalikes": [
+  {
+   "id": 54,
+   "differs": "The First Grand Seiko of 1960 is a round gold-coloured watch with four slim lugs, a thin ring and narrow gold bars. The 44GS is steel, with wide flat lugs and a broad flat ring."
+  },
+  {
+   "id": 36,
+   "differs": "The Seiko 5 has a weekday and date window at 3 and a small crown near 4. The 44GS has no date and a large crown at 3."
+  },
+  {
+   "id": 9,
+   "differs": "The Calatrava has long slim lugs, a thin ring and a small seconds dial at 6. The 44GS has wide flat lugs and a seconds hand from the centre."
+  }
+ ],
+ "also_similar": [
+  "King Seiko 44KS",
+  "Grand Seiko 61GS",
+  "Grand Seiko 45GS",
+  "Grand Seiko SBGW047"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "€2,000–3,000",
+  "covers": "A good steel example, as estimated by Fratello in 2023. The writer paid about €2,000 including service. A boxed early-dial watch sold for 59,220 Swiss francs at Phillips in November 2021, far above the usual level.",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://www.fratellowatches.com/vintage-perfection-the-grand-seiko-44gs-4420-9000/"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "Fratello: Vintage Perfection, the Grand Seiko 44GS 4420-9000",
+   "url": "https://www.fratellowatches.com/vintage-perfection-the-grand-seiko-44gs-4420-9000/"
+  },
+  {
+   "title": "Belmont Watches, 1967 Grand Seiko 4420-9000 (straight front, angled sides, back, movement)",
+   "url": "https://www.belmontwatches.com/products/grand-seiko-4420-9001"
+  },
+  {
+   "title": "Phillips, Geneva, November 2021, lot 199: Grand Seiko 44GS ref. 4420-9000",
+   "url": "https://phillips.com/detail/grand-seiko/CH080221/199"
+  },
+  {
+   "title": "Grand Seiko: the 44GS and the Grand Seiko Style",
+   "url": "https://www.grand-seiko.com/au-en/worldofgrandseiko/manufacture/9s25th/chapter9/index"
+  },
+  {
+   "title": "The Seiko Museum Ginza: 44GS, 1967",
+   "url": "https://museum.seiko.co.jp/en/collections/grand_seiko/collect003"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 from the straight front photo and two dial close-ups of one watch at Belmont Watches, and compared with the Phillips photo of an early-dial watch. The second reader also measured the Seiko Museum photo and corrected the flat brushed surface between the lugs, which was drawn far too wide, the slant of the flanks, the cut lug tips, the size of the dial, the minute track, the length of the bars and the tails of the hands.",
+  "views": "Back drawn from the Belmont photo of the closed back. Sides, top and bottom worked out from three low angled photos of the same watch and the listed thickness; there was no straight side photo. Corrected after the second reading: the case outline and the edge between brushed and polished surfaces.",
+  "facts": "Years, movement, sizes and price from Fratello. Dial variants and auction result from Phillips. Design points from Grand Seiko and the Seiko Museum.",
+  "by": "first draw, checked and corrected by a second reader",
+  "date": "2026-12-26",
+  "open": [
+   "No straight side photo was found. The layer heights and the slope of the lugs are estimates.",
+   "Thickness is only given as roughly 9 mm. Width is listed as 37, 37.9 and 38 mm by different sources.",
+   "The strap in the photo is a later crocodile strap, not the original.",
+   "The case is tagged as barrel-shaped; it could also be read as round with wide lugs.",
+   "Corrections made after the second reading were not checked by a third person."
+  ]
  }
 }

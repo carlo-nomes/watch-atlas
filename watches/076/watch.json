@@ -8,6 +8,10 @@
  "tagline": "Handmade, showing solar and sidereal time",
  "family": "",
  "version": "first Space Traveller, 1982, gold pocket watch",
+ "drawn": {
+  "what": "the first one made",
+  "when": "1982"
+ },
  "summary": "A gold pocket watch with a silver engraved dial that shows two kinds of time side by side. The left dial has 24 hours for star time, the right one 12 hours for normal time. Two large seconds dials overlap them from below. A fan-shaped scale hangs at the top.",
  "identify": [
   "Two equal time dials side by side on a silver face, the left one with 24 hours",

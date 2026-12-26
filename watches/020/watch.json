@@ -8,6 +8,10 @@
  "tagline": "James Bond’s watch since GoldenEye",
  "family": "seamaster",
  "version": "Ref. 2531.80 type, 1990s, steel, blue wave dial",
+ "drawn": {
+  "what": "ref. 2531.80",
+  "when": "1990s to early 2000s"
+ },
  "summary": "A steel dive watch with a blue ring and a blue dial with a fine wave pattern. The edge of the ring is wavy, and the hands are open in the middle. A second small crown sticks out at 10. The steel bracelet has many narrow and wide columns.",
  "identify": [
   "Wave pattern on a blue dial, with open hands.",

@@ -8,6 +8,10 @@
  "tagline": "The first electric watch, worn by Elvis",
  "family": "",
  "version": "Modern quartz model, gold-coloured, two-tone strap",
+ "drawn": {
+  "what": "modern quartz model",
+  "when": "modern version"
+ },
  "summary": "A gold-coloured watch shaped like a shield lying on its side. The point is on the left and the tall side is on the right. The black dial has gold dots on thin lines and a zigzag across the middle. Stepped metal lugs lead to a strap that is half gold, half black.",
  "identify": [
   "Shield shape with its point to the left. Hardly any other watch has it.",

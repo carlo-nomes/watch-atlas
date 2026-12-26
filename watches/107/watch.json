@@ -4,51 +4,275 @@
  "slug": "audemars-piguet-royal-oak-15202-jumbo",
  "brand": "Audemars Piguet",
  "model": "Royal Oak 15202 Jumbo",
- "year": "2012",
+ "year": "2017",
  "type": "luxury-sport",
- "tagline": "",
- "family": "",
- "collections": [],
- "version": "",
- "summary": "",
- "identify": [],
+ "tagline": "The Jumbo in yellow gold",
+ "family": "royal-oak",
+ "collections": [
+  "genta"
+ ],
+ "version": "Ref. 15202BA.OO.1240BA.01, the yellow gold version of 2017: gold case and bracelet, blue dial with the small-squares pattern and the emblem above 6. Ref. 15202 itself dates from 2000 and got this kind of dial in 2012.",
+ "summary": "A flat watch of 39 mm, all in brushed yellow gold, with an eight-sided ring held by eight six-sided screws in white gold. The round blue dial is covered with a pattern of small raised squares. Gold bars mark the hours, with two bars at 12, and the date is at 3. There are only two hands. The case has no separate lugs: beyond the ring its ends slope down and run directly into a gold bracelet that narrows quickly.",
+ "identify": [
+  "Eight-sided ring with eight silver-coloured six-sided screws on a gold case, the slots all lying along the circle.",
+  "Blue dial with small squares, two hands only, date at 3 and a small raised emblem above the 6.",
+  "Gold bracelet without lugs: wide links joined by pairs of studs, the first pair reaching into the sloping end of the case."
+ ],
  "facts": {
-  "ring": "",
-  "markers": "",
-  "hands": "",
-  "small_dials": "",
-  "date": "",
-  "crown_buttons": ""
+  "ring": "Yellow gold octagon with gently curved sides, brushed top and polished sloping edge, eight six-sided white gold screws",
+  "markers": "Raised gold bars with round ends and a glowing strip, two side by side at 12, none at 3",
+  "hands": "Straight gold bars with round tips and a glowing strip, no seconds hand",
+  "small_dials": "None",
+  "date": "At 3, white figures on dark blue in a sunken blue frame",
+  "crown_buttons": "Six-sided gold crown at 3, no guards"
  },
- "parts": [],
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Yellow gold, 39 mm wide and only 8.1 mm thick, brushed on top. It has upright sides in the middle and sloping shoulders. Just beyond the ring a straight edge runs across the case, and from there each end slopes down to the bracelet. A narrow polished edge runs along each side of these ends.",
+   "at": [
+    47,
+    85
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. The bracelet is fixed in the sloping ends of the case with a screw from each side.",
+   "at": [
+    60,
+    58
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "An octagon with gently curved sides, wider than the dial opening by a third. The flat top is brushed and the sloping outer edge is polished.",
+   "at": [
+    100,
+    74
+   ]
+  },
+  {
+   "name": "Screws",
+   "text": "Eight six-sided screws in white gold, one near each corner of the ring. All eight slots lie along the same circle.",
+   "at": [
+    124,
+    82
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Flat sapphire glass.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Blue, with a pattern of small raised squares cut into it. A thin gold edge surrounds it.",
+   "at": [
+    122,
+    168
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short white lines between the hour bars, one for every minute, level with the outer ends of the bars.",
+   "at": [
+    138.4,
+    167.9
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A plain bar under 12 stands for the maker name, with AUTOMATIC below it. Above the 6 a small gold block stands for the raised gold emblem. SWISS and MADE flank the bar at 6.",
+   "at": [
+    100,
+    121
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Raised gold bars with round ends and a pale glowing strip down the middle. Two bars stand side by side at 12. There is no bar at 3.",
+   "at": [
+    60,
+    140
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A straight gold bar with a round tip and a glowing strip.",
+   "at": [
+    82,
+    128
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, longer and a little slimmer, reaching to the outer end of the bars.",
+   "at": [
+    126,
+    118
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "A small window at 3 with white figures on dark blue, sunk behind a sloping blue frame.",
+   "at": [
+    142,
+    140
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A six-sided gold crown at 3, without guards. No pushers.",
+   "at": [
+    179,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Yellow gold bracelet. Wide brushed links run on from the case and narrow quickly. A pair of studs joins each link to the next.",
+   "at": [
+    100,
+    24
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The bracelet starts at the lower edge of the sloping case end, with no gap. The first pair of studs reaches across this joint into the case.",
+   "at": [
+    100,
+    230.6
+   ]
+  }
+ ],
  "views": {
-  "back": "",
-  "side": "",
+  "back": "An eight-sided gold back held by eight round slotted screws, with a round window. Behind the glass a half-round winding weight in rose-coloured gold covers the lower edge, with a slim bar and a round hub across the middle and a wide opening between them. Through it and above it you see a large steel wheel, smaller wheels, plates and small red stones. The model name engraved at the top and the number at the bottom are drawn as bars. The crown is on the left.",
+  "side": "Thin and flat, 8.1 mm. The eight-sided ring sits on a thin dark seal above the case. The case ends slope down to the bracelet, and a white gold screw shows near each end. The crown at 3 has six sides.",
   "basis": {
-   "back": "",
-   "side": ""
+   "back": "photo",
+   "side": "photo"
   }
  },
- "traits": {},
- "specs": {},
- "story": "",
- "lookalikes": [],
- "also_similar": [],
+ "traits": {
+  "case_shape": "octagon",
+  "case_colour": "yellow-gold",
+  "material": "yellow-gold",
+  "dial_colour": "blue",
+  "display": "analog",
+  "ring": "screws",
+  "markers": "bars",
+  "hands": "baton",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "see-through-back"
+  ],
+  "band": "gold-bracelet",
+  "band_colour": "gold",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 39,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 8.1,
+   "src": 1
+  },
+  "water_resistance_m": {
+   "v": 50,
+   "src": 1
+  },
+  "movement": {
+   "v": "Automatic, calibre 2121, 3.05 mm thick",
+   "src": 2
+  },
+  "reference": {
+   "v": "15202BA.OO.1240BA.01",
+   "src": 1
+  },
+  "made": {
+   "v": "Ref. 15202 from 2000 to 2021; this dial from 2012; yellow gold again from 2017",
+   "src": 2
+  },
+  "glass": {
+   "v": "Sapphire",
+   "src": 3
+  }
+ },
+ "story": "The first Royal Oak of 1972 was 39 mm wide, which was large for its time, and so it was nicknamed Jumbo. Reference 15202 carried that size and the very thin calibre 2121 into a new century. It was shown in 2000 in steel and in yellow gold, with a dial of larger squares. For the fortieth birthday of the Royal Oak in 2012, the maker gave it a dial close to the first series again: small squares and the emblem above the 6. The yellow gold version had disappeared for some years and returned in 2017, which is the watch drawn here. Demand grew to more than a thousand watches a year from the middle of the 2010s. The maker announced the end of the 15202 in 2021, and reference 16202 with a new movement followed in 2022.",
+ "lookalikes": [
+  {
+   "id": 4,
+   "differs": "The same Jumbo in steel: silver-coloured case and bracelet instead of yellow gold."
+  },
+  {
+   "id": 5,
+   "differs": "The Nautilus has a smooth ring without screws, an ear on each side of the case and horizontal grooves on the dial."
+  },
+  {
+   "id": 49,
+   "differs": "The Offshore is larger and much thicker, with three small dials and black rubber on the crown and pushers."
+  },
+  {
+   "id": 58,
+   "differs": "The Laureato has a soft octagon on a round base and no visible screws."
+  }
+ ],
+ "also_similar": [
+  "Audemars Piguet Royal Oak 16202",
+  "Audemars Piguet Royal Oak 5402"
+ ],
  "price": {
-  "range": "",
-  "covers": "",
+  "range": "€107,000–119,000",
+  "covers": "two used watches of this reference offered by dealers at 121,800 and 134,700 dollars, converted at about 0.88 euro per dollar",
   "estimate": true,
-  "date": "",
-  "link": ""
+  "date": "2026-12",
+  "link": "https://wristcheck.com/us/buy/audemars-piguet/royal-oak-jumbo-extra-thin-yellow-gold-blue-dial"
  },
  "photo": null,
- "sources": [],
+ "sources": [
+  {
+   "title": "European Watch Company, Royal Oak 15202BA no. 67616, 2017 (straight front and back photos, angled side photos, sizes)",
+   "url": "https://www.europeanwatch.com/watch/audemars-piguet-15202baoo1240ba01-15202ba-royal-oak-jumbo-extra-t-67616"
+  },
+  {
+   "title": "Audemars Piguet Chronicles: The Royal Oak Jumbo models",
+   "url": "https://apchronicles.audemarspiguet.com/en/article/the-royal-oak-jumbo-models"
+  },
+  {
+   "title": "Wristcheck: Royal Oak Jumbo Extra-Thin, yellow gold, blue dial (price, sizes)",
+   "url": "https://wristcheck.com/us/buy/audemars-piguet/royal-oak-jumbo-extra-thin-yellow-gold-blue-dial"
+  },
+  {
+   "title": "Wrist Aficionado: Royal Oak 15202BA.OO.1240BA.01 (straight front photo with the whole upper bracelet, price)",
+   "url": "https://wristaficionado.com/products/audemars-piguet-royal-oak-15202ba-oo-1240ba-01-jumbo-extra-thin-yellow-gold-blue-dial-2018"
+  }
+ ],
  "review": {
-  "front": "",
-  "views": "",
-  "facts": "",
-  "by": "",
-  "date": "",
-  "open": []
+  "front": "Drawn on 26 December 2026 after the straight front photo of European Watch Company no. 67616 (image 1). A second reader laid the drawing over that photo and compared it with a straight photo at Wrist Aficionado. Corrected: the case now runs on to its sloping ends and is narrower at the shoulders, the links and studs are longer, the minute lines moved inwards to the level of the bars, the bars have round ends, and the date sits in a sunken blue frame instead of a pale one.",
+  "views": "Back after the straight back photo of the same watch (image 4). The second reader opened up the winding weight, moved the large wheel to its place and added the sloping case ends. Side views built from the listed thickness and two angled photos (images 2 and 3), with the new case ends. There was no straight side photo.",
+  "facts": "Sizes, movement and water resistance from the dealer listing. History of the reference from the maker's own article. Glass from Wristcheck. Price from two dealer listings.",
+  "by": "first draw, checked and corrected by a second reader",
+  "date": "2026-12-26",
+  "open": [
+   "Watch 4 in this atlas shows the same reference in steel.",
+   "The bracelet bends away in the photos, so the length of the links is an estimate.",
+   "The layer heights in the side views are estimates, because there was no straight side photo.",
+   "The euro price is a rough conversion from two dollar listings.",
+   "Corrections made after the second reading were not checked by a third person."
+  ]
  }
 }

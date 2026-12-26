@@ -8,6 +8,10 @@
  "tagline": "The runner’s lap counter",
  "family": "",
  "version": "Triathlon 8-Lap, grey and black resin",
+ "drawn": {
+  "what": "Triathlon 8-Lap",
+  "when": "from 1986"
+ },
  "summary": "A sporty digital watch in grey resin with a glossy black front. An orange ring, flat at the bottom, goes around the screen. Two large grey keys sit below it, and an orange button sticks out on the left. The strap is black and ribbed.",
  "identify": [
   "Orange ring with a flat bottom around the screen.",

@@ -8,6 +8,10 @@
  "tagline": "Swinging London, melted into a watch",
  "family": "",
  "version": "London version, 1967, yellow gold",
+ "drawn": {
+  "what": "London version",
+  "when": "1967"
+ },
  "summary": "A tall yellow gold watch that looks as if it melted. The oval bulges at the left, is pinched on the right below the crown, and is pulled out to a tip at the lower right. The cream dial follows this shape, with black Roman numerals stretched to fit.",
  "identify": [
   "The bent, pinched outline is enough. No other well-known watch has it.",
