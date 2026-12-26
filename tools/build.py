@@ -65,7 +65,7 @@ def main():
             ph='data:image/jpeg;base64,'+base64.b64encode(open(f'{d}/photo.jpg','rb').read()).decode() if w.get('photo') else ''
             json.dump(dict(w=w,turn=open(f'{d}/turn.svg').read() if w['turn'] else '',photo=ph),open(f'{OUT}/b/{w["id"]}.json','w'),ensure_ascii=False)
         json.dump(fr,open(f'{OUT}/fronts.json','w'),ensure_ascii=False)
-        shutil.rmtree(f'{OUT}/img');shutil.rmtree(f'{OUT}/data/w');os.remove(f'{OUT}/.nojekyll')
+        shutil.rmtree(f'{OUT}/img');shutil.rmtree(f'{OUT}/data/w');os.remove(f'{OUT}/.nojekyll');os.path.exists(f'{OUT}/CNAME') and os.remove(f'{OUT}/CNAME')
         h=open(f'{OUT}/index.html').read();open(f'{OUT}/index.html','w').write(h.replace('<script type="module" src="app.js">','<script>window.ATLAS_PACKED=true</script>\n<script type="module" src="app.js">'))
     n=sum(len(f) for _,_,f in os.walk(OUT));b=sum(os.path.getsize(os.path.join(p,x)) for p,_,f in os.walk(OUT) for x in f)
     print(f'{len(W)} watches, {len(G)} groups, {n} files, {b/1e6:.1f} MB -> docs/')
