@@ -147,10 +147,10 @@
   }
  ],
  "views": {
-  "back": "A plain steel back that screws in, with square notches in its rim for a tool. The number of notches is an estimate, probably eight. The middle is smooth, and the turning ring shows around the edge.",
-  "side": "A thick watch with a high domed glass. Below the finely toothed ring sits a plain case side. The lugs slope straight down, with drilled pin holes. A large ridged crown sits at 3, with round buttons at 2 and 4. The total thickness is an estimate.",
+  "back": "A flat steel back that screws in, with a polished sloped rim. Six square notches for a tool are cut into its edge. Lettering runs in a ring around the plate and a name stands in the middle, all drawn as bars. The turning ring shows around the edge.",
+  "side": "A thick watch with a high domed glass. Below the finely toothed ring sits a plain case side. The lugs slope straight down, with drilled pin holes. A large ridged crown sits at 3, with round buttons at 2 and 4. The thickness is the one listed for the three-dial ref. 2446 of the same years.",
   "basis": {
-   "back": "research",
+   "back": "photo",
    "side": "photo"
   }
  },
@@ -181,8 +181,9 @@
    "src": 3
   },
   "thickness_mm": {
-   "v": 13.0,
-   "src": "est"
+   "v": 13.2,
+   "src": 5,
+   "note": "Listed for the three-dial ref. 2446 in its first case. No thickness is listed for ref. 3646."
   },
   "movement": {
    "v": "Hand-wound, Valjoux 92",
@@ -247,18 +248,19 @@
   {
    "title": "WatchPool, Heuer Autavia 2446 Transitional",
    "url": "https://www.watchpool24.com/en/30735723/heuer-autavia-2446-transitional-jochen-rindt"
+  },
+  {
+   "title": "OnTheDash, Autavia ref. 2446, first case with second dial",
+   "url": "https://www.onthedash.com/?p=38372"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Side checked against OnTheDash photos of ref. 3646, no change. No photo of the outside of the back was found, so the back stays based on research.",
+  "views": "Back redrawn from an OnTheDash photo of an early ref. 3646: six notches, not eight, and a ring of lettering. Side checked against OnTheDash photos of ref. 3646, no change.",
   "facts": "Checked name origin, 1962, Jack Heuer, references and movements against TAG Heuer and OnTheDash. Photo licence confirmed on Wikimedia Commons: public domain, by Jeff stein.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Outside of the back not seen in a photo. OnTheDash only says it is a slotted screw back. The number of notches is an estimate.",
-   "Thickness is an estimate."
-  ]
+  "open": []
  },
  "collections": [
   "racing"

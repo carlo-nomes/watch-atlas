@@ -173,7 +173,8 @@
   },
   "lug_to_lug_mm": {
    "v": 42,
-   "src": 1
+   "src": 1,
+   "note": "This is the case height. The watch has no lugs."
   },
   "weight_g": {
    "v": 30,
@@ -193,7 +194,7 @@
   },
   "made": {
    "v": "2015 to 2016",
-   "src": 4
+   "src": 3
   }
  },
  "story": "Apple showed its first watch in September 2014 and started selling it on 24 April 2015. Jony Ive, the head of design at Apple, became interested in making a watch, and Kevin Lynch was hired in 2013 to lead the project. The watch is worked with a touch screen, one side button and a small knob called the Digital Crown, which scrolls and zooms when you turn it. At the start there were three lines: the Sport in aluminium, drawn here, a steel version, and the Edition in 18 carat gold for about 10,000 to 17,000 dollars. The aluminium watch started at 349 dollars. A sensor on the back measures the heart rate. According to Wikipedia it quickly became the best-selling wearable device, and in 2020 Apple sold more watches than the whole Swiss watch industry.",
@@ -213,7 +214,7 @@
  ],
  "price": {
   "range": "From about €270",
-  "covers": "new",
+  "covers": "the cheapest current Apple Watch, new. The first generation is no longer sold new",
   "estimate": true,
   "date": "2026-12",
   "link": "https://www.apple.com/watch/"
@@ -236,23 +237,19 @@
    "url": "https://www.ifixit.com/Teardown/Apple+Watch+Teardown/40655"
   },
   {
-   "title": "Apple, Apple Watch Sport (1st generation) specifications",
-   "url": "https://support.apple.com/en-me/112010"
-  },
-  {
    "title": "Apple Watch, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Apple_Watch"
+  },
+  {
+   "title": "GSMArena, Apple Watch Sport 42mm (1st gen) pictures",
+   "url": "https://m.gsmarena.com/apple_watch_sport_42mm_(1st_gen)-pictures-7694.php"
   }
  ],
  "review": {
   "front": "Checked against the Commons photo and the sizes on the Apple page, no change.",
-  "views": "No new photos of the back or side were opened, so they were not checked again. No change.",
+  "views": "Back, right side and left side compared with GSMArena photos of the grey and silver Sport: four sensor windows in a cross, a ring of print, two strap buttons, two speaker slots and a microphone hole, as drawn. No change.",
   "facts": "Checked sizes, weight, glass and model number on the Apple page, and dates, prices and sales claims in Wikipedia. Photo licence confirmed.",
-  "open": [
-   "Back and side were not compared with fresh photos.",
-   "The 42 mm entered as lug to lug is the case height, because the watch has no lugs.",
-   "The price covers the cheapest current Apple Watch, not this first generation."
-  ],
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

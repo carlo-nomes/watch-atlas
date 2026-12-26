@@ -139,7 +139,7 @@
   }
  ],
  "views": {
-  "back": "Round steel back with four small ears, each held by a cross-head screw. Black resin surrounds it. Bars stand for the lettering, and their exact places are an estimate.",
+  "back": "Round steel back with four small ears, each held by a cross-head screw. Black resin surrounds it. Bars stand for the lettering: a ring of words around the rim, a second line at the bottom and a six-sided badge with two words in the middle.",
   "side": "Thick and blocky, 13.4 mm. The resin side has stepped blocks, two round buttons on each side and a small screw at each end. The strap runs on from the case in one line.",
   "basis": {
    "back": "photo",
@@ -187,7 +187,8 @@
   },
   "movement": {
    "v": "Quartz, module 3229",
-   "src": 2
+   "src": 2,
+   "note": "Since 2023 the model has an LED light and module 3525. It is sold as DW-5600UE-1, and in the United States still as DW5600E-1V."
   },
   "reference": {
    "v": "DW-5600E-1V",
@@ -199,7 +200,8 @@
   },
   "weight_g": {
    "v": 52,
-   "src": 1
+   "src": 1,
+   "note": "BladeReviews gives 54 g."
   }
  },
  "story": "Casio engineer Kikuo Ibe had the idea in 1981, after his mechanical watch broke when he bumped into someone in the street. He wanted a watch that would survive a 10 metre fall, resist water to 10 bar and run 10 years on one battery. His small team built nearly 200 prototypes. The answer came from a rubber ball: its centre does not feel the shock of a bounce, so the module floats inside a soft case. The first G-Shock, the DW-5000C, went on sale in April 1983. The drawn DW-5600E keeps the same square shape with a resin bumper, has a backlight and is rated to 200 metres. According to Wikipedia, NASA has qualified this model for space flight. It costs well under 500 euros new.",
@@ -242,26 +244,25 @@
    "url": "https://bladereviews.com/casio-g-shock-dw5600e-watch-review/"
   },
   {
-   "title": "G-Central, DW-5600 sizes",
-   "url": "https://www.g-central.com/specs/g-shock-dw-5600/"
-  },
-  {
    "title": "G-Shock, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/G-Shock"
+  },
+  {
+   "title": "Primer Peak, DW5600E-1V review, with a photo of the back",
+   "url": "https://www.primerpeak.com/casio-dw5600e-1v-review-a-classic-g-shock-2024/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. A review photo confirms the steel back plate with four corner screws.",
+  "views": "Back lettering redrawn after a photo of the back in a review: a ring of words around the rim, a second line at the bottom and a six-sided badge in the middle. The steel plate with four corner screws was already right.",
   "facts": "Sizes, weight, glass and water resistance checked on G-Central. Back, module and battery checked on BladeReviews. History checked on Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Places of the bars on the back are still an estimate.",
-   "G-Central says the DW-5600E was renamed DW-5600UE in 2023, with an LED light and module 3525.",
-   "Weight is 52 g on G-Central and 54 g on BladeReviews.",
-   "Case shape is tagged octagon; many people would call it square.",
-   "Source 3 repeats source 1."
+   "Case shape is tagged octagon; many people would call it square."
+  ],
+  "notes": [
+   "Source 3 repeats source 1. Removed; Wikipedia is now source 3."
   ]
  },
  "collections": [

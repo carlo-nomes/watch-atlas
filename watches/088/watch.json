@@ -231,7 +231,7 @@
  },
  "photo": {
   "file": "photo.jpg",
-  "shows": "",
+  "shows": "an older, smaller Tangente, not the 38",
   "by": "Berlinerblau",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:NOMOS_Glash%C3%BCtte_Tangente.jpg",
@@ -253,14 +253,11 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against the earlier photos, no change. The maker's page confirms the sapphire back.",
+  "views": "Checked against the earlier photos, no change. The maker's page confirms the sapphire back. The model was raised from 6.6 to 6.8 mm, the height that Nomos gives.",
   "facts": "Size, height, lug to lug, water resistance, calibre and glass checked on the Nomos page. History checked on Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Nomos gives a height of 6.8 mm. The model was drawn at 6.6 mm. The difference is too small to see, so the drawing was not changed.",
-   "The Commons photo shows an older, smaller Tangente, not the 38."
-  ]
+  "open": []
  },
  "collections": [],
  "also_similar": [

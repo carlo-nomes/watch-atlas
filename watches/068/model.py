@@ -35,15 +35,15 @@ if __name__=='__main__':
     for h in(1,-1):
         X=lambda x:f(100+h*x);a+=P(f'M{X(38)} 84V52H{X(46)}Q{X(56.5)} 72 {X(64)} 88Q{X(77)} 114 {X(77.3)} 140Q{X(77)} 166 {X(64)} 192Q{X(56.5)} 208 {X(46)} 228H{X(38)}V196L{X(66)} 140Z',S1,2)
     a+=C(74.4,S1,0)+C(71,S1,1.2)
-    for t in(196,203,221,228) :
+    for t in(170.5,175.5,184.5,189.5) :  # two pairs of small screws between the lugs, as on the dealer photos
         x,y=pol(74,t);a+=C(2.2,S2,.7,x=x,y=y)
     a+=C(69.5,'#33363d',1)
     for i in range(12):a+=P(f'M{f(pol(69.5,30*i+3)[0])} {f(pol(69.5,30*i+3)[1])}A69.5 69.5 0 0 1 {f(pol(69.5,30*i+27)[0])} {f(pol(69.5,30*i+27)[1])}','none',4,S2,'stroke-dasharray="1.2 1"')
     a+=C(66.4,S2,1.2)
     for i in range(6):
         x,y=pol(57.4,60*i+18);a+=screw(x,y,3.1,40+37*i,S3,.9)
-    for s,e in((-34,-4),(38,72),(100,130),(158,190),(222,250)):a+=arcbar(57.4,s,e,2.4,S3)
-    x,y=pol(57.4,-1);a+=P(f'M{f(x-2)} {f(y-3.4)}L{f(x-2.6)} {f(y+3.4)}L{f(x+3.6)} {f(y+.4)}Z',S3,0)
+    for s,e in((-27,5),(38,72),(100,130),(158,190),(222,250)):a+=arcbar(57.4,s,e,2.4,S3)
+    (x1,y1),(x2,y2),(x3,y3)=pol(54.2,-28.5),pol(60.6,-28.5),pol(57.4,-34);a+=P(f'M{f(x1)} {f(y1)}L{f(x2)} {f(y2)}L{f(x3)} {f(y3)}Z',S3,0)  # the ring is turned anticlockwise to wind
     a+=C(49,S3,1.3)+C(47,'#5b6069',1)+arcbar(41,20,160,5,'#3a3e46')+arcbar(41,200,340,5,'#8b9097')+arcbar(34,-60,60,3,'#8b9097')+arcbar(34,110,240,3,'#3a3e46')
     for t in(70,160,250):
         x,y=pol(38,t);a+=P(f'M100 140L{f(x)} {f(y)}','none',4,'#23262c')+C(3,S1,.8,x=x,y=y)
@@ -57,9 +57,9 @@ if __name__=='__main__':
     for s,e in((50,110),(170,230),(290,350)):a+=arcbar(16.6,s,e,1.6,'#c5d2ec')
     a+=C(6.4,'#1b3a80',.9)+C(1.3,S2,.5)
     back(68,'',a)
-    info(68,basis=dict(back='photo',side='photo'),thickness_mm=11.7,width_mm=45,
-     back='A titanium ring with a finely toothed outer edge and six screws. Turning this ring winds the watch. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle.',
-     side='The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line.',
+    info(68,basis=dict(back='photo',side='estimate'),thickness_mm=11.7,width_mm=45,
+     back='A titanium ring with a toothed outer edge and six screws. Turning this ring anticlockwise winds the watch; an engraved arrow shows the way. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle. Four small screws sit in two pairs between the lugs at one end, drawn at the 6 end. Lettering is shown as bars.',
+     side='The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line. The heights are worked out from angled photos.',
      sources=[dict(title='Oracle Time, Freak Vision hands-on',url='https://oracleoftime.com/hands-on-ulysse-nardin-freak-vision/'),dict(title='Time and Watches, Freak Vision',url='https://www.timeandwatches.com/2018/02/sihh-2018-ulysse-nardin-freak-vision.html'),dict(title='GPHG, Freak Vision',url='https://gphg.org/en/watches/freak-vision')],
      front_corrected='Lugs and strap start drawn again from an official front photo: shorter, curved lugs, the strap touches the case without a gap, and the tab at 6 is wider.')
     sheet(68,parts)

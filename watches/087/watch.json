@@ -175,7 +175,8 @@
  "specs": {
   "width_mm": {
    "v": 41,
-   "src": 2
+   "src": 2,
+   "note": "Craft and Tailored lists the same reference as 42 mm."
   },
   "thickness_mm": {
    "v": 12.5,
@@ -188,6 +189,10 @@
   "reference": {
    "v": "165.024",
    "src": 2
+  },
+  "glass": {
+   "v": "Acrylic",
+   "src": 4
   }
  },
  "story": "Omega introduced the Seamaster 300 in 1957, together with the Speedmaster and the Railmaster. It was built as a watch for professional divers. The drawn watch is the later type from the 1960s, reference 165.024, with sword hands and a case with twisted lugs that is not the same on both sides. From 1967 to 1971 the British Royal Navy and Army issued Seamaster 300s to specialist units, which puts it in the group of military watches. The photo that this drawing follows shows such a military one, with a large triangle at 12 and a one-piece fabric strap. Omega still makes a Seamaster 300 as a modern take on the 1957 watch. It shares the Seamaster name with the Diver 300M and the Ploprof.",
@@ -210,8 +215,8 @@
   }
  ],
  "price": {
-  "range": "€5,000–8,500",
-  "covers": "modern version",
+  "range": "about €8,000",
+  "covers": "vintage ref. 165.024 from 1966; one dealer's asking price of 9,000 dollars, converted from dollars",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -236,18 +241,21 @@
   {
    "title": "Wikipedia: Omega Seamaster",
    "url": "https://en.wikipedia.org/wiki/Omega_Seamaster"
+  },
+  {
+   "title": "WatchProSite: Seamaster 300 ref. 165.024 review (glass)",
+   "url": "https://www.watchprosite.com/digest/omega-seamaster-300-165024-review/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Not checked again: the dealer photos I opened showed only the dial and the inside of the back. Left as drawn from the earlier photos.",
+  "views": "The side was compared with the dealer's angled photo: twisted lugs, notched ring, domed glass and large crown match. The dealer shows only the inside of the back, so the outside was not compared again.",
   "facts": "Size, thickness, calibre and year checked on the European Watch Company listing. Twisted lugs and 3-6-9 dial checked on Craft and Tailored. History and military issue checked on Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Craft and Tailored lists the same reference as 42 mm, the European Watch Company as 41 mm.",
-   "The price range covers the modern version, not a vintage 165.024.",
-   "Water resistance and glass were not confirmed in a source I opened."
+   "The outside of the back was drawn from photos that could not be found again.",
+   "Water resistance is left out. One source gives both 200 m and 300 m."
   ]
  },
  "collections": [

@@ -197,6 +197,10 @@
   "glass": {
    "v": "Sapphire",
    "src": 2
+  },
+  "made": {
+   "v": "2000 to 2021",
+   "src": 5
   }
  },
  "story": "Audemars Piguet released the Royal Oak in 1972. Gérald Genta designed it with a bracelet built into the case, which was very unusual then. It was a steel watch priced above gold watches from Patek Philippe, and it is credited with making steel a main material for luxury watches. That is why it counts here as a first of its kind. The eight-sided ring with eight screws and the dial of tiny squares make it easy to recognise. The drawn reference 15202 is the later extra-thin model that stays close to the 39 mm original. It is only 8.1 mm thick and uses calibre 2121, the same thin automatic movement as the first Royal Oaks. A window in the back shows it.",
@@ -219,8 +223,8 @@
   }
  ],
  "price": {
-  "range": "€34,000–50,000",
-  "covers": "pre-owned, steel",
+  "range": "$74,500–83,900",
+  "covers": "pre-owned, steel, blue dial; asking prices at two dealers",
   "estimate": false,
   "date": "2026-12",
   "link": ""
@@ -249,18 +253,27 @@
   {
    "title": "Audemars Piguet Royal Oak, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Audemars_Piguet_Royal_Oak"
+  },
+  {
+   "title": "The Royal Oak “Jumbo” models, Audemars Piguet Chronicles",
+   "url": "https://apchronicles.audemarspiguet.com/en/article/the-royal-oak-jumbo-models"
+  },
+  {
+   "title": "Gray & Sons, Royal Oak 15202ST, blue dial, 2015 (price)",
+   "url": "https://grayandsons.com/w529915-audemars-piguet-royal-oak-39mm-15202s/"
+  },
+  {
+   "title": "Avi & Co, Royal Oak 15202ST, blue dial (price)",
+   "url": "https://www.aviandco.com/products/audemars-piguet-royal-oak-jumbo-15202st-oo-1240st-01-blue-dial-15202st-006"
   }
  ],
  "review": {
   "front": "Fixed: added a short plain bar above 6, where the real dial has a raised emblem that the drawing left out.",
   "views": "Checked against photos, no change.",
-  "facts": "Size, thickness, calibre, glass and water resistance checked on PrestigeTime and European Watch Company. History checked on Wikipedia. Photo licence checked on Commons.",
+  "facts": "Size, thickness, calibre, glass and water resistance checked on PrestigeTime and European Watch Company. History checked on Wikipedia. Photo licence checked on Commons. Production years checked on the maker’s own history pages.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Production years of ref. 15202 were not found in the sources opened.",
-   "The price range was not rechecked."
-  ]
+  "open": []
  },
  "collections": [
   "genta",

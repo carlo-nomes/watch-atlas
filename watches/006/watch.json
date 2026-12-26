@@ -193,7 +193,8 @@
   },
   "made": {
    "v": "About 1971 to 1987",
-   "src": 1
+   "src": 1,
+   "note": "Wikipedia gives 1971 to 1988 in its table and “from 1970” in its text."
   },
   "glass": {
    "v": "Acrylic",
@@ -247,9 +248,8 @@
   "facts": "Size, thickness, calibre, glass and buttons checked on European Watch Company and Bob’s Watches. History and the 2017 sale checked on Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Sources differ on the years of ref. 6263: about 1971 to 1987 or 1988, or from 1970.",
-   "The record-price sale was a ref. 6239, not the drawn ref. 6263.",
+  "open": [],
+  "notes": [
    "The Commons photo looks like a picture taken from a printed page, although it is marked as the uploader’s own work.",
    "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
   ]

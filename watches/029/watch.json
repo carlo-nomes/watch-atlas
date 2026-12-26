@@ -231,7 +231,7 @@
  },
  "photo": {
   "file": "photo.jpg",
-  "shows": "Lange 1 Moon Phase dial",
+  "shows": "Lange 1 Moon Phase dial, close-up. It looks blue in this light and may be another version than the black dial drawn",
   "by": "Romain Guy from San Francisco, USA",
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:Lange_1_Moon_Phase_(50386634128).jpg",
@@ -251,10 +251,6 @@
    "url": "https://www.prestigetime.com/blog/a-lange-and-sohne-grand-lange-1-moonphase-41mm-review.html"
   },
   {
-   "title": "A. Lange & Söhne, Lange 1 Moon Phase 192.029",
-   "url": "https://www.alange-soehne.com/en/timepieces/lange1-moonphase/192029-white-gold-black-dial"
-  },
-  {
    "title": "European Watch Company, 192.029",
    "url": "https://www.europeanwatch.com/watch/a-lange-and-sohne-192029-192029-lange-1-moon-phase-18k-white-gold-68334"
   },
@@ -265,14 +261,16 @@
  ],
  "review": {
   "front": "Checked against the Commons close-up and European Watch Company photos, no change.",
-  "views": "Side compared with an angled European Watch Company photo: straight case side, stepped ring and curved lugs agree. No change. It stays an estimate, because no straight side photo was found.",
+  "views": "Side compared with an angled European Watch Company photo: straight case side, stepped ring and curved lugs agree. No change. It stays an estimate, because no straight side photo was found. Two more dealer galleries were searched for a straight side photo, without result.",
   "facts": "Checked size, height, movement, power reserve and functions on the Lange page, and the history in Wikipedia. Photo licence confirmed (CC0).",
   "open": [
-   "The Commons photo shows a blue dial close-up, probably another version than the black dial drawn.",
-   "No straight side photo."
+   "No straight side photo was found, so the side is an estimate."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "The Commons photo shows a blue-looking dial close-up, probably another version than the black dial drawn. The photo caption now says so."
+  ]
  },
  "also_similar": [
   "Glashütte Original PanoMaticLunar",

@@ -62,7 +62,7 @@
   },
   {
    "name": "Open dial",
-   "text": "Two copper coils in dark holders at the top. Green plates left and right, two thin steel bars on the left plate, and a gold and steel fork-shaped part at 6.",
+   "text": "Two copper coils in dark holders at the top. Green plates left and right, two thin steel bars on the left plate, and a gold and steel fork-shaped part at 6. The metal parts in the middle are gold-coloured on some examples and steel-coloured on others.",
    "at": [
     84,
     107
@@ -173,7 +173,8 @@
   },
   "thickness_mm": {
    "v": 13,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Electric tuning fork, calibre 214",
@@ -188,7 +189,7 @@
    "src": 1
   }
  },
- "story": "Bulova released the Accutron in 1960. In place of a balance wheel it has a small tuning fork, kept humming 360 times a second by a battery and a transistor. It was the first wristwatch to use a transistor, and it was very accurate for its time. The first movement, the calibre 214, has no crown on the side, so the time is set at the back. Max Hetzel designed it. The Spaceview has no dial at all. According to one dealer it started as a display piece for salesmen, and customers then asked to buy it. That open view of coils and green plates became the best-known face of the Accutron. The run was short, because quartz watches soon took over. This cushion case is a later 214 from the end of the 1960s.",
+ "story": "Bulova released the Accutron in 1960. In place of a balance wheel it has a small tuning fork, kept humming 360 times a second by a battery and a transistor. It was the first wristwatch to use a transistor. One dealer puts its accuracy at about a minute a month. The first movement, the calibre 214, has no crown on the side, so the time is set at the back. Max Hetzel designed it. The Spaceview has no dial at all. According to one dealer it started as a display piece for salesmen, and customers then asked to buy it. That open view of coils and green plates became the best-known face of the Accutron. The run was short, because quartz watches soon took over. This cushion case is a later 214 from the end of the 1960s.",
  "lookalikes": [
   {
    "id": 41,
@@ -226,21 +227,13 @@
   {
    "title": "Accutron 214, Electric Watches",
    "url": "https://electric-watches.co.uk/makers/accutron/accutron-214/"
-  },
-  {
-   "title": "Analog:Shift, Accutron Cushion Spaceview 214, ref. 770T",
-   "url": "https://www.analogshift.com/products/bulova-accutron-cushion-spaceview-214-as12117"
   }
  ],
  "review": {
   "front": "Fixed: the case was too short and the dark first link sat outside it. The case is now taller and the link sits in a cut in each case end, as on the dealer photos.",
   "views": "Fixed: side and turned views now show the cut in the case ends. Back checked against a dealer photo, no change.",
-  "facts": "Width, reference, calibre and year of the example checked on the dealer listing. Launch year, transistor and missing crown checked on the Electric Watches page. Photo author and licence confirmed on Wikimedia Commons.",
-  "open": [
-   "Thickness is an estimate, no source gives it.",
-   "The dealer page gives two different accuracy figures, so none is quoted.",
-   "The colour of the middle parts differs between examples: gold-coloured on some, steel-coloured on others."
-  ],
+  "facts": "Width, reference, calibre and year of the example checked on the dealer listing. Launch year, transistor and missing crown checked on the Electric Watches page. Photo author and licence confirmed on Wikimedia Commons. A source that was listed twice was removed.",
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

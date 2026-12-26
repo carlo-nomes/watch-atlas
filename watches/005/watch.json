@@ -175,11 +175,13 @@
  "specs": {
   "width_mm": {
    "v": 42,
-   "src": 3
+   "src": 3,
+   "note": "Measured across the ears. Wikipedia and Antiquorum give 40 mm."
   },
   "thickness_mm": {
    "v": 7.5,
-   "src": 3
+   "src": 3,
+   "note": "Monochrome gives 7.6 mm."
   },
   "movement": {
    "v": "Automatic, calibre 28-255 C",
@@ -196,6 +198,10 @@
   "glass": {
    "v": "Sapphire",
    "src": 3
+  },
+  "water_resistance_m": {
+   "v": 120,
+   "src": 5
   }
  },
  "story": "Patek Philippe released the Nautilus in 1976, with reference 3700 as the first model. Gérald Genta designed it, a few years after his Royal Oak for Audemars Piguet. At first it was made only in steel. The shape gives it away: a wide, soft eight-sided ring, a flat ear on each side of the case, a dark blue dial with horizontal grooves and a bracelet that is part of the case. The watch is very flat, about 7.5 mm, and the back is a plain steel disc. A dealer lists it as 42 mm wide, which includes the ears. Wikipedia gives 40 mm. Reference 3700 stayed in production until 1990, and the same look continued in later Nautilus models.",
@@ -218,11 +224,11 @@
   }
  ],
  "price": {
-  "range": "€89,000–107,000",
-  "covers": "pre-owned steel 5711",
-  "estimate": false,
+  "range": "$110,000–180,000",
+  "covers": "pre-owned steel ref. 3700, a dealer’s estimate; one sold at auction for 100,000 Swiss francs in May 2026",
+  "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.aviandco.com/pages/the-ultimate-patek-philippe-nautilus-reference-guide-2026-edition"
  },
  "photo": null,
  "sources": [
@@ -241,19 +247,29 @@
   {
    "title": "Patek Philippe Nautilus, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Patek_Philippe_Nautilus"
+  },
+  {
+   "title": "History of the Patek Philippe Nautilus, part 1, the 3700, Monochrome",
+   "url": "https://monochrome-watches.com/history-patek-philippe-nautilus-part-1-nautilus-3700/"
+  },
+  {
+   "title": "Nautilus reference guide, Avi & Co (price)",
+   "url": "https://www.aviandco.com/pages/the-ultimate-patek-philippe-nautilus-reference-guide-2026-edition"
+  },
+  {
+   "title": "Antiquorum, Nautilus ref. 3700/1, sold in May 2026 (price)",
+   "url": "https://catalog.antiquorum.swiss/en/lots/patek-philippe-ref-3700-1-nautilus-jumbo-lot-386-281"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Width, thickness, calibre and glass checked on the European Watch Company listing. Launch year, designer and end of production checked on Wikipedia. Photo licence tag checked on Commons.",
+  "facts": "Width, thickness, calibre and glass checked on the European Watch Company listing. Launch year, designer and end of production checked on Wikipedia. Photo licence tag checked on Commons. Water resistance and the porthole story checked on Monochrome.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
+  "open": [],
+  "notes": [
    "The Commons page shows CC BY-SA 4.0, but names Patek Philippe SA as source and author without a permission record, and its description holds an unrelated advertising link. The licence may not hold; consider replacing this photo.",
-   "Width: 42 mm with the ears on the dealer page, 40 mm on Wikipedia.",
-   "Water resistance and the porthole story in the tagline were not found in the sources opened.",
-   "The price covers the later ref. 5711, not the drawn ref. 3700.",
    "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
   ]
  },

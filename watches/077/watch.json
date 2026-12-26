@@ -188,7 +188,8 @@
  "specs": {
   "width_mm": {
    "v": 42.5,
-   "src": 2
+   "src": 2,
+   "note": "Monochrome gives 41 mm and another guide 42 mm."
   },
   "thickness_mm": {
    "v": 13.4,
@@ -211,15 +212,15 @@
    "src": 1
   },
   "made": {
-   "v": "From 1996, no longer made",
-   "src": 1
+   "v": "1996 to 2019",
+   "src": 3
   },
   "glass": {
    "v": "Hardlex mineral glass",
    "src": 2
   }
  },
- "story": "According to Monochrome, the 7002 of 1988 was replaced in 1996 by a new series with the automatic calibre 7S26, and the SKX007 became its best seller. It meets the ISO 6425 standard for dive watches: 200 m water resistance, a screw-down crown at 4, a ring that turns one way in 120 clicks and glowing markers. The movement is simple. It cannot be wound by hand, and winds itself as you wear it. The glass is Hardlex, Seiko’s own hardened mineral glass. Monochrome calls the SKX007 a very accessible watch and the model of a dependable everyday diver. The SKX009 is the same watch with a blue and red ring. Seiko no longer makes either.",
+ "story": "According to Monochrome, the 7002 of 1988 was replaced in 1996 by a new series with the automatic calibre 7S26, and the SKX007 became its best seller. It meets the ISO 6425 standard for dive watches: 200 m water resistance, a screw-down crown at 4, a ring that turns one way in 120 clicks and glowing markers. The movement is simple. It cannot be wound by hand, and winds itself as you wear it. The glass is Hardlex, Seiko’s own hardened mineral glass. Monochrome calls the SKX007 a very accessible watch and the model of a dependable everyday diver. The SKX009 is the same watch with a blue and red ring. Seiko stopped making both in 2019.",
  "lookalikes": [
   {
    "id": 45,
@@ -239,11 +240,11 @@
   }
  ],
  "price": {
-  "range": "€190–400",
-  "covers": "pre-owned",
+  "range": "€220–360",
+  "covers": "pre-owned export version in good condition, 2026; converted from dollars",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://thewatchology.com/articles/seiko/seiko-skx007-price-history/"
  },
  "photo": {
   "file": "photo.jpg",
@@ -263,21 +264,26 @@
    "url": "https://bespokeunit.com/articles/watches/seiko-skx007j-japan/"
   },
   {
-   "title": "Monochrome, the SKX007 family",
-   "url": "https://monochrome-watches.com/seiko-skx007-family-seiko-beater-divers/"
+   "title": "Has the Seiko SKX been discontinued?, The Dive Watch Blog",
+   "url": "https://thedivewatchblog.com/has-the-seiko-skx-been-discontinued-the-end-of-an-era/"
+  },
+  {
+   "title": "Seiko SKX007 price history, The Watchology",
+   "url": "https://thewatchology.com/articles/seiko/seiko-skx007-price-history/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Size, thickness, lug to lug, calibre, glass and water resistance checked at Bespoke Unit. The 1996 series, ISO standard, 120-click ring and crown checked at Monochrome. Photo licence checked on Commons.",
+  "facts": "Size, thickness, lug to lug, calibre, glass and water resistance checked at Bespoke Unit. The 1996 series, ISO standard, 120-click ring and crown checked at Monochrome. Photo licence checked on Commons. The end of production in 2019 checked at The Dive Watch Blog and The Watchology; prices at The Watchology.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Monochrome gives 41 mm for the case, Bespoke Unit 42.5 mm; the wider figure probably includes the ring edge or guards.",
-   "The year Seiko stopped making it was not found in a source.",
-   "Family: the Seiko 6105 (45) is an ancestor in the same line of Seiko dive watches; no shared slug was set.",
-   "Collection under-500 probably fits, but no source with the new price was opened."
+   "Not placed in the group under €500: it cost about 175 to 250 dollars new, but has not been sold new since 2019."
+  ],
+  "notes": [
+   "Family is set to seiko-diver, shared with the Seiko 6105 (45).",
+   "A source listed twice was removed."
   ]
  },
  "collections": [],

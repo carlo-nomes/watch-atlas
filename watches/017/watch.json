@@ -184,11 +184,13 @@
   },
   "thickness_mm": {
    "v": 12,
-   "src": 2
+   "src": 2,
+   "note": "The dealer gives this as approximate."
   },
   "lug_to_lug_mm": {
    "v": 44,
-   "src": 2
+   "src": 2,
+   "note": "The dealer gives this as approximate."
   },
   "movement": {
    "v": "Automatic, calibre 1556",
@@ -223,11 +225,11 @@
   }
  ],
  "price": {
-  "range": "€8,000–53,600",
-  "covers": "vintage to new, gold",
-  "estimate": false,
+  "range": "$8,500–19,500",
+  "covers": "pre-owned ref. 1803 in yellow gold, from one dealer's price guide and shop",
+  "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.bobswatches.com/rolex-blog/editorial/day-date-price-guide.html"
  },
  "photo": {
   "file": "photo.jpg",
@@ -249,18 +251,19 @@
   {
    "title": "Wikipedia: Rolex Day-Date",
    "url": "https://en.wikipedia.org/wiki/Rolex_Day-Date"
+  },
+  {
+   "title": "Bob's Watches: Day-Date price guide, April 2026",
+   "url": "https://www.bobswatches.com/rolex-blog/editorial/day-date-price-guide.html"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Size, thickness, movement and reference checked on the dealer listing. Production years and history checked on Wikipedia and Bob's Watches. Photo author and licence confirmed on Wikimedia Commons.",
+  "facts": "Size, thickness, movement and reference checked on the dealer listing. Production years and history checked on Wikipedia and Bob's Watches. Photo author and licence confirmed on Wikimedia Commons. Price for ref. 1803 checked on the Bob's Watches price guide and listing.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Thickness and lug-to-lug length are given as approximate by the dealer.",
-   "The upper end of the price range is for a new gold Day-Date and was not checked again."
-  ]
+  "open": []
  },
  "collections": [
   "first-of-kind"

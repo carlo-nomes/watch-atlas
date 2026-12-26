@@ -182,8 +182,9 @@
    "src": 3
   },
   "thickness_mm": {
-   "v": 9.08,
-   "src": 3
+   "v": 9.38,
+   "src": 2,
+   "note": "One dealer lists 9.08 mm."
   },
   "lug_to_lug_mm": {
    "v": 47.5,
@@ -206,7 +207,7 @@
    "src": 3
   }
  },
- "story": "In 1904 the Brazilian aviator Alberto Santos-Dumont told his friend Louis Cartier that a pocket watch was awkward and unreliable to use while flying. Cartier designed a flat wristwatch with a square ring for him, so this was a pilot's watch from the start. Other customers liked it too. It went on general sale in 1911 as the Santos de Cartier, and Cartier says it is the only watch it ever named after its first wearer. A version with a gold and steel bracelet followed in 1978. The screws on the plate and in every bracelet link, which other makers would hide, are what most people know it by. Today's model keeps the square plate and the screws. Its bracelet comes off with a quick release, and links can be taken out without tools.",
+ "story": "In 1904 the Brazilian aviator Alberto Santos-Dumont told his friend Louis Cartier that a pocket watch was awkward and unreliable to use while flying. Cartier designed a flat wristwatch with a square ring for him, so this was a pilot's watch from the start. Other customers liked it too. It went on general sale in 1911 as the Santos de Cartier, and Cartier says it is the only watch it ever named after its first wearer. In 1978 came a steel version with gold screws on the plate and on its new bracelet. The screws on the plate and in every bracelet link, which other makers would hide, are what most people know it by. Today's model keeps the square plate and the screws. Its bracelet comes off with a quick release, and links can be taken out without tools.",
  "lookalikes": [
   {
    "id": 93,
@@ -252,19 +253,23 @@
   {
    "title": "Wikipedia: Cartier, history and timeline (Santos, 1904, 1911, 1978)",
    "url": "https://en.wikipedia.org/wiki/Cartier_Santos"
+  },
+  {
+   "title": "Revolution: a brief history of the Cartier Santos (1978 steel and gold model)",
+   "url": "https://revolutionwatch.com/brief-history-cartier-santos/"
+  },
+  {
+   "title": "Bob's Watches: Cartier Santos history (bracelet from 1978)",
+   "url": "https://www.bobswatches.com/rolex-blog/cartier/cartier-santos-history.html"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Checked against photos. The corners of the plate were made rounder.",
   "views": "Checked against photos, no change.",
-  "facts": "Sizes, movement, water resistance and glass checked on the dealer listing. History checked on Wikipedia. Photo author and licence confirmed on Wikimedia Commons.",
+  "facts": "Sizes, movement, water resistance and glass checked on the dealer listing. History checked on Wikipedia. Photo author and licence confirmed on Wikimedia Commons. Thickness checked on Mr Porter. The 1978 bracelet with screws checked on Revolution and Bob's Watches.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The case corners are drawn with straight cuts. On the real watch they are a little rounder.",
-   "Thickness: the dealer lists 9.08 mm, Bob's Watches lists 9.38 mm.",
-   "The 1978 date is for the gold and steel version. No opened source says when the bracelet screws first appeared."
-  ]
+  "open": []
  },
  "collections": [
   "aviation"

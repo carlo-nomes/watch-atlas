@@ -179,7 +179,8 @@
   },
   "thickness_mm": {
    "v": 8.5,
-   "src": 2
+   "src": 2,
+   "note": "The same owner review says roughly 10 mm in its text."
   },
   "lug_to_lug_mm": {
    "v": 40.5,
@@ -219,7 +220,7 @@
  ],
  "price": {
   "range": "€1,500–4,000",
-  "covers": "pre-owned to new",
+  "covers": "pre-owned automatic to a new Cape Cod. The maker lists a new quartz large model at €2,975",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -249,10 +250,10 @@
   "facts": "Checked size, thickness, movement, glass, water resistance and the caseback against the owner review and the dealer listing. History checked against Quill & Pad.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The owner review gives 8.5 mm in its specs and roughly 10 mm in the text for the thickness.",
-   "The dealer example has a crocodile strap; the drawing shows smooth leather with pale stitching, as on the owner's watch.",
-   "The numeral style is simplified."
+  "open": [],
+  "notes": [
+   "The dealer example has a crocodile strap. The drawing shows smooth leather with pale stitching, as on the owner's watch.",
+   "The numeral style is simplified. The parts list says so, so it is no longer listed as a doubt."
   ]
  },
  "collections": [],

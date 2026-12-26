@@ -185,11 +185,13 @@
  "specs": {
   "width_mm": {
    "v": 39.0,
-   "src": 3
+   "src": 3,
+   "note": "One dealer lists ref. B13047, the watch in the photo, at the same 39 mm. Two others say 40 mm."
   },
   "thickness_mm": {
    "v": 14.5,
-   "src": 3
+   "src": 3,
+   "note": "One dealer lists ref. B13047 at the same 14.5 mm, another at 13 mm."
   },
   "water_resistance_m": {
    "v": 100,
@@ -224,11 +226,11 @@
   }
  ],
  "price": {
-  "range": "€2,000–9,500",
-  "covers": "1980s to new",
+  "range": "€2,000–3,300",
+  "covers": "pre-owned watches of the 1990s at one dealer site. A steel and gold ref. B13047 of 1992 was offered at €2,050",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://wristler.eu/watches/54551-breitling-chronomat"
  },
  "photo": {
   "file": "photo.jpg",
@@ -250,19 +252,32 @@
   {
    "title": "Breitling Chronomat 81950, European Watch Company",
    "url": "https://www.europeanwatch.com/watch/breitling-81950-chronomat-chronograph-18k-ss-blue-dial-39mm-22086"
+  },
+  {
+   "title": "Breitling Chronomat B13047, Exquisite Timepieces",
+   "url": "https://www.exquisitetimepieces.com/breitling-b13047-chronomat-29251.html"
+  },
+  {
+   "title": "Breitling Chronomat B13047, Bernard Watch",
+   "url": "https://www.bernardwatch.com/watch/BRT2746"
+  },
+  {
+   "title": "Breitling Chronomat 81.950 B13047 from 1992, Wristler",
+   "url": "https://wristler.eu/watches/54551-breitling-chronomat"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. The back with six notches and a gold ring matches the dealer photos.",
-  "facts": "Development for the Frecce Tricolori, launch year, tabs and movement checked in Swisswatches. Size, thickness, glass and the 100 m mark on the back from a dealer listing of ref. 81950. Photo licence confirmed on Wikimedia Commons (EMore98, CC BY-SA 4.0).",
+  "facts": "Development for the Frecce Tricolori, launch year, tabs and movement checked in Swisswatches. Size, thickness, glass and the 100 m mark on the back from a dealer listing of ref. 81950. Photo licence confirmed on Wikimedia Commons (EMore98, CC BY-SA 4.0). Size and thickness checked again on two dealer pages for ref. B13047. Price now covers the old model only.",
   "open": [
-   "Size and thickness come from a ref. 81950 with a gold ring. The watch in our photo is the later ref. B13047, which may differ slightly.",
-   "The ring is tagged notched. It is a turning minute ring, so dive-scale could also fit.",
-   "The strap is tagged red. It is red-brown."
+   "The ring is tagged notched. It is a turning minute ring, so dive-scale could also fit."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "The strap is tagged red. It is red-brown. The vocabulary word red also covers burgundy, so the tag stays."
+  ]
  },
  "collections": [
   "aviation"

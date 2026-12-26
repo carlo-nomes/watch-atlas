@@ -157,15 +157,16 @@
  "specs": {
   "width_mm": {
    "v": 40,
-   "src": 4
+   "src": 3
   },
   "thickness_mm": {
    "v": 13.5,
-   "src": "est"
+   "src": 4,
+   "note": "From one dealer listing."
   },
   "movement": {
    "v": "Quartz, red LED display, no moving parts",
-   "src": 6
+   "src": 5
   },
   "reference": {
    "v": "P2 2900",
@@ -173,10 +174,10 @@
   },
   "made": {
    "v": "From 1973",
-   "src": 6
+   "src": 5
   }
  },
- "story": "Hamilton, an American watchmaker, showed a Pulsar prototype in New York in May 1970. The finished watch went on sale in April 1972 as the Pulsar Time Computer, later called the P1. Wikipedia describes it as the first all-electronic digital wristwatch that people could buy. It had no moving parts. To save the battery, the red numbers stayed dark and lit up only when you pressed a button. The first version had a gold case and cost 2,100 dollars. The steel P2 followed in 1973 with this rounder case, and Roger Moore wore one as James Bond in the film Live and Let Die. Hamilton sold the Pulsar business in 1977, and Seiko bought the name a year later. In 2020 Hamilton made a new version of the P2, called the PSR.",
+ "story": "Hamilton, an American watchmaker, showed a Pulsar prototype in New York in May 1970. The finished watch went on sale in April 1972 as the Pulsar Time Computer, later called the P1. Wikipedia describes it as the first all-electronic digital wristwatch that people could buy. It had no moving parts. To save the battery, the red numbers stayed dark and lit up only when you pressed a button. The first version had a gold case and cost 2,100 dollars. The steel P2 followed in 1973 with this rounder case. Sources give its price as 275, 295 or 395 dollars. Roger Moore wore one as James Bond in the film Live and Let Die. Hamilton sold the Pulsar business in 1977, and Seiko bought the name a year later. In 2020 Hamilton made a new version of the P2, called the PSR.",
  "lookalikes": [
   {
    "id": 99,
@@ -216,10 +217,6 @@
    "url": "https://www.crazywatches.pl/pulsar-p2-time-computer-led-1972"
   },
   {
-   "title": "Crazy Watches, Pulsar P2",
-   "url": "https://www.crazywatches.pl/pulsar-p2-time-computer-led-1972"
-  },
-  {
    "title": "Analog:Shift, Pulsar P2 Astronaut",
    "url": "https://www.analogshift.com/products/pulsar-p2-astronaut-as12577"
   },
@@ -230,16 +227,22 @@
   {
    "title": "Pulsar (watch), Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Pulsar_(watch)"
+  },
+  {
+   "title": "Finger on the Pulsar, Revolution",
+   "url": "https://www.revolution.watch/finger-on-the-pulsar/"
+  },
+  {
+   "title": "James Bond Watches, Pulsar P2",
+   "url": "https://jamesbondwatches.com/?p=1333"
   }
  ],
  "review": {
   "front": "Checked against the Commons photo and Analog:Shift photos, no change.",
   "views": "Side checked against an Analog:Shift photo, no change. No new photo of the back was found, so the back was not checked again.",
-  "facts": "Checked dates, prices and the Bond film in Wikipedia and Two Broke Watch Snobs, and the 40 mm size at Analog:Shift. Corrected the version year: the steel P2 is from 1973, the gold P1 from 1972. Photo licence confirmed.",
+  "facts": "Checked dates, prices and the Bond film in Wikipedia and Two Broke Watch Snobs, and the 40 mm size at Analog:Shift. Corrected the version year: the steel P2 is from 1973, the gold P1 from 1972. Photo licence confirmed. Thickness now comes from a dealer listing. The first price of the steel P2 differs per source and is given that way in the story.",
   "open": [
-   "Thickness is an estimate.",
-   "Sources give 295 or 395 dollars for the first steel P2, so no price is stated.",
-   "The Analog:Shift watch has a button on each side. The drawing shows the early type with one button, as in the Commons photo, where the left side is hidden by a hand."
+   "A dealer’s P2 has a button on each side. The drawing shows one button, on the right, and the photo used hides both sides."
   ],
   "by": "care pass",
   "date": "2026-12-26"

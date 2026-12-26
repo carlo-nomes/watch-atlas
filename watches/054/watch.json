@@ -181,7 +181,8 @@
  "specs": {
   "width_mm": {
    "v": 41.0,
-   "src": 1
+   "src": 1,
+   "note": "One dealer's table says 40 mm. Its own text and the reviews say 41 mm."
   },
   "thickness_mm": {
    "v": 12.5,
@@ -228,11 +229,11 @@
   }
  ],
  "price": {
-  "range": "€4,500–10,000",
-  "covers": "modern to 1960 original",
+  "range": "€2,800–3,800",
+  "covers": "pre-owned SBGA011, from two US listings at $2,999 and $3,995",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.bobswatches.com/grand-seiko/pre-owned-grand-seiko-heritage-collection-ref-sbga011-titanium.html"
  },
  "photo": null,
  "sources": [
@@ -251,21 +252,30 @@
   {
    "title": "History, Grand Seiko",
    "url": "https://www.grand-seiko.com/global-en/about/history"
+  },
+  {
+   "title": "Pre-owned Grand Seiko SBGA011, Bob's Watches",
+   "url": "https://www.bobswatches.com/grand-seiko/pre-owned-grand-seiko-heritage-collection-ref-sbga011-titanium.html"
+  },
+  {
+   "title": "Grand Seiko Snowflake SBGA011 listing, WatchPatrol",
+   "url": "https://watchpatrol.net/listing/2034507"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. Lug curve and see-through back match the dealer photos.",
-  "facts": "Size, thickness, water resistance, calibre, accuracy and power reserve checked in two reviews. Photo licence confirmed on Wikimedia Commons (Faustine seiko, CC BY-SA 3.0).",
+  "facts": "Size, thickness, water resistance, calibre, accuracy and power reserve checked in two reviews. Photo licence confirmed on Wikimedia Commons (Faustine seiko, CC BY-SA 3.0). Price now covers the drawn model, from two pre-owned listings.",
   "open": [
    "The drawing shows the 2010 SBGA011, not the first Grand Seiko of 1960 named in the title.",
-   "The Commons photo is marked as own work but looks like a press picture, so its licence may be worth a second look.",
-   "The power gauge is not counted as a small dial.",
-   "The dealer table says 40 mm, reviews say 41 mm. We use 41 mm.",
-   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+   "The power gauge is not counted as a small dial."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "The Commons photo was marked as own work but looked like a press picture, so its licence was doubted.",
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+  ]
  },
  "collections": [],
  "also_similar": [

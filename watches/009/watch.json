@@ -178,15 +178,18 @@
  "specs": {
   "width_mm": {
    "v": 30.5,
-   "src": 3
+   "src": 3,
+   "note": "Monochrome gives 31 mm."
   },
   "thickness_mm": {
    "v": 9.7,
-   "src": 3
+   "src": 3,
+   "note": "Monochrome gives 9 mm."
   },
   "movement": {
    "v": "Hand-wound",
-   "src": 3
+   "src": 3,
+   "note": "According to Monochrome the first watches had a LeCoultre movement, and from 1934 the maker’s own calibre 12-120. Which one the drawn watch has is not known."
   },
   "reference": {
    "v": "96",
@@ -240,10 +243,8 @@
   "facts": "Size and thickness checked on the European Watch Company listing. Launch, owners, production years and name checked on Monochrome. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Monochrome gives 31 mm by 9 mm, the dealer 30.5 mm by 9.7 mm.",
-   "Who designed it is disputed.",
-   "The exact calibre of the drawn example is not known.",
+  "open": [],
+  "notes": [
    "The Commons photo looks like a picture taken from a printed page, although it is marked as the uploader’s own work.",
    "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
   ]

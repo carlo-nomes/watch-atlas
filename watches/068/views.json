@@ -1,12 +1,12 @@
 {
  "basis": {
   "back": "photo",
-  "side": "photo"
+  "side": "estimate"
  },
  "thickness_mm": 11.7,
  "width_mm": 45,
- "back": "A titanium ring with a finely toothed outer edge and six screws. Turning this ring winds the watch. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle.",
- "side": "The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line.",
+ "back": "A titanium ring with a toothed outer edge and six screws. Turning this ring anticlockwise winds the watch; an engraved arrow shows the way. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle. Four small screws sit in two pairs between the lugs at one end, drawn at the 6 end. Lettering is shown as bars.",
+ "side": "The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line. The heights are worked out from angled photos.",
  "sources": [
   {
    "title": "Oracle Time, Freak Vision hands-on",

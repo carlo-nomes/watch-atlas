@@ -185,11 +185,13 @@
   },
   "thickness_mm": {
    "v": 11.5,
-   "src": 3
+   "src": 3,
+   "note": "The dealer gives this as approximate. Another source lists 11.4 mm."
   },
   "lug_to_lug_mm": {
    "v": 47,
-   "src": 3
+   "src": 3,
+   "note": "The dealer gives this as approximate."
   },
   "water_resistance_m": {
    "v": 300,
@@ -205,14 +207,15 @@
   },
   "made": {
    "v": "1990s to early 2000s",
-   "src": 3
+   "src": 3,
+   "note": "Omega gives 1993 for the launch of the model line."
   },
   "glass": {
    "v": "Sapphire",
    "src": 1
   }
  },
- "story": "This Seamaster Diver 300M comes from the 1990s. It was built as a professional dive watch, water-resistant to 300 metres, with a helium escape valve as a second crown at 10. Its look was its own: a ring with a scalloped edge, a blue dial with a wave pattern and hands with open centres. Its fame came from the cinema. The costume designer Lindy Hemming chose the Seamaster for James Bond in GoldenEye in 1995, where Pierce Brosnan wore the quartz version. From Tomorrow Never Dies in 1997 he wore this automatic one, the 2531.80. Bond has worn Seamasters in the later films too. The 25th anniversary model grew to 42 millimetres, with a ceramic ring and laser-cut waves, but it kept the open hands and the valve.",
+ "story": "Omega launched the Seamaster Diver 300M in 1993. It was built as a professional dive watch, water-resistant to 300 metres, with a helium escape valve as a second crown at 10. Its look was its own: a ring with a scalloped edge, a blue dial with a wave pattern and hands with open centres. Its fame came from the cinema. The costume designer Lindy Hemming chose the Seamaster for James Bond in GoldenEye in 1995, where Pierce Brosnan wore the quartz version. From Tomorrow Never Dies in 1997 he wore this automatic one, the 2531.80. Bond has worn Seamasters in the later films too. The 25th anniversary model grew to 42 millimetres, with a ceramic ring and laser-cut waves, but it kept the open hands and the valve.",
  "lookalikes": [
   {
    "id": 1,
@@ -262,18 +265,25 @@
   {
    "title": "Wikipedia: Omega Seamaster",
    "url": "https://en.wikipedia.org/wiki/Omega_Seamaster"
+  },
+  {
+   "title": "Omega: Seamaster Diver 300M (created in 1993)",
+   "url": "https://www.omegawatches.com/watches/seamaster/diver-300-m"
+  },
+  {
+   "title": "Monochrome: the Seamaster Professional Diver 300M",
+   "url": "https://monochrome-watches.com/collectors-corner-omega-seamaster-professional-diver-smp-300-bond-watch/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Size, thickness, movement, water resistance and reference checked on the dealer listing. Glass and valve checked on Bob's Watches. Film history checked on Wikipedia. Licence confirmed on Wikimedia Commons.",
+  "facts": "Size, thickness, movement, water resistance and reference checked on the dealer listing. Glass and valve checked on Bob's Watches. Film history checked on Wikipedia. Licence confirmed on Wikimedia Commons. Launch year checked on Omega's page and Monochrome.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The Commons page names no author. The photo came from German Wikipedia under the GFDL and was moved to Commons by JuTa.",
-   "The exact launch year was not confirmed. One listing says 1993, another says the mid-1990s.",
-   "Thickness and lug-to-lug length are given as approximate by the dealer."
+  "open": [],
+  "notes": [
+   "The Commons page names no author. The photo came from German Wikipedia under the GFDL and was moved to Commons by JuTa."
   ]
  },
  "collections": [],

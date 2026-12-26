@@ -176,7 +176,8 @@
  "specs": {
   "width_mm": {
    "v": 37.0,
-   "src": 2
+   "src": 2,
+   "note": "A dealer lists 38 mm for its E855."
   },
   "thickness_mm": {
    "v": 13.0,
@@ -184,11 +185,13 @@
   },
   "water_resistance_m": {
    "v": 50,
-   "src": 3
+   "src": 3,
+   "note": "From one dealer. Do not rely on it for an old watch."
   },
   "movement": {
    "v": "Automatic with alarm, calibre K825",
-   "src": 2
+   "src": 2,
+   "note": "A dealer lists calibre 956 for its E855."
   },
   "reference": {
    "v": "E855",
@@ -250,10 +253,8 @@
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. The back and the two crowns match the dealer photos of an E855.",
-  "facts": "Launch, first movement, two crowns and the triangle checked in Watchonista. Reference, calibre and width from an auction lot. Thickness, glass and water resistance from a dealer listing. Photo licence confirmed on Wikimedia Commons (Ghilt, CC BY-SA 3.0).",
+  "facts": "Launch, first movement, two crowns and the triangle checked in Watchonista. Reference, calibre and width from an auction lot. Thickness, glass and water resistance from a dealer listing. Photo licence confirmed on Wikimedia Commons (Ghilt, CC BY-SA 3.0). Doubts pass: the two listings read again. Their differences in width and calibre are now noted with the specs.",
   "open": [
-   "The dealer lists 38 mm and calibre 956 for its E855, the auction house 37 mm and calibre K825. We follow the auction house and the photo caption.",
-   "The 50 m rating comes from one dealer and should not be trusted on an old watch.",
    "Type is high-watchmaking in the list. Everyday or dress might suit a beginner better."
   ],
   "by": "care pass",

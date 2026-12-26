@@ -134,7 +134,7 @@ async function watch(slug) {
   <div class="cols">
     ${w.story ? `<section class="prose"><h2>Why it matters</h2><p>${esc(w.story)}</p></section>` : ''}
     <section class="prose"><h2>Back and sides</h2><p>${esc(w.views.back)}</p><p>${esc(w.views.side)}</p></section>
-    ${specs.length ? `<section class="prose"><h2>Sizes and facts</h2><dl class="kv">${specs.map(([k, v]) => `<dt>${SPEC[k][0]}</dt><dd>${esc(v.v)}${SPEC[k][1]}${src(v.src)}</dd>`).join('')}</dl></section>` : ''}
+    ${specs.length ? `<section class="prose"><h2>Sizes and facts</h2><dl class="kv">${specs.map(([k, v]) => `<dt>${SPEC[k][0]}</dt><dd>${esc(v.v)}${SPEC[k][1]}${src(v.src)}${v.note ? ` <span class="note">${esc(v.note)}</span>` : ''}</dd>`).join('')}</dl></section>` : ''}
     ${traitRows.length ? `<section class="prose"><h2>What you see</h2><dl class="kv">${traitRows.map(([n, v]) => `<dt>${n}</dt><dd>${esc(v)}</dd>`).join('')}${feats ? `<dt>Features</dt><dd>${esc(feats)}</dd>` : ''}${t.country ? `<dt>Country</dt><dd>${esc(t.country)}</dd>` : ''}</dl></section>` : ''}
     <section class="prose"><h2>Price guide</h2><p><b>${esc(w.price.range)}</b> ${esc(w.price.covers)}${w.price.estimate ? ' (estimate)' : ''}. A rough guide from ${esc(w.price.date)}.</p><p><a href="${esc(w.price.link || 'https://www.chrono24.com/search/index.htm?dosearch=true&query=' + encodeURIComponent(name(w)))}">${w.price.link ? 'Read more' : 'See live prices'}</a></p></section>
     ${w.photo ? `<section class="prose"><h2>Photo</h2><figure class="photo"><img loading="lazy" id="ph" alt="Photo of the ${esc(name(w))}"><figcaption>${w.photo.shows ? `Shows: ${esc(w.photo.shows)}. ` : ''}Photo: <a href="${esc(w.photo.url)}">${esc(w.photo.by)}</a>, ${esc(w.photo.licence)}.</figcaption></figure></section>` : ''}

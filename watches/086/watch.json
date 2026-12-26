@@ -142,8 +142,8 @@
   "back": "An oval steel plate with a round screwed back in the middle. The back slopes up from a dark, mirror-like ring to a matt disc with lettering, drawn here as bars. The bracelet sits in a notch at the top and bottom. Photos show a later DiaStar with the same case shape.",
   "side": "A steel base below and the dark hardmetal shell on top, which slopes up to a glass with a cut edge. The crown sits low, at the seam between the two. The thickness of about 11.5 mm is an estimate from photos.",
   "basis": {
-   "back": "photo",
-   "side": "photo"
+   "back": "research",
+   "side": "research"
   }
  },
  "traits": {
@@ -171,7 +171,8 @@
   },
   "thickness_mm": {
    "v": 11.5,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Automatic",
@@ -195,7 +196,7 @@
  ],
  "price": {
   "range": "€200–2,000",
-  "covers": "vintage to new",
+  "covers": "vintage DiaStars (low end) to a new DiaStar Original (high end)",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -228,15 +229,17 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Not checked again. Left as drawn from the earlier photos of a later DiaStar with the same case shape.",
+  "views": "Compared with the Antiques Atlas photos of a DiaStar from after 1972. The steel base, the sloping shell, the low crown and the oval back plate with a round opening match. No photo of an early 1960s back or side was found.",
   "facts": "Width, 43 mm case height, automatic movement and steel back checked on the Antiques Atlas listing. History checked on the Swiss watch federation page and Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Thickness is an estimate from photos.",
-   "The back and side follow a later DiaStar, from after 1972.",
-   "The case colour is set to silver-coloured. Polished hardmetal looks like dark steel, and the drawing shows it as dark grey.",
-   "The Commons page names no author, only the uploader."
+   "Back and side follow a DiaStar from after 1972, not an early 1960s one.",
+   "The case colour is set to silver-coloured. Polished hardmetal looks like dark steel, and the drawing shows it as dark grey."
+  ],
+  "notes": [
+   "The Commons page names no author, only the uploader.",
+   "No source for the thickness was found. It is marked as an estimate."
   ]
  },
  "collections": [

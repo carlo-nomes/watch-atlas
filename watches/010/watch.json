@@ -17,7 +17,7 @@
  "facts": {
   "ring": "24-hour scale, blue top half, red bottom half",
   "markers": "Dots, bars at 6 and 9, triangle at 12",
-  "hands": "Hour hand with disc, plus red 24-hour hand",
+  "hands": "Hour hand with disc, plus red 24-hour hand with a large triangle (smaller before about 1967)",
   "small_dials": "None",
   "date": "At 3, under a magnifier",
   "crown_buttons": "Crown at 3 between pointed guards, no buttons"
@@ -198,12 +198,16 @@
    "src": 2
   },
   "made": {
-   "v": "From 1959",
-   "src": 2
+   "v": "1959 to about 1980",
+   "src": 5
   },
   "glass": {
    "v": "Acrylic",
    "src": 2
+  },
+  "water_resistance_m": {
+   "v": 50,
+   "src": 5
   }
  },
  "story": "Rolex developed the GMT-Master with the airline Pan Am for its pilots and navigators. Wikipedia dates the launch to 1954, Bob’s Watches to 1955. An extra hand turns once in 24 hours and points to a turning ring with 24 hours, so the wearer can read a second time zone. The ring is red for the day and blue for the night, which earned the watch the nickname Pepsi. Reference 1675 followed in 1959 and was the first GMT-Master with guards beside the crown. It has a 40 mm steel case and a plastic glass with a lens over the date. Until about 1966 the dials were glossy, after that matt, like the one drawn here.",
@@ -256,19 +260,23 @@
   {
    "title": "Rolex GMT Master II, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Rolex_GMT_Master_II"
+  },
+  {
+   "title": "Rolex GMT-Master 1675 review, Bob’s Watches",
+   "url": "https://www.bobswatches.com/rolex-blog/watch-review/rolex-gmt-master-1675.html"
+  },
+  {
+   "title": "Collector’s guide to the GMT-Master ref. 1675 in steel, Wind Vintage",
+   "url": "https://windvintage.com/blog/collectors-guide-the-rolex-gmt-master-reference-1675-in-steel"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Size and thickness checked on the European Watch Company listing. Calibre, glass, guards and dial types checked on Bob’s Watches. History checked on Wikipedia. Photo licence checked on Commons.",
+  "facts": "Size and thickness checked on the European Watch Company listing. Calibre, glass, guards and dial types checked on Bob’s Watches. History checked on Wikipedia. Photo licence checked on Commons. End of production and water resistance checked on Bob’s Watches, the 24-hour hand on Wind Vintage.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Launch year: 1954 or 1955, depending on the source.",
-   "The end of production of ref. 1675 and its water resistance were not found in the sources opened.",
-   "Early ref. 1675 watches have a smaller triangle on the red hand than the one drawn."
-  ]
+  "open": []
  },
  "collections": [
   "aviation"

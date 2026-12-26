@@ -141,10 +141,10 @@
   }
  ],
  "views": {
-  "back": "No photo of the back was found, so this is a typical version. A flat gold-coloured plate follows the shield shape and is probably held by four small screws. The lettering is drawn as bars, and the point is now on the right.",
+  "back": "A gold-coloured plate follows the shield shape. Three small screws hold it, one near each corner. A large round disc fills the middle, with lettering around its rim and a name across its centre, drawn as bars. The point is now on the right. This follows an angled photo of the steel version, which has the same case.",
   "side": "A flat, upright case wall with a narrow rounded rim and flat glass. The stepped lugs slope down on both sides, over the start of the strap. A small ridged crown sits at 3.",
   "basis": {
-   "back": "estimate",
+   "back": "research",
    "side": "photo"
   }
  },
@@ -175,7 +175,8 @@
   },
   "lug_to_lug_mm": {
    "v": 50,
-   "src": 3
+   "src": 3,
+   "note": "Hamilton gives the case as 32 by 50 mm. A review measures 50.3 mm from lug tip to lug tip."
   },
   "water_resistance_m": {
    "v": 50,
@@ -236,19 +237,26 @@
   {
    "title": "Exquisite Timepieces, Ventura H24411732 in steel",
    "url": "https://www.exquisitetimepieces.com/collections/mens-watches/products/hamilton-h24411732-ventura-quartz"
+  },
+  {
+   "title": "WatchMaxx, Ventura H24411732 in steel, with a photo of the back",
+   "url": "https://www.watchmaxx.com/hamilton-watch-h24411732"
+  },
+  {
+   "title": "The Calibrated Wrist: Hamilton Ventura Quartz H24411732",
+   "url": "https://thecalibratedwrist.com/2024/05/08/hamilton-ventura-quartz-h24411732/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Side checked against dealer photos of the steel model, no change. No photo of the back was found, so it stays an estimate.",
+  "views": "Side checked against dealer photos of the steel model, no change. Back redrawn from an angled dealer photo of the steel model: three screws, not four, and a large round disc.",
   "facts": "Checked 1957, the battery calibre 500, Richard Arbib and Blue Hawaii against Chronos. Sizes, glass and movement come from Hamilton's page for the gold-coloured quartz model. Photo licence confirmed on Wikimedia Commons: CC BY-SA 3.0, by Hamiltonwatches.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The back is an estimate. Shape and number of screws are not confirmed by a photo.",
-   "The exact reference with the gold and black strap was not found. Specs are from H24301731, the same case on another strap.",
-   "Country is given as United States, where Hamilton began. The modern watch says Swiss made on the dial. No opened source covers this.",
-   "Hamilton gives 32 by 50 mm. The 50 mm is used as length over the lugs."
+   "The back follows an angled photo of the steel version. No straight photo of the gold-coloured back was found.",
+   "The exact reference with the gold and black strap is not known. Sizes are from H24301731, the same case on a black strap.",
+   "Country is given as United States, where Hamilton began. The dial of the modern watch says Swiss made."
   ]
  },
  "collections": [

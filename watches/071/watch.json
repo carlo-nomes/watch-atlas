@@ -8,9 +8,9 @@
  "tagline": "Hand-finishing at its very best",
  "family": "",
  "version": "rose gold, engraved silver-colour dial",
- "summary": "A small, round dress watch in rose gold on a brown crocodile strap. The dial is silver-white, with a disc of curved engraved lines in the middle and a fine minute track around that disc. Applied rose gold numerals stand at 12, 3 and 9, with slim wedges between them. A small seconds dial at 6 cuts into the engraved centre.",
+ "summary": "A small, round dress watch in rose gold on a brown crocodile strap. The dial is silver-white, with a disc of curved engraved lines in the middle and a fine minute track at the edge of the dial. Applied rose gold numerals stand at 12, 3 and 9, with slim wedges between them. A small seconds dial at 6 cuts into the engraved centre.",
  "identify": [
-  "Engraved centre disc with the minute track right around it, not at the edge of the dial",
+  "Engraved centre disc on a plain silver-white dial, with a fine railway minute track at the edge",
   "Only three gold numerals, 12, 3 and 9, and a large seconds dial at 6 that cuts into the centre",
   "Close to classic round Patek Philippe dress watches; white lacquer dials without the engraving also exist"
  ],
@@ -57,7 +57,7 @@
   },
   {
    "name": "Dial",
-   "text": "Silver-white and plain at the outside. The middle is a light grey disc with curved engraved lines that run out from the centre.",
+   "text": "Silver-white and plain around the middle. The middle is a light grey disc with curved engraved lines that run out from the centre.",
    "at": [
     84,
     153
@@ -65,10 +65,10 @@
   },
   {
    "name": "Minute track",
-   "text": "Two thin black circles with short lines between them, like a railway track. It runs around the engraved disc, not at the edge of the dial. Thicker line at every hour.",
+   "text": "Two thin black circles with short lines between them, like a railway track. It runs at the edge of the dial, outside the markers. Thicker line at every hour.",
    "at": [
-    66,
-    140
+    54,
+    110
    ]
   },
   {
@@ -89,7 +89,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "Rose gold, long thin diamond shape with a fold along the middle, one half lighter. Ends at the minute track.",
+   "text": "Rose gold, long thin diamond shape with a fold along the middle, one half lighter. Ends near the edge of the engraved disc.",
    "at": [
     85,
     130
@@ -113,7 +113,7 @@
   },
   {
    "name": "Small dials",
-   "text": "One at 6 for the seconds, quite large. White, with fine rings in the middle and short black lines. It overlaps the engraved disc and the minute track.",
+   "text": "One at 6 for the seconds, quite large. White, with fine rings in the middle and short black lines. It overlaps the lower part of the engraved disc.",
    "at": [
     114,
     177
@@ -183,7 +183,8 @@
   },
   "thickness_mm": {
    "v": 9,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate. The 8.4 mm in one review is for the 34 mm watch."
   },
   "water_resistance_m": {
    "v": 30,
@@ -202,7 +203,7 @@
  "lookalikes": [
   {
    "id": 9,
-   "differs": "The Calatrava drawn here is steel with bar markers at every hour and its minute track at the edge; the Simplicity has gold numerals at 12, 3 and 9 and an engraved centre."
+   "differs": "The Calatrava drawn here is steel with bar markers at every hour and a plain dial; the Simplicity has gold numerals at 12, 3 and 9 and an engraved centre."
   },
   {
    "id": 88,
@@ -214,11 +215,11 @@
   }
  ],
  "price": {
-  "range": "€690,000–2.2 million",
-  "covers": "at auction, 2025–26",
+  "range": "€650,000–2.1 million",
+  "covers": "37 mm watches at auction, 2024 to 2026: the drawn rose gold version at the low end, white gold and platinum higher; converted from dollars and Swiss francs",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://phillips.com/detail/philippe-dufour/NY080424/20"
  },
  "photo": null,
  "sources": [
@@ -235,24 +236,32 @@
    "url": "https://www.phillips.com/article/167135899/philippe-dufour-simplicity-rare-dial-variations-steel-phillips-hong-kong-may-2026"
   },
   {
-   "title": "Quill & Pad, Simplicity photo report",
-   "url": "https://quillandpad.com/2025/08/10/philippe-dufour-simplicity-reviewed-by-tim-mosso-photofest/"
-  },
-  {
    "title": "A Collected Man, Simplicity in white gold, 37 mm",
    "url": "https://www.acollectedman.com/collections/all/products/philippe-dufour-simplicity-white-gold-cal11"
+  },
+  {
+   "title": "Phillips New York, December 2024, lot 20: Simplicity 37 mm in pink gold with engraved dial",
+   "url": "https://phillips.com/detail/philippe-dufour/NY080424/20"
+  },
+  {
+   "title": "Phillips Geneva, November 2026, lot 106: Simplicity 37 mm in platinum",
+   "url": "https://www.phillips.com/detail/philippe-dufour/CH080426/106"
+  },
+  {
+   "title": "Phillips New York, 2026, lot 194: Simplicity 37 mm in white gold",
+   "url": "https://www.phillips.com/detail/philippe-dufour/238955"
   }
  ],
  "review": {
-  "front": "Fixed: the railway minute track sat at the edge of the dial; photos show it around the engraved centre, so it was moved there and the engraved disc made a little smaller. The small seconds hand is now a thin pointer with a ring on its tail instead of a leaf.",
+  "front": "Fixed: an earlier pass moved the railway minute track inwards after photos of a 34 mm watch. A straight Phillips photo of the drawn version, 37 mm in pink gold with engraved dial, shows the track at the edge of the dial, outside the markers. It is drawn there again, and the engraved disc is a little larger. The small seconds hand is a thin pointer with a ring on its tail.",
   "views": "Checked against photos, no change.",
-  "facts": "Launch in 2000, sizes, number made, case metals and dial types checked at Phillips. Movement data, water resistance and finishing checked at Quill & Pad. The 8.4 mm thickness there is for the 34 mm watch.",
+  "facts": "Launch in 2000, sizes, number made, case metals and dial types checked at Phillips. Movement data, water resistance and finishing checked at Quill & Pad. The 8.4 mm thickness there is for the 34 mm watch. Auction prices for 37 mm watches checked at Phillips.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Thickness of the 37 mm case is an estimate.",
-   "The dial was checked on photos of a 34 mm watch; the 37 mm engraved dial is assumed to have the same layout.",
-   "The price range was not checked again."
+  "open": [],
+  "notes": [
+   "A source listed twice was removed.",
+   "The price range now rests on three Phillips results from 2024 to 2026."
   ]
  },
  "collections": [],

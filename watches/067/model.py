@@ -32,5 +32,5 @@ if __name__=='__main__':
     info(67,basis=dict(back='photo',side='photo'),thickness_mm=11.8,width_mm=39.6,
      back='Plain solid steel plate in the same barrel shape, held by four small slotted screws, one in each corner. Engraved lines of lettering are shown as bars. The curved top line follows the end of the case.',
      side='The whole case is curved like a bow, so it follows the wrist. The side is tall in the middle and gets thinner towards both ends. The glass is curved the same way. The ridged crown sits at 3.',
-     sources=[dict(title='European Watch Company, Crazy Hours Color Dreams 8880 CH (black version on a strap)',url='https://www.europeanwatch.com/watch/franck-muller-8880-ch-nr-col-drm-nracb-crazy-hours-color-dreams-54313')],front_corrected='')
+     sources=[dict(title='European Watch Company, Crazy Hours Color Dreams 8880 CH (black version on a strap)',url='https://www.europeanwatch.com/watch/franck-muller-8880-ch-nr-col-drm-nracb-crazy-hours-color-dreams-54313')],front_corrected='Later pass: bracelet links shifted by half a link per row, as on a straight dealer photo.')
     sheet(67,parts)

@@ -46,7 +46,7 @@
   },
   {
    "name": "Dial",
-   "text": "Rose gold colour. A flat twelve-sided centre and a slightly darker outer zone that slopes down in twelve facets.",
+   "text": "Rose gold colour. A flat twelve-sided centre and a slightly darker outer zone that slopes down in twelve facets. Some examples also have a thin cross of two lines over the dial. This one has none.",
    "at": [
     120,
     152
@@ -170,7 +170,8 @@
  "specs": {
   "width_mm": {
    "v": 35,
-   "src": 2
+   "src": 2,
+   "note": "An auction house lists 34 mm for the same reference."
   },
   "thickness_mm": {
    "v": 11,
@@ -246,8 +247,6 @@
   "views": "Fixed: the flat field around the medal on the back was dark brown, which was only a reflection. It is now gold. Side not compared again.",
   "facts": "Size, thickness, lug to lug, calibre and year checked on the Goldammer listing. Snap back, arrowheads and dauphine hands checked on the Heritage lot. History checked in the Monochrome article. Photo author and licence confirmed on Wikimedia Commons.",
   "open": [
-   "Heritage gives 34 mm for the same reference, Goldammer 35 mm.",
-   "The drawing has no crosshair on the dial. Some examples have one.",
    "The dial colour is filed as salmon, the closest word for rose gold."
   ],
   "by": "care pass",

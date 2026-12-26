@@ -15,5 +15,5 @@ parts=[body(circle(67),[(-15,0),(-9,1),(-8,5),(-1,7.5),(0,10)],SL,bottom=SL,bias
 curve=smooth([(57,23.5),(66,21.5),(76,18.6),(85,14.5),(94,9.5),(104,2.5),(114,-7),(126,-20)])
 parts+=Bracelet(curve,lin([(60,38),(85,37.5),(144,32.7)]),11,ST,SL,None,F,[0,1],joints=(85,102,119)).parts()
 if __name__=='__main__':
-    back(1,'0-5',plate(38.5,60,85,16)+P('M82 206V225M118 206V225M82 55V74M118 55V74','none',.8,LIN)+oyster_back(57,36,120,71.5,66))
+    back(1,'0-5',plate(38.5,60,85,16)+P('M82 206V225M118 206V225M82 55V74M118 55V74','none',.8,LIN)+C(71.5,ST,1.4)+C(66,SL,.9)+C(60.2,SD,1)+teeth(57,60,120,s=1)+C(56.8,SW,1))  # smooth polished back inside the flutes, as on a ref. 6205 photo: no separate flat centre
     sheet(1,parts)

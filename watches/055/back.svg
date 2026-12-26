@@ -22,7 +22,10 @@
 <circle cx="100" cy="140" r="70" fill="#d3d6d9" stroke="#15171c" stroke-width="1.8" />
 <circle cx="100" cy="140" r="66.5" fill="#bdc2c6" stroke="#15171c" stroke-width="1.2" />
 <path d="M115.53 82.04L142.43 97.57L157.96 124.47L157.96 155.53L142.43 182.43L115.53 197.96L84.47 197.96L57.57 182.43L42.04 155.53L42.04 124.47L57.57 97.57L84.47 82.04Z" fill="#eceef0" stroke="#15171c" stroke-width="1.2" stroke-linejoin="round" />
-<circle cx="100" cy="140" r="44" fill="#bdc2c6" stroke="#15171c" stroke-width="1" />
-<path d="M84 128H116M88 136H112M84 144H116M90 152H110" fill="none" stroke="#9da3a9" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114.49 85.91L139.6 100.4L154.09 125.51L154.09 154.49L139.6 179.6L114.49 194.09L85.51 194.09L60.4 179.6L45.91 154.49L45.91 125.51L60.4 100.4L85.51 85.91Z" fill="#d3d6d9" stroke="#15171c" stroke-width="0.8" stroke-linejoin="round" />
+<path d="M80 105H120M81 125H119M83 141H117M79 159H121M80 175H120" fill="none" stroke="#9da3a9" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73 115.5H127M83 167H117" fill="none" stroke="#9da3a9" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="136.2" font-size="7.6" font-weight="normal" letter-spacing="0.5" fill="#7d838a" stroke="none">MARINE NATIONALE</text>
+<text x="100" y="152.7" font-size="7.6" font-weight="normal" letter-spacing="0" fill="#7d838a" stroke="none">AERONAUTIQUE-NAVALE</text>
 
 </svg>

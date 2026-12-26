@@ -7,7 +7,7 @@
  "type": "luxury-sport",
  "tagline": "“The Beast” that made watches go big",
  "family": "royal-oak",
- "version": "Later 42 mm steel chronograph, white dial, numerals",
+ "version": "Ref. 25721ST, steel on bracelet, white dial with numerals",
  "summary": "A large, heavy steel watch with an eight-sided ring and eight visible screws. The white dial has a pattern of raised squares, three light grey small dials and big cream numerals. The crown and pushers are covered in black rubber. The steel bracelet is part of the design.",
  "identify": [
   "Octagon ring with eight screws, plus black rubber crown and pushers.",
@@ -158,11 +158,11 @@
   }
  ],
  "views": {
-  "back": "An eight-sided steel plate with fine circles, held by eight round screws with one slot each. The names are drawn as bars, and the word AUTOMATIC stands near the bottom. Black crown and buttons are now on the left.",
-  "side": "A thick, stacked shape: thin back, brushed case, black rubber line and a high steel ring. The case ends slope down to the bracelet and show a small screw. A six-sided black crown sits in a metal guard at 3, with round black buttons above and below.",
+  "back": "An eight-sided steel plate with fine circles, held by eight round screws with one slot each. The names are drawn as bars, and the word AUTOMATIC stands near the bottom. Black crown and buttons are now on the left. Drawn from photos of the later ref. 26170ST. An auction house describes the back of ref. 25721ST as steel with eight screws.",
+  "side": "A thick, stacked shape: thin back, brushed case, black rubber line and a high steel ring. The case ends slope down to the bracelet and show a small screw. A six-sided black crown sits in a metal guard at 3, with round black buttons above and below. Drawn from photos of the later ref. 26170ST.",
   "basis": {
-   "back": "photo",
-   "side": "photo"
+   "back": "research",
+   "side": "research"
   }
  },
  "traits": {
@@ -191,19 +191,29 @@
  "specs": {
   "width_mm": {
    "v": 42,
-   "src": 4
+   "src": 5
   },
   "thickness_mm": {
-   "v": 14.2,
-   "src": 4
+   "v": 14.05,
+   "src": 5,
+   "note": "A dealer lists 14.2 mm for the later ref. 26170ST."
   },
   "water_resistance_m": {
    "v": 100,
-   "src": 4
+   "src": 5
   },
   "movement": {
-   "v": "Automatic chronograph",
-   "src": 4
+   "v": "Automatic chronograph, calibre 2226/2840",
+   "src": 6,
+   "note": "The first watches of 1993 used calibre 2126/2840."
+  },
+  "reference": {
+   "v": "25721ST.OO.1000ST.07",
+   "src": 6
+  },
+  "made": {
+   "v": "1993 to 2011 (ref. 25721)",
+   "src": 5
   },
   "glass": {
    "v": "Sapphire",
@@ -256,16 +266,30 @@
   {
    "title": "European Watch Company, 26170ST with bracelet",
    "url": "https://www.europeanwatch.com/watch/audemars-piguet-26170stood091cr01-royal-oak-offshore-safari-ss-br-28484"
+  },
+  {
+   "title": "AP Chronicles: Royal Oak Offshore 25721",
+   "url": "https://apchronicles.audemarspiguet.com/en/model/royal-oak-offshore-25721"
+  },
+  {
+   "title": "WatchGuys, Royal Oak Offshore 25721ST.OO.1000ST.07",
+   "url": "https://www.watchguys.com/products/audemars-piguet-royal-oak-25721st-oo-1000st-07-a"
+  },
+  {
+   "title": "Sotheby's: Royal Oak Offshore ref. 25721ST",
+   "url": "https://www.sothebys.com/en/buy/auction/2022/important-watches-online/royal-oak-offshore-reference-25721st-a-stainless"
   }
  ],
  "review": {
   "front": "Checked against the Commons photo and measured the small dials, no change.",
-  "views": "Back and side were drawn from European Watch Company photos of ref. 26170ST. Not checked again against new photos, no change.",
-  "facts": "Checked the 1993 launch, designer, first reference, sizes, movement and the Genta quote against Monochrome. Width, thickness, glass and water resistance come from the European Watch Company listing. Corrected the thickness from 14.3 to 14.2 mm and the photo author to Eternalsleeper, from the Commons upload history. Licence confirmed: CC BY 3.0.",
+  "views": "Back and side were drawn from European Watch Company photos of ref. 26170ST, the successor with the same case shape. The watch in the photo is a ref. 25721ST, so both views now count as drawn from a related watch.",
+  "facts": "Checked the 1993 launch, designer, first reference, sizes, movement and the Genta quote against Monochrome. Width, thickness, glass and water resistance come from the European Watch Company listing. Corrected the thickness from 14.3 to 14.2 mm and the photo author to Eternalsleeper, from the Commons upload history. Licence confirmed: CC BY 3.0. The watch in the photo matches a dealer photo of ref. 25721ST.OO.1000ST.07: white dial, outlined numerals, grey small dials, bracelet. Size, thickness, water resistance and years now come from the maker's own AP Chronicles page for ref. 25721.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The exact reference of the watch in the photo is not known. It is probably an early 25721ST. The specs are from the later 26170ST, which has the same 42 mm case.",
+   "Back and side were drawn from photos of the later ref. 26170ST, not of the ref. 25721ST shown in the photo."
+  ],
+  "notes": [
    "Family is set to royal-oak, to match watch 4."
   ]
  },

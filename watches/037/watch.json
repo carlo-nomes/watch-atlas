@@ -139,7 +139,7 @@
   }
  ],
  "views": {
-  "back": "A smooth round gold back that screws on. Its edge has fine ridges all around, like the ring on the front. No lettering shows. No photo of the back of an eight-sided Oyster was found. The drawing follows photos of the cushion-shaped Oyster of the same years, and an auction text that describes a milled-edge screw back on the eight-sided one.",
+  "back": "A smooth round gold back that screws on. Its edge has fine ridges all around, like the ring on the front. No lettering shows. No straight photo of the closed back of an eight-sided Oyster was found. An auction photo of one with its back taken off shows the same ridged edge on the loose back. The rest follows photos of the cushion-shaped Oyster of the same years.",
   "side": "A flat eight-sided case between two ridged rings, one on the front and one on the back. The large round crown sits at 3 and thin wire loops hold the strap. The thickness of 9.5 mm is an estimate.",
   "basis": {
    "back": "research",
@@ -172,7 +172,8 @@
   },
   "thickness_mm": {
    "v": 9.5,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Hand-wound, calibre 10 1/2, 15 jewels",
@@ -183,7 +184,7 @@
    "src": 4
   }
  },
- "story": "Rolex brought out the Oyster in 1926. The ring on the front, the back and the crown all screw down onto the case, which keeps out water and dust. It is often called the first waterproof wristwatch, and it was named after the shellfish. The first Oysters came in two shapes, eight-sided and cushion. The eight-sided one was dropped after a few years. On 21 October 1927 the swimmer Mercedes Gleitze carried a gold Oyster around her neck during a Channel swim. She was pulled from the cold water after more than ten hours without reaching the shore, but the watch had stayed dry. A month later Rolex used the story in an advertisement on the front page of the Daily Mail. The screwed case and crown became the base of later Rolex watches.",
+ "story": "Rolex brought out the Oyster in 1926. The ring on the front, the back and the crown all screw down onto the case, which keeps out water and dust. It is often called the first waterproof wristwatch, and it was named after the shellfish. The first Oysters came in two shapes, eight-sided and cushion. The eight-sided one was dropped after a few years. On 21 October 1927 the swimmer Mercedes Gleitze carried a gold Oyster around her neck during a Channel swim. She was pulled from the cold water after more than ten hours without reaching the shore, but the watch had stayed dry. A month later Rolex used the story in an advertisement on the front page of the Daily Mail. Which watch she wore is not fully certain. In 2025 Sotheby’s offered an eight-sided gold Oyster engraved with her name and that date.",
  "lookalikes": [
   {
    "id": 4,
@@ -199,8 +200,8 @@
   }
  ],
  "price": {
-  "range": "€1,500–6,000",
-  "covers": "1920s original",
+  "range": "€5,000–10,000",
+  "covers": "gold eight-sided originals from the 1920s, based on a dealer price of 2019 and an auction result of 2026",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -245,18 +246,19 @@
   {
    "title": "Sotheby’s, The Companion Oyster of Mercedes Gleitze",
    "url": "https://www.sothebys.com/en/buy/auction/2025/important-watches-part-i-ge2504/the-companion-oyster-mercedes-gleitze-rolex-oyster"
+  },
+  {
+   "title": "Antiquorum, octagonal Oyster, about 1926, lot 195",
+   "url": "https://catalog.antiquorum.swiss/en/lots/rolex-oyster-lot-387-195"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "No photo of the back or side of the eight-sided version was found, so no change. Auction texts confirm a milled-edge screw back and a screw-down crown. Basis stays research.",
+  "views": "No photo of the back or side of the eight-sided version was found, so no change. Auction texts confirm a milled-edge screw back and a screw-down crown. Basis stays research. An auction photo of an eight-sided example with the back removed confirms the ridged edge of the back. Still no straight photo of the closed back or the side.",
   "facts": "Width, calibre and the two first case shapes checked on the Vintage Gold Watches listing. Screwed ring, back and crown and the name checked on aBlogtoWatch. Wire lugs and milled back checked on the Christie’s lot. The 1927 swim and the advertisement checked on Bob’s Watches and the Sotheby’s lot. Photo author and licence confirmed on Wikimedia Commons.",
   "open": [
-   "Back and side are still drawn without a photo of this exact version.",
-   "Thickness is an estimate.",
-   "It is not known for sure which Oyster Gleitze carried, according to one source.",
-   "The hands are filed as pencil. They are thin blue needles.",
-   "The price range may be low for a gold eight-sided example. It was not rechecked."
+   "The back and side are drawn without a straight photo of the eight-sided version.",
+   "The hands are filed as pencil. They are thin blue needles."
   ],
   "by": "care pass",
   "date": "2026-12-26"

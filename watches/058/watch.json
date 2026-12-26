@@ -49,7 +49,7 @@
   },
   {
    "name": "Glass",
-   "text": "Glass over the dial. A period leaflet for a sister model lists sapphire. Only a thin edge shows.",
+   "text": "Glass over the dial. A period leaflet for a sister model lists sapphire, and so does an auction listing of ref. 4266. Only a thin edge shows.",
    "at": [
     61,
     101
@@ -150,10 +150,10 @@
   }
  ],
  "views": {
-  "back": "Probably a solid steel back held by four screws in the corners. This follows a later model of the same family, which has a window. The engraving is an estimate.",
+  "back": "Solid steel back held by four screws in the corners. A flat six-sided panel fills the middle. QUARTZ CHRONOMETER and a number are engraved at its top, and three more lines at its bottom, drawn as bars.",
   "side": "Probably about 9 mm thick. The steel case is thin and slopes down to the bracelet. The gold ring lies on top in two layers: a round base and the octagon. Small gold crown without guards.",
   "basis": {
-   "back": "estimate",
+   "back": "photo",
    "side": "research"
   }
  },
@@ -178,11 +178,13 @@
  "specs": {
   "width_mm": {
    "v": 34.0,
-   "src": 3
+   "src": 3,
+   "note": "Measured by a seller. The maker's figure for ref. 4266 is 35 mm."
   },
   "thickness_mm": {
    "v": 9.0,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate. One auction listing of a ref. 4266 gives 10 mm."
   },
   "movement": {
    "v": "Quartz, calibre 705",
@@ -221,8 +223,8 @@
   }
  ],
  "price": {
-  "range": "€7,000–17,000",
-  "covers": "pre-owned to new, steel",
+  "range": "€3,000–6,000",
+  "covers": "pre-owned steel and gold ref. 4266, from one auction estimate and one dealer price",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -264,18 +266,18 @@
  ],
  "review": {
   "front": "Checked against photos, no change. Compared with two pictures of the 1975 two-tone model.",
-  "views": "No photo of the back or a straight side of the 1975 model found. Back and side stay as before: back an estimate, side from research.",
-  "facts": "Launch year, calibre, frequency, dial text and two-tone build checked in Revolution and The 1916 Company. Name origin and in-house design from Swisswatches. Width and weight from a seller of a 1970s example.",
+  "views": "No photo of the back or a straight side of the 1975 model found. Back and side stay as before: back an estimate, side from research. Doubts pass: the seller page of the 1970s watch opened again. Its photos show the back, so the back was redrawn from them: four corner screws, a six-sided panel and lettering, no round part. The side photo there is small and angled, so the side stays from research.",
+  "facts": "Launch year, calibre, frequency, dial text and two-tone build checked in Revolution and The 1916 Company. Name origin and in-house design from Swisswatches. Width and weight from a seller of a 1970s example. Doubts pass: width, glass and thickness compared with the maker's sizes in The 1916 Company and with an auction listing of ref. 4266.",
   "open": [
-   "The back is still an estimate. It follows a later model.",
-   "Thickness is an estimate.",
-   "The dealer page with photos of the 1970s example could not be opened this time.",
-   "The old text said plastic glass. A period leaflet for mod. 4265/2 lists sapphire, so the part text now says that. Not confirmed for ref. 4266.",
-   "One forum post credits Gérald Genta with the design. Swisswatches and The Hour Glass say in-house.",
-   "Revolution calls the ring hexagonal. Photos show eight sides."
+   "The side is drawn from research and one small seller photo. The thickness is an estimate."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "The dealer page with photos of the 1970s example could not be opened in the care pass. It opened in the doubts pass.",
+   "Revolution calls the ring hexagonal. Photos show eight sides.",
+   "One forum post credits Gérald Genta with the design. Swisswatches and The Hour Glass say in-house. The story says so."
+  ]
  },
  "collections": [],
  "also_similar": [

@@ -237,11 +237,11 @@
   }
  ],
  "price": {
-  "range": "From about €38,000",
-  "covers": "pre-owned, first series",
+  "range": "€400,000–640,000",
+  "covers": "pre-owned ref. 5650G: a market estimate from December 2026 and an auction result from May 2026; converted from dollars and Hong Kong dollars",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.phillips.com/detail/patek-philippe/234085"
  },
  "photo": null,
  "sources": [
@@ -258,26 +258,32 @@
    "url": "https://www.europeanwatch.com/watch/patek-philippe-5650g-001-advanced-research-5650g-aquanaut-travel-48298"
   },
   {
-   "title": "Patek Philippe, Aquanaut Travel Time 5650G",
-   "url": "https://patek.com/en/company/news/patek-philippe-advanced-research-aquanaut-travel-time-ref-5650g"
-  },
-  {
    "title": "Exploring the Patek Philippe Aquanaut, Sotheby’s",
    "url": "https://www.sothebys.com/en/articles/exploring-the-patek-philippe-aquanaut"
+  },
+  {
+   "title": "WatchCharts, market price of the Aquanaut Travel Time 5650G",
+   "url": "https://watchcharts.com/watch_model/22562-patek-philippe-aquanaut-travel-time-5650-advanced-research-5650g/overview"
+  },
+  {
+   "title": "Phillips Hong Kong, May 2026: ref. 5650G-001",
+   "url": "https://www.phillips.com/detail/patek-philippe/234085"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against the back photo at European Watch Company, no change.",
-  "facts": "Size, thickness, water resistance, calibre, number made and the two new ideas checked at Monochrome. 1997 launch, first reference and the 2007 model checked at Sotheby’s. Photo licence checked on Commons.",
+  "views": "Checked against the back photo and the two angled side photos at European Watch Company, no change. No straight side photo was found.",
+  "facts": "Size, thickness, water resistance, calibre, number made and the two new ideas checked at Monochrome. 1997 launch, first reference and the 2007 model checked at Sotheby’s. Photo licence checked on Commons. Price of ref. 5650G checked at WatchCharts and Phillips.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The drawn watch is the 2017 special version, not the 1997 original, while the price covers the first series.",
-   "The Commons photo looks like a picture of a printed page, although it is marked as the uploader’s own work.",
-   "Side heights are estimates from angled photos.",
-   "Family: could share a slug with the Nautilus (5) if a nautilus family is wanted.",
-   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+   "Side heights are estimates from angled photos; no straight side photo was found."
+  ],
+  "notes": [
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot, although it was marked as the uploader’s own work.",
+   "Family is set to nautilus, shared with the Nautilus (5).",
+   "The old price covered the first series; it now covers the drawn ref. 5650G.",
+   "A source listed twice was removed."
   ]
  },
  "collections": [],

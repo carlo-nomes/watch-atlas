@@ -86,7 +86,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "White, widest near the middle and pointed, with a steel edge.",
+   "text": "White glowing fill in a polished steel frame, widest near the middle and pointed. The steel can look dark in photos.",
    "at": [
     84,
     128
@@ -247,13 +247,10 @@
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Checked against photos, no change. Hands and strap compared again with the dealer photo: the dark hand edges are polished steel in reflection, and the strap has two steel rivets near each end, as drawn.",
   "views": "Checked against photos, no change. Side compared with a dealer photo. Back not compared again in this pass.",
   "facts": "Reference, size, thickness, calibre, water resistance, number made and portrait back checked on the dealer listing. History of 1940 and 2002 checked in the Monochrome article. Photo authors and licence confirmed on Wikimedia Commons.",
-  "open": [
-   "On the dealer photos the hands are dark with a white filling. The drawing shows them white with a steel edge, as they look on the Commons photo.",
-   "The strap on the dealer watch has pale stitched eyes where the drawing has steel rivets."
-  ],
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

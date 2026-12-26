@@ -32,10 +32,9 @@
 <path d="M138.33 77.98L145.67 76.02" fill="none" stroke="#15171c" stroke-width="1.2" stroke-linejoin="round" />
 <circle cx="142" cy="203" r="4" fill="#d3d6d9" stroke="#15171c" stroke-width="1.1" />
 <path d="M139.82 199.89L144.18 206.11" fill="none" stroke="#15171c" stroke-width="1.2" stroke-linejoin="round" />
-<circle cx="100" cy="140" r="60" fill="#bdc2c6" stroke="#15171c" stroke-width="1.5" />
-<circle cx="100" cy="140" r="57" fill="#d3d6d9" stroke="#15171c" stroke-width="0.9" />
-<path d="M59.3 116.5A47 47 0 0 1 140.7 116.5" fill="none" stroke="#9da3a9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M136 170.21A47 47 0 0 1 64 170.21" fill="none" stroke="#9da3a9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M84 134H116M88 144H112" fill="none" stroke="#9da3a9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 88H136L153 140L137 188H63L47 140Z" fill="#d3d6d9" stroke="#15171c" stroke-width="1.1" stroke-linejoin="round" />
+<text x="100" y="101" font-size="5.4" font-weight="normal" letter-spacing=".7" fill="#7d838a" stroke="none">QUARTZ</text>
+<text x="100" y="108" font-size="5.4" font-weight="normal" letter-spacing=".7" fill="#7d838a" stroke="none">CHRONOMETER</text>
+<path d="M88 113.5H112M82 171H118M67 177.5H133M86 184H114" fill="none" stroke="#9da3a9" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 
 </svg>

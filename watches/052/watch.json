@@ -228,7 +228,7 @@
  ],
  "price": {
   "range": "€4,000–14,000",
-  "covers": "pre-owned to new",
+  "covers": "from a pre-owned 2013 model to the new Ingenieur of 2023. The 2013 model cost €5,950 new",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -253,16 +253,20 @@
   {
    "title": "IWC Ingenieur IW323902, European Watch Company",
    "url": "https://www.europeanwatch.com/watch/iwc-iw323902-ingenieur-black-dial-ss-ss-52027"
+  },
+  {
+   "title": "IWC Ingenieur Automatic ref. 3239 reviewed, Monochrome",
+   "url": "https://monochrome-watches.com/iwc-ingenieur-automatic-ref-3239-reviewed/"
   }
  ],
  "review": {
   "front": "Fixed: the date window was black with white figures. It is now white with black figures, as on the dealer photos and our own photo.",
   "views": "Checked against photos, no change. The back with eight notches and the side match the dealer photos.",
-  "facts": "Size, thickness, water resistance, calibre, glass and magnetic protection checked against the 2013 launch text. Photo licence confirmed on Wikimedia Commons (EMore98, CC BY-SA 4.0).",
+  "facts": "Size, thickness, water resistance, calibre, glass and magnetic protection checked against the 2013 launch text. Photo licence confirmed on Wikimedia Commons (EMore98, CC BY-SA 4.0). Launch price checked in Monochrome's 2013 review.",
   "open": [
    "The drawing shows the 2013 model, not the 1976 Ingenieur SL named in the title.",
-   "The ring is tagged plain. The five holes could also be read as screws by a beginner.",
-   "No source found for the year the 2013 model left the catalogue."
+   "The ring is tagged plain. A beginner could read its five holes as screws.",
+   "We found no source for the year the 2013 model left the catalogue."
   ],
   "by": "care pass",
   "date": "2026-12-26"

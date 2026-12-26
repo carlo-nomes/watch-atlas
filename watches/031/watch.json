@@ -184,7 +184,8 @@
   },
   "lug_to_lug_mm": {
    "v": 45,
-   "src": 3
+   "src": 3,
+   "note": "Measured on the steel version of the same re-edition."
   },
   "water_resistance_m": {
    "v": 50,
@@ -258,10 +259,8 @@
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Size, thickness, calibre, water resistance and see-through back checked on the dealer listing. Designer, year, name and production numbers checked in two articles. Photo author and licence confirmed on Wikimedia Commons.",
+  "facts": "Size, thickness, calibre, water resistance and see-through back checked on the dealer listing. Designer, year, name and production numbers checked in two articles. Photo author and licence confirmed on Wikimedia Commons. The maker’s page was opened again. It gives the same width, thickness, calibre, water resistance and see-through back.",
   "open": [
-   "The maker page in the sources was not reopened in this pass.",
-   "The 45 mm lug to lug figure comes from a review of the steel version, which shares the case.",
    "Whether to group this watch with the Overseas as one family is left open."
   ],
   "by": "care pass",

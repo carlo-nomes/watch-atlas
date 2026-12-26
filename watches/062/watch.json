@@ -121,7 +121,7 @@
   },
   {
    "name": "Seconds hand",
-   "text": "Thin, straight and white, from a white centre cap.",
+   "text": "Thin, straight and white, from a white centre cap. This is the hand of the earliest watches. Later ones have a small glowing dot near the tip.",
    "at": [
     78,
     163
@@ -233,9 +233,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–20,000",
-  "covers": "pre-owned to vintage ref. 1655",
-  "estimate": false,
+  "range": "$15,000–25,000",
+  "covers": "Sotheby's estimate for a ref. 1655 in 2026. Fine examples have sold for more: 35,560 Swiss francs at Phillips in 2023 and 60,480 at Christie's in 2022",
+  "estimate": true,
   "date": "2026-12",
   "link": ""
  },
@@ -248,19 +248,33 @@
   {
    "title": "European Watch Company, Explorer II 1655",
    "url": "https://www.europeanwatch.com/watch/rolex-1655-explorer-ii-1655-50246"
+  },
+  {
+   "title": "Phillips, Rolex ref. 1655 Explorer II, about 1974",
+   "url": "https://www.phillips.com/detail/rolex/CH080223/114"
+  },
+  {
+   "title": "Sotheby's, Rolex ref. 1655 Explorer II, 2026",
+   "url": "https://www.sothebys.com/en/buy/auction/2026/important-watches/reference-1655-explorer-ii-a-stainless-steel"
+  },
+  {
+   "title": "Christie's, Rolex Explorer II ref. 1655, 2022",
+   "url": "https://christies.com.cn/en/lot/lot-6394725"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Compared again with an untouched watch of about 1974 at Phillips: the dial layout, the cream markers and the hands match. The seconds hand is the straight one of the earliest watches; the Phillips watch and the dealer watch have the later hand with a dot. This is now said in the parts list.",
   "views": "Checked against photos, no change.",
   "facts": "Checked size, thickness, calibre, years, glass, water resistance and how the 24-hour hand works against Monochrome and the dealer listing. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The dealer watch has a later bracelet and service dial and hands, so small dial details may differ from an untouched 1655.",
-   "The Commons photo looks like a picture of a printed page, although it is listed as the uploader's own work. Worth a second look before publishing.",
-   "Family: could share a slug such as explorer with watch 25.",
-   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+  "open": [],
+  "notes": [
+   "The dealer watch has a later bracelet and a service dial and hands. The drawing was compared with an untouched 1655 in this pass.",
+   "The Commons photo looked like a picture of a printed page, although it was listed as the uploader's own work. It is no longer used.",
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot.",
+   "Family is set to explorer, the same as watch 25.",
+   "Price before this pass was €5,000–20,000, too low for a ref. 1655."
   ]
  },
  "collections": [],

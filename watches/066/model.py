@@ -64,6 +64,6 @@ if __name__=='__main__':
     back(66,'',a)
     info(66,basis=dict(back='photo',side='photo'),thickness_mm=15.5,width_mm=45,
      back='A black ring with six slotted screws around a large window. It shows a dark movement with a wide open winding weight, a bright round hub and a big spoked wheel at the top. Lettering is shown as bars.',
-     side='Thick and built in layers, like a sandwich: black ceramic, a darker middle, black ceramic, then the gold ring. Two round pushers and a thick ridged crown stick out on the right. The ear on the left has a sunken panel. The thickness is probably about 15.5 mm.',
+     side='Thick and built in layers, like a sandwich: black ceramic, a darker middle, black ceramic, then the gold ring. Two round pushers and a thick ridged crown stick out on the right. The ear on the left has a sunken panel. About 15.5 mm thick, as listed for a sister version with the same case.',
      sources=[dict(title='European Watch Company, Big Bang Unico 45 mm ceramic 411.CX.1189',url='https://www.europeanwatch.com/watch/hublot-411cx1189vrusb16-unico-usain-bolt-ceramic-black-skeleton-l-66936')],front_corrected='')
     sheet(66,parts)

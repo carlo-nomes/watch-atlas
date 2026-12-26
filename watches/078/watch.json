@@ -187,11 +187,13 @@
  "specs": {
   "width_mm": {
    "v": 41,
-   "src": 2
+   "src": 2,
+   "note": "Another dealer lists 45 mm, without saying how it was measured."
   },
   "thickness_mm": {
    "v": 14.4,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate, measured on a side photo."
   },
   "movement": {
    "v": "Automatic chronograph, calibre 6139",
@@ -226,11 +228,11 @@
   }
  ],
  "price": {
-  "range": "€550–700",
-  "covers": "vintage",
+  "range": "About €1,000",
+  "covers": "vintage ref. 6139-6002 from 1971 at a dealer, now sold; converted from dollars",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.craftandtailored.com/products/1971-seiko-chronograph-ref-6139-6002-pogue-1"
  },
  "photo": {
   "file": "photo.jpg",
@@ -253,14 +255,15 @@
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "May 1969 launch, the disputed first, Pogue’s purchase and the Skylab 4 flight checked at Craft & Tailored and Analog:Shift. The 41 mm case checked at Analog:Shift. Photo licence checked on Commons.",
+  "facts": "May 1969 launch, the disputed first, Pogue’s purchase and the Skylab 4 flight checked at Craft & Tailored and Analog:Shift. The 41 mm case checked at Analog:Shift. Photo licence checked on Commons. Price checked at Craft & Tailored. No source with the thickness was found.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Craft & Tailored lists 45 mm for the case, Analog:Shift 41 mm; 45 mm is probably measured over the pushers or top to bottom.",
-   "Thickness comes from measuring a side photo, not from a source.",
-   "Collection first-of-kind was not set, because the claim to the first automatic chronograph is disputed.",
-   "The Zenith El Primero (19) makes the same claim for 1969."
+   "Not placed in the group of recognised firsts, because the claim to the first automatic chronograph is disputed."
+  ],
+  "notes": [
+   "The Zenith El Primero (19) makes the same claim to the first automatic chronograph for 1969; the story says the claim is disputed.",
+   "The old price range of 550 to 700 euros was lower than the price in the watch’s own source."
   ]
  },
  "collections": [

@@ -178,15 +178,18 @@
  "specs": {
   "width_mm": {
    "v": 39,
-   "src": 1
+   "src": 1,
+   "note": "Size of the modern reissue. No sizes for the 1986 original were found."
   },
   "thickness_mm": {
    "v": 10.5,
-   "src": 4
+   "src": 4,
+   "note": "Size of the modern reissue, from a review. Timex lists 11 mm."
   },
   "lug_to_lug_mm": {
    "v": 46.5,
-   "src": 4
+   "src": 4,
+   "note": "Size of the modern reissue."
   },
   "water_resistance_m": {
    "v": 100,
@@ -217,11 +220,11 @@
   }
  ],
  "price": {
-  "range": "About €100–130",
-  "covers": "new reissue",
-  "estimate": true,
+  "range": "€115",
+  "covers": "new reissue, maker's price",
+  "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://timex.eu/products/timex-ironman-8-lap-39mm-synthetic-strap-watch-tw5m54300"
  },
  "photo": {
   "file": "photo.jpg",
@@ -247,17 +250,19 @@
   {
    "title": "aBlogtoWatch, Timex Ironman 8 Lap",
    "url": "https://ablogtowatch.com/watch-review-timex-ironman-8-lap-gray-shades"
+  },
+  {
+   "title": "Timex Europe: Ironman 8-Lap 39 mm, TW5M54300",
+   "url": "https://timex.eu/products/timex-ironman-8-lap-39mm-synthetic-strap-watch-tw5m54300"
   }
  ],
  "review": {
   "front": "Checked against the Commons photo part by part, no change.",
   "views": "Back and side were drawn from photos of the reissue. Not checked again against new photos, no change.",
-  "facts": "Checked the 1984 and 1986 history, designer, price and Clinton link against Wikipedia and Gear Patrol. Sizes come from Gear Patrol and aBlogtoWatch and are those of the reissue. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by HuckleCat.",
+  "facts": "Checked the 1984 and 1986 history, designer, price and Clinton link against Wikipedia and Gear Patrol. Sizes come from Gear Patrol and aBlogtoWatch and are those of the reissue. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by HuckleCat. Price is the euro price on Timex's European shop in December 2026, where the watch was out of stock.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Sizes are those of the modern reissue. No sizes for the 1986 original were found.",
-   "The price was changed. It is the reissue's 119 US dollars turned into euros, not a checked euro price.",
    "The grey case is filed under 'another colour'. It could also be filed as black, after its front."
   ]
  },

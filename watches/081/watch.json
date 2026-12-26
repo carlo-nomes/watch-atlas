@@ -15,8 +15,8 @@
   "The big onion crown at 3 and the small latch near 4, which opens the hinged back."
  ],
  "facts": {
-  "ring": "Turning ring, 1 to 15 with 15-30-45 between",
-  "markers": "Roman numerals, plus 15 to 180 inside",
+  "ring": "Turning ring, blue 1 to 15 with 15-30-45 between",
+  "markers": "Black Roman numerals, plus blue 15 to 180 inside",
   "hands": "Blued, with an open circle near the tip",
   "small_dials": "None, but a turning disc in the centre",
   "date": "None",
@@ -33,7 +33,7 @@
   },
   {
    "name": "Ring",
-   "text": "Steel ring that turns both ways. Bold 1 to 15, with small 15 30 45 between them. The lower numbers are flipped so you can read them. Fine notches at the edge.",
+   "text": "Steel ring that turns both ways. Bold blue 1 to 15, with small dark 15 30 45 between them. The lower numbers are flipped so you can read them. Fine notches at the edge.",
    "at": [
     165,
     165
@@ -65,7 +65,7 @@
   },
   {
    "name": "Degree numbers",
-   "text": "15 to 180 in steps of 15, upright, just inside the Roman numerals. Each hour stands for 15 degrees.",
+   "text": "Blue numbers 15 to 180 in steps of 15, upright, just inside the Roman numerals. Each hour stands for 15 degrees.",
    "at": [
     60,
     140
@@ -105,7 +105,7 @@
   },
   {
    "name": "Seconds hand",
-   "text": "Thin black centre hand, with a dark arrow shape on its short tail.",
+   "text": "Thin blue centre hand, with a small arrow shape on its short tail.",
    "at": [
     80,
     160
@@ -131,7 +131,7 @@
   },
   {
    "name": "Band",
-   "text": "Dark brown crocodile-pattern leather. The band is an estimate, as the photo does not show it.",
+   "text": "Dark brown crocodile-pattern leather, as on the maker's photo.",
    "at": [
     100,
     25
@@ -139,7 +139,7 @@
   },
   {
    "name": "Join",
-   "text": "Strap on a pin between long steel lugs, with a visible gap. Also an estimate.",
+   "text": "Strap on a pin between long steel lugs, with a visible gap.",
    "at": [
     100,
     60
@@ -189,7 +189,8 @@
   },
   "movement": {
    "v": "Automatic, calibre L699",
-   "src": 3
+   "src": 3,
+   "note": "Longines gives a power reserve of 46 hours, one dealer 42 hours."
   },
   "reference": {
    "v": "L2.678.4.11.0",
@@ -212,9 +213,9 @@
   }
  ],
  "price": {
-  "range": "€2,500–6,000",
-  "covers": "modern version",
-  "estimate": true,
+  "range": "€5,950",
+  "covers": "new, the drawn steel version, maker's list price in Belgium",
+  "estimate": false,
   "date": "2026-12",
   "link": ""
  },
@@ -249,15 +250,15 @@
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Compared with the maker's straight photo of ref. L2.678.4.11.0. The numbers 1 to 15 on the ring, the degree numbers and the seconds hand were changed from dark to blue. The brown alligator strap between the lugs matches.",
   "views": "Checked against photos, no change. The dealer photo of the open back confirms the hinged lid, its latch beside the crown and the window under it.",
   "facts": "Width, water resistance and glass checked on the Longines page. Thickness, calibre and the back checked on the European Watch Company listing. History checked on Wikipedia and aBlogtoWatch. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The dealer example has blue numbers on the ring and dial. The drawing uses dark ones, as on the Commons photo and the current model.",
-   "The strap and the join are still an estimate.",
-   "Longines gives a power reserve of 46 hours, the dealer 42 hours."
+  "open": [],
+  "notes": [
+   "The dealer example and the maker's photo both show blue numbers on the ring and dial. The Commons photo shows dark ones.",
+   "Strap and join were an estimate until this pass. They now follow the maker's photo."
   ]
  },
  "collections": [

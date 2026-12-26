@@ -188,15 +188,16 @@
   },
   "thickness_mm": {
    "v": 11.85,
-   "src": 6
+   "src": 5
   },
   "water_resistance_m": {
    "v": 50,
-   "src": 6
+   "src": 5
   },
   "movement": {
    "v": "Hand-wound tourbillon, calibre RM001, about 70 hours of running time",
-   "src": 3
+   "src": 3,
+   "note": "One watch database lists 50 hours."
   },
   "reference": {
    "v": "RM 001",
@@ -228,10 +229,10 @@
  ],
  "price": {
   "range": "€200,000–500,000",
-  "covers": "rarely sold",
+  "covers": "at auction; one sold for about €250,000 in 2017",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.phillips.com/detail/RICHARD-MILLE/HK080117/1031"
  },
  "photo": null,
  "sources": [
@@ -252,24 +253,25 @@
    "url": "https://www.analogshift.com/products/richard-mille-rm-002-tourbillon"
   },
   {
-   "title": "Italian Watch Spotter, Richard Mille RM 001 Tourbillon",
-   "url": "https://italianwatchspotter.com/richard-mille-rm001-tourbillon/?lang=en"
-  },
-  {
    "title": "Hourstriker, RM 001",
    "url": "https://www.hourstriker.com/database/richard-mille-rm-01-tourbillon-rm-001-2561"
+  },
+  {
+   "title": "Phillips: Richard Mille RM001, lot 1031, Hong Kong 2017",
+   "url": "https://www.phillips.com/detail/RICHARD-MILLE/HK080117/1031"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Back checked against a photo of an RM 001, side against an angled photo, no change.",
-  "facts": "Checked year, 17 pieces, white gold case of 38 by 45 mm, maker of the movement, 70 hours, launch price and the successors against Italian Watch Spotter and Chronos. Thickness and 50 m come from Hourstriker only.",
+  "facts": "Checked year, 17 pieces, white gold case of 38 by 45 mm, maker of the movement, 70 hours, launch price and the successors against Italian Watch Spotter and Chronos. Thickness and 50 m come from Hourstriker only. Price checked against a Phillips sale of 2017: 2.06 million Hong Kong dollars for piece number 11.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Hourstriker gives 50 hours of running time, the other sources about 70. 70 is used.",
-   "The movement layout on front and back is simplified.",
-   "Price range is an estimate. The last auction result found is 281,250 Swiss francs in 2016."
+  "open": [],
+  "notes": [
+   "The movement layout on front and back is simplified. The parts text says so.",
+   "An earlier pass noted an auction result of 281,250 Swiss francs in 2016. The Sotheby's page hides its results, so this was not confirmed again.",
+   "A source that was listed twice was removed. Hourstriker is now source 5."
   ]
  },
  "collections": [

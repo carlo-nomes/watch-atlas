@@ -123,7 +123,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "Large grooved crown at 4, set in a notch of the case. It locks with a turn and does not screw down. No pushers.",
+   "text": "Large grooved crown at 4, set in a notch of the case. A detailed review says it locks with a turn and does not screw down. One dealer calls it a screw-down crown. No pushers.",
    "at": [
     162,
     176
@@ -247,10 +247,6 @@
   {
    "title": "Analog:Shift, Seiko 6105-8110",
    "url": "https://www.analogshift.com/products/seiko-diver-captain-willard-single-owner-as09201"
-  },
-  {
-   "title": "WatchProSite, 6105-8110 review",
-   "url": "https://www.watchprosite.com/digest/seiko-6105-8110-sla033-diver-review/"
   }
  ],
  "review": {
@@ -260,9 +256,11 @@
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The photo licence does not allow commercial use. Check this before the site carries adverts or is used commercially.",
-   "Analog:Shift calls the crown screw-down, the WatchProSite review says it only locks with a turn. The review is followed.",
-   "The 6309 and SKX007 descend from this watch. No family slug is set, because it needs one choice for all Seiko divers in the set."
+   "The photo licence (CC BY-NC-SA) does not allow commercial use. Check this before the site carries adverts."
+  ],
+  "notes": [
+   "Family is set to seiko-diver, shared with watch 77.",
+   "A source that was listed twice was removed."
   ]
  },
  "collections": [

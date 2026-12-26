@@ -24,8 +24,8 @@ curve=smooth([(57,25),(68,23),(80,19.5),(92,14.5),(101,9),(110,2),(118,-6),(127,
 parts+=Bracelet(curve,lin([(60,40),(90,39.5),(97,37.5),(144,37.5)]),11,ST,SL,None,F,[0,1,2,3,4,5,6,7,8],joints=(94,109,125)).parts()
 if __name__=='__main__':
     back(61,'0-5 9-15',plate(40,61,95,15)+P('M85 212V233M115 212V233M85 47V68M115 47V68','none',.8,LIN)+oyster_back(57,53,110,74.6,69))
-    info(61,basis=dict(back='research',side='photo'),thickness_mm=13.0,width_mm=38,
-     back='Solid steel back that screws down, with a finely milled edge all around. The middle is plain polished steel without visible lettering. No screws and no window.',
+    info(61,basis=dict(back='photo',side='photo'),thickness_mm=13.0,width_mm=38,
+     back='Solid steel back that screws down, with a finely milled edge all around. The middle is plain steel without lettering: a flat centre with a sloped zone around it. No screws and no window. Auction photos show the back taken off, with its outside up.',
      side='Probably about 13 mm thick with the domed glass; the thickness is an estimate. The black ring has a milled steel edge, drawn a little coarser than it is. The long lugs slope down and have a small pin hole near the tip. The crown at 3 has no guards.',
      sources=[dict(title='Amsterdam Vintage Watches, Rolex Milgauss 6541',url='https://amsterdamvintagewatches.com/shop/rolex-milgauss-6541/'),dict(title='Phillips, Rolex ref. 6541 Milgauss',url='https://phillips.com/detail/rolex/CH080123/25')],front_corrected='')
     sheet(61,parts)

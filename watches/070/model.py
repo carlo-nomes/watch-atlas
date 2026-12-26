@@ -73,8 +73,8 @@ if __name__=='__main__':
     a+=C(3.2,'#77797e',.7)
     back(70,'',a)
     info(70,basis=dict(back='photo',side='photo'),thickness_mm=12.0,width_mm=40,
-     back='A round gold rim around a wide window. Inside turns a steel ring with small gold rivets, joined by clear glass to a riveted hub, so it seems to float. Below it is a grey striped movement with a golden balance wheel, whose place is an estimate. The four round windows stick out behind the rim.',
-     side='A slim round body with a flat plate on top. The four riveted windows stand on it like portholes, each with its own height; the time window is the tallest. The riveted crown is at 3, and round plates at the strap ends hold the pins. The thickness of about 12 mm was measured on a photo.',
+     back='A round gold rim around a wide window. Inside turns a steel ring with small gold rivets, joined by clear glass to a riveted hub, so it seems to float. Below it is a grey striped movement. Its golden balance wheel shows through an opening between the hub and the crown side. The four round windows stick out behind the rim.',
+     side='A slim round body with a flat plate on top. The four riveted windows stand on it like portholes, each with its own height; the time window is the tallest. The riveted crown is at 3, and round plates at the strap ends hold the pins. Drawn about 12 mm thick, as measured on a photo; Phillips gives about 10 mm.',
      sources=[dict(title='Quill & Pad, Why I Bought It: Vianney Halter Antiqua',url='https://quillandpad.com/2016/07/30/bought-vianney-halter-antiqua/'),dict(title='A Collected Man, Antiqua in platinum',url='https://www.acollectedman.com/products/vianney-halter-antiqua-antiqua-perpetual-calendar')],
      front_corrected='Drawn again from photos: places and sizes of the four windows, round gold lobes without rivets, plates with rivets beside the strap, crown exactly at 3, letters that follow the circle, leap year as 1, 2, 3, IV.')
     json.dump({"facts":{"crown_buttons":"Riveted crown at 3, no buttons"},

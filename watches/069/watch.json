@@ -7,7 +7,7 @@
  "type": "high-watchmaking",
  "tagline": "Two balances beating in sympathy",
  "family": "",
- "version": "earlier version, probably red gold, black dial",
+ "version": "black mother-of-pearl dial, red gold, 40 mm, made for the retailer Sincere in 2006",
  "summary": "A round red gold watch with two complete clocks side by side on a black dial. Each silver clock has a small seconds dial that overlaps its lower part, like a figure eight. A gold power scale curves between them. The main crown sits at the top, between the lugs.",
  "identify": [
   "Two identical clocks side by side, and a crown at 12.",
@@ -62,7 +62,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black and shiny. The listed version is mother-of-pearl, but in the photo it looks plain black. Small dark screws hold the parts. Gold bars stand in for the lettering: two straight, two curved along the bottom.",
+   "text": "Black mother-of-pearl. It looks plain black until light falls on it at an angle. Small dark screws hold the parts. Gold bars stand in for the lettering: two straight, two curved along the bottom.",
    "at": [
     100,
     152
@@ -126,7 +126,7 @@
   },
   {
    "name": "Power gauge",
-   "text": "Gold numbers 0 to 40 in an arc between the dials, with a dark hand that is hard to see.",
+   "text": "Gold numbers 0 to 40 in an arc between the dials, with a dark hand that is hard to see. The numbers are hours of power left.",
    "at": [
     104,
     100
@@ -155,11 +155,11 @@
   }
  ],
  "views": {
-  "back": "A gold rim with six screws and raised lettering, shown as bars, around a large window. The movement is a mirror image left and right: two big toothed wheels at the top and two golden balance wheels side by side at the bottom.",
-  "side": "Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4.",
+  "back": "A gold rim with six screws and raised lettering, shown as bars, around a large window. The movement is a mirror image left and right: two big toothed wheels at the top and two golden balance wheels side by side at the bottom. This is the silver-coloured brass movement of the first watches. The 2006 watch drawn on the front has a rose gold movement with one large plate at the top.",
+  "side": "Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4. Drawn from an earlier rose gold watch with the same case design.",
   "basis": {
-   "back": "photo",
-   "side": "photo"
+   "back": "research",
+   "side": "research"
   }
  },
  "traits": {
@@ -186,16 +186,19 @@
  },
  "specs": {
   "width_mm": {
-   "v": 38,
-   "src": 3
+   "v": 40,
+   "src": 4,
+   "note": "The first watches of this model were 38 mm."
   },
   "thickness_mm": {
    "v": 8.8,
-   "src": 3
+   "src": 3,
+   "note": "Listed for an earlier rose gold watch with a salmon dial."
   },
   "movement": {
-   "v": "Hand-wound, calibre 1499, two balance wheels, 40 hours of power",
-   "src": 3
+   "v": "Hand-wound, calibre 1499.2 in rose gold, two balance wheels, 40 hours of power",
+   "src": 4,
+   "note": "Earlier watches have calibre 1499 in brass. The 40 hours come from a dealer listing of such a watch."
   },
   "made": {
    "v": "2000 to 2019 with the crown at 12",
@@ -218,11 +221,11 @@
   }
  ],
  "price": {
-  "range": "€215,000–11.8 million",
-  "covers": "at auction",
+  "range": "CHF 441,000–$3.69 million",
+  "covers": "two auction results at Phillips for this black mother-of-pearl edition of ten watches, in 2022 and 2025",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.phillips.com/detail/fp-journe/226437"
  },
  "photo": {
   "file": "photo.jpg",
@@ -244,19 +247,31 @@
   {
    "title": "European Watch Company, Chronometre a Resonance 38 mm rose gold",
    "url": "https://www.europeanwatch.com/watch/fp-journe-resonance-brass-chronometre-resonance-18k-rose-38mm-bra-51191"
+  },
+  {
+   "title": "Phillips, F.P. Journe Chronomètre à Résonance, black mother-of-pearl, Geneva 2022",
+   "url": "https://www.phillips.com/detail/f.p.-journe/164546"
+  },
+  {
+   "title": "Phillips, F.P. Journe Chronomètre à Résonance, black mother-of-pearl, New York 2025",
+   "url": "https://www.phillips.com/detail/fp-journe/226437"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change.",
-  "facts": "Checked size, thickness, calibre, power reserve, what each crown does and the history against the dealer listing and the European Watch Company review. Photo author and licence confirmed on Flickr.",
+  "views": "Compared with Phillips photos of the black mother-of-pearl watch of 2006. The front matches. The back does not: it was drawn from an earlier watch with a brass movement, and the 2006 watch has a rose gold movement with a different layout. Not redrawn in this pass, so the back and side now count as drawn from a related watch.",
+  "facts": "Checked size, thickness, calibre, power reserve, what each crown does and the history against the dealer listing and the European Watch Company review. Photo author and licence confirmed on Flickr. Later pass: the version was pinned down with two Phillips lots. Phillips says a black dial in a pink gold case was otherwise not made before 2010, so the photographed watch with its mother-of-pearl dial fits the edition of ten made for Sincere in 2006.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The exact version in the photo is uncertain: its title says mother-of-pearl dial, but it looks black. Metal is probably red gold.",
-   "The dealer listing says 38 mm in the text and 40 mm in its table; 38 mm is used.",
-   "The photo licence is CC BY-NC 2.0: free, but not for commercial use.",
-   "The power gauge runs 0 to 40, read as hours."
+   "The back shows the silver-coloured movement of the first watches. The 2006 watch drawn here has a rose gold movement that looks different.",
+   "The side was drawn from an earlier rose gold watch, not from this exact version.",
+   "The photo licence is CC BY-NC 2.0: free, but not for commercial use."
+  ],
+  "notes": [
+   "The dealer listing of the earlier rose gold watch says 38 mm in the text and 40 mm in its table. The width now follows Phillips: 40 mm for the 2006 watch.",
+   "The power gauge runs 0 to 40. The dealer listing confirms 40 hours of power.",
+   "Price before this pass was €215,000–11.8 million at auction. No source for 11.8 million was found."
   ]
  },
  "collections": [],

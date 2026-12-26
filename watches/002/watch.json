@@ -192,7 +192,8 @@
   },
   "movement": {
    "v": "Hand-wound, calibre 1861",
-   "src": 3
+   "src": 3,
+   "note": "A 1997 example of this reference is listed with calibre 861, the version that came before calibre 1861."
   },
   "reference": {
    "v": "3570.50",
@@ -261,9 +262,9 @@
   "facts": "Sizes, calibre, glass and water resistance checked on the European Watch Company listing. History checked on Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The European Watch Company page lists the movement once as automatic and once as manual wind; calibre 1861 is hand-wound.",
-   "A 1997 example on Craft and Tailored is listed with calibre 861, so the calibre depends on the year."
+  "open": [],
+  "notes": [
+   "The European Watch Company page lists the movement once as automatic and once as manual wind; calibre 1861 is hand-wound."
   ]
  },
  "collections": [

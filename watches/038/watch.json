@@ -206,15 +206,15 @@
    "src": 3
   },
   "made": {
-   "v": "Until 2008",
-   "src": 2
+   "v": "About 1988 to 2008",
+   "src": 5
   },
   "glass": {
    "v": "Flat sapphire, no magnifier",
    "src": 2
   }
  },
- "story": "Rolex introduced the Sea-Dweller in 1967 as a deeper-diving sibling of the Submariner, which was then rated to 200 metres. It was made for divers who live for days in pressure chambers filled with a helium mix. Helium creeps into a watch. When the pressure outside drops again, the gas inside can push the glass off. The answer was a small one-way valve in the case side that lets the helium out. The idea is credited to the US Navy diver Robert Barth. Divers of the French firm COMEX have been issued Sea-Dwellers since 1977. The version drawn here, reference 16600, is rated to 1,220 metres and was made until 2008. The date has no magnifier, which is the quickest way to tell it from a Submariner. The much larger Deepsea followed in 2008.",
+ "story": "Rolex introduced the Sea-Dweller in 1967 as a deeper-diving sibling of the Submariner, which was then rated to 200 metres. It was rated to 610 metres, a few early test pieces to 500. It was made for divers who live for days in pressure chambers filled with a helium mix. Helium creeps into a watch. When the pressure outside drops again, the gas inside can push the glass off. The answer was a small one-way valve in the case side that lets the helium out. The idea is credited to the US Navy diver Robert Barth. Divers of the French firm COMEX have been issued Sea-Dwellers since 1977. The version drawn here, reference 16600, is rated to 1,220 metres and was made until 2008. The date has no magnifier, which is the quickest way to tell it from a Submariner. The much larger Deepsea followed in 2008.",
  "lookalikes": [
   {
    "id": 1,
@@ -264,17 +264,18 @@
   {
    "title": "Rolex Sea-Dweller, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Rolex_Sea-Dweller"
+  },
+  {
+   "title": "Rolex Sea-Dweller 16600 buying guide, Bob’s Watches",
+   "url": "https://www.bobswatches.com/rolex-blog/watch-review/rolex-sea-dweller-16600-buying-guide.html"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Fixed: the edge of the ring had 48 teeth. It now has 60 finer ones, counted on the dealer photo.",
   "views": "Checked against photos, no change. Front compared with a dealer photo. Back and side not compared again.",
   "facts": "Size, thickness, calibre and depth rating checked on the dealer listing. Sapphire glass without magnifier and the end of production checked on WatchGuys. History of 1967, the valve and COMEX checked on Wikipedia. Photo author and licence confirmed on Wikimedia Commons.",
   "open": [
-   "The first year of reference 16600 is not in the sources. One dealer page gives 1997 to 1998, which is probably wrong.",
-   "Wikipedia gives both 610 m and 500 m for the first model, so no figure is quoted.",
-   "Filed in the submariner family because it began as a deeper version of that watch. It is sold as its own line.",
-   "The real ring edge has many more, finer teeth than drawn."
+   "Filed in the submariner family because it began as a deeper version of that watch. It is sold as its own line."
   ],
   "by": "care pass",
   "date": "2026-12-26"

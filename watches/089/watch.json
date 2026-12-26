@@ -187,6 +187,11 @@
   "reference": {
    "v": "027/3701.02",
    "src": 1
+  },
+  "glass": {
+   "v": "Sapphire",
+   "src": 1,
+   "note": "As listed by the dealer for this reference. The older ref. 027/3701.00 has a domed plastic glass."
   }
  },
  "story": "Max Bill was a designer trained at the Bauhaus. He began to design for the German maker Junghans in the 1950s, and his kitchen clock with a timer is in the collection of the Museum of Modern Art. His first wristwatches for Junghans came out in 1961, and more followed. The style is plain: thin numerals, fine lines, slim hands and almost no rim around the dial. Junghans, based in Schramberg in the south-west of Germany, still makes watches after his designs, and according to Wikipedia they are among its best sellers. The drawn watch is the small hand-wound version of 34 mm, which is based on those 1961 watches. It is 9 mm high, and the domed glass takes up a good part of that.",
@@ -205,9 +210,9 @@
   }
  ],
  "price": {
-  "range": "€600–1,500",
-  "covers": "new",
-  "estimate": true,
+  "range": "€1,175",
+  "covers": "new, maker's list price for ref. 27/3701.02",
+  "estimate": false,
   "date": "2026-12",
   "link": ""
  },
@@ -221,11 +226,7 @@
  },
  "sources": [
   {
-   "title": "Exquisite Timepieces: Max Bill hand-winding 027/3701.02",
-   "url": "https://www.exquisitetimepieces.com/collections/34mm-watches/products/junghans-max-bill-hand-winding-027-3701-02"
-  },
-  {
-   "title": "Exquisite Timepieces, Max Bill hand-winding 027/3701.02 (side and back photos)",
+   "title": "Exquisite Timepieces: Max Bill hand-winding 027/3701.02 (sizes, side and back photos)",
    "url": "https://www.exquisitetimepieces.com/collections/34mm-watches/products/junghans-max-bill-hand-winding-027-3701-02"
   },
   {
@@ -235,18 +236,27 @@
   {
    "title": "Wikipedia: Junghans",
    "url": "https://en.wikipedia.org/wiki/Junghans"
+  },
+  {
+   "title": "Junghans: max bill Handaufzug (list prices)",
+   "url": "https://junghans.de/en/collection/watches-all/junghans-max-bill/max-bill-handaufzug/"
+  },
+  {
+   "title": "Watchard: Max Bill Handaufzug 027/3701.00 (older version with plastic glass)",
+   "url": "https://watchard.com/junghans-max-bill-handaufzug-027-3701-00-men-s-watch"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Not checked again. Left as drawn from the earlier dealer photos.",
+  "views": "Compared with the dealer's straight photos of the back and the side. The smooth domed back with two small holes, the high domed glass and the short bent lugs match.",
   "facts": "Size, thickness, water resistance, calibre and solid back checked on the Exquisite Timepieces listing. History checked on Wikipedia. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The dealer lists a sapphire glass. Many Max Bill watches have a domed plastic glass, so the glass is left out of the specs.",
-   "The numerals are drawn in a plain font. The real ones are rounder.",
-   "Sources 1 and 2 are the same page."
+   "The numerals are drawn in a plain font. The real ones are rounder."
+  ],
+  "notes": [
+   "Sources 1 and 2 were the same page. One entry was removed."
   ]
  },
  "collections": [],

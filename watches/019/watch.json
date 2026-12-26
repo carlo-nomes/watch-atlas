@@ -174,8 +174,7 @@
    "date",
    "stopwatch",
    "pushers",
-   "see-through-back",
-   "inner-ring"
+   "see-through-back"
   ],
   "band": "steel-bracelet",
   "band_colour": "steel",
@@ -189,7 +188,8 @@
   },
   "thickness_mm": {
    "v": 12.6,
-   "src": 1
+   "src": 4,
+   "note": "One dealer rounds this to 13 mm. The side views are drawn at 13 mm."
   },
   "lug_to_lug_mm": {
    "v": 47,
@@ -262,17 +262,20 @@
   {
    "title": "European Watch Company, El Primero A384 Revival",
    "url": "https://www.europeanwatch.com/watch/zenith-03a384400-21m384-el-primero-a384-revival-ss-ladder-bracele-52007"
+  },
+  {
+   "title": "GPHG: El Primero A384 Revival, technical sheet",
+   "url": "https://gphg.org/en/watches/el-primero-50th-anniversary-a-384-revival"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Size, water resistance, movement and reference checked on the dealer listing. Thickness and lug-to-lug length from Two Broke Watch Snobs. History checked on Worn & Wound. Photo author and licence confirmed on Wikimedia Commons.",
+  "facts": "Size, water resistance, movement and reference checked on the dealer listing. Thickness checked on the GPHG sheet. Lug-to-lug length from Two Broke Watch Snobs. History checked on Worn & Wound. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Thickness: 12.6 mm in one review, 13 mm at the dealer. The model is drawn at 13 mm.",
-   "The speed scale lies under the glass, so traits.ring is 'none' and 'inner-ring' is listed as a feature."
+   "The speed scale is printed on the dial, under the glass. So the watch is filed as having no ring."
   ]
  },
  "collections": [],

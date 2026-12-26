@@ -172,7 +172,8 @@
   },
   "reference": {
    "v": "7661 C701",
-   "src": 3
+   "src": 3,
+   "note": "Two dealers write 7661 C701. SJX writes 7761 C701."
   },
   "made": {
    "v": "1979 to the late 1980s",
@@ -180,7 +181,8 @@
   },
   "weight_g": {
    "v": 130,
-   "src": 5
+   "src": 5,
+   "note": "With the full bracelet. Another dealer weighs 127 g. The weight depends on the bracelet length."
   }
  },
  "story": "The Polo came out in 1979. According to Monochrome it grew from a talk between Yves Piaget and Efraim Grinberg, who sold Piaget watches in New York. Other sports watches with a built-in bracelet were mostly steel. This one was made entirely of gold. Polished ridges run across the bracelet, the case and the dial without a break, so the watch reads as one striped band. Inside is the quartz calibre 7P of 1976, then the thinnest quartz movement in the world, which keeps the case flat. The actress Ursula Andress was among its wearers. It sold very well through the 1980s and was dropped late in that decade. In 2024 Piaget brought the design back as the larger Polo 79.",
@@ -231,10 +233,8 @@
  "review": {
   "front": "Fixed: the two hands were too wide. They are now slim, as on dealer and maker photos. Dial dots kept: photos show versions with and without dots.",
   "views": "Checked against photos, no change. Back with four screws and the crown, and the 6 mm side, match the dealer photos.",
-  "facts": "Width, thickness, length and weight from a dealer listing of ref. 7661 C701. Movement and launch story from SJX and Monochrome.",
+  "facts": "Width, thickness, length and weight from a dealer listing of ref. 7661 C701. Movement and launch story from SJX and Monochrome. Doubts pass: reference spelling and weight checked again at both dealers and SJX.",
   "open": [
-   "SJX writes the reference as 7761 C701, dealers as 7661 C701. We use the dealer form.",
-   "Weight depends on bracelet length. Two dealers give 127 g and 130 g.",
    "Case shape is tagged round. The outline is stepped and almost eight-sided.",
    "Band is tagged built-in-bracelet. Gold-bracelet would also fit."
   ],

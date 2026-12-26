@@ -33,7 +33,7 @@
   },
   {
    "name": "Ring",
-   "text": "Steel ring that turns, with a coarse toothed edge. The inner scale shows minutes in black, from 5 to 55. Drawn with 30 teeth, which is an estimate.",
+   "text": "Steel ring that turns, with a coarse toothed edge. The inner scale shows minutes in black, from 5 to 55. It has 30 teeth, one for every two minutes.",
    "at": [
     49,
     140
@@ -183,7 +183,8 @@
   },
   "thickness_mm": {
    "v": 13.0,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Automatic, ETA",
@@ -198,7 +199,7 @@
    "src": 5
   }
  },
- "story": "Doxa began this project in 1964 under product manager Urs Eschle, who chose to start from scratch. Tests in Lake Neuchâtel showed that orange stayed the easiest colour to read down to about 30 metres, so the dial became orange. The ring carries two scales taken from the US Navy dive tables. Set at the start of a dive, it shows how long a diver may stay at each depth without decompression stops. Doxa says it invented this ring in 1966, and a United States patent was filed in April 1967. The diver Claude Wesly helped, and Jacques Cousteau's company US Divers planned to sell the watch in America. Monochrome calls it the first watch made for sport divers. The first thin case lasted about a year before a thicker one replaced it.",
+ "story": "Doxa began this project in 1964 under product manager Urs Eschle. Tests in Lake Neuchâtel showed that orange stayed the easiest colour to read down to about 30 metres, so the dial became orange. The ring carries two scales taken from the US Navy dive tables. Set at the start of a dive, it shows how long a diver may stay at each depth without decompression stops. Doxa says it invented this ring in 1966, and a United States patent was filed in April 1967. The diver Claude Wesly helped, and Jacques Cousteau's company US Divers planned to sell the watch in America. Monochrome calls it the first watch made for sport divers. Monochrome says it was shown at the Basel fair in 1966 and sold from 1967, the year dealers give as its start.",
  "lookalikes": [
   {
    "id": 50,
@@ -215,7 +216,7 @@
  ],
  "price": {
   "range": "€1,500–2,700",
-  "covers": "modern version",
+  "covers": "the modern SUB 300 reissue, no price found for a 1967 watch",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -246,12 +247,9 @@
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. Back and bracelet ends match the dealer photos of a 1967 watch.",
-  "facts": "Case width, movement type and glass checked against the dealer listing and Monochrome. Ring patent and dive table origin checked on the maker page. Thickness is our own measurement on a photo.",
+  "facts": "Case width, movement type and glass checked against the dealer listing and Monochrome. Ring patent and dive table origin checked on the maker page. Thickness is our own measurement on a photo. Ring teeth counted on a dealer photo: one for every two minutes, so 30. First showing checked in Monochrome (Basel 1966, on sale 1967).",
   "open": [
-   "Thickness is an estimate, no source lists it.",
-   "The number of ring teeth (30) is an estimate.",
-   "Sources disagree on the first showing: Monochrome says Basel 1966, dealers say 1967.",
-   "Case shape is tagged tonneau, dealers call it a cushion case."
+   "Case shape is tagged barrel. Dealers call it a cushion case."
   ],
   "by": "care pass",
   "date": "2026-12-26"

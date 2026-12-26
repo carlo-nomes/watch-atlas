@@ -150,7 +150,7 @@
  ],
  "views": {
   "back": "The hinged gold cover is drawn open and hangs below as a narrow strip. Behind it a glass shows the gold-coloured movement. Two steel wheels at the top wind the two springs, and a square hole between them takes the key. A large steel balance wheel turns at the bottom.",
-  "side": "Slim for a pocket watch, about a fifth as thick as it is wide. A band of fine engraved lines runs around the edge between two smooth rims. The loop is a round ring that widens where it meets the case. There is no crown and no button. The cover is drawn closed here. The thickness is an estimate from an angled photo.",
+  "side": "Slim for a pocket watch, about a fifth as thick as it is wide. A smooth polished band runs around the middle of the edge, with a narrow band of fine engraving on each side of it. The loop is a round ring that widens where it meets the case. There is no crown and no button. The cover is drawn closed here. The thickness is an estimate.",
   "basis": {
    "back": "photo",
    "side": "estimate"
@@ -182,11 +182,13 @@
  "specs": {
   "width_mm": {
    "v": 62.5,
-   "src": 2
+   "src": 2,
+   "note": "SJX gives 62 mm."
   },
   "thickness_mm": {
    "v": 13,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Wound by key, two gear trains, double-wheel escapement, 32 hours",
@@ -213,8 +215,8 @@
   }
  ],
  "price": {
-  "range": "£3.6 million",
-  "covers": "sold at auction in 2019",
+  "range": "About €4 million",
+  "covers": "sold at auction in 2019 for 3.6 million pounds; converted from pounds at the rate of that time",
   "estimate": false,
   "date": "2026-12",
   "link": "https://watchesbysjx.com/2019/07/george-daniels-space-traveller-record-price.html"
@@ -234,14 +236,6 @@
    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2017/watches-sale-l17054/lot.121.html"
   },
   {
-   "title": "SJX Watches, a detailed look at the Space Traveller I",
-   "url": "https://watchesbysjx.com/2019/06/07"
-  },
-  {
-   "title": "Sotheby's 2019, lot 143",
-   "url": "https://sothebys.com/en/auctions/ecatalogue/2019/masterworks-of-time-l19077/lot.143.html"
-  },
-  {
    "title": "SJX Watches, 2017 article with straight photos of the second watch",
    "url": "https://watchesbysjx.com/2017/08/sothebys-to-sell-most-expensive-george-daniels-watch-again.html"
   },
@@ -256,13 +250,15 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Back checked against the SJX movement photo, no change. No straight side photo was found, so the side stays an estimate.",
+  "views": "Back checked against the SJX movement photo, no change. Fixed: a close SJX photo of the case edge shows a smooth polished band in the middle with engraved bands at both sides; the drawing had it the other way round. No straight side photo was found, so the thickness stays an estimate.",
   "facts": "Year, size, functions, key winding, the name and the story of the second watch checked at Sotheby’s and SJX. The 2019 price checked at SJX. Daniels’s dates and number of watches checked on Wikipedia.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Thickness is an estimate; the sources only call the case fairly slim.",
-   "The side view, with its engraved band, is not confirmed by a straight photo."
+   "The side view is an estimate: no source gives the thickness and no straight side photo was found."
+  ],
+  "notes": [
+   "Two sources listed twice were removed."
   ]
  },
  "collections": [

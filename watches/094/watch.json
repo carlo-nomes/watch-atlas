@@ -147,10 +147,10 @@
   }
  ],
  "views": {
-  "back": "A steel ring with eight small screws around a window. The window shows a striped silver weight that swings, silver plates with a few red stones and a gold balance wheel at the lower right. The photo shows the 41 mm model with the same kind of movement, so small details may differ.",
+  "back": "A steel ring with eight small screws around a window. The window shows a striped silver weight that swings, silver plates with a few red stones and a gold balance wheel at the lower right. The drawing follows a straight photo of the 41 mm model with the same kind of movement. An angled dealer photo of the 35 mm model shows the same layout, a screwed ring around a window with the weight behind it, but small details may differ.",
   "side": "Fairly slim, about a quarter as thick as it is wide. A plain side with a wide sloped ring on top. The bracelet hangs on a bar with rounded caps at each end. A small link below the crown holds its cap.",
   "basis": {
-   "back": "photo",
+   "back": "research",
    "side": "photo"
   }
  },
@@ -203,7 +203,7 @@
    "src": 4
   }
  },
- "story": "Cartier launched the Pasha in 1985 as a round, sporty watch in yellow gold, 38 mm wide. That was unusual for a house known for the rectangular Tank and the square Santos. The design is usually credited to Gérald Genta, who also drew the Royal Oak and the Nautilus. The story goes that Louis Cartier made a waterproof watch for the Pasha of Marrakesh in the 1930s, but there is no hard evidence for that watch. The look is certain: a screw cap over the crown, held by a small chain, four large numerals and a square track inside a round dial. Cartier relaunched the Pasha in 2020 in 41 and 35 mm, with its own automatic movement and a see-through back.",
+ "story": "Cartier launched the Pasha in 1985 as a round, sporty watch in yellow gold, 38 mm wide. That was unusual for a house known for the rectangular Tank and the square Santos. The design is usually credited to Gérald Genta, who also drew the Royal Oak and the Nautilus. Cartier itself does not name him; the credit comes from dealers and writers. The story goes that Louis Cartier made a waterproof watch for the Pasha of Marrakesh in the 1930s, but there is no hard evidence for that watch. The look is certain: a screw cap over the crown, held by a small chain, four large numerals and a square track inside a round dial. Cartier relaunched the Pasha in 2020 in 41 and 35 mm, with its own automatic movement and a see-through back.",
  "lookalikes": [
   {
    "id": 53,
@@ -245,18 +245,21 @@
   {
    "title": "Wempe, Pasha de Cartier 35 mm, WSPA0013",
    "url": "https://wempe.com/en-us/watches/cartier/pasha-de-cartier/pasha-de-cartier-35-mm-wspa0013?c=3760"
+  },
+  {
+   "title": "Prestige Time, pre-owned Pasha 35 mm WSPA0013, with angled photos of the side and back",
+   "url": "https://prestigetime.com/preowned/Cartier-Pasha-Automatic-35mm-WSPA0013-64468"
   }
  ],
  "review": {
   "by": "care pass",
   "date": "2026-12-26",
   "front": "Fixed: the three hands were black; they are now blue, as the seller describes them (blued steel, diamond-shaped) and as the photo suggests.",
-  "views": "Checked against the earlier photo basis, no change apart from the blue hands in every view.",
+  "views": "Searched again for the back of the 35 mm model. Found only an angled, unsharp dealer photo: screwed ring, window and swinging weight as drawn. No straight photo, so the back basis is now research. Side compared with a dealer photo, no change.",
   "facts": "History, the Genta credit and the 2020 relaunch checked on SwissWatchExpo. Size, thickness, movement, water resistance and hands checked on Wempe and Net-a-Porter. Photo licence checked on Commons.",
   "open": [
-   "The numerals have more curl on the real watch than in the drawing.",
-   "The back follows a photo of the 41 mm model.",
-   "Cartier itself does not name Genta; the credit comes from dealers and writers."
+   "The four numerals curl more on the real watch than in the drawing.",
+   "The back follows a photo of the 41 mm model. We found no straight photo of the back of the 35 mm model."
   ]
  },
  "also_similar": [

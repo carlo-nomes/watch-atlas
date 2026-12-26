@@ -7,7 +7,7 @@
  "type": "chronograph",
  "tagline": "Named after a deadly Mexican road race",
  "family": "",
- "version": "ref. 2447S type, steel, silver dial",
+ "version": "ref. 2447S type, steel, silver dial, early dial of about 1964",
  "summary": "A round steel stopwatch watch with long, angular lugs and a very clean silver dial. Slim bars mark the hours and three small dials sit at 3, 6 and 9. The fine seconds scale is on a sloped ring at the edge, so the dial itself stays empty.",
  "identify": [
   "Long faceted lugs, plain dial, scale moved to the inner wall.",
@@ -16,7 +16,7 @@
  ],
  "facts": {
   "ring": "None, thin polished steel rim",
-  "markers": "Bars, doubled at 12, squares at 3, 6 and 9",
+  "markers": "Slim bars, doubled at 12, squares at 3, 6 and 9. Later dials have wider bars and dots",
   "hands": "Steel batons, thin black stopwatch hand",
   "small_dials": "Three: seconds at 9, minutes at 3, hours at 6",
   "date": "None",
@@ -75,7 +75,7 @@
   },
   {
    "name": "Hour markers",
-   "text": "Slim dark bars with a pale edge, doubled at 12. Small squares at 3, 6 and 9, outside the small dials.",
+   "text": "Slim dark bars with a pale edge, doubled at 12. Small squares at 3, 6 and 9, outside the small dials. Later dials of the same reference have wider bars with a dark stripe, and dots in place of the squares.",
    "at": [
     125,
     96
@@ -174,7 +174,8 @@
  "specs": {
   "width_mm": {
    "v": 36,
-   "src": 1
+   "src": 1,
+   "note": "European Watch Company lists the same reference as 35 mm."
   },
   "thickness_mm": {
    "v": 12.4,
@@ -246,13 +247,10 @@
   }
  ],
  "review": {
-  "front": "Checked against the Commons photo and European Watch Company photos of a 2447S, no change.",
+  "front": "Checked against the Commons photo of about 1964, which the drawing follows. A European Watch Company photo shows a later dial of the same reference, with wider bars and dots at 3, 6 and 9. No change.",
   "views": "The dealer photos show the back opened, so the closed back and the side were not checked again. No change.",
   "facts": "Checked the 1963 launch, the name, the scale ring and the 1969 and 1996 versions in Monochrome, and size, reference and movement at Craft and Tailored and European Watch Company. Photo licence confirmed.",
-  "open": [
-   "European Watch Company lists the same reference as 35 mm, other sources as 36 mm.",
-   "On the dealer photo the hour bars are a little shorter and wider than drawn, and 3, 6 and 9 have dots, not squares. The Commons photo shows squares."
-  ],
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

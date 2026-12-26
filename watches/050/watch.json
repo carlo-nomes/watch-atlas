@@ -202,11 +202,12 @@
    "src": 1
   },
   "made": {
-   "v": "From 1971",
-   "src": 1
+   "v": "From 1970 or 1971",
+   "src": 1,
+   "note": "Omega and Phillips give 1970. aBlogtoWatch gives 1971."
   }
  },
- "story": "Ploprof is short for plongeur professionnel, French for professional diver. Omega launched the Seamaster 600 in 1971 for people who work under water. According to aBlogtoWatch it cost twice as much as a Rolex Submariner. The case is milled from one block of steel. There is no separate back, and the movement comes out through the front. Every control is locked. The turning ring only moves while the red button is pressed, and the square crown at 9 sits behind a large nut. Rolex let helium escape through a valve. Omega tried to keep the gas out altogether, so the Ploprof has no valve. The diving company COMEX tested the watch, but its contract went to Rolex. The strange outline that came from all this makes the Ploprof easy to spot.",
+ "story": "Ploprof is short for plongeur professionnel, French for professional diver. Omega made the Seamaster 600 for people who work under water. Omega and Phillips date its launch to 1970, aBlogtoWatch to 1971. According to aBlogtoWatch it cost twice as much as a Rolex Submariner. The case is milled from one block of steel. There is no separate back, and the movement comes out through the front. Every control is locked. The turning ring only moves while the red button is pressed, and the square crown at 9 sits behind a large nut. Rolex let helium escape through a valve. Omega tried to keep the gas out altogether, so the Ploprof has no valve. The diving company COMEX tested the watch, but its contract went to Rolex. The strange outline that came from all this makes the Ploprof easy to spot.",
  "lookalikes": [
   {
    "id": 45,
@@ -223,7 +224,7 @@
  ],
  "price": {
   "range": "€5,000–13,000",
-  "covers": "vintage to new",
+  "covers": "vintage ref. 166.077",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -248,18 +249,29 @@
   {
    "title": "European Watch Company, Seamaster PloProf 166.077",
    "url": "https://www.europeanwatch.com/watch/omega-166077-vintage-seamaster-ploprof-600-mk1-ss-ss-22726"
+  },
+  {
+   "title": "Omega: The Seamaster at 70",
+   "url": "https://omegawatches.com/en-gb/stories/the-seamaster-at-70"
+  },
+  {
+   "title": "Phillips: Omega Seamaster 600 Ploprof prototype, 2025",
+   "url": "https://phillips.com/detail/omega/217049"
+  },
+  {
+   "title": "Care of Carl, pre-owned Seamaster Ploprof 600M ref. 166.077",
+   "url": "https://www.careofcarl.com/en/omega-pre-owned-seamaster-ploprof-600m"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Back and side were drawn from European Watch Company photos of ref. 166.077. Not checked again against new photos, no change.",
-  "facts": "Checked the name, sizes, movement, one-piece case, red button and crown lock against aBlogtoWatch and Revolution. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by EMore98.",
+  "facts": "Checked the name, sizes, movement, one-piece case, red button and crown lock against aBlogtoWatch and Revolution. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by EMore98. Launch year: Omega and Phillips give 1970, aBlogtoWatch 1971. Price checked against a dealer price of 7,100 euros for a 1972 watch and a 2023 auction estimate.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The year of this entry says 1970, but aBlogtoWatch gives 1971 for the launch.",
-   "Family is set to seamaster, to match watches 20 and 87.",
-   "The price range was not checked against current listings."
+  "open": [],
+  "notes": [
+   "Family is set to seamaster, to match watches 20 and 87."
   ]
  },
  "collections": [],

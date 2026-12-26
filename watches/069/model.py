@@ -50,9 +50,9 @@ if __name__=='__main__':
     a+=P('M95.5 120H104.5L101.8 136V166L100 169L98.2 166V136Z','#33363b',.9)+C(4,'#8a8d92',.9,y=139)
     a+=C(59,'none',1)
     back(69,'',a)
-    info(69,basis=dict(back='photo',side='photo'),thickness_mm=8.8,width_mm=38,
-     back='A gold rim with six screws and raised lettering, shown as bars, around a large window. The movement is a mirror image left and right: two big toothed wheels at the top and two golden balance wheels side by side at the bottom.',
-     side='Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4.',
+    info(69,basis=dict(back='research',side='research'),thickness_mm=8.8,width_mm=40,
+     back='A gold rim with six screws and raised lettering, shown as bars, around a large window. The movement is a mirror image left and right: two big toothed wheels at the top and two golden balance wheels side by side at the bottom. This is the silver-coloured brass movement of the first watches. The 2006 watch drawn on the front has a rose gold movement with one large plate at the top.',
+     side='Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4. Drawn from an earlier rose gold watch with the same case design.',
      sources=[dict(title='European Watch Company, Chronometre a Resonance 38 mm rose gold',url='https://www.europeanwatch.com/watch/fp-journe-resonance-brass-chronometre-resonance-18k-rose-38mm-bra-51191')],
      front_corrected='Lugs shortened, because a photo of the whole watch shows them about 12% shorter.')
     sheet(69,parts)

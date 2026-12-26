@@ -135,10 +135,10 @@
   }
  ],
  "views": {
-  "back": "A plain gold back without screws, notches or window. A wide polished slope surrounds a flat matt disc. It probably snaps on. Taken from a 1970s gold Museum Watch.",
-  "side": "Slim, probably about 7 mm. The back curves up to a rounded gold rim with a low glass on top. The thin lugs bend down a little, and a small crown sits at 3.",
+  "back": "A plain gold back without screws, notches or window. A wide polished slope surrounds a flat matt disc. A short line of lettering on the slope is drawn as a bar. It snaps on. Checked against a photo of a 1960s 14-carat example.",
+  "side": "Slim in the drawing, about 7 mm, after a 1970s gold example. A 1960s example was measured at 9 mm. The back curves up to a rounded gold rim with a low glass on top. The thin lugs bend down a little, and a small crown sits at 3.",
   "basis": {
-   "back": "research",
+   "back": "photo",
    "side": "research"
   }
  },
@@ -160,12 +160,14 @@
  },
  "specs": {
   "width_mm": {
-   "v": 33,
-   "src": 4
+   "v": 32.5,
+   "src": 1,
+   "note": "A 1960s 14-carat example. A 1970s example is 33 mm."
   },
   "thickness_mm": {
-   "v": 7,
-   "src": "est"
+   "v": 9,
+   "src": 1,
+   "note": "Measured by Fratello on a 1960s 14-carat example. The drawing follows a slimmer 1970s case."
   },
   "movement": {
    "v": "Hand-wound",
@@ -174,9 +176,13 @@
   "glass": {
    "v": "Acrylic",
    "src": 4
+  },
+  "lug_to_lug_mm": {
+   "v": 38,
+   "src": 1
   }
  },
- "story": "The designer Nathan George Horwitt drew this dial in 1947: all black, no numbers, and one gold dot at 12. The idea comes from a sundial, and according to WatchTime he said the dot stands for the sun at high noon. Around 1960 the Museum of Modern Art in New York took one of his watches into its collection, which gave the Museum Watch its name. Sources disagree on when Movado began to make it. Wikipedia and WatchTime say 1948. A detailed study by Fratello says Movado USA started in 1962 and paid Horwitt a share of the sales until 1971. Wikipedia adds that Movado settled with him in 1975 for 29,000 dollars. Movado still sells Museum watches today.",
+ "story": "The designer Nathan George Horwitt drew this dial in 1947: all black, no numbers, and one gold dot at 12. The idea comes from a sundial, and according to WatchTime he said the dot stands for the sun at high noon. In 1959 or 1960, depending on the source, the Museum of Modern Art in New York took one of his watches into its collection, which gave the Museum Watch its name. Sources disagree on when Movado began to make it. Wikipedia and WatchTime say 1948. A detailed study by Fratello says Movado USA started in 1962 and paid Horwitt a share of the sales until 1971. Wikipedia adds that Movado settled with him in 1975 for 29,000 dollars. Movado still sells Museum watches today.",
  "lookalikes": [
   {
    "id": 72,
@@ -193,7 +199,7 @@
  ],
  "price": {
   "range": "€300–1,000",
-  "covers": "new",
+  "covers": "new Museum watches today, not a 1960s gold one",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -223,14 +229,12 @@
  ],
  "review": {
   "front": "Checked against photos, no change. Checked against the dealer photos of a 1970s gold Museum Watch, which has a pale dial but the same case, lugs, hands and dot.",
-  "views": "Checked against photos, no change. The dealer's angled photo shows the same slim case and thin lugs. The back was not opened again.",
-  "facts": "Width, hand-wound movement and glass checked on the Analog:Shift listing of a 1970s watch. History checked on Wikipedia, WatchTime and Fratello.",
+  "views": "The back was compared with Fratello's photo of a 1960s 14-carat example: wide polished slope, flat disc, snap-on, a short line of lettering. A bar for that lettering was added. The side was compared with the 1970s dealer photo.",
+  "facts": "Width, hand-wound movement and glass checked on the Analog:Shift listing of a 1970s watch. History checked on Wikipedia, WatchTime and Fratello. Width, lug to lug and thickness of a 1960s example taken from Fratello.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Back and side come from a 1970s relative, not a 1960s watch.",
-   "Thickness is an estimate. Fratello measured 9 mm on a 1960s 14-carat example, probably with its domed glass. The drawing shows about 7 mm.",
-   "The Museum of Modern Art date is 1960 on Wikipedia and in Fratello, and 1959 in WatchTime.",
+   "The side follows a 1970s example and is drawn slimmer than the 9 mm measured on a 1960s watch.",
    "The markers trait is set to none. The single dot at 12 could also be read as dots."
   ]
  },

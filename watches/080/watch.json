@@ -180,7 +180,8 @@
   },
   "lug_to_lug_mm": {
    "v": 39.5,
-   "src": 2
+   "src": 2,
+   "note": "This is Tissot’s case length. One reviewer measured 44.6 mm lug to lug."
   },
   "water_resistance_m": {
    "v": 100,
@@ -223,11 +224,11 @@
   }
  ],
  "price": {
-  "range": "€200–800",
-  "covers": "pre-owned to new",
+  "range": "About €400",
+  "covers": "new, the drawn 40 mm quartz version with silver dial, 450 dollars at a dealer; converted from dollars",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://teddybaldassarre.com/products/prx-quartz-40mm-silver-on-bracelet"
  },
  "photo": null,
  "sources": [
@@ -251,15 +252,15 @@
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Width, length, thickness, weight, water resistance and price checked at Tissot. Movement, glass and bracelet checked at Two Broke Watch Snobs. The 1978 original and the 2021 return checked at WatchCharts. Photo licence checked on Commons.",
+  "facts": "Width, length, thickness, weight, water resistance and price checked at Tissot. Movement, glass and bracelet checked at Two Broke Watch Snobs. The 1978 original and the 2021 return checked at WatchCharts. Photo licence checked on Commons. The Tissot page opened is for a light green dial. A dealer page for the silver dial with rose gold hands, ref. T137.410.11.031.00, gives the same 40 mm and 10.4 mm. Price checked there.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Tissot gives 39.5 mm for the case length and WatchCharts 40 mm, but Two Broke Watch Snobs gives 44.6 mm lug to lug; the drawing follows Tissot.",
-   "Side heights are estimates from an angled photo.",
-   "The Commons photo looks like a picture of a printed page, although it is marked as the uploader’s own work.",
-   "The Tissot page opened is for a light green dial; the silver dial with rose gold hands shares the same case.",
-   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+   "Side heights are estimates from an angled photo; no straight side photo was found."
+  ],
+  "notes": [
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot, although it was marked as the uploader’s own work.",
+   "The old price range ran from pre-owned to new and also fitted the automatic version; it now covers the drawn quartz version."
   ]
  },
  "collections": [

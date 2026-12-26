@@ -148,7 +148,7 @@
  ],
  "views": {
   "back": "A gold back that screws in, with a finely toothed ring around it. A round window shows the movement: a grey half-round winding weight with a bearing in the middle, and a gold-coloured balance wheel. Curved bars stand for the lettering around the window.",
-  "side": "About 12.7 mm thick, with a slab of a case side that runs into the lugs. The ring has a finely toothed edge and the glass is slightly raised. The large crown at 3 has no guards.",
+  "side": "About 12.6 mm thick, with a slab of a case side that runs into the lugs. The ring has a finely toothed edge and the glass is slightly raised. The large crown at 3 has no guards.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -180,8 +180,9 @@
    "src": 1
   },
   "thickness_mm": {
-   "v": 12.7,
-   "src": 1
+   "v": 12.6,
+   "src": 5,
+   "note": "Tudor's figure. Dealers and reviews give 12.7 mm."
   },
   "water_resistance_m": {
    "v": 200,
@@ -192,15 +193,15 @@
    "src": 1
   },
   "reference": {
-   "v": "79018V",
-   "src": 2
+   "v": "M79018V-0006",
+   "src": 5
   },
   "glass": {
    "v": "Sapphire",
    "src": 1
   }
  },
- "story": "Tudor launched the Black Bay in 2012 as a new take on its early Submariner dive watches. In 2013 it won the Revival prize at the Grand Prix d'Horlogerie de Genève. The hour hand with its angular square, called the snowflake hand, comes from older Tudor Submariners. The smaller Black Bay 58 followed in 2018. It is named after 1958, the year of the first Tudor Submariner that was water-resistant to 200 metres. The version drawn here arrived in 2021. According to Professional Watches it was the first Tudor dive watch in 18-carat yellow gold and the first with a see-through back. The gold is matt, not shiny, and the dial and ring are green. Most Black Bays are steel.",
+ "story": "Tudor launched the Black Bay in 2012 as a new take on its early Submariner dive watches. In 2013 it won the Revival prize at the Grand Prix d'Horlogerie de Genève. The hour hand with its angular square, called the snowflake hand, comes from older Tudor Submariners. The smaller Black Bay 58 followed in 2018. It is named after 1958, the year of the first Tudor Submariner that was water-resistant to 200 metres. The gold watch arrived in 2021 on a strap. According to Professional Watches it was the first Tudor dive watch in 18-carat yellow gold and the first with a see-through back. The gold bracelet drawn here followed in 2024. The gold is matt, not shiny, and the dial and ring are green. Most Black Bays are steel.",
  "lookalikes": [
   {
    "id": 39,
@@ -220,8 +221,8 @@
   }
  ],
  "price": {
-  "range": "€2,800–5,000",
-  "covers": "pre-owned to new, steel",
+  "range": "about €37,000",
+  "covers": "new, yellow gold on the gold bracelet as drawn; maker's list price of 40,500 dollars, converted from dollars",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -250,17 +251,23 @@
   {
    "title": "Wikipedia: Tudor Watches",
    "url": "https://en.wikipedia.org/wiki/Tudor_Watches"
+  },
+  {
+   "title": "Tudor: Black Bay 58 18K on gold bracelet, M79018V-0006",
+   "url": "https://www.tudorwatch.com/en/watches/black-bay-58/m79018v-0006"
+  },
+  {
+   "title": "SJX: Tudor introduces the Black Bay 58 18K on a bracelet (2024)",
+   "url": "https://watchesbysjx.com/2024/04/tudor-black-bay-58-18k-bracelet.html"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against the earlier photos, no change. The see-through back is confirmed by two sources.",
-  "facts": "Size, thickness, water resistance, calibre and glass checked on the 1916 Company page. Gold, finish, screw-down crown and open back checked on Professional Watches. History checked on Wikipedia. Photo licence checked on Commons.",
+  "facts": "Size, thickness, water resistance, calibre and glass checked on the 1916 Company page. Gold, finish, screw-down crown and open back checked on Professional Watches. History checked on Wikipedia. Photo licence checked on Commons. Bracelet version, its reference, thickness and price checked on the Tudor page. Its 2024 launch checked on SJX.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The pages I opened describe the watch on a strap. The gold bracelet is drawn from the Commons photo, and I found no source for the year or reference ending of the bracelet version.",
-   "The price range covers steel Black Bays. This gold version costs far more: 16,800 dollars on a strap in 2021.",
    "Family left empty. A candidate is the Tudor Submariner (39), which the Black Bay reinterprets."
   ]
  },

@@ -176,11 +176,13 @@
  "specs": {
   "width_mm": {
    "v": 40,
-   "src": 4
+   "src": 1,
+   "note": "Revolution gives 41 mm for the launch watch."
   },
   "thickness_mm": {
    "v": 5.15,
-   "src": 4
+   "src": 1,
+   "note": "Revolution gives 5.25 mm for the launch watch."
   },
   "lug_to_lug_mm": {
    "v": 46,
@@ -207,7 +209,7 @@
    "src": 4
   }
  },
- "story": "Bulgari used the thin Octo Finissimo line to set one record after another. A tourbillon came in 2014 and a minute repeater in 2016. In 2017 this automatic version followed, presented as the thinnest automatic watch in the world. Its movement, calibre BVL 138, is only 2.23 mm thick. It winds itself with a small platinum weight set into the movement, where a full-size weight on top would add height. The whole watch is 5.15 mm thick. Case, crown, dial and bracelet are all sandblasted titanium, so everything has the same matt grey. That single colour and the round ring on a many-sided case make it easy to spot. Fabrizio Buonamassa, head of watch design at Bulgari, was responsible for the design.",
+ "story": "Bulgari used the thin Octo Finissimo line to set one record after another. A tourbillon came in 2014 and a minute repeater in 2016. In 2017 this automatic version followed, presented as the thinnest automatic watch in the world. Its movement, calibre BVL 138, is only 2.23 mm thick. It winds itself with a small platinum weight set into the movement. The whole watch is 5.15 mm thick. Case, crown, dial and bracelet are all sandblasted titanium, so everything has the same matt grey. That single colour and the round ring on a many-sided case make it easy to spot. The eight-sided Octo case goes back to a 2004 watch from the Gérald Genta brand, which belonged to Bulgari. Bulgari relaunched it under its own name in 2012. Fabrizio Buonamassa, head of watch design at Bulgari, was responsible for the design.",
  "lookalikes": [
   {
    "id": 4,
@@ -223,11 +225,11 @@
   }
  ],
  "price": {
-  "range": "€10,000–18,000",
-  "covers": "pre-owned to new",
+  "range": "€10,000–17,700",
+  "covers": "pre-owned to new. The maker lists this version at €17,700",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.bulgari.com/en-int/watches/mens-2/octo-finissimo-watch-titanium-grey-102713"
  },
  "photo": null,
  "sources": [
@@ -246,19 +248,24 @@
   {
    "title": "European Watch Company, Octo Finissimo 102713",
    "url": "https://www.europeanwatch.com/watch/bulgari-102713-bgo40c14ttxtauto-octo-finissimo-extra-thin-grey-bl-55679"
+  },
+  {
+   "title": "Webchronos, how the Bulgari Octo became the new Bulgari ambassador",
+   "url": "https://en.webchronos.net/iconic/23826/"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change.",
-  "facts": "Checked size, thickness, calibre, water resistance, glass, launch year and the record claims against the dealer listing, Deployant and Revolution.",
+  "facts": "Checked size, thickness, calibre, water resistance, glass, launch year and the record claims against the dealer listing, Deployant and Revolution. Size and thickness checked again on the maker's page in this pass. The origin of the Octo case was added from Webchronos.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Revolution gives 41 mm and 5.25 mm for the launch watch; the dealer and Deployant give 40 mm and 5.15 mm, used here.",
-   "The origin of the Octo shape was not in the sources opened, so it is left out.",
-   "Record claims are those of the maker at launch; thinner watches have appeared since.",
-   "Country is given as Italy for the maker; the watch itself is Swiss made."
+   "Country is Italy, the home of the maker. The watch itself is made in Switzerland."
+  ],
+  "notes": [
+   "Record claims are those of the maker at launch. The story says the watch was presented as the thinnest, so this is no longer listed as a doubt.",
+   "The maker's page gives 5.15 mm in its details and 5.00 mm in its description."
   ]
  },
  "collections": [],

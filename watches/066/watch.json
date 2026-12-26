@@ -159,7 +159,7 @@
  ],
  "views": {
   "back": "A black ring with six slotted screws around a large window. It shows a dark movement with a wide open winding weight, a bright round hub and a big spoked wheel at the top. Lettering is shown as bars.",
-  "side": "Thick and built in layers, like a sandwich: black ceramic, a darker middle, black ceramic, then the gold ring. Two round pushers and a thick ridged crown stick out on the right. The ear on the left has a sunken panel. The thickness is probably about 15.5 mm.",
+  "side": "Thick and built in layers, like a sandwich: black ceramic, a darker middle, black ceramic, then the gold ring. Two round pushers and a thick ridged crown stick out on the right. The ear on the left has a sunken panel. About 15.5 mm thick, as listed for a sister version with the same case.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -195,7 +195,8 @@
   },
   "thickness_mm": {
    "v": 15.5,
-   "src": "est"
+   "src": 2,
+   "note": "Listed for a sister version with the same 45 mm case, ref. 411.CX."
   },
   "movement": {
    "v": "Automatic flyback stopwatch, calibre HUB1242 Unico, 72 hours of power",
@@ -223,7 +224,7 @@
  ],
  "price": {
   "range": "€7,000–20,000",
-  "covers": "pre-owned to new",
+  "covers": "pre-owned to new. One dealer puts the market value of this version at about $14,200",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -257,9 +258,10 @@
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The thickness of about 15.5 mm is an estimate.",
-   "The photo licence is CC BY-NC 2.0: free, but not for commercial use.",
-   "The open dial is simplified to a few wheels."
+   "The photo licence is CC BY-NC 2.0: free, but not for commercial use."
+  ],
+  "notes": [
+   "The open dial is simplified to a few wheels. The parts list says so, so it is no longer listed as a doubt."
   ]
  },
  "collections": [],

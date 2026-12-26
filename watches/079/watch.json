@@ -230,11 +230,11 @@
   }
  ],
  "price": {
-  "range": "€100–400",
-  "covers": "new",
-  "estimate": true,
+  "range": "€90–200",
+  "covers": "new, ref. AW1620-81L: a dealer’s price and the list price; converted from dollars",
+  "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.nywatchstore.com/citizen-watch-aw1620-81l.html"
  },
  "photo": {
   "file": "photo.jpg",
@@ -265,13 +265,15 @@
  "review": {
   "front": "Fixed: the exact model was identified as ref. AW1620-81L from dealer photos. The date frame was drawn as four open corners; it is a closed white frame around a dark window, and is drawn so now. The rest matches a straight catalogue photo.",
   "views": "Fixed: found real photos of the back and an angled view of this reference. The back now has square notches at its edge, lettering around the rim and a round emblem in a ring of two curved words, drawn as a plain disc, instead of a guessed pressed-on back with a lip. In the side views the ring is now a drum with a straight wall and a flat top, and the glass is slightly domed. Basis changed from estimate to photo.",
-  "facts": "Size, thickness, lug to lug, water resistance, calibre, glass and price checked at Worn & Wound. Reference and bracelet checked at NY Watch Store. Eco-Drive dates and the cell under the dial checked on Wikipedia. Photo licence checked on Commons.",
+  "facts": "Size, thickness, lug to lug, water resistance, calibre, glass and price checked at Worn & Wound. Reference and bracelet checked at NY Watch Store. Eco-Drive dates and the cell under the dial checked on Wikipedia. Photo licence checked on Commons. Dealer price and list price checked at NY Watch Store.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Only one or two notches show in the back photo; six evenly spaced notches are an estimate, and whether the back screws down is not stated in a source.",
-   "No straight side photo was found; heights were judged from one angled dealer photo and the listed 11 mm.",
-   "The Commons photo does not name the model; the match with ref. AW1620-81L is by eye.",
+   "Only one or two notches show in the back photo. Six evenly spaced notches are an estimate, and no source says whether the back screws down.",
+   "No straight side photo was found. Heights were judged from one angled dealer photo and the listed 11 mm."
+  ],
+  "notes": [
+   "The Commons photo does not name the model. It matches the dealer photos of ref. AW1620-81L in dial, numerals, hands, date frame and bracelet.",
    "The watch carries 1995 as its year because that is when Eco-Drive started; the drawn model is from about 2020."
   ]
  },

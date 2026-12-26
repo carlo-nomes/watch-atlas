@@ -138,11 +138,11 @@
   }
  ],
  "views": {
-  "back": "A titanium ring with a finely toothed outer edge and six screws. Turning this ring winds the watch. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle.",
-  "side": "The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line.",
+  "back": "A titanium ring with a toothed outer edge and six screws. Turning this ring anticlockwise winds the watch; an engraved arrow shows the way. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle. Four small screws sit in two pairs between the lugs at one end, drawn at the 6 end. Lettering is shown as bars.",
+  "side": "The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line. The heights are worked out from angled photos.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -172,15 +172,17 @@
   },
   "thickness_mm": {
    "v": 11.7,
-   "src": 5
+   "src": 5,
+   "note": "aBlogtoWatch gives about 13 mm."
   },
   "water_resistance_m": {
    "v": 30,
    "src": 5
   },
   "movement": {
-   "v": "Automatic, calibre UN-250, 50 hours of power",
-   "src": 1
+   "v": "Automatic, calibre UN-250, 18,000 beats per hour, 50 hours of power",
+   "src": 1,
+   "note": "One site gives 21,600 beats per hour."
   },
   "reference": {
    "v": "2505-250",
@@ -211,9 +213,9 @@
   }
  ],
  "price": {
-  "range": "€18,000–70,000",
-  "covers": "pre-owned to new",
-  "estimate": true,
+  "range": "$50,900–55,000",
+  "covers": "pre-owned, from two dealers. New, it cost 95,000 Swiss francs in 2018",
+  "estimate": false,
   "date": "2026-12",
   "link": ""
  },
@@ -249,19 +251,31 @@
   {
    "title": "Monochrome, 20 years of the Ulysse Nardin Freak",
    "url": "https://monochrome-watches.com/in-depth-ulysse-nardin-freak-20-years-watchmaking-innovation/"
+  },
+  {
+   "title": "Luxury Bazaar, Freak Vision 2505-250",
+   "url": "https://www.luxurybazaar.com/product/ulysse-nardin-freak-vision-watch-2505-250"
+  },
+  {
+   "title": "Wristcheck, Freak Vision 2505-250",
+   "url": "https://wristcheck.com/buy/ulysse-nardin/freak-vision-tourbillon-platinum-blue-dial-45mm-2505-250"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. The back was only seen in a close-up of its centre.",
+  "views": "Back compared with two dealer photos of the whole back of ref. 2505-250, both a little turned. Fixed: the arrow now points anticlockwise, the way the ring is turned to wind, and the four small screws sit in two pairs between the lugs. No straight side photo was found.",
   "facts": "Checked size, thickness, reference, movement, water resistance and how it is set and wound against GPHG, Escapement Magazine and aBlogtoWatch. History checked against Monochrome. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Thickness: GPHG gives 11.7 mm, aBlogtoWatch about 13 mm.",
-   "Time and Watches gives 21,600 beats per hour, the other sources 18,000; the rate is left out.",
-   "No straight photo of the whole back or of the side was found; those views rest on the earlier work.",
-   "Platinum middle with titanium ring and back; the material is listed as platinum."
+   "No straight photo of the side was found. Its heights are worked out from angled photos.",
+   "The four small screws on the back sit between the lugs at one end. Whether that is the 12 or the 6 end is not certain.",
+   "The case is platinum in the middle, with a titanium ring and back. It is filed under platinum."
+  ],
+  "notes": [
+   "Price before this pass was €18,000–70,000, which did not fit this reference.",
+   "Time and Watches gives 21,600 beats per hour. GPHG and Escapement Magazine give 18,000, now in the specs.",
+   "aBlogtoWatch and Escapement Magazine block the cloud browser, so their photos could not be seen again."
   ]
  },
  "collections": [

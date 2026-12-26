@@ -78,7 +78,7 @@
   },
   {
    "name": "Lettering",
-   "text": "A plain dark bar under 12 stands in for the brand name. Its size is an estimate.",
+   "text": "A plain dark bar under 12 stands in for the brand name.",
    "at": [
     100,
     111
@@ -147,11 +147,11 @@
   }
  ],
  "views": {
-  "back": "A plain, smooth steel back without screws, notches or lettering. A thin line runs along the edge where the back meets the case. It probably snaps on.",
+  "back": "A plain, smooth steel back without screws, notches or lettering. A thin line runs along the edge where the back meets the case. It probably snaps on. Compared with a 34 mm example that has round pushers.",
   "side": "A flat case side with a stepped ring and a domed glass on top. The slim lugs curve down below the back and show a small hole near the tip. The crown sits between two rectangular pushers on short necks.",
   "basis": {
-   "back": "photo",
-   "side": "photo"
+   "back": "research",
+   "side": "research"
   }
  },
  "traits": {
@@ -176,12 +176,14 @@
  },
  "specs": {
   "width_mm": {
-   "v": 36.5,
-   "src": 5
+   "v": 35,
+   "src": 7,
+   "note": "The drawn example, as listed by Van Ham. Other 13ZN watches measure 34 to 37.5 mm."
   },
   "thickness_mm": {
    "v": 11.7,
-   "src": 5
+   "src": 5,
+   "note": "Measured on a 36.5 mm example with another dial."
   },
   "movement": {
    "v": "Hand-wound, calibre 13ZN",
@@ -194,6 +196,11 @@
   "glass": {
    "v": "Acrylic",
    "src": 5
+  },
+  "reference": {
+   "v": "4994",
+   "src": 7,
+   "note": "The reference of the drawn example. The 13ZN was sold under many references."
   }
  },
  "story": "13ZN is the name of a movement, the stopwatch mechanism that Longines made and sold from 1936 to 1951. Watches that carry it are known by that name. It is famous for the flyback: one press sends the running stopwatch hand back to zero without stopping it first. Longines filed the patent in 1935 and it was registered in 1936. Pilots liked it for timing one leg of a flight after another. Wikipedia dates the first Longines flyback to 1934, so the 13ZN was not the very first, but it is the movement that made the function widely used. It went into many different cases and dials, which is why two 13ZN watches seldom look alike. Collectors count these early Longines stopwatch watches among the most beautiful of their time. Fakes and assembled examples are common.",
@@ -212,8 +219,8 @@
   }
  ],
  "price": {
-  "range": "€8,000–40,000",
-  "covers": "vintage",
+  "range": "€5,000–40,000",
+  "covers": "vintage steel examples at auction and at dealers; the drawn one sold for €5,280 at Van Ham",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -233,7 +240,7 @@
    "url": "https://revolutionwatch.com/the-ultimate-guide-to-the-longines-chronograph-13zn-pulsanti-ad-ombrello-or-mushroom-pusher"
   },
   {
-   "title": "Analog:Shift: Longines 13ZN",
+   "title": "Analog:Shift: Longines 13ZN, 34 mm (back and side photos)",
    "url": "https://www.analogshift.com/collections/longines-sold/products/longines-13zn-chronograph-as01143"
   },
   {
@@ -241,24 +248,28 @@
    "url": "https://www.europeanwatch.com/watch/longines-rare-vintage-13zn-chronograph-ss-24544"
   },
   {
-   "title": "Analog:Shift, 13ZN (back and side photos)",
-   "url": "https://www.analogshift.com/products/longines-13zn-chronograph-as01143"
-  },
-  {
    "title": "Wikipedia: Longines",
    "url": "https://en.wikipedia.org/wiki/Longines"
+  },
+  {
+   "title": "Very Important Lot: copy of the Van Ham lot text (size, date, reference)",
+   "url": "https://veryimportantlot.com/en/lot/view/longines-13zn-two-tone-diallongines-13zntwo-tone-1319541"
   }
  ],
  "review": {
   "front": "Checked against photos, no change. Two dealer examples show how much the dial and pushers vary. The stepped ring, curved lugs, leaf hands and the small dials at 3 and 9 match.",
-  "views": "Not checked again: the Van Ham page is gone and I did not find the back and side photos on the dealer pages. Left as drawn from the earlier photos.",
-  "facts": "Size, thickness, glass and solid back checked on the European Watch Company listing. Dates and the flyback patent checked in the Revolution guide. History checked on Analog:Shift and Wikipedia.",
+  "views": "Compared with the Analog:Shift photos of the back and the side. The plain back, flat case side, stepped ring and curved lugs with a small hole match. That watch is another 13ZN, 34 mm with round pushers.",
+  "facts": "Size, thickness, glass and solid back checked on the European Watch Company listing. Dates and the flyback patent checked in the Revolution guide. History checked on Analog:Shift and Wikipedia. Width, date and reference of the drawn example checked in a copy of the Van Ham lot text.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The Van Ham page that the front follows no longer opens, so the rectangular pushers and the dial print could not be checked against it again.",
-   "The size of the bar under 12 is an estimate.",
-   "The size and thickness come from a 36.5 mm example with another dial. Analog:Shift lists a 34 mm case and Revolution a 37.5 mm one."
+   "The front follows a Van Ham auction photo that is no longer online, so the rectangular pushers and the dial print could not be checked again.",
+   "Back and side were compared with another 13ZN example, not with the drawn one."
+  ],
+  "notes": [
+   "The Van Ham page no longer opens. A copy of its text, without photos, is on Very Important Lot.",
+   "The size of the bar that stands in for the name under 12 is an estimate.",
+   "The Analog:Shift page was listed twice in the sources. One entry was removed."
   ]
  },
  "collections": [],

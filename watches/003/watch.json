@@ -7,7 +7,7 @@
  "type": "dress",
  "tagline": "A rectangle that has stayed in style for a century",
  "family": "",
- "version": "Tank Louis Cartier, yellow gold, on a gold bracelet",
+ "version": "Tank Louis Cartier, ref. 96065, yellow gold, on a gold bracelet",
  "summary": "An upright rectangular gold watch with a cream dial. Two rounded bars run down the sides and stick out past the top and bottom. Large black Roman numerals surround a small rectangular minute track. This one has a gold bracelet of tiny rounded links.",
  "identify": [
   "Rectangle with two side bars, slanted Roman numerals and a blue stone in the crown",
@@ -167,7 +167,8 @@
  "specs": {
   "width_mm": {
    "v": 23.5,
-   "src": 3
+   "src": 3,
+   "note": "Measured on a 1974 watch with the same case. Dealers list ref. 96065, the drawn version, at 23 by 30 mm and about 5 mm thick."
   },
   "thickness_mm": {
    "v": 5.3,
@@ -176,9 +177,22 @@
   "lug_to_lug_mm": {
    "v": 30.5,
    "src": 3
+  },
+  "movement": {
+   "v": "Hand-wound, calibre 96",
+   "src": 5,
+   "note": "Some gold-bracelet Tank Louis watches of the 1980s are quartz."
+  },
+  "reference": {
+   "v": "96065",
+   "src": 5
+  },
+  "made": {
+   "v": "About 1990",
+   "src": 5
   }
  },
- "story": "Louis Cartier created the Tank in 1917. The story goes that he took the idea from the new Renault tanks he saw on the Western Front, and that an early piece went to the American general John Pershing. Full production began in 1919, with only six watches. The strap or bracelet sits between two upright side bars, which is what makes any Tank easy to spot. The Tank Louis Cartier followed in 1922. The one drawn here has rounded side bars, a cream dial, bold black Roman numerals, a railway minute track, blue sword-shaped hands and a blue stone in the crown. Jackie Kennedy, Princess Diana and Yves Saint Laurent all wore a Tank.",
+ "story": "Louis Cartier created the Tank in 1917. The story goes that he took the idea from the new Renault tanks he saw on the Western Front, and that an early piece went to the American general John Pershing. According to Wikipedia it was introduced in 1918 and went into full production in 1919, with only six watches. The strap or bracelet sits between two upright side bars, which is what makes any Tank easy to spot. The Tank Louis Cartier followed in 1922. The one drawn here has rounded side bars, a cream dial, bold black Roman numerals, a railway minute track, blue sword-shaped hands and a blue stone in the crown. Jackie Kennedy, Princess Diana and Yves Saint Laurent all wore a Tank.",
  "lookalikes": [
   {
    "id": 12,
@@ -198,8 +212,8 @@
   }
  ],
  "price": {
-  "range": "€3,500–6,500",
-  "covers": "new, steel",
+  "range": "€10,200–14,600",
+  "covers": "yellow gold on a leather strap, pre-owned ref. 96065 to a new large model; one dealer asked $25,000 for a ref. 96065 on a gold bracelet",
   "estimate": false,
   "date": "2026-12",
   "link": ""
@@ -226,25 +240,35 @@
    "url": "https://www.europeanwatch.com/watch/cartier-tank-louis-1974-tank-louis-manual-wind-18k-yellow-gold-ci-35279"
   },
   {
-   "title": "Analog:Shift, Tank Louis with a gold bracelet",
-   "url": "https://www.analogshift.com/products/cartier-tank-louis-braided-bracelet-as10877"
-  },
-  {
    "title": "Cartier Tank, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Cartier_Tank"
+  },
+  {
+   "title": "Hairspring, Tank Louis ref. 96065 on a gold bracelet",
+   "url": "https://hairspring.com/products/96065-tank-louis-pre-cpcp-yellow-gold"
+  },
+  {
+   "title": "European Watch Company, Tank Louis Cartier ref. 96065",
+   "url": "https://www.europeanwatch.com/watch/cartier-96065-tank-louis-cartier-manual-wind-18k-yellow-gold-55946"
+  },
+  {
+   "title": "Collector Square, Tank Louis Cartier ref. 96065, about 1990 (price)",
+   "url": "https://www.collectorsquare.com/en/watches/cartier/tank/tank-louis-cartier/cartier-tank-louis-cartier-watch-in-yellow-gold-ref-cartier-96065-circa-1990-438184.html"
+  },
+  {
+   "title": "Maier, Tank Louis Cartier WGTA0191 (price)",
+   "url": "https://en.maier.fr/watchmaking-jewelry-brands/cartier/watches/tank-louis-cartier/louis-cartier-tank-watch_wgta0191"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. The side was checked on a 1974 example on a strap; no clear photo of the back was found in this pass.",
-  "facts": "Sizes checked on the European Watch Company listing of a 1974 Tank Louis. History checked on Wikipedia and Analog:Shift. Photo licence checked on Commons.",
+  "facts": "Sizes checked on the European Watch Company listing of a 1974 Tank Louis. History checked on Wikipedia and Analog:Shift. Photo licence checked on Commons. Movement, reference and bracelet checked on the Hairspring listing of a ref. 96065.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Sizes are from a hand-wound 1974 example on a strap. Bracelet versions like the one drawn are often from the 1980s and may be quartz, so the movement is uncertain.",
-   "Sources differ on the first year: Wikipedia says introduced in 1918 and in full production in 1919.",
-   "The price range covers steel models, but the drawn watch is gold.",
-   "Source 4 repeats source 1."
+  "open": [],
+  "notes": [
+   "Source 4 repeats source 1. Removed; Wikipedia is now source 4."
   ]
  },
  "collections": [],

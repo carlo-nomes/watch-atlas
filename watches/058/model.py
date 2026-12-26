@@ -22,5 +22,8 @@ if __name__=='__main__':
     a=''
     for h in(-1,1):
         for v in(-1,1):a+=screw(100+h*42,140+v*63,4,35*h*v+20,SL,1.1)
-    a+=C(60,ST,1.5)+C(57,SL,.9)+arcbar(47,-60,60,3,SD)+arcbar(47,130,230,3,SD)+P('M84 134H116M88 144H112','none',3,SD,'stroke-linecap="round"')
+    # back as on a 1970s steel and gold watch (seller photos): flat six-sided panel, lettering at its top and bottom, no round part
+    a+=P('M64 88H136L153 140L137 188H63L47 140Z',SL,1.1)
+    for y,t in((101,'QUARTZ'),(108,'CHRONOMETER')):a+=f'<text x="100" y="{y}" font-size="5.4" font-weight="normal" letter-spacing=".7" fill="#7d838a" stroke="none">{t}</text>\n'
+    a+=P('M88 113.5H112M82 171H118M67 177.5H133M86 184H114','none',1.6,SD,'stroke-linecap="round"')
     back(58,' '.join(map(str,I['band']+I['crown']+I['case'])),a);sheet(58,parts)

@@ -49,7 +49,7 @@
   },
   {
    "name": "Ring marker",
-   "text": "A small open red circle at 12, followed by a red comb scale up to about 13 minutes.",
+   "text": "A small open red circle at 12, as on the photo, followed by a red comb scale up to about 13 minutes. On other examples the mark is a filled red dot.",
    "at": [
     100,
     83
@@ -192,7 +192,8 @@
   },
   "movement": {
    "v": "Automatic, Vostok calibre 2415",
-   "src": 3
+   "src": 3,
+   "note": "Another review names the calibre 2416."
   },
   "reference": {
    "v": "Amphibia 090",
@@ -251,12 +252,10 @@
   "by": "care pass",
   "date": "2026-12-26",
   "front": "Fixed: the mesh band was drawn beige, after warm light in the photo; it is now steel grey. Ring numbers and hands checked against the Commons photo and a review photo, no change there.",
-  "views": "The band colour changed in every view. Back and side not rechecked against a new photo; the lid with a separate screw ring matches the written sources.",
+  "views": "Back and side compared with The Time Bum's photos: lid with a wide notched screw ring, a raised band across the brushed middle, thick case with a plain side. No change. The band colour changed in every view earlier.",
   "facts": "Launch year, designers, 200 metres and the way the seals work checked on Teddy Baldassarre. Size, thickness and movement checked on The Time Bum. Photo licence checked on Commons.",
   "open": [
-   "Country is given as Soviet Union for the origin of the model; the watch drawn is a modern one made in Russia.",
-   "Sources name the movement 2415 or 2416; the no-date version is given as 2415.",
-   "The mark at 12 on the ring is drawn as an open red circle; on photos it looks like a filled red dot."
+   "Country is given as Soviet Union for the origin of the model; the watch drawn is a modern one made in Russia."
   ]
  },
  "also_similar": [

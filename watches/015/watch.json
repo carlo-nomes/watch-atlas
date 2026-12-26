@@ -145,7 +145,7 @@
   "back": "A closed plastic back in the colour of the case, without screws. Only the round metal battery cover can be opened. It sits at the lower right and has a slot for a coin.",
   "side": "A low plastic case that bends down and runs into the strap without lugs. The clear glass stands up with a thick edge. The crown at 3 is small and ridged.",
   "basis": {
-   "back": "photo",
+   "back": "research",
    "side": "photo"
   }
  },
@@ -171,7 +171,8 @@
  "specs": {
   "width_mm": {
    "v": 34,
-   "src": 1
+   "src": 1,
+   "note": "Swatch gives these sizes for a modern reissue of the same case. A dealer lists the same sizes for a 1983 watch."
   },
   "thickness_mm": {
    "v": 8.75,
@@ -244,15 +245,16 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Front and side checked against photos, no change. No new photo of the back was found.",
+  "views": "Front and side checked against photos, no change. Back checked against a dealer photo of a blue 1983 watch with the same case, no change.",
   "facts": "Sizes checked on the Swatch page for the 1983 Gent reissue. History checked on Wikipedia and SJX. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The sizes come from a modern reissue of the same Gent case, not from a 1983 watch.",
-   "The photo licence is \"Copyrighted free use\". That allows any use, but it is not a Creative Commons licence.",
-   "The exact model name of this olive watch was not found.",
-   "The back was not checked again in this pass."
+   "The model name of this olive watch is not known.",
+   "The back is drawn from a blue 1983 watch with the same case. No photo of the back of the olive watch was found."
+  ],
+  "notes": [
+   "The photo licence is \"Copyrighted free use\". That allows any use, but it is not a Creative Commons licence."
   ]
  },
  "collections": [

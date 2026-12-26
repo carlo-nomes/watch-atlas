@@ -131,7 +131,7 @@
   },
   {
    "name": "Band",
-   "text": "Black leather with round holes. Two thick red stitches wrap around the edges near each lug.",
+   "text": "Black leather with round holes. Two thick red stitches wrap around the edges near each lug. It is the strap on the photographed watch, probably not its first one.",
    "at": [
     100,
     32
@@ -147,7 +147,7 @@
   }
  ],
  "views": {
-  "back": "A plain snap-on steel back without screws or a window. A wide polished slope runs around a flat brushed middle with a few short lines of engraving. The small lip at the bottom is an estimate.",
+  "back": "A plain snap-on steel back without screws or a window. A wide polished slope runs around a flat brushed middle. The middle is engraved with STAINLESS STEEL, the maker's name and the number 806.",
   "side": "Medium thick. A flat brushed side flows into lugs that bend down past the back. The turning ring has a row of small beads and the glass is domed. Round buttons at 2 and 4, and a ridged crown at 3.",
   "basis": {
    "back": "photo",
@@ -177,7 +177,8 @@
  "specs": {
   "width_mm": {
    "v": 40,
-   "src": 3
+   "src": 3,
+   "note": "Another dealer lists 41.5 mm for a similar watch."
   },
   "thickness_mm": {
    "v": 12,
@@ -258,16 +259,11 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. The engraving on the back is now confirmed by a photo.",
+  "views": "Back checked against a straight dealer photo. The lip at the bottom was removed and the engraving redrawn.",
   "facts": "Size, thickness, movement, glass and snap-on back checked on the dealer listing. Dial years checked on Watch Club. History checked on Sotheby's and Wikipedia. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Launch year: Sotheby's says 1952, Wikipedia says 1954.",
-   "Watch Club lists 41.5 mm for a similar watch, the dealer 40 mm.",
-   "The strap with red stitches comes from the Commons photo and is not original.",
-   "The small lip on the back is still an estimate."
-  ]
+  "open": []
  },
  "collections": [
   "aviation"

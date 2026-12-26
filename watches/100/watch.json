@@ -138,10 +138,10 @@
   }
  ],
  "views": {
-  "back": "A plain steel back that presses on, without screws or notches. A brushed round field lies inside a wide sloped rim. A short bar replaces the maker's mark, and two curved bars stand for the lettering. The photo shows a sister model.",
+  "back": "A plain steel back that presses on, without screws or notches. A brushed round field lies inside a wide sloped rim. A short bar replaces the maker's mark, and two curved bars stand for the lettering. The back follows a photo of a sister model by the same maker; we found no photo of the back of the model drawn.",
   "side": "Small but fairly thick because of the high domed glass. Two rounded steps form the rim. The thin lugs slope down in a straight line and have an open pin hole. A ridged crown sits at 3.",
   "basis": {
-   "back": "photo",
+   "back": "research",
    "side": "photo"
   }
  },
@@ -191,8 +191,8 @@
   }
  ],
  "price": {
-  "range": "€100–500",
-  "covers": "vintage",
+  "range": "€100–650",
+  "covers": "vintage, most pieces (converted from dollars). The rarest cost more.",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -216,12 +216,14 @@
   "by": "care pass",
   "date": "2026-12-26",
   "front": "Checked against the Flickr photo, no change. The hands stay plain and no figure is drawn.",
-  "views": "No change. No figure, portrait or emblem in any view.",
-  "facts": "Launch year, price, first-day sales and the later company name checked on Vintage Radar and Wikipedia. Size and thickness checked on the dealer page.",
+  "views": "Back and side compared again with the dealer photos of the sister model: press-on back with a brushed round field, a wide sloped rim and curved lettering, thin sloping lugs with pin holes. No change. No photo of the back of the drawn model found, so the back basis is now research. No figure, portrait or emblem in any view.",
+  "facts": "Launch year, price, first-day sales and the later company name checked on Vintage Radar and Wikipedia. Size and thickness checked on the dealer page. Price range widened to match Vintage Radar (100 to 700 dollars for most pieces).",
   "open": [
-   "Photo set to none: the Flickr photo (by Joe Haupt, CC BY-SA 2.0, checked) shows the cartoon figure on the dial, and this watch must not show the figure anywhere. The file photo.jpg is still in the folder.",
-   "The back follows a photo of a sister model.",
-   "The exact year of the drawn model is not known; it is a later round model, probably 1940s to 1960s."
+   "The back follows a photo of a sister model. We found no photo of the back of the model drawn.",
+   "The exact year of the drawn model is not known. Its black numbers point to the 1950s or later."
+  ],
+  "notes": [
+   "Photo set to none: the Flickr photo (by Joe Haupt, CC BY-SA 2.0, checked) shows the cartoon figure on the dial, and this watch must not show the figure anywhere. The file photo.jpg is still in the folder."
   ]
  },
  "also_similar": [

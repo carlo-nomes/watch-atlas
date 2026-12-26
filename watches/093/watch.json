@@ -141,10 +141,10 @@
   }
  ],
  "views": {
-  "back": "A flat, brushed steel plate with round corners and eight small screws, two near each corner. Grey bars stand for the lettering. The links have small oval grooves on the inside. The photo shows a sister model with one gold row, so the grooves in the gold links are a guess.",
+  "back": "A flat, brushed steel plate with round corners and eight small screws, two near each corner. Grey bars stand for the lettering. The links have small oval grooves on the inside. The plate follows a straight photo of a sister model with one gold row. An angled photo of the model with two gold rows shows the same kind of plate, and gold links that are also hollowed on the inside. The current model has a small gold plate with stamps low on the back, which is not drawn.",
   "side": "Slim, about a quarter as thick as it is wide. The brushed sides curve down into the lugs. The gold ring stands up as a separate step. The six-sided crown with its blue stone sits between two points.",
   "basis": {
-   "back": "photo",
+   "back": "research",
    "side": "photo"
   }
  },
@@ -169,7 +169,8 @@
  "specs": {
   "width_mm": {
    "v": 23,
-   "src": 3
+   "src": 3,
+   "note": "Current small model. Older pieces are given as 21 or 22 mm wide."
   },
   "thickness_mm": {
    "v": 6,
@@ -212,8 +213,8 @@
   }
  ],
  "price": {
-  "range": "€2,000–5,500",
-  "covers": "vintage to new, steel",
+  "range": "€6,500–9,800",
+  "covers": "small two-tone model, pre-owned (converted from dollars) to new",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -238,17 +239,24 @@
   {
    "title": "Wempe, Panthère small, 30 x 23 x 6 mm",
    "url": "https://www.wempe.com/en-int/watches/cartier/panthere-de-cartier/panthere-de-cartier-small-model-w2pn0018"
+  },
+  {
+   "title": "Analog:Shift, current small two-tone model, with photos of the side and back",
+   "url": "https://www.analogshift.com/products/cartier-panthere-de-cartier-two-tone-as11184"
+  },
+  {
+   "title": "Bob's Watches, pre-owned small two-tone model W2PN0006",
+   "url": "https://www.bobswatches.com/cartier/panthere-small-model-de-cartier-watch-w2pn0006-two-tone.html"
   }
  ],
  "review": {
   "by": "care pass",
   "date": "2026-12-26",
   "front": "Fixed: the hands were black; they are now blue, as on dealer photos and in the maker's description (blued steel sword hands).",
-  "views": "Checked against dealer photos, no change apart from the blue hands in every view.",
-  "facts": "Launch year, the pause and the 2017 return checked on 1stDibs. Size, quartz movement, hands and crown stone checked on Wempe and Analog:Shift. Photo licence checked on Commons.",
+  "views": "Searched again for the back. Found only an angled photo of the back of the two-row model: same kind of plate, and the gold links are hollowed inside like the steel ones. No straight photo, so the back basis is now research. Side compared with two dealer photos, no change.",
+  "facts": "Launch year, the pause and the 2017 return checked on 1stDibs. Size, quartz movement, hands and crown stone checked on Wempe and Analog:Shift. Photo licence checked on Commons. Price changed: it covered steel models; it now covers the small two-tone model (Wempe new, Bob's Watches pre-owned).",
   "open": [
-   "The back photo used earlier shows a sister model with one gold row.",
-   "Sizes are those of the current small model; older pieces are given as 21 or 22 mm wide.",
+   "The back plate follows a photo of a sister model with one gold row. We found no straight photo of the back of the model with two gold rows.",
    "Possible family: santos, because the design grew out of the Santos. Left empty."
   ]
  },

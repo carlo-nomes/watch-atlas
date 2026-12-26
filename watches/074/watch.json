@@ -189,7 +189,8 @@
   },
   "thickness_mm": {
    "v": 36,
-   "src": 2
+   "src": 2,
+   "note": "With the glass. Sotheby’s also gives 35 mm in its longer description."
   },
   "weight_g": {
    "v": 536,
@@ -201,7 +202,7 @@
   },
   "reference": {
    "v": "Movement no. 198 385",
-   "src": 4
+   "src": 3
   },
   "made": {
    "v": "Ordered 1925, delivered 1933, one piece",
@@ -224,8 +225,8 @@
   }
  ],
  "price": {
-  "range": "$24 million",
-  "covers": "sold at auction in 2014",
+  "range": "About €19 million",
+  "covers": "sold at auction in 2014 for 23.2 million Swiss francs; converted from Swiss francs at the rate of that time",
   "estimate": false,
   "date": "2026-12",
   "link": "https://en.wikipedia.org/wiki/Patek_Philippe_Henry_Graves_Supercomplication"
@@ -241,10 +242,6 @@
    "url": "https://en.wikipedia.org/wiki/Henry_Graves_Supercomplication"
   },
   {
-   "title": "Sotheby's 2014, lot 345",
-   "url": "https://sothebys.com/en/auctions/ecatalogue/2014/important-watches-ge1404/lot.345.html"
-  },
-  {
    "title": "SJX Watches, both sides of the watch",
    "url": "https://watchesbysjx.com/2025/12/henry-graves-jr-collector-profile-patek-philippe.html"
   },
@@ -256,12 +253,14 @@
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Back checked against the Sotheby’s photo shown at SJX, no change. No straight side photo was found, so the side stays based on research.",
-  "facts": "Order and delivery dates, 24 functions, size, weight, part count, the Packard story and the 1999 and 2014 sales checked on Wikipedia and at SJX.",
+  "facts": "Order and delivery dates, 24 functions, size, weight, part count, the Packard story and the 1999 and 2014 sales checked on Wikipedia and at SJX. The Sotheby’s lot page was opened in a later pass: it gives 74 mm, 36 mm with the glass and 536 g, and lists 13 controls on the crown and case edge without saying where each one sits.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Side view: the height and exact number of slides on each side are not confirmed by a straight photo.",
-   "The Sotheby’s lot page itself could not be opened in this pass."
+   "The side view is drawn from descriptions. No straight side photo was found, so the height and number of slides on each side are not confirmed."
+  ],
+  "notes": [
+   "A source listed twice (the Sotheby’s lot) was removed."
   ]
  },
  "collections": [

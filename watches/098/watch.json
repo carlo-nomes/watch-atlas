@@ -184,7 +184,8 @@
  "specs": {
   "width_mm": {
    "v": 42,
-   "src": 1
+   "src": 1,
+   "note": "Sizes are from a dealer's current model of the same design. An owner of a 2001 piece gives 39 mm wide."
   },
   "thickness_mm": {
    "v": 14,
@@ -203,7 +204,7 @@
    "src": 1
   }
  },
- "story": "Sturmanskie means navigator's. The first watches with that name were made in Moscow, from about 1949 by some accounts, only for the Soviet air force. They were not sold to the public. Yuri Gagarin got one when he finished flight school in 1957. It is said to have been on his wrist during the first human spaceflight in 1961, and it is now shown in the Museum of Cosmonautics in Moscow. Later the name was also used for pilot's stopwatches built on the Poljot 3133 movement. The watch drawn here is one of those: a 42 mm model made for forty years of Gagarin's flight, hand-wound, with a 24-hour dial and a turning hour ring under the glass. The early Sturmanskie looked very different.",
+ "story": "Sturmanskie means navigator's. The first watches with that name were made in Moscow, from about 1949 by some accounts and 1954 by others, only for the Soviet air force. They were not sold to the public. Yuri Gagarin got one when he finished flight school in 1957. It is said to have been on his wrist during the first human spaceflight in 1961, and it is now shown in the Museum of Cosmonautics in Moscow. Later the name was also used for pilot's stopwatches built on the Poljot 3133 movement. The watch drawn here is one of those: a 42 mm model made for forty years of Gagarin's flight, hand-wound, with a 24-hour dial and a turning hour ring under the glass. The early Sturmanskie looked very different.",
  "lookalikes": [
   {
    "id": 55,
@@ -243,10 +244,6 @@
    "url": "https://relojes-especiales.com/threads/sturmanskie-gagarin-cron%C3%B3grafo-2001-presentaci%C3%B3n.401027/"
   },
   {
-   "title": "Poljot24, 42 x 14 mm",
-   "url": "https://www.poljot24.de/en/chronograph-sturmanskie-42mm.html"
-  },
-  {
    "title": "Wikipedia, Poljot",
    "url": "https://en.wikipedia.org/wiki/Poljot"
   },
@@ -259,13 +256,10 @@
   "by": "care pass",
   "date": "2026-12-26",
   "front": "Fixed: the date was black on white; the photo shows white figures on black inside a white double frame.",
-  "views": "The date change shows in the angled views. Back and side not rechecked against a new photo.",
-  "facts": "Size, thickness, movement, 24-hour dial, inner ring and see-through back checked on Poljot24. Gagarin and the air force background checked on Wikipedia and Worn & Wound. Photo licence checked on Commons.",
+  "views": "Back and side compared with an owner's photos of a 2001 piece: screwed back with notches, raised lettering around a small round window with gold wheels and a three-cornered bridge, plain side, olive-beige strap lining. No change. The date change shows in the angled views.",
+  "facts": "Size, thickness, movement, 24-hour dial, inner ring and see-through back checked on Poljot24. Gagarin and the air force background checked on Wikipedia and Worn & Wound. Photo licence checked on Commons. One source that was listed twice is removed.",
   "open": [
-   "The Poljot24 listing is a current 42 mm Sturmanskie stopwatch of the same type, not surely the 2001 edition in the photo.",
-   "Sources disagree on the first year: about 1949 or 1954. The index uses 1949.",
-   "Country is given as Soviet Union for the origin of the name; the watch drawn was made in Russia about 2001.",
-   "Whether Gagarin wore his Sturmanskie in space is widely told but hard to prove."
+   "Country is given as Soviet Union for the origin of the name; the watch drawn was made in Russia about 2001."
   ]
  },
  "also_similar": [

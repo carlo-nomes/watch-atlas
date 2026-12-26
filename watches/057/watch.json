@@ -191,18 +191,20 @@
   },
   "movement": {
    "v": "Automatic, calibre 1310, chronometer",
-   "src": 2
+   "src": 2,
+   "note": "Ref. 42042 has calibre 1311, a reinforced version."
   },
   "reference": {
    "v": "42042/423A",
-   "src": 4
+   "src": 4,
+   "note": "The first watches of 1996 are ref. 42040, with calibre 1310. Ref. 42042 followed with the revised calibre 1311. Both have the same 37 mm case."
   },
   "made": {
    "v": "1996 to 2004",
    "src": 2
   }
  },
- "story": "Vacheron Constantin launched the Overseas in 1996 as its steel sports watch with a built-in bracelet. The mark of the model is the ring. Eight notches are cut into it, and they refer to the Maltese cross that the firm has used as its emblem since the eighteenth century. The first generation is 37 mm wide and only 8.5 mm thick, yet rated to 150 metres. Its automatic movement, calibre 1310, was built on a Girard-Perregaux base and tested as a chronometer. The solid back carries a medal with a sailing ship. This first version stayed until 2004, when a larger 42 mm model replaced it. Since the third generation of 2016 the ring has six notches, which is the quickest way to tell old from new.",
+ "story": "Vacheron Constantin launched the Overseas in 1996 as its steel sports watch with a built-in bracelet. Dino Modolo and Vincent Kaufmann designed it, and Monochrome calls it a direct descendant of the 222 of 1977. The mark of the model is the ring. Eight notches are cut into it, and they refer to the Maltese cross that the firm has used as its emblem since the eighteenth century. The first generation is 37 mm wide and only 8.5 mm thick, yet rated to 150 metres. Its automatic movement, calibre 1310, was built on a Girard-Perregaux base and tested as a chronometer. The solid back carries a medal with a sailing ship. This first version stayed until 2004, when a larger 42 mm model replaced it. Since the third generation of 2016 the ring has six notches, which is the quickest way to tell old from new.",
  "lookalikes": [
   {
    "id": 31,
@@ -222,11 +224,11 @@
   }
  ],
  "price": {
-  "range": "€15,000–30,000",
-  "covers": "pre-owned to new, steel",
+  "range": "about €16,000",
+  "covers": "pre-owned first-generation ref. 42040 in steel, from one dealer price of £13,850",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.acollectedman.com/products/vacheron-constantin-overseas-42040-steel"
  },
  "photo": null,
  "sources": [
@@ -245,15 +247,25 @@
   {
    "title": "Vacheron Constantin Overseas 42042, European Watch Company",
    "url": "https://www.europeanwatch.com/watch/vacheron-constantin-42042-423a-42042-overseas-ss-silver-dial-64795"
+  },
+  {
+   "title": "Reference talk: Overseas 1st generation ref. 42040, 42042, 42050 and 42052, Watch Brothers London",
+   "url": "https://watchbrotherslondon.squarespace.com/articles/reference-talk-vacheron-constantin-overseas-1st-generation-ref-42040-42042-and-ref-42050-42052"
+  },
+  {
+   "title": "History of the Vacheron Constantin Overseas, Monochrome",
+   "url": "https://monochrome-watches.com/history-vacheron-constantin-overseas-1970s-icon/"
+  },
+  {
+   "title": "Vacheron Constantin Overseas 42040 in steel, A Collected Man",
+   "url": "https://www.acollectedman.com/products/vacheron-constantin-overseas-42040-steel"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. The eight-screw back with its medal and the slim side match the dealer photos.",
-  "facts": "Size, thickness and water resistance from a dealer listing of ref. 42042. Launch year, calibre, production years and the meaning of the notches from the dealer guide. Ship medal confirmed on an auction page and on photos.",
+  "facts": "Size, thickness and water resistance from a dealer listing of ref. 42042. Launch year, calibre, production years and the meaning of the notches from the dealer guide. Ship medal confirmed on an auction page and on photos. Doubts pass: the two references, the designers and the link to the 222 checked in Watch Brothers London and Monochrome. Price now covers the first generation only.",
   "open": [
-   "The dealer guide names the first reference 42040, the listing 42042. We use the listing.",
-   "No opened source names the designer or states the link to the 222, so the story leaves both out.",
    "Hand shape is tagged pencil. Baton would also fit."
   ],
   "by": "care pass",

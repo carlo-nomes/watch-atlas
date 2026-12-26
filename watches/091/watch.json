@@ -125,13 +125,13 @@
    "name": "Crown and buttons",
    "text": "Large ridged steel crown at 3, without guards. No pushers.",
    "at": [
-    186,
+    183,
     140
    ]
   },
   {
    "name": "Band",
-   "text": "Olive-brown woven fabric with cross ribs and lighter stripes.",
+   "text": "Olive-brown woven fabric with cross ribs and lighter stripes, as on the photo. The maker now sells this watch on a green fabric strap with brown leather ends.",
    "at": [
     100,
     25
@@ -220,8 +220,8 @@
   }
  ],
  "price": {
-  "range": "€525–900",
-  "covers": "new",
+  "range": "€625",
+  "covers": "new from the maker, this 38 mm version on a fabric strap",
   "estimate": false,
   "date": "2026-12",
   "link": ""
@@ -255,14 +255,10 @@
  "review": {
   "by": "care pass",
   "date": "2026-12-26",
-  "front": "Checked against the maker's front photo and the Commons photo, no change.",
-  "views": "No new straight photo of the back or side found in this pass, no change. The back follows the earlier photo basis.",
+  "front": "Fixed: the crown stood a little too far from the case; it now sits close to it, as on the maker's photo. The rest was checked against the maker's front photo and the Commons photo.",
+  "views": "Back compared with a review photo of the back: six notches, a round middle field in two halves and lettering around it, no change. The crown moved closer to the case in every view.",
   "facts": "Sizes, movement, glass and water resistance checked on the maker's page. Military background and launch year checked on Gear Patrol and SJX. Photo licence checked on Commons.",
-  "open": [
-   "The crown is drawn a little further from the case than on the maker's photo.",
-   "The drawn strap is olive-brown as on the Commons photo; the maker's current photo shows a green strap with brown leather ends.",
-   "Back not rechecked against a photo in this pass."
-  ]
+  "open": []
  },
  "also_similar": [
   "CWC G10",

@@ -15,6 +15,6 @@ parts+=lugs(top+low,39,46.5,GL_,G,GD,crease=(0,len(top)-1,len(top)))
 parts+=strap(73,4.6,37.5,8,'#2b2c30','#1d1e21','#b5763c',F,[0,1,2,3])
 if __name__=='__main__':
     back(90,'0-1',lining(37.5,72,14,'#b5763c','#3a2a1c'));s=open(HERE+'/090/back.svg').read()
-    a=C(73,G,1.8)+C(70,GL_,1.1)+C(52,G,1.2)
+    a=C(73,G,1.8)+C(70,GL_,1.1)+C(52,G,1.2)+arcbar(61,-20,20,2.4,GD)
     back(90,'4-9',a);t=open(HERE+'/090/back.svg').read()
     open(HERE+'/090/back.svg','w').write(s.replace('</svg>','')+re.sub(r'^<svg[^>]*>','',t));sheet(90,parts)

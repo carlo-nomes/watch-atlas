@@ -123,7 +123,7 @@
   },
   {
    "name": "Band",
-   "text": "Bright blue suede with blue side stitching. It is probably not the original band.",
+   "text": "Bright blue suede with blue side stitching. It is not the original band. The Seiko 5 was designed to be worn on a metal band.",
    "at": [
     100,
     30
@@ -257,13 +257,14 @@
   "views": "Checked against photos, no change. Front outline compared with a dealer photo of a 7009. Back and side not compared again.",
   "facts": "Width, thickness, lug to lug, calibre and period checked on The Watch Preserve listing. The five features and the 1963 launch checked on the Seiko Museum page. Price level and 2019 relaunch checked in Gear Patrol. Photo author and licence confirmed on Wikimedia Commons.",
   "open": [
-   "The exact reference of the watch in the photo could not be read. Sizes come from a 7009-4040, a close relative.",
-   "The case is filed as round. Its outline is slightly barrel-like because the sides run into the lugs.",
-   "The blue strap is not original. Most of these were sold on a steel bracelet.",
-   "Version text changed from \"1970s type\" to match the dealer’s dating of the 7009."
+   "Sizes come from a 7009-4040, a close relative, because the exact reference of the drawn watch is not known.",
+   "The case is filed as round. Its outline is slightly barrel-like because the sides run into the lugs."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "Version text changed from \"1970s type\" to match the dealer’s dating of the 7009."
+  ]
  },
  "collections": [
   "under-500"

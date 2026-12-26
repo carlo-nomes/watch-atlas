@@ -123,7 +123,7 @@
   },
   {
    "name": "Band",
-   "text": "Dark brown crocodile leather with large scales in the middle and small ones at the sides. No bright stitching.",
+   "text": "Dark brown crocodile leather with large scales in the middle and small ones at the sides. No bright stitching. It follows the watch in the museum photo. It is not known if that is its first strap.",
    "at": [
     100,
     40
@@ -165,11 +165,13 @@
  "specs": {
   "width_mm": {
    "v": 36,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "thickness_mm": {
    "v": 11,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Quartz, 8,192 Hz",
@@ -232,25 +234,17 @@
    "url": "https://www.plus9time.com/blog/2024/12/28/worlds-first-quartz-watch-up-for-auction-seiko-astron-35sq"
   },
   {
-   "title": "Smithsonian, Seiko Quartz Astron",
-   "url": "https://www.si.edu/object/nmah_1204788"
-  },
-  {
    "title": "Wikipedia: Astron (wristwatch)",
    "url": "https://en.wikipedia.org/wiki/Astron_(wristwatch)"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Checked against photos. The corners of the case were made a little squarer and narrower, after the photo of watch number 0001.",
   "views": "Checked against photos, no change.",
   "facts": "Launch date, price, number made, accuracy and quartz frequency checked on the Smithsonian and Wikipedia pages. Gold case and dial details checked on Seiko's page. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "No opened source gives the size of the 1969 watch. Width and thickness are estimates from photos.",
-   "The corners of the case are drawn a little rounder and wider than on the photo of watch number 0001.",
-   "The strap is not original to any photo. The watch in the photos has no strap."
-  ]
+  "open": []
  },
  "collections": [
   "first-of-kind"

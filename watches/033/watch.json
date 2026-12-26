@@ -119,7 +119,7 @@
   },
   {
    "name": "Band",
-   "text": "Brown leather strap with pale side stitching.",
+   "text": "Brown leather strap with pale side stitching. The strap differs per example. The auction watch behind the sizes has an exotic-skin strap.",
    "at": [
     100,
     20
@@ -165,11 +165,13 @@
   },
   "thickness_mm": {
    "v": 8,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "lug_to_lug_mm": {
    "v": 43,
-   "src": 2
+   "src": 2,
+   "note": "Full height of the case. It has no lugs."
   },
   "movement": {
    "v": "Hand-wound, calibre 841",
@@ -230,9 +232,6 @@
   "views": "Checked against photos, no change. Side compared with an auction photo. Back not compared again in this pass.",
   "facts": "Size of 23 by 43 mm, calibre 841 and the year 1967 checked on the Loupe This lot. Makers, origin stories, numbers and the 1991 edition checked in the Christie’s guide.",
   "open": [
-   "Thickness is an estimate, no source gives it.",
-   "The 43 mm is the full height of the case, filed under lug to lug because the case has no lugs.",
-   "The strap differs per example: black crocodile on the auction watch, brown leather in the drawing.",
    "Country is given as France, the home of the maker, although this version was made by Cartier London."
   ],
   "by": "care pass",

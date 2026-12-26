@@ -183,11 +183,13 @@
  "specs": {
   "width_mm": {
    "v": 38,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "thickness_mm": {
    "v": 13.5,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Automatic, Valjoux 7751",
@@ -215,7 +217,7 @@
  ],
  "price": {
   "range": "€2,500–15,000",
-  "covers": "1980s to vintage",
+  "covers": "from the 1980s automatic version (low end) to classic hand-wound ones from the 1940s to 1960s (high end)",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -260,12 +262,12 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "No photos of the back or the side of this version were found, after six more searches and a look at the dealer, auction and Commons pages. Both stay estimates.",
+  "views": "No photos of the back or the side of this version were found, after six more searches and a look at the dealer, auction and Commons pages. Both stay estimates. One more search on 2026-12-26 found nothing either.",
   "facts": "Launch dates checked on Time2Tell. Wearers checked on Wikipedia. Period and movement come from the title of the Commons photo. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Back and side are estimates. No reference number, size or thickness was found for this 1980s version, so width and thickness are estimates too.",
+   "Back and side are estimates, and so are width and thickness. No photo, reference or size of this 1980s version was found.",
    "It is not known whether the ring is solid gold or gold-plated.",
    "The ring trait is set to another scale because the ring carries the Roman hour numerals. The fourth circle, at 3, has no hand but is counted as a small dial."
   ]

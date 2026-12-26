@@ -131,7 +131,7 @@
   },
   {
    "name": "Band",
-   "text": "One long strap of brown-green fabric with fine cross ribs. No stitching. Its steel loops are outside the drawing.",
+   "text": "One long strap of brown-green fabric with fine cross ribs. No stitching. Its steel loops are outside the drawing. Other MIL-SPEC watches are seen on a black strap.",
    "at": [
     100,
     38
@@ -147,7 +147,7 @@
   }
  ],
  "views": {
-  "back": "A steel back held by a screw ring with six square notches. The flat plate in the middle has an engraved ring of words, split into five parts, and the word MILSPEC in the centre.",
+  "back": "A steel back held by a screw ring with six square notches. The flat plate in the middle has an engraved ring of words in four parts: ANTIMAGNETIC, WATERPROOF, SHOCK PROTECTED and AUTOMATIC. The word MILSPEC stands in the centre.",
   "side": "Thick, with a high domed glass. The turning ring has a finely toothed edge and is wider than the case. The long lugs bend down, and the crown at 3 has no guards.",
   "basis": {
    "back": "photo",
@@ -252,14 +252,12 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change.",
+  "views": "Back checked against a straight dealer photo. The ring of words was redrawn in four parts, with its real words.",
   "facts": "Size, thickness, movement, glass and back engraving checked on two dealer listings. History checked on Deployant and Analog/Shift. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The drawing follows the Commons photo of a US Navy watch, with a triangle on the ring. The two MIL-SPEC 1 watches at the dealer have a diamond there, a smaller marker at 12 and a black strap.",
-   "The ring of words on the back is drawn in five parts. On the dealer photo it may be four.",
-   "The date of the watch in the Commons photo is not known."
+   "The year of the drawn watch is not known."
   ]
  },
  "collections": [

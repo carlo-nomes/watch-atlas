@@ -147,8 +147,8 @@
   "back": "A flat, brushed steel plate without screws, with light engraving. This is the frame that holds the case. The rounded sides of the case and its three ridges stick out on the left and right.",
   "side": "Slim. A thin flat frame lies under a case with rounded sides, and a dark slot shows where the case slides out. The lugs slope down on both sides of a sloped steel piece, and the crown is at 3.",
   "basis": {
-   "back": "photo",
-   "side": "photo"
+   "back": "research",
+   "side": "research"
   }
  },
  "traits": {
@@ -239,23 +239,18 @@
    "url": "https://www.europeanwatch.com/watch/jaeger-lecoultre-q3978480-q3978480-reverso-tribute-monoface-ss-bl-66068"
   },
   {
-   "title": "Jaeger-LeCoultre, Reverso Tribute Monoface Q716848J (sizes)",
-   "url": "https://www.jaeger-lecoultre.com/eu-en/watches/reverso/reverso-tribute/reverso-tribute-monoface-stainless-steel-q716848j"
-  },
-  {
    "title": "Wikipedia: Reverso (watch)",
    "url": "https://en.wikipedia.org/wiki/Reverso_(watch)"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change.",
+  "views": "Back and side follow photos of the larger small-seconds version. No straight photo of the two-hand version was found.",
   "facts": "Size, thickness, movement and two-hand layout checked on the maker's page for Q716848J. History checked on Wikipedia. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The back and side photos used are of the larger small-seconds version, which has the same case design.",
-   "The polo story is told by the maker and by Wikipedia. It is given here as a story."
+   "The back and side are drawn from photos of the larger small-seconds version, which has the same case design."
   ]
  },
  "collections": [],

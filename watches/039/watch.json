@@ -8,7 +8,7 @@
  "tagline": "Issued to the French Navy",
  "family": "submariner",
  "version": "ref. 7928 type, pointed guards, aged",
- "summary": "An old steel dive watch, shown with its age. The once darker turning ring has faded to blue-grey, and the glowing paint on the black dial has turned warm orange. The hands and the fine minute circle are gold-coloured. Two pointed guards stand beside the small crown.",
+ "summary": "An old steel dive watch, shown with its age. The once darker turning ring has faded to blue-grey, and the glowing paint on the black dial has turned warm orange. The hands and the fine minute circle are gold-coloured. Two pointed guards stand beside the small crown. A well-kept one has a black ring and pale markers.",
  "identify": [
   "Round dots, disc hour hand and no date, with pointed guards and warm aged colours.",
   "Very close to a Rolex Submariner of the same years. The name on the dial tells them apart.",
@@ -131,7 +131,7 @@
   },
   {
    "name": "Crown guard",
-   "text": "Two short pointed tips, one above and one below the crown.",
+   "text": "Two short pointed tips, one above and one below the crown. The maker shows this shape on watches of 1960 and 1961, and the rounded shape from 1964.",
    "at": [
     170,
     118
@@ -139,7 +139,7 @@
   },
   {
    "name": "Band",
-   "text": "Three-row steel bracelet with short flat links and a slightly lighter middle row.",
+   "text": "Three-row steel bracelet with short flat links and a slightly lighter middle row. The real bracelet is riveted. Small rivet heads sit along its edges and show only from the side. They are not drawn.",
    "at": [
     100,
     25
@@ -184,7 +184,8 @@
  "specs": {
   "width_mm": {
    "v": 39,
-   "src": 1
+   "src": 1,
+   "note": "A dealer lists 40 mm for a 1965 example."
   },
   "thickness_mm": {
    "v": 12,
@@ -267,12 +268,7 @@
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. Front compared with a dealer photo of a 7928. Back and side not compared again.",
   "facts": "Width, depth rating, calibre, crown guard shapes and years checked on the Tudor history page. Thickness, domed glass and riveted bracelet checked on the dealer listing. French Navy use checked on Tudor’s own page. Photo author and licence confirmed on Wikimedia Commons.",
-  "open": [
-   "The dealer gives 40 mm, Tudor gives 39 mm. Tudor’s figure is used.",
-   "The Tudor page shows pointed guards under 1960 and 1961. Exact years for that shape are not stated.",
-   "The real bracelet has rivets on its sides, which the drawing does not show.",
-   "The faded blue-grey ring and orange paint show one aged example. A fresh one has a black ring and pale markers."
-  ],
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

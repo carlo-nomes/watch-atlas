@@ -7,114 +7,114 @@
  "type": "pilot-field",
  "tagline": "The RAF navigator’s watch",
  "family": "",
- "version": "Successor Mark XV, steel on bracelet, as in the photo",
- "summary": "A plain round steel pilot’s watch with a black dial and large white numerals. A white triangle replaces the 12, and a small white date window replaces the 3. This is the later Mark XV. The 1948 Mark 11 is smaller and has no date.",
+ "version": "Royal Air Force issue, store number 6B/346, with the later dial: triangle at 12 and circled T. Steel on a grey fabric strap.",
+ "summary": "A small, plain steel pilot’s watch of 36 mm with a matt black dial and white numerals from 1 to 11. A cream triangle stands in place of the 12, with cream blocks at 12, 3, 6 and 9. The hour hand is short with a blunt, squared end. Under the middle of the dial is a small T in a circle, and above it the broad arrow that marks British government property. There is no date.",
  "identify": [
-  "Black dial with a plain white triangle at 12 and strong white numerals.",
-  "White date window in place of the 3.",
-  "Easily confused with the Mark XII, XVI and XVII. The original Mark 11 has no date, and the earliest ones have a 12 instead of the triangle."
+  "Cream triangle in place of the 12, and a T in a circle above the 6.",
+  "Short hour hand with a blunt squared end, next to a long pointed minute hand.",
+  "A small three-line arrow on the dial and on the back, with 6B/346 engraved on the back. No date window."
  ],
  "facts": {
-  "ring": "Smooth, narrow polished steel, no scale",
-  "markers": "White Arabic numerals, triangle at 12, white blocks",
-  "hands": "Straight with pointed tips, cream filling",
+  "ring": "Flat, smooth polished steel, no scale",
+  "markers": "White Arabic numerals 1 to 11, cream triangle at 12, cream blocks at 12, 3, 6 and 9",
+  "hands": "Blunt squared hour hand, long pointed minute hand, cream filling",
   "small_dials": "None",
-  "date": "White window at 3",
-  "crown_buttons": "Ridged crown at 3, no pushers"
+  "date": "None",
+  "crown_buttons": "Large ridged crown at 3, no guards, no pushers"
  },
  "parts": [
   {
    "name": "Case",
-   "text": "Round brushed steel, 38 mm wide. It flows into the lugs without a sharp break.",
+   "text": "Round steel, 36 mm wide, with a plain upright side. An inner shell of soft iron, made of the dial, a ring and an inner back, shields the movement from magnetism.",
    "at": [
-    146,
-    83
+    40,
+    140
    ]
   },
   {
    "name": "Lugs",
-   "text": "Long, smooth and tapered, part of the case shape, with a slight curve on the outside.",
+   "text": "Long and plain, bending well down towards the wrist. Fixed steel bars run between them, so the strap cannot fall off if one bar fails. The bar ends show as small round dots on the outside of the lugs.",
    "at": [
-    62,
-    215
+    57,
+    66
    ]
   },
   {
    "name": "Ring",
-   "text": "Narrow, smooth and polished steel. It does not turn and has no scale. The yellow ring in the photo is a reflection.",
+   "text": "A flat, fairly wide ring of polished steel around the glass. It does not turn and has no scale.",
    "at": [
     100,
-    72
+    77
    ]
   },
   {
    "name": "Glass",
-   "text": "Clear, with a thin visible edge.",
-   "at": null
+   "text": "Tall domed plastic glass. Its edge shows as a dark band between the steel ring and the dial.",
+   "at": [
+    143,
+    97
+   ]
   },
   {
    "name": "Dial",
-   "text": "Matt black with no pattern. The dial takes up most of the front.",
+   "text": "Matt black, made of soft iron, with no pattern. Everything on it is there to be read fast.",
    "at": [
-    120,
-    165
+    124,
+    172
    ]
   },
   {
    "name": "Lettering",
-   "text": "Two plain bars below the triangle stand for the maker name and place name. A bar above the 6 stands for the model name, with AUTOMATIC under it.",
+   "text": "One plain bar under the triangle stands for the maker name. Below it is the broad arrow, three short lines meeting in a point, the mark of British government property. A T in a circle above the 6 says the glowing paint is tritium. The word SWISS stands at the bottom edge.",
    "at": [
     100,
-    118
+    125
    ]
   },
   {
    "name": "Triangle at 12",
-   "text": "Solid white triangle pointing up, below the block at 12. It has no dots beside it.",
+   "text": "Solid cream triangle pointing up, where the 12 would be. The first dials, until about 1952, had a 12 instead.",
    "at": [
     100,
-    100
+    101
    ]
   },
   {
    "name": "Hour markers",
-   "text": "White upright numerals, bold and simple. The 12 and the 3 are missing. White blocks stand at every hour in the edge track, widest at 12, 3, 6 and 9. Thin white lines around the edge, between the blocks.",
+   "text": "White upright numerals from 1 to 11 in a plain bold type. Outside them runs a track of short white lines for the minutes, with longer lines at the hours. At 12, 3, 6 and 9 a cream block that glows replaces the line.",
    "at": [
-    62,
-    118
+    136,
+    140
    ]
   },
   {
    "name": "Hour hand",
-   "text": "Short, wider towards the end, with a pointed tip. Cream filling in a metal frame.",
+   "text": "Short and wide with a blunt, squared end, filled with cream glowing paint in a thin steel frame. The shape keeps it from being mistaken for the minute hand.",
    "at": [
-    88,
+    86,
     131
    ]
   },
   {
    "name": "Minute hand",
-   "text": "Long, straight and slim with a pointed tip, reaching the edge track. Same cream filling.",
+   "text": "Long and slim, narrowing to a sharp point that reaches the minute track. Same cream filling.",
    "at": [
-    125,
-    121
+    124,
+    118
    ]
   },
   {
    "name": "Seconds hand",
-   "text": "Thin white needle from the centre, with a short tail and a white cap.",
+   "text": "Thin white needle from the centre with a short tail. It stops when the crown is pulled, so that a crew can set their watches to the same second.",
    "at": [
-    78,
-    162
+    76,
+    167
    ]
   },
   {
    "name": "Date",
-   "text": "White window with black figures where the 3 would be. It sits well inside the edge track.",
-   "at": [
-    136,
-    140
-   ]
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Small dials",
@@ -123,7 +123,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "One ridged steel crown at 3, without guards. No pushers.",
+   "text": "One large ridged steel crown at 3, easy to grip, without guards. No pushers.",
    "at": [
     178,
     140
@@ -131,7 +131,7 @@
   },
   {
    "name": "Band",
-   "text": "Steel bracelet with five columns. The links in the second and fourth columns are shifted by half a link.",
+   "text": "A one-piece grey woven fabric strap, 18 mm wide. The watch was first issued on a steel bracelet, later on a fabric strap like this one.",
    "at": [
     100,
     30
@@ -139,16 +139,16 @@
   },
   {
    "name": "Join",
-   "text": "Solid steel end links fill the space between the lugs and follow the curve of the case.",
+   "text": "The strap is threaded over the fixed bars between the lugs and runs under the case.",
    "at": [
     100,
-    61
+    62
    ]
   }
  ],
  "views": {
-  "back": "A steel back with a wide polished ring and a flat brushed plate screwed into it. The plate has eight small round notches along its edge. Curved lettering runs around the plate and a slanted name stands in the middle, all drawn as bars.",
-  "side": "Medium thick, with a flat brushed case side, a rounded polished ring and a nearly flat glass. The long lugs flow out of the case and curve down. A ridged crown sits at 3.",
+  "back": "A flat steel back screwed into the case, with six small square notches around its edge for the opening tool. Engraved on the plate are the broad arrow, the store number 6B/346, and below them a serial number with the year of the order, drawn here as a bar. The strap that normally runs across the back is left out to show the engraving.",
+  "side": "About a third as thick as it is wide. A plain upright case side, a flat steel ring with a small step, and a tall domed glass on top. The lugs bend down in a long curve to below the back, each with the round end of a fixed bar near the tip. The large crown sits at 3.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -162,47 +162,47 @@
   "display": "analog",
   "ring": "plain",
   "markers": "arabic",
-  "hands": "sword",
+  "hands": "pencil",
   "small_dials": 0,
-  "features": [
-   "date"
-  ],
-  "band": "steel-bracelet",
-  "band_colour": "steel",
-  "movement": "automatic",
+  "features": [],
+  "band": "fabric",
+  "band_colour": "grey",
+  "movement": "hand-wound",
   "country": "Switzerland"
  },
  "specs": {
   "width_mm": {
-   "v": 38,
+   "v": 36,
    "src": 2
   },
   "thickness_mm": {
-   "v": 10.5,
-   "src": 2
+   "v": 12.5,
+   "src": 2,
+   "note": "With the domed glass."
   },
   "water_resistance_m": {
-   "v": 60,
-   "src": 1
+   "v": 6,
+   "src": 3,
+   "note": "The order asked for 20 feet."
   },
   "movement": {
-   "v": "Automatic, calibre 37524, based on the ETA 2892",
-   "src": 1
+   "v": "Hand-wound, calibre 89",
+   "src": 3
   },
   "reference": {
-   "v": "IW325301 (Mark XV)",
-   "src": 2
+   "v": "6B/346 (military store number)",
+   "src": 3
   },
   "made": {
-   "v": "1999 to 2006 (Mark XV)",
-   "src": 1
+   "v": "1949 to 1953 for the RAF, in service until 1981",
+   "src": 3
   },
   "glass": {
-   "v": "Sapphire",
-   "src": 2
+   "v": "Plastic (acrylic)",
+   "src": 3
   }
  },
- "story": "In 1948 the Royal Air Force ordered a new watch for its navigators, and IWC delivered the first ones in November 1949. This Mark 11 used the hand-wound calibre 89, designed by Albert Pellaton. A soft iron dial, ring and inner back shielded the movement from magnetism in the cockpit. Jaeger-LeCoultre was chosen as a supplier too. The RAF used the watch until 1981, which is why it is in the military and aviation collections. IWC brought the look back for civilians with the automatic Mark XII in 1994. The Mark XV drawn here followed in 1999. It grew to 38 mm, got a movement based on the ETA 2892 and was water-resistant to 60 metres. The name skips 13 and 14. In 2006 the Mark XVI replaced it.",
+ "story": "In the late 1940s the British Ministry of Defence set a new standard for a navigator’s watch, with the store number 6B/346. It asked for a black dial of soft iron, very steady timekeeping, a seconds hand that stops for setting, and a shell that keeps magnetism out. IWC and Jaeger-LeCoultre won the order, and the watches were issued from 1949. IWC built nearly 8,000 between 1949 and 1953, with the hand-wound calibre 89. Each watch was tested at the Royal Greenwich Observatory before issue and again every year. Around 1952 the 12 gave way to a triangle, and around 1962 a circled T marked new tritium paint. The RAF kept the watch until 1981. Its plain dial is the model for IWC’s later Mark watches, from the Mark XII of 1994 on.",
  "lookalikes": [
   {
    "id": 35,
@@ -210,47 +210,56 @@
   },
   {
    "id": 91,
-   "differs": "The Khaki Field has a 12 at the top, a second ring of numbers from 13 to 24 and no date."
+   "differs": "The Khaki Field has a 12 at the top, a second ring of numbers from 13 to 24 and small triangles at the hours."
   },
   {
    "id": 25,
-   "differs": "The Explorer only has the numerals 3, 6 and 9, bars at the other hours and no date."
+   "differs": "The Explorer only has the numerals 3, 6 and 9, bars at the other hours and a steel bracelet."
   }
  ],
  "price": {
-  "range": "€3,000–7,000",
-  "covers": "vintage",
+  "range": "€7,000–9,500",
+  "covers": "RAF-issued example from a dealer, converted from one dealer price of 8,500 dollars and one of 7,500 pounds (2022)",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://hairspring.com/blogs/finds/raf-iwc-mark-xi-6b-346"
  },
- "photo": {
-  "file": "photo.jpg",
-  "shows": "successor, Mark XV",
-  "by": "サフィル",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:IWC_Mark_XV_(cropped).jpg",
-  "licence_checked": true
- },
+ "photo": null,
  "sources": [
   {
    "title": "WatchTime: The IWC Mark Series",
    "url": "https://www.watchtime.com/featured/focusing-on-essentials-the-iwc-mark-series/"
   },
   {
-   "title": "European Watch Company, IWC Mark XV IW325301",
-   "url": "https://www.europeanwatch.com/watch/iwc-iw325301-mark-xv-ss-bracelet-52250"
+   "title": "European Watch Company, IWC Mark XI 6B/346, about 1951 (front and angled photos, sizes)",
+   "url": "https://www.europeanwatch.com/watch/iwc-6b-346-mark-xi-caliber-89-raf-pilot-ss-48783"
+  },
+  {
+   "title": "Worn & Wound: Time Spec, the Mark XI",
+   "url": "https://wornandwound.com/time-spec-the-mark-11/"
+  },
+  {
+   "title": "Analog:Shift, IWC Mark XI AS02056 (straight side and back photos)",
+   "url": "https://www.analogshift.com/products/iwc-mark-xi-as02056"
+  },
+  {
+   "title": "Hairspring: RAF IWC Mark XI 6B/346",
+   "url": "https://hairspring.com/blogs/finds/raf-iwc-mark-xi-6b-346"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
-  "views": "Back and side were drawn from European Watch Company photos of the Mark XV. Only the front was checked again, no change.",
-  "facts": "Checked the Mark 11 history and the Mark XV data against WatchTime. Size, thickness, glass and reference come from the European Watch Company listing, whose photos also match the front. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0.",
-  "by": "care pass",
+  "front": "Redrawn on 26 December 2026 as the 1948 Mark 11 itself, after two dealer photos of a watch from about 1951. Before, the drawing showed the 1999 Mark XV.",
+  "views": "Side, top and back redrawn after straight dealer photos of a second watch (case back dated 1952).",
+  "facts": "History, order details and numbers checked on Worn & Wound. Size and thickness from the European Watch Company listing. Price from the Hairspring article of 2022, not rechecked against a current listing.",
+  "by": "redraw, no second reader yet",
   "date": "2026-12-26",
   "open": [
-   "The drawing shows the 1999 successor, not the 1948 Mark 11 itself, because the free photo shows a Mark XV.",
-   "The price range was not checked against current listings."
+   "Redrawn in one pass and not yet checked by a second reader.",
+   "The price is from 2022.",
+   "Hands are tagged as pencil, although the hour hand has a blunt squared end."
+  ],
+  "notes": [
+   "Until 26 December 2026 this entry showed the 1999 Mark XV. The Commons photo of a Mark XV was removed with the redraw."
   ]
  },
  "collections": [
@@ -258,9 +267,9 @@
   "aviation"
  ],
  "also_similar": [
-  "IWC Mark XVIII",
+  "Jaeger-LeCoultre Mark 11",
   "IWC Mark XII",
-  "Stowa Flieger",
-  "Laco Flieger"
+  "IWC Mark XV",
+  "Hamilton W10"
  ]
 }

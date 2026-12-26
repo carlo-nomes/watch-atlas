@@ -1,4 +1,4 @@
-# Nomos Tangente 38. Case 146 units = 37.5 mm, so 1 mm = 3.89 units. 6.6 mm = 25.7 units thick.
+# Nomos Tangente 38. Case 146 units = 37.5 mm, so 1 mm = 3.89 units. 6.8 mm = 26.5 units thick.
 import sys,os;sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),"081"))
 from h import *
 F=Front('088/front.svg')
@@ -6,10 +6,10 @@ M,ML,MD='#d9dcdf','#eceef0','#aab0b6'
 top=[(56,16.5),(60,17),(79,16.6),(93,5)];low=[(93,-3.6),(89.5,-3.6),(76.5,6.4),(60,6.4),(56,6.4)]
 parts=[
  body(circle(71.5),[(-3,0),(-1.2,.8),(0,2.6),(0,4)],ML,bottom=ML,bias=-22),
- body(circle(73),[(0,4),(0,18.6)],M,bias=-20),
- body(circle(72.4),[(0,18.6),(0,22.6),(-1.4,24)],ML,cap=ML,layer=1),
- fl(F,(17,38),24),
- body(circle(68.6),[(0,24),(-.8,25.2),(-3,25.7)],GL,s=1.1,layer=1,views=SIDES,bias=5),
+ body(circle(73),[(0,4),(0,19.4)],M,bias=-20),
+ body(circle(72.4),[(0,19.4),(0,23.4),(-1.4,24.8)],ML,cap=ML,layer=1),
+ fl(F,(17,38),24.8),
+ body(circle(68.6),[(0,24.8),(-.8,26),(-3,26.5)],GL,s=1.1,layer=1,views=SIDES,bias=5),
  turned_part(90,[(71,6),(73.5,6),(73.5,11),(80.5,11),(81.5,10.2)],11.3,M,ML,ridges=22,rr=(73.5,80.5,11),bias=-3)]
 parts+=lugs(top+low,40,46.5,ML,M,MD,crease=(0,2,3,4,5,8))
 for s in(-1,1):parts.append(pinhole(83.500,6.6,46.5,s,2.4))

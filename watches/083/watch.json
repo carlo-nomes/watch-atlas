@@ -175,15 +175,18 @@
  "specs": {
   "width_mm": {
    "v": 35.5,
-   "src": 1
+   "src": 1,
+   "note": "From ref. 204607."
   },
   "thickness_mm": {
    "v": 11,
-   "src": 1
+   "src": 1,
+   "note": "From ref. 204607."
   },
   "movement": {
    "v": "Automatic with micro-rotor, calibre 69",
-   "src": 1
+   "src": 1,
+   "note": "As in ref. 204607. Hairspring lists calibre 218 for ref. 204612/1."
   },
   "glass": {
    "v": "Acrylic",
@@ -203,7 +206,7 @@
  ],
  "price": {
   "range": "€1,000–3,500",
-  "covers": "vintage",
+  "covers": "vintage steel Polerouter Date, pre-owned",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -218,16 +221,12 @@
  },
  "sources": [
   {
-   "title": "European Watch: Polerouter Date ref. 204607",
-   "url": "https://www.europeanwatch.com/watch/Universal-Geneve-204607-Vintage-Polerouter-Date-SS-Circa-1960s-32275.html"
+   "title": "European Watch Company: Polerouter Date ref. 204607 (close relative: sizes, back and angled photos)",
+   "url": "https://www.europeanwatch.com/watch/universal-geneve-204607-vintage-polerouter-date-ss-circa-1960s-32275"
   },
   {
    "title": "Hairspring: 204612/1 Polerouter Date",
    "url": "https://hairspring.com/blogs/finds/204612-1-universal-geneve-polerouter-date"
-  },
-  {
-   "title": "European Watch Company, Polerouter Date 204607 (close relative, back and angled photos)",
-   "url": "https://www.europeanwatch.com/watch/universal-geneve-204607-vintage-polerouter-date-ss-circa-1960s-32275"
   },
   {
    "title": "Wikipedia: Universal Genève",
@@ -236,13 +235,15 @@
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. The dealer's angled photo of ref. 204607 shows the same case side that runs into the lugs. The back was not opened again.",
+  "views": "Compared with the dealer's photos of ref. 204607. Its back has the same twelve flat sides and a faint round engraving. Its case is round with separate curved lugs, so it is not the drawn version. No photo of the back or side of the drawn case was found.",
   "facts": "Size, thickness, calibre, glass and screw-down back checked on the European Watch Company listing of ref. 204607. History checked on Wikipedia and Hairspring. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The exact reference of the drawn watch is not known. Sizes, calibre, back and side come from the close relative ref. 204607.",
-   "Hairspring lists calibre 218 for another Polerouter Date, so the calibre depends on the reference."
+   "The exact reference of the drawn watch is not known. Sizes, back and side come from ref. 204607, which has a different case with separate lugs."
+  ],
+  "notes": [
+   "The European Watch Company page was listed twice in the sources. One entry was removed."
   ]
  },
  "collections": [

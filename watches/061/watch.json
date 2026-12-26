@@ -131,7 +131,7 @@
   },
   {
    "name": "Band",
-   "text": "Steel bracelet with three rows of flat links.",
+   "text": "Steel bracelet with three rows of flat links. The real bracelet is riveted. Small rivet heads sit along its edges and show only from the side. They are not drawn.",
    "at": [
     100,
     35
@@ -147,10 +147,10 @@
   }
  ],
  "views": {
-  "back": "Solid steel back that screws down, with a finely milled edge all around. The middle is plain polished steel without visible lettering. No screws and no window.",
+  "back": "Solid steel back that screws down, with a finely milled edge all around. The middle is plain steel without lettering: a flat centre with a sloped zone around it. No screws and no window. Auction photos show the back taken off, with its outside up.",
   "side": "Probably about 13 mm thick with the domed glass; the thickness is an estimate. The black ring has a milled steel edge, drawn a little coarser than it is. The long lugs slope down and have a small pin hole near the tip. The crown at 3 has no guards.",
   "basis": {
-   "back": "research",
+   "back": "photo",
    "side": "photo"
   }
  },
@@ -179,11 +179,13 @@
   },
   "thickness_mm": {
    "v": 13.0,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
-   "v": "Automatic. Sources name calibre 1080 or 1066",
-   "src": 2
+   "v": "Automatic, calibre 1066",
+   "src": 1,
+   "note": "Two auction houses list calibre 1066. Monochrome names calibre 1080 and one dealer 1065."
   },
   "reference": {
    "v": "6541",
@@ -210,9 +212,9 @@
   }
  ],
  "price": {
-  "range": "€9,000 to over €200,000",
-  "covers": "modern to 1956 original",
-  "estimate": true,
+  "range": "CHF 300,000–2.2 million",
+  "covers": "two auction results for ref. 6541 at Phillips, in 2022 and 2023. Weaker examples are estimated from about $70,000. Modern Milgauss watches cost far less",
+  "estimate": false,
   "date": "2026-12",
   "link": ""
  },
@@ -233,21 +235,23 @@
   {
    "title": "Phillips, Rolex ref. 6541 Milgauss",
    "url": "https://phillips.com/detail/rolex/CH080123/25"
+  },
+  {
+   "title": "Antiquorum, Rolex ref. 6541 Milgauss, Monaco 2025",
+   "url": "https://catalog.antiquorum.swiss/en/lots/rolex-ref-6541-milgauss-lot-383-134"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. The back is still from research: the auction photos show it only opened, from the inside.",
+  "views": "Back compared with auction photos of the removed caseback of two ref. 6541 watches, seen from outside: plain, no lettering, as drawn. Phillips also names the milled edge. Sides checked against photos, no change.",
   "facts": "Checked size, reference, years, the 1,000 gauss claim, the iron cover and the dial and hand details against Phillips and Monochrome. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The thickness of about 13 mm is an estimate.",
-   "Sources disagree on the calibre: Monochrome says 1080, Phillips lists 1066.",
-   "The outside of the caseback was not seen on a photo of this reference.",
-   "The Commons photo looks like a picture of a printed page, although it is listed as the uploader's own work. Worth a second look before publishing.",
-   "The drawn bracelet is plain; the original had riveted links.",
-   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+  "open": [],
+  "notes": [
+   "The Commons photo looked like a picture of a printed page, although it was listed as the uploader's own work. It is no longer used.",
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot.",
+   "Price before this pass was €9,000 to over €200,000 and mixed modern watches with the 1956 original."
   ]
  },
  "collections": [],

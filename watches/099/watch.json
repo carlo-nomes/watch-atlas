@@ -166,11 +166,13 @@
  "specs": {
   "width_mm": {
    "v": 39.8,
-   "src": 4
+   "src": 1,
+   "note": "From the maker's leaflet. Another source gives 40 by 49 by 10 mm."
   },
   "thickness_mm": {
    "v": 11.1,
-   "src": 4
+   "src": 1,
+   "note": "From the maker's leaflet. Another source gives 10 mm."
   },
   "weight_g": {
    "v": 80,
@@ -182,7 +184,8 @@
   },
   "reference": {
    "v": "T001",
-   "src": 1
+   "src": 1,
+   "note": "Versions T001-5000, T001-5010 and T001-5019 are known. The back is drawn after a T001-5010."
   },
   "made": {
    "v": "1982 to 1983",
@@ -233,14 +236,6 @@
    "url": "https://ablogtowatch.com/no-longer-made-seiko-tv-watch-from-1982"
   },
   {
-   "title": "Monochrome, Seiko T001, with maker's leaflet and sizes",
-   "url": "https://monochrome-watches.com/seiko-t001-mother-smart-watches"
-  },
-  {
-   "title": "Guenthoer, TV watch",
-   "url": "https://guenthoer.de/e-tvwatch.htm"
-  },
-  {
    "title": "James Bond Lifestyle, Seiko TV Watch in Octopussy",
    "url": "https://www.jamesbondlifestyle.com/product/seiko-tv-watch"
   },
@@ -254,12 +249,10 @@
   "date": "2026-12-26",
   "front": "Checked against the maker's leaflet and dealer photos, no change.",
   "views": "Fixed: the back was an estimate with four screws. A real photo of a T001-5010 back shows a plain brushed plate that presses on, with cut corners, a sloped rim, no screws and small lettering low in the middle. The back is redrawn after it and the basis is now photo. Side checked against two side photos: slim case, two round buttons right, one on the left.",
-  "facts": "Launch, price, screen, battery life, weight and years checked on Guenthoer and Monochrome. The film checked on James Bond Lifestyle. Photo licence checked on Flickr: CC BY-NC 2.0, so no commercial use.",
+  "facts": "Launch, price, screen, battery life, weight and years checked on Guenthoer and Monochrome. The film checked on James Bond Lifestyle. Photo licence checked on Flickr: CC BY-NC 2.0, so no commercial use. Two sources that were listed twice are removed.",
   "open": [
    "The photo licence does not allow commercial use.",
-   "The back photo is of reference T001-5010; the exact reference of the drawn watch is not certain.",
-   "On side photos the left button is longer than the two right ones; it is drawn like them.",
-   "Width and thickness were taken over from the earlier pass (maker's leaflet); Guenthoer gives 40 by 49 by 10 mm."
+   "On side photos the left button looks longer than the two right ones; it is drawn like them."
   ]
  },
  "also_similar": [

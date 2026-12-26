@@ -75,7 +75,7 @@
   },
   {
    "name": "Arabic numerals",
-   "text": "Clockwise from the top: 8, 1, 6, 11, 4, 9, 2, 7, 12, 5, 10, 3. They follow the edge, each with a white outline.",
+   "text": "Clockwise from the top: 8, 1, 6, 11, 4, 9, 2, 7, 12, 5, 10, 3. They follow the edge, each with a white outline. The colours follow one photographed watch. Other Color Dreams watches use other colours.",
    "at": [
     103,
     82
@@ -122,7 +122,7 @@
   },
   {
    "name": "Band",
-   "text": "Steel bracelet with five rows of small links, simplified to blocks.",
+   "text": "Steel bracelet with five rows of long links. The rows are shifted by half a link, like bricks. The rounded edges of the links are left out.",
    "at": [
     100,
     30
@@ -180,7 +180,8 @@
   },
   "movement": {
    "v": "Automatic with jumping hours, calibre FM 2800",
-   "src": 2
+   "src": 2,
+   "note": "Two dealers name calibre FM 2800. Revolution names FM 2001."
   },
   "reference": {
    "v": "8880 CH COL DRM",
@@ -208,7 +209,7 @@
  ],
  "price": {
   "range": "€6,000–18,000",
-  "covers": "pre-owned",
+  "covers": "pre-owned. New, two dealers ask about $20,000 to $27,000",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -233,19 +234,27 @@
   {
    "title": "Revolution, 30 pioneering watches: the Franck Muller Crazy Hours",
    "url": "https://revolutionwatch.com/the-revolutionary-list-30-pioneering-watches-the-franck-muller-crazy-hours"
+  },
+  {
+   "title": "WatchMaxx, Crazy Hours Color Dreams on the metal bracelet, ref. 8880 CH COL DRM AC O",
+   "url": "https://www.watchmaxx.com/franck-muller-watch-8880-ch-col-drm-ac-o"
+  },
+  {
+   "title": "Manfredi Jewels, Cintrée Curvex 8880 Crazy Hours",
+   "url": "https://www.manfredijewels.com/products/cintree-curvex-8880-crazy-hours"
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Bracelet compared with a straight dealer photo of the same model on its metal bracelet. The five rows of links are shifted by half a link, so the straight grid was redrawn as a brick pattern. Nothing else changed.",
   "views": "Checked against photos, no change.",
   "facts": "Checked the order of the numerals, size, thickness, water resistance and movement against two dealer listings and Revolution. Photo author and licence confirmed on Wikimedia Commons.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The dealer watches seen are on straps and in other finishes; the steel bracelet was only seen on the Commons photo, so its link pattern is simplified.",
-   "Sources name the calibre FM 2800 or FM 2001.",
-   "The Commons page gives no clear author: the uploader Lemon-s is assumed, licence public domain.",
-   "Numeral colours follow the Commons photo; other Color Dreams watches use other colours."
+  "open": [],
+  "notes": [
+   "The dealer watches seen before were on straps. In this pass the bracelet was compared with a straight photo at WatchMaxx. That page calls the band white gold, although the reference is the steel one.",
+   "The Commons page gives no clear author: the uploader Lemon-s is assumed, licence public domain. The page could not be opened again in this pass.",
+   "Numeral colours follow the Commons photo; other Color Dreams watches use other colours. The parts list now says so."
   ]
  },
  "collections": [],

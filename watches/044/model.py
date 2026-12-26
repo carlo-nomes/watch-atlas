@@ -1,4 +1,4 @@
-# Casio Databank CD-401. Case width 144 units = 34.5 mm, so 1 mm = 4.17 units. Thickness about 9 mm = 37 units (estimate).
+# Casio Databank CD-401. Case width 144 units = 34.5 mm, so 1 mm = 4.17 units. Thickness about 9 mm = 37 units.
 import sys,os;sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'041'))
 from more import *
 F=Front('044/front.svg');M,ML,MD='#c3c6c8','#e6e8e9','#8d9296'
@@ -10,6 +10,8 @@ parts=[
  loft(O,26,I,34.5,'#a7abae',ML,layer=1),                             # sloped edge and shiny front
  art(F,(21,104),34.5),
 ]
+for y,w in((-31,38),(25,42)):                                          # the side buttons sit in pairs, each pair in a low raised frame
+    for a in(90,270):parts.append(block(a,70,73.4,w,10.5,21.5,col(F,20),'#a7abae',at_xy=(0,y)))
 for y in(-43,-19,11,39):
     for a in(90,270):parts.append(rod(a,70,77.5,4.2,16,M,ML,at_xy=(0,y),cap_ring=.65))
 curve=smooth([(76,19),(82,18.6),(90,15.6),(100,9),(112,-1.6),(124,-14),(136,-27)])

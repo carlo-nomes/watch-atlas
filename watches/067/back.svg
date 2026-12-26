@@ -4,7 +4,7 @@
 <path d="M93.2 -4V50" fill="none" stroke="#15171c" stroke-width="1.1" />
 <path d="M106.8 -4V50" fill="none" stroke="#15171c" stroke-width="1.1" />
 <path d="M120.4 -4V50" fill="none" stroke="#15171c" stroke-width="1.1" />
-<path d="M66 6H134M66 18.5H134M66 31H134M66 43.5H134" fill="none" stroke="#15171c" stroke-width="1.1" />
+<path d="M66 6H79.6M93.2 6H106.8M120.4 6H134M66 31H79.6M93.2 31H106.8M120.4 31H134M79.6 18.5H93.2M106.8 18.5H120.4M79.6 43.5H93.2M106.8 43.5H120.4" fill="none" stroke="#15171c" stroke-width="1.1" />
 </g>
 
 <g transform="rotate(180 100 140)">
@@ -13,7 +13,7 @@
 <path d="M93.2 -4V50" fill="none" stroke="#15171c" stroke-width="1.1" />
 <path d="M106.8 -4V50" fill="none" stroke="#15171c" stroke-width="1.1" />
 <path d="M120.4 -4V50" fill="none" stroke="#15171c" stroke-width="1.1" />
-<path d="M66 6H134M66 18.5H134M66 31H134M66 43.5H134" fill="none" stroke="#15171c" stroke-width="1.1" />
+<path d="M66 6H79.6M93.2 6H106.8M120.4 6H134M66 31H79.6M93.2 31H106.8M120.4 31H134M79.6 18.5H93.2M106.8 18.5H120.4M79.6 43.5H93.2M106.8 43.5H120.4" fill="none" stroke="#15171c" stroke-width="1.1" />
 </g>
 
 <rect x="167" y="136" width="6" height="8" fill="#8f9399" stroke="#15171c" stroke-width="1" />

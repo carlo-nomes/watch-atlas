@@ -1,4 +1,4 @@
-# Breguet Type XX, 1950s, 38 mm. Case 140 units = 38 mm, so 1 mm = 3.7 units. About 14.3 mm = 53 units thick with the domed glass (measured on a dealer photo).
+# Breguet Type XX, 1950s, 38 mm. Case 140 units = 38 mm, so 1 mm = 3.7 units. 14.3 mm = 53 units thick with the domed glass (dealer listing of a naval watch).
 import sys,os,json;V=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,V+"/051")
 from more import *
 F=Front('055/front.svg');lg=lin([(26,64.2),(50,54.5),(70,46.5),(85,42.5)])
@@ -24,5 +24,9 @@ if __name__=='__main__':
         for h in(-1,1):e+=P(f'M{100+h*37.6} {y(84.4)}L{100+h*41.8} {y(84.4)}L{100+h*45.6} {y(73)}H{100+h*37.6}Z',SD,0)
     a=C(70,SL,1.8)+C(66.5,ST,1.2)
     n=12;a+=P('M'+'L'.join(f'{f(100+60*sin(D(30*i+15)))} {f(140-60*cos(D(30*i+15)))}' for i in range(n))+'Z',SW,1.2)
-    a+=C(44,ST,1)+P('M84 128H116M88 136H112M84 144H116M90 152H110','none',2.2,SD,'stroke-linecap="round"')
+    a+=P('M'+'L'.join(f'{f(100+56*sin(D(30*i+15)))} {f(140-56*cos(D(30*i+15)))}' for i in range(n))+'Z',SL,.8)
+    # engraving as on a naval watch (dealer photo): small service marks between four larger lines. Maker name and number are bars.
+    a+=P('M80 105H120M81 125H119M83 141H117M79 159H121M80 175H120','none',1.3,SD,'stroke-linecap="round"')
+    a+=P('M73 115.5H127M83 167H117','none',4.2,SD,'stroke-linecap="round"')
+    for y,t,ls in((136.2,'MARINE NATIONALE',.5),(152.7,'AERONAUTIQUE-NAVALE',0)):a+=f'<text x="100" y="{y}" font-size="7.6" font-weight="normal" letter-spacing="{ls}" fill="#7d838a" stroke="none">{t}</text>\n'
     back(55,'0 3 6-12 13 15 17 19',e+a);sheet(55,parts)

@@ -196,7 +196,8 @@
   },
   "thickness_mm": {
    "v": 12.8,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Hand-wound, calibre 13-130 Q, 23 jewels",
@@ -227,11 +228,11 @@
   }
  ],
  "price": {
-  "range": "€900,000 to over €8 million",
-  "covers": "at auction",
+  "range": "€900,000 to about €9 million",
+  "covers": "at auction; the top is a pink gold first-series watch in May 2026",
   "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://en.thevalue.com/articles/patek-philippe-ref-2499-first-series-most-expensive-watch-auctioned-in-asia-phillips-hong-kong-spring-2026"
  },
  "photo": {
   "file": "photo.jpg",
@@ -257,19 +258,24 @@
   {
    "title": "Italian Watch Spotter, 2499 guide",
    "url": "https://italianwatchspotter.com/patek-philippe-ref-2499-guide/?lang=en"
+  },
+  {
+   "title": "The Value: a first-series 2499 sells for 10.3 million US dollars, 2026",
+   "url": "https://en.thevalue.com/articles/patek-philippe-ref-2499-first-series-most-expensive-watch-auctioned-in-asia-phillips-hong-kong-spring-2026"
   }
  ],
  "review": {
   "front": "Checked against the Commons photo and measured the small dials and date ring, no change.",
   "views": "Phillips describes the Vichet case of a 36.2 mm first-series watch as flat-backed with claw lugs, which matches. No straight photo of the back was seen, no change.",
-  "facts": "Checked series, numbers made, case makers, sizes and movement against Italian Watch Spotter, Sotheby's and Phillips. Corrected the case width in the text from 37.5 to about 36 mm, to match the drawn Vichet case. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by Clyde94.",
+  "facts": "Checked series, numbers made, case makers, sizes and movement against Italian Watch Spotter, Sotheby's and Phillips. Corrected the case width in the text from 37.5 to about 36 mm, to match the drawn Vichet case. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by Clyde94. Top of the price range set from the record of May 2026: 10.3 million US dollars at Phillips Hong Kong, as reported by The Value.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "Thickness is an estimate. No source gives it.",
-   "The outside of the back was not seen in a photo. The opening lip is an estimate.",
-   "The top of the price range, over 8 million euros, was not confirmed. Results found: 2.1 million Swiss francs in 2023 and 3.5 million euros in 2021.",
-   "The 2499 is the direct successor of ref. 1518 (watch 28). No family slug is set, because both entries need the same one."
+   "No straight photo of the outside of the back was found. It is drawn flat, as Phillips describes it, and the opening lip is an estimate."
+  ],
+  "notes": [
+   "Family is set to patek-perpetual-chronograph, shared with watch 28.",
+   "Thickness is an estimate. Phillips, Sotheby's and the Phillips guide give no thickness."
   ]
  },
  "collections": [],

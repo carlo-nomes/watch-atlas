@@ -42,5 +42,6 @@ if __name__=='__main__':
     a+=C(54,SL,1.6)+C(50.5,'none',.8)
     for x in(-1,1):
         for y in(-1,1):a+=C(3.7,SD,1,x=100+x*42.2,y=140+y*42.2)+P(f'M{f(100+x*42.2-2.2)} {f(140+y*42.2)}h4.4m-2.2 -2.2v4.4','none',1.2)
-    a+=arcbar(43.5,-62,62,3.4,SD)+arcbar(36.5,-38,38,3,SD)+arcbar(43.5,232,128,3.4,SD)+arcbar(36.5,215,145,3,SD)+P('M84 134H116M88 143H112','none',3,SD,'stroke-linecap="round"')
+    a+=arcbar(43.5,-52,-8,3,SD)+arcbar(43.5,2,26,3,SD)+arcbar(43.5,36,84,3,SD)+arcbar(43.5,96,168,3,SD)+arcbar(43.5,262,192,3,SD)+arcbar(43.5,272,298,3,SD)  # ring of lettering right round the rim
+    a+=arcbar(34.5,228,132,2.6,SD)+P('M76 140L82 129H118L124 140L118 151H82Z','none',1.4,SD)+P('M87 136H113M87 144H113','none',2.8,SD,'stroke-linecap="round"')  # second line at the bottom, six-sided badge with two words
     back(7,'0-5',a);sheet(7,parts)

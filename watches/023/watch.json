@@ -183,7 +183,8 @@
   },
   "water_resistance_m": {
    "v": 30,
-   "src": 1
+   "src": 1,
+   "note": "Splashes and rain only. Not for swimming."
   },
   "movement": {
    "v": "Quartz, module 593",
@@ -254,9 +255,7 @@
   "front": "Checked against the Commons front photo, no change.",
   "views": "Back checked against the Commons photo of the metal back, no change. Side not checked again.",
   "facts": "Checked launch date, designer, size, weight, module and functions in Wikipedia, and thickness and weight on the Casio page. Photo licence confirmed.",
-  "open": [
-   "Casio rates the black model at 30 metres, which means splashes only."
-  ],
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

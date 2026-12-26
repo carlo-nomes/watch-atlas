@@ -16,7 +16,7 @@
  ],
  "facts": {
   "ring": "White, toothed steel edge, 0-15-30-45",
-  "markers": "Black Arabic numerals, all upright",
+  "markers": "Black Arabic numerals, all upright, leaning a little",
   "hands": "Black with pale centres, arrow-tip seconds",
   "small_dials": "None, only an inner minute ring",
   "date": "Small window between 4 and 5",
@@ -89,7 +89,7 @@
   },
   {
    "name": "Hour markers",
-   "text": "Narrow black Arabic numerals 1 to 12. They all stand upright, also at the bottom of the dial.",
+   "text": "Narrow black Arabic numerals 1 to 12. They all stand upright, also at the bottom of the dial, and lean a little to the right.",
    "at": [
     100,
     101
@@ -181,31 +181,31 @@
  "specs": {
   "width_mm": {
    "v": 38,
-   "src": 2
+   "src": 1
   },
   "thickness_mm": {
    "v": 11.0,
-   "src": 2
+   "src": 1
   },
   "water_resistance_m": {
    "v": 200,
-   "src": 2
+   "src": 1
   },
   "movement": {
    "v": "Automatic",
-   "src": 2
+   "src": 1
   },
   "reference": {
    "v": "H0970",
-   "src": 2
+   "src": 1
   },
   "made": {
    "v": "White version from 2003",
-   "src": 3
+   "src": 2
   },
   "glass": {
    "v": "Sapphire",
-   "src": 2
+   "src": 1
   }
  },
  "story": "Chanel launched the J12 in 2000 in glossy black ceramic. It was the idea of Jacques Helleu, then the artistic director of the house. The white version drawn here followed in 2003. Ceramic is about four times harder than steel and very hard to scratch, so the watch keeps its shine. The shape borrows from dive watches: a ring that turns one way, a screw-down crown and 200 m of water resistance. But the upright numerals, the small railway circle in the middle and the single bright colour make it look like nothing else. According to Tatler Asia, the J12 helped Chanel to be taken seriously as a watchmaker. Since 2019 it has used a movement developed by Kenissi, a maker in which Chanel holds a share.",
@@ -225,7 +225,7 @@
  ],
  "price": {
   "range": "€3,500–8,500",
-  "covers": "pre-owned to new",
+  "covers": "pre-owned to new. New means the current version, ref. H5700, which replaced this one in 2019",
   "estimate": true,
   "date": "2026-12",
   "link": ""
@@ -241,27 +241,33 @@
  "sources": [
   {
    "title": "European Watch Company, Chanel J12 H0970",
-   "url": "https://www.europeanwatch.com/17083.html"
-  },
-  {
-   "title": "European Watch Company, Chanel J12 H0970",
    "url": "https://www.europeanwatch.com/watch/chanel-h0970-j12-white-ceramic-automatic-38mm-17083"
   },
   {
    "title": "Tatler Asia, the 20-year evolution of the Chanel J12",
    "url": "https://www.tatlerasia.com/style/watches/sg-the-20-year-evolution-of-chanel-j12-ceramic-watches"
+  },
+  {
+   "title": "SJX, the new Chanel J12 with a new movement, 2019",
+   "url": "https://watchesbysjx.com/2019/03/chanel-j12-manufacture-movement-kenissi.html"
+  },
+  {
+   "title": "Chanel, J12 calibre 12.1, 38 mm, ref. H5700",
+   "url": "https://www.chanel.com/ie/watches/p/H5700/j12-watch-calibre-12-1-38-mm/"
   }
  ],
  "review": {
-  "front": "Fixed: the hour numerals were turned around the dial and the date window was tilted. On the real watch all numerals stand upright and the date window is straight, so both were set upright.",
+  "front": "Fixed: the hour numerals were turned around the dial and the date window was tilted. On the real watch all numerals stand upright and the date window is straight, so both were set upright. Later pass: the hour numerals now lean to the right, as on the dealer photo.",
   "views": "Checked against photos, no change to the back and sides.",
-  "facts": "Checked size, thickness, water resistance, glass and reference against the dealer listing, and the launch years and designer against Tatler Asia. Photo author and licence confirmed on Flickr.",
+  "facts": "Checked size, thickness, water resistance, glass and reference against the dealer listing, and the launch years and designer against Tatler Asia. Photo author and licence confirmed on Flickr. The two links to the dealer listing were the same page; one was removed and the source numbers were moved up.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "The photo licence is CC BY-NC-SA 2.0: free, but not for commercial use.",
    "The calibre of this older automatic version was not found.",
-   "The real numerals lean slightly; they are drawn straight."
+   "The photo licence is CC BY-NC-SA 2.0: free, but not for commercial use."
+  ],
+  "notes": [
+   "Source 1 repeated the dealer listing under an older address and was removed. Tatler Asia is now source 2."
   ]
  },
  "collections": [],

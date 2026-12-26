@@ -114,9 +114,9 @@
   },
   {
    "name": "Band",
-   "text": "One long ribbed steel coil, like a flexible pipe. No separate links. After one turn round the wrist it passes at the left of the head. Other versions wind around twice or more.",
+   "text": "One long ribbed steel coil, like a flexible pipe. No separate links. After one turn round the wrist it passes at the left of the head and lies right against it. Other versions wind around twice or more.",
    "at": [
-    45,
+    58,
     140
    ]
   },
@@ -156,15 +156,18 @@
  "specs": {
   "width_mm": {
    "v": 26,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "thickness_mm": {
    "v": 8,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "lug_to_lug_mm": {
    "v": 35,
-   "src": 1
+   "src": 1,
+   "note": "The only size the maker gives, read here as the length of the head. The watch has no lugs."
   },
   "water_resistance_m": {
    "v": 30,
@@ -229,18 +232,17 @@
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. Front and coil compared with the maker’s photo. Back and side not compared again.",
+  "front": "Fixed: the coil stood apart from the head. It now lies against the left side of the head, as on the maker’s photo.",
+  "views": "Fixed: the coil lies against the head in every view. Front and coil compared with the maker’s photo. Back and side not compared again.",
   "facts": "Size of 35 mm, steel, dial, pink stone in the crown, calibre, water resistance and single coil checked on the maker’s page. History of 1948, the 1950s, Elizabeth Taylor and 2010 checked in the Sotheby’s article. The meaning of Tubogas checked in the Fratello article.",
   "open": [
-   "Width of the head and thickness are estimates. The maker only gives 35 mm, the length of the head.",
-   "That 35 mm is filed under lug to lug, although the watch has no lugs.",
-   "The case is filed as oval. It is really a drop shape.",
-   "On the maker’s photo the coil lies right against the left side of the head. The drawing leaves a gap.",
-   "No free photo is attached."
+   "The case is filed as oval. It is really a drop shape."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "No free photo is attached."
+  ]
  },
  "collections": [],
  "also_similar": [

@@ -50,7 +50,7 @@ parts=[body(resample(grow(BEZ,-7),120),[(-2,-4),(0,-2.5),(0,0)],M,bottom=M,at=(A
  turned_part([(X0+9,5),(X0+12.5,4.2),(X0+14.5,2.4),(X0+15.4,.8)],10.5,CY,'#d8397a','#d8397a',bias=1,s=.7)]
 def line(V): # step between the ring and the neck
     return ''
-parts+=[Part([],(-62,0,0),None,strip(coilP,T)),Part([],(AX,98,0),None,strip(bandP,T))]
+parts+=[Part([],(-40,0,0),None,strip(coilP,T)),Part([],(AX,98,0),None,strip(bandP,T))]
 if __name__=='__main__':
     m=lambda P:[(-x,y) for x,y in P];cx=-AX
     pl=lambda *a:poly(*a)

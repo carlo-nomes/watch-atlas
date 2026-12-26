@@ -65,7 +65,7 @@
   },
   {
    "name": "Lettering",
-   "text": "One dark line of text under 12 and a thinner one above 6, both inside the minute track. Plain bars stand in for them. Place and size are estimates.",
+   "text": "One wide dark line of text under 12, about a third as wide as the dial, and a thinner one above 6. Both lie inside the minute track. Plain bars stand in for them.",
    "at": [
     100,
     121
@@ -179,7 +179,8 @@
  "specs": {
   "width_mm": {
    "v": 42.1,
-   "src": 1
+   "src": 1,
+   "note": "The maker's page says 42.1 mm in its text and 44.1 mm in its table. Dealers list 42 mm."
   },
   "thickness_mm": {
    "v": 13.0,
@@ -190,8 +191,9 @@
    "src": 1
   },
   "movement": {
-   "v": "Automatic, 40 hours",
-   "src": 1
+   "v": "Automatic, calibre 049, 40 hours",
+   "src": 6,
+   "note": "The maker's page gives the 40 hours but no calibre number."
   },
   "reference": {
    "v": "W69012Z4",
@@ -249,17 +251,17 @@
   {
    "title": "Cartier Ballon Bleu W69012Z4, European Watch Company",
    "url": "https://www.europeanwatch.com/watch/cartier-w69012z4-ballon-bleu-automatic-ss-42mm-23472"
+  },
+  {
+   "title": "Cartier Ballon Bleu 42mm W69012Z4, Prestige Time",
+   "url": "https://www.prestigetime.com/item/Cartier/Ballon-Bleu-42mm/w69012Z4.html"
   }
  ],
  "review": {
-  "front": "Fixed: the hour and minute hands were about twice too wide. They are now slim swords, as on the dealer photos.",
+  "front": "Fixed: the hour and minute hands were about twice too wide. They are now slim swords, as on the dealer photos. Fixed in the doubts pass: the two lettering bars were too short. They now have the width and place seen on a dealer photo of the 42 mm dial.",
   "views": "Checked against photos, no change. The back with eight screws and the pebble side match the dealer photos.",
-  "facts": "Width, thickness, water resistance, glass and crown stone checked on the maker page. Launch year and sizes checked in a model history.",
-  "open": [
-   "The maker page lists the width as 42.1 mm in the text and 44.1 mm in its table. We use 42.1 mm.",
-   "No calibre number found for the 42 mm model.",
-   "Lettering place and size are estimates."
-  ],
+  "facts": "Width, thickness, water resistance, glass and crown stone checked on the maker page. Launch year and sizes checked in a model history. Calibre number checked on two dealer pages.",
+  "open": [],
   "by": "care pass",
   "date": "2026-12-26"
  },

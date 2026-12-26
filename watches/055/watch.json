@@ -25,7 +25,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case, about 38 mm, with four long slim lugs.",
+   "text": "Round steel case, 38.4 mm, with four long slim lugs.",
    "at": [
     56,
     78
@@ -150,8 +150,8 @@
   }
  ],
  "views": {
-  "back": "Solid polished steel back that screws on. Its sloped edge has twelve flat sides, and there are no notches. The flat middle carries engraved service marks, drawn as bars.",
-  "side": "Probably about 14 mm thick with the domed glass, measured on a photo. The ring has fine grooves on its edge. The slim lugs bend down and have open pin holes. The big onion-shaped crown sits between two round pushers.",
+  "back": "Solid steel back that screws on. It has twelve flat sides and no notches. The flat face is engraved: the maker's name, MARINE NATIONALE, AERONAUTIQUE-NAVALE and a number, with small service dates between the lines. The name, number and dates are drawn as bars.",
+  "side": "14.3 mm thick with the domed glass. The ring has fine grooves on its edge. The slim lugs bend down and have open pin holes. The big onion-shaped crown sits between two round pushers.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -180,12 +180,13 @@
  },
  "specs": {
   "width_mm": {
-   "v": 38.0,
-   "src": 3
+   "v": 38.4,
+   "src": 5,
+   "note": "Auction houses round it to 38 mm."
   },
   "thickness_mm": {
    "v": 14.3,
-   "src": "est"
+   "src": 5
   },
   "movement": {
    "v": "Hand-wound, Valjoux calibre 222, flyback",
@@ -216,11 +217,11 @@
   }
  ],
  "price": {
-  "range": "€5,000–20,000",
-  "covers": "modern to vintage",
+  "range": "€20,000–35,000",
+  "covers": "vintage first-generation watch with the 15-minute counter, from auction estimates and results of 2016 to 2023",
   "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.sothebys.com/en/buy/auction/2023/fine-watches-8/type-xx-montre-bracelet-chronographe-en-acier"
  },
  "photo": {
   "file": "photo.jpg",
@@ -246,15 +247,25 @@
   {
    "title": "Breguet Type 20, Phillips",
    "url": "https://phillips.com/detail/breguet/CH080119/136"
+  },
+  {
+   "title": "Breguet Type XX Marine Nationale, Iconeek",
+   "url": "https://www.iconeek.com/breguettypexxaeronavale/"
+  },
+  {
+   "title": "Breguet Type XX with large 15-minute counter, 1960, Phillips",
+   "url": "https://phillips.com/detail/breguet/CH080216/119"
+  },
+  {
+   "title": "Breguet Type XX, about 1960, Sotheby's",
+   "url": "https://www.sothebys.com/en/buy/auction/2023/fine-watches-8/type-xx-montre-bracelet-chronographe-en-acier"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. The twelve-sided back and the side match dealer photos of an air force watch of the same case.",
-  "facts": "Order sizes, delivery dates, movement and flyback checked on the maker page. Case width and glass from a dealer listing of an air force example. Photo licence confirmed on Wikimedia Commons (Rama, CC BY-SA 3.0 fr).",
+  "views": "Checked against photos, no change. The twelve-sided back and the side match dealer photos of an air force watch of the same case. Doubts pass: back and side compared with photos of a naval watch at Iconeek. The back was redrawn with the naval engraving and without the round middle. The side needed no change.",
+  "facts": "Order sizes, delivery dates, movement and flyback checked on the maker page. Case width and glass from a dealer listing of an air force example. Photo licence confirmed on Wikimedia Commons (Rama, CC BY-SA 3.0 fr). Width and thickness now from a listing of a naval watch. Price now covers the vintage watch, from three auction pages.",
   "open": [
-   "Thickness is our own measurement on a photo.",
-   "The dealer photos used for back and side show an air force watch with two equal small dials, not the naval version drawn.",
    "The hand shape is tagged sword, following the dealer. Leaf would also fit."
   ],
   "by": "care pass",

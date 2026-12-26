@@ -147,10 +147,10 @@
   }
  ],
  "views": {
-  "back": "Solid steel back that screws down, with a finely fluted edge all around. Inside the flutes is a sloped polished ring and a flat brushed centre. There is no visible lettering.",
+  "back": "Solid steel back that screws down, with a finely fluted edge all around. Inside the flutes it is smooth, polished and slightly domed. The outside usually has no lettering.",
   "side": "Probably about 12.5 mm thick with the glass, which is an estimate. The case side is one long piece that runs into the lugs, with a small pin hole near each tip. The crown at 3 has no guards, and the ring has a finely notched edge.",
   "basis": {
-   "back": "research",
+   "back": "photo",
    "side": "research"
   }
  },
@@ -176,11 +176,13 @@
  "specs": {
   "width_mm": {
    "v": 37,
-   "src": 4
+   "src": 4,
+   "note": "Phillips also lists a ref. 6205 at 37 mm. Sotheby’s lists another at 38 mm."
   },
   "thickness_mm": {
    "v": 12.5,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "water_resistance_m": {
    "v": 100,
@@ -242,18 +244,22 @@
   {
    "title": "Rolex Submariner, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Rolex_Submariner"
+  },
+  {
+   "title": "Phillips, Submariner ref. 6205, about 1954, with photos of the back",
+   "url": "https://www.phillips.com/detail/rolex/146749"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change. The photos of the back and side are of a ref. 5508, a close later relative, so the basis stays research.",
+  "views": "Back corrected after a straight photo of a ref. 6205 at Phillips: it is smooth and polished inside the flutes, without a separate flat centre. The side still follows a ref. 5508, a close later relative, and an angled photo of the 6205.",
   "facts": "Launch year, first references, 37 mm case, 100 m rating, calibre and pencil hands checked on Wikipedia and Sotheby’s. Photo licence checked on Commons.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "No straight back or side photo of a ref. 6204 or 6205 found; the views follow a ref. 5508.",
-   "Thickness is an estimate.",
-   "Sotheby’s gives 38 mm for a ref. 6205, Wikipedia 37 mm.",
+   "No straight side photo of a ref. 6204 or 6205 was found, so the side follows a ref. 5508 and an angled photo of a 6205."
+  ],
+  "notes": [
    "The Commons photo looks like a picture taken from a printed page, although it is marked as the uploader’s own work.",
    "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
   ]

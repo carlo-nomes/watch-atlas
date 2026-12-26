@@ -41,5 +41,5 @@ if __name__=='__main__':
     info(64,basis=dict(back='photo',side='photo'),thickness_mm=11.0,width_mm=38,
      back='Flat brushed steel plate set in the white ceramic case. Eight slotted screws hold it, two near each corner. A thin circle is engraved in the middle, with short lines of lettering, shown here as bars.',
      side='A white ceramic side with a smooth, curved surface that runs into the bracelet. Above it sits a steel ring with wide notches and a white sloped scale. The crown at 3 is steel with a rounded white stone, between two small white guards.',
-     sources=[dict(title='European Watch Company, Chanel J12 H0970',url='https://www.europeanwatch.com/watch/chanel-h0970-j12-white-ceramic-automatic-38mm-17083')],front_corrected='Care pass: hour numerals and date window set upright, as on dealer photos.')
+     sources=[dict(title='European Watch Company, Chanel J12 H0970',url='https://www.europeanwatch.com/watch/chanel-h0970-j12-white-ceramic-automatic-38mm-17083')],front_corrected='Care pass: hour numerals and date window set upright, as on dealer photos. Later pass: the numerals lean to the right, as on the real watch.')
     sheet(64,parts)

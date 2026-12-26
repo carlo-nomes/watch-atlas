@@ -226,11 +226,11 @@
   }
  ],
  "price": {
-  "range": "€7,850–20,000",
-  "covers": "new to vintage ref. 1016",
-  "estimate": false,
+  "range": "About $17,000–20,000",
+  "covers": "vintage ref. 1016, pre-owned. Asking prices run from about $12,500 to over $40,000",
+  "estimate": true,
   "date": "2026-12",
-  "link": ""
+  "link": "https://watchcharts.com/watch_model/28168-rolex-explorer-1016/overview"
  },
  "photo": {
   "file": "photo.jpg",
@@ -252,18 +252,22 @@
   {
    "title": "Rolex Explorer, Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Rolex_Explorer"
+  },
+  {
+   "title": "WatchCharts, Rolex Explorer 1016",
+   "url": "https://watchcharts.com/watch_model/28168-rolex-explorer-1016/overview"
   }
  ],
  "review": {
   "front": "Checked against the Commons photo and European Watch Company photos of a 1016, no change.",
   "views": "The dealer photos show the back opened, so the closed back and the side were not checked again. No change.",
-  "facts": "Checked size, movement, glass and water resistance at Watchguys and European Watch Company, and the history in Wikipedia. Photo licence confirmed.",
-  "open": [
-   "The price range mixes a new Explorer with a vintage 1016.",
-   "Family is set to explorer, to match the Explorer II (62) if that watch gets the same word."
-  ],
+  "facts": "Checked size, movement, glass and water resistance at Watchguys and European Watch Company, and the history in Wikipedia. Photo licence confirmed. The price is now for the vintage 1016 only, from WatchCharts.",
+  "open": [],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "Family is set to explorer, to match the Explorer II (62) if that watch gets the same word."
+  ]
  },
  "also_similar": [
   "Tudor Ranger",

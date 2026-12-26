@@ -147,8 +147,8 @@
   }
  ],
  "views": {
-  "back": "A round gold rim around a wide window. Inside turns a steel ring with small gold rivets, joined by clear glass to a riveted hub, so it seems to float. Below it is a grey striped movement with a golden balance wheel, whose place is an estimate. The four round windows stick out behind the rim.",
-  "side": "A slim round body with a flat plate on top. The four riveted windows stand on it like portholes, each with its own height; the time window is the tallest. The riveted crown is at 3, and round plates at the strap ends hold the pins. The thickness of about 12 mm was measured on a photo.",
+  "back": "A round gold rim around a wide window. Inside turns a steel ring with small gold rivets, joined by clear glass to a riveted hub, so it seems to float. Below it is a grey striped movement. Its golden balance wheel shows through an opening between the hub and the crown side. The four round windows stick out behind the rim.",
+  "side": "A slim round body with a flat plate on top. The four riveted windows stand on it like portholes, each with its own height; the time window is the tallest. The riveted crown is at 3, and round plates at the strap ends hold the pins. Drawn about 12 mm thick, as measured on a photo; Phillips gives about 10 mm.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -182,8 +182,9 @@
    "src": 3
   },
   "thickness_mm": {
-   "v": 12.0,
-   "src": "est"
+   "v": 10,
+   "src": 7,
+   "note": "Approximate. About 12 mm was measured on a photo and is used in the drawing."
   },
   "movement": {
    "v": "Automatic, calibre VH 198, perpetual calendar, 35 hours of power",
@@ -194,7 +195,7 @@
    "src": 5
   }
  },
- "story": "Vianney Halter showed the Antiqua in 1998 as his first watch under his own name. It is a perpetual calendar that looks like an instrument from an old submarine; writers compare it to Captain Nemo's Nautilus. Halter's name for the idea was Futur Antérieur: the future as seen from the past. Time, weekday, month with leap year, and date each get their own riveted porthole, and three of them stick out past the round case. The case has 104 polished rivets. On the back, a winding weight joined to its hub by clear sapphire seems to float. Fewer than 100 were made in all metals before production ended in 2016. According to Revolution, the watch inspired later independent makers such as Max Büsser and Urwerk.",
+ "story": "Vianney Halter showed the Antiqua in 1998. The idea came from Jeff Barnes, an American graphic designer, who asked Halter to build it. Early watches are signed Halter Barnes. The watch is a perpetual calendar that looks like an instrument from an old submarine. Halter's name for the idea was Futur Antérieur: the future as seen from the past. Time, weekday, month with leap year, and date each get their own riveted porthole, and three of them stick out past the round case. The case has 104 polished rivets. On the back, a winding weight joined to its hub by clear sapphire seems to float. Production ended in 2016. Sources give fewer than 100 watches in all metals, or 110 with 48 in pink gold. According to Revolution, the watch inspired later independent makers such as Max Büsser and Urwerk.",
  "lookalikes": [
   {
    "id": 29,
@@ -210,11 +211,11 @@
   }
  ],
  "price": {
-  "range": "€60,000–150,000",
-  "covers": "rarely sold",
-  "estimate": true,
+  "range": "CHF 203,200–$584,200",
+  "covers": "two auction results at Phillips for pink gold watches, in 2024 and 2026",
+  "estimate": false,
   "date": "2026-12",
-  "link": ""
+  "link": "https://www.phillips.com/detail/vianney-halter/230869"
  },
  "photo": null,
  "sources": [
@@ -241,19 +242,31 @@
   {
    "title": "A Collected Man, Antiqua in platinum",
    "url": "https://www.acollectedman.com/products/vianney-halter-antiqua-antiqua-perpetual-calendar"
+  },
+  {
+   "title": "Phillips, the backstory of the Halter Barnes Antiqua",
+   "url": "https://www.phillips.com/article/123896591/halter-barnes-antiqua-1990s-auction"
+  },
+  {
+   "title": "Phillips, Vianney Halter Antiqua in pink gold, Geneva 2024",
+   "url": "https://www.phillips.com/detail/vianney-halter/201236"
+  },
+  {
+   "title": "Phillips, Vianney Halter Antiqua in pink gold, New York 2026",
+   "url": "https://www.phillips.com/detail/vianney-halter/230869"
   }
  ],
  "review": {
   "front": "Checked against photos, no change.",
-  "views": "Checked against photos, no change.",
-  "facts": "Checked the layout of the four windows, sizes, movement, the rivet count, years and numbers made against Ineichen, Revolution and Quill & Pad.",
+  "views": "Back compared with straight-on auction photos of two pink gold watches at Phillips. The balance wheel sits where it was drawn, so nothing changed. Sides checked against photos, no change.",
+  "facts": "Checked the layout of the four windows, sizes, movement, the rivet count, years and numbers made against Ineichen, Revolution and Quill & Pad. Later pass: Jeff Barnes, the workshop in Sainte-Croix in Switzerland and the count of 110 watches were checked against Phillips.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The thickness of about 12 mm was measured on a photo.",
-   "A reader comment on Quill & Pad says Jeff Barnes designed the original watch. This is not confirmed, so it is left out of the story.",
-   "The place of the balance wheel on the back is an estimate.",
-   "Country: Halter works in Switzerland; this was not stated in the sources opened."
+  "open": [],
+  "notes": [
+   "A reader comment on Quill & Pad named Jeff Barnes as the designer. Phillips confirms his part, so it is now in the story.",
+   "Country: Halter's workshop is in Sainte-Croix, Switzerland, according to Phillips.",
+   "Price before this pass was an estimate of €60,000–150,000."
   ]
  },
  "collections": [],

@@ -8,9 +8,10 @@ def bow(V):
     d=pd([V.pr(x,y,Z) for x,y in ringp],False);return path(d,s=8.4)+path(d,s=5,c=M)
 base=[(-7.5,-68),(-7.5,-74),(-10.5,-80.5),(-16.5,-89),(-8,-84),(0,-83.2),(8,-84),(16.5,-89),(10.5,-80.5),(7.5,-74),(7.5,-68)]
 parts=[body(circle(R),sm([(-40,0),(-20,1),(-7,3.4),(-1.6,6.4),(-.8,8)]),M,bottom=M),
- body(circle(R),[(-.8,8),(0,9),(0,10.4),(-1.2,11)],ML),
- body(circle(R),[(-1.2,11),(-1.2,19)],M,knurl=150,line=MD),
- body(circle(R),[(-1.2,19),(0,19.6),(0,22),(-1.4,25),(-4.3,26)],ML,cap=M,layer=1),
+ body(circle(R),[(-.8,8),(-1,8.6),(-1,11.8)],M,knurl=150,line=MD),
+ body(circle(R),[(-1,11.8),(-.2,12.6),(0,15),(-.2,17.4),(-1,18.2)],ML),
+ body(circle(R),[(-1,18.2),(-1,21.6)],M,knurl=150,line=MD),
+ body(circle(R),[(-1,21.6),(-.6,22.2),(-1.4,25),(-4.3,26)],ML,cap=M,layer=1),
  flat(F,(6,n-1),26),
  body(circle(66),sm([(0,25.9),(-3,27.6),(-14,29.4),(-32,30)]),GL,s=1.2,layer=1,views=SIDES,bias=20),
  free(bow,(0,-99,Z),bias=-1),solid([(base,Z-5.5),(base,Z+5.5)],M,ML,1.4,at=(0,-78,Z),bias=2)]

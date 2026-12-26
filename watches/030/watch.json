@@ -136,7 +136,7 @@
  ],
  "views": {
   "back": "A second clear glass shows the movement. A heavy shield-shaped silver weight swings on the left, held by a flat steel spring, and winds the watch. Around it are gold plates and wheels, blue screws and a few red stones.",
-  "side": "A thick, smooth gold case, probably with a domed glass on both sides. The neck, ball, flat knob and loop sit at the top. No side photo was found, so the thickness and the shape of the side are estimates.",
+  "side": "A thick, smooth gold case, probably with a domed glass on both sides. The neck, ball, flat knob and loop sit at the top. The only side photo found shows the case with its front lid open, so the thickness and the closed shape are estimates.",
   "basis": {
    "back": "photo",
    "side": "estimate"
@@ -173,7 +173,8 @@
   },
   "thickness_mm": {
    "v": 26,
-   "src": "est"
+   "src": "est",
+   "note": "Estimate."
   },
   "movement": {
    "v": "Self-winding, with minute repeater and perpetual calendar",
@@ -185,10 +186,11 @@
   },
   "made": {
    "v": "1783 to 1827",
-   "src": 1
+   "src": 1,
+   "note": "Wikipedia gives 1802 as the year it was finished."
   }
  },
- "story": "In 1783 an unknown admirer of Queen Marie-Antoinette ordered a watch from Abraham-Louis Breguet. According to the maker it was to hold as many complications as possible and use gold wherever it could, with no limit on time or cost. It took 44 years. The watch, number 160, was finished in 1827, 34 years after the queen died and four years after Breguet himself. It winds itself with a swinging weight and chimes the hours, quarters and minutes. It also shows a perpetual calendar, the equation of time, the power left and the temperature. In 1983 it was stolen from a museum in Jerusalem together with about a hundred other watches, and it came back only in 2007. In the meantime Breguet built an exact copy, number 1160, which was shown in 2008. The original is on show in Jerusalem again.",
+ "story": "In 1783 a watch was ordered from Abraham-Louis Breguet, by tradition for Queen Marie-Antoinette. The order book names no client. Some sources point to the Swedish count Axel von Fersen. According to the maker it was to hold as many complications as possible and use gold wherever it could, with no limit on time or cost. It took 44 years. The watch, number 160, was finished in 1827, 34 years after the queen died and four years after Breguet himself. It winds itself with a swinging weight and chimes the hours, quarters and minutes. It also shows a perpetual calendar, the equation of time, the power left and the temperature. In 1983 it was stolen from a museum in Jerusalem, and it came back only in 2007. In the meantime Breguet built an exact copy, number 1160, which was shown in 2008. The original is on show in Jerusalem again.",
  "lookalikes": [
   {
    "id": 74,
@@ -242,16 +244,16 @@
  ],
  "review": {
   "front": "Checked against the Commons photo, no change.",
-  "views": "No new photos of the back or side were opened, so they were not checked again. The side stays an estimate.",
+  "views": "Side compared with the one SJX side photo, which shows a smooth gold band with the front lid open. It gives no thickness. No change, and the side stays an estimate.",
   "facts": "Checked order, finish, theft, return and the copy on the Breguet page, in Wikipedia, at SJX and at Time and Watches. The 63 mm size comes from Time and Watches. Photo licence confirmed.",
   "open": [
-   "Wikipedia gives 1802 as the year it was finished. Breguet, SJX and Time and Watches give 1827, which is used here.",
-   "Thickness and the shape of the side are estimates. SJX shows a side photo that was not studied.",
-   "Calendar displays are left out of the drawing.",
-   "Who ordered the watch is not known for certain."
+   "Thickness and the shape of the side are estimates. The only side photo found shows the watch with its lid open."
   ],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "Calendar displays are left out of the drawing. The facts table says the small scales are simplified."
+  ]
  },
  "also_similar": [
   "Breguet No. 1160",
