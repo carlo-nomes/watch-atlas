@@ -1,0 +1,901 @@
+id,batch,maker,model,year,type,why,status
+101,1,Seiko,Laurel,1913,everyday,First Japanese wristwatch,queued
+102,1,Patek Philippe,Calatrava 3919,1985,dress,Hobnail ring classic,queued
+103,1,Rolex,Yacht-Master 16622,1999,luxury-sport,Platinum ring sports watch,queued
+104,1,Omega,Speedmaster CK2915,1957,chronograph,First Speedmaster with broad arrow hands,queued
+105,1,Cartier,Tank Louis Cartier,1922,dress,The classic rounded Tank,queued
+106,1,IWC,Portugieser Chronograph 3714,1998,chronograph,Clean two-counter chronograph,queued
+107,1,Audemars Piguet,Royal Oak 15202 Jumbo,2012,luxury-sport,Modern Jumbo,queued
+108,1,Jaeger-LeCoultre,Reverso Tribute Duoface,2016,dress,"Two dials, two time zones",queued
+109,1,Casio,Casiotron,1974,electronic,First with automatic calendar,queued
+110,1,Casio G-Shock,DW-5000C,1983,electronic,The first G-Shock,queued
+111,1,Vacheron Constantin,Overseas 4500V,2016,luxury-sport,Third generation with quick-change strap,queued
+112,1,Breitling,Navitimer 806,1954,chronograph,First Navitimer for AOPA,queued
+113,1,Heuer,Carrera 1158 CHN,1970,chronograph,Gold automatic given to Ferrari drivers,queued
+114,1,Longines,Weems Second-Setting,1929,pilot-field,Turning seconds dial,queued
+115,1,A. Lange & Söhne,Datograph,1999,chronograph,Flyback with big date,queued
+116,1,Grand Seiko,44GS,1967,dress,Defined the Grand Seiko look,queued
+117,1,Citizen,Parawater,1959,everyday,First Japanese water-resistant,queued
+118,1,Hamilton,Khaki Navy Frogman,1951,dive,Canteen crown,queued
+119,1,Tudor,Black Bay 58,2018,dive,Smaller vintage-size Black Bay,queued
+120,1,Breguet,Classique 5157,2007,dress,Thin with fluted case side,queued
+121,1,Zenith,El Primero A386,1969,chronograph,Three overlapping coloured counters,queued
+122,1,TAG Heuer,Formula 1 plastic,1986,everyday,Colourful fibreglass,queued
+123,1,Swatch,GB001 Gent,1983,everyday,First Swatch,queued
+124,1,Blancpain,Fifty Fathoms Bathyscaphe,1956,dive,Smaller civilian diver,queued
+125,1,Panerai,Radiomir 3646,1938,dive,Original cushion with wire lugs,queued
+126,2,Piaget,Altiplano,1957,dress,Ultra-thin 9P,queued
+127,2,Bulgari,Bulgari Bulgari,1977,dress,Name engraved round the ring,queued
+128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,queued
+129,2,Timex,Marlin,1960,dress,Hand-wound reissue hero,queued
+130,2,F.P. Journe,Tourbillon Souverain,1999,high-watchmaking,First wristwatch with remontoir tourbillon,queued
+131,2,Sinn,103,1960,chronograph,Pilot chronograph,queued
+132,2,Girard-Perregaux,Tourbillon with Three Gold Bridges,1991,high-watchmaking,Arrow bridges on the dial side,queued
+133,2,Tissot,Navigator,1953,everyday,World time for the centenary,queued
+134,2,Ulysse Nardin,Marine Chronometer 1846,1996,luxury-sport,Deck chronometer look,queued
+135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,queued
+136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,queued
+137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",queued
+138,2,MB&F,HM1,2007,high-watchmaking,Figure-eight case,queued
+139,2,Richard Mille,RM 011 Felipe Massa,2007,chronograph,Flyback with big date,queued
+140,2,Universal Genève,Compax Nina Rindt,1964,chronograph,Panda worn in the paddock,queued
+141,2,Oris,Big Crown Pointer Date,1938,pilot-field,Date pointer and large crown,queued
+142,2,Chanel,Première,1987,dress,Octagon like the bottle stopper,queued
+143,2,Orient,Bambino,2012,dress,Domed affordable dress watch,queued
+144,2,Urwerk,UR-103,2003,high-watchmaking,Wandering hour satellites,queued
+145,2,Rado,Captain Cook,1962,dive,"Turning anchor, inward-sloped ring",queued
+146,2,Nomos,Orion,1992,dress,Domed,queued
+147,2,George Daniels,Anniversary,2010,high-watchmaking,Co-axial anniversary wristwatch,queued
+148,2,Kari Voutilainen,Vingt-8,2011,dress,Hand-finished with teardrop lugs,queued
+149,2,Laurent Ferrier,Galet Classic Tourbillon,2010,high-watchmaking,"Pebble case, hidden tourbillon",queued
+150,2,De Bethune,DB28,2010,high-watchmaking,Floating lugs and moon sphere,queued
+151,3,Greubel Forsey,Double Tourbillon 30°,2004,high-watchmaking,Inclined double tourbillon,queued
+152,3,Harry Winston,Opus 3,2003,high-watchmaking,Six portholes by Vianney Halter,queued
+153,3,H. Moser & Cie,Endeavour Perpetual Calendar,2005,high-watchmaking,Simplest-looking perpetual,queued
+154,3,Philippe Dufour,Duality,1996,high-watchmaking,Two balances and a differential,queued
+155,3,Roger Smith,Series 2,2006,high-watchmaking,English hand-made co-axial,queued
+156,3,Akrivia,Chronomètre Contemporain,2018,dress,Rexhep Rexhepi enamel dial,queued
+157,3,Parmigiani Fleurier,Tonda PF,2021,luxury-sport,Knurled ring and micro-rotor,queued
+158,3,Roger Dubuis,Excalibur,2005,high-watchmaking,Triple lugs and notched ring,queued
+159,3,Daniel Roth,Tourbillon C187,1989,high-watchmaking,Double ellipse case,queued
+160,3,Gérald Genta,Gefica Safari,1984,luxury-sport,Bronze with compass,queued
+161,3,Ikepod,Hemipode,1994,chronograph,Marc Newson pebble,queued
+162,3,Ressence,Type 1,2012,high-watchmaking,Discs turn within discs,queued
+163,3,Jacob & Co.,Astronomia Tourbillon,2014,high-watchmaking,Four-arm orbiting display,queued
+164,3,Franck Muller,Cintrée Curvex,1992,dress,Curved tonneau with Art Deco numerals,queued
+165,3,Corum,Golden Bridge,1980,high-watchmaking,Baguette movement in clear case,queued
+166,3,Ebel,Sport Classic,1977,luxury-sport,Wave bracelet,queued
+167,3,Baume & Mercier,Riviera,1973,luxury-sport,Twelve-sided,queued
+168,3,Montblanc,1858 Geosphere,2018,pilot-field,Two turning globes,queued
+169,3,Minerva,Pythagore,1943,dress,Golden ratio bridges,queued
+170,3,Movado,Polyplan,1912,dress,Curved three-level movement,queued
+171,3,Eterna,KonTiki,1958,dive,Named after the raft,queued
+172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,queued
+173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,queued
+174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,queued
+175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,queued
+176,4,Squale,1521,1970,dive,500 m with crown at 4,queued
+177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,queued
+178,4,Glycine,Airman,1953,pilot-field,24-hour dial for pilots,queued
+179,4,Certina,DS,1959,everyday,Double security suspension,queued
+180,4,Mido,Multifort,1934,everyday,Early waterproof automatic,queued
+181,4,Zodiac,Super Sea Wolf,1970,dive,Cushion,queued
+182,4,Doxa,SUB 200 T.Graph,1969,chronograph,Dive chronograph,queued
+183,4,Alpina,Alpiner 4,1938,everyday,Four sport properties,queued
+184,4,Angelus,Chronodato,1942,chronograph,First serial chronograph with calendar,queued
+185,4,Gallet,MultiChron Clamshell,1936,chronograph,First waterproof chronograph,queued
+186,4,Wittnauer,Professional Chronograph 242T,1960,chronograph,Slide rule three-register,queued
+187,4,Lemania,Series 2 monopusher,1955,chronograph,British issue one-button,queued
+188,4,Yema,Superman,1963,dive,Ring lock,queued
+189,4,Lip,Electronic,1958,electronic,First French electric,queued
+190,4,Glashütte Original,Senator Chronometer,2009,dress,German chronometer,queued
+191,4,GUB Glashütte,Spezimatic,1964,everyday,East German automatic,queued
+192,4,Tutima,Military Chronograph 798,1985,chronograph,NATO issue,queued
+193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",queued
+194,4,Laco,B-Uhr Type A,1940,pilot-field,55 mm observer,queued
+195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,queued
+196,4,Junghans,Meister,1936,dress,Domed classic,queued
+197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,queued
+198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,queued
+199,4,Braun,AW 10,1989,everyday,Dietrich Lubs design,queued
+200,4,Porsche Design,Chronograph 1 1972,2022,chronograph,All black reissue,queued
+201,5,Mondaine,Swiss Railways Classic,1986,everyday,Station clock dial,queued
+202,5,Victorinox,I.N.O.X.,2014,everyday,130 tests,queued
+203,5,Luminox,Navy SEAL 3001,1994,dive,Tritium tubes,queued
+204,5,Marathon,GSAR,2000,dive,Search and rescue,queued
+205,5,Benrus,Type I,1972,dive,US special forces,queued
+206,5,Elgin,A-11,1942,pilot-field,The watch that won the war,queued
+207,5,Waltham,A-17,1950,pilot-field,Korean War pilot,queued
+208,5,Gruen,Curvex,1935,dress,Curved movement,queued
+209,5,Illinois,Piccadilly,1929,dress,Art Deco,queued
+210,5,Ball,Trainmaster,1950,everyday,Railroad standard,queued
+211,5,Kobold,Polar Surveyor,2002,chronograph,Polar chronograph,queued
+212,5,Smiths,De Luxe Everest,1953,everyday,Worn on Everest,queued
+213,5,CWC,G10,1980,pilot-field,British quartz issue,queued
+214,5,Bremont,ALT1-C,2007,chronograph,First Bremont,queued
+215,5,Christopher Ward,C60 Trident,2009,dive,British value diver,queued
+216,5,Vertex,W.W.W. Dirty Dozen,1945,pilot-field,British army,queued
+217,5,Cyma,W.W.W. Dirty Dozen,1945,pilot-field,Largest of the twelve,queued
+218,5,Buren,W.W.W. Dirty Dozen,1945,pilot-field,British army,queued
+219,5,Poljot,Strela,1959,chronograph,Leonov's spacewalk chronograph,queued
+220,5,Raketa,Big Zero,1985,everyday,Zero at the top,queued
+221,5,Vostok,Komandirskie,1965,pilot-field,Commander's watch,queued
+222,5,Slava,Twin barrel 2427,1970,everyday,Two barrels,queued
+223,5,Luch,One-hand,2008,everyday,Single hand,queued
+224,5,Kirova,Type 1,1930,everyday,First Soviet watch,queued
+225,5,Apple,Watch Series 4,2018,electronic,Rounded larger screen with ECG,queued
+226,6,Samsung,Galaxy Gear,2013,electronic,Camera in the strap,queued
+227,6,Pebble,Pebble,2013,electronic,E-paper crowdfunding hit,queued
+228,6,Garmin,Forerunner 101,2003,electronic,First GPS running watch,queued
+229,6,Suunto,Vector,1998,electronic,First outdoor wrist computer,queued
+230,6,Polar,Sport Tester PE2000,1982,electronic,First wireless heart rate,queued
+231,6,Fitbit,Surge,2015,electronic,Fitness super watch,queued
+232,6,Fossil,Wrist PDA,2003,electronic,Palm OS on the wrist,queued
+233,6,Nixon,The Regulus,2018,electronic,Tough digital,queued
+234,6,Pulsar,P1 Limited Edition,1972,electronic,"First LED watch, gold",queued
+235,6,Ventura,v-tec Alpha,1989,electronic,Hannes Wettstein digital,queued
+236,6,Gucci,Dive YA136,2015,dive,Fashion diver,queued
+237,6,Louis Vuitton,Tambour,2002,luxury-sport,Drum case,queued
+238,6,Dior,Chiffre Rouge,2004,luxury-sport,Hedi Slimane,queued
+239,6,Tiffany & Co.,Atlas,1983,dress,Roman numerals on the ring,queued
+240,6,Van Cleef & Arpels,Cadenas,1935,dress,Padlock,queued
+241,6,Chaumet,Dandy,2003,dress,Cushion with bayadère stripes,queued
+242,6,Ralph Lauren,Stirrup,2009,dress,Stirrup case,queued
+243,6,Bell & Ross,BR 01,2005,pilot-field,Square cockpit instrument,queued
+244,6,Baltic,Aquascaphe,2018,dive,French microbrand diver,queued
+245,6,Ming,17.01,2017,dress,Launch model,queued
+246,6,Seagull,1963 Chronograph,1963,chronograph,Chinese air force,queued
+247,6,Shanghai,A581,1955,everyday,First Chinese wristwatch,queued
+248,6,HMT,Janata,1961,everyday,India's watch,queued
+249,6,Titan,Edge,2002,dress,Thinnest quartz of its day,queued
+250,6,Eberhard & Co.,Extra-Fort,1947,chronograph,Sliding stop,queued
+251,7,Revue Thommen,Airspeed,1990,pilot-field,Instrument maker,queued
+252,7,Fortis,Flieger,1987,pilot-field,Cosmonaut supplier,queued
+253,7,Edox,Delfin,1961,dive,Double back,queued
+254,7,Roamer,Stingray,1967,chronograph,Patented case,queued
+255,7,Ollech & Wajs,Caribbean 1000,1964,dive,Zurich diver,queued
+256,7,Ferdinand Berthoud,Marine chronometer No. 8,1768,high-watchmaking,French sea clock,queued
+257,7,Ingersoll,Yankee dollar watch,1896,everyday,The watch that made the dollar famous,queued
+258,7,Bovet,Fleurier pocket watch,1822,high-watchmaking,Chinese market enamel,queued
+259,7,Jaquet Droz,Grande Seconde,2002,dress,Figure eight dial,queued
+260,7,Arnold & Son,Time Pyramid,2013,high-watchmaking,Pyramid skeleton,queued
+261,7,Czapek,Antarctique,2020,luxury-sport,Integrated bracelet,queued
+262,7,Grönefeld,1941 Remontoire,2016,high-watchmaking,Eight-second constant force,queued
+263,7,Vianney Halter,Classic,2000,dress,Riveted round,queued
+264,7,Konstantin Chaykin,Joker,2017,high-watchmaking,Face with moving eyes,queued
+265,7,Habring²,Doppel 2.0,2012,chronograph,Affordable split-seconds,queued
+266,7,Beat Haldimann,H1 Flying Central Tourbillon,2002,high-watchmaking,Centre tourbillon,queued
+267,7,Raymond Weil,Freelancer,2007,everyday,Open balance,queued
+268,7,Maurice Lacroix,Masterpiece Square Wheel,2010,high-watchmaking,Square and clover gears,queued
+269,7,Frederique Constant,Heart Beat,1994,dress,Open escapement,queued
+270,7,Concord,Delirium,1979,dress,Under 2 mm quartz,queued
+271,7,Perrelet,Turbine,2009,everyday,Spinning rotor on the dial,queued
+272,7,Juvenia,Sextant,1948,dress,Protractor hands,queued
+273,7,Le Coultre,Mystery Dial,1955,dress,American market,queued
+274,7,Alain Silberstein,Krono Bauhaus,1987,chronograph,Coloured geometric hands,queued
+275,7,HYT,H1,2012,high-watchmaking,Liquid shows the hours,queued
+276,8,Christophe Claret,X-TREM-1,2012,high-watchmaking,Magnetic floating balls,queued
+277,8,Hautlence,HL,2005,high-watchmaking,Connecting-rod jump hour,queued
+278,8,Maîtres du Temps,Chapter One,2008,high-watchmaking,Rollers by three masters,queued
+279,8,Excelsior Park,Monte-Carlo,1960,chronograph,In-house chronograph,queued
+280,8,Dodane,Type 21,1960,chronograph,French air force flyback,queued
+281,8,Auricoste,Type 20,1954,chronograph,French flyback,queued
+282,8,Airain,Type 20,1956,chronograph,French flyback,queued
+283,8,Mathey-Tissot,Type 20,1955,chronograph,French flyback,queued
+284,8,Jaz,Jazistor,1960,electronic,French electric,queued
+285,8,Herbelin,Newport,1988,dress,Yachting-inspired,queued
+286,8,Mühle Glashütte,S.A.R. Rescue-Timer,2002,dive,Sea rescue,queued
+287,8,Archimede,Pilot 42,2003,pilot-field,Affordable flieger,queued
+288,8,Moritz Grossmann,Benu,2010,dress,Glashütte revival,queued
+289,8,Lang & Heyne,Friedrich August I,2001,dress,Dresden hand-made,queued
+290,8,Wenger,Commando,1988,pilot-field,SAK companion,queued
+291,8,Shinola,Runwell,2013,everyday,Detroit revival,queued
+292,8,Weiss,Standard Issue Field,2013,pilot-field,American hand-finished,queued
+293,8,RGM,Pennsylvania Tourbillon,2010,high-watchmaking,American made,queued
+294,8,Vortic,American Artisan,2014,everyday,Pocket movements re-cased,queued
+295,8,Precista,PRS-82 Royal Navy,1981,dive,British diver,queued
+296,8,Farer,Lander GMT,2016,everyday,Colourful British GMT,queued
+297,8,Fears,Brunswick,2017,dress,Cushion revival,queued
+298,8,anOrdain,Model 1,2018,dress,Scottish enamel,queued
+299,8,Garrick,S1,2016,high-watchmaking,English made,queued
+300,8,Dent,Deck watch,1880,everyday,Marine timekeeper,queued
+301,9,Grana,W.W.W. Dirty Dozen,1945,pilot-field,Rarest of the twelve,queued
+302,9,Record,W.W.W. Dirty Dozen,1945,pilot-field,British army,queued
+303,9,Timor,W.W.W. Dirty Dozen,1945,pilot-field,British army,queued
+304,9,Zim,Pobeda,1946,everyday,Victory watch,queued
+305,9,Zlatoust,191-ChS Diver,1970,dive,Giant navy diver,queued
+306,9,Elektronika,B6-02 Pulsar,1974,electronic,First Soviet LED,queued
+307,9,Motorola,Moto 360,2014,electronic,First round Android Wear,queued
+308,9,LG,G Watch R,2014,electronic,Full round OLED,queued
+309,9,Huawei,Watch,2015,electronic,Classic-look smartwatch,queued
+310,9,Sony,SmartWatch,2012,electronic,Early Android companion,queued
+311,9,Microsoft,SPOT watch,2004,electronic,FM data watch,queued
+312,9,Withings,Activité,2014,electronic,Analog hands hybrid,queued
+313,9,Xiaomi,Mi Band,2014,electronic,Cheap tracker,queued
+314,9,Amazfit,Bip,2017,electronic,Long battery,queued
+315,9,Google,Pixel Watch,2022,electronic,Domed pebble,queued
+316,9,Sinclair,Black Watch,1975,electronic,LED kit,queued
+317,9,Hewlett-Packard,HP-01,1977,electronic,Calculator watch with stylus,queued
+318,9,Texas Instruments,500 Series LED,1976,electronic,Twenty dollar LED,queued
+319,9,Fairchild,Timeband LED,1975,electronic,Mass LED,queued
+320,9,National Semiconductor,Novus LED,1975,electronic,Chip maker's watch,queued
+321,9,Synchronar,2100,1973,electronic,First solar watch,queued
+322,9,Uranus,LED Stainless,1974,electronic,Chunky LED,queued
+323,9,Microma,LCD,1973,electronic,Intel's LCD watch,queued
+324,9,Nike,Triax,1997,electronic,Slanted sport digital,queued
+325,9,Freestyle,Shark,1981,electronic,Surf digital,queued
+326,10,Lorus,Mickey Mouse quartz,1985,everyday,Character quartz,queued
+327,10,Flik Flak,Learning watch,1987,everyday,Teaches children the time,queued
+328,10,Skagen,Slimline mesh,1995,dress,Thin Danish mesh,queued
+329,10,Daniel Wellington,Classic,2011,dress,Striped strap social media hit,queued
+330,10,MVMT,Classic,2013,dress,Direct-to-consumer,queued
+331,10,Michael Kors,Runway Chronograph,2010,chronograph,Gold fashion chronograph,queued
+332,10,Boucheron,Reflet,1947,dress,Gadroon rectangle,queued
+333,10,Graff,Diamond Hallucination,2014,dress,Coloured diamonds,queued
+334,10,Fabergé,Compliquée Peacock,2015,high-watchmaking,Fanning tail minutes,queued
+335,10,Furlan Marri,Mechaquartz Havana,2021,chronograph,Kickstarter phenomenon,queued
+336,10,Kurono Tokyo,Chronograph 1,2020,chronograph,Hajime Asaoka design,queued
+337,10,Hajime Asaoka,Tsunami,2014,high-watchmaking,Large balance,queued
+338,10,Naoya Hida,Type 1B,2019,dress,Hand-engraved,queued
+339,10,Minase,Divido,2017,luxury-sport,Japanese case-in-case,queued
+340,10,Halios,Seaforth,2017,dive,Cult microbrand diver,queued
+341,10,Lorier,Neptune,2018,dive,Vintage style,queued
+342,10,Monta,Triumph,2017,pilot-field,Field watch,queued
+343,10,Unimatic,Modello Uno,2015,dive,Minimal Italian,queued
+344,10,Autodromo,Group B,2015,luxury-sport,Rally inspired,queued
+345,10,Studio Underd0g,Watermelon,2021,chronograph,Playful colours,queued
+346,10,Brew,Metric,2020,chronograph,Coffee timer,queued
+347,10,Zelos,Mako,2015,dive,Bronze microbrand,queued
+348,10,Dan Henry,1964 Gran Turismo,2017,chronograph,Affordable vintage look,queued
+349,10,Vaer,C5 Field,2018,pilot-field,American assembled,queued
+350,10,Sternglas,Naos,2016,dress,Bauhaus value,queued
+351,11,Laventure,Marine,2017,dive,Swiss microbrand,queued
+352,11,Serica,5303,2021,dive,French tool diver,queued
+353,11,Isotope,Hydrium,2019,dive,Teardrop,queued
+354,11,Kuoe,Old Smith 90-002,2020,pilot-field,Kyoto field watch,queued
+355,11,Beijing,Zun tourbillon,2004,high-watchmaking,Beijing Watch Factory,queued
+356,11,Atelier Wen,Perception,2022,luxury-sport,Chinese guilloché,queued
+357,11,Behrens,Rotary,2021,high-watchmaking,Orbital display,queued
+358,11,CIGA Design,Blue Planet,2021,high-watchmaking,Turning globe,queued
+359,11,Bangalore Watch Company,MACH 1,2019,pilot-field,Indian air force inspired,queued
+360,11,Q&Q,SmileSolar,2012,everyday,Recycled solar,queued
+361,11,Lorenz,Static,1960,dress,Richard Sapper design,queued
+362,11,Locman,Montecristo,2009,chronograph,Italian sports,queued
+363,11,Anonimo,Militare,1997,dive,Florentine crown at 12,queued
+364,11,Ennebi,Fondale,2004,dive,Italian diver,queued
+365,11,U-Boat,Classico,2000,everyday,Left crown giant,queued
+366,11,Giuliano Mazzuoli,Manometro,2004,everyday,Pressure gauge,queued
+367,11,Paul Picot,Firshire,1990,dress,Barrel,queued
+368,11,Wyler Vetta,Incaflex,1950,everyday,Flexible balance,queued
+369,11,Technos,Sky Diver,1965,dive,Compressor,queued
+370,11,Titus,Calypsomatic,1960,dive,Skin diver,queued
+371,11,Jenny,Caribbean 1000,1964,dive,"First 1,000 m",queued
+372,11,Philip Watch,Caribbean 1500,1968,dive,Triple-safe case,queued
+373,11,Sandoz,Typhoon,1970,dive,Skin diver,queued
+374,11,Sicura,Chronograph,1970,chronograph,Breitling's cheap sibling,queued
+375,11,Cauny,Prima,1960,everyday,Iberian favourite,queued
+376,12,Festina,Chrono Bike,2000,chronograph,Cycling,queued
+377,12,Duward,Aquastar,1965,dive,Spanish diver,queued
+378,12,Cuervo y Sobrinos,Prominente,2002,dress,Havana heritage,queued
+379,12,John Harrison,H4 sea watch,1759,high-watchmaking,Solved longitude,queued
+380,12,Thomas Mudge,Lever watch for Queen Charlotte,1770,high-watchmaking,First lever escapement,queued
+381,12,Abraham-Louis Perrelet,Self-winding pocket watch,1777,high-watchmaking,First automatic,queued
+382,12,Peter Henlein,Pomander watch,1505,high-watchmaking,Among the earliest portable watches,queued
+383,12,Thomas Tompion,Pocket watch with balance spring,1675,high-watchmaking,Early balance spring,queued
+384,12,Thomas Earnshaw,Pocket chronometer,1790,high-watchmaking,Spring detent,queued
+385,12,John Arnold,Pocket chronometer No. 36,1778,high-watchmaking,First called a chronometer,queued
+386,12,Jean-Antoine Lépine,Lépine calibre watch,1770,high-watchmaking,Thin bridge layout,queued
+387,12,Louis Moinet,Compteur de Tierces,1816,chronograph,First chronograph,queued
+388,12,Nicolas Rieussec,Inking chronograph,1821,chronograph,Named the chronograph,queued
+389,12,Adolphe Nicole,Chronograph with reset,1862,chronograph,Heart cam reset,queued
+390,12,Roskopf,Proletarian watch,1867,everyday,First cheap watch,queued
+391,12,Waterbury,Long wind,1880,everyday,Dollar-watch ancestor,queued
+392,12,Wilsdorf & Davis,Early wristlet,1905,everyday,Before Rolex,queued
+393,12,Leroy,01,1904,high-watchmaking,Most complicated of 1900,queued
+394,12,Harwood,Automatic,1928,everyday,First self-winding wristwatch,queued
+395,12,Rolls,Automatic by Léon Hatot,1930,everyday,Sliding movement winds,queued
+396,12,Mimo,Mimo-Meter,1930,everyday,First date window wristwatch,queued
+397,12,Armin Strom,Mirrored Force Resonance,2016,high-watchmaking,Two linked balances,queued
+398,12,Speake-Marin,Piccadilly,2002,dress,Drum case,queued
+399,12,Andreas Strehler,Papillon,2007,high-watchmaking,Butterfly bridge,queued
+400,12,Thomas Prescher,Triple Axis Tourbillon,2004,high-watchmaking,Three axes,queued
+401,13,Ludovic Ballouard,Upside Down,2009,high-watchmaking,Numerals flip,queued
+402,13,Romain Gauthier,Logical One,2013,high-watchmaking,Push-button chain and fusee,queued
+403,13,Krayon,Everywhere,2017,high-watchmaking,Sunrise anywhere,queued
+404,13,Petermann Bédat,1967 Deadbeat Seconds,2020,high-watchmaking,Young independents,queued
+405,13,Simon Brette,Chronomètre Artisans,2023,dress,Dragon-scale dial,queued
+406,13,Sarpaneva,Korona Moonshine,2008,dress,Moon face,queued
+407,13,Ochs und Junior,Annual Calendar,2012,high-watchmaking,Dots instead of numerals,queued
+408,13,Paul Gerber,Retro Twin,2000,dress,Twin rotors,queued
+409,13,Svend Andersen,Worldtime,1990,high-watchmaking,Cottier-style,queued
+410,13,Antoine Preziuso,Tourbillon of Tourbillons,2015,high-watchmaking,Three on a carriage,queued
+411,13,Cyrus,Klepcys,2010,high-watchmaking,Retrograde with 3D moon,queued
+412,13,Trilobe,Les Matinaux,2018,dress,Rotating rings,queued
+413,13,Singer Reimagined,Track 1,2017,chronograph,Central chronograph,queued
+414,13,Louis Erard,Le Régulateur Alain Silberstein,2019,dress,Affordable collaboration,queued
+415,13,Bucherer,Patravi TravelTec,2005,chronograph,Three time zones,queued
+416,13,Carl F. Bucherer,Manero Peripheral,2016,dress,Edge rotor,queued
+417,13,Ernest Borel,Cocktail,1952,dress,Kaleidoscope dial,queued
+418,13,Jean Lassale,Thalassa,1980,luxury-sport,Thin sports,queued
+419,13,Lassale,Calibre 1200,1976,dress,1.2 mm movement,queued
+420,13,Bueche-Girod,Coin watch,1970,dress,Gold coin,queued
+421,13,Helvetia,DH Wehrmacht,1940,pilot-field,German army,queued
+422,13,Pierce,Chronograph monopusher,1940,chronograph,Vertical clutch,queued
+423,13,Leonidas,CP-1,1955,chronograph,Italian military,queued
+424,13,Seiko,Lord Marvel 36000,1967,everyday,First Japanese high-beat,queued
+425,13,Patek Philippe,Calatrava 570,1938,dress,Large vintage Calatrava,queued
+426,14,Rolex,Sky-Dweller,2012,luxury-sport,Annual calendar with second time zone,queued
+427,14,Omega,Speedmaster Snoopy Award,2020,chronograph,Blue and white with animated back,queued
+428,14,Cartier,Tank Française,1996,dress,Chain-link bracelet Tank,queued
+429,14,IWC,Portugieser Perpetual Calendar,2003,high-watchmaking,Double moon,queued
+430,14,Audemars Piguet,Royal Oak 15500,2019,luxury-sport,Updated 41 mm,queued
+431,14,Jaeger-LeCoultre,Reverso Grande Taille,1991,dress,Larger Reverso,queued
+432,14,Casio,CA-53W,1988,electronic,Back to the Future calculator,queued
+433,14,Casio G-Shock,GMW-B5000 Full Metal,2018,electronic,Steel square,queued
+434,14,Vacheron Constantin,Overseas Perpetual Ultra-Thin,2016,high-watchmaking,Thin perpetual sports watch,queued
+435,14,Breitling,Navitimer 01,2011,chronograph,In-house movement,queued
+436,14,Heuer,Autavia 2446 Rindt,1962,chronograph,Screw-back Autavia,queued
+437,14,Longines,Flagship,1957,dress,Caravel on the back,queued
+438,14,A. Lange & Söhne,1815 Chronograph,2004,chronograph,Pulsometer flyback,queued
+439,14,Grand Seiko,61GS Hi-Beat,1968,dress,First automatic high-beat,queued
+440,14,Citizen,X-8 Chronometer,1970,electronic,First titanium watch,queued
+441,14,Hamilton,Khaki Pilot Pioneer,2019,pilot-field,W10 reissue,queued
+442,14,Tudor,Black Bay Chrono,2017,chronograph,Panda dials on a dive case,queued
+443,14,Breguet,Classique 5177,2006,dress,Automatic with date,queued
+444,14,Zenith,Chronomaster Sport,2021,chronograph,Tenth-of-a-second ceramic ring,queued
+445,14,TAG Heuer,6000,1992,luxury-sport,1990s top line,queued
+446,14,Swatch,Pop Swatch,1986,everyday,Pops out of its strap,queued
+447,14,Blancpain,Fifty Fathoms 5015,2007,dive,Modern domed sapphire ring,queued
+448,14,Panerai,Luminor Base PAM112,2002,dive,Plain two-hand Luminor,queued
+449,14,Piaget,Polo S,2016,luxury-sport,Steel sports Polo,queued
+450,14,Bulgari,Octo Roma,2017,luxury-sport,Softer Octo,queued
+451,15,Bulova,Accutron Deep Sea 666,1965,dive,Tuning fork diver,queued
+452,15,Timex,Weekender,2010,everyday,Slip-through strap,queued
+453,15,F.P. Journe,Chronomètre Bleu,2009,dress,Tantalum with blue mirror dial,queued
+454,15,Sinn,142,1985,chronograph,First automatic chronograph in space,queued
+455,15,Girard-Perregaux,Gyromatic HF,1966,everyday,First high-beat,queued
+456,15,Tissot,Seastar,1958,dive,Dive line,queued
+457,15,Ulysse Nardin,San Marco Sonnerie,1989,high-watchmaking,Jaquemart figures strike,queued
+458,15,Chopard,St. Moritz,1980,luxury-sport,Screwed ring sports watch,queued
+459,15,Hublot,Big Bang Integral,2020,chronograph,Integrated bracelet,queued
+460,15,Hermès,Heure H,1996,dress,Case shaped like an H,queued
+461,15,MB&F,HM4 Thunderbolt,2010,high-watchmaking,Twin jet engines,queued
+462,15,Richard Mille,RM 035,2011,luxury-sport,Baby Nadal,queued
+463,15,Universal Genève,Golden Shadow,1966,dress,Ultra-thin micro-rotor,queued
+464,15,Oris,ProPilot X Calibre 115,2019,high-watchmaking,Skeleton ten-day,queued
+465,15,Chanel,J12 Superleggera,2005,chronograph,Aluminium and ceramic,queued
+466,15,Orient,Multi-Year Calendar,1965,everyday,Calendar disc,queued
+467,15,Urwerk,UR-202 Hammerhead,2008,high-watchmaking,Telescopic minute hands,queued
+468,15,Rado,True Thinline,2011,dress,Thin ceramic,queued
+469,15,Nomos,Metro,2014,dress,Mark Braun design,queued
+470,15,George Daniels,Millennium,1999,high-watchmaking,Co-axial based on Omega,queued
+471,15,Kari Voutilainen,28SC,2019,dress,Centre seconds,queued
+472,15,Laurent Ferrier,Sport Auto,2022,luxury-sport,Integrated bracelet,queued
+473,15,De Bethune,DB Kind of Two Tourbillon,2021,high-watchmaking,Flips to a second face,queued
+474,15,Greubel Forsey,Balancier S,2020,luxury-sport,Curved sport case,queued
+475,15,Harry Winston,Avenue,1998,dress,Rectangular,queued
+476,16,H. Moser & Cie,Pioneer Centre Seconds,2015,luxury-sport,Sporty Moser,queued
+477,16,Philippe Dufour,Grande et Petite Sonnerie,1992,high-watchmaking,First sonnerie wristwatch,queued
+478,16,Roger Smith,Series 1,2015,dress,Simple time-only,queued
+479,16,Akrivia,AK-06,2017,high-watchmaking,Open power train,queued
+480,16,Parmigiani Fleurier,Toric,1996,dress,"First model, knurled ring",queued
+481,16,Roger Dubuis,Excalibur Spider Double Tourbillon,2015,high-watchmaking,Star-shaped skeleton,queued
+482,16,Daniel Roth,Extra Plat,1990,dress,Thin double ellipse,queued
+483,16,Gérald Genta,Arena,2000,luxury-sport,Round fluted ring,queued
+484,16,Ikepod,Horizon,2006,dress,Newson dot dial,queued
+485,16,Ressence,Type 8,2021,dress,Simplest Ressence,queued
+486,16,Jacob & Co.,Bugatti Chiron Tourbillon,2019,high-watchmaking,Working engine block,queued
+487,16,Franck Muller,Giga Tourbillon,2011,high-watchmaking,20 mm tourbillon,queued
+488,16,Corum,Meteorite Peary,1986,dress,Meteorite dial,queued
+489,16,Ebel,Discovery,1984,dive,Sports diver,queued
+490,16,Baume & Mercier,Linea,1987,dress,Women's with ring numerals,queued
+491,16,Montblanc,TimeWalker,2004,luxury-sport,Skeleton lugs,queued
+492,16,Minerva,VD712 Chronograph,1940,chronograph,Classic 13-20 calibre,queued
+493,16,Movado,Curviplan,1931,dress,Curved rectangle,queued
+494,16,Eterna,Super KonTiki 1973,1973,dive,Cushion diver,queued
+495,16,Enicar,Sherpa Star Diver,1970,dive,Cushion diver,queued
+496,16,Nivada Grenchen,Datomaster,1963,chronograph,Triple date chronograph,queued
+497,16,Favre-Leuba,Harpoon,1970,everyday,One hand with hour disc,queued
+498,16,Vulcain,Skindiver Nautique,1961,dive,Vintage diver,queued
+499,16,Squale,Tiger,1975,dive,Blue polished,queued
+500,16,Aquastar,Regate,1964,chronograph,Regatta discs,queued
+501,17,Glycine,Eugène Meylan automatic,1931,everyday,Clip-on rotor module,queued
+502,17,Certina,DS-3 Super PH500M,1975,dive,Orange cushion,queued
+503,17,Mido,Powerwind,1954,everyday,Power gauge,queued
+504,17,Zodiac,Autographic,1949,everyday,Power gauge,queued
+505,17,Doxa,8-day dashboard clock,1908,everyday,Car dashboard,queued
+506,17,Alpina,Startimer,1970,pilot-field,Pilot line,queued
+507,17,Angelus,U10 Tourbillon Lumière,2015,high-watchmaking,Revival,queued
+508,17,Gallet,Excel-O-Graph,1965,chronograph,Slide rule,queued
+509,17,Wittnauer,Electro-Chron,1957,electronic,Early electric,queued
+510,17,Lemania,HS9,1945,chronograph,Royal Navy,queued
+511,17,Yema,Navygraf,1970,dive,Yellow markers,queued
+512,17,Lip,Baschmakoff,1971,everyday,Designer line,queued
+513,17,Glashütte Original,Sport Evolution,2005,luxury-sport,Sports line,queued
+514,17,GUB Glashütte,Q1 flyback Tutima,1941,chronograph,Pilot chronograph,queued
+515,17,Tutima,M2,2013,chronograph,Titanium pilot,queued
+516,17,Hanhart,Calibre 41 monopusher,1938,chronograph,One-button pilot,queued
+517,17,Laco,B-Uhr Type B,1941,pilot-field,Outer minutes,queued
+518,17,Stowa,Marine Original,2005,dress,Deck watch,queued
+519,17,Junghans,Astro-Quartz,1970,electronic,First German quartz,queued
+520,17,Damasko,DC66,2008,chronograph,Centre minutes,queued
+521,17,Chronoswiss,Kairos,1990,dress,Onion crown,queued
+522,17,Braun,BN0021,2010,everyday,Modern classic,queued
+523,17,Porsche Design,Orfina Chronograph I,1973,chronograph,Top Gun watch,queued
+524,17,Mondaine,Helvetica No1,2014,everyday,Typeface design,queued
+525,17,Victorinox,Chrono Classic,2005,chronograph,Value chronograph,queued
+526,18,Luminox,F-117 Nighthawk,2000,pilot-field,Stealth pilot,queued
+527,18,Marathon,TSAR,2005,dive,Quartz diver,queued
+528,18,Benrus,3061 Bullitt,1960,everyday,McQueen in Bullitt,queued
+529,18,Elgin,Electronic 725,1962,electronic,American electric,queued
+530,18,Waltham,Riverside Maximus,1910,dress,Top grade pocket,queued
+531,18,Gruen,Teletime LCD,1972,electronic,First field-effect LCD,queued
+532,18,Illinois,Bunn Special,1920,everyday,Railroad pocket,queued
+533,18,Ball,Fireman,2005,everyday,Entry tritium,queued
+534,18,Kobold,Soarway Diver,1999,dive,Tool diver,queued
+535,18,Smiths,PRS-29,2010,pilot-field,Timefactors homage,queued
+536,18,CWC,Mellor-72,1972,pilot-field,Mechanical W10 reissue,queued
+537,18,Bremont,U-2,2009,pilot-field,Spy plane squadron,queued
+538,18,Christopher Ward,The Twelve,2023,luxury-sport,Integrated bracelet,queued
+539,18,Vertex,M100,2017,pilot-field,Revival,queued
+540,18,Cyma,Time-O-Vox,1957,everyday,Alarm,queued
+541,18,Buren,Super Slender micro-rotor,1957,dress,Micro-rotor pioneer,queued
+542,18,Poljot,De Luxe ultra-thin,1962,dress,Thin Soviet,queued
+543,18,Raketa,Amphibia,1980,dive,Raketa diver,queued
+544,18,Vostok,NVCh-30,1975,dive,Navy saturation,queued
+545,18,Slava,Transistor,1965,electronic,Tuning fork,queued
+546,18,Luch,2209 ultra-thin,1961,dress,Thin Soviet,queued
+547,18,Kirova,Sputnik 59,1959,chronograph,Early Soviet chronograph,queued
+548,18,Apple,Watch SE,2020,electronic,Entry model,queued
+549,18,Samsung,SPH-WP10 watch phone,1999,electronic,Early watch phone,queued
+550,18,Pebble,Time Round,2015,electronic,Thin round,queued
+551,19,Garmin,Descent Mk1,2017,dive,Dive computer watch,queued
+552,19,Suunto,Ambit,2012,electronic,GPS explorer,queued
+553,19,Polar,M400,2014,electronic,Runner's GPS,queued
+554,19,Fitbit,Versa,2018,electronic,Squircle smartwatch,queued
+555,19,Fossil,Q Founder,2015,electronic,Fashion smartwatch,queued
+556,19,Nixon,51-30,2005,chronograph,Oversized tide chronograph,queued
+557,19,Pulsar,Ladies LED,1974,electronic,Small LED,queued
+558,19,Ventura,Sparc,2000,electronic,Self-winding digital,queued
+559,19,Gucci,25H,2021,luxury-sport,Thin integrated,queued
+560,19,Louis Vuitton,Escale Worldtime,2014,high-watchmaking,Painted city flags,queued
+561,19,Dior,VIII Grand Bal,2011,dress,Rotor on the dial,queued
+562,19,Tiffany & Co.,CT60,2015,chronograph,New York minute,queued
+563,19,Van Cleef & Arpels,Alhambra,1998,dress,Clover,queued
+564,19,Chaumet,Class One,1998,dive,Jewellery diver,queued
+565,19,Ralph Lauren,Automotive Skeleton,2011,dress,Wood ring,queued
+566,19,Bell & Ross,BR 03 Red Radar,2011,pilot-field,Radar discs,queued
+567,19,Baltic,MR01,2021,dress,Micro-rotor,queued
+568,19,Ming,37.07,2022,dress,Monopiece glowing,queued
+569,19,Seagull,ST5 Dong Feng,1966,everyday,Chinese chronometer grade,queued
+570,19,Shanghai,7120,1970,everyday,Chairman's choice,queued
+571,19,HMT,Kohinoor,1980,everyday,Indian classic,queued
+572,19,Titan,Raga,1992,dress,Indian women's line,queued
+573,19,Eberhard & Co.,Tazio Nuvolari,1992,chronograph,Racing tribute,queued
+574,19,Revue Thommen,Cricket,1990,everyday,Alarm,queued
+575,19,Fortis,Marinemaster,1970,dive,Coloured diver,queued
+576,20,Edox,Geoscope,1970,everyday,World map,queued
+577,20,Roamer,Mustang,1968,everyday,Cushion,queued
+578,20,Ollech & Wajs,Early Bird,1965,pilot-field,24-hour,queued
+579,20,Ferdinand Berthoud,FB 1,2015,high-watchmaking,Modern chain and fusee,queued
+580,20,Ingersoll,Radiolite trench watch,1917,pilot-field,Glowing dial,queued
+581,20,Bovet,Récital 22 Grand Récital,2018,high-watchmaking,Tellurium,queued
+582,20,Jaquet Droz,The Bird Repeater,2012,high-watchmaking,Animated birds,queued
+583,20,Arnold & Son,Luna Magna,2021,high-watchmaking,Large marble moon,queued
+584,20,Czapek,Quai des Bergues,2015,dress,Seven-day,queued
+585,20,Grönefeld,One Hertz,2010,high-watchmaking,Independent dead seconds,queued
+586,20,Vianney Halter,Deep Space Tourbillon,2013,high-watchmaking,Triple-axis under a dome,queued
+587,20,Konstantin Chaykin,Lunokhod,2011,high-watchmaking,Spherical moon,queued
+588,20,Habring²,Felix,2014,dress,Austrian in-house,queued
+589,20,Beat Haldimann,H9 Reduction,2008,high-watchmaking,"Black dome, shows nothing",queued
+590,20,Raymond Weil,Amadeus,1983,dress,Film tie-in,queued
+591,20,Maurice Lacroix,Calypso,1990,luxury-sport,Six claws,queued
+592,20,Frederique Constant,Classic Worldtimer Manufacture,2012,dress,Value world timer,queued
+593,20,Concord,Mariner,1980,luxury-sport,Integrated quartz,queued
+594,20,Perrelet,Double Rotor,1995,dress,Rotor on both sides,queued
+595,20,Juvenia,Mystère,1955,dress,Floating hands,queued
+596,20,Le Coultre,Futurematic Porthole,1953,everyday,Two portholes,queued
+597,20,Seiko,6159-7001 Hi-Beat 300m,1968,dive,High-beat professional diver,queued
+598,20,Patek Philippe,Nautilus 5711/1A,2006,luxury-sport,Modern steel Nautilus,queued
+599,20,Rolex,Air-King 5500,1957,everyday,Long-running plain entry Rolex,queued
+600,20,Omega,Speedmaster Reduced,1988,chronograph,Smaller automatic Speedmaster,queued
+601,21,Cartier,Tank Must,1977,dress,"Plain coloured dials, gilt silver",queued
+602,21,IWC,Portofino,1984,dress,Simple round dress watch,queued
+603,21,Audemars Piguet,Royal Oak Perpetual Calendar 5554,1984,high-watchmaking,First Royal Oak perpetual,queued
+604,21,Jaeger-LeCoultre,Reverso One,2016,dress,Slim women's Reverso,queued
+605,21,Casio,A158W,1989,electronic,Slim retro steel,queued
+606,21,Casio G-Shock,DW-6600,1994,electronic,First with backlight,queued
+607,21,Vacheron Constantin,Historiques Cornes de Vache 1955,2015,chronograph,Cow-horn lugs,queued
+608,21,Breitling,Chronomat B01 42,2020,chronograph,Rouleaux bracelet returns,queued
+609,21,Heuer,Autavia 1163 Siffert,1969,chronograph,White dial with blue,queued
+610,21,Longines,Ultra-Chron Diver,1968,dive,High-beat diver with red minute hand,queued
+611,21,A. Lange & Söhne,Zeitwerk Minute Repeater,2015,high-watchmaking,Decimal repeater,queued
+612,21,Grand Seiko,95GS Quartz,1988,electronic,First quartz Grand Seiko,queued
+613,21,Citizen,Aqualand C020,1985,dive,First electronic depth sensor,queued
+614,21,Hamilton,Model 23 Chronograph,1943,chronograph,Navigator pocket chronograph,queued
+615,21,Tudor,Black Bay P01,2019,dive,Prototype with hinged end-link lock,queued
+616,21,Breguet,Tradition 7047 Fusee Tourbillon,2007,high-watchmaking,Chain and fusee,queued
+617,21,Zenith,Defy A3642,1969,everyday,Angular safe-like case,queued
+618,21,TAG Heuer,Aquaracer 300,2004,dive,Twelve-sided ring,queued
+619,21,Swatch,Automatic,1991,everyday,Mechanical Swatch,queued
+620,21,Blancpain,Fifty Fathoms No Rad,1965,dive,No-radiation symbol,queued
+621,21,Panerai,Luminor Daylight Slytech,1996,dive,Stallone Pre-Vendôme,queued
+622,21,Piaget,Emperador Coussin,2008,dress,Cushion with complications,queued
+623,21,Bulgari,Octo Finissimo Minute Repeater,2016,high-watchmaking,Thinnest repeater,queued
+624,21,Bulova,Oceanographer Devil Diver,1972,dive,666 feet,queued
+625,21,Timex,Datalink,1994,electronic,Loads data from a screen,queued
+626,22,F.P. Journe,Octa Lune,2003,dress,Moon phase and big date,queued
+627,22,Sinn,356,1996,chronograph,Classic pilot chronograph,queued
+628,22,Girard-Perregaux,1966,2006,dress,Classic round line,queued
+629,22,Tissot,RockWatch,1985,everyday,Granite case,queued
+630,22,Ulysse Nardin,Freak 2001,2001,high-watchmaking,The first Freak,queued
+631,22,Chopard,L.U.C Full Strike,2016,high-watchmaking,Sapphire gongs,queued
+632,22,Hublot,King Power,2009,chronograph,48 mm,queued
+633,22,Hermès,Slim d'Hermès,2015,dress,Custom numerals,queued
+634,22,MB&F,HM6 Space Pirate,2014,high-watchmaking,Biomorphic bubbles,queued
+635,22,Richard Mille,RM 056 Sapphire,2012,high-watchmaking,Clear sapphire case,queued
+636,22,Universal Genève,Cabriolet,1933,dress,Reversing case,queued
+637,22,Oris,Chronoris,1970,chronograph,First Oris chronograph,queued
+638,22,Chanel,Monsieur,2016,high-watchmaking,Jump hour with retrograde,queued
+639,22,Orient,Weekly Auto King Diver reissue,2020,dive,Colourful reissue,queued
+640,22,Urwerk,UR-100 SpaceTime,2019,high-watchmaking,Shows distance travelled in space,queued
+641,22,Rado,Manhattan,1965,everyday,Rectangular waterproof,queued
+642,22,Nomos,Zürich Weltzeit,2011,dress,World time,queued
+643,22,George Daniels,Co-Axial Chronograph wristwatch,1991,high-watchmaking,First Daniels wristwatch,queued
+644,22,Kari Voutilainen,Observatoire,2007,dress,Restored observatory movements,queued
+645,22,Laurent Ferrier,Galet Micro-Rotor,2011,dress,Natural escapement,queued
+646,22,De Bethune,DB25 Starry Varius,2018,dress,Blue starry sky,queued
+647,22,Greubel Forsey,GMT Earth,2018,high-watchmaking,Titanium globe,queued
+648,22,Harry Winston,Opus 5,2005,high-watchmaking,Urwerk satellite cubes,queued
+649,22,H. Moser & Cie,Endeavour Centre Seconds Concept,2015,dress,"No logo, no markers",queued
+650,22,Seiko,7549 Golden Tuna,1978,dive,Quartz saturation diver,queued
+651,23,Patek Philippe,Nautilus 5712,2006,luxury-sport,Moon phase and power gauge,queued
+652,23,Rolex,Oyster Perpetual 36 Tiffany blue,2020,everyday,Bright lacquer dial craze,queued
+653,23,Omega,Speedmaster Racing Schumacher,1996,chronograph,Coloured dials,queued
+654,23,Cartier,Tank Chinoise,1922,dress,Bars across top and bottom,queued
+655,23,IWC,Pilot Mark XII,1994,pilot-field,First civilian Mark revival,queued
+656,23,Audemars Piguet,Royal Oak Tourbillon Extra-Thin,2012,high-watchmaking,Tourbillon at 6,queued
+657,23,Jaeger-LeCoultre,Master Ultra Thin Moon,2011,dress,Thin moon phase,queued
+658,23,Casio,AQ-230,1990,electronic,Small analog-digital,queued
+659,23,Casio G-Shock,GA-110,2010,electronic,Large layered analog-digital,queued
+660,23,Vacheron Constantin,Patrimony,2004,dress,Pure round dress watch,queued
+661,23,Breitling,Superocean Slow Motion,1964,chronograph,Minute chronograph hand,queued
+662,23,Heuer,Monaco 74033N Dark Lord,1975,chronograph,Black coated,queued
+663,23,Longines,Spirit,2020,pilot-field,Five stars pilot line,queued
+664,23,A. Lange & Söhne,Lange 1 Moon Phase,2002,dress,Moon in the seconds dial,queued
+665,23,Grand Seiko,SBGW001,1998,dress,Mechanical revival,queued
+666,23,Citizen,Promaster Tough Ray Mears,2006,pilot-field,Monocoque titanium,queued
+667,23,Hamilton,Altair,1961,electronic,Arbib asymmetric,queued
+668,23,Tudor,Pelagos FXD,2021,dive,"Fixed bars, made with the French navy",queued
+669,23,Breguet,Marine Royale 5847,2007,dive,Alarm diver,queued
+670,23,Zenith,Defy Lab,2017,high-watchmaking,One-piece silicon oscillator,queued
+671,23,TAG Heuer,Carrera Glassbox,2023,chronograph,Domed glass over the scale,queued
+672,23,Swatch,Skin,1997,everyday,Ultra-thin,queued
+673,23,Blancpain,Villeret Ultraplate,1983,dress,Double-stepped ring,queued
+674,23,Panerai,Submersible PAM024,1998,dive,Dive ring Luminor,queued
+675,23,Piaget,Beta 21,1970,electronic,Chunky gold quartz,queued
+676,24,Bulgari,Serpenti Scaglie,1965,dress,Scales and hidden dial,queued
+677,24,Bulova,Curv,2016,chronograph,Curved movement,queued
+678,24,Timex,Giorgio Galli S1,2019,dress,Designer automatic,queued
+679,24,F.P. Journe,Centigraphe,2007,chronograph,Hundredth of a second with rocker,queued
+680,24,Sinn,757,2006,chronograph,Hardened steel,queued
+681,24,Girard-Perregaux,WW.TC,2000,chronograph,World time chronograph,queued
+682,24,Tissot,Two Timer,1986,electronic,Analog-digital,queued
+683,24,Ulysse Nardin,Blast,2020,high-watchmaking,X-shaped skeleton,queued
+684,24,Chopard,L.U.C XPS,2006,dress,Thin micro-rotor,queued
+685,24,Hublot,Square Bang,2022,chronograph,Square case,queued
+686,24,Hermès,Carré H,2010,dress,Square by Marc Berthier,queued
+687,24,MB&F,Legacy Machine Perpetual,2015,high-watchmaking,New kind of perpetual,queued
+688,24,Richard Mille,RM 052 Skull,2012,high-watchmaking,Skull bridges,queued
+689,24,Universal Genève,Unisonic,1968,electronic,Tuning fork,queued
+690,24,Oris,Rectangular,1996,dress,Rectangle line,queued
+691,24,Chanel,Mademoiselle Privé,2012,dress,Craft dials,queued
+692,24,Orient,Star Skeleton,2010,dress,Skeleton,queued
+693,24,Urwerk,EMC,2013,high-watchmaking,Measures its own rate,queued
+694,24,Rado,Balboa,1973,everyday,Hardmetal tonneau,queued
+695,24,Nomos,Tangomat GMT,2009,dress,City window,queued
+696,24,Seiko,H558 Arnie,1982,dive,First analog-digital diver,queued
+697,24,Patek Philippe,Nautilus 3800,1981,luxury-sport,Mid-size Nautilus,queued
+698,24,Rolex,Cellini Prince,2005,dress,Rectangular hand-wound with small seconds,queued
+699,24,Omega,Speedmaster Alaska Project,1970,chronograph,White dial with red outer shell,queued
+700,24,Cartier,Tank Asymétrique,1936,dress,Slanted dial,queued
+701,25,IWC,Pilot Mark XVIII,2016,pilot-field,40 mm,queued
+702,25,Audemars Piguet,Royal Oak Dual Time,1990,luxury-sport,Second zone and power gauge,queued
+703,25,Jaeger-LeCoultre,Master Compressor Extreme World Chronograph,2005,chronograph,Shock absorbing case,queued
+704,25,Casio,MQ-24,1990,everyday,Tiny cheap analog,queued
+705,25,Casio G-Shock,Frogman GWF-1000,2009,dive,Solar radio Frogman,queued
+706,25,Vacheron Constantin,Traditionnelle,2007,dress,Stepped case and railway track,queued
+707,25,Breitling,Superocean 2022,2022,dive,Square minute hand colours,queued
+708,25,Heuer,Calculator,1972,chronograph,Slide rule giant,queued
+709,25,Longines,Master Collection Moonphase,2005,chronograph,Calendar chronograph,queued
+710,25,A. Lange & Söhne,Grand Lange 1,2003,dress,Larger Lange 1,queued
+711,25,Grand Seiko,SBGM221 GMT,2014,dress,Cream GMT,queued
+712,25,Citizen,Promaster Altichron,1989,pilot-field,Altimeter,queued
+713,25,Hamilton,Piping Rock,1928,dress,Yankees gift,queued
+714,25,Tudor,Ranger,2022,pilot-field,Explorer-style field watch,queued
+715,25,Breguet,Type 20 Chronographe 2057,2023,chronograph,Modern military-style reissue,queued
+716,25,Zenith,Defy Xtreme,2006,chronograph,Nataf-era giant,queued
+717,25,TAG Heuer,Monaco Calibre 11 Gulf,2018,chronograph,Blue and orange stripes,queued
+718,25,Swatch,Keith Haring Modèle avec Personnages,1986,everyday,Artist edition,queued
+719,25,Blancpain,1735 Grande Complication,1991,high-watchmaking,Six masterpieces combined,queued
+720,25,Panerai,Egiziano GPF 2/56,1956,dive,60 mm for the Egyptian navy,queued
+721,25,Piaget,Coin Watch,1940,dress,Hidden in a gold coin,queued
+722,25,Bulgari,Diagono,1988,luxury-sport,Scuba and chronograph line,queued
+723,25,Bulova,MIL-W-3818A,1958,pilot-field,US military issue,queued
+724,25,Timex,Camper,1982,pilot-field,Disposable field watch,queued
+725,25,F.P. Journe,Élégante,2014,electronic,Quartz that sleeps when still,queued
+726,26,Sinn,U50,2020,dive,Smaller U1,queued
+727,26,Girard-Perregaux,Quartz 350,1971,electronic,"Set the 32,768 Hz standard",queued
+728,26,Tissot,Antimagnetique,1930,everyday,First anti-magnetic,queued
+729,26,Ulysse Nardin,Michelangelo,1995,dress,Barrel big date,queued
+730,26,Chopard,Gstaad,1980,luxury-sport,Round sports model,queued
+731,26,Hublot,MP-10 Tourbillon Weight Energy,2024,high-watchmaking,Roller display,queued
+732,26,Hermès,Apple Watch Hermès,2015,electronic,Double tour strap,queued
+733,26,MB&F,M.A.D.1,2021,everyday,Affordable side-reading spinner,queued
+734,26,Richard Mille,RM UP-01 Ferrari,2022,high-watchmaking,1.75 mm thin,queued
+735,26,Universal Genève,A. Cairelli Split Seconds,1940,chronograph,Italian air force,queued
+736,26,Oris,Big Crown ProPilot Kermit,2022,pilot-field,Frog on the first of the month,queued
+737,26,Seiko,SKX009,1996,dive,Pepsi ring SKX,queued
+738,26,Patek Philippe,Aquanaut 5167A,2007,luxury-sport,Modern steel Aquanaut,queued
+739,26,Rolex,Bubbleback 3372,1940,everyday,Early automatic with domed back,queued
+740,26,Omega,Speedmaster Ultraman,1967,chronograph,Orange seconds hand,queued
+741,26,Cartier,Santos-Dumont,1904,dress,Thin square on leather,queued
+742,26,IWC,Pilot Chronograph 3706,1994,chronograph,Classic pilot chronograph,queued
+743,26,Audemars Piguet,Royal Oak Offshore End of Days,1999,chronograph,Black coated film edition,queued
+744,26,Jaeger-LeCoultre,Polaris Memovox 1968,1968,dive,Dive alarm with inner ring,queued
+745,26,Casio,W-59,1990,electronic,Basic resin square,queued
+746,26,Casio G-Shock,Mudmaster GWG-1000,2015,electronic,Large analog mud,queued
+747,26,Vacheron Constantin,Fiftysix,2018,dress,Entry line with box glass,queued
+748,26,Breitling,Aerospace,1985,electronic,Titanium analog-digital,queued
+749,26,Heuer,Camaro,1968,chronograph,Cushion case,queued
+750,26,Longines,La Grande Classique,1992,dress,Very thin quartz,queued
+751,27,A. Lange & Söhne,Langematik Perpetual,2001,high-watchmaking,Automatic perpetual with big date,queued
+752,27,Grand Seiko,SBGA413 Shunbun,2019,everyday,Pink cherry blossom,queued
+753,27,Citizen,Eco-Drive One,2016,dress,Thinnest solar,queued
+754,27,Hamilton,Spur,1929,dress,Enamel ring,queued
+755,27,Tudor,Submariner 9401 Snowflake blue,1975,dive,Blue dial with square hands,queued
+756,27,Breguet,Héritage 5497,2007,dress,Curved barrel tourbillon line,queued
+757,27,Zenith,Pilot Big Date Flyback,2023,chronograph,Corrugated dial,queued
+758,27,TAG Heuer,Mikrograph,2011,chronograph,Hundredth of a second,queued
+759,27,Swatch,Sistem51,2013,everyday,Robot-made automatic,queued
+760,27,Blancpain,L-evolution,2009,luxury-sport,Modern angular line,queued
+761,27,Panerai,Luminor GMT PAM088,2001,dive,Second zone hand,queued
+762,27,Piaget,Tanagra,1980,dress,Gadroon-edged,queued
+763,27,Bulgari,Assioma,2003,dress,Curved rectangle,queued
+764,27,Bulova,Sea King,1960,everyday,Whale logo line,queued
+765,27,Timex,SSQ Digital,1980,electronic,Early LCD,queued
+766,27,F.P. Journe,Chronomètre Optimum,2012,high-watchmaking,Constant force and dead-beat seconds,queued
+767,27,Sinn,EZM 10,2011,chronograph,Titanium centre minutes,queued
+768,27,Girard-Perregaux,German navy wristwatch,1880,pilot-field,Early serial wristwatch,queued
+769,27,Tissot,Carson,1998,dress,Classic line,queued
+770,27,Seiko,SBDX001 Marinemaster 300,2000,dive,Monobloc case,queued
+771,27,Patek Philippe,Aquanaut Luce,2004,luxury-sport,Women's Aquanaut with stones,queued
+772,27,Rolex,Daytona 6239 Paul Newman,1963,chronograph,"Exotic dial, most famous vintage chronograph",queued
+773,27,Omega,Seamaster Planet Ocean,2005,dive,600 m with orange ring,queued
+774,27,Cartier,Santos 100,2004,luxury-sport,Large anniversary Santos,queued
+775,27,IWC,Pilot Chronograph 41,2021,chronograph,Green and blue dials,queued
+776,28,Audemars Piguet,Royal Oak Concept Black Panther,2021,high-watchmaking,Character sculpture on the dial,queued
+777,28,Jaeger-LeCoultre,Deep Sea Alarm,1959,dive,First dive alarm,queued
+778,28,Casio,DBC-611 Databank gold,1985,electronic,Gold Databank,queued
+779,28,Casio G-Shock,Gravitymaster GPW-1000,2014,electronic,GPS hybrid,queued
+780,28,Vacheron Constantin,Ref. 4072 chronograph,1938,chronograph,Classic two-register,queued
+781,28,Breitling,Top Time Zorro dial,1964,chronograph,Mask-shaped panda,queued
+782,28,Heuer,Chronosplit,1975,electronic,LED and LCD stopwatch watch,queued
+783,28,Longines,Tre Tacche,1940,everyday,Three-notch waterproof back,queued
+784,28,A. Lange & Söhne,Triple Split,2018,high-watchmaking,Split hours too,queued
+785,28,Grand Seiko,SBGE201 Sport GMT,2014,luxury-sport,Sapphire ring GMT,queued
+786,28,Citizen,The Citizen Chronomaster,1995,everyday,High accuracy quartz,queued
+787,28,Hamilton,PSR,2020,electronic,Pulsar reissue,queued
+788,28,Tudor,Big Block 9430,1976,chronograph,First automatic Tudor chronograph,queued
+789,28,Breguet,Marie-Antoinette No. 1160,2008,high-watchmaking,Rebuild of the No. 160,queued
+790,28,Zenith,Academy Christophe Colomb,2010,high-watchmaking,Gyroscopic escapement in a bubble,queued
+791,28,TAG Heuer,Connected,2015,electronic,Luxury smartwatch,queued
+792,28,Swatch,Trésor Magique,1993,dress,Platinum Swatch,queued
+793,28,Blancpain,Ladybird,1956,dress,Smallest round movement of its day,queued
+794,28,Panerai,Ferrari Granturismo,2006,chronograph,Ferrari partnership line,queued
+795,28,Piaget,Possession,1990,dress,Turning ring,queued
+796,28,Bulgari,Gérald Genta Octo Bi-Retro,2000,high-watchmaking,Jump hour with retrograde,queued
+797,28,Bulova,Frank Sinatra My Way,2021,dress,Barrel tribute,queued
+798,28,Timex,Viscount Automatic,1965,everyday,Mass automatic,queued
+799,28,F.P. Journe,Astronomic Souveraine,2019,high-watchmaking,Eighteen functions,queued
+800,28,Sinn,6000 Frankfurt Finance,1999,chronograph,Three time zones,queued
+801,29,Seiko,SRPD Seiko 5 Sports,2019,everyday,SKX successor,queued
+802,29,Patek Philippe,Gondolo Chronometro 1920s,1925,dress,Made for Gondolo & Labouriau,queued
+803,29,Rolex,Daytona 116500LN,2016,chronograph,Ceramic ring steel Daytona,queued
+804,29,Omega,Seamaster 300 CK2913,1957,dive,First Seamaster 300,queued
+805,29,Cartier,Baignoire,1912,dress,Oval bathtub shape,queued
+806,29,IWC,Big Pilot Perpetual Calendar,2006,high-watchmaking,Large perpetual,queued
+807,29,Audemars Piguet,Millenary,1995,dress,Oval with off-centre dial,queued
+808,29,Jaeger-LeCoultre,Geophysic True Second,2015,everyday,Dead-beat seconds,queued
+809,29,Casio,BP-100,1991,electronic,Blood pressure,queued
+810,29,Casio G-Shock,Raysman,1998,electronic,First solar,queued
+811,29,Vacheron Constantin,Ref. 6694 Batman,1960,dress,Flared lugs,queued
+812,29,Breitling,Premier B01,2018,chronograph,Modern Premier,queued
+813,29,Heuer,Kentucky,1977,electronic,Horseshoe case,queued
+814,29,Longines,Majetek,1935,pilot-field,Czech air force cushion,queued
+815,29,A. Lange & Söhne,Richard Lange Jumping Seconds,2016,high-watchmaking,Regulator with jumping seconds,queued
+816,29,Grand Seiko,SBGD001 8 Day,2016,high-watchmaking,Platinum eight-day,queued
+817,29,Citizen,Ana-Digi Temp,1980,electronic,Temperature and four windows,queued
+818,29,Hamilton,Chrono-Matic Count-Down,1972,chronograph,Calibre 11 pilot,queued
+819,29,Tudor,Royal,2020,everyday,Integrated bracelet with notched ring,queued
+820,29,Breguet,No. 2639 wristwatch for Queen of Naples,1812,high-watchmaking,First known wristwatch,queued
+821,29,Zenith,Port Royal,1970,everyday,1970s everyday line,queued
+822,29,TAG Heuer,Targa Florio,2001,chronograph,Vintage style,queued
+823,29,Swatch,Maxi wall watch,1985,everyday,Giant wall version,queued
+824,29,Seiko,Monster SKX779,2000,dive,Aggressive toothed ring,queued
+825,29,Patek Philippe,Ref. 96 Quantieme Lune,1936,dress,First Calatrava family,queued
+826,30,Rolex,GMT-Master II 16710 Coke,1989,pilot-field,Red and black ring,queued
+827,30,Omega,Seamaster Diver 300M No Time To Die,2020,dive,Titanium mesh Bond watch,queued
+828,30,Cartier,Tortue,1912,dress,Tortoise shape,queued
+829,30,IWC,Fliegerchronograph Ceramic 3705,1994,chronograph,First black ceramic pilot,queued
+830,30,Audemars Piguet,Jules Audemars Extra-Thin,2000,dress,Thin round dress watch,queued
+831,30,Jaeger-LeCoultre,Duoplan,1925,dress,Two-level tiny movement,queued
+832,30,Casio,PRT-1GP,1999,electronic,First GPS watch,queued
+833,30,Casio G-Shock,MR-G Frogman,2023,dive,Titanium Frogman,queued
+834,30,Vacheron Constantin,Toledo 1952,1952,dress,Cushion square,queued
+835,30,Breitling,AVI 765 Co-Pilot,1953,chronograph,15-minute counter pilot watch,queued
+836,30,Heuer,Triple Calendar 2543,1945,chronograph,Triple date chronograph,queued
+837,30,Longines,Ultra-Quartz,1969,electronic,First quartz aimed at sale,queued
+838,30,A. Lange & Söhne,Arkade,1994,dress,Small arched case,queued
+839,30,Grand Seiko,SBGW231,2017,dress,Hand-wound 37 mm,queued
+840,30,Citizen,Series 8,2021,luxury-sport,Mechanical return,queued
+841,30,Hamilton,Jazzmaster Open Heart,2008,dress,Cut-out dial,queued
+842,30,Tudor,Tiger Prince Date Chronograph,1997,chronograph,Tiger Woods era chronograph,queued
+843,30,Breguet,Classique Hora Mundi 5717,2011,high-watchmaking,Instant-jump second zone,queued
+844,30,Zenith,Montre d'Aéronef Type 20,1939,pilot-field,Aircraft clock,queued
+845,30,TAG Heuer,Carrera Plasma,2022,high-watchmaking,Lab-grown diamonds,queued
+846,30,Swatch,Bioceramic Scuba Fifty Fathoms Arctic,2023,dive,Blancpain tie-in,queued
+847,30,Seiko,Alpinist Laurel 1959,1959,pilot-field,First Japanese mountain watch,queued
+848,30,Patek Philippe,Ref. 1526 perpetual,1941,high-watchmaking,First serial perpetual calendar,queued
+849,30,Rolex,GMT-Master II 116710BLNR Batman,2013,pilot-field,First two-colour ceramic ring,queued
+850,30,Omega,Seamaster 1000 Grand,1971,dive,Huge monobloc case,queued
+851,31,Cartier,Cloche,1920,dress,Bell shape with crown at 12,queued
+852,31,IWC,Aquatimer GST Deep One,1999,dive,Mechanical depth gauge,queued
+853,31,Audemars Piguet,Ref. 5516 perpetual,1955,high-watchmaking,First leap year display wristwatch,queued
+854,31,Jaeger-LeCoultre,Rendez-Vous Night & Day,2012,dress,Women's with day-night window,queued
+855,31,Casio,Pro Trek PRG-600,2016,pilot-field,Analog triple sensor,queued
+856,31,Casio G-Shock,G-Steel,2015,electronic,Steel layered,queued
+857,31,Vacheron Constantin,Kallista,1979,dress,Diamond-carved case,queued
+858,31,Breitling,Transocean Chronograph,2010,chronograph,Retro round chronograph,queued
+859,31,Heuer,Cortina,1977,chronograph,Octagonal integrated,queued
+860,31,Longines,Admiral 5 Star,1960,everyday,1960s automatic,queued
+861,31,A. Lange & Söhne,Lumen Lange 1,2013,dress,Smoked glowing dial,queued
+862,31,Grand Seiko,SBGK007,2019,dress,Thin hand-wound with power gauge,queued
+863,31,Citizen,Cosmotron,1966,electronic,Electronic balance,queued
+864,31,Hamilton,Thin-o-matic,1959,dress,Micro-rotor,queued
+865,31,Seiko,SARB065 Cocktail Time,2010,dress,Blue sunburst,queued
+866,31,Patek Philippe,Ref. 3940,1985,high-watchmaking,Thin automatic perpetual calendar,queued
+867,31,Rolex,GMT-Master 6542 Bakelite,1954,pilot-field,First GMT with plastic ring,queued
+868,31,Omega,Seamaster Bullhead,1969,chronograph,Pushers on top,queued
+869,31,Cartier,Ceinture,1927,dress,Square with cut corners,queued
+870,31,IWC,Ingenieur 666,1955,everyday,First Ingenieur,queued
+871,31,Audemars Piguet,Tourbillon 25643,1986,high-watchmaking,First automatic tourbillon wristwatch,queued
+872,31,Jaeger-LeCoultre,Mark 11,1948,pilot-field,The other RAF navigator watch,queued
+873,31,Casio,Oceanus Manta,2007,luxury-sport,Thin blue titanium,queued
+874,31,Casio G-Shock,G-Lide,1996,electronic,Surf with tide graph,queued
+875,31,Vacheron Constantin,Les Cabinotiers Berkley Grand Complication,2024,high-watchmaking,63 complications,queued
+876,32,Breitling,Bentley Motors,2003,chronograph,Knurled ring,queued
+877,32,Heuer,1000 Diver 844,1979,dive,Affordable diver that saved the firm,queued
+878,32,Longines,Avigation BigEye,2017,chronograph,Oversized minute counter,queued
+879,32,A. Lange & Söhne,Saxonia Annual Calendar,2010,high-watchmaking,Annual calendar with moon,queued
+880,32,Grand Seiko,Elegance Urushi SBGK002,2019,dress,Lacquer dial,queued
+881,32,Citizen,Bullhead Tsuno Chrono reissue,2021,chronograph,Reissue,queued
+882,32,Hamilton,Marine Chronometer Model 21,1942,high-watchmaking,Mass-made sea chronometer,queued
+883,32,Seiko,SNK809,2007,pilot-field,Cheap automatic field watch,queued
+884,32,Patek Philippe,Ref. 5970,2004,high-watchmaking,Last Lemania-based perpetual chronograph,queued
+885,32,Rolex,Submariner 5513,1962,dive,No-date Submariner worn for decades,queued
+886,32,Omega,Seamaster De Ville,1960,dress,Thin one-piece case,queued
+887,32,Cartier,Maxi Oval,1969,dress,London oversized oval,queued
+888,32,IWC,Ingenieur Automatic 40,2023,luxury-sport,Return to the SL design,queued
+889,32,Audemars Piguet,Cobra,1970,dress,Genta integrated bracelet,queued
+890,32,Jaeger-LeCoultre,Hybris Mechanica Grande Sonnerie,2009,high-watchmaking,Westminster chime,queued
+891,32,Casio,Marlin W-450,1982,dive,Digital diver,queued
+892,32,Casio G-Shock,DW-8400 Mudman first,1995,electronic,First Mudman,queued
+893,32,Vacheron Constantin,Prestige de la France 1972,1972,dress,Trapezoid asymmetric,queued
+894,32,Breitling,Endurance Pro,2020,chronograph,Breitlight sport quartz,queued
+895,32,Heuer,Abercrombie Seafarer,1950,chronograph,Tide dial,queued
+896,32,Longines,Skin Diver,1959,dive,First Longines diver,queued
+897,32,Seiko,6138 Bullhead,1970,chronograph,Pushers on top,queued
+898,32,Patek Philippe,Ref. 5070 chronograph,1998,chronograph,Large hand-wound chronograph,queued
+899,32,Rolex,Submariner 16610LV Kermit,2003,dive,Green ring anniversary model,queued
+900,32,Omega,Seamaster Polaris,1982,luxury-sport,Titanium and gold inlay,queued
+901,33,Cartier,Roadster,2001,luxury-sport,Car-inspired barrel with lens,queued
+902,33,IWC,Da Vinci Beta 21,1969,electronic,Hexagonal quartz,queued
+903,33,Audemars Piguet,Royal Oak Offshore Alinghi,2003,chronograph,Forged carbon regatta,queued
+904,33,Jaeger-LeCoultre,Master Mariner Barracuda,1968,dive,Compressor case diver,queued
+905,33,Casio,Vintage A1000,2018,electronic,Metal premium retro,queued
+906,33,Casio G-Shock,DW-5000 Project Team Tough,2009,electronic,Screw-back reissue,queued
+907,33,Vacheron Constantin,King Fuad,1929,high-watchmaking,Royal grand complication,queued
+908,33,Breitling,Vitesse stopwatch,1905,chronograph,Speed trap timer,queued
+909,33,Heuer,Time of Trip,1911,chronograph,First dashboard chronograph,queued
+910,33,Longines,Diamond bracelet Art Deco,1925,dress,Art Deco jewellery watch,queued
+911,33,Seiko,6138 UFO,1971,chronograph,Yachtman round,queued
+912,33,Patek Philippe,Ref. 5172G,2019,chronograph,Blue dial with stepped lugs,queued
+913,33,Rolex,Submariner 116610LV Hulk,2010,dive,Green dial and ring,queued
+914,33,Omega,Seamaster Memomatic,1969,everyday,Alarm set to the minute,queued
+915,33,Cartier,Calibre de Cartier Diver,2014,dive,Dive version,queued
+916,33,IWC,Il Destriero Scafusia,1993,high-watchmaking,Grand complication,queued
+917,33,Audemars Piguet,Universelle,1899,high-watchmaking,Grand complication pocket,queued
+918,33,Jaeger-LeCoultre,Triple Calendar Moonphase 1940s,1945,dress,Classic triple date,queued
+919,33,Casio,Futurist LCD analog,1987,electronic,LCD hands,queued
+920,33,Casio G-Shock,GM-B2100 Full Metal CasiOak,2022,electronic,Steel octagon,queued
+921,33,Seiko,7A28 RAF Gen 1,1984,chronograph,First issued quartz chronograph,queued
+922,33,Patek Philippe,Ref. 5205 Annual Calendar,2010,high-watchmaking,Three windows in an arc,queued
+923,33,Rolex,Sea-Dweller Deepsea 116660,2008,dive,"3,900 m with ring lock",queued
+924,33,Omega,Seamaster Ultra Deep,2022,dive,"6,000 m",queued
+925,33,Cartier,Ronde Solo,2007,dress,Round entry watch,queued
+926,34,IWC,GST Chronograph,1997,chronograph,Titanium integrated bracelet,queued
+927,34,Seiko,7T32 Flightmaster,1990,chronograph,Alarm chronograph slide rule,queued
+928,34,Patek Philippe,Ref. 5131 World Time enamel,2008,high-watchmaking,Enamel map dial,queued
+929,34,Rolex,Explorer 14270,1989,everyday,Modern Explorer with applied numerals,queued
+930,34,Omega,Constellation Manhattan,1982,luxury-sport,Four claws on the ring,queued
+931,34,Cartier,Rotonde Astrotourbillon,2010,high-watchmaking,Tourbillon circles the dial,queued
+932,34,IWC,Porsche Design Titan Chronograph,1980,chronograph,First titanium chronograph,queued
+933,34,Seiko,Speedtimer Solar SSC813,2021,chronograph,Solar panda,queued
+934,34,Patek Philippe,Ref. 1415 World Time,1939,high-watchmaking,Early Cottier world timer,queued
+935,34,Rolex,Explorer II 16570 Polar,1989,pilot-field,White dial with red 24-hour hand,queued
+936,34,Omega,Constellation C-Shape,1964,dress,Genta C-shaped case,queued
+937,34,Cartier,Panthère Jumbo,1983,dress,Large Panthère,queued
+938,34,IWC,Pallweber pocket watch,1884,high-watchmaking,Digital jump numerals,queued
+939,34,Seiko,Quartz 06LC,1973,electronic,First six-digit LCD,queued
+940,34,Patek Philippe,Ref. 3417 Amagnetic,1958,everyday,Steel anti-magnetic,queued
+941,34,Rolex,Milgauss 116400GV,2007,everyday,Green glass and lightning seconds hand,queued
+942,34,Omega,De Ville Trésor,2014,dress,Thin gold dress watch,queued
+943,34,Cartier,21 Chronoscaph,2001,chronograph,Rubber-and-steel sports model,queued
+944,34,IWC,Novecento Perpetual,1987,high-watchmaking,Rectangular perpetual,queued
+945,34,Seiko,D138 Wrist computer,1984,electronic,UC-2000 keyboard dock,queued
+946,34,Patek Philippe,Ref. 5134 Travel Time,2001,dress,Two hour hands,queued
+947,34,Rolex,Datejust Turn-O-Graph 6202,1953,everyday,First Rolex with turning ring,queued
+948,34,Omega,Genève Dynamic,1968,everyday,Oval case with strap through the back,queued
+949,34,Cartier,Vendôme,1973,dress,Round with bar lugs,queued
+950,34,Seiko,H357 Duo Display,1979,electronic,Analog face on LCD,queued
+951,35,Patek Philippe,Grandmaster Chime 6300,2014,high-watchmaking,"Twenty functions, reversible",queued
+952,35,Rolex,Datejust 41 Wimbledon,2016,everyday,Slate dial with green Roman numerals,queued
+953,35,Omega,Marine 1932,1932,dive,First dive watch with double case,queued
+954,35,Cartier,Tank Divan,2002,dress,Wide Tank,queued
+955,35,Seiko,Kinetic AGS,1988,electronic,First kinetic,queued
+956,35,Patek Philippe,Star Caliber 2000,2000,high-watchmaking,Millennium pocket watch,queued
+957,35,Rolex,Lady-Datejust 28,1957,dress,Small Datejust for women,queued
+958,35,Omega,Megaquartz 2400,1972,electronic,Very accurate early quartz,queued
+959,35,Cartier,Santos de Cartier Dual Time,2024,luxury-sport,Second zone at 6,queued
+960,35,Seiko,Astron GPS Solar,2012,electronic,First GPS solar,queued
+961,35,Patek Philippe,Ref. 5175 Grandmaster Chime,2014,high-watchmaking,Engraved anniversary piece,queued
+962,35,Rolex,Day-Date Stella dial,1970,dress,Bright enamel coloured dials,queued
+963,35,Omega,Electroquartz f8192,1970,electronic,Omega's Beta 21,queued
+964,35,Cartier,Tonneau Double Fuseau,2019,high-watchmaking,Two time zones stacked,queued
+965,35,Seiko,Sportura,2000,chronograph,Sport line,queued
+966,35,Patek Philippe,Ref. 5100 10-day,2000,dress,Manta ray case,queued
+967,35,Rolex,Date 5100 Beta 21,1970,electronic,First quartz Rolex,queued
+968,35,Omega,Time Computer LED,1973,electronic,Omega's Pulsar,queued
+969,35,Cartier,Santos 1911 commercial,1911,dress,First sold Santos,queued
+970,35,Seiko,Spacewalk Spring Drive,2008,chronograph,Made for a spacewalk,queued
+971,35,Patek Philippe,Ref. 5235 Regulator,2011,high-watchmaking,Regulator annual calendar,queued
+972,35,Rolex,King Midas,1964,dress,Asymmetric gold case by Genta,queued
+973,35,Omega,Sensor Quartz,1980,electronic,Touch sensor LCD,queued
+974,35,Seiko,Credor Locomotive,1979,luxury-sport,Genta hexagon,queued
+975,35,Patek Philippe,Ref. 5326G Annual Travel Time,2022,high-watchmaking,Grained dial with hobnail sides,queued
+976,36,Rolex,1908,2023,dress,New dress line with open back,queued
+977,36,Omega,Centenary,1948,everyday,First automatic chronometer of Omega,queued
+978,36,Seiko,King Seiko 45KS Hi-Beat,1968,dress,Hand-wound high-beat,queued
+979,36,Patek Philippe,Ref. 3700 two-tone Nautilus,1980,luxury-sport,Steel and gold Jumbo,queued
+980,36,Rolex,Land-Dweller,2025,luxury-sport,Integrated bracelet and honeycomb dial,queued
+981,36,Omega,30T2,1939,everyday,Classic 30 mm calibre watch,queued
+982,36,Seiko,Lord Matic,1968,everyday,Mid-range automatic,queued
+983,36,Patek Philippe,Ref. 1579 Spider Lugs,1943,chronograph,Faceted spider lugs,queued
+984,36,Rolex,Dato-Compax 6036 Killy,1951,chronograph,Triple calendar chronograph,queued
+985,36,Omega,First minute repeater wristwatch,1892,high-watchmaking,First repeater on the wrist,queued
+986,36,Seiko,Navigator Timer 6117,1968,everyday,GMT cushion,queued
+987,36,Patek Philippe,Ref. 605 HU pocket world time,1937,high-watchmaking,Pocket world timer,queued
+988,36,Rolex,Padellone 8171,1949,dress,Large triple calendar moon phase,queued
+989,36,Seiko,Sportsmatic 5,1963,everyday,The first Seiko 5,queued
+990,36,Patek Philippe,Ref. 3520D,1972,dress,Thin hobnail dress watch,queued
+991,36,Rolex,Tru-Beat 6556,1954,everyday,Dead-beat seconds for doctors,queued
+992,36,Seiko,Giugiaro Speedmaster SCED,1986,chronograph,Offset motorcycle design,queued
+993,36,Patek Philippe,Ref. 3587 Beta 21,1970,electronic,Patek's first quartz,queued
+994,36,Seiko,Flightmaster SNA411,2002,chronograph,Pilot slide rule,queued
+995,36,Patek Philippe,Duke of Regla Westminster,1910,high-watchmaking,Chiming pocket,queued
+996,36,Seiko,Ashtray Tuna H601,1990,dive,Analog-digital tuna,queued
+997,36,Seiko,Voice Note,1983,electronic,Records speech,queued
+998,36,Seiko,Ruputer,1998,electronic,Wrist computer,queued
+999,36,Seiko,Lassale thin quartz,1980,dress,Ultra-thin,queued
+1000,36,Seiko,Lukia,1995,dress,Women's line,queued

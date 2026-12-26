@@ -1,0 +1,54 @@
+{
+ "id": 122,
+ "status": "draft",
+ "slug": "tag-heuer-formula-1-plastic",
+ "brand": "TAG Heuer",
+ "model": "Formula 1 plastic",
+ "year": "1986",
+ "type": "everyday",
+ "tagline": "",
+ "family": "",
+ "collections": [],
+ "version": "",
+ "summary": "",
+ "identify": [],
+ "facts": {
+  "ring": "",
+  "markers": "",
+  "hands": "",
+  "small_dials": "",
+  "date": "",
+  "crown_buttons": ""
+ },
+ "parts": [],
+ "views": {
+  "back": "",
+  "side": "",
+  "basis": {
+   "back": "",
+   "side": ""
+  }
+ },
+ "traits": {},
+ "specs": {},
+ "story": "",
+ "lookalikes": [],
+ "also_similar": [],
+ "price": {
+  "range": "",
+  "covers": "",
+  "estimate": true,
+  "date": "",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [],
+ "review": {
+  "front": "",
+  "views": "",
+  "facts": "",
+  "by": "",
+  "date": "",
+  "open": []
+ }
+}

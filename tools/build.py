@@ -13,7 +13,9 @@ def main():
     W=[]
     for d in sorted(os.listdir(f'{R}/watches')):
         if not d.isdigit():continue
-        w=json.load(open(f'{R}/watches/{d}/watch.json'));src=f'{R}/watches/{d}';dst=f'{OUT}/img/{w["slug"]}';os.makedirs(dst)
+        w=json.load(open(f'{R}/watches/{d}/watch.json'))
+        if w.get('status')=='draft':continue   # being made; not on the site yet
+        src=f'{R}/watches/{d}';dst=f'{OUT}/img/{w["slug"]}';os.makedirs(dst)
         shutil.copy(f'{src}/front.svg',dst)
         w['turn']=os.path.exists(f'{src}/turn.svg')
         if w['turn']:open(f'{dst}/turn.svg','w').write(prefix(open(f'{src}/turn.svg').read(),f'w{w["id"]}_'))

@@ -1,0 +1,54 @@
+{
+ "id": 110,
+ "status": "draft",
+ "slug": "casio-g-shock-dw-5000c",
+ "brand": "Casio G-Shock",
+ "model": "DW-5000C",
+ "year": "1983",
+ "type": "electronic",
+ "tagline": "",
+ "family": "",
+ "collections": [],
+ "version": "",
+ "summary": "",
+ "identify": [],
+ "facts": {
+  "ring": "",
+  "markers": "",
+  "hands": "",
+  "small_dials": "",
+  "date": "",
+  "crown_buttons": ""
+ },
+ "parts": [],
+ "views": {
+  "back": "",
+  "side": "",
+  "basis": {
+   "back": "",
+   "side": ""
+  }
+ },
+ "traits": {},
+ "specs": {},
+ "story": "",
+ "lookalikes": [],
+ "also_similar": [],
+ "price": {
+  "range": "",
+  "covers": "",
+  "estimate": true,
+  "date": "",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [],
+ "review": {
+  "front": "",
+  "views": "",
+  "facts": "",
+  "by": "",
+  "date": "",
+  "open": []
+ }
+}

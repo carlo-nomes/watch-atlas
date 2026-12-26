@@ -1,0 +1,54 @@
+{
+ "id": 113,
+ "status": "draft",
+ "slug": "heuer-carrera-1158-chn",
+ "brand": "Heuer",
+ "model": "Carrera 1158 CHN",
+ "year": "1970",
+ "type": "chronograph",
+ "tagline": "",
+ "family": "",
+ "collections": [],
+ "version": "",
+ "summary": "",
+ "identify": [],
+ "facts": {
+  "ring": "",
+  "markers": "",
+  "hands": "",
+  "small_dials": "",
+  "date": "",
+  "crown_buttons": ""
+ },
+ "parts": [],
+ "views": {
+  "back": "",
+  "side": "",
+  "basis": {
+   "back": "",
+   "side": ""
+  }
+ },
+ "traits": {},
+ "specs": {},
+ "story": "",
+ "lookalikes": [],
+ "also_similar": [],
+ "price": {
+  "range": "",
+  "covers": "",
+  "estimate": true,
+  "date": "",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [],
+ "review": {
+  "front": "",
+  "views": "",
+  "facts": "",
+  "by": "",
+  "date": "",
+  "open": []
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": 105,
+ "status": "draft",
+ "slug": "cartier-tank-louis-cartier",
+ "brand": "Cartier",
+ "model": "Tank Louis Cartier",
+ "year": "1922",
+ "type": "dress",
+ "tagline": "",
+ "family": "",
+ "collections": [],
+ "version": "",
+ "summary": "",
+ "identify": [],
+ "facts": {
+  "ring": "",
+  "markers": "",
+  "hands": "",
+  "small_dials": "",
+  "date": "",
+  "crown_buttons": ""
+ },
+ "parts": [],
+ "views": {
+  "back": "",
+  "side": "",
+  "basis": {
+   "back": "",
+   "side": ""
+  }
+ },
+ "traits": {},
+ "specs": {},
+ "story": "",
+ "lookalikes": [],
+ "also_similar": [],
+ "price": {
+  "range": "",
+  "covers": "",
+  "estimate": true,
+  "date": "",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [],
+ "review": {
+  "front": "",
+  "views": "",
+  "facts": "",
+  "by": "",
+  "date": "",
+  "open": []
+ }
+}

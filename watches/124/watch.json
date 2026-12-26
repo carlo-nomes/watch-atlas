@@ -1,0 +1,54 @@
+{
+ "id": 124,
+ "status": "draft",
+ "slug": "blancpain-fifty-fathoms-bathyscaphe",
+ "brand": "Blancpain",
+ "model": "Fifty Fathoms Bathyscaphe",
+ "year": "1956",
+ "type": "dive",
+ "tagline": "",
+ "family": "",
+ "collections": [],
+ "version": "",
+ "summary": "",
+ "identify": [],
+ "facts": {
+  "ring": "",
+  "markers": "",
+  "hands": "",
+  "small_dials": "",
+  "date": "",
+  "crown_buttons": ""
+ },
+ "parts": [],
+ "views": {
+  "back": "",
+  "side": "",
+  "basis": {
+   "back": "",
+   "side": ""
+  }
+ },
+ "traits": {},
+ "specs": {},
+ "story": "",
+ "lookalikes": [],
+ "also_similar": [],
+ "price": {
+  "range": "",
+  "covers": "",
+  "estimate": true,
+  "date": "",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [],
+ "review": {
+  "front": "",
+  "views": "",
+  "facts": "",
+  "by": "",
+  "date": "",
+  "open": []
+ }
+}

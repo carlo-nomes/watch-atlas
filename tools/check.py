@@ -52,7 +52,8 @@ def check(n):
                 if any(b in x.lower() for b in brand):E.append(f'{f} contains the name "{x.strip()}"')
     return E
 if __name__=='__main__':
-    ns=[int(a) for a in sys.argv[1:]] or sorted(ids);bad=0
+    draft=lambda n:json.load(open(f'{R}/watches/{n:03d}/watch.json')).get('status')=='draft'
+    ns=[int(a) for a in sys.argv[1:]] or sorted(n for n in ids if not draft(n));bad=0   # without numbers: every watch that is not a draft
     for n in ns:
         E=check(n);bad+=bool(E);print(f'{n:03d}','ok' if not E else '\n    '+'\n    '.join(E))
     print(f'{len(ns)-bad} of {len(ns)} pass');sys.exit(1 if bad else 0)
