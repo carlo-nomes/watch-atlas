@@ -1,0 +1,269 @@
+{
+ "id": 27,
+ "slug": "iwc-portugieser",
+ "brand": "IWC",
+ "model": "Portugieser",
+ "year": "1939",
+ "type": "dress",
+ "tagline": "A pocket-watch movement for the wrist",
+ "family": "",
+ "version": "Automatic, ref. 5001 type, steel",
+ "summary": "A large, elegant round steel watch with a very thin rim and a wide pale silver dial. Dark upright digits and a railway track run around the edge. Two equal small dials sit left and right, and the date is at 6.",
+ "identify": [
+  "Two equal small dials left and right, thin rim, and one red arc.",
+  "The Portugieser with stopwatch has its small dials at 12 and 6, and two buttons.",
+  "Dark upright numerals, slim leaf-shaped hands and the date at 6."
+ ],
+ "facts": {
+  "ring": "None, very thin steel rim",
+  "markers": "Digits, with small dials or date at 3, 6, 9",
+  "hands": "Dark leaf shape, no centre seconds",
+  "small_dials": "Seconds at 9, power gauge at 3",
+  "date": "At 6",
+  "crown_buttons": "Ridged crown at 3, no buttons"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round steel, 42.3 mm, with polished and brushed parts. The rim is very thin, so the dial looks even larger.",
+   "at": [
+    152,
+    192
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Slim and curved, like small horns. They bend in and then run straight to the tips.",
+   "at": [
+    53,
+    58
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "None, only the narrow polished rim.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Clear, running almost to the edge.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Pale silver white. It looks yellow in the photo because of the light. A railway track with small dark hour blocks runs along the edge.",
+   "at": [
+    100,
+    158
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two dark bars under 12 stand in for the names, a short thick one over a long thin one. AUTOMATIC above the date and DAYS on the power gauge are real words.",
+   "at": [
+    100,
+    107
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Dark, upright digits. 3 and 9 make way for the small dials, and 6 for the date.",
+   "at": [
+    100,
+    85
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Dark leaf shape, slim at the start and widest near the middle.",
+   "at": [
+    80,
+    126
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same leaf shape, long enough to reach the track.",
+   "at": [
+    127,
+    121
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None in the centre. A thin hand runs on the small dial at 9.",
+   "at": [
+    61,
+    146
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "Dark 25 on white at 6, in a window that is slightly narrower at the bottom.",
+   "at": [
+    100,
+    189
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "Two of equal size. At 9, seconds from 10 to 60 with a fine track. At 3, the power gauge.",
+   "at": [
+    48,
+    128
+   ]
+  },
+  {
+   "name": "Power gauge",
+   "text": "Days 7 down to 1, running clockwise. The last day is marked in red.",
+   "at": [
+    136,
+    140
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Rounded, ridged crown at 3. No pushers.",
+   "at": [
+    182,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Dark brown crocodile strap with thin, lighter stitching along the sides.",
+   "at": [
+    100,
+    25
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Strap on a pin between the lugs, with a small open gap at the case.",
+   "at": [
+    100,
+    62
+   ]
+  }
+ ],
+ "views": {
+  "back": "A large window shows the movement. A wide silver winding weight with open spokes covers half of it and carries a round gold medallion. The black part near the crown belongs to the winding system. The weight swings freely, so its position changes.",
+  "side": "Quite thick, with a polished stepped rim above a brushed case side. The slim lugs curve down well below the back. Round ridged crown at 3, no buttons.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "none",
+  "markers": "arabic",
+  "hands": "leaf",
+  "small_dials": 2,
+  "features": [
+   "date",
+   "power-gauge",
+   "small-seconds",
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 42.3,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 14.1,
+   "src": 1
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 1
+  },
+  "movement": {
+   "v": "Automatic, calibre 51011, runs 7 days",
+   "src": 1
+  },
+  "reference": {
+   "v": "IW5001",
+   "src": 1
+  },
+  "glass": {
+   "v": "Sapphire",
+   "src": 2
+  }
+ },
+ "story": "In the late 1930s two businessmen from Portugal came to IWC in Schaffhausen with a special request for a wristwatch. IWC built it around a pocket watch movement, calibre 74, in a steel case of 41.5 mm, which was very large for the time. The first watches were delivered in 1939. The model had no name then, and according to the IWC archives only 690 were sold up to 1981. In 1993 IWC brought it back for the 125th birthday of the company and gave it the name Portugieser. The Automatic drawn here continues the idea with a movement made by IWC itself. A first version was shown in 2000 in a series of 2,000 pieces. It runs for seven days on one winding, so the dial has a power gauge at 3. The winding system is named after Albert Pellaton, a former technical director of IWC.",
+ "lookalikes": [
+  {
+   "id": 35,
+   "differs": "The Big Pilot also has a power gauge at 3, but its dial is dark with white numbers and a triangle at 12, and its crown is a large cone."
+  },
+  {
+   "id": 29,
+   "differs": "The Lange 1 puts the time in a small dial at the left with a large double date; the Portugieser has normal hands in the centre."
+  },
+  {
+   "id": 88,
+   "differs": "The Tangente is flat with one small dial at 6 and thin square lugs; the Portugieser has two small dials left and right."
+  },
+  {
+   "id": 89,
+   "differs": "The Max Bill has thin numerals, no small dials and no date at 6."
+  }
+ ],
+ "price": {
+  "range": "€5,000–14,000",
+  "covers": "pre-owned to new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "modern Automatic",
+  "by": "Ferengi",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:IWC_Portuguese_Automatic_(cropped).JPG",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "IWC Portugieser Automatic 7 Day Ref. IW5001 review",
+   "url": "https://thewatchlounge.com/iwc-portugieser-automatic-7-day-ref-iw5001-review-with-price/"
+  },
+  {
+   "title": "European Watch Company, Portugieser Automatic 5001",
+   "url": "https://www.europeanwatch.com/watch/iwc-iw500705-5001-portugieser-automatic-ss-silver-dial-61885"
+  },
+  {
+   "title": "The IWC Portugieser: the anonymous watch that became world famous, Phillips",
+   "url": "https://www.phillips.com/article/38067071/the-iwc-portugieser-the-anonymous-watch-that-became-world-famous"
+  }
+ ],
+ "review": {
+  "front": "Checked against the Commons photo, no change.",
+  "views": "Back compared with one angled European Watch Company photo: open winding weight with a gold medallion, as drawn. Side not checked again. No change.",
+  "facts": "Checked size, thickness, movement and water resistance at The Watch Lounge and European Watch Company, and the history at Phillips. Photo licence confirmed.",
+  "open": [
+   "The year 2000 is for the first seven-day Automatic. The start year of ref. 5001 itself was not found.",
+   "European Watch Company describes its example with blue numerals. The drawing shows them dark, as in the Commons photo."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "also_similar": [
+  "IWC Portugieser Chronograph",
+  "Glashütte Original Senator",
+  "Zenith Elite Power Reserve"
+ ],
+ "collections": []
+}

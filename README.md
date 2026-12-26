@@ -1,0 +1,47 @@
+# Watch Atlas
+
+A static website for recognising well-known watches from simplified drawings without logos.
+Turn each watch, see its back and sides, tap its parts, narrow down by what you see, compare lookalikes, and quiz yourself.
+
+## Folders
+
+| Folder | What it holds |
+| --- | --- |
+| `watches/NNN/` | One watch: `watch.json` (all facts), `front.svg`, `back.svg`, `model.py` (3D model), `photo.jpg` (free licence only), and the generated `sheet.svg` and `turn.svg` |
+| `watches/kit.py` | The drawing kit that turns a model into side, top, bottom and angled views |
+| `groups/` | Lists and collections, one small file each |
+| `vocab.json` | The fixed words for traits, features and collections |
+| `site/` | Page, style and script sources, plus the anatomy drawings and `anatomy.json` (the part names and where they sit on each drawing) |
+| `tools/` | `build.py`, `check.py`, `turn.py`, `hotspots.py`, `new_watch.py`, the drawing rules and the briefs |
+| `docs/` | The built site. GitHub Pages serves this folder |
+
+The number in `watches/NNN` is fixed for life and is not the rank. Ranks live in `groups/top-100.json`.
+
+## Build
+
+```
+pip install -r requirements.txt
+python tools/check.py          # quality gate, all watches
+python tools/turn.py           # turn views for all watches (or: python tools/turn.py 29 30)
+python tools/build.py          # writes docs/
+python -m http.server -d docs  # look at it on http://localhost:8000
+```
+
+Only the drawing tools need Python packages. The site itself is plain HTML, CSS and JavaScript.
+
+## Publish on GitHub Pages
+
+1. Create a public repository on GitHub and push this folder to its `main` branch.
+2. In the repository, open **Settings**, then **Pages** in the sidebar.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Choose branch **main** and folder **/docs**, then press **Save**.
+
+After that, publishing a change is: build, commit, push.
+
+## Adding watches and groups
+
+See `tools/ADD_WATCH.md`. Proposals wait in `backlog.md`.
+
+## Rights
+
+The drawings carry no logos and no maker names. Maker and model names in the text only say which watch is meant and belong to their owners. This project is not connected to any watch maker. Photos keep the licence and credit named in each `watch.json`.

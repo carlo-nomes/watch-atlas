@@ -1,0 +1,274 @@
+{
+ "id": 25,
+ "slug": "rolex-explorer",
+ "brand": "Rolex",
+ "model": "Explorer",
+ "year": "1953",
+ "type": "everyday",
+ "tagline": "Born in the year Everest was climbed",
+ "family": "explorer",
+ "version": "ref. 1016, steel, matt dial",
+ "summary": "A simple round steel watch with a black dial and a smooth, wide steel ring. White digits stand at 3, 6 and 9, with a triangle at 12. The hour hand has a disc near its tip. There is no date.",
+ "identify": [
+  "3, 6 and 9 on black with a smooth steel ring and no date.",
+  "Early dive watches from the same maker look close, but they have a turning ring with a scale.",
+  "The hour hand has a round disc split in three, and the seconds hand carries a small disc."
+ ],
+ "facts": {
+  "ring": "Smooth, polished steel",
+  "markers": "Triangle at 12, digits 3, 6, 9, bars between",
+  "hands": "Hour hand with disc, sword, disc on seconds",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Crown at 3, no guards"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round steel, 36 mm, with brushed tops and polished sides.",
+   "at": [
+    163,
+    186
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Long and slim, tapering to the tips. They flow out of the case.",
+   "at": [
+    48,
+    62
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Fixed, smooth, polished steel. No numbers or notches.",
+   "at": [
+    100,
+    73
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Domed acrylic. A thin pale edge shows between the ring and the dial.",
+   "at": [
+    143,
+    97
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Matt black. The real one looks slightly brown in the photo.",
+   "at": [
+    126,
+    162
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Plain bars stand in for the text: three pale lines above the centre and two thin ones below it.",
+   "at": [
+    100,
+    124
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Thin white lines around the edge, longer at each hour.",
+   "at": [
+    61,
+    179
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "White triangle at 12, pointing down. Large upright 3, 6 and 9. White bars at the other hours.",
+   "at": [
+    100,
+    93
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Steel with a white disc split in three near the tip, then a short point.",
+   "at": [
+    80,
+    125
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Long steel sword with a white filling.",
+   "at": [
+    127,
+    119
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin, in the centre, with a small white disc a bit past the middle.",
+   "at": [
+    78,
+    164
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3 without guards. No buttons.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Steel bracelet with three flat columns. The middle column is wider.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Solid-looking end links fill the space between the lugs and follow the curve of the case.",
+   "at": [
+    100,
+    60
+   ]
+  }
+ ],
+ "views": {
+  "back": "A plain polished steel back that screws in, with fine teeth all around its edge. The brushed circle in the middle is what remains under the original sticker. Folded end links fill the space between the lugs.",
+  "side": "A domed glass and a smooth ring sit on a case whose side runs into the lugs in one long curve. The rounded back sticks out. Round crown at 3 without guards, and a small hole in each lug.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "mixed",
+  "hands": "mercedes",
+  "small_dials": 0,
+  "features": [
+   "screw-down-crown"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 36,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 12.8,
+   "src": 2
+  },
+  "lug_to_lug_mm": {
+   "v": 43,
+   "src": 1
+  },
+  "water_resistance_m": {
+   "v": 100,
+   "src": 1
+  },
+  "movement": {
+   "v": "Automatic, calibre 1560 or 1570",
+   "src": 1
+  },
+  "reference": {
+   "v": "1016",
+   "src": 1
+  },
+  "made": {
+   "v": "Until about 1989",
+   "src": 1
+  },
+  "glass": {
+   "v": "Domed acrylic",
+   "src": 1
+  }
+ },
+ "story": "Rolex introduced the Explorer in 1953, the year Edmund Hillary and Tenzing Norgay climbed Everest. Rolex had sponsored that expedition and gave it watches to wear and return for testing. The aim was a tool watch for mountaineers: steel, water resistant, with a black dial and large numerals that are easy to read. It has no date and no turning ring, which sets it apart from the dive watches of the same maker. The reference 1016, drawn here, was made until about 1989 with only small changes. Early ones have glossy dials with gold print, later ones matt dials with white print. Ian Fleming, who wrote the James Bond novels, wore a 1016. The Explorer II of 1971 added a 24-hour hand. The plain Explorer is still made, now in 36 and 40 mm.",
+ "lookalikes": [
+  {
+   "id": 1,
+   "differs": "The Submariner has a black turning ring with a minute scale; the Explorer has a smooth steel ring and 3, 6 and 9 on the dial."
+  },
+  {
+   "id": 62,
+   "differs": "The Explorer II has a ring with 24 hours, an orange extra hand and a date; the Explorer has none of these."
+  },
+  {
+   "id": 87,
+   "differs": "The Seamaster 300 also shows 3, 6 and 9, but it has a wide black turning ring and broad sword hands."
+  },
+  {
+   "id": 43,
+   "differs": "The IWC pilot watch has all the numerals from 1 to 11 and a date; the Explorer has only 3, 6 and 9 and no date."
+  }
+ ],
+ "price": {
+  "range": "€7,850–20,000",
+  "covers": "new to vintage ref. 1016",
+  "estimate": false,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "ref. 1016",
+  "by": "Clyde94",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Uno_dei_modelli_pi%C3%B9_longevi_di_casa_Rolex-_si_tratta_dell%27Explorer_ref._1016.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Rolex Explorer 1016 review",
+   "url": "https://www.watchguys.com/pages/rolex-explorer-1016-review"
+  },
+  {
+   "title": "European Watch Company, Explorer 1016",
+   "url": "https://www.europeanwatch.com/watch/rolex-1016-1016-explorer-ss-matte-black-dial-c-1972-67827"
+  },
+  {
+   "title": "Rolex Explorer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rolex_Explorer"
+  }
+ ],
+ "review": {
+  "front": "Checked against the Commons photo and European Watch Company photos of a 1016, no change.",
+  "views": "The dealer photos show the back opened, so the closed back and the side were not checked again. No change.",
+  "facts": "Checked size, movement, glass and water resistance at Watchguys and European Watch Company, and the history in Wikipedia. Photo licence confirmed.",
+  "open": [
+   "The price range mixes a new Explorer with a vintage 1016.",
+   "Family is set to explorer, to match the Explorer II (62) if that watch gets the same word."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "also_similar": [
+  "Tudor Ranger",
+  "Rolex Air-King",
+  "Smiths Everest"
+ ],
+ "collections": []
+}

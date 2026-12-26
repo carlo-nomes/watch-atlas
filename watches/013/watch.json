@@ -1,0 +1,276 @@
+{
+ "id": 13,
+ "slug": "heuer-monaco",
+ "brand": "Heuer",
+ "model": "Monaco",
+ "year": "1969",
+ "type": "chronograph",
+ "tagline": "Steve McQueen’s square watch in Le Mans",
+ "family": "",
+ "version": "40th anniversary re-edition, steel, blue dial",
+ "summary": "A large square steel stopwatch watch with bulging sides. The dial is blue with a round white minute scale, two square white small dials and bright red hands. The crown sits on the left side, opposite the two buttons. The strap is black leather with rows of holes.",
+ "identify": [
+  "Square case, blue dial, square white small dials and red hands.",
+  "The crown is on the left and the buttons are on the right.",
+  "Other Monaco versions can have the crown on the right or a different layout of small dials."
+ ],
+ "facts": {
+  "ring": "None, plain steel edge",
+  "markers": "Lying steel bars, red blocks",
+  "hands": "Red with white inlay",
+  "small_dials": "Two square, white: 30 min left, seconds right",
+  "date": "At 6, framed",
+  "crown_buttons": "Crown at 9, pushers at 2 and 4"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Steel and square. The left and right sides bulge outward, and the top and bottom are almost straight. Short square lugs.",
+   "at": [
+    29,
+    175
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "No ring. A wide plain steel edge runs around the glass, with a thin bright inner frame.",
+   "at": [
+    100,
+    70.5
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Large, square and raised above the case.",
+   "at": [
+    161.5,
+    160
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Matt blue and square.",
+   "at": [
+    80,
+    100
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two plain pale bars below 12 for the two names. The words AUTOMATIC and CHRONOGRAPH stand in white above the date.",
+   "at": [
+    112,
+    106
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A white circle of fine lines inside the square dial, with a white dot at each hour.",
+   "at": [
+    59,
+    181
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Steel bars that all lie flat: long at 1, 5, 7 and 11, short at 2, 4, 8 and 10. An upright one at 12. Small red blocks sit inside the circle.",
+   "at": [
+    137.5,
+    85.5
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Red and wide, with a white outer half, a red point and a short tail.",
+   "at": [
+    80,
+    127
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same as the hour hand, but longer. It reaches the white circle.",
+   "at": [
+    128,
+    120
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The central stopwatch hand is thin and red with a thick red tail. It rests at 12.",
+   "at": [
+    100,
+    154
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "Two white squares with rounded corners at 3 and 9. The left one counts to 30 minutes, the right one shows 60 seconds. Black hands.",
+   "at": [
+    66,
+    140
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "White window at 6 in a square steel frame.",
+   "at": [
+    100,
+    188.5
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown on the left at 9. Two flat, angled buttons on the right, near 2 and 4.",
+   "at": [
+    16,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Black grained leather with rows of small oval holes and dark stitching.",
+   "at": [
+    100,
+    32
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap sits on a pin between the lugs. The gap to the case is almost closed.",
+   "at": [
+    100,
+    61
+   ]
+  }
+ ],
+ "views": {
+  "back": "A square steel back with sloped, polished edges and four slotted screws in the corners. A large round window shows a silver rotor with a round centre, and part of the movement above it. Engraving runs around the window.",
+  "side": "Thick, about a third of the width. The thickness is worked out from a photo. A flat brushed side, short sloped lugs and a high clear glass. The two buttons are eight-sided and the crown is on the other side, at 9.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "square",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "blue",
+  "display": "analog",
+  "ring": "none",
+  "markers": "bars",
+  "hands": "baton",
+  "small_dials": 2,
+  "features": [
+   "date",
+   "stopwatch",
+   "pushers",
+   "crown-left",
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 39,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 13,
+   "src": "est"
+  },
+  "water_resistance_m": {
+   "v": 100,
+   "src": 4
+  },
+  "movement": {
+   "v": "Automatic, Calibre 11",
+   "src": 1
+  },
+  "made": {
+   "v": "2009, 1,000 pieces",
+   "src": 5
+  },
+  "glass": {
+   "v": "Sapphire",
+   "src": 1
+  }
+ },
+ "story": "Heuer showed the Monaco in 1969 in Geneva and New York and named it after the Monaco Grand Prix. It carried the Calibre 11, one of the first self-winding stopwatch movements. Several makers claim to have been first with such a movement, but the Monaco is usually named as the first square, water-resistant chronograph. The crown on the left was its odd mark. In 1971 Steve McQueen wore a Monaco in the racing film Le Mans, and that is how most people know it. Heuer stopped making the watch in the mid-1970s. TAG Heuer brought it back in 1998, and in 2009 it made this 40th anniversary edition of 1,000 pieces, again with a Calibre 11 and the crown on the left.",
+ "lookalikes": [
+  {
+   "id": 42,
+   "differs": "The Autavia, from the same maker, is round with a black turning ring."
+  },
+  {
+   "id": 22,
+   "differs": "The Carrera is round, with three round small dials and the crown on the right."
+  },
+  {
+   "id": 78,
+   "differs": "The Seiko 6139 has a barrel-shaped case, a round yellow dial and one small dial at 6."
+  }
+ ],
+ "price": {
+  "range": "€4,000–9,000",
+  "covers": "pre-owned to new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "40th anniversary re-edition",
+  "by": "Ferengi",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:TAG_Heuer_Monaco_40th_Anniversary_re-edition_(cropped).JPG",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Time+Tide: In depth, the TAG Heuer Monaco Calibre 11",
+   "url": "https://timeandtidewatches.com/in-depth-the-tag-heuer-monaco-calibre-11-ref-caw211p/"
+  },
+  {
+   "title": "TAG Heuer: Monaco Calibre 11, CAW211X",
+   "url": "https://www.tagheuer.com/gb/en/39-mm-calibre-11-automatic/CAW211X.FC6468.html"
+  },
+  {
+   "title": "Time+Tide, TAG Heuer Monaco Calibre 11 CAW211P (2015 version, photos used)",
+   "url": "https://timeandtidewatches.com/in-depth-the-tag-heuer-monaco-calibre-11-ref-caw211p/"
+  },
+  {
+   "title": "SwissWatchExpo, Monaco CAW211P",
+   "url": "https://www.swisswatchexpo.com/watches/tag-heuer-monaco-chronograph-blue-dial-steel-mens-watch-caw211p-box-card-52947/"
+  },
+  {
+   "title": "Wikipedia: TAG Heuer Monaco",
+   "url": "https://en.wikipedia.org/wiki/TAG_Heuer_Monaco"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change.",
+  "facts": "Width, movement, glass and crown side checked on Time+Tide. Water resistance read from the engraved back in the dealer photo. History checked on Wikipedia. Photo author and licence confirmed on Wikimedia Commons.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "Thickness is an estimate from a photo. TAG Heuer lists 14.3 mm, glass included, for a later edition with the same 39 mm case, so the side views may be about 1 mm too slim.",
+   "The dealer photos show the 2015 version (CAW211P), which looks the same as the 2009 edition from the front. Its back engraving may differ.",
+   "traits.small_dials is set to 2, although the two small dials are square, not round."
+  ]
+ },
+ "collections": [
+  "racing",
+  "first-of-kind"
+ ],
+ "also_similar": [
+  "TAG Heuer Monaco Gulf",
+  "TAG Heuer Monaco Calibre 12",
+  "Heuer Silverstone"
+ ]
+}

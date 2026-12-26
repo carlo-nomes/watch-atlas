@@ -1,0 +1,265 @@
+{
+ "id": 70,
+ "slug": "vianney-halter-antiqua",
+ "brand": "Vianney Halter",
+ "model": "Antiqua",
+ "year": "1998",
+ "type": "high-watchmaking",
+ "tagline": "Riveted retro-futurism",
+ "family": "",
+ "version": "rose gold, silver-coloured dials, white rivets",
+ "summary": "A round rose gold watch that looks like part of an old submarine. Four separate round windows of different sizes sit on a plain gold plate, each with a riveted ring. Three of them stick out past the edge of the case. The largest shows the time, the others the calendar.",
+ "identify": [
+  "Four riveted windows of different sizes that break the round outline.",
+  "Hardly anything looks like it. Other watches with several dials keep them inside one round case.",
+  "No normal lugs: a round gold lobe above and below holds the strap."
+ ],
+ "facts": {
+  "ring": "None overall, a riveted ring on each dial",
+  "markers": "Black Arabic numerals on the time dial",
+  "hands": "Blue, leaf shaped",
+  "small_dials": "Weekday, month with leap year, date",
+  "date": "Lower right, in its own round window",
+  "crown_buttons": "Riveted crown at 3, no buttons"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round rose gold body, 36 mm, or about 42 mm with the windows and the crown. Three windows break through the outline.",
+   "at": [
+    150,
+    152
+   ]
+  },
+  {
+   "name": "Visible screws and rivets",
+   "text": "Small pale rivets on every ring, the plate, the crown and the strap pieces. The real watch has 104; not all can be seen or are drawn.",
+   "at": [
+    43,
+    151
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "No normal lugs. One plain round gold lobe sits at the top and one at the bottom. Beside the strap, small gold plates with a rivet hold the pin.",
+   "at": [
+    95,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small gold crown with rows of rivets at 3, partly behind the large window. No buttons on the front.",
+   "at": [
+    174,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "No ring around the whole watch. Each window has its own stepped gold ring with rivets.",
+   "at": [
+    160,
+    83
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Four separate round glasses, one for each window.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "No shared dial. A plain gold plate links four small silver-coloured dials. A bar on the time dial stands in for the name.",
+   "at": [
+    127,
+    120
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Arabic numerals 1 to 12 on the time dial at the upper right. They follow the circle, with a minute track outside them.",
+   "at": [
+    127,
+    86
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Blue leaf shape on the time dial, not in the centre of the watch.",
+   "at": [
+    117,
+    102
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same blue shape, longer, on the time dial.",
+   "at": [
+    141,
+    98
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Weekday and month",
+   "text": "Weekday at the upper left with single letters, hand on F. Month at the lower left with single letters, long hand on D. The letter style is simplified.",
+   "at": [
+    55,
+    103
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "Three besides the time dial: weekday, month and date. The month dial also shows the leap year on an inner ring marked 1, 2, 3 and IV, with a short hand.",
+   "at": [
+    60,
+    180
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "Shown as a number, 25, in the smallest round window at the lower right.",
+   "at": [
+    132,
+    175
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Dark brown crocodile strap.",
+   "at": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap folds around a pin under the gold lobe, between the two small plates.",
+   "at": [
+    60,
+    62
+   ]
+  }
+ ],
+ "views": {
+  "back": "A round gold rim around a wide window. Inside turns a steel ring with small gold rivets, joined by clear glass to a riveted hub, so it seems to float. Below it is a grey striped movement with a golden balance wheel, whose place is an estimate. The four round windows stick out behind the rim.",
+  "side": "A slim round body with a flat plate on top. The four riveted windows stand on it like portholes, each with its own height; the time window is the tallest. The riveted crown is at 3, and round plates at the strap ends hold the pins. The thickness of about 12 mm was measured on a photo.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "asymmetric",
+  "case_colour": "rose-gold",
+  "material": "rose-gold",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "screws",
+  "markers": "arabic",
+  "hands": "leaf",
+  "small_dials": 4,
+  "features": [
+   "date",
+   "day",
+   "calendar",
+   "perpetual-calendar",
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 40,
+   "src": 3
+  },
+  "thickness_mm": {
+   "v": 12.0,
+   "src": "est"
+  },
+  "movement": {
+   "v": "Automatic, calibre VH 198, perpetual calendar, 35 hours of power",
+   "src": 5
+  },
+  "made": {
+   "v": "1998 to 2016",
+   "src": 5
+  }
+ },
+ "story": "Vianney Halter showed the Antiqua in 1998 as his first watch under his own name. It is a perpetual calendar that looks like an instrument from an old submarine; writers compare it to Captain Nemo's Nautilus. Halter's name for the idea was Futur Antérieur: the future as seen from the past. Time, weekday, month with leap year, and date each get their own riveted porthole, and three of them stick out past the round case. The case has 104 polished rivets. On the back, a winding weight joined to its hub by clear sapphire seems to float. Fewer than 100 were made in all metals before production ended in 2016. According to Revolution, the watch inspired later independent makers such as Max Büsser and Urwerk.",
+ "lookalikes": [
+  {
+   "id": 29,
+   "differs": "The Lange 1 also has off-centre dials, but they all stay inside one round case."
+  },
+  {
+   "id": 28,
+   "differs": "Ref. 1518 is also a perpetual calendar, but shows everything on one round dial."
+  },
+  {
+   "id": 69,
+   "differs": "The Résonance has two matching dials inside a plain round case, without rivets."
+  }
+ ],
+ "price": {
+  "range": "€60,000–150,000",
+  "covers": "rarely sold",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "EsperLuxe, The Icons: Antiqua",
+   "url": "https://www.esperluxe.com/the-icons-vianney-halters-antiqua/"
+  },
+  {
+   "title": "Ineichen, Antiqua auction lot",
+   "url": "https://ineichen.com/auctions/special-1/11/"
+  },
+  {
+   "title": "Revolution, 1998 Vianney Halter Antiqua",
+   "url": "https://revolutionwatch.com/1998-vianney-halter-antiqua-the-perpetual-calendar-that-inspired-a-generation-of-independent-watchmakers/"
+  },
+  {
+   "title": "Master Horologer, Futur Antérieur Antiqua",
+   "url": "https://masterhorologer.com/2010/03/09/vianney-halter-futur-anterieur-antiqua-automatic-perpetual-calendar-watch-in-yellow-or-rose-gold-case/"
+  },
+  {
+   "title": "Quill & Pad, Why I Bought It: Vianney Halter Antiqua",
+   "url": "https://quillandpad.com/2016/07/30/bought-vianney-halter-antiqua/"
+  },
+  {
+   "title": "A Collected Man, Antiqua in platinum",
+   "url": "https://www.acollectedman.com/products/vianney-halter-antiqua-antiqua-perpetual-calendar"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change.",
+  "facts": "Checked the layout of the four windows, sizes, movement, the rivet count, years and numbers made against Ineichen, Revolution and Quill & Pad.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "The thickness of about 12 mm was measured on a photo.",
+   "A reader comment on Quill & Pad says Jeff Barnes designed the original watch. This is not confirmed, so it is left out of the story.",
+   "The place of the balance wheel on the back is an estimate.",
+   "Country: Halter works in Switzerland; this was not stated in the sources opened."
+  ]
+ },
+ "collections": [],
+ "also_similar": [
+  "MB&F HM3",
+  "Urwerk UR-103",
+  "Vianney Halter Classic"
+ ]
+}

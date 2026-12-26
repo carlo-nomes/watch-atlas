@@ -1,0 +1,79 @@
+{
+ "facts": {
+  "ring": "Square steel frame between two rounded side bars",
+  "markers": "Outlined Arabic numerals, 3 replaced by date",
+  "hands": "Slim steel sticks, thin steel seconds"
+ },
+ "description": "A square dial between two rounded steel bars that bend inwards at both ends, like half links of an anchor chain. A small steel tab sits in the middle above and below the square. The pale silver dial has large outlined numerals around a round dotted minute track. It is worn on a brown leather strap with pale stitching.",
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Polished steel. A square of 29 mm between two long side bars, about 40 mm tall, with well rounded outer corners."
+  },
+  {
+   "name": "Lugs",
+   "text": "The ends of the side bars. They curve inwards, like the half links of an anchor chain. A small tab stands in the middle above and below the square."
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged steel crown at 3. No buttons."
+  },
+  {
+   "name": "Ring",
+   "text": "No round ring. The square dial has a thin dark frame, with wider steel edges above and below."
+  },
+  {
+   "name": "Glass",
+   "text": "Flat square clear glass."
+  },
+  {
+   "name": "Dial",
+   "text": "Square, pale silver. A faint rounded square in the middle stands in for the fine chain pattern of the real dial."
+  },
+  {
+   "name": "Lettering",
+   "text": "Two dark bars above the centre stand in for the name. The word Automatic is kept below the centre."
+  },
+  {
+   "name": "Minute track",
+   "text": "A round ring of short lines in the middle of the dial, thicker at the hours."
+  },
+  {
+   "name": "Hour markers",
+   "text": "Large upright Arabic numerals placed in a square, drawn as open outlines. The 3 makes room for the date. The letter style is simplified."
+  },
+  {
+   "name": "Hour hand",
+   "text": "Slim steel stick with rounded ends."
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same steel stick, longer."
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin steel hand in the centre."
+  },
+  {
+   "name": "Date",
+   "text": "White window at 3 with rounded corners and a black frame, showing 25."
+  },
+  {
+   "name": "Small dials",
+   "text": "None."
+  },
+  {
+   "name": "Band",
+   "text": "Smooth brown leather strap, about two thirds of the case width, with pale stitching along the sides."
+  },
+  {
+   "name": "Join",
+   "text": "The strap sits between the bent bar ends on a pin. A gap shows on both sides of the centre tab."
+  }
+ ],
+ "identify": [
+  "A square dial with two rounded side bars like half chain links, and a small tab above and below.",
+  "The Cartier Tank is also rectangular, but has straight side bars and Roman numerals.",
+  "Often seen with a long strap that goes around the wrist twice."
+ ]
+}

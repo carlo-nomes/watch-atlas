@@ -1,0 +1,290 @@
+{
+ "id": 77,
+ "slug": "seiko-skx007",
+ "brand": "Seiko",
+ "model": "SKX007",
+ "year": "1996",
+ "type": "dive",
+ "tagline": "The first “real” diver for a generation",
+ "family": "seiko-diver",
+ "version": "steel, black rubber strap",
+ "summary": "A sturdy steel dive watch with a black dial and a very dark blue-black turning ring. Large pale dots mark the hours, with a big triangle at 12. The crown sits near 4 instead of 3. The strap is black rubber.",
+ "identify": [
+  "Crown near 4 between two guards, on a steel case with a black dive ring",
+  "Large round dots, a big triangle at 12, an arrow minute hand and a dot on the tail of the seconds hand",
+  "The SKX009 has the same shape but a blue and red ring; weekday and date sit together at 3"
+ ],
+ "facts": {
+  "ring": "Dive scale, 10 to 50, triangle at 12",
+  "markers": "Large dots, triangle at 12, pills at 6 and 9",
+  "hands": "Sword hour hand, arrow minute hand",
+  "small_dials": "None",
+  "date": "Weekday and date at 3",
+  "crown_buttons": "Crown near 4 with guard, no buttons"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Steel, about as wide as the ring. The sides slope inward to short lugs, brushed on top.",
+   "at": [
+    50,
+    203
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Broad at the case and cut off straight at the strap. They are part of the case shape.",
+   "at": [
+    148,
+    72
+   ]
+  },
+  {
+   "name": "Crown guard",
+   "text": "Two steel shoulders above and below the crown. The lower one runs on into the lug.",
+   "at": [
+    172,
+    152
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Black with a blue tint and a toothed steel edge. Numbers 10 to 50, all turned with the ring, bars between them and dots.",
+   "at": [
+    47,
+    109
+   ]
+  },
+  {
+   "name": "Ring marker",
+   "text": "A silver triangle that points down at 12, with a round glowing dot in it.",
+   "at": [
+    100,
+    77
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Flat mineral glass (Hardlex), with a visible edge inside the ring. No magnifier.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Matt black. A sloped black ring around it carries the white minute lines.",
+   "at": [
+    108,
+    150
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "White bars under 12 stand in for the name and the word AUTOMATIC. Two orange bars above 6 stand in for the depth rating of 200 m.",
+   "at": [
+    100,
+    120
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Pale green-white. Large dots, a triangle pointing down at 12, long rounded pills at 6 and 9. None at 3, where the windows are.",
+   "at": [
+    64,
+    160
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Broad and pale with a pointed end and a black edge.",
+   "at": [
+    82,
+    128
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Pale with a large arrowhead near the tip and a black edge. Clearly different from the hour hand.",
+   "at": [
+    127,
+    119
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin and white, with a round glowing dot on the short tail, not at the tip.",
+   "at": [
+    80,
+    162
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "Two white windows at 3 in one frame: weekday FRI in blue, then 25 in black.",
+   "at": [
+    131,
+    140
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ribbed screw-down crown just before 4, turned slightly downward. No buttons.",
+   "at": [
+    168,
+    172
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Black rubber, wider than the space between the lugs, with a notched edge and a raised panel.",
+   "at": [
+    100,
+    245
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Strap on a pin. The narrow end fits between the lugs without a visible gap.",
+   "at": [
+    100,
+    66
+   ]
+  }
+ ],
+ "views": {
+  "back": "A steel back that screws down, with six square notches around the edge. Curved bars stand in for the lettering. The raised picture in the middle is replaced by a plain disc. The crown is on the left, a little below the middle, between its two guards.",
+  "side": "Thick, almost a third as thick as it is wide. The ring stands high above the case and has deep grooves around its edge. The short lugs curve down, and the crown is large and sits low on the right side, near 4. The exact heights are estimates from angled photos.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "dive-scale",
+  "markers": "dots",
+  "hands": "sword",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "day",
+   "turning-ring",
+   "crown-guards",
+   "crown-at-4",
+   "screw-down-crown"
+  ],
+  "band": "rubber",
+  "band_colour": "black",
+  "movement": "automatic",
+  "country": "Japan"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 42.5,
+   "src": 2
+  },
+  "thickness_mm": {
+   "v": 13.4,
+   "src": 2
+  },
+  "lug_to_lug_mm": {
+   "v": 46,
+   "src": 2
+  },
+  "water_resistance_m": {
+   "v": 200,
+   "src": 2
+  },
+  "movement": {
+   "v": "Automatic, calibre 7S26",
+   "src": 2
+  },
+  "reference": {
+   "v": "SKX007",
+   "src": 1
+  },
+  "made": {
+   "v": "From 1996, no longer made",
+   "src": 1
+  },
+  "glass": {
+   "v": "Hardlex mineral glass",
+   "src": 2
+  }
+ },
+ "story": "According to Monochrome, the 7002 of 1988 was replaced in 1996 by a new series with the automatic calibre 7S26, and the SKX007 became its best seller. It meets the ISO 6425 standard for dive watches: 200 m water resistance, a screw-down crown at 4, a ring that turns one way in 120 clicks and glowing markers. The movement is simple. It cannot be wound by hand, and winds itself as you wear it. The glass is Hardlex, Seiko’s own hardened mineral glass. Monochrome calls the SKX007 a very accessible watch and the model of a dependable everyday diver. The SKX009 is the same watch with a blue and red ring. Seiko no longer makes either.",
+ "lookalikes": [
+  {
+   "id": 45,
+   "differs": "The 6105 has a wide lopsided cushion case that bulges over the crown, block markers and only a date."
+  },
+  {
+   "id": 38,
+   "differs": "The Sea-Dweller has its crown at 3, a hand with a three-part circle and a steel bracelet."
+  },
+  {
+   "id": 1,
+   "differs": "The Submariner has its crown at 3 without guards, pencil hands and no date."
+  },
+  {
+   "id": 97,
+   "differs": "The Amphibia has a wide polished barrel case, a steel ring with black figures and its crown at 3."
+  }
+ ],
+ "price": {
+  "range": "€190–400",
+  "covers": "pre-owned",
+  "estimate": false,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "",
+  "by": "Ashley Pomeroy",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Seiko_SKX007.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Seiko SKX007 family, Monochrome",
+   "url": "https://monochrome-watches.com/seiko-skx007-family-seiko-beater-divers/"
+  },
+  {
+   "title": "Bespoke Unit, Seiko SKX007J review",
+   "url": "https://bespokeunit.com/articles/watches/seiko-skx007j-japan/"
+  },
+  {
+   "title": "Monochrome, the SKX007 family",
+   "url": "https://monochrome-watches.com/seiko-skx007-family-seiko-beater-divers/"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change.",
+  "facts": "Size, thickness, lug to lug, calibre, glass and water resistance checked at Bespoke Unit. The 1996 series, ISO standard, 120-click ring and crown checked at Monochrome. Photo licence checked on Commons.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "Monochrome gives 41 mm for the case, Bespoke Unit 42.5 mm; the wider figure probably includes the ring edge or guards.",
+   "The year Seiko stopped making it was not found in a source.",
+   "Family: the Seiko 6105 (45) is an ancestor in the same line of Seiko dive watches; no shared slug was set.",
+   "Collection under-500 probably fits, but no source with the new price was opened."
+  ]
+ },
+ "collections": [],
+ "also_similar": [
+  "Seiko SKX009",
+  "Seiko SKX013",
+  "Seiko 5 Sports SRPD",
+  "Seiko Turtle SRP777"
+ ]
+}

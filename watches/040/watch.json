@@ -1,0 +1,250 @@
+{
+ "id": 40,
+ "slug": "bulgari-serpenti",
+ "brand": "Bulgari",
+ "model": "Serpenti",
+ "year": "1948",
+ "type": "dress",
+ "tagline": "A snake that coils around the wrist",
+ "family": "",
+ "version": "Modern Tubogas, 35 mm, steel, single coil",
+ "summary": "A steel bracelet watch shaped like a snake. The case is the head: a soft drop, narrow at the top and wide below the middle. The dial is black with fine rays. The band is a flexible ribbed steel coil that winds around the wrist, so its end shows next to the head.",
+ "identify": [
+  "Drop-shaped snake-head case on a ribbed coil that wraps the wrist.",
+  "The Serpenti Seduttori has a similar case but a flat bracelet of scale-shaped links.",
+  "The earliest Serpenti watches from the 1940s look different. This is the well-known modern version."
+ ],
+ "facts": {
+  "ring": "None, wide smooth steel rim",
+  "markers": "Bars, with Roman XII and VI",
+  "hands": "Short pointed steel wedges",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Crown at 3 with a pink stone"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Polished steel, shaped like the head of a snake. Narrow and rounded at 12, widest below the middle, then a short neck at 6.",
+   "at": [
+    126,
+    203
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "No turning ring. A wide, smooth steel rim follows the drop shape.",
+   "at": [
+    84,
+    150
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Clear, cut to the drop shape. No magnifier.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Black, with fine engraved rays that spread from the centre.",
+   "at": [
+    136,
+    152
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "One pale bar under the XII stands in for the name.",
+   "at": [
+    126,
+    123
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None drawn.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Slim steel bars, with a stretched Roman XII at the top and VI at the bottom.",
+   "at": [
+    126,
+    94
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A short steel wedge that narrows to a point.",
+   "at": [
+    118,
+    133
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape, longer and thinner.",
+   "at": [
+    138,
+    129
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small steel crown at the right with a rounded pink stone in the end. No guards or buttons.",
+   "at": [
+    181,
+    135
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "One long ribbed steel coil, like a flexible pipe. No separate links. After one turn round the wrist it passes at the left of the head. Other versions wind around twice or more.",
+   "at": [
+    45,
+    140
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "No lugs. The coil starts at the neck at 6. Nothing is attached at 12.",
+   "at": [
+    126,
+    215
+   ]
+  }
+ ],
+ "views": {
+  "back": "A smooth steel back that follows the shape of the head, held by three screws. Two more screws sit where the band begins. Four lines of lettering are shown as bars. The coil passes beside the head.",
+  "side": "A slim steel head with a rounded side and a small crown at 3 with a pink stone. The ribbed coil starts under 6, goes round the wrist and comes back on the left of the head. The thickness of 8 mm and the width of 26 mm are estimates. The maker's 35 mm is the length of the head.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "oval",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "mixed",
+  "hands": "dauphine",
+  "small_dials": 0,
+  "features": [],
+  "band": "coil",
+  "band_colour": "steel",
+  "movement": "quartz",
+  "country": "Italy"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 26,
+   "src": "est"
+  },
+  "thickness_mm": {
+   "v": 8,
+   "src": "est"
+  },
+  "lug_to_lug_mm": {
+   "v": 35,
+   "src": 1
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 1
+  },
+  "movement": {
+   "v": "Quartz, calibre B033",
+   "src": 1
+  },
+  "reference": {
+   "v": "102824",
+   "src": 1
+  },
+  "made": {
+   "v": "Serpenti Tubogas line since 2010",
+   "src": 5
+  }
+ },
+ "story": "Bulgari is a jeweller from Rome, and the snake is its best-known motif. The first Serpenti of 1948 was a gold bracelet watch with a square head on a body that coils around the wrist. The body was made in a technique called Tubogas, which means gas tube: bands of metal are wound into a springy pipe. In the 1950s the head became a lifelike snake with jewelled eyes and the dial hidden in its mouth. The actress Elizabeth Taylor bought a Serpenti in Rome in the 1960s while filming Cleopatra, according to Sotheby’s. In 2010 Bulgari joined the Tubogas coil to a smooth drop-shaped head. That is the version drawn here, in steel with one coil and a pink stone in the crown.",
+ "lookalikes": [
+  {
+   "id": 72,
+   "differs": "The Golden Ellipse is an even oval on a normal strap or bracelet, not a drop-shaped head on a coil."
+  },
+  {
+   "id": 33,
+   "differs": "The Crash is also lopsided, but it is a bent gold oval on a leather strap with Roman numerals all round."
+  },
+  {
+   "id": 93,
+   "differs": "The Panthère is a small square watch with screws in the ring and a flat link bracelet."
+  }
+ ],
+ "price": {
+  "range": "€5,000–15,000",
+  "covers": "steel to part gold",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Serpenti Tubogas 102824, Bulgari",
+   "url": "https://www.bulgari.com/en-int/watches/womens/serpenti-tubogas-watch-steel-black-102824"
+  },
+  {
+   "title": "My Guilty Pleasure Watch: Bvlgari Serpenti Tubogas, Fratello",
+   "url": "https://www.fratellowatches.com/bvlgari-serpenti-tubogas-guilty-pleasure-watch/"
+  },
+  {
+   "title": "Fashionphile, Serpenti Tubogas 35 mm",
+   "url": "https://www.fashionphile.com/products/bulgari-stainless-steel-35mm-serpenti-tubogas-quartz-watch-1615061"
+  },
+  {
+   "title": "Prestige Time, Serpenti Tubogas 101817",
+   "url": "https://prestigetime.com/preowned/Bulgari-Serpenti-Tubogas-35mm-101817-64452"
+  },
+  {
+   "title": "The History of Bulgari Serpenti Collection, Sotheby’s",
+   "url": "https://www.sothebys.com/en/articles/the-history-of-bulgari-serpenti-collection"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. Front and coil compared with the maker’s photo. Back and side not compared again.",
+  "facts": "Size of 35 mm, steel, dial, pink stone in the crown, calibre, water resistance and single coil checked on the maker’s page. History of 1948, the 1950s, Elizabeth Taylor and 2010 checked in the Sotheby’s article. The meaning of Tubogas checked in the Fratello article.",
+  "open": [
+   "Width of the head and thickness are estimates. The maker only gives 35 mm, the length of the head.",
+   "That 35 mm is filed under lug to lug, although the watch has no lugs.",
+   "The case is filed as oval. It is really a drop shape.",
+   "On the maker’s photo the coil lies right against the left side of the head. The drawing leaves a gap.",
+   "No free photo is attached."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "collections": [],
+ "also_similar": [
+  "Bulgari Serpenti Seduttori",
+  "Bulgari Tubogas (round)"
+ ]
+}

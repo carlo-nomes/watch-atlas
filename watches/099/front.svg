@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" font-family="Arial, Helvetica, sans-serif" text-anchor="middle"><polygon points="56,64 144,64 142.7,47.5 57.3,47.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="58.3,51.5 141.7,51.5 141.7,48.4 58.3,48.4" fill="#a5a9ab" />
+<polygon points="57.3,47 142.7,47 141.4,30.5 58.6,30.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="59.6,34.5 140.4,34.5 140.4,31.4 59.6,31.4" fill="#a5a9ab" />
+<polygon points="58.6,30 141.4,30 140.1,13.5 59.9,13.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="60.9,17.5 139.1,17.5 139.1,14.4 60.9,14.4" fill="#a5a9ab" />
+<polygon points="59.9,13 140.1,13 138.8,-3.5 61.2,-3.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="62.2,.5 137.8,.5 137.8,-2.6 62.2,-2.6" fill="#a5a9ab" />
+<polygon points="56,216 144,216 142.7,232.5 57.3,232.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="58.3,228.5 141.7,228.5 141.7,231.6 58.3,231.6" fill="#a5a9ab" />
+<polygon points="57.3,233 142.7,233 141.4,249.5 58.6,249.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="59.6,245.5 140.4,245.5 140.4,248.6 59.6,248.6" fill="#a5a9ab" />
+<polygon points="58.6,250 141.4,250 140.1,266.5 59.9,266.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="60.9,262.5 139.1,262.5 139.1,265.6 60.9,265.6" fill="#a5a9ab" />
+<polygon points="59.9,267 140.1,267 138.8,283.5 61.2,283.5" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<polygon points="62.2,279.5 137.8,279.5 137.8,282.6 62.2,282.6" fill="#a5a9ab" />
+<rect x="169" y="94" width="7.5" height="8" rx="2" fill="#cdd0d1" stroke="#15171c" stroke-width="1.8" />
+<rect x="169" y="128" width="7.5" height="8" rx="2" fill="#cdd0d1" stroke="#15171c" stroke-width="1.8" />
+<rect x="23.5" y="106" width="7.5" height="8" rx="2" fill="#cdd0d1" stroke="#15171c" stroke-width="1.8" />
+<rect x="51" y="60" width="98" height="22" rx="1.5" fill="#a5a9ab" stroke="#15171c" stroke-width="2" />
+<g><path d="M58.5 60.6H141.5V74H58.5Z" fill="#1d1f22" stroke="#15171c" stroke-width="1.2" /><path d="M59.5 63.4H140.5" fill="none" stroke="#4b4f55" stroke-width=".8" /><circle cx="79.25" cy="68" r="1.7" fill="#e9e4d2" stroke="#15171c" stroke-width=".5" /><circle cx="87.55" cy="68" r="1.7" fill="#e9e4d2" stroke="#15171c" stroke-width=".5" /><circle cx="95.85" cy="68" r="1.7" fill="#e9e4d2" stroke="#15171c" stroke-width=".5" /><circle cx="104.15" cy="68" r="1.7" fill="#e9e4d2" stroke="#15171c" stroke-width=".5" /><circle cx="112.45" cy="68" r="1.7" fill="#e9e4d2" stroke="#15171c" stroke-width=".5" /><circle cx="120.75" cy="68" r="1.7" fill="#e9e4d2" stroke="#15171c" stroke-width=".5" /></g><rect x="51" y="200" width="98" height="20" rx="1.5" fill="#a5a9ab" stroke="#15171c" stroke-width="2" />
+<polygon points="41,74 159,74 171,87 171,140 166,147 166,196 154,208 46,208 34,196 34,147 29,140 29,87" fill="#cdd0d1" stroke="#15171c" stroke-width="2" stroke-linejoin="round" />
+<path d="M35.5 87V195M164.5 87V195" fill="none" stroke="#878c8f" stroke-width=".9" />
+<rect x="37" y="77" width="126" height="120" rx="6" fill="#e6e8e8" stroke="#15171c" stroke-width="1.3" />
+<rect x="43" y="82" width="114" height="109" rx="5" fill="#1d1f22" stroke="#15171c" stroke-width="1.6" />
+<rect x="46" y="85" width="108" height="103" rx="3" fill="none" stroke="#4b4f55" stroke-width=".7" />
+<rect x="54" y="91" width="92" height="18" rx="1" fill="#c9ccb8" stroke="#5d6157" stroke-width="1" />
+<path d="M132.24 97.1L132.76 96.5L135.64 96.5L136.16 97.1L135.64 97.7L132.76 97.7ZM136.3 97.24L136.9 97.76L136.9 100.54L136.3 101.06L135.7 100.54L135.7 97.76ZM132.24 101.2L132.76 100.6L135.64 100.6L136.16 101.2L135.64 101.8L132.76 101.8ZM132.1 101.34L132.7 101.86L132.7 104.64L132.1 105.16L131.5 104.64L131.5 101.86ZM132.24 105.3L132.76 104.7L135.64 104.7L136.16 105.3L135.64 105.9L132.76 105.9ZM138.74 97.1L139.26 96.5L142.14 96.5L142.66 97.1L142.14 97.7L139.26 97.7ZM138.6 97.24L139.2 97.76L139.2 100.54L138.6 101.06L138 100.54L138 97.76ZM138.74 101.2L139.26 100.6L142.14 100.6L142.66 101.2L142.14 101.8L139.26 101.8ZM142.8 101.34L143.4 101.86L143.4 104.64L142.8 105.16L142.2 104.64L142.2 101.86ZM138.74 105.3L139.26 104.7L142.14 104.7L142.66 105.3L142.14 105.9L139.26 105.9ZM71.35 95.05L72.2 95.78L72.2 99.06L71.35 99.8L70.5 99.06L70.5 95.78ZM71.35 100.2L72.2 100.94L72.2 104.22L71.35 104.95L70.5 104.22L70.5 100.94ZM74.55 94.85L75.28 94L78.92 94L79.65 94.85L78.92 95.7L75.28 95.7ZM79.85 95.05L80.7 95.78L80.7 99.06L79.85 99.8L79 99.06L79 95.78ZM79.85 100.2L80.7 100.94L80.7 104.22L79.85 104.95L79 104.22L79 100.94ZM74.55 105.15L75.28 104.3L78.92 104.3L79.65 105.15L78.92 106L75.28 106ZM74.35 100.2L75.2 100.94L75.2 104.22L74.35 104.95L73.5 104.22L73.5 100.94ZM74.35 95.05L75.2 95.78L75.2 99.06L74.35 99.8L73.5 99.06L73.5 95.78ZM87.55 94.85L88.28 94L91.92 94L92.65 94.85L91.92 95.7L88.28 95.7ZM92.85 95.05L93.7 95.78L93.7 99.06L92.85 99.8L92 99.06L92 95.78ZM92.85 100.2L93.7 100.94L93.7 104.22L92.85 104.95L92 104.22L92 100.94ZM87.55 105.15L88.28 104.3L91.92 104.3L92.65 105.15L91.92 106L88.28 106ZM87.35 100.2L88.2 100.94L88.2 104.22L87.35 104.95L86.5 104.22L86.5 100.94ZM87.35 95.05L88.2 95.78L88.2 99.06L87.35 99.8L86.5 99.06L86.5 95.78ZM96.05 94.85L96.78 94L100.42 94L101.15 94.85L100.42 95.7L96.78 95.7ZM101.35 95.05L102.2 95.78L102.2 99.06L101.35 99.8L100.5 99.06L100.5 95.78ZM101.35 100.2L102.2 100.94L102.2 104.22L101.35 104.95L100.5 104.22L100.5 100.94ZM96.05 105.15L96.78 104.3L100.42 104.3L101.15 105.15L100.42 106L96.78 106ZM95.85 95.05L96.7 95.78L96.7 99.06L95.85 99.8L95 99.06L95 95.78ZM96.05 100L96.78 99.15L100.42 99.15L101.15 100L100.42 100.85L96.78 100.85ZM83 97h1.6v1.6h-1.6zM83 101.6h1.6v1.6h-1.6zM108.74 98.1L109.26 97.5L112.14 97.5L112.66 98.1L112.14 98.7L109.26 98.7ZM112.8 98.24L113.4 98.76L113.4 101.09L112.8 101.61L112.2 101.09L112.2 98.76ZM108.74 101.75L109.26 101.15L112.14 101.15L112.66 101.75L112.14 102.35L109.26 102.35ZM112.8 101.89L113.4 102.41L113.4 104.74L112.8 105.26L112.2 104.74L112.2 102.41ZM108.74 105.4L109.26 104.8L112.14 104.8L112.66 105.4L112.14 106L109.26 106ZM115.44 98.1L115.96 97.5L118.84 97.5L119.36 98.1L118.84 98.7L115.96 98.7ZM119.5 98.24L120.1 98.76L120.1 101.09L119.5 101.61L118.9 101.09L118.9 98.76ZM119.5 101.89L120.1 102.41L120.1 104.74L119.5 105.26L118.9 104.74L118.9 102.41Z" fill="#23271f" />
+<rect x="56" y="114.4" width="12.5" height="3.6" rx="0" fill="#7fb4dc" />
+<rect x="71" y="115.6" width="3.8" height="2" rx="0" fill="#c8402f" />
+<rect x="141.5" y="111.1" width="4" height="2" rx="0" fill="#c8402f" />
+<rect x="141.5" y="115.6" width="4" height="2" rx="0" fill="#c8402f" />
+<rect x="55.8" y="111.1" width="13" height="1.4" rx=".7" fill="#9b9e9c" />
+<text transform="translate(76.5 113.8) scale(.82 1)" font-size="4.7" font-weight="700" text-anchor="start" fill="#dfe2de">ALARM</text>
+<text transform="translate(76.5 118.3) scale(.82 1)" font-size="4.7" font-weight="700" text-anchor="start" fill="#dfe2de">MODE</text>
+<text transform="translate(112 113.8) scale(.82 1)" font-size="4.7" font-weight="700" text-anchor="end" fill="#dfe2de">SELECT</text>
+<text transform="translate(112 118.3) scale(.82 1)" font-size="4.7" font-weight="700" text-anchor="end" fill="#dfe2de">SET</text>
+<text transform="translate(140.3 113.8) scale(.82 1)" font-size="4.7" font-weight="700" text-anchor="end" fill="#dfe2de">START&#183;STOP</text>
+<text transform="translate(140.3 118.3) scale(.82 1)" font-size="4.7" font-weight="700" text-anchor="end" fill="#dfe2de">SPLIT&#183;RESET</text>
+<rect x="84.5" y="182.4" width="31" height="3.2" rx="1.6" fill="#a5a6a1" />
+<rect x="51.5" y="120" width="97" height="59" rx="1" fill="#8fa6b8" stroke="#0b0c0e" stroke-width="1.2" />
+<rect x="56" y="120.6" width="9" height="57.8" rx="0" fill="#7e97ab" />
+<rect x="84" y="120.6" width="16" height="57.8" rx="0" fill="#9cb2c1" />
+<rect x="127" y="120.6" width="7" height="57.8" rx="0" fill="#829bae" /></svg>

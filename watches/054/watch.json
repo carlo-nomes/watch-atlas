@@ -1,0 +1,276 @@
+{
+ "id": 54,
+ "slug": "grand-seiko-first-grand-seiko",
+ "brand": "Grand Seiko",
+ "model": "First Grand Seiko",
+ "year": "1960",
+ "type": "dress",
+ "tagline": "Japan’s answer to Swiss precision",
+ "family": "",
+ "version": "Modern SBGA011 as in the photo, titanium, white dial",
+ "summary": "A round titanium watch with a white dial that has a fine texture like fresh snow. The hands and markers are silver with sharp edges, and the thin seconds hand is blue. A small fan-shaped power gauge sits at the lower left. This is a modern model, not the first one from 1960.",
+ "identify": [
+  "Snow white dial with a blue seconds hand",
+  "Fan-shaped power gauge at the lower left and wedge markers at 12, 6 and 9",
+  "The 1960 watch has no date and no power gauge. The SBGA211 looks nearly the same"
+ ],
+ "facts": {
+  "ring": "No scale, a smooth polished ring",
+  "markers": "Faceted bars, wide wedges at 12, 6 and 9",
+  "hands": "Pointed silver hands, blue seconds hand",
+  "small_dials": "Power gauge between 7 and 9",
+  "date": "At 3, in a double silver frame",
+  "crown_buttons": "Large ridged crown at 3"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round, titanium, 41 mm. Silver grey, with polished and brushed surfaces.",
+   "at": [
+    44,
+    200
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Plain polished metal ring, no numbers.",
+   "at": [
+    100,
+    76
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Slightly curved sapphire glass.",
+   "at": [
+    142,
+    98
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "White with a fine uneven texture like snow. Plain bars stand in for the lettering: a silver one under 12, and a short silver, a dark and a blue one above 6.",
+   "at": [
+    125,
+    150
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short black lines at the edge, one for each minute.",
+   "at": [
+    52,
+    170
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Raised silver bars with sharp edges. Those at 12, 6 and 9 are wide wedges that get narrower towards the centre. There is only a short black mark at 3.",
+   "at": [
+    100,
+    93
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Silver, long pointed diamond shape with a light and a dark half. It has a short pointed tail.",
+   "at": [
+    84,
+    127
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape as the hour hand, longer and slimmer, up to the minute lines.",
+   "at": [
+    125,
+    121
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin blue needle from the centre, with a thick blue tail. It is drawn near 43 seconds to keep the gauge clear.",
+   "at": [
+    60,
+    148
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "White window at 3 with black figures, in a raised double silver frame.",
+   "at": [
+    142,
+    140
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "No small dials, only the power gauge.",
+   "at": null
+  },
+  {
+   "name": "Power gauge",
+   "text": "A quarter fan between 7 and 9 with fine lines and a small silver hand. It shows how long the watch will still run.",
+   "at": [
+    80,
+    160
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged crown at 3. No buttons.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long lugs with a slanted outer edge. They hold the bracelet between them.",
+   "at": [
+    55,
+    65
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Titanium bracelet. Wide side links and a wide centre link, with a thin polished strip on both sides of the centre.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "A metal end link fills the space between the lugs and follows the round case.",
+   "at": [
+    80,
+    60
+   ]
+  }
+ ],
+ "views": {
+  "back": "Screw-down titanium back with six notches and a large window. It shows a silver movement with straight stripes, a wide swinging weight with two cut-outs, gold lettering and a few red stones.",
+  "side": "12.5 mm thick. The lugs flow out of the flat case side in one long curve and drop below the back. A tall polished ring lies on top, with a slightly domed glass.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "titanium",
+  "dial_colour": "white",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "bars",
+  "hands": "dauphine",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "power-gauge",
+   "see-through-back",
+   "screw-down-crown"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "spring-drive",
+  "country": "Japan"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 41.0,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 12.5,
+   "src": 1
+  },
+  "lug_to_lug_mm": {
+   "v": 49,
+   "src": 2
+  },
+  "water_resistance_m": {
+   "v": 100,
+   "src": 1
+  },
+  "movement": {
+   "v": "Spring Drive, calibre 9R65, 72 hours",
+   "src": 1
+  },
+  "reference": {
+   "v": "SBGA011",
+   "src": 3
+  },
+  "glass": {
+   "v": "Sapphire, slightly curved",
+   "src": 1
+  },
+  "made": {
+   "v": "From 2010",
+   "src": 2
+  }
+ },
+ "story": "Grand Seiko began in 1960 as Seiko's attempt to build the best watch it could. According to the maker, the first one passed an in-house test as strict as the top Swiss chronometer standard. The watch drawn here is a much later model: the SBGA011 of 2010, nicknamed the Snowflake. Its white dial has a rough texture, said to be inspired by snow lying outside the design studio in the hills of Japan. Inside is a Spring Drive movement. A mainspring powers it, as in a mechanical watch, and a quartz crystal controls the speed through a magnetic brake, so it needs no battery. It is rated to about one second per day and runs for 72 hours. The titanium case is about 30 percent lighter than steel.",
+ "lookalikes": [
+  {
+   "id": 8,
+   "differs": "The Rolex Datejust has a fluted ring and a magnifier over the date, and no power gauge on the dial."
+  },
+  {
+   "id": 36,
+   "differs": "The Seiko 5 shows the weekday next to the date and has its crown at 4, and it has no power gauge."
+  },
+  {
+   "id": 34,
+   "differs": "The Omega Constellation has a small star above 6 and arrowhead markers, and no power gauge."
+  }
+ ],
+ "price": {
+  "range": "€4,500–10,000",
+  "covers": "modern to 1960 original",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Grand Seiko SBGA011, Escapement Magazine",
+   "url": "https://escapementmagazine.com/articles/grand-seiko-sbga011/"
+  },
+  {
+   "title": "Review: Grand Seiko SBGA211 Snowflake, Worn & Wound (search result)",
+   "url": "https://wornandwound.com/review/review-the-grand-seiko-sbga211-snowflake/"
+  },
+  {
+   "title": "Grand Seiko SBGA011, European Watch Company",
+   "url": "https://www.europeanwatch.com/watch/grand-seiko-sbga011-spring-drive-snowflake-titanium-34348"
+  },
+  {
+   "title": "History, Grand Seiko",
+   "url": "https://www.grand-seiko.com/global-en/about/history"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. Lug curve and see-through back match the dealer photos.",
+  "facts": "Size, thickness, water resistance, calibre, accuracy and power reserve checked in two reviews. Photo licence confirmed on Wikimedia Commons (Faustine seiko, CC BY-SA 3.0).",
+  "open": [
+   "The drawing shows the 2010 SBGA011, not the first Grand Seiko of 1960 named in the title.",
+   "The Commons photo is marked as own work but looks like a press picture, so its licence may be worth a second look.",
+   "The power gauge is not counted as a small dial.",
+   "The dealer table says 40 mm, reviews say 41 mm. We use 41 mm.",
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "collections": [],
+ "also_similar": [
+  "Grand Seiko SBGA211",
+  "Grand Seiko SBGA413",
+  "Grand Seiko SBGW231"
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "id": 60,
+ "slug": "jaeger-lecoultre-memovox",
+ "brand": "Jaeger-LeCoultre",
+ "model": "Memovox",
+ "year": "1950",
+ "type": "high-watchmaking",
+ "tagline": "A mechanical alarm on the wrist",
+ "family": "",
+ "version": "Automatic with date, probably ref. E855, steel",
+ "summary": "A round steel dress watch with an alarm. The silver dial has a darker disc in the centre with a small black triangle that points to the alarm time. There are two equal crowns on the right, at 2 and 4. The strap is brown crocodile leather.",
+ "identify": [
+  "Two equal crowns on the right, at 2 and 4",
+  "A disc in the middle of the dial with one small triangle",
+  "Easily confused with dive watches with two crowns, but it has no diving scale"
+ ],
+ "facts": {
+  "ring": "None, a smooth polished rim",
+  "markers": "Long thin bars, doubled at 6 and 9, none at 12",
+  "hands": "Black pointed hands with pale lines",
+  "small_dials": "None, a turning alarm disc in the centre",
+  "date": "At 3",
+  "crown_buttons": "Two equal crowns, at 2 and 4"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round polished steel case, 37 mm, with a rounded rim.",
+   "at": [
+    47,
+    182
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "None. A smooth steel rim surrounds the glass.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Domed glass. A pale ring shows its edge.",
+   "at": [
+    100,
+    80
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Warm silver. At the top is a raised silver emblem with a wide and a narrow dark line of text below it. Three plain bars stand in for them.",
+   "at": [
+    138,
+    177
+   ]
+  },
+  {
+   "name": "Alarm disc",
+   "text": "A slightly darker silver disc in the centre that turns. It carries an outlined black triangle that points outwards to the alarm time, here at 6.",
+   "at": [
+    100,
+    166
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short black lines around the alarm disc, well inside the dial, with a small gold dot at each hour.",
+   "at": [
+    129,
+    157
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Long thin silver bars. They are double at 6 and 9. At 12 the emblem and the text take the place of a bar, and at 3 the date does.",
+   "at": [
+    52,
+    140
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Black, narrow and pointed, with a pale line in the lower half.",
+   "at": [
+    84,
+    129
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape as the hour hand, longer. The tip reaches the outer part of the dial.",
+   "at": [
+    126,
+    122
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin black needle from the centre with a short tail.",
+   "at": [
+    75,
+    168
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "White window at 3 with black figures and a silver frame.",
+   "at": [
+    144,
+    140
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Two equal ridged steel crowns at about 2 and 4. One is for the alarm, the other for the time. No buttons.",
+   "at": [
+    170,
+    105
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four slim curved lugs, narrow at the tips.",
+   "at": [
+    59,
+    66
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Brown crocodile leather strap with one pale stitch on each side near the case.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Strap on a pin between the lugs. It ends almost against the case, with small gaps in the corners.",
+   "at": [
+    100,
+    66
+   ]
+  }
+ ],
+ "views": {
+  "back": "Solid screw-down steel back with five small notches around the edge. A polished ring surrounds a flat brushed middle with a short line of lettering.",
+  "side": "About 13 mm thick with the domed glass. A sloped polished ring sticks out a little over the flat case side. Two equal ridged crowns point away at 2 and 4. The slim lugs bend down.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "bars",
+  "hands": "dauphine",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "alarm"
+  ],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 37.0,
+   "src": 2
+  },
+  "thickness_mm": {
+   "v": 13.0,
+   "src": 3
+  },
+  "water_resistance_m": {
+   "v": 50,
+   "src": 3
+  },
+  "movement": {
+   "v": "Automatic with alarm, calibre K825",
+   "src": 2
+  },
+  "reference": {
+   "v": "E855",
+   "src": 2
+  },
+  "glass": {
+   "v": "Acrylic",
+   "src": 3
+  },
+  "made": {
+   "v": "1960s, the auction example is from about 1968",
+   "src": 2
+  }
+ },
+ "story": "The Memovox is a wristwatch with a mechanical alarm. Jaeger-LeCoultre showed it in 1950, or 1951 according to some sources, first under the name Wrist Alarm. It answered the Vulcain Cricket, which had come out a year earlier. Its hand-wound calibre 489 kept one spring for the time and another for the alarm, and that is why the watch has two crowns. The disc in the middle of the dial carries a small triangle. You turn the disc until the triangle points to the hour at which the alarm should ring. The watch drawn here is a later version from the 1960s, the E855, with automatic winding and a date. The Memovox has never left the catalogue and lives on in the Polaris line.",
+ "lookalikes": [
+  {
+   "id": 9,
+   "differs": "The Patek Philippe Calatrava is a plain round dress watch with one crown and no disc in the middle of the dial."
+  },
+  {
+   "id": 34,
+   "differs": "The Omega Constellation has one crown, a small star on the dial and no alarm disc."
+  },
+  {
+   "id": 75,
+   "differs": "The Patek Philippe Ref. 2523 also has two crowns, but they sit at 3 and 9 and the dial is ringed by city names."
+  }
+ ],
+ "price": {
+  "range": "€2,000–6,000",
+  "covers": "vintage",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "",
+  "by": "Ghilt",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jaeger-LeCoultre_Memovox_model_E855_with_calibre_K825.JPG",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "The Memovox: a collector's notes, Watchonista",
+   "url": "https://www.watchonista.com/editorial/in-depth/the-jaeger-lecoultre-memovox-a-collectors-notes/"
+  },
+  {
+   "title": "Memovox with date and alarm, Sotheby's",
+   "url": "https://www.sothebys.com/buy/c0bdf534-01a3-4b9b-800b-eaeb235b27a6/lots/f0596d8a-46cf-4657-b6ac-86e2be590391"
+  },
+  {
+   "title": "Jaeger-LeCoultre Memovox E855, European Watch Company",
+   "url": "https://www.europeanwatch.com/watch/jaeger-lecoultre-e855-master-memovox-ss-turler-stamped-silver-dia-58796"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. The back and the two crowns match the dealer photos of an E855.",
+  "facts": "Launch, first movement, two crowns and the triangle checked in Watchonista. Reference, calibre and width from an auction lot. Thickness, glass and water resistance from a dealer listing. Photo licence confirmed on Wikimedia Commons (Ghilt, CC BY-SA 3.0).",
+  "open": [
+   "The dealer lists 38 mm and calibre 956 for its E855, the auction house 37 mm and calibre K825. We follow the auction house and the photo caption.",
+   "The 50 m rating comes from one dealer and should not be trusted on an old watch.",
+   "Type is high-watchmaking in the list. Everyday or dress might suit a beginner better."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "collections": [],
+ "also_similar": [
+  "Vulcain Cricket",
+  "Jaeger-LeCoultre Memovox Polaris",
+  "Tudor Advisor",
+  "Seiko Bell-Matic"
+ ]
+}

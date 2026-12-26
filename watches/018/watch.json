@@ -1,0 +1,273 @@
+{
+ "id": 18,
+ "slug": "blancpain-fifty-fathoms",
+ "brand": "Blancpain",
+ "model": "Fifty Fathoms",
+ "year": "1953",
+ "type": "dive",
+ "tagline": "Developed with French combat divers",
+ "family": "",
+ "version": "MIL-SPEC version, late 1950s, steel, fabric strap",
+ "summary": "A large steel dive watch for military divers. It has a wide black turning ring with cream numbers and a fairly small black dial. Dots, bars and a triangle mark the hours. A pale two-part disc above 6 changes colour when water gets in. The strap is brown-green ribbed fabric.",
+ "identify": [
+  "Pale two-part disc above 6 on a black dive watch.",
+  "Wide black ring with 15, 30 and 45 instead of 10 to 50.",
+  "Easy to mix up with the Rolex Submariner, which has a ring numbered 10 to 50 and no disc above 6."
+ ],
+ "facts": {
+  "ring": "Black dive ring, 15-30-45",
+  "markers": "Dots, bars at 3, 6, 9, triangle at 12",
+  "hands": "Cream bars, spear-tip seconds",
+  "small_dials": "None, one moisture disc above 6",
+  "date": "None",
+  "crown_buttons": "Crown at 3, no guards"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Matt steel, warm grey here. It is mostly hidden under the wide ring. Four long, slim lugs.",
+   "at": [
+    57.5,
+    62
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Wide, black and turning, with a finely toothed steel edge.",
+   "at": [
+    55.5,
+    184.5
+   ]
+  },
+  {
+   "name": "Dive scale",
+   "text": "Cream 15, 30 and 45 that turn with the ring, so 30 is upside down. Short bars at the other five-minute points.",
+   "at": [
+    162,
+    140
+   ]
+  },
+  {
+   "name": "Ring marker",
+   "text": "Large cream triangle at 12. It points down to the dial. Many MIL-SPEC watches have a diamond shape here instead.",
+   "at": [
+    100,
+    76.5
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Round and domed, inside a steel inner ring.",
+   "at": [
+    137,
+    177
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Black and small for the size of the watch. Two plain pale bars below the triangle for the text.",
+   "at": [
+    82,
+    148
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Cream triangle at 12 pointing down, wide bars at 3 and 9, a bar at 6, and round dots at the other hours.",
+   "at": [
+    135,
+    140
+   ]
+  },
+  {
+   "name": "Moisture disc",
+   "text": "Round, at 6 between the centre and the bar. The upper half is cream and the lower half is pale pink, with a thin line between them.",
+   "at": [
+    100,
+    158
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Wide bar with cream lume, a white edge and a blunt end.",
+   "at": [
+    85,
+    130
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, much longer, with a short point. It reaches the minute marks.",
+   "at": [
+    122,
+    124
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin and white, from the centre, with a spear shape near the tip and a short tail.",
+   "at": [
+    80,
+    163
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None. The disc above 6 has no hand.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3, no guards. No buttons.",
+   "at": [
+    180,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "One long strap of brown-green fabric with fine cross ribs. No stitching. Its steel loops are outside the drawing.",
+   "at": [
+    100,
+    38
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The fabric runs underneath the case and lies tight between the lugs. No gap.",
+   "at": [
+    100,
+    65
+   ]
+  }
+ ],
+ "views": {
+  "back": "A steel back held by a screw ring with six square notches. The flat plate in the middle has an engraved ring of words, split into five parts, and the word MILSPEC in the centre.",
+  "side": "Thick, with a high domed glass. The turning ring has a finely toothed edge and is wider than the case. The long lugs bend down, and the crown at 3 has no guards.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "dive-scale",
+  "markers": "dots",
+  "hands": "pencil",
+  "small_dials": 0,
+  "features": [
+   "turning-ring"
+  ],
+  "band": "fabric",
+  "band_colour": "green",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 41,
+   "src": 3
+  },
+  "thickness_mm": {
+   "v": 13.5,
+   "src": 4
+  },
+  "water_resistance_m": {
+   "v": 91,
+   "src": 2
+  },
+  "movement": {
+   "v": "Automatic, AS calibre",
+   "src": 3
+  },
+  "made": {
+   "v": "Late 1950s and 1960s",
+   "src": 1
+  },
+  "glass": {
+   "v": "Acrylic",
+   "src": 3
+  }
+ },
+ "story": "In the early 1950s Captain Robert Maloubier and Lieutenant Claude Riffaud were building up the French Navy's combat diver unit and needed a watch they could trust under water. Jean-Jacques Fiechter, the head of Blancpain and a diver himself, built it to their list of demands. The Fifty Fathoms appeared in 1953, the same year as the Rolex Submariner. It had a turning ring to mark dive time, a double-sealed crown, a sealed back, pale glowing marks on a black dial and an automatic movement, so the crown was used less. The name gives the depth it was made for, about 91 metres. The navies of France, Germany and the United States used it. Around 1957 the MIL-SPEC version added a small disc on the dial that changes colour when water gets into the case.",
+ "lookalikes": [
+  {
+   "id": 1,
+   "differs": "The Submariner has a ring numbered 10 to 50 and no disc above 6."
+  },
+  {
+   "id": 39,
+   "differs": "The Tudor Submariner has pointed crown guards, a ring numbered 10 to 50 and no moisture disc."
+  },
+  {
+   "id": 87,
+   "differs": "The Seamaster 300 has the numerals 3, 6 and 9 on the dial and broad sword hands."
+  },
+  {
+   "id": 95,
+   "differs": "The Sea Wolf is slimmer, with a pale metal ring and large triangle markers."
+  }
+ ],
+ "price": {
+  "range": "€9,000–18,000",
+  "covers": "pre-owned to new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "military MIL-SPEC version",
+  "by": "EMore98",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Un_Blancpain_Mil-Spec_realizzato_per_gli_U.S._NAVY_SEALS.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Analog/Shift: Fifty Fathoms MIL-SPEC 1",
+   "url": "https://analogshift.com/products/blancpain-fifty-fathoms-milspec-1-as04781"
+  },
+  {
+   "title": "Deployant: review of the Fifty Fathoms MIL-SPEC",
+   "url": "https://deployant.com/review-blancpain-fifty-fathoms-milspec/"
+  },
+  {
+   "title": "European Watch Company, Fifty Fathoms Milspec 1 (photos)",
+   "url": "https://www.europeanwatch.com/watch/blancpain-milspec-1-fifty-fathoms-milspec-1-radium-circa-1959-30204"
+  },
+  {
+   "title": "European Watch Company, second Milspec 1 (thickness)",
+   "url": "https://www.europeanwatch.com/watch/blancpain-milspec-1-fifty-fathoms-milspec-1-w-us-navy-dive-logs-c-31935"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change.",
+  "facts": "Size, thickness, movement, glass and back engraving checked on two dealer listings. History checked on Deployant and Analog/Shift. Photo author and licence confirmed on Wikimedia Commons.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "The drawing follows the Commons photo of a US Navy watch, with a triangle on the ring. The two MIL-SPEC 1 watches at the dealer have a diamond there, a smaller marker at 12 and a black strap.",
+   "The ring of words on the back is drawn in five parts. On the dealer photo it may be four.",
+   "The date of the watch in the Commons photo is not known."
+  ]
+ },
+ "collections": [
+  "military-issue"
+ ],
+ "also_similar": [
+  "Tornek-Rayville TR-900",
+  "Blancpain Fifty Fathoms Bathyscaphe",
+  "Tudor Pelagos FXD"
+ ]
+}

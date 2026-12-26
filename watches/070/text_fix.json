@@ -1,0 +1,76 @@
+{
+ "facts": {
+  "crown_buttons": "Riveted crown at 3, no buttons"
+ },
+ "description": "A round rose gold watch that looks like part of an old submarine. Four separate round windows of different sizes sit on a plain gold plate, each with a riveted ring. Three of them stick out past the edge of the case. The largest shows the time, the others the calendar.",
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round rose gold body, 36 mm, or about 42 mm with the windows and the crown. Three windows break through the outline."
+  },
+  {
+   "name": "Visible screws and rivets",
+   "text": "Small pale rivets on every ring, the plate, the crown and the strap pieces. The real watch has 104; not all can be seen or are drawn."
+  },
+  {
+   "name": "Lugs",
+   "text": "No normal lugs. One plain round gold lobe sits at the top and one at the bottom. Beside the strap, small gold plates with a rivet hold the pin."
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small gold crown with rows of rivets at 3, partly behind the large window. No buttons on the front."
+  },
+  {
+   "name": "Ring",
+   "text": "No ring around the whole watch. Each window has its own stepped gold ring with rivets."
+  },
+  {
+   "name": "Glass",
+   "text": "Four separate round glasses, one for each window."
+  },
+  {
+   "name": "Dial",
+   "text": "No shared dial. A plain gold plate links four small silver-coloured dials. A bar on the time dial stands in for the name."
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Arabic numerals 1 to 12 on the time dial at the upper right. They follow the circle, with a minute track outside them."
+  },
+  {
+   "name": "Hour hand",
+   "text": "Blue leaf shape on the time dial, not in the centre of the watch."
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same blue shape, longer, on the time dial."
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None."
+  },
+  {
+   "name": "Weekday and month",
+   "text": "Weekday at the upper left with single letters, hand on F. Month at the lower left with single letters, long hand on D. The letter style is simplified."
+  },
+  {
+   "name": "Small dials",
+   "text": "Three besides the time dial: weekday, month and date. The month dial also shows the leap year on an inner ring marked 1, 2, 3 and IV, with a short hand."
+  },
+  {
+   "name": "Date",
+   "text": "Shown as a number, 25, in the smallest round window at the lower right."
+  },
+  {
+   "name": "Band",
+   "text": "Dark brown crocodile strap."
+  },
+  {
+   "name": "Join",
+   "text": "The strap folds around a pin under the gold lobe, between the two small plates."
+  }
+ ],
+ "identify": [
+  "Four riveted windows of different sizes that break the round outline.",
+  "Hardly anything looks like it. Other watches with several dials keep them inside one round case."
+ ]
+}

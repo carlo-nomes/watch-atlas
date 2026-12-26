@@ -1,0 +1,269 @@
+{
+ "id": 35,
+ "slug": "iwc-big-pilots-watch",
+ "brand": "IWC",
+ "model": "Big Pilot’s Watch",
+ "year": "1940",
+ "type": "pilot-field",
+ "tagline": "An oversized military navigation instrument",
+ "family": "",
+ "version": "46 mm, steel, brown dial, Saint-Exupéry edition",
+ "summary": "A very large round steel pilot’s watch with a dark brown dial and big white numbers. A triangle with two dots marks 12. A gauge at 3 shows how many days of power are left. The big cone-shaped crown sticks out at the right, on a riveted brown leather strap.",
+ "identify": [
+  "Huge cone crown, triangle with two dots, and a power gauge at 3.",
+  "Smaller pilot’s watches from the same maker have no power gauge at 3.",
+  "The brown dial belongs to this edition. The standard dial is black."
+ ],
+ "facts": {
+  "ring": "None, narrow smooth steel rim",
+  "markers": "White numerals, triangle at 12, bars at 3, 6, 9",
+  "hands": "White sword-like hands, widest near the middle, thin seconds hand",
+  "small_dials": "Power gauge at 3, 1 to 7 days",
+  "date": "At 6, shape widens downward",
+  "crown_buttons": "Large cone crown at 3"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Large round case in brushed steel, about 46 mm wide.",
+   "at": [
+    56,
+    70
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "No scale ring. Only a narrow, smooth, polished steel rim.",
+   "at": [
+    40,
+    105
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Clear, without a magnifier.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Dark brown and plain.",
+   "at": [
+    70,
+    150
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two pale bars under 12 stand in for the name, and one small bar near 9 for the letter of this edition. Two tiny bars beside 6 replace small print.",
+   "at": [
+    100,
+    116
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "White comb-like scale at the edge, with small turned numbers every five minutes: 5, 10, 20, 25, 35, 40, 50, 55.",
+   "at": [
+    42,
+    125
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Upright white numerals 1, 2, 4, 5, 7, 8, 10 and 11. White bars at 3, 6 and 9.",
+   "at": [
+    77,
+    99
+   ]
+  },
+  {
+   "name": "Triangle at 12",
+   "text": "White triangle that points up, with one dot on each side.",
+   "at": [
+    100,
+    91
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "White, widest near the middle and pointed, with a steel edge.",
+   "at": [
+    84,
+    128
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape, longer and slimmer. It reaches the minute scale.",
+   "at": [
+    125,
+    122
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin steel needle from the centre.",
+   "at": [
+    80,
+    160
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "Window at 6, narrower at the top than at the bottom. Dark figures on cream.",
+   "at": [
+    100,
+    182
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "One power gauge at 3: an open white ring with 1 to 7, a red 1, the word DAYS and a small white hand.",
+   "at": [
+    133,
+    141
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Very large ridged crown at 3 that gets wider outward, like a cone. No guards or buttons.",
+   "at": [
+    185,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Dark brown leather with pale stitching and two steel rivets near each end.",
+   "at": [
+    100,
+    35
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Strap on a pin between wide, sloping lugs. The gap is small.",
+   "at": [
+    100,
+    62
+   ]
+  }
+ ],
+ "views": {
+  "back": "A screwed steel back with eight round holes for the tool. Lettering runs around the middle, shown as curved bars. The portrait in the centre is replaced by a plain disc.",
+  "side": "Very thick, with a brushed case side, a high polished rim and lugs that curve down past the case. The large cone-shaped crown at 3 is ridged and shows a round flat end.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "brown",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "arabic",
+  "hands": "sword",
+  "small_dials": 1,
+  "features": [
+   "date",
+   "power-gauge"
+  ],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 46,
+   "src": 2
+  },
+  "thickness_mm": {
+   "v": 16,
+   "src": 2
+  },
+  "water_resistance_m": {
+   "v": 60,
+   "src": 2
+  },
+  "movement": {
+   "v": "Automatic, calibre 51111, runs 7 days",
+   "src": 2
+  },
+  "reference": {
+   "v": "IW500422",
+   "src": 2
+  },
+  "made": {
+   "v": "2009, limited to 1,149",
+   "src": 2
+  }
+ },
+ "story": "In 1940 IWC built 1,000 very large watches for the German air force. They were observation watches for navigation, 55 mm wide, with glowing numerals and a big cone-shaped crown that could be turned with gloves on. IWC brought the idea back in 2002 as the Big Pilot’s Watch, reference 5002. It was still huge at 46 mm, and it added an automatic movement that runs for seven days, with a gauge at 3 to show what is left. The cone crown, the triangle at 12 and that gauge make it easy to spot. The watch drawn here is one of 1,149 steel pieces from 2009 with a tobacco brown dial. They honour the pilot and writer Antoine de Saint-Exupéry, whose portrait is on the back.",
+ "lookalikes": [
+  {
+   "id": 43,
+   "differs": "The Mark 11 is much smaller, has a black dial and a normal small crown, and no power gauge or date."
+  },
+  {
+   "id": 91,
+   "differs": "The Khaki Field is small and has a second ring of numbers from 13 to 24 inside the hours."
+  },
+  {
+   "id": 81,
+   "differs": "The Lindbergh Hour Angle has a turning ring with numbers and a white dial with a turning centre."
+  }
+ ],
+ "price": {
+  "range": "€6,000–14,000",
+  "covers": "pre-owned to new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "modern Saint-Exupéry edition",
+  "by": "Ferengi; cropped by Pittigrilli, retouched by NearEMPTiness",
+  "licence": "CC BY-SA 3.0 or GFDL",
+  "url": "https://commons.wikimedia.org/wiki/File:IWC_Big_Pilot_St_Exupery_Edition_(cropped).jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "IWC Big Pilot Antoine de Saint-Exupéry Limited Edition, European Watch",
+   "url": "https://www.europeanwatch.com/33089.html"
+  },
+  {
+   "title": "European Watch Company, IW500422",
+   "url": "https://www.europeanwatch.com/watch/iwc-iw500422-iw500422-big-pilot-antoine-de-saint-exupery-ss-brown-66745"
+  },
+  {
+   "title": "Complete history of the IWC Big Pilot, Monochrome",
+   "url": "https://monochrome-watches.com/complete-history-of-the-iwc-big-pilot-collection-evergreen-in-depth/"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. Side compared with a dealer photo. Back not compared again in this pass.",
+  "facts": "Reference, size, thickness, calibre, water resistance, number made and portrait back checked on the dealer listing. History of 1940 and 2002 checked in the Monochrome article. Photo authors and licence confirmed on Wikimedia Commons.",
+  "open": [
+   "On the dealer photos the hands are dark with a white filling. The drawing shows them white with a steel edge, as they look on the Commons photo.",
+   "The strap on the dealer watch has pale stitched eyes where the drawing has steel rivets."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "collections": [
+  "aviation",
+  "military-issue"
+ ],
+ "also_similar": [
+  "Laco Flieger",
+  "Stowa Flieger",
+  "IWC Pilot’s Watch Mark XX"
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "id": 41,
+ "slug": "richard-mille-rm-001",
+ "brand": "Richard Mille",
+ "model": "RM 001",
+ "year": "2001",
+ "type": "high-watchmaking",
+ "tagline": "Racing-car engineering in a tourbillon",
+ "family": "",
+ "version": "RM 001 Tourbillon, white gold, black strap",
+ "summary": "A tall barrel-shaped watch in pale metal with a wide flat front ring and eight small screws. There is no closed dial. You look straight at a dark movement, with a turning tourbillon cage at the bottom and two fan-shaped gauges at the top. White numerals and dots sit around the edge.",
+ "identify": [
+  "Barrel case with eight ring screws, and a movement in full view.",
+  "Two fan gauges at the top and a tourbillon at the bottom.",
+  "Easily confused with the RM 002, which has an extra W-N-H display between 4 and 5."
+ ],
+ "facts": {
+  "ring": "Flat barrel-shaped ring with eight screws",
+  "markers": "White numerals without a 6, twelve dots",
+  "hands": "Open-worked, pale glowing tips",
+  "small_dials": "None. Two small fan gauges near the top",
+  "date": "None",
+  "crown_buttons": "Large black crown at 3, no pushers"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Barrel shape in white gold, about 38 mm wide and 45 mm tall. The sides bulge out, and the top and bottom are almost flat. A darker line along the edge shows the middle layer of the case.",
+   "at": [
+    35,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Wide, flat and pale, with the same barrel outline as the case. It has no scale.",
+   "at": [
+    100,
+    72
+   ]
+  },
+  {
+   "name": "Visible screws",
+   "text": "Eight round screws with a small notched socket: two at the top, two at the bottom and two on each side.",
+   "at": [
+    44,
+    99
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Clear sapphire, curved with the case. Its edge is not drawn.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "No closed dial. A dark grey plate shows the spring barrel below 12, angular bridges and gear wheels, inside a dark border with twelve white dots. The layout is simplified.",
+   "at": [
+    130,
+    172
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A pale bar above the 12 stands for the maker name. Two short bars at the bottom edge stand for the small print.",
+   "at": [
+    100,
+    85
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "White Arabic numerals, upright, with a white dot at each hour on the border. There is no 6, because the tourbillon is there.",
+   "at": [
+    61,
+    138
+   ]
+  },
+  {
+   "name": "Tourbillon",
+   "text": "A large round cage at the bottom with a gold-coloured toothed ring and balance wheel. Slim arms hold it, like the suspension of a racing car.",
+   "at": [
+    100,
+    165
+   ]
+  },
+  {
+   "name": "Power and torque gauges",
+   "text": "Two small fan-shaped scales beside the barrel below 12. The left one shows the running time left, about 70 hours when full. The right one shows the tension of the spring.",
+   "at": [
+    77,
+    106
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Short and wide, open in the middle, with a pointed tip.",
+   "at": [
+    86,
+    128
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape as the hour hand, but longer and slimmer.",
+   "at": [
+    128,
+    125
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None is drawn. The cage at the bottom is the moving part.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None, only the two fan gauges.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One large black ridged crown at 3. No pushers.",
+   "at": [
+    176,
+    138
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Plain black leather strap, wide at the case and a little narrower further out. The maker lists black alligator leather, drawn here without scales.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap meets the case directly, with no separate lugs and no gap.",
+   "at": [
+    100,
+    57
+   ]
+  }
+ ],
+ "views": {
+  "back": "A metal back plate with the same barrel shape as the front and four visible screws. A window shows the hand-wound movement: a gold-coloured barrel with rays, three small winding wheels, and a pale open bridge with spokes and red stones. Long recessed plates above and below the window carry lettering, drawn here as bars.",
+  "side": "The case is made like a sandwich: a front plate and a back plate with a set-back middle between them, held apart by small pillars. Front and back both curve from 12 to 6. A large round crown with a black grip sits at 3.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "tonneau",
+  "case_colour": "steel",
+  "material": "white-gold",
+  "dial_colour": "open",
+  "display": "analog",
+  "ring": "screws",
+  "markers": "arabic",
+  "hands": "sword",
+  "small_dials": 0,
+  "features": [
+   "tourbillon",
+   "power-gauge",
+   "open-dial",
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "hand-wound",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 38,
+   "src": 1
+  },
+  "lug_to_lug_mm": {
+   "v": 45,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 11.85,
+   "src": 6
+  },
+  "water_resistance_m": {
+   "v": 50,
+   "src": 6
+  },
+  "movement": {
+   "v": "Hand-wound tourbillon, calibre RM001, about 70 hours of running time",
+   "src": 3
+  },
+  "reference": {
+   "v": "RM 001",
+   "src": 3
+  },
+  "made": {
+   "v": "2001, 17 pieces",
+   "src": 3
+  },
+  "glass": {
+   "v": "Sapphire, front and back",
+   "src": 1
+  }
+ },
+ "story": "The RM 001 was the first watch of Richard Mille, shown in 2001. Mille had led the watch division of the French jeweller Mauboussin and started his own brand with Dominique Guenat. The tourbillon movement was built by Audemars Piguet Renaud & Papi. There is no dial. The movement itself is what you look at, and case, movement and dial were designed together. The arms that hold the tourbillon were modelled on the front suspension of a Formula 1 car. That is why it is in the racing collection. A second gauge shows the tension of the spring. Only 17 pieces were made, at about 145,000 euros each, and they sold out at once. The RM 002 and RM 003 followed, adding a function selector and a second time zone.",
+ "lookalikes": [
+  {
+   "id": 67,
+   "differs": "The Crazy Hours also has a tall barrel case, but it has a closed black dial with huge coloured numerals in the wrong order and no screws on the front."
+  },
+  {
+   "id": 66,
+   "differs": "The Big Bang also shows its movement and has screws on the ring, but it is round, black and gold, with two pushers and six screws."
+  },
+  {
+   "id": 32,
+   "differs": "The Spaceview also has no dial, but its case is a low cushion and you see copper coils and green plates, not a tourbillon."
+  }
+ ],
+ "price": {
+  "range": "€200,000–500,000",
+  "covers": "rarely sold",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "A Legend's Genesis: The Richard Mille RM001 Tourbillon",
+   "url": "https://italianwatchspotter.com/richard-mille-rm001-tourbillon/?lang=en"
+  },
+  {
+   "title": "Christie's lot 4899810, Richard Mille",
+   "url": "https://www.christies.com.cn/lot/lot-4899810"
+  },
+  {
+   "title": "Chronos: Richard Mille RM 001",
+   "url": "https://en.webchronos.net/iconic/17446/"
+  },
+  {
+   "title": "Richard Mille RM-002 Tourbillon, Analog:Shift",
+   "url": "https://www.analogshift.com/products/richard-mille-rm-002-tourbillon"
+  },
+  {
+   "title": "Italian Watch Spotter, Richard Mille RM 001 Tourbillon",
+   "url": "https://italianwatchspotter.com/richard-mille-rm001-tourbillon/?lang=en"
+  },
+  {
+   "title": "Hourstriker, RM 001",
+   "url": "https://www.hourstriker.com/database/richard-mille-rm-01-tourbillon-rm-001-2561"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Back checked against a photo of an RM 001, side against an angled photo, no change.",
+  "facts": "Checked year, 17 pieces, white gold case of 38 by 45 mm, maker of the movement, 70 hours, launch price and the successors against Italian Watch Spotter and Chronos. Thickness and 50 m come from Hourstriker only.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "Hourstriker gives 50 hours of running time, the other sources about 70. 70 is used.",
+   "The movement layout on front and back is simplified.",
+   "Price range is an estimate. The last auction result found is 281,250 Swiss francs in 2016."
+  ]
+ },
+ "collections": [
+  "racing"
+ ],
+ "also_similar": [
+  "Richard Mille RM 002",
+  "Richard Mille RM 011"
+ ]
+}

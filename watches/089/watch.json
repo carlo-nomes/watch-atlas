@@ -1,0 +1,258 @@
+{
+ "id": 89,
+ "slug": "junghans-max-bill",
+ "brand": "Junghans",
+ "model": "Max Bill",
+ "year": "1961",
+ "type": "dress",
+ "tagline": "Bauhaus thinking from a Bauhaus student",
+ "family": "",
+ "version": "hand-wound type, steel, silver dial with numerals",
+ "summary": "A round steel watch with a pale silver dial that reaches almost to the edge. Thin upright numerals 1 to 12 sit inside a circle of fine lines, with small minute numbers outside. A few green dots and a plain tan strap add the only colour.",
+ "identify": [
+  "Glance: thin upright numerals, a second ring of small minute numbers, and almost no rim.",
+  "Easily confused with the Nomos Tangente, which has a small seconds dial and turned numerals. Some Max Bills have only lines.",
+  "A high domed glass, and green glowing dots at 12, 3, 6 and 9."
+ ],
+ "facts": {
+  "ring": "Very thin smooth steel rim",
+  "markers": "Numerals 1 to 12, outer 5 to 60",
+  "hands": "Thin black, with green lines",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small ridged crown at 3, no pushers"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round and slim, in steel, with short lugs that narrow towards the tips.",
+   "at": [
+    56,
+    70
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Only a very thin smooth steel rim.",
+   "at": [
+    152,
+    89
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Round and domed, nearly as wide as the case.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Matt pale silver, slightly curved down at the edge.",
+   "at": [
+    80,
+    150
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Thin lines, longer at each five. Small grey numbers 5 to 60 stand upright outside them.",
+   "at": [
+    152,
+    170
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Thin black upright numerals 1 to 12. The real figures have rounder shapes than the plain ones drawn here.",
+   "at": [
+    79,
+    104
+   ]
+  },
+  {
+   "name": "Glowing paint",
+   "text": "Green dots at 3, 6 and 9, and two at 12, between the lines and the outer numbers.",
+   "at": [
+    158,
+    140
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two thin dark bars above the centre stand in for the name and the line under it. Two tiny bars beside the 30 stand for small print.",
+   "at": [
+    100,
+    116
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Thin black baton with a green line, ending near the hour numerals.",
+   "at": [
+    82,
+    128
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape, longer, reaching the minute lines.",
+   "at": [
+    128,
+    120
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Very thin black centre hand with a thicker short tail. Drawn at about 34 seconds.",
+   "at": [
+    88,
+    170
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged steel crown at 3. No pushers.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Plain tan leather, with only a few stitches near the case.",
+   "at": [
+    100,
+    25
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Strap on a pin, very close to the case. Almost no gap.",
+   "at": [
+    100,
+    68
+   ]
+  }
+ ],
+ "views": {
+  "back": "A smooth, slightly domed steel back with two small round holes on opposite sides for the opening tool. Curved bars stand for the lettering. The tan leather folds far over the pale lining of the strap.",
+  "side": "About 9 mm thick, and more than a third of that is the high domed glass. The case itself is slim and narrows towards the back. The short lugs bend down, and a small ridged crown sits at 3.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "arabic",
+  "hands": "baton",
+  "small_dials": 0,
+  "features": [],
+  "band": "leather",
+  "band_colour": "tan",
+  "movement": "hand-wound",
+  "country": "Germany"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 34,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 9,
+   "src": 1
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 1
+  },
+  "movement": {
+   "v": "Hand-wound, calibre J805.1",
+   "src": 1
+  },
+  "reference": {
+   "v": "027/3701.02",
+   "src": 1
+  }
+ },
+ "story": "Max Bill was a designer trained at the Bauhaus. He began to design for the German maker Junghans in the 1950s, and his kitchen clock with a timer is in the collection of the Museum of Modern Art. His first wristwatches for Junghans came out in 1961, and more followed. The style is plain: thin numerals, fine lines, slim hands and almost no rim around the dial. Junghans, based in Schramberg in the south-west of Germany, still makes watches after his designs, and according to Wikipedia they are among its best sellers. The drawn watch is the small hand-wound version of 34 mm, which is based on those 1961 watches. It is 9 mm high, and the domed glass takes up a good part of that.",
+ "lookalikes": [
+  {
+   "id": 88,
+   "differs": "The Tangente has a small seconds dial at 6, only five numerals turned with the dial, and thin angled lugs."
+  },
+  {
+   "id": 9,
+   "differs": "The Calatrava has raised bar markers, no numerals and a small seconds dial."
+  },
+  {
+   "id": 90,
+   "differs": "The Museum Watch has a black dial with a single dot and no numerals at all."
+  }
+ ],
+ "price": {
+  "range": "€600–1,500",
+  "covers": "new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "",
+  "by": "Uhrenfabrik Junghans",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Junghans_Max_Bill_Uhr.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Exquisite Timepieces: Max Bill hand-winding 027/3701.02",
+   "url": "https://www.exquisitetimepieces.com/collections/34mm-watches/products/junghans-max-bill-hand-winding-027-3701-02"
+  },
+  {
+   "title": "Exquisite Timepieces, Max Bill hand-winding 027/3701.02 (side and back photos)",
+   "url": "https://www.exquisitetimepieces.com/collections/34mm-watches/products/junghans-max-bill-hand-winding-027-3701-02"
+  },
+  {
+   "title": "Windup Watch Shop, Max Bill Hand-winding (size)",
+   "url": "https://windupwatchshop.com/collections/junghans-nos/products/max-bill-hand-winding"
+  },
+  {
+   "title": "Wikipedia: Junghans",
+   "url": "https://en.wikipedia.org/wiki/Junghans"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Not checked again. Left as drawn from the earlier dealer photos.",
+  "facts": "Size, thickness, water resistance, calibre and solid back checked on the Exquisite Timepieces listing. History checked on Wikipedia. Photo licence checked on Commons.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "The dealer lists a sapphire glass. Many Max Bill watches have a domed plastic glass, so the glass is left out of the specs.",
+   "The numerals are drawn in a plain font. The real ones are rounder.",
+   "Sources 1 and 2 are the same page."
+  ]
+ },
+ "collections": [],
+ "also_similar": [
+  "Junghans Max Bill Chronoscope",
+  "Braun AW 10",
+  "Stowa Antea"
+ ]
+}

@@ -1,0 +1,892 @@
+{
+ "chapters": [
+  {
+   "id": "outside",
+   "title": "The whole watch",
+   "text": "Start with the outline. Case, ring, lugs and band tell you most of what kind of watch it is before you read the dial.",
+   "figs": [
+    {
+     "file": "anatomy/front.svg",
+     "alt": "A watch from the front",
+     "cap": "Drawn with a metal bracelet above and a leather strap below, to show both.",
+     "w": 416,
+     "h": 960.0,
+     "dots": [
+      [
+       "bracelet",
+       30.8,
+       6.2
+      ],
+      [
+       "link",
+       32.2,
+       14.2
+      ],
+      [
+       "end-link",
+       31.2,
+       26.0
+      ],
+      [
+       "lugs",
+       20.7,
+       27.9
+      ],
+      [
+       "valve",
+       9.1,
+       36.8
+      ],
+      [
+       "ring",
+       11.1,
+       44.8
+      ],
+      [
+       "glass",
+       28.4,
+       51.2
+      ],
+      [
+       "case",
+       12.0,
+       56.2
+      ],
+      [
+       "button",
+       85.6,
+       35.8
+      ],
+      [
+       "crown-guard",
+       85.1,
+       41.6
+      ],
+      [
+       "crown",
+       92.8,
+       45.8
+      ],
+      [
+       "dial",
+       62.0,
+       52.1
+      ],
+      [
+       "strap",
+       63.0,
+       67.7
+      ],
+      [
+       "stitching",
+       60.1,
+       76.6
+      ],
+      [
+       "holes",
+       45.2,
+       86.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dial",
+   "title": "On the dial",
+   "text": "These details differ most between watches, so look here when two watches seem alike.",
+   "figs": [
+    {
+     "file": "anatomy/dial.svg",
+     "alt": "Close-up of a dial",
+     "cap": "",
+     "w": 484,
+     "h": 484,
+     "dots": [
+      [
+       "ring-marker",
+       50.0,
+       8.3
+      ],
+      [
+       "ring-scale",
+       27.3,
+       12.0
+      ],
+      [
+       "hour-hand",
+       36.4,
+       40.9
+      ],
+      [
+       "small-dial",
+       29.3,
+       47.5
+      ],
+      [
+       "dial",
+       21.5,
+       58.7
+      ],
+      [
+       "inner-wall",
+       16.7,
+       63.6
+      ],
+      [
+       "minute-track",
+       27.3,
+       74.4
+      ],
+      [
+       "seconds-hand",
+       38.2,
+       73.6
+      ],
+      [
+       "markers",
+       64.0,
+       25.6
+      ],
+      [
+       "minute-hand",
+       66.5,
+       35.1
+      ],
+      [
+       "lume",
+       74.2,
+       36.0
+      ],
+      [
+       "magnifier",
+       82.6,
+       45.9
+      ],
+      [
+       "date",
+       76.9,
+       54.1
+      ],
+      [
+       "lettering",
+       65.7,
+       63.2
+      ],
+      [
+       "moon",
+       50.4,
+       63.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rings",
+   "title": "Four common rings",
+   "text": "The ring often tells you what a watch was made for.",
+   "rings": [
+    {
+     "file": "anatomy/ring-dive.svg",
+     "name": "Dive ring",
+     "text": "Marked 0 to 60 minutes. Set the triangle to the minute hand, then read off the time passed.",
+     "group": "ring-dive-scale"
+    },
+    {
+     "file": "anatomy/ring-speed.svg",
+     "name": "Speed ring",
+     "also": "tachymeter",
+     "text": "Numbers drop from about 400 to 60. It turns the seconds needed for one kilometre into kilometres per hour.",
+     "group": "ring-speed-scale"
+    },
+    {
+     "file": "anatomy/ring-24.svg",
+     "name": "24-hour ring",
+     "text": "Marked 2 to 24. With an extra hand, it shows the time in another time zone.",
+     "group": "ring-24-hour-scale"
+    },
+    {
+     "file": "anatomy/ring-fluted.svg",
+     "name": "Fluted ring",
+     "also": "coin-edge",
+     "text": "No scale. The fine ridges are there for grip or decoration.",
+     "group": "ring-fluted"
+    }
+   ]
+  },
+  {
+   "id": "side-back",
+   "title": "Side and back",
+   "text": "Thickness, the shape of the lugs and the kind of back separate watches that look alike from the front.",
+   "figs": [
+    {
+     "file": "anatomy/side.svg",
+     "alt": "A watch from the side",
+     "cap": "",
+     "w": 568,
+     "h": 201,
+     "dots": [
+      [
+       "glass",
+       43.0,
+       8.5
+      ],
+      [
+       "ring",
+       28.0,
+       25.4
+      ],
+      [
+       "lugs",
+       9.5,
+       70.1
+      ],
+      [
+       "crown",
+       50.7,
+       50.2
+      ],
+      [
+       "button",
+       65.8,
+       50.2
+      ],
+      [
+       "back",
+       64.1,
+       75.1
+      ],
+      [
+       "case-side",
+       42.3,
+       60.2
+      ]
+     ]
+    },
+    {
+     "file": "anatomy/back.svg",
+     "alt": "A watch from the back",
+     "cap": "",
+     "w": 390,
+     "h": 510.0,
+     "dots": [
+      [
+       "spring-bar",
+       34.9,
+       16.7
+      ],
+      [
+       "back",
+       20.0,
+       42.2
+      ],
+      [
+       "engraving",
+       30.8,
+       62.4
+      ],
+      [
+       "screws",
+       33.3,
+       76.5
+      ],
+      [
+       "window",
+       68.7,
+       37.3
+      ],
+      [
+       "rotor",
+       68.7,
+       58.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "closes",
+   "title": "How it closes",
+   "text": "A bracelet closes with a folding clasp, a strap with a pin buckle.",
+   "figs": [
+    {
+     "file": "anatomy/clasp.svg",
+     "alt": "Folding clasp of a bracelet",
+     "cap": "Folding clasp, on a bracelet",
+     "w": 786,
+     "h": 228,
+     "dots": [
+      [
+       "clasp-cover",
+       31.0,
+       15.8
+      ],
+      [
+       "safety",
+       44.0,
+       16.7
+      ],
+      [
+       "adjust",
+       34.9,
+       57.0
+      ],
+      [
+       "blades",
+       53.9,
+       88.6
+      ]
+     ]
+    },
+    {
+     "file": "anatomy/buckle.svg",
+     "alt": "Pin buckle of a strap",
+     "cap": "Pin buckle, on a strap",
+     "w": 800.0,
+     "h": 216,
+     "dots": [
+      [
+       "buckle",
+       30.0,
+       12.0
+      ],
+      [
+       "pin",
+       26.8,
+       50.0
+      ],
+      [
+       "keeper",
+       52.1,
+       22.2
+      ],
+      [
+       "tip",
+       71.5,
+       57.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "title": "Inside and extras",
+   "text": "Parts that only some watches show.",
+   "extra": [
+    "movement",
+    "tourbillon",
+    "power",
+    "screen"
+   ]
+  }
+ ],
+ "terms": {
+  "case": {
+   "id": "case",
+   "name": "Case",
+   "also": "",
+   "text": "The body that holds everything together. Its outline (round, square, barrel, many-sided) is the first thing to look at.",
+   "match": [
+    "case"
+   ],
+   "group": ""
+  },
+  "ring": {
+   "id": "ring",
+   "name": "Ring",
+   "also": "bezel",
+   "text": "The frame around the glass. It can be plain, fluted, held by screws, or carry a scale. On dive watches it turns.",
+   "match": [
+    "ring",
+    "bezel"
+   ],
+   "group": ""
+  },
+  "glass": {
+   "id": "glass",
+   "name": "Glass",
+   "also": "crystal",
+   "text": "The clear cover over the dial, flat or domed, in sapphire, mineral glass or plastic.",
+   "match": [
+    "glass",
+    "crystal"
+   ],
+   "group": ""
+  },
+  "dial": {
+   "id": "dial",
+   "name": "Dial",
+   "also": "face",
+   "text": "The plate under the hands. Note its colour, its surface pattern and how it is divided.",
+   "match": [
+    "dial"
+   ],
+   "group": ""
+  },
+  "crown": {
+   "id": "crown",
+   "name": "Crown",
+   "also": "",
+   "text": "The knob that sets the time and often winds the watch. Mostly at 3. Look at its size and its ridges.",
+   "match": [
+    "crown"
+   ],
+   "group": ""
+  },
+  "crown-guard": {
+   "id": "crown-guard",
+   "name": "Crown guards",
+   "also": "",
+   "text": "Raised shoulders on the case that protect the crown from knocks.",
+   "match": [
+    "guard"
+   ],
+   "group": "feature-crown-guards"
+  },
+  "button": {
+   "id": "button",
+   "name": "Buttons",
+   "also": "pushers",
+   "text": "Buttons on the case side that work an extra function, usually the stopwatch: start, stop and reset.",
+   "match": [
+    "button",
+    "pusher"
+   ],
+   "group": "feature-pushers"
+  },
+  "valve": {
+   "id": "valve",
+   "name": "Helium valve",
+   "also": "",
+   "text": "Lets trapped gas out after very deep dives. Only on some dive watches.",
+   "match": [
+    "valve"
+   ],
+   "group": "feature-helium-valve"
+  },
+  "lugs": {
+   "id": "lugs",
+   "name": "Lugs",
+   "also": "horns",
+   "text": "The four arms that hold the band. Their length, curve and thickness differ a lot. Some watches have none.",
+   "match": [
+    "lug"
+   ],
+   "group": ""
+  },
+  "bracelet": {
+   "id": "bracelet",
+   "name": "Bracelet",
+   "also": "",
+   "text": "A metal band made of links. Some flow straight out of the case.",
+   "match": [
+    "band",
+    "bracelet"
+   ],
+   "group": "band-steel-bracelet"
+  },
+  "link": {
+   "id": "link",
+   "name": "Link",
+   "also": "",
+   "text": "One segment of a bracelet. The pattern of the links (three rows, five rows, one wide link) is a strong clue.",
+   "match": [
+    "link"
+   ],
+   "group": ""
+  },
+  "end-link": {
+   "id": "end-link",
+   "name": "End link",
+   "also": "join",
+   "text": "The shaped piece that fills the gap between bracelet and case. A strap hangs on a pin there instead.",
+   "match": [
+    "join",
+    "end link",
+    "end piece"
+   ],
+   "group": ""
+  },
+  "strap": {
+   "id": "strap",
+   "name": "Strap",
+   "also": "",
+   "text": "A band of leather, rubber or fabric.",
+   "match": [
+    "strap"
+   ],
+   "group": "band-leather"
+  },
+  "stitching": {
+   "id": "stitching",
+   "name": "Stitching",
+   "also": "",
+   "text": "The sewn edge of a strap, sometimes in a contrasting colour.",
+   "match": [
+    "stitch"
+   ],
+   "group": ""
+  },
+  "holes": {
+   "id": "holes",
+   "name": "Holes",
+   "also": "",
+   "text": "They set how tight the strap sits.",
+   "match": [],
+   "group": ""
+  },
+  "markers": {
+   "id": "markers",
+   "name": "Hour markers",
+   "also": "indices",
+   "text": "The marks for the hours: bars, dots, triangles, Arabic or Roman numerals, or a mix. The one at 12 is often different.",
+   "match": [
+    "marker",
+    "numeral",
+    "indices"
+   ],
+   "group": ""
+  },
+  "hour-hand": {
+   "id": "hour-hand",
+   "name": "Hour hand",
+   "also": "",
+   "text": "The short, wide hand. Its shape is one of the best clues: sword, pencil, leaf, a hand with a circle or with a square tip.",
+   "match": [
+    "hour hand"
+   ],
+   "group": ""
+  },
+  "minute-hand": {
+   "id": "minute-hand",
+   "name": "Minute hand",
+   "also": "",
+   "text": "The long hand. It usually matches the hour hand and reaches the minute track.",
+   "match": [
+    "minute hand"
+   ],
+   "group": ""
+  },
+  "seconds-hand": {
+   "id": "seconds-hand",
+   "name": "Seconds hand",
+   "also": "",
+   "text": "The thinnest hand. On a stopwatch watch the centre one often runs only while timing.",
+   "match": [
+    "seconds hand",
+    "second hand"
+   ],
+   "group": ""
+  },
+  "minute-track": {
+   "id": "minute-track",
+   "name": "Minute track",
+   "also": "chapter ring",
+   "text": "The fine scale around the edge of the dial.",
+   "match": [
+    "minute track",
+    "track",
+    "chapter"
+   ],
+   "group": ""
+  },
+  "inner-wall": {
+   "id": "inner-wall",
+   "name": "Inner wall",
+   "also": "rehaut, flange",
+   "text": "The sloped wall between dial and glass. Some watches print a scale on it.",
+   "match": [
+    "rehaut",
+    "flange",
+    "inner wall"
+   ],
+   "group": ""
+  },
+  "small-dial": {
+   "id": "small-dial",
+   "name": "Small dial",
+   "also": "sub-dial, register",
+   "text": "A little dial for running seconds, stopwatch totals or a calendar. Count them and note where they sit.",
+   "match": [
+    "small dial",
+    "sub-dial",
+    "subdial",
+    "register",
+    "counter"
+   ],
+   "group": "feature-stopwatch"
+  },
+  "moon": {
+   "id": "moon",
+   "name": "Moon phase",
+   "also": "",
+   "text": "A turning disc that shows the shape of the moon.",
+   "match": [
+    "moon"
+   ],
+   "group": "feature-moon-phase"
+  },
+  "date": {
+   "id": "date",
+   "name": "Date window",
+   "also": "",
+   "text": "A cut-out showing the date, most often at 3.",
+   "match": [
+    "date",
+    "day"
+   ],
+   "group": "feature-date"
+  },
+  "magnifier": {
+   "id": "magnifier",
+   "name": "Magnifier",
+   "also": "cyclops",
+   "text": "A small lens on the glass that enlarges the date.",
+   "match": [
+    "magnifier",
+    "cyclops"
+   ],
+   "group": "feature-date-magnifier"
+  },
+  "lume": {
+   "id": "lume",
+   "name": "Glow paint",
+   "also": "lume",
+   "text": "Paint on hands and markers that glows in the dark. Often cream or pale green by day.",
+   "match": [
+    "lume",
+    "glow"
+   ],
+   "group": ""
+  },
+  "lettering": {
+   "id": "lettering",
+   "name": "Lettering",
+   "also": "dial text",
+   "text": "Usually the maker, the model and the water resistance. The drawings in this atlas replace names with plain bars.",
+   "match": [
+    "lettering",
+    "text",
+    "print"
+   ],
+   "group": ""
+  },
+  "ring-scale": {
+   "id": "ring-scale",
+   "name": "Ring scale",
+   "also": "bezel scale",
+   "text": "Numbers on the ring, here for timing a dive.",
+   "match": [
+    "scale"
+   ],
+   "group": ""
+  },
+  "ring-marker": {
+   "id": "ring-marker",
+   "name": "Zero mark",
+   "also": "bezel marker, pip",
+   "text": "The point on the ring that you line up with the minute hand.",
+   "match": [
+    "ring marker",
+    "zero mark",
+    "pip"
+   ],
+   "group": ""
+  },
+  "case-side": {
+   "id": "case-side",
+   "name": "Case side",
+   "also": "",
+   "text": "The edge of the case. It shows how thick the watch is.",
+   "match": [
+    "side"
+   ],
+   "group": ""
+  },
+  "back": {
+   "id": "back",
+   "name": "Back",
+   "also": "caseback",
+   "text": "The cover on the wrist side.",
+   "match": [
+    "back"
+   ],
+   "group": ""
+  },
+  "window": {
+   "id": "window",
+   "name": "See-through back",
+   "also": "display back",
+   "text": "A window in the back that shows the movement.",
+   "match": [
+    "window",
+    "see-through"
+   ],
+   "group": "feature-see-through-back"
+  },
+  "rotor": {
+   "id": "rotor",
+   "name": "Rotor",
+   "also": "",
+   "text": "A swinging weight that winds an automatic watch as you move.",
+   "match": [
+    "rotor"
+   ],
+   "group": ""
+  },
+  "engraving": {
+   "id": "engraving",
+   "name": "Engraving",
+   "also": "",
+   "text": "Often a serial number, a reference or the water resistance.",
+   "match": [
+    "engrav"
+   ],
+   "group": ""
+  },
+  "screws": {
+   "id": "screws",
+   "name": "Screws",
+   "also": "",
+   "text": "They hold some backs on. Others twist or snap shut.",
+   "match": [
+    "screw"
+   ],
+   "group": ""
+  },
+  "spring-bar": {
+   "id": "spring-bar",
+   "name": "Spring bar",
+   "also": "pin",
+   "text": "The sprung pin between two lugs that holds the band.",
+   "match": [
+    "spring bar",
+    "pin"
+   ],
+   "group": ""
+  },
+  "clasp-cover": {
+   "id": "clasp-cover",
+   "name": "Clasp cover",
+   "also": "",
+   "text": "The visible outer plate of a folding clasp.",
+   "match": [
+    "clasp"
+   ],
+   "group": ""
+  },
+  "safety": {
+   "id": "safety",
+   "name": "Safety catch",
+   "also": "",
+   "text": "An extra flap or button that stops the clasp opening by accident.",
+   "match": [
+    "catch"
+   ],
+   "group": ""
+  },
+  "blades": {
+   "id": "blades",
+   "name": "Folding blades",
+   "also": "",
+   "text": "Hinged strips that fold away under the cover.",
+   "match": [
+    "blade"
+   ],
+   "group": ""
+  },
+  "adjust": {
+   "id": "adjust",
+   "name": "Adjustment holes",
+   "also": "",
+   "text": "Small steps for fine-tuning the length.",
+   "match": [],
+   "group": ""
+  },
+  "buckle": {
+   "id": "buckle",
+   "name": "Buckle",
+   "also": "",
+   "text": "The metal frame that closes a strap.",
+   "match": [
+    "buckle"
+   ],
+   "group": ""
+  },
+  "pin": {
+   "id": "pin",
+   "name": "Pin",
+   "also": "tongue",
+   "text": "The tongue that goes through a hole.",
+   "match": [],
+   "group": ""
+  },
+  "keeper": {
+   "id": "keeper",
+   "name": "Keeper",
+   "also": "",
+   "text": "A loop that holds the loose end down.",
+   "match": [
+    "keeper"
+   ],
+   "group": ""
+  },
+  "tip": {
+   "id": "tip",
+   "name": "Strap tip",
+   "also": "",
+   "text": "The loose end that slides through the buckle.",
+   "match": [],
+   "group": ""
+  },
+  "movement": {
+   "id": "movement",
+   "name": "Movement",
+   "also": "calibre",
+   "text": "The mechanism inside. Hand-wound and automatic ones are mechanical; quartz ones use a battery.",
+   "match": [
+    "movement",
+    "calibre",
+    "balance"
+   ],
+   "group": ""
+  },
+  "tourbillon": {
+   "id": "tourbillon",
+   "name": "Tourbillon",
+   "also": "",
+   "text": "A small turning cage that carries the ticking parts, shown through an opening in the dial on some very fine watches.",
+   "match": [
+    "tourbillon"
+   ],
+   "group": "feature-tourbillon"
+  },
+  "power": {
+   "id": "power",
+   "name": "Power gauge",
+   "also": "power reserve",
+   "text": "A small hand or scale that shows how long the watch will keep running.",
+   "match": [
+    "power gauge",
+    "power reserve",
+    "gauge"
+   ],
+   "group": "feature-power-gauge"
+  },
+  "screen": {
+   "id": "screen",
+   "name": "Screen",
+   "also": "display",
+   "text": "On digital watches, the panel that shows the time in digits.",
+   "match": [
+    "screen",
+    "display",
+    "lcd",
+    "led"
+   ],
+   "group": "type-electronic"
+  }
+ }
+}

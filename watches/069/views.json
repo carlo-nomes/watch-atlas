@@ -1,0 +1,17 @@
+{
+ "basis": {
+  "back": "photo",
+  "side": "photo"
+ },
+ "thickness_mm": 8.8,
+ "width_mm": 38,
+ "back": "A gold rim with six screws and raised lettering, shown as bars, around a large window. The movement is a mirror image left and right: two big toothed wheels at the top and two golden balance wheels side by side at the bottom.",
+ "side": "Slim, with a rounded polished gold ring that sticks out over a straight case side. The lugs curve down below the back. One crown stands at 12 between the lugs, the other at about 4.",
+ "sources": [
+  {
+   "title": "European Watch Company, Chronometre a Resonance 38 mm rose gold",
+   "url": "https://www.europeanwatch.com/watch/fp-journe-resonance-brass-chronometre-resonance-18k-rose-38mm-bra-51191"
+  }
+ ],
+ "front_corrected": "Lugs shortened, because a photo of the whole watch shows them about 12% shorter."
+}

@@ -1,0 +1,77 @@
+{
+ "facts": {
+  "ring": "Smooth round titanium ring on a thin octagon",
+  "small_dials": "Small seconds between 7 and 8, no circle"
+ },
+ "description": "A very thin, all-grey titanium watch. A round ring lies on an octagon and frames an eight-sided dial. The case has four cut corner blocks that hold the bracelet. The matt grey dial has thin black bars and tall figures at 12 and 6. Small seconds sit low on the left.",
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Matt grey titanium, 40 mm wide and just over 5 mm thick. Straight sides, with many flat, sloping faces."
+  },
+  {
+   "name": "Lugs",
+   "text": "Four corner blocks with cut corners. The bracelet sits between them without a gap."
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged titanium crown at 3 with a dark ceramic end. No buttons."
+  },
+  {
+   "name": "Ring",
+   "text": "Smooth, wide, round and matt grey, with no marks. Thin corners of an octagon show around it."
+  },
+  {
+   "name": "Glass",
+   "text": "Flat clear glass."
+  },
+  {
+   "name": "Dial",
+   "text": "Eight-sided inside the round ring, in matt titanium grey, almost the same colour as the case."
+  },
+  {
+   "name": "Lettering",
+   "text": "One dark bar under the 12 stands in for the brand name."
+  },
+  {
+   "name": "Hour markers",
+   "text": "Long, thin black bars at 1 to 5 and 9 to 11. There are none at 7 and 8, where the small seconds sit."
+  },
+  {
+   "name": "Arabic numerals",
+   "text": "Tall, narrow black 12 and 6. No other numerals."
+  },
+  {
+   "name": "Hour hand",
+   "text": "Black, pointed, with an open centre and a wide base."
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same black open shape, longer."
+  },
+  {
+   "name": "Seconds hand",
+   "text": "No seconds hand in the centre. A small black pointed one runs on the small seconds."
+  },
+  {
+   "name": "Small dials",
+   "text": "Small seconds between 7 and 8: only twelve short black lines, without a circle."
+  },
+  {
+   "name": "Date",
+   "text": "None."
+  },
+  {
+   "name": "Band",
+   "text": "Wide titanium links across the full width, with a sunken strip in the middle of each joint. It gets narrower away from the case."
+  },
+  {
+   "name": "Join",
+   "text": "Built into the case: the first link fits between the corner blocks without a gap."
+  }
+ ],
+ "identify": [
+  "A round ring on an octagon with an eight-sided dial, everything in one matt grey, and small seconds between 7 and 8.",
+  "The Royal Oak is also eight-sided, but shows eight screws and a squared dial pattern."
+ ]
+}

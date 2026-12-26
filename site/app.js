@@ -1,0 +1,333 @@
+// Watch Atlas. Plain modules, no framework. Routes are plain hash names:
+//   #browse  #identify  #quiz  #groups  #anatomy  #about  #w-<slug>  #g-<group>  #compare-<id>-<id>
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const plain = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'");
+const app = $('#app');
+
+const TYPE = {
+  dive: ['#12508c', '#ffffff'], chronograph: ['#c93822', '#ffffff'], dress: ['#f2c9ae', '#15171c'], 'pilot-field': ['#4d5a3a', '#ffffff'],
+  'luxury-sport': ['#8fc3dc', '#15171c'], electronic: ['#f4c931', '#15171c'], 'high-watchmaking': ['#5a2740', '#ffffff'], everyday: ['#e4e6e8', '#15171c'],
+};
+const ORDER = ['left', 'm75', 'm60', 'm45', 'm30', 'm15', 'front', 'p15', 'p30', 'p45', 'p60', 'p75', 'right'];
+const VIEW_NAME = { left: 'Left side', right: 'Right side', front: 'Front', back: 'Back', top: 'From the top', bottom: 'From the bottom' };
+const viewName = (k) => VIEW_NAME[k] || `Turned ${k.slice(1)}° to the ${k[0] === 'm' ? 'left' : 'right'}`;
+const TRAITS = [['case_shape', 'Case shape'], ['case_colour', 'Case colour'], ['dial_colour', 'Dial colour'], ['display', 'Shows the time with'], ['ring', 'Ring around the glass'], ['markers', 'Hour markers'], ['small_dials', 'Small dials'], ['band', 'Band']];
+const DIFF = [...TRAITS, ['hands', 'Hour hand'], ['band_colour', 'Band colour'], ['movement', 'Movement type'], ['material', 'Case material']];
+
+let W = [], G = [], V = {}, ANAT = { chapters: [], terms: {} }, byId = {}, bySlug = {}, gBySlug = {};
+// Normal build: every drawing is its own file under img/. Packed build (tools/build.py --pack): one file per watch under b/.
+const BUNDLE = !!window.ATLAS_PACKED, fronts = {}, bundles = {};
+const bundle = (w) => (bundles[w.id] ||= fetch(`b/${w.id}.json`).then((r) => r.json()));
+const front = (w) => (BUNDLE ? fronts[w.id] : `img/${w.slug}/front.svg`);
+const detail = (w) => (BUNDLE ? bundle(w).then((b) => b.w) : fetch(`data/w/${w.slug}.json`).then((r) => r.json()));
+const photo = (w) => (BUNDLE ? bundles[w.id].then((b) => b.photo) : Promise.resolve(`img/${w.slug}/photo.jpg`));
+const state = { seq: null, more: matchMedia('(min-width: 1000px)').matches, q: '', type: '', sort: 'rank', picks: {}, feats: new Set(), quiz: null, quizScope: 'top-100', quizMode: 'choice' };
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage may be off */ } } };
+
+const label = (key, v) => (v === undefined || v === null || v === '' ? '' : (V[key]?.[String(v)] || String(v)).split(' (')[0]);
+const colours = (w) => `--bg:${TYPE[w.type][0]};--fg:${TYPE[w.type][1]}`;
+const name = (w) => `${w.brand} ${w.model}`;
+const tile = (w, rank) => `<a class="tile" href="#w-${w.slug}" style="${colours(w)}">${rank ? `<span class="rk">${rank}</span>` : ''}<span class="pic"><img loading="lazy" src="${front(w)}" alt=""></span><span class="nm"><b>${esc(w.model)}</b><small>${esc(w.brand)}, ${esc(w.year)}</small></span></a>`;
+const grid = (list, ranks) => (list.length ? `<div class="grid">${list.map((w, i) => tile(w, ranks ? ranks[i] : w.rank)).join('')}</div>` : '<p class="empty">No watch matches. Remove a word or a filter.</p>');
+
+function search(list, q) {
+  const words = plain(q).split(/\s+/).filter(Boolean);
+  if (!words.length) return list;
+  const phrase = words.join(' ');
+  const hit = list.filter((w) => words.every((t) => w.hay.includes(t)));
+  const score = (w) => (plain(name(w)).includes(phrase) ? 0 : w.hay.includes(phrase) ? 1 : 2);
+  return hit.map((w) => [score(w), w]).sort((a, b) => a[0] - b[0] || (a[1].rank || 999) - (b[1].rank || 999)).map((p) => p[1]);
+}
+const sorters = { rank: (a, b) => (a.rank || 999) - (b.rank || 999), year: (a, b) => a.y - b.y, maker: (a, b) => name(a).localeCompare(name(b)) };
+
+// ---------- browse ----------
+function browse() {
+  const types = Object.keys(V.type).filter((t) => W.some((w) => w.type === t));
+  app.innerHTML = `<div class="stack"><div><h1>Recognise a watch</h1><p class="lead">${W.length} well-known watches as simplified drawings without logos. Open one to turn it, see its back and learn its parts.</p></div>
+  <div class="bar"><label class="field">Search<input id="q" type="search" autocomplete="off" placeholder="blue dial, octagon, moon phase" value="${esc(state.q)}"></label>
+  <label class="field">Sort by<select id="sort"><option value="rank">Rank</option><option value="year">Year</option><option value="maker">Maker</option></select></label></div>
+  <div class="chips" role="group" aria-label="Type of watch">${types.map((t) => `<button class="chip" data-type="${t}" aria-pressed="${state.type === t}"><i style="background:${TYPE[t][0]}"></i>${esc(V.type[t])}</button>`).join('')}</div>
+  <p class="status" role="status" id="st"></p><div id="res"></div></div>`;
+  $('#sort').value = state.sort;
+  const draw = () => {
+    let list = W.filter((w) => !state.type || w.type === state.type);
+    list = state.q.trim() ? search(list, state.q) : [...list].sort(sorters[state.sort]);
+    $('#res').innerHTML = grid(list);
+    $('#st').textContent = list.length === W.length ? `Showing all ${W.length} watches.` : `${list.length} ${list.length === 1 ? 'watch' : 'watches'} found.`;
+  };
+  $('#q').addEventListener('input', (e) => { state.q = e.target.value; draw(); });
+  $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; draw(); });
+  $$('.chip[data-type]').forEach((b) => b.addEventListener('click', () => { state.type = state.type === b.dataset.type ? '' : b.dataset.type; $$('.chip[data-type]').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.type === state.type))); draw(); }));
+  draw();
+}
+
+// ---------- the turning drawing ----------
+const svgCache = {};
+const turnSvg = (w) => (BUNDLE ? bundle(w).then((b) => b.turn) : (svgCache[w.slug] ||= fetch(`img/${w.slug}/turn.svg`).then((r) => (r.ok ? r.text() : '')).catch(() => '')));
+function mountStage(stage, svgText, w) {
+  stage.innerHTML = (svgText || `<img src="${front(w)}" alt="" style="width:100%;height:100%;object-fit:cover">`) + '<span class="tag"></span>' + (svgText ? '<span class="hint" aria-hidden="true">Drag to turn</span>' : '');
+  const svg = $('svg', stage);
+  if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', `Simplified drawing of the ${name(w)}`); }
+  return { show(k) { if (svg) $$('.v', svg).forEach((g) => g.classList.toggle('on', g.dataset.v === k)); $('.tag', stage).textContent = viewName(k); }, can: !!svg };
+}
+// one control set can drive several stages (used by Compare)
+function controls(box, stages, onView) {
+  box.innerHTML = `<input type="range" min="0" max="12" step="1" value="6" aria-label="Turn the watch from its left side to its right side"><div class="scale" aria-hidden="true"><span>Left side</span><span>Front</span><span>Right side</span></div>
+  <div class="chips" role="group" aria-label="View">${['front', 'back', 'top', 'bottom'].map((k) => `<button class="chip" data-view="${k}" aria-pressed="false">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>`;
+  const range = $('input', box); let cur = 'front';
+  const show = (k, user) => { if (user) stages.forEach((s) => $('.hint', s.el)?.remove()); cur = k; stages.forEach((s) => s.api.show(k)); const i = ORDER.indexOf(k); if (i >= 0) range.value = i; range.setAttribute('aria-valuetext', viewName(k)); $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k))); onView?.(k); };
+  range.addEventListener('input', () => show(ORDER[+range.value], true));
+  $$('[data-view]', box).forEach((b) => b.addEventListener('click', () => show(b.dataset.view, true)));
+  stages.forEach(({ el }) => {
+    let x0 = null, i0 = 6;
+    el.addEventListener('pointerdown', (e) => { if (e.target.closest('.dot')) return; x0 = e.clientX; i0 = ORDER.includes(cur) ? ORDER.indexOf(cur) : 6; el.setPointerCapture(e.pointerId); el.classList.add('drag'); });
+    el.addEventListener('pointermove', (e) => { if (x0 === null) return; const i = Math.max(0, Math.min(12, i0 - Math.round((e.clientX - x0) / 22))); if (ORDER[i] !== cur) show(ORDER[i], true); });
+    const end = () => { x0 = null; el.classList.remove('drag'); };
+    el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+  });
+  show('front');
+  return { show, get cur() { return cur; } };
+}
+
+// ---------- watch page ----------
+const BASIS = { photo: 'drawn from photos', research: 'drawn from a related watch or a description', estimate: 'an estimate' };
+const SPEC = { width_mm: ['Width', ' mm'], thickness_mm: ['Thickness', ' mm'], lug_to_lug_mm: ['Lug to lug', ' mm'], water_resistance_m: ['Water resistance', ' m'], movement: ['Movement', ''], reference: ['Reference', ''], made: ['Made', ''], glass: ['Glass', ''], weight_g: ['Weight', ' g'] };
+async function watch(slug) {
+  const idx = bySlug[slug];
+  if (!idx) return missing();
+  app.innerHTML = '<p class="load">Loading…</p>';
+  const [w, svg] = await Promise.all([detail(idx), turnSvg(idx)]);
+  if (location.hash.slice(1) !== `w-${slug}`) return;
+  const t = w.traits || {}, parts = w.parts.map((p, i) => ({ ...p, n: i + 1 }));
+  const gloss = (p) => { const n = p.name.toLowerCase(); let best = null, len = 0; Object.values(ANAT.terms).forEach((g) => g.match.forEach((m) => { if (n.includes(m) && m.length > len) { best = g; len = m.length; } })); return best; };
+  const looks = (w.lookalikes || []).filter((l) => byId[l.id]);
+  const specs = Object.entries(w.specs || {}).filter(([k, v]) => SPEC[k] && v && v.v !== undefined && v.v !== null);
+  const src = (n) => (typeof n === 'number' && w.sources[n - 1] ? ` <a href="${esc(w.sources[n - 1].url)}" aria-label="Source ${n}">[${n}]</a>` : n === 'est' ? ' (estimate)' : '');
+  const groups = G.filter((g) => g.ids.includes(w.id) && ['Lists', 'Collections', 'Type', 'Maker', 'Families'].includes(g.section));
+  const traitRows = DIFF.map(([k, n]) => [n, label(k, t[k])]).filter((r) => r[1]);
+  const feats = (t.features || []).map((f) => label('features', f)).join(', ');
+  const rv = w.review || {};
+  // the row of watches you came from (a search, a group, the candidates), else the Top 100 order
+  const seq = state.seq && state.seq.includes(w.id) ? state.seq : [...W].sort(sorters.rank).map((x) => x.id);
+  const at = seq.indexOf(w.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
+  const pager = (cls) => `<nav class="pager ${cls}" aria-label="Previous and next watch">${prev ? `<a class="chip" rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(prev.model)}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a class="chip" rel="next" href="#w-${next.slug}"><span class="pn">${esc(next.model)}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>`;
+  app.innerHTML = `<article class="stack" style="${colours(w)}">
+  <header class="wh"><p class="crumb"><a href="#browse">All watches</a> / <a href="#g-type-${w.type}">${esc(V.type[w.type])}</a>${idx.rank ? ` / No. ${idx.rank} in the Top 100` : ''}</p><h1>${esc(w.model)}</h1><p class="sub">${esc(w.brand)}, ${esc(w.year)}. ${esc(w.tagline)}</p></header>
+  ${pager('first')}
+  <div class="wgrid">
+    <section class="viewer" aria-label="Drawing you can turn">
+      <div class="stage" id="stage"></div>
+      <div class="vbar" id="ctl"></div>
+      <div class="chips"><button class="chip" id="pt" aria-pressed="false">Show the parts</button></div>
+      <div id="call" aria-live="polite"></div>
+      <p class="note">Drag the drawing or use the slider to turn it. Swipe anywhere else for the next watch. The back is ${BASIS[w.views.basis.back] || 'drawn'}; the sides are ${BASIS[w.views.basis.side] || 'drawn'}. Depth is read by eye, so treat it as close, not exact.</p>
+    </section>
+    <div class="info">
+      <section class="prose"><h2>How to recognise it</h2><p>${esc(w.summary)}</p><ul>${w.identify.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${w.version ? `<p class="note">Drawn: ${esc(w.version)}.</p>` : ''}</section>
+      ${looks.length ? `<section class="prose"><h2>Easily confused with</h2><div class="looks">${looks.map((l) => { const o = byId[l.id]; return `<div class="look"><a href="#w-${o.slug}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="${front(o)}" alt=""></a><div><p class="ln"><a href="#w-${o.slug}"><b>${esc(name(o))}</b></a><a href="#compare-${w.id}-${o.id}">Compare side by side</a></p><p>${esc(l.differs)}</p></div></div>`; }).join('')}</div>${w.also_similar?.length ? `<p class="note">Also similar, not in the atlas yet: ${w.also_similar.map(esc).join(', ')}.</p>` : ''}</section>` : ''}
+      <section class="prose"><h2>At a glance</h2><dl class="kv">${Object.entries({ Ring: w.facts.ring, Markers: w.facts.markers, Hands: w.facts.hands, 'Small dials': w.facts.small_dials, Date: w.facts.date, 'Crown and buttons': w.facts.crown_buttons }).filter(([, v]) => v && v !== 'None').map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>
+    </div>
+  </div>
+  <section class="prose"><h2>Every part</h2><p class="note">Press a number to find that part on the drawing.</p><ol class="parts">${parts.map((p) => `<li data-i="${p.n}">${p.at ? `<button aria-label="Show part ${p.n}, ${esc(p.name)}, on the drawing">${p.n}</button>` : `<span class="n" aria-hidden="true">${p.n}</span>`}<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p></li>`).join('')}</ol></section>
+  <div class="cols">
+    ${w.story ? `<section class="prose"><h2>Why it matters</h2><p>${esc(w.story)}</p></section>` : ''}
+    <section class="prose"><h2>Back and sides</h2><p>${esc(w.views.back)}</p><p>${esc(w.views.side)}</p></section>
+    ${specs.length ? `<section class="prose"><h2>Sizes and facts</h2><dl class="kv">${specs.map(([k, v]) => `<dt>${SPEC[k][0]}</dt><dd>${esc(v.v)}${SPEC[k][1]}${src(v.src)}</dd>`).join('')}</dl></section>` : ''}
+    ${traitRows.length ? `<section class="prose"><h2>What you see</h2><dl class="kv">${traitRows.map(([n, v]) => `<dt>${n}</dt><dd>${esc(v)}</dd>`).join('')}${feats ? `<dt>Features</dt><dd>${esc(feats)}</dd>` : ''}${t.country ? `<dt>Country</dt><dd>${esc(t.country)}</dd>` : ''}</dl></section>` : ''}
+    <section class="prose"><h2>Price guide</h2><p><b>${esc(w.price.range)}</b> ${esc(w.price.covers)}${w.price.estimate ? ' (estimate)' : ''}. A rough guide from ${esc(w.price.date)}.</p><p><a href="${esc(w.price.link || 'https://www.chrono24.com/search/index.htm?dosearch=true&query=' + encodeURIComponent(name(w)))}">${w.price.link ? 'Read more' : 'See live prices'}</a></p></section>
+    ${w.photo ? `<section class="prose"><h2>Photo</h2><figure class="photo"><img loading="lazy" id="ph" alt="Photo of the ${esc(name(w))}"><figcaption>${w.photo.shows ? `Shows: ${esc(w.photo.shows)}. ` : ''}Photo: <a href="${esc(w.photo.url)}">${esc(w.photo.by)}</a>, ${esc(w.photo.licence)}.</figcaption></figure></section>` : ''}
+    <section class="prose"><h2>Found in</h2><div class="glist">${groups.map((g) => `<a class="chip gl" href="#g-${g.slug}">${esc(g.name)}</a>`).join('')}</div></section>
+    <section class="prose"><h2>How sure is this page</h2>${rv.front ? `<dl class="kv"><dt>Front</dt><dd>${esc(rv.front)}</dd><dt>Other views</dt><dd>${esc(rv.views)}</dd><dt>Facts</dt><dd>${esc(rv.facts)}</dd>${rv.open?.length ? `<dt>Still open</dt><dd>${rv.open.map(esc).join(' ')}</dd>` : ''}<dt>Checked</dt><dd>${esc(rv.date)}</dd></dl>` : '<p class="note">This watch has not been through the review yet.</p>'}</section>
+    <section class="prose"><h2>Sources</h2><ol class="src">${w.sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>
+  </div>${pager('end')}</article>`;
+  if (next) detail(next).catch(() => {});
+  if (w.photo) photo(idx).then((u) => { const im = $('#ph'); if (im) im.src = u; const hd = $('.wh'); if (hd) { hd.style.setProperty('--ph', `url("${u}")`); hd.classList.add('hasph'); } });
+  const stage = $('#stage'), api = mountStage(stage, svg, idx);
+  let partsOn = false, sel = 0;
+  const dots = () => { $$('.dot', stage).forEach((d) => d.remove()); if (!partsOn || ctl.cur !== 'front') return; parts.filter((p) => p.at).forEach((p) => { const b = document.createElement('button'); b.className = 'dot'; b.textContent = p.n; b.style.left = `${p.at[0] / 2}%`; b.style.top = `${(p.at[1] - 16) / 2.48}%`; b.setAttribute('aria-label', `Part ${p.n}: ${p.name}`); b.setAttribute('aria-pressed', String(sel === p.n)); b.addEventListener('click', () => pick(p.n)); stage.append(b); }); };
+  const ctl = controls($('#ctl'), [{ el: stage, api }], () => dots());
+  const pick = (n) => { sel = n; const p = parts[n - 1], g = gloss(p); if (!partsOn) { partsOn = true; $('#pt').setAttribute('aria-pressed', 'true'); $('#pt').textContent = 'Hide the parts'; } if (ctl.cur !== 'front') ctl.show('front'); else dots(); $$('ol.parts li').forEach((li) => li.classList.toggle('sel', +li.dataset.i === n)); $('#call').innerHTML = `<div class="callout"><h3>${p.n}. ${esc(p.name)}</h3><p>${esc(p.text)}</p>${g ? `<p class="g">In general: ${esc(g.text)} <a href="#anatomy">See the anatomy page</a></p>` : ''}</div>`; };
+  $('#pt').addEventListener('click', () => { partsOn = !partsOn; $('#pt').setAttribute('aria-pressed', String(partsOn)); $('#pt').textContent = partsOn ? 'Hide the parts' : 'Show the parts'; if (partsOn && ctl.cur !== 'front') ctl.show('front'); else dots(); if (!partsOn) { $('#call').innerHTML = ''; sel = 0; $$('ol.parts li').forEach((li) => li.classList.remove('sel')); } });
+  $$('ol.parts button').forEach((b) => b.addEventListener('click', () => { pick(+b.closest('li').dataset.i); stage.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }));
+  document.title = `${name(w)} · Watch Atlas`;
+}
+
+// ---------- identify ----------
+function identify() {
+  const match = (w, picks, feats) => Object.entries(picks).every(([k, v]) => String(w.traits?.[k]) === v) && [...feats].every((f) => (w.traits?.features || []).includes(f));
+  app.innerHTML = `<div class="stack"><div><h1>What do you see?</h1><p class="lead">Pick what you can tell from the watch in front of you. The list narrows with every answer. Skip what you cannot see.</p></div>
+  <div class="idbar"><p class="status" role="status" id="st"></p><a class="btn" href="#browse" id="jump">Show them</a><button class="btn ghost" id="reset">Start again</button></div><div class="idgrid"><div class="traits" id="tr"></div><div id="res" tabindex="-1"></div></div></div>`;
+  $('#jump').addEventListener('click', (e) => { e.preventDefault(); $('#res').scrollIntoView({ block: 'start' }); $('#res').focus({ preventScroll: true }); });
+  const draw = () => {
+    const list = W.filter((w) => match(w, state.picks, state.feats)).sort(sorters.rank);
+    const count = (k, v) => W.filter((w) => match(w, { ...state.picks, [k]: v }, state.feats)).length;
+    const fcount = (f) => W.filter((w) => match(w, state.picks, new Set([...state.feats, f]))).length;
+    const used = (k) => Object.keys(V[k]).filter((v) => W.some((w) => String(w.traits?.[k]) === v));
+    const feats = Object.keys(V.features).filter((f) => W.some((w) => (w.traits?.features || []).includes(f)));
+    const sets = TRAITS.map(([k, n]) => `<fieldset><legend>${n}</legend><div class="chips">${used(k).map((v) => { const on = state.picks[k] === v, c = on ? list.length : count(k, v); return `<button class="chip" data-k="${k}" data-v="${v}" aria-pressed="${on}" ${!on && !c ? 'disabled' : ''}>${esc(label(k, v))} <small>${c}</small></button>`; }).join('')}</div></fieldset>`);
+    const extra = Object.keys(state.picks).filter((k) => !['case_shape', 'dial_colour', 'ring'].includes(k)).length + state.feats.size;
+    const idx3 = [0, 2, 4], main = sets.filter((_, i) => idx3.includes(i)), rest = sets.filter((_, i) => !idx3.includes(i));
+    $('#tr').innerHTML = main.join('') + `<details class="more" ${state.more ? 'open' : ''}><summary>More details${extra ? ` (${extra} picked)` : ''}</summary><div class="traits">${rest.join('')}<fieldset><legend>Features (pick any)</legend><div class="chips">${feats.map((f) => { const on = state.feats.has(f), c = on ? list.length : fcount(f); return `<button class="chip" data-f="${f}" aria-pressed="${on}" ${!on && !c ? 'disabled' : ''}>${esc(label('features', f))} <small>${c}</small></button>`; }).join('')}</div></fieldset></div></details>`;
+    $('#tr details').addEventListener('toggle', (e) => { state.more = e.target.open; });
+    $('#st').textContent = `${list.length} ${list.length === 1 ? 'watch fits' : 'watches fit'}.`;
+    $('#res').innerHTML = `<h2>${list.length === 1 ? 'This is probably it' : 'Candidates'}</h2>` + grid(list);
+    $$('#tr .chip').forEach((b) => b.addEventListener('click', () => { const { k, v, f } = b.dataset; if (f) { state.feats.has(f) ? state.feats.delete(f) : state.feats.add(f); } else if (state.picks[k] === v) delete state.picks[k]; else state.picks[k] = v; const key = f ? `[data-f="${f}"]` : `[data-k="${k}"][data-v="${v}"]`; draw(); $(`#tr .chip${key}`)?.focus(); }));
+  };
+  $('#reset').addEventListener('click', () => { state.picks = {}; state.feats = new Set(); draw(); });
+  draw();
+}
+
+// ---------- quiz ----------
+const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function quiz() {
+  const scopes = G.filter((g) => (['Lists', 'Type', 'Collections', 'Decade'].includes(g.section) || g.slug === state.quizScope) && g.ids.length >= 4);
+  if (!gBySlug[state.quizScope]) state.quizScope = scopes[0].slug;
+  const start = () => { const ids = gBySlug[state.quizScope].ids; state.quiz = { deck: shuffle(ids), i: 0, right: 0, done: 0, answered: null }; };
+  if (!state.quiz) start();
+  const options = (w) => { const pool = gBySlug[state.quizScope].ids.filter((i) => i !== w.id); const near = shuffle(w.look.filter((i) => byId[i])).slice(0, 2); const same = shuffle(pool.filter((i) => byId[i].type === w.type && !near.includes(i))); const rest = shuffle(pool.filter((i) => !near.includes(i) && !same.includes(i))); return shuffle([w.id, ...[...near, ...same, ...rest].slice(0, 3)]); };
+  const draw = () => {
+    const z = state.quiz, best = store.get('atlas-best') || {};
+    if (z.i >= z.deck.length) {
+      const key = state.quizScope + '-' + state.quizMode; if (!best[key] || z.right > best[key]) { best[key] = z.right; store.set('atlas-best', best); }
+      $('#qz').innerHTML = `<div class="prose"><h2>Round finished</h2><p class="score">${z.right} of ${z.done} ${state.quizMode === 'choice' ? 'right' : 'known'}</p><p class="note">Best so far in this group: ${best[key]}.</p><p><button class="btn" id="again">Play again</button></p></div>`;
+      $('#again').addEventListener('click', () => { start(); draw(); }); return;
+    }
+    const w = byId[z.deck[z.i]]; z.opts ||= options(w);
+    const head = `<p class="status" role="status">Card ${z.i + 1} of ${z.deck.length}. ${z.right} of ${z.done} ${state.quizMode === 'choice' ? 'right' : 'known'} so far.</p>`;
+    const after = `<p><b>${esc(name(w))}</b>, ${esc(w.year)}. ${esc(w.tagline)}. <a href="#w-${w.slug}">Open its page</a></p>`;
+    const body = state.quizMode === 'choice'
+      ? `<h2>Which watch is this?</h2><div class="opts">${z.opts.map((i) => `<button class="opt${z.answered ? (i === w.id ? ' right' : i === z.answered ? ' wrong' : '') : ''}" data-id="${i}" ${z.answered ? 'disabled' : ''}>${esc(name(byId[i]))}</button>`).join('')}</div>${z.answered ? `<p role="status"><b>${z.answered === w.id ? 'Right.' : 'Not this one.'}</b></p>${after}<p><button class="btn" id="next">Next watch</button></p>` : ''}`
+      : `<h2>Name this watch</h2>${z.answered ? `${after}<div class="bar"><button class="btn" id="knew">I knew it</button><button class="btn ghost" id="didnt">I did not</button></div>` : '<p><button class="btn" id="flip">Show the answer</button></p>'}`;
+    $('#qz').innerHTML = `<div class="quiz"><div class="card"><img src="${front(w)}" alt="Drawing of the watch to name"></div><div class="prose">${head}${body}</div></div>`;
+    const next = (ok) => { z.done++; if (ok) z.right++; z.i++; z.answered = null; z.opts = null; draw(); $('#qz .opt, #qz #flip, #qz #again')?.focus(); };
+    $$('#qz .opt').forEach((b) => b.addEventListener('click', () => { z.answered = +b.dataset.id; z.ok = z.answered === w.id; draw(); $('#next')?.focus(); }));
+    $('#next')?.addEventListener('click', () => next(z.ok));
+    $('#flip')?.addEventListener('click', () => { z.answered = -1; draw(); $('#knew')?.focus(); });
+    $('#knew')?.addEventListener('click', () => next(true)); $('#didnt')?.addEventListener('click', () => next(false));
+  };
+  app.innerHTML = `<div class="stack quizpage"><div><h1>Test yourself</h1><p class="lead">Every card is a drawing without a name. Wrong answers are often its lookalikes.</p></div>
+  <div class="bar"><label class="field">Watches from<select id="scope">${scopes.map((g) => `<option value="${g.slug}">${esc(g.name)} (${g.ids.length})</option>`).join('')}</select></label>
+  <div class="chips" role="group" aria-label="Kind of quiz"><button class="chip" data-mode="choice">Four choices</button><button class="chip" data-mode="cards">Flashcards</button></div></div><div id="qz"></div></div>`;
+  $('#scope').value = state.quizScope;
+  const modes = () => $$('[data-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === state.quizMode)));
+  $('#scope').addEventListener('change', (e) => { state.quizScope = e.target.value; start(); draw(); });
+  $$('[data-mode]').forEach((b) => b.addEventListener('click', () => { state.quizMode = b.dataset.mode; modes(); start(); draw(); }));
+  modes(); draw();
+}
+
+// ---------- compare ----------
+async function compare(a, b) {
+  const A = byId[a], B = byId[b];
+  if (!A || !B) return missing();
+  app.innerHTML = '<p class="load">Loading…</p>';
+  const [da, db, sa, sb] = await Promise.all([detail(A), detail(B), turnSvg(A), turnSvg(B)]);
+  if (location.hash.slice(1) !== `compare-${a}-${b}`) return;
+  const tells = [...(da.lookalikes || []).filter((l) => l.id === b), ...(db.lookalikes || []).filter((l) => l.id === a)].map((l) => l.differs);
+  const rows = [['Year', A.year, B.year], ['Type', V.type[A.type], V.type[B.type]], ...DIFF.map(([k, n]) => [n, label(k, A.traits?.[k]), label(k, B.traits?.[k])]), ['Features', (A.traits?.features || []).map((f) => label('features', f)).join(', '), (B.traits?.features || []).map((f) => label('features', f)).join(', ')], ['Width', da.specs?.width_mm?.v ? da.specs.width_mm.v + ' mm' : '', db.specs?.width_mm?.v ? db.specs.width_mm.v + ' mm' : '']].filter((r) => r[1] || r[2]);
+  const pick = (id, side) => `<label class="field">${side} watch<select data-side="${side}">${[...W].sort(sorters.maker).map((w) => `<option value="${w.id}" ${w.id === id ? 'selected' : ''}>${esc(name(w))}</option>`).join('')}</select></label>`;
+  app.innerHTML = `<div class="stack"><div><h1>Side by side</h1><p class="lead">Both drawings turn together. Rows marked ≠ differ.</p></div>
+  <div class="bar">${pick(a, 'Left')}${pick(b, 'Right')}</div>
+  <div class="cmp"><div class="prose"><h2><a href="#w-${A.slug}">${esc(name(A))}</a></h2><div class="stage" id="sa"></div></div><div class="prose"><h2><a href="#w-${B.slug}">${esc(name(B))}</a></h2><div class="stage" id="sb"></div></div></div>
+  <div class="vbar" id="ctl" style="max-width:520px"></div>
+  ${tells.length ? `<section class="prose"><h2>How to tell them apart</h2><ul>${tells.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
+  <section class="prose"><h2>Trait by trait</h2><div class="scroll"><table class="diff"><thead><tr><th scope="col">Trait</th><th scope="col">${esc(A.model)}</th><th scope="col">${esc(B.model)}</th></tr></thead><tbody>${rows.map((r) => `<tr class="${r[1] !== r[2] ? 'd' : ''}"><th scope="row">${r[0]}</th><td>${esc(r[1]) || 'not known'}</td><td>${esc(r[2]) || 'not known'}</td></tr>`).join('')}</tbody></table></div></section></div>`;
+  controls($('#ctl'), [{ el: $('#sa'), api: mountStage($('#sa'), sa, A) }, { el: $('#sb'), api: mountStage($('#sb'), sb, B) }]);
+  $$('select[data-side]').forEach((s) => s.addEventListener('change', () => { const l = $('select[data-side="Left"]').value, r = $('select[data-side="Right"]').value; location.hash = `compare-${l}-${r}`; }));
+  document.title = `${A.model} or ${B.model} · Watch Atlas`;
+}
+
+// ---------- groups, parts, about ----------
+function groups() {
+  const secs = [...new Set(G.map((g) => g.section))], big = ['Lists', 'Collections'], open = ['Type', 'Families'];
+  const card = (g) => `<a class="gcard" href="#g-${g.slug}"><span class="gpics">${g.ids.slice(0, 3).map((i) => `<img loading="lazy" src="${front(byId[i])}" alt="">`).join('')}</span><b>${esc(g.name)}</b><small>${g.ids.length} ${g.ids.length === 1 ? 'watch' : 'watches'}</small></a>`;
+  const chips = (s) => `<div class="glist">${G.filter((g) => g.section === s).map((g) => `<a class="chip gl" href="#g-${g.slug}">${esc(g.name)} <small>${g.ids.length}</small></a>`).join('')}</div>`;
+  app.innerHTML = `<div class="stack"><div><h1>Groups</h1><p class="lead">Lists are hand-picked and ordered. Collections are hand-picked. All other groups follow from what each watch looks like.</p></div>${secs.map((s) => big.includes(s) ? `<section class="gsec"><h2>${esc(s)}</h2><div class="gcards">${G.filter((g) => g.section === s).map(card).join('')}</div></section>` : open.includes(s) ? `<section class="gsec"><h2>${esc(s)}</h2>${chips(s)}</section>` : `<details class="more gsec"><summary>${esc(s)} <small>${G.filter((g) => g.section === s).length} groups</small></summary>${chips(s)}</details>`).join('')}</div>`;
+}
+function group(slug) {
+  const g = gBySlug[slug];
+  if (!g) return missing();
+  const list = g.ids.map((i) => byId[i]), ordered = g.kind === 'list';
+  app.innerHTML = `<div class="stack"><div><p class="crumb"><a href="#groups">Groups</a> / ${esc(g.section)}</p><h1>${esc(g.name)}</h1>${g.text ? `<p class="lead">${esc(g.text)}</p>` : ''}</div>
+  <div class="bar"><p class="status">${list.length} ${list.length === 1 ? 'watch' : 'watches'}${ordered ? ', in order' : ''}.</p>${list.length >= 4 ? '<button class="btn ghost" id="gq">Quiz me on these</button>' : ''}</div>${grid(ordered ? list : [...list].sort(sorters.rank), ordered ? list.map((_, i) => i + 1) : null)}</div>`;
+  $('#gq')?.addEventListener('click', () => { state.quizScope = slug; state.quiz = null; gBySlug[slug].quizzable = true; location.hash = 'quiz'; });
+  document.title = `${g.name} · Watch Atlas`;
+}
+// ---------- anatomy ----------
+function anatomy() {
+  const T = ANAT.terms;
+  const examples = (slug) => { const g = gBySlug[slug]; if (!g) return ''; return `<p class="ex">${g.ids.slice(0, 4).map((i) => `<a href="#w-${byId[i].slug}"><img loading="lazy" src="${front(byId[i])}" alt="${esc(name(byId[i]))}"></a>`).join('')}<a href="#g-${slug}">${g.ids.length === 1 ? 'The one watch' : `All ${g.ids.length} watches`} with this</a></p>`; };
+  const term = (t, n) => `<li data-t="${t.id}">${n ? `<button aria-label="Show ${esc(t.name)} on the drawing">${n}</button>` : '<span class="n" aria-hidden="true"></span>'}<div><p><b>${esc(t.name)}</b>${t.also ? ` <small>also called ${esc(t.also)}</small>` : ''}</p><p>${esc(t.text)}</p>${examples(t.group)}</div></li>`;
+  const figure = (f, k) => `<div class="anat" data-fig="${k}"><div class="figcol"><div class="fig" style="--ar:${(f.w / f.h).toFixed(4)}"><img src="${f.file}" alt="${esc(f.alt)}">${f.dots.map((d, i) => `<button class="dot" data-t="${d[0]}" style="left:${d[1]}%;top:${d[2]}%" aria-label="${esc(T[d[0]].name)}">${i + 1}</button>`).join('')}</div>${f.cap ? `<p class="note">${esc(f.cap)}</p>` : ''}<p><button class="btn ghost" data-quiz>Quiz me on these parts</button></p></div><div class="tcol"><ol class="parts tl">${f.dots.map((d, i) => term(T[d[0]], i + 1)).join('')}</ol><div class="qz" hidden aria-live="polite"></div></div></div>`;
+  let k = 0; const figs = [];
+  app.innerHTML = `<div class="stack"><div><h1>Anatomy of a watch</h1><p class="lead">Everything you can see on a watch, from the front, the side and the back. Press a dot or a name. No single watch has all of these parts.</p></div>
+  <div class="chips" role="group" aria-label="Chapters">${ANAT.chapters.map((c) => `<button class="chip" data-go="${c.id}">${esc(c.title)}</button>`).join('')}</div>
+  ${ANAT.chapters.map((c) => `<section class="chap" id="an-${c.id}" tabindex="-1"><h2>${esc(c.title)}</h2><p class="lead">${esc(c.text)}</p>${(c.figs || []).map((f) => { figs.push(f); return figure(f, k++); }).join('')}${c.rings ? `<div class="rings">${c.rings.map((x) => `<div class="term"><img src="${x.file}" alt="" loading="lazy"><h3>${esc(x.name)}</h3>${x.also ? `<small>Also called ${esc(x.also)}</small>` : ''}<p>${esc(x.text)}</p>${examples(x.group)}</div>`).join('')}</div>` : ''}${c.extra ? `<ol class="parts tl">${c.extra.map((id) => term(T[id], 0)).join('')}</ol>` : ''}</section>`).join('')}</div>`;
+  $$('[data-go]').forEach((b) => b.addEventListener('click', () => { const el = $(`#an-${b.dataset.go}`); el.scrollIntoView({ block: 'start' }); el.focus({ preventScroll: true }); }));
+  $$('.anat').forEach((box) => {
+    const f = figs[+box.dataset.fig], list = $('.tl', box), qz = $('.qz', box), qb = $('[data-quiz]', box); let quiz = null;
+    const select = (id) => { $$('.dot', box).forEach((d) => d.setAttribute('aria-pressed', String(d.dataset.t === id))); $$('li', list).forEach((li) => li.classList.toggle('sel', li.dataset.t === id)); };
+    const ask = () => {
+      if (quiz.i >= quiz.order.length) { qz.innerHTML = `<div class="callout"><h3>Done</h3><p class="score">${quiz.right} of ${quiz.order.length} at the first try</p><div class="bar"><button class="btn" data-again>Again</button><button class="btn ghost" data-stop>Back to the names</button></div></div>`; return; }
+      qz.innerHTML = `<div class="callout"><p class="status">Part ${quiz.i + 1} of ${quiz.order.length}</p><h3>Press the dot for: ${esc(T[quiz.order[quiz.i]].name)}</h3><p>${quiz.msg || 'Look at the drawing and press the matching dot.'}</p><div class="bar"><button class="btn ghost" data-stop>Stop the quiz</button></div></div>`;
+    };
+    const start = () => { quiz = { order: shuffle([...new Set(f.dots.map((d) => d[0]))]), i: 0, right: 0, missed: false, msg: '' }; box.classList.add('quiz'); list.hidden = true; qz.hidden = false; qb.hidden = true; select(''); ask(); };
+    const stop = () => { quiz = null; box.classList.remove('quiz'); list.hidden = false; qz.hidden = true; qb.hidden = false; $$('.dot', box).forEach((d) => d.classList.remove('ok')); };
+    qb.addEventListener('click', start);
+    qz.addEventListener('click', (e) => { if (e.target.closest('[data-stop]')) stop(); else if (e.target.closest('[data-again]')) { $$('.dot', box).forEach((d) => d.classList.remove('ok')); start(); } });
+    $$('.dot', box).forEach((d) => d.addEventListener('click', () => {
+      if (!quiz) { select(d.dataset.t); $(`li[data-t="${d.dataset.t}"]`, list)?.scrollIntoView({ block: 'nearest' }); return; }
+      if (quiz.i >= quiz.order.length) return;
+      if (d.dataset.t === quiz.order[quiz.i]) { if (!quiz.missed) quiz.right++; d.classList.add('ok'); quiz.i++; quiz.missed = false; quiz.msg = 'Right. Next one.'; } else { quiz.missed = true; quiz.msg = `That is the ${esc(T[d.dataset.t].name.toLowerCase())}. Try again.`; }
+      ask();
+    }));
+    $$('li button', list).forEach((b) => b.addEventListener('click', () => { select(b.closest('li').dataset.t); $('.fig', box).scrollIntoView({ block: 'nearest' }); }));
+  });
+  document.title = 'Anatomy of a watch · Watch Atlas';
+}
+function about() {
+  const cr = W.filter((w) => w.credit);
+  app.innerHTML = `<div class="stack"><div><h1>About this atlas</h1><p class="lead">A reference for learning to recognise watches by their shape, not by the name on the dial.</p></div><div class="cols">
+  <section class="prose"><h2>The drawings</h2><p>Every watch is drawn by the same rules. Shape and proportions come first, then the ring, the dial layout, the markers, the hands and the band. Colours stay close to the real watch.</p><p>No drawing carries a logo or a name. Where a name stood, there is a plain bar. Words that describe a function, such as a scale or AUTOMATIC, may stay.</p><p>Simplified is fine. Wrong is not.</p></section>
+  <section class="prose"><h2>The views</h2><p>Each watch is described once as a small 3D model. The side, top, bottom and turned views are worked out from it, so all sizes agree. The back is drawn by hand.</p><p>Most photos of watches are taken at an angle, so depth is judged by eye. Each watch page says what was drawn from photos and what was estimated, and what is still uncertain.</p></section>
+  <section class="prose"><h2>The facts</h2><p>Sizes carry the number of their source. Prices are rough guides with a date. The Top 100 ranking is an editorial judgement, not an official one.</p><p>Texts were written with help from AI and checked against the listed sources. Mistakes are still possible.</p></section>
+  <section class="prose"><h2>Adding watches</h2><p>Each watch lives in its own folder with its drawings, its model and one file of facts. A new watch is researched, drawn, described, and then reviewed by someone who did not draw it. A script checks the rest. The steps are in the repository under tools.</p></section>
+  <section class="prose"><h2>Names and rights</h2><p>Watch Atlas is independent and not connected to any watch maker. Maker and model names are used only to say which watch is meant and belong to their owners.</p></section></div>
+  <section class="prose"><h2>Photo credits</h2><div class="credits">${cr.map((w) => `<p>${esc(name(w))}: <a href="${esc(w.credit[2])}">${esc(w.credit[0])}</a>, ${esc(w.credit[1])}</p>`).join('')}</div></section></div>`;
+}
+function missing() { app.innerHTML = '<div class="stack"><h1>Not found</h1><p class="lead">That page does not exist. <a href="#browse">See all watches</a>.</p></div>'; }
+
+// ---------- moving between watches: swipe sideways (not on the drawing, which turns), or the arrow keys ----------
+const step = (rel) => { const a = $(`.pager.first a[rel="${rel}"]`); if (a) location.hash = a.getAttribute('href').slice(1); };
+let sw = null;
+app.addEventListener('touchstart', (e) => { sw = null; if (e.touches.length !== 1 || !$('.pager', app) || e.target.closest('.stage, input, select, .scroll, .dot')) return; sw = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() }; }, { passive: true });
+app.addEventListener('touchend', (e) => { if (!sw) return; const t = e.changedTouches[0], dx = t.clientX - sw.x, dy = t.clientY - sw.y; if (Math.abs(dx) > 70 && Math.abs(dx) > 2.2 * Math.abs(dy) && Date.now() - sw.t < 700) step(dx < 0 ? 'next' : 'prev'); sw = null; }, { passive: true });
+addEventListener('keydown', (e) => { if (e.altKey || e.ctrlKey || e.metaKey || !$('.pager', app) || e.target.closest('input, select, textarea, button, a')) return; if (e.key === 'ArrowRight') step('next'); if (e.key === 'ArrowLeft') step('prev'); });
+// a watch opened from a grid remembers that grid, so next and previous follow what you were looking at
+app.addEventListener('click', (e) => { const t = e.target.closest('.grid a.tile'); if (t) state.seq = $$('a.tile', t.parentElement).map((a) => bySlug[a.getAttribute('href').slice(3)]?.id).filter(Boolean); });
+
+// ---------- routing ----------
+let first = true;
+function route() {
+  const r = location.hash.slice(1) || 'browse';
+  document.title = 'Watch Atlas';
+  const nav = r.startsWith('w-') || r.startsWith('compare-') ? 'browse' : r.startsWith('g-') ? 'groups' : r === 'parts' ? 'anatomy' : r;
+  $$('[data-nav]').forEach((a) => (a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  const cmp = r.match(/^compare-(\d+)-(\d+)$/);
+  if (r === 'browse') browse(); else if (r === 'identify') identify(); else if (r === 'quiz') quiz(); else if (r === 'groups') groups();
+  else if (r === 'anatomy' || r === 'parts') anatomy(); else if (r === 'about') about(); else if (r.startsWith('w-')) watch(r.slice(2));
+  else if (r.startsWith('g-')) group(r.slice(2)); else if (cmp) compare(+cmp[1], +cmp[2]); else missing();
+  if (!first) { scrollTo(0, 0); app.focus({ preventScroll: true }); }
+  first = false;
+}
+async function boot() {
+  try {
+    [W, G, V, ANAT] = await Promise.all(['data/watches.json', 'data/groups.json', 'data/vocab.json', 'anatomy.json'].map((u) => fetch(u).then((r) => r.json())));
+  } catch (e) { app.innerHTML = '<p class="load">The watch data could not be loaded. Reload the page to try again.</p>'; return; }
+  if (BUNDLE) { const f = await fetch('fronts.json').then((r) => r.json()); Object.entries(f).forEach(([id, svg]) => { fronts[id] = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })); }); }
+  W.forEach((w) => { byId[w.id] = w; bySlug[w.slug] = w; w.hay = plain(w.hay); });
+  G.forEach((g) => { gBySlug[g.slug] = g; });
+  addEventListener('hashchange', route); route();
+}
+boot();

@@ -1,0 +1,58 @@
+"""Quality gate. python3 tools/check.py [29 30 ...]  (no numbers = all). Exit code 1 when a watch fails."""
+import json,os,re,sys
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));V=json.load(open(f'{R}/vocab.json'))
+ONE=['case_shape','case_colour','material','dial_colour','display','ring','markers','hands','band','band_colour','movement']
+SPEC=['width_mm','thickness_mm','lug_to_lug_mm','water_resistance_m','movement','reference','made','glass','weight_g']
+ids={int(d) for d in os.listdir(f'{R}/watches') if d.isdigit()}
+def check(n):
+    E=[];d=f'{R}/watches/{n:03d}'
+    try:w=json.load(open(f'{d}/watch.json'))
+    except Exception as e:return [f'watch.json does not parse: {e}']
+    for f in('front.svg','back.svg','model.py'):
+        if not os.path.exists(f'{d}/{f}'):E.append(f'missing {f}')
+    if w.get('type') not in V['type']:E.append('type not in vocab')
+    t=w.get('traits') or {}
+    for k in ONE:
+        if t.get(k) not in V[k]:E.append(f'traits.{k}: {t.get(k)!r} is not in vocab.json')
+    if str(t.get('small_dials')) not in V['small_dials']:E.append('traits.small_dials must be 0 to 4')
+    if not isinstance(t.get('features'),list) or any(x not in V['features'] for x in t.get('features',[])):E.append('traits.features: list of words from vocab.json')
+    if not t.get('country'):E.append('traits.country missing')
+    if any(c not in V['collections'] for c in w.get('collections',[])):E.append('collections: only words from vocab.json')
+    P=w.get('parts',[]);at=[p for p in P if p.get('at')]
+    if len(at)<8:E.append(f'only {len(at)} parts have a position (at), need 8')
+    for p in at:
+        if not(isinstance(p['at'],list) and len(p['at'])==2 and 0<=p['at'][0]<=200 and 0<=p['at'][1]<=280):E.append(f'part {p["name"]}: at must be [x,y] inside 200 x 280')
+    if any(not p.get('text') for p in P):E.append('a part has no text')
+    S=w.get('sources',[]);ns=len(S)
+    if ns<2 or any(not str(s.get('url','')).startswith('http') or not s.get('title') for s in S):E.append('need at least 2 sources, each with title and url')
+    sp=w.get('specs',{})
+    for k,v in sp.items():
+        if k not in SPEC:E.append(f'specs.{k} is not a known spec');continue
+        if not(isinstance(v,dict) and 'v' in v and (v.get('src')=='est' or (isinstance(v.get('src'),int) and 1<=v['src']<=ns))):E.append(f'specs.{k} must be {{"v": value, "src": source number or "est"}}')
+    if 'width_mm' not in sp:E.append('specs.width_mm missing')
+    words=len(re.findall(r"[\w’'-]+",w.get('story','')))
+    if not 80<=words<=150:E.append(f'story has {words} words, need 80 to 150')
+    txt=json.dumps(w,ensure_ascii=False)
+    if '—' in txt:E.append('no em dashes in text')
+    if len(w.get('identify',[]))!=3:E.append('identify needs exactly 3 points')
+    L=w.get('lookalikes',[])
+    if not 1<=len(L)<=4:E.append('lookalikes: 1 to 4')
+    for l in L:
+        if l.get('id') not in ids or l.get('id')==n or not l.get('differs'):E.append(f'lookalike {l.get("id")}: must be another watch in the set, with "differs"')
+    ph=w.get('photo')
+    if ph and not ph.get('licence_checked'):E.append('photo licence not checked')
+    if ph and not os.path.exists(f'{d}/{ph["file"]}'):E.append('photo file missing')
+    r=w.get('review',{})
+    for k in('front','views','facts','by','date'):
+        if not r.get(k):E.append(f'review.{k} empty')
+    brand=[b.lower() for b in re.findall(r'[A-Za-zÀ-ÿ]{4,}',w['brand'])]
+    for f in('front.svg','back.svg'):
+        if os.path.exists(f'{d}/{f}'):
+            for x in re.findall(r'>([^<>]+)<',open(f'{d}/{f}').read()):
+                if any(b in x.lower() for b in brand):E.append(f'{f} contains the name "{x.strip()}"')
+    return E
+if __name__=='__main__':
+    ns=[int(a) for a in sys.argv[1:]] or sorted(ids);bad=0
+    for n in ns:
+        E=check(n);bad+=bool(E);print(f'{n:03d}','ok' if not E else '\n    '+'\n    '.join(E))
+    print(f'{len(ns)-bad} of {len(ns)} pass');sys.exit(1 if bad else 0)

@@ -1,0 +1,262 @@
+{
+ "id": 14,
+ "slug": "seiko-astron",
+ "brand": "Seiko",
+ "model": "Astron",
+ "year": "1969",
+ "type": "electronic",
+ "tagline": "The first quartz wristwatch on sale",
+ "family": "",
+ "version": "Quartz Astron 35SQ, 1969, 18k yellow gold",
+ "summary": "A gold cushion-shaped watch from 1969, the first quartz wristwatch on sale. The wide case has a hand-cut, bark-like surface, and a thin polished ring frames the round dial. The dial is pale champagne with slim markers. The strap is dark brown crocodile leather.",
+ "identify": [
+  "Gold cushion case with a rough, hand-cut surface and a smooth ring.",
+  "Champagne dial with only slim bars, and no date.",
+  "Easy to mix up with other gold cushion watches from around 1970. The cut surface is the clue."
+ ],
+ "facts": {
+  "ring": "Thin, smooth, polished gold",
+  "markers": "Slim gold bars, black line, two at 12",
+  "hands": "Gold sticks with a black line",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small crown at 3"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Yellow gold cushion: curved sides, wide corners that end as lugs, and a cut-out for the strap. Covered in short cut lines.",
+   "at": [
+    46,
+    100
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A thin, smooth, polished gold ring. It stands out from the rough case. No scale.",
+   "at": [
+    100,
+    201
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Round, set just inside the ring.",
+   "at": [
+    141,
+    181
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Pale champagne with very fine upright lines.",
+   "at": [
+    114,
+    156
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Below 12, a plain gold bar and a longer dark bar for the two names. A tiny gold bar above 6 for the small emblem.",
+   "at": [
+    100,
+    116.5
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A small dark dot for each minute, level with the outer ends of the markers.",
+   "at": [
+    58,
+    170
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Slim gold bars with a black line down the middle. Two side by side at 12. No numerals.",
+   "at": [
+    144,
+    140
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Straight, slim gold stick with a black centre line.",
+   "at": [
+    86,
+    131
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, longer. It almost reaches the dots.",
+   "at": [
+    122,
+    124
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Very thin and dark, from the centre, with a short tail. It moves once per second.",
+   "at": [
+    84,
+    158
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged gold crown at 3. No buttons.",
+   "at": [
+    175,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Dark brown crocodile leather with large scales in the middle and small ones at the sides. No bright stitching.",
+   "at": [
+    100,
+    40
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Straight strap end on a pin, inside a cut-out between the wide corners. A narrow open gap shows the pin.",
+   "at": [
+    100,
+    70
+   ]
+  }
+ ],
+ "views": {
+  "back": "A gold back with a round flat middle. A thick round battery cover sits off centre, at the lower left, and has two small holes for a tool. Above it are the word BATT and a few lines of engraving.",
+  "side": "The case is flat like a lens and gets thin at the lugs. A straight polished ring stands on top, and the battery cover sticks out at the back. The thickness is worked out from photos. The small crown at 3 lies close to the case.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "cushion",
+  "case_colour": "yellow-gold",
+  "material": "yellow-gold",
+  "dial_colour": "cream",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "bars",
+  "hands": "baton",
+  "small_dials": 0,
+  "features": [],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "quartz",
+  "country": "Japan"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 36,
+   "src": "est"
+  },
+  "thickness_mm": {
+   "v": 11,
+   "src": "est"
+  },
+  "movement": {
+   "v": "Quartz, 8,192 Hz",
+   "src": 3
+  },
+  "reference": {
+   "v": "35SQ",
+   "src": 3
+  },
+  "made": {
+   "v": "From December 1969, about 100 pieces",
+   "src": 3
+  }
+ },
+ "story": "On 25 December 1969 Seiko put the Quartz Astron on sale in Tokyo. It was the first quartz wristwatch that anyone could buy. A team at Suwa Seikosha, now Seiko Epson, had worked towards it for about ten years. Inside, a tiny quartz crystal swings 8,192 times a second and a very small stepping motor moves the hands. Seiko claimed the watch kept time to within five seconds a month. Only about 100 were made, in gold, at 450,000 yen each. That was roughly the price of a Toyota Corolla. Seiko later opened most of its quartz patents to others. As prices fell, quartz watches spread everywhere, and by the late 1970s Swiss watchmaking was in what is now called the Quartz Crisis.",
+ "lookalikes": [
+  {
+   "id": 72,
+   "differs": "The Golden Ellipse is a thin, smooth gold oval with a blue dial."
+  },
+  {
+   "id": 34,
+   "differs": "The Constellation is round, with four separate bent lugs and arrowhead markers."
+  },
+  {
+   "id": 9,
+   "differs": "The Calatrava is round and plain, with a small seconds dial at 6."
+  }
+ ],
+ "price": {
+  "range": "€5,000–15,000",
+  "covers": "1969 original",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "",
+  "by": "Deutsches-uhrenmuseum",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Seiko_Astron.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Seiko: 1969 Quartz Astron 50th anniversary edition",
+   "url": "https://www.seikowatches.com/global-en/products/astron/special/50th_35sq/"
+  },
+  {
+   "title": "SJX: Seiko marks 50 years of the Quartz Astron",
+   "url": "https://watchesbysjx.com/2019/10/seiko-quartz-astron-50th-anniversary-sbxd002.html"
+  },
+  {
+   "title": "Smithsonian: Seiko Astron",
+   "url": "https://www.si.edu/object/nmah_1204788"
+  },
+  {
+   "title": "Plus9Time, Seiko Astron 35SQ number 0001, seen from all sides",
+   "url": "https://www.plus9time.com/blog/2024/12/28/worlds-first-quartz-watch-up-for-auction-seiko-astron-35sq"
+  },
+  {
+   "title": "Smithsonian, Seiko Quartz Astron",
+   "url": "https://www.si.edu/object/nmah_1204788"
+  },
+  {
+   "title": "Wikipedia: Astron (wristwatch)",
+   "url": "https://en.wikipedia.org/wiki/Astron_(wristwatch)"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change.",
+  "facts": "Launch date, price, number made, accuracy and quartz frequency checked on the Smithsonian and Wikipedia pages. Gold case and dial details checked on Seiko's page. Photo author and licence confirmed on Wikimedia Commons.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "No opened source gives the size of the 1969 watch. Width and thickness are estimates from photos.",
+   "The corners of the case are drawn a little rounder and wider than on the photo of watch number 0001.",
+   "The strap is not original to any photo. The watch in the photos has no strap."
+  ]
+ },
+ "collections": [
+  "first-of-kind"
+ ],
+ "also_similar": [
+  "Seiko Astron GPS Solar",
+  "Omega Electroquartz"
+ ]
+}

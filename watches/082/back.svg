@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" ><g transform="translate(200 0) scale(-1 1)"><rect x="63.5" y="-6" width="73" height="72" fill="#6d4229" stroke="#15171c" stroke-width="2" />
+<rect x="63.5" y="214" width="73" height="72" fill="#6d4229" stroke="#15171c" stroke-width="2" /></g>
+<path d="M63.5 228V290H136.5V228Z" fill="#d8cbb0" stroke="#15171c" stroke-width="1" stroke-linejoin="round" />
+<path d="M68.5 232V290M131.5 232V290" fill="none" stroke="#a08a66" stroke-width="1.1" stroke-linejoin="round" stroke-dasharray="3.5 2.4"/>
+<path d="M63.5 52V-10H136.5V52Z" fill="#d8cbb0" stroke="#15171c" stroke-width="1" stroke-linejoin="round" />
+<path d="M68.5 48V-10M131.5 48V-10" fill="none" stroke="#a08a66" stroke-width="1.1" stroke-linejoin="round" stroke-dasharray="3.5 2.4"/>
+
+<g transform="translate(200 0) scale(-1 1)"><path transform="translate(100 140) scale(1 1)" d="M38 58V82Q38 86 42 86Q48 85 51 77Q54 64 60 38Z" fill="#c5cacf" stroke="#15171c" stroke-width="2" />
+<path transform="translate(100 140) scale(1 -1)" d="M38 58V82Q38 86 42 86Q48 85 51 77Q54 64 60 38Z" fill="#c5cacf" stroke="#15171c" stroke-width="2" />
+<path transform="translate(100 140) scale(-1 1)" d="M38 58V82Q38 86 42 86Q48 85 51 77Q54 64 60 38Z" fill="#c5cacf" stroke="#15171c" stroke-width="2" />
+<path transform="translate(100 140) scale(-1 -1)" d="M38 58V82Q38 86 42 86Q48 85 51 77Q54 64 60 38Z" fill="#c5cacf" stroke="#15171c" stroke-width="2" />
+<g transform="rotate(60 100 140)"><rect x="97" y="58.500" width="6" height="12" fill="#a4aab0" stroke="#15171c" stroke-width="1.4" /><rect x="92.500" y="54.500" width="15" height="6.500" rx="1" fill="#cfd3d7" stroke="#15171c" stroke-width="2" /></g>
+<g transform="rotate(120 100 140)"><rect x="97" y="58.500" width="6" height="12" fill="#a4aab0" stroke="#15171c" stroke-width="1.4" /><rect x="92.500" y="54.500" width="15" height="6.500" rx="1" fill="#cfd3d7" stroke="#15171c" stroke-width="2" /></g>
+<rect x="171" y="131" width="13" height="18" rx="2" fill="#cfd3d7" stroke="#15171c" stroke-width="2" />
+<path d="" fill="none" stroke="#15171c" stroke-width="1" />
+<path d="M174 134.500H183.500M174 138.200H183.500M174 141.800H183.500M174 145.500H183.500" fill="none" stroke="#15171c" stroke-width="0.8" /></g>
+<circle cx="100" cy="140" r="73" fill="#c5cacf" stroke="#15171c" stroke-width="1.8" />
+<circle cx="100" cy="140" r="71.3" fill="#dfe2e5" stroke="#15171c" stroke-width="0.9" />
+<circle cx="100" cy="140" r="68" fill="#dfe2e5" stroke="#15171c" stroke-width="1.2" />
+<circle cx="100" cy="140" r="62" fill="#eceef0" stroke="#6f757b" stroke-width="0.8" />
+
+</svg>

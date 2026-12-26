@@ -1,0 +1,268 @@
+{
+ "id": 1,
+ "slug": "rolex-submariner",
+ "brand": "Rolex",
+ "model": "Submariner",
+ "year": "1953",
+ "type": "dive",
+ "tagline": "The template nearly every dive watch still follows",
+ "family": "submariner",
+ "version": "Early 1950s type with pencil hands, steel, probably ref. 6204 or 6205",
+ "summary": "A round steel dive watch with a black turning ring and a black dial. The markers and hands are cream and gold with age. The hands are plain pencil shapes, and the small crown has no guards beside it. It sits on a three-row steel bracelet.",
+ "identify": [
+  "Black dive ring, pencil hands and a small crown with no guards",
+  "Later versions have crown guards, a disc on the hour hand and often a date",
+  "Close to early Tudor dive watches, which look almost the same"
+ ],
+ "facts": {
+  "ring": "Dive scale, 10 to 50, all bars, no minute lines",
+  "markers": "Dots, bars at 3, 6 and 9, triangle at 12",
+  "hands": "Pencil shape, gold colour, thin seconds with dot",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small crown at 3, no guards"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round steel case. The sides run in straight lines from the ring to four long, wide lugs. The left and right sides match.",
+   "at": [
+    55,
+    62
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Black turning ring with a finely notched steel edge. Silver 10, 20, 30, 40 and 50 turn with the ring, with short silver bars halfway between. There are no single minute lines.",
+   "at": [
+    152,
+    171
+   ]
+  },
+  {
+   "name": "Ring marker",
+   "text": "Silver triangle at 12 that points down, with one small dot inside.",
+   "at": [
+    100,
+    76
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Domed glass with a pale rim around the dial. No magnifier.",
+   "at": [
+    61,
+    179
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Plain black, flat, with no pattern.",
+   "at": [
+    122,
+    160
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Three thin bars stand in for the printed lines: two cream ones under the triangle at 12, and a dim grey one above 6. The real watch also has a small emblem under the triangle.",
+   "at": [
+    100,
+    164
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Thin gold circle at the edge, with fine gold lines pointing inward and a thicker cream line at each hour.",
+   "at": [
+    136,
+    176
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Eight round cream dots, long bars at 3, 6 and 9, and a large triangle at 12 that points down. All have thin gold edges.",
+   "at": [
+    61,
+    140
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Gold with cream paint. Straight sides and a pointed tip, like a pencil. It has no disc.",
+   "at": [
+    82,
+    126
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same pencil shape, longer and a little slimmer. It reaches the minute track. A large round gold cap covers the centre.",
+   "at": [
+    125,
+    120
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Very thin gold hand from the centre, with a small cream dot close to the tip.",
+   "at": [
+    80,
+    162
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One small ridged steel crown at 3 on a short neck. There are no guards and no buttons.",
+   "at": [
+    179,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Steel bracelet with three rows. The wide middle row is offset from the two outer rows. It narrows a little.",
+   "at": [
+    100,
+    25
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "A solid end piece fills the space between the lugs and follows the curve of the ring.",
+   "at": [
+    100,
+    58
+   ]
+  }
+ ],
+ "views": {
+  "back": "Solid steel back that screws down, with a finely fluted edge all around. Inside the flutes is a sloped polished ring and a flat brushed centre. There is no visible lettering.",
+  "side": "Probably about 12.5 mm thick with the glass, which is an estimate. The case side is one long piece that runs into the lugs, with a small pin hole near each tip. The crown at 3 has no guards, and the ring has a finely notched edge.",
+  "basis": {
+   "back": "research",
+   "side": "research"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "dive-scale",
+  "markers": "mixed",
+  "hands": "pencil",
+  "small_dials": 0,
+  "features": [
+   "turning-ring",
+   "screw-down-crown"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 37,
+   "src": 4
+  },
+  "thickness_mm": {
+   "v": 12.5,
+   "src": "est"
+  },
+  "water_resistance_m": {
+   "v": 100,
+   "src": 4
+  },
+  "movement": {
+   "v": "Automatic, calibre A260",
+   "src": 4
+  },
+  "reference": {
+   "v": "6204 or 6205",
+   "src": 4
+  },
+  "made": {
+   "v": "About 1953 to 1955",
+   "src": 1
+  }
+ },
+ "story": "Rolex put the Submariner into production in 1953 and showed it at the Basel fair in 1954. Sotheby’s describes it as one of three black-dialled steel sport watches that Rolex launched in 1953, and as a tough dive watch sold to hobby divers as well as professionals. The first ones, references 6204 and 6205, had a 37 mm case, a screw-down crown, a black turning ring to time a dive and straight pencil hands. They were rated to 100 metres. Shoulders beside the crown, the disc on the hour hand and the date all came later, and those later versions are the ones most people know. Sean Connery wore a Submariner as James Bond in his first four films. That was a later reference, the 6538.",
+ "lookalikes": [
+  {
+   "id": 39,
+   "differs": "The Tudor drawn here has two pointed guards beside the crown and a ring faded to blue-grey; this watch has no guards."
+  },
+  {
+   "id": 10,
+   "differs": "The GMT-Master has a blue and red ring with 24-hour numbers, a red extra hand and a date under a lens."
+  },
+  {
+   "id": 38,
+   "differs": "The Sea-Dweller has a date at 3, guards beside the crown and an hour hand with a disc."
+  },
+  {
+   "id": 87,
+   "differs": "The Seamaster 300 has numerals at 3, 6 and 9 and broad sword hands."
+  }
+ ],
+ "price": {
+  "range": "€9,950–16,000",
+  "covers": "new to pre-owned, steel",
+  "estimate": false,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Reference 6205 small crown Submariner, Sotheby’s",
+   "url": "https://www.sothebys.com/en/buy/auction/2022/important-watches-3/reference-6205-small-crown-submariner-a-stainless"
+  },
+  {
+   "title": "The Rolex Submariner: A Complete Collector’s Guide, Sotheby’s",
+   "url": "https://www.sothebys.com/en/articles/how-to-start-collecting-the-rolex-submariner"
+  },
+  {
+   "title": "European Watch Company, Submariner 5508, a close later relative",
+   "url": "https://www.europeanwatch.com/watch/rolex-5508-5508-submariner-ss-glossy-black-gilt-dial-circa-1959-69229"
+  },
+  {
+   "title": "Rolex Submariner, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rolex_Submariner"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. The photos of the back and side are of a ref. 5508, a close later relative, so the basis stays research.",
+  "facts": "Launch year, first references, 37 mm case, 100 m rating, calibre and pencil hands checked on Wikipedia and Sotheby’s. Photo licence checked on Commons.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "No straight back or side photo of a ref. 6204 or 6205 found; the views follow a ref. 5508.",
+   "Thickness is an estimate.",
+   "Sotheby’s gives 38 mm for a ref. 6205, Wikipedia 37 mm.",
+   "The Commons photo looks like a picture taken from a printed page, although it is marked as the uploader’s own work.",
+   "Photo removed before publication: the Commons upload looked like a picture of a printed page or a press shot."
+  ]
+ },
+ "collections": [
+  "screen"
+ ],
+ "also_similar": [
+  "Rolex Submariner Date",
+  "Rolex Turn-O-Graph"
+ ]
+}

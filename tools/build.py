@@ -1,0 +1,72 @@
+"""Builds the website into docs/ from watches/, groups/, vocab.json and site/.  python3 tools/build.py"""
+import json,os,re,shutil,sys
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));OUT=f'{R}/docs' if '--pack' not in sys.argv else os.path.join(os.path.dirname(R),'pv')
+V=json.load(open(f'{R}/vocab.json'))
+def clean(d):
+    if os.path.exists(d):shutil.rmtree(d)
+    os.makedirs(d)
+def prefix(svg,p):
+    svg=re.sub(r'\bid="',f'id="{p}',svg);svg=re.sub(r'url\(#',f'url(#{p}',svg);return re.sub(r'href="#',f'href="#{p}',svg)
+def main():
+    clean(OUT);os.makedirs(f'{OUT}/data/w');open(f'{OUT}/.nojekyll','w').write('')
+    shutil.copytree(f'{R}/site',OUT,dirs_exist_ok=True)
+    W=[]
+    for d in sorted(os.listdir(f'{R}/watches')):
+        if not d.isdigit():continue
+        w=json.load(open(f'{R}/watches/{d}/watch.json'));src=f'{R}/watches/{d}';dst=f'{OUT}/img/{w["slug"]}';os.makedirs(dst)
+        shutil.copy(f'{src}/front.svg',dst)
+        w['turn']=os.path.exists(f'{src}/turn.svg')
+        if w['turn']:open(f'{dst}/turn.svg','w').write(prefix(open(f'{src}/turn.svg').read(),f'w{w["id"]}_'))
+        if w.get('photo'):shutil.copy(f'{src}/{w["photo"]["file"]}',f'{dst}/photo.jpg')
+        W.append(w)
+    by={w['id']:w for w in W};G=[]
+    def add(section,slug,name,text,ids,kind='trait',order=False):
+        ids=[i for i in ids if i in by]
+        if ids:G.append(dict(slug=slug,kind=kind,section=section,name=name,text=text,ids=ids if order else sorted(ids)))
+    for f in sorted(os.listdir(f'{R}/groups')):
+        g=json.load(open(f'{R}/groups/{f}'))
+        add('Lists' if g['kind']=='list' else 'Collections',g['slug'],g['name'],g.get('text',''),g['watches'],g['kind'],g['kind']=='list')
+    rank={i:n for n,i in enumerate(next((g['ids'] for g in G if g['slug']=='top-100'),[]),1)}
+    T=lambda w,k:(w.get('traits') or {}).get(k)
+    for k,n in V['collections'].items():add('Collections','c-'+k,n,'',[w['id'] for w in W if k in w.get('collections',[])],'collection')
+    for k,n in V['type'].items():add('Type','type-'+k,n,'',[w['id'] for w in W if w['type']==k])
+    slug=lambda t:re.sub(r'[^a-z0-9]+','-',t.lower().replace('ö','o').replace('é','e').replace('è','e')).strip('-')
+    for b in sorted({w['brand'] for w in W}):
+        ids=[w['id'] for w in W if w['brand']==b]
+        if len(ids)>1:add('Maker','maker-'+slug(b),b,'',ids)
+    dec=lambda y:'Before 1930' if y<1930 else 'Since 2010' if y>=2010 else f'{y//10*10}s'
+    yr=lambda w:int(re.search(r'\d{4}',str(w['year'])).group())
+    for n in ['Before 1930']+[f'{y}s' for y in range(1930,2010,10)]+['Since 2010']:add('Decade','decade-'+slug(n),n,'',[w['id'] for w in W if dec(yr(w))==n])
+    for c in sorted({T(w,'country') for w in W if T(w,'country')}):add('Country','country-'+slug(c),c,'',[w['id'] for w in W if T(w,'country')==c])
+    for sec,key in(('Case shape','case_shape'),('Ring','ring'),('Hour markers','markers'),('Band','band'),('Movement','movement')):
+        for k,n in V[key].items():add(sec,f'{key.replace("_","-")}-{k}',n.split(' (')[0],'',[w['id'] for w in W if T(w,key)==k])
+    for k,n in V['features'].items():
+        ids=[w['id'] for w in W if k in (T(w,'features') or [])]
+        if len(ids)>2:add('Feature','feature-'+k,n,'',ids)
+    for f in sorted({w.get('family') for w in W if w.get('family')}):
+        ids=[w['id'] for w in W if w.get('family')==f]
+        if len(ids)>1:add('Families','family-'+f,f.replace('-',' ').title()+' family','Versions and descendants of one model line.',ids,'family')
+    slugs=[g['slug'] for g in G];assert len(slugs)==len(set(slugs)),'two groups share a slug'
+    lab=lambda k,v:V[k].get(str(v),'').split(' (')[0] if v is not None else ''
+    idx=[]
+    for w in W:
+        t=w.get('traits') or {}
+        hay=' '.join([w['brand'],w['model'],str(w['year']),V['type'][w['type']],w['tagline'],w['summary'],w.get('version','')]+[str(x) for x in w['facts'].values()]+[p['name']+' '+p['text'] for p in w['parts']]+[lab(k,t.get(k)) for k in('case_shape','dial_colour','ring','markers','hands','band','movement')]+[V['features'].get(x,'') for x in t.get('features',[])]+[t.get('country','')]+w.get('identify',[]))
+        idx.append(dict(id=w['id'],slug=w['slug'],brand=w['brand'],model=w['model'],year=w['year'],y=yr(w),type=w['type'],tagline=w['tagline'],rank=rank.get(w['id']),traits=t,look=[l['id'] for l in w.get('lookalikes',[])],credit=[w['photo']['by'],w['photo']['licence'],w['photo']['url']] if w.get('photo') else None,hay=hay.lower()))
+        json.dump(w,open(f'{OUT}/data/w/{w["slug"]}.json','w'),ensure_ascii=False)
+    open(f'{OUT}/data/watches.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in idx)+'\n]')
+    open(f'{OUT}/data/groups.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in G)+'\n]')
+    json.dump(V,open(f'{OUT}/data/vocab.json','w'),ensure_ascii=False)
+    if '--pack' in sys.argv:  # few files: for a preview where every file has to be listed by hand
+        import base64
+        os.makedirs(f'{OUT}/b');fr={}
+        for w in W:
+            d=f'{OUT}/img/{w["slug"]}';fr[w['id']]=open(f'{d}/front.svg').read()
+            ph='data:image/jpeg;base64,'+base64.b64encode(open(f'{d}/photo.jpg','rb').read()).decode() if w.get('photo') else ''
+            json.dump(dict(w=w,turn=open(f'{d}/turn.svg').read() if w['turn'] else '',photo=ph),open(f'{OUT}/b/{w["id"]}.json','w'),ensure_ascii=False)
+        json.dump(fr,open(f'{OUT}/fronts.json','w'),ensure_ascii=False)
+        shutil.rmtree(f'{OUT}/img');shutil.rmtree(f'{OUT}/data/w');os.remove(f'{OUT}/.nojekyll')
+        h=open(f'{OUT}/index.html').read();open(f'{OUT}/index.html','w').write(h.replace('<script type="module" src="app.js">','<script>window.ATLAS_PACKED=true</script>\n<script type="module" src="app.js">'))
+    n=sum(len(f) for _,_,f in os.walk(OUT));b=sum(os.path.getsize(os.path.join(p,x)) for p,_,f in os.walk(OUT) for x in f)
+    print(f'{len(W)} watches, {len(G)} groups, {n} files, {b/1e6:.1f} MB -> docs/')
+if __name__=='__main__':main()

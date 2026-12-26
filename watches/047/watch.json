@@ -1,0 +1,263 @@
+{
+ "id": 47,
+ "slug": "hamilton-ventura",
+ "brand": "Hamilton",
+ "model": "Ventura",
+ "year": "1957",
+ "type": "electronic",
+ "tagline": "The first electric watch, worn by Elvis",
+ "family": "",
+ "version": "Modern quartz model, gold-coloured, two-tone strap",
+ "summary": "A gold-coloured watch shaped like a shield lying on its side. The point is on the left and the tall side is on the right. The black dial has gold dots on thin lines and a zigzag across the middle. Stepped metal lugs lead to a strap that is half gold, half black.",
+ "identify": [
+  "Shield shape with its point to the left. Hardly any other watch has it.",
+  "Zigzag line and gold dots on black.",
+  "The 1957 original is a battery watch with similar looks. The larger Ventura XXL and Edge are more angular."
+ ],
+ "facts": {
+  "ring": "None, gold-coloured case edge only",
+  "markers": "Gold dots on thin lines",
+  "hands": "Pointed gold; red arrow on the seconds hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Small ridged crown at 3, no pushers"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Rounded triangle in gold-coloured steel, about 32 mm wide. The point is at 9, and the right side is tall with a slight bend at 3. Left and right are completely different.",
+   "at": [
+    154,
+    115
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Stepped metal wings above and below, with two curved lines across. The left half reaches further than the right.",
+   "at": [
+    70,
+    58
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "None. The gold-coloured case edge is wide and smooth, broadest at the right, where a darker sloped face runs along the side.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Flat, in the same rounded triangle shape as the dial.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Glossy black rounded triangle with no numerals.",
+   "at": [
+    110,
+    108
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "One long, thin, dull gold bar between the 12 and the centre stands for the maker name.",
+   "at": [
+    100,
+    120
+   ]
+  },
+  {
+   "name": "Zigzag line",
+   "text": "Fine gold zigzag from left to right through the centre. It looks like an electric pulse and joins the lines at 9 and 3.",
+   "at": [
+    116,
+    141
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve small gold balls, each at the end of a thin line towards the centre. They sit at different distances because of the shape.",
+   "at": [
+    138,
+    118
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Short, gold, wide near the centre and sharp at the tip.",
+   "at": [
+    89,
+    132
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape, longer and slimmer.",
+   "at": [
+    116,
+    128
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Very thin and pale, with a small red arrow at the tip.",
+   "at": [
+    78,
+    163
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One small ridged gold-coloured crown at 3, on the bend of the tall side. No pushers.",
+   "at": [
+    165,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Leather strap split lengthwise. The left half is gold-yellow, the right half is black. No stitching shows.",
+   "at": [
+    75,
+    255
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap comes out from under the stepped lugs, with no gap. The top half is cut off in the photo and is drawn as a mirror image.",
+   "at": [
+    115,
+    240
+   ]
+  }
+ ],
+ "views": {
+  "back": "No photo of the back was found, so this is a typical version. A flat gold-coloured plate follows the shield shape and is probably held by four small screws. The lettering is drawn as bars, and the point is now on the right.",
+  "side": "A flat, upright case wall with a narrow rounded rim and flat glass. The stepped lugs slope down on both sides, over the start of the strap. A small ridged crown sits at 3.",
+  "basis": {
+   "back": "estimate",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "asymmetric",
+  "case_colour": "yellow-gold",
+  "material": "plated",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "none",
+  "markers": "dots",
+  "hands": "dauphine",
+  "small_dials": 0,
+  "features": [],
+  "band": "leather",
+  "band_colour": "other",
+  "movement": "quartz",
+  "country": "United States"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 32,
+   "src": 3
+  },
+  "thickness_mm": {
+   "v": 9.27,
+   "src": 3
+  },
+  "lug_to_lug_mm": {
+   "v": 50,
+   "src": 3
+  },
+  "water_resistance_m": {
+   "v": 50,
+   "src": 3
+  },
+  "movement": {
+   "v": "Quartz, calibre F05.111",
+   "src": 3
+  },
+  "glass": {
+   "v": "Mineral glass",
+   "src": 3
+  },
+  "made": {
+   "v": "Original from 1957, quartz model still made",
+   "src": 1
+  }
+ },
+ "story": "Hamilton released the Ventura in 1957. According to Chronos it was the first wristwatch in the world to run on a battery, which is why it is in the collection of firsts. Its calibre 500 took its power from a small mercury cell but still ticked with a balance, much like a mechanical watch. The industrial designer Richard Arbib gave it a case like a shield, far from the usual round shape, with the crown worked into the outline. Elvis Presley wore a Ventura in the film Blue Hawaii in 1961 and kept wearing it in public and in private. That is its screen link. Hamilton still builds on it with Elvis editions. The Ventura drawn here is the modern quartz model in gold-coloured steel.",
+ "lookalikes": [
+  {
+   "id": 33,
+   "differs": "The Crash is also a lopsided gold watch, but it is a tall melted oval with a cream dial and Roman numerals."
+  },
+  {
+   "id": 32,
+   "differs": "The Spaceview is another early electric watch, but it has an even cushion case and an open dial showing coils."
+  }
+ ],
+ "price": {
+  "range": "€900–1,500",
+  "covers": "new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "Modern gold-coloured Ventura with a two-tone strap. The top is cut off.",
+  "by": "Hamiltonwatches",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ventura_1957.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Chronos: the design of the Hamilton Ventura",
+   "url": "https://en.webchronos.net/features/148245/"
+  },
+  {
+   "title": "Hamilton: Ventura Quartz H24301511",
+   "url": "https://www.hamiltonwatch.com/en-us/h24301511"
+  },
+  {
+   "title": "Hamilton, Ventura H24301731",
+   "url": "https://www.hamiltonwatch.com/en-us/h24301731-ventura.html"
+  },
+  {
+   "title": "Exquisite Timepieces, Ventura H24411732 in steel",
+   "url": "https://www.exquisitetimepieces.com/collections/mens-watches/products/hamilton-h24411732-ventura-quartz"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Side checked against dealer photos of the steel model, no change. No photo of the back was found, so it stays an estimate.",
+  "facts": "Checked 1957, the battery calibre 500, Richard Arbib and Blue Hawaii against Chronos. Sizes, glass and movement come from Hamilton's page for the gold-coloured quartz model. Photo licence confirmed on Wikimedia Commons: CC BY-SA 3.0, by Hamiltonwatches.",
+  "by": "care pass",
+  "date": "2026-12-26",
+  "open": [
+   "The back is an estimate. Shape and number of screws are not confirmed by a photo.",
+   "The exact reference with the gold and black strap was not found. Specs are from H24301731, the same case on another strap.",
+   "Country is given as United States, where Hamilton began. The modern watch says Swiss made on the dial. No opened source covers this.",
+   "Hamilton gives 32 by 50 mm. The 50 mm is used as length over the lugs."
+  ]
+ },
+ "collections": [
+  "first-of-kind",
+  "screen"
+ ],
+ "also_similar": [
+  "Hamilton Pacer",
+  "Hamilton Ventura XXL",
+  "Hamilton Ventura Elvis80"
+ ]
+}

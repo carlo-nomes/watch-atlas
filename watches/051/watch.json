@@ -1,0 +1,267 @@
+{
+ "id": 51,
+ "slug": "doxa-sub-300",
+ "brand": "Doxa",
+ "model": "SUB 300",
+ "year": "1967",
+ "type": "dive",
+ "tagline": "Bright orange, for legibility underwater",
+ "family": "",
+ "version": "1967 Professional, orange dial, steel",
+ "summary": "A wide steel dive watch with a barrel-shaped case and a rather small bright orange dial. The steel ring has coarse teeth and two scales, black for minutes and red-orange for depth. The minute hand is much longer than the hour hand, and the seconds hand carries a black square. The bracelet has rows of long rounded beads.",
+ "identify": [
+  "Orange dial with a black square on the seconds hand",
+  "Coarse toothed ring with a black minute scale and a red-orange depth scale",
+  "Easily confused with the later SUB 300T, which has a thicker case"
+ ],
+ "facts": {
+  "ring": "Two scales: minutes 5 to 55 in black, depth 65 to 195 in red-orange",
+  "markers": "Black blocks with pale centres, doubled at 12",
+  "hands": "Black block hands with pale strips, seconds hand with a square",
+  "small_dials": "None",
+  "date": "At 3",
+  "crown_buttons": "Large ridged crown at 3 with a rounded end"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Wide barrel shape in steel, 42.5 mm across. The sides bulge, and the top and bottom are cut straight. It is much larger than the dial.",
+   "at": [
+    42,
+    95
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Steel ring that turns, with a coarse toothed edge. The inner scale shows minutes in black, from 5 to 55. Drawn with 30 teeth, which is an estimate.",
+   "at": [
+    49,
+    140
+   ]
+  },
+  {
+   "name": "Depth scale",
+   "text": "The outer scale on the ring shows depth in feet in red-orange: 65, 80, 100, 115, 130, 145, 165, 180 and 195, with FT beside the marker. It tells how long a diver can stay at each depth.",
+   "at": [
+    158,
+    138
+   ]
+  },
+  {
+   "name": "Ring marker",
+   "text": "Two dots at the zero point: a black one on the minute scale and a red-orange one above it on the depth scale.",
+   "at": [
+    100,
+    84
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Domed plastic glass. Only its dark edge is drawn.",
+   "at": [
+    66,
+    173
+   ]
+  },
+  {
+   "name": "Dial",
+   "text": "Flat bright orange, only about two thirds of the case width. Thin black minute lines run along the edge, and a broken cross of thin lines points to the centre.",
+   "at": [
+    100,
+    112
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two dark lines of text at the upper left, near 10:30, and two at the lower right, near 4:30. Plain bars stand in for them. Their exact size is an estimate.",
+   "at": [
+    81,
+    123
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black blocks with a pale strip in the middle, so each one looks like two bars. Those at 12, 6 and 9 are wider.",
+   "at": [
+    63,
+    140
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Short and black, with a pale strip and a thin neck.",
+   "at": [
+    88,
+    130
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Same shape as the hour hand, but much longer and wider. It is the main hand for a diver.",
+   "at": [
+    120,
+    128
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin black needle with a black square halfway along.",
+   "at": [
+    86,
+    155
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "White window at 3 with black figures in a thick black frame.",
+   "at": [
+    133,
+    139
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One large ridged crown at 3 with a rounded end. It covers almost the full height of the case side. No buttons.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Steel bracelet with five columns of long rounded beads, called beads of rice, between flat side links.",
+   "at": [
+    100,
+    30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "A smooth steel end piece fills the straight cut in the case. The first beads start on it.",
+   "at": [
+    80,
+    66
+   ]
+  }
+ ],
+ "views": {
+  "back": "Screw-down steel back with six rectangular notches. A raised round medal sits in the middle. The real one shows a sailing ship, here it is a plain ring. The end pieces of the bracelet have stepped corners.",
+  "side": "Probably about 13 mm thick with the domed glass, measured on a photo. The barrel-shaped case has a flat side. The toothed ring stands clear of the case, and the glass rises well above it.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "tonneau",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "orange",
+  "display": "analog",
+  "ring": "dive-scale",
+  "markers": "bars",
+  "hands": "baton",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "turning-ring"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 42.5,
+   "src": 5
+  },
+  "thickness_mm": {
+   "v": 13.0,
+   "src": "est"
+  },
+  "movement": {
+   "v": "Automatic, ETA",
+   "src": 5
+  },
+  "glass": {
+   "v": "Domed acrylic",
+   "src": 1
+  },
+  "made": {
+   "v": "From 1967, this thin case for about one year",
+   "src": 5
+  }
+ },
+ "story": "Doxa began this project in 1964 under product manager Urs Eschle, who chose to start from scratch. Tests in Lake Neuchâtel showed that orange stayed the easiest colour to read down to about 30 metres, so the dial became orange. The ring carries two scales taken from the US Navy dive tables. Set at the start of a dive, it shows how long a diver may stay at each depth without decompression stops. Doxa says it invented this ring in 1966, and a United States patent was filed in April 1967. The diver Claude Wesly helped, and Jacques Cousteau's company US Divers planned to sell the watch in America. Monochrome calls it the first watch made for sport divers. The first thin case lasted about a year before a thicker one replaced it.",
+ "lookalikes": [
+  {
+   "id": 50,
+   "differs": "The Ploprof has a much larger lopsided case with the crown on the left and a red button, and its dial is dark with a big orange minute hand."
+  },
+  {
+   "id": 45,
+   "differs": "The Seiko 6105 also has a wide rounded case, but its dial and ring are black and its crown sits at 4."
+  },
+  {
+   "id": 97,
+   "differs": "The Vostok Amphibia has a plain steel ring with dots and an arrow hour hand, and no depth scale."
+  }
+ ],
+ "price": {
+  "range": "€1,500–2,700",
+  "covers": "modern version",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Doxa SUB 300: the dive watch personified, Monochrome",
+   "url": "https://monochrome-watches.com/historical-perspective-the-doxa-sub-300-the-dive-watch-personified/"
+  },
+  {
+   "title": "Doxa SUB 300 50th Anniversary, Monochrome",
+   "url": "https://monochrome-watches.com/doxa-sub300-50th-anniversary-review/"
+  },
+  {
+   "title": "DOXA Sub 300, Analog:Shift",
+   "url": "https://www.analogshift.com/collections/doxa-sold/products/doxa-sub-300-as11807"
+  },
+  {
+   "title": "Code name non-deco, Doxa",
+   "url": "https://doxawatches.com/blogs/doxa-b-log/code-name-non-deco"
+  },
+  {
+   "title": "DOXA Sub 300 'No-T' Professional, Analog:Shift",
+   "url": "https://www.analogshift.com/collections/0-inventory/products/doxa-sub-300-no-t-professional-as08292"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. Back and bracelet ends match the dealer photos of a 1967 watch.",
+  "facts": "Case width, movement type and glass checked against the dealer listing and Monochrome. Ring patent and dive table origin checked on the maker page. Thickness is our own measurement on a photo.",
+  "open": [
+   "Thickness is an estimate, no source lists it.",
+   "The number of ring teeth (30) is an estimate.",
+   "Sources disagree on the first showing: Monochrome says Basel 1966, dealers say 1967.",
+   "Case shape is tagged tonneau, dealers call it a cushion case."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "collections": [
+  "first-of-kind"
+ ],
+ "also_similar": [
+  "Doxa SUB 300T",
+  "Aquadive Time-Depth",
+  "Synchron Military"
+ ]
+}

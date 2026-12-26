@@ -1,0 +1,287 @@
+{
+ "id": 38,
+ "slug": "rolex-sea-dweller",
+ "brand": "Rolex",
+ "model": "Sea-Dweller",
+ "year": "1967",
+ "type": "dive",
+ "tagline": "A helium valve for saturation divers",
+ "family": "submariner",
+ "version": "ref. 16600, 40 mm, steel",
+ "summary": "A steel dive watch with a black turning ring and a black dial with large white dots. It looks like a Submariner with a date, but there is no magnifier over the date. A small gas valve sits in the left side of the case.",
+ "identify": [
+  "A Submariner look with a date but no magnifier, and a valve in the left side.",
+  "A thick case with a back that sticks out, and a depth of 4000 ft printed on the dial of the real watch.",
+  "Easily confused with the Submariner Date, which has a lens over the date and no valve."
+ ],
+ "facts": {
+  "ring": "Black dive scale, 10 to 50",
+  "markers": "White dots, bars at 6 and 9, triangle at 12",
+  "hands": "Hour hand with a three-part disc",
+  "small_dials": "None",
+  "date": "At 3, without a magnifier",
+  "crown_buttons": "Crown at 3 with guards"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round steel case with solid, tapering lugs. Brushed on top.",
+   "at": [
+    57,
+    62
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Black, with a toothed steel edge. White 10, 20, 30, 40 and 50, thick lines between them, and thin minute lines up to 15.",
+   "at": [
+    58,
+    97
+   ]
+  },
+  {
+   "name": "Ring marker",
+   "text": "White triangle at the zero point that points down, with a pale glowing dot.",
+   "at": [
+    100,
+    77
+   ]
+  },
+  {
+   "name": "Glass",
+   "text": "Flat and clear, with no magnifier. This is a key feature.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Black and plain.",
+   "at": [
+    78,
+    149
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Pale bars stand in for the text: three under 12, three thinner ones above 6.",
+   "at": [
+    100,
+    123
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short white lines at the edge.",
+   "at": [
+    143,
+    115
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Large white dots with a thin metal rim. Triangle pointing down at 12, bars at 6 and 9. The date is at 3.",
+   "at": [
+    118,
+    108
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "Steel with white fill. A disc split in three near the tip, then a small point.",
+   "at": [
+    82,
+    127
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "Straight and wide with a pointed tip, white fill.",
+   "at": [
+    122,
+    123
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "Thin steel needle with a white dot partway along and a small round tail.",
+   "at": [
+    82,
+    160
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "White window at 3 with black figures.",
+   "at": [
+    137,
+    140
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged screw-down crown at 3, between two shoulder guards. No buttons.",
+   "at": [
+    183,
+    140
+   ]
+  },
+  {
+   "name": "Helium valve",
+   "text": "Small flat disc in the case side at 9. Seen from the front it only just shows.",
+   "at": [
+    25,
+    140
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Three-row steel bracelet with flat links. The centre links are drawn lighter.",
+   "at": [
+    100,
+    20
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "Solid steel end links fill the space between the lugs and follow the case.",
+   "at": [
+    100,
+    58
+   ]
+  }
+ ],
+ "views": {
+  "back": "A steel screwed back with a ring of fine grooves. Black lettering runs around it, shown as curved bars. The green disc in the middle is the sticker of a new watch, so many worn watches have plain steel there.",
+  "side": "Thick, with a back that sticks out clearly and a flat glass that stands above the ring. Pointed shoulders protect the crown at 3. A small round gas valve sits in the left side.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "dive-scale",
+  "markers": "mixed",
+  "hands": "mercedes",
+  "small_dials": 0,
+  "features": [
+   "date",
+   "turning-ring",
+   "crown-guards",
+   "screw-down-crown",
+   "helium-valve"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 40,
+   "src": 3
+  },
+  "thickness_mm": {
+   "v": 14.5,
+   "src": 3
+  },
+  "water_resistance_m": {
+   "v": 1220,
+   "src": 3
+  },
+  "movement": {
+   "v": "Automatic, calibre 3135",
+   "src": 3
+  },
+  "reference": {
+   "v": "16600",
+   "src": 3
+  },
+  "made": {
+   "v": "Until 2008",
+   "src": 2
+  },
+  "glass": {
+   "v": "Flat sapphire, no magnifier",
+   "src": 2
+  }
+ },
+ "story": "Rolex introduced the Sea-Dweller in 1967 as a deeper-diving sibling of the Submariner, which was then rated to 200 metres. It was made for divers who live for days in pressure chambers filled with a helium mix. Helium creeps into a watch. When the pressure outside drops again, the gas inside can push the glass off. The answer was a small one-way valve in the case side that lets the helium out. The idea is credited to the US Navy diver Robert Barth. Divers of the French firm COMEX have been issued Sea-Dwellers since 1977. The version drawn here, reference 16600, is rated to 1,220 metres and was made until 2008. The date has no magnifier, which is the quickest way to tell it from a Submariner. The much larger Deepsea followed in 2008.",
+ "lookalikes": [
+  {
+   "id": 1,
+   "differs": "The Submariner is thinner and has no valve in the left side. Its date version has a magnifier, and the early one drawn in this set has no date and no crown guards."
+  },
+  {
+   "id": 39,
+   "differs": "The Tudor Submariner has no date and no valve. The aged one in this set has gold-coloured hands and a faded ring."
+  },
+  {
+   "id": 10,
+   "differs": "The GMT-Master has a 24-hour ring in two colours, a fourth hand and a magnifier over the date."
+  },
+  {
+   "id": 85,
+   "differs": "The Black Bay has a square-tipped hour hand, a big crown without guards and no date."
+  }
+ ],
+ "price": {
+  "range": "€8,000–15,000",
+  "covers": "pre-owned to new",
+  "estimate": true,
+  "date": "2026-12",
+  "link": ""
+ },
+ "photo": {
+  "file": "photo.jpg",
+  "shows": "later ref. 16600",
+  "by": "John Torcasio",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Rolex_Sea_Dweller_16600.jpg",
+  "licence_checked": true
+ },
+ "sources": [
+  {
+   "title": "Rolex Sea-Dweller 16600, Bob's Watches",
+   "url": "https://www.bobswatches.com/rolex-sea-dweller-16600-divers-watch.html"
+  },
+  {
+   "title": "Rolex Sea-Dweller 16600 review, WatchGuys",
+   "url": "https://www.watchguys.com/pages/rolex-sea-dweller-16600-review"
+  },
+  {
+   "title": "European Watch Company, 16600",
+   "url": "https://www.europeanwatch.com/watch/rolex-16600-16600-sea-dweller-ss-black-dial-circa-1996-67233"
+  },
+  {
+   "title": "Rolex Sea-Dweller, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rolex_Sea-Dweller"
+  }
+ ],
+ "review": {
+  "front": "Checked against photos, no change.",
+  "views": "Checked against photos, no change. Front compared with a dealer photo. Back and side not compared again.",
+  "facts": "Size, thickness, calibre and depth rating checked on the dealer listing. Sapphire glass without magnifier and the end of production checked on WatchGuys. History of 1967, the valve and COMEX checked on Wikipedia. Photo author and licence confirmed on Wikimedia Commons.",
+  "open": [
+   "The first year of reference 16600 is not in the sources. One dealer page gives 1997 to 1998, which is probably wrong.",
+   "Wikipedia gives both 610 m and 500 m for the first model, so no figure is quoted.",
+   "Filed in the submariner family because it began as a deeper version of that watch. It is sold as its own line.",
+   "The real ring edge has many more, finer teeth than drawn."
+  ],
+  "by": "care pass",
+  "date": "2026-12-26"
+ },
+ "collections": [],
+ "also_similar": [
+  "Rolex Submariner Date 16610",
+  "Rolex Deepsea"
+ ]
+}

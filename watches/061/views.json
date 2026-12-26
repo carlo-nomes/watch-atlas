@@ -1,0 +1,21 @@
+{
+ "basis": {
+  "back": "research",
+  "side": "photo"
+ },
+ "thickness_mm": 13.0,
+ "width_mm": 38,
+ "back": "Solid steel back that screws down, with a finely milled edge all around. The middle is plain polished steel without visible lettering. No screws and no window.",
+ "side": "Probably about 13 mm thick with the domed glass; the thickness is an estimate. The black ring has a milled steel edge, drawn a little coarser than it is. The long lugs slope down and have a small pin hole near the tip. The crown at 3 has no guards.",
+ "sources": [
+  {
+   "title": "Amsterdam Vintage Watches, Rolex Milgauss 6541",
+   "url": "https://amsterdamvintagewatches.com/shop/rolex-milgauss-6541/"
+  },
+  {
+   "title": "Phillips, Rolex ref. 6541 Milgauss",
+   "url": "https://phillips.com/detail/rolex/CH080123/25"
+  }
+ ],
+ "front_corrected": ""
+}

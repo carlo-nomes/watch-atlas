@@ -1,0 +1,25 @@
+{
+ "basis": {
+  "back": "photo",
+  "side": "photo"
+ },
+ "thickness_mm": 11.7,
+ "width_mm": 45,
+ "back": "A titanium ring with a finely toothed outer edge and six screws. Turning this ring winds the watch. Behind the window sits the winding system, with a bright ring and a blue disc with three openings in the middle.",
+ "side": "The slim ring sits high on the case, with three raised grips and a tall glass. Each side has a blue rubber insert with a small steel plate, and there is no crown. The long lugs run down in one curved line.",
+ "sources": [
+  {
+   "title": "Oracle Time, Freak Vision hands-on",
+   "url": "https://oracleoftime.com/hands-on-ulysse-nardin-freak-vision/"
+  },
+  {
+   "title": "Time and Watches, Freak Vision",
+   "url": "https://www.timeandwatches.com/2018/02/sihh-2018-ulysse-nardin-freak-vision.html"
+  },
+  {
+   "title": "GPHG, Freak Vision",
+   "url": "https://gphg.org/en/watches/freak-vision"
+  }
+ ],
+ "front_corrected": "Lugs and strap start drawn again from an official front photo: shorter, curved lugs, the strap touches the case without a gap, and the tab at 6 is wider."
+}

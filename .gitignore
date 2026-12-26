@@ -1,0 +1,4 @@
+watches/*/sheet.png
+watches/*/hotspots.png
+__pycache__/
+*.pyc

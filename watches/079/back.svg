@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" ><g transform="translate(200 0) scale(-1 1)"><g stroke-linejoin="round" transform="translate(100 140) scale(1 -1)"><polygon points="-35,55 35,55 33.5,100 32,142 -32,142 -33.5,100" fill="#b4b5b4" stroke="#15171c" stroke-width="2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 -1)"><polygon points="-18,55 18,55 17,142 -17,142" fill="#a5a7a8" stroke="#15171c" stroke-width="1.3" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 -1)"><path d="M-34.6 84H-18M18 84H34.6M-18 97H18M-33.5 102H-17.6M17.6 102H33.5M-17.6 118H17.6M-33 121H-17.4M17.4 121H33" fill="none" stroke="#15171c" stroke-width="1.3" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 -1)"><path d="M-34 87H-18.4M18.4 87H34M-33 105H-18M18 105H33" fill="none" stroke="#dfe0de" stroke-width="1.4" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 1)"><polygon points="-35,55 35,55 33.5,100 32,142 -32,142 -33.5,100" fill="#b4b5b4" stroke="#15171c" stroke-width="2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 1)"><polygon points="-18,55 18,55 17,142 -17,142" fill="#a5a7a8" stroke="#15171c" stroke-width="1.3" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 1)"><path d="M-34.6 84H-18M18 84H34.6M-18 97H18M-33.5 102H-17.6M17.6 102H33.5M-17.6 118H17.6M-33 121H-17.4M17.4 121H33" fill="none" stroke="#15171c" stroke-width="1.3" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 1)"><path d="M-34 87H-18.4M18.4 87H34M-33 105H-18M18 105H33" fill="none" stroke="#dfe0de" stroke-width="1.4" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(-1 -1)"><polygon points="35,52 35,82 44.5,82 47,68 54,44" fill="#b4b5b4" stroke="#15171c" stroke-width="2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(-1 1)"><polygon points="35,52 35,82 44.5,82 47,68 54,44" fill="#b4b5b4" stroke="#15171c" stroke-width="2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 -1)"><polygon points="35,52 35,82 44.5,82 47,68 54,44" fill="#b4b5b4" stroke="#15171c" stroke-width="2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) scale(1 1)"><polygon points="35,52 35,82 44.5,82 47,68 54,44" fill="#b4b5b4" stroke="#15171c" stroke-width="2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) rotate(0)"><rect x="67" y="-8" width="5.5" height="16" fill="#83858a" stroke="#15171c" stroke-width="1.2" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) rotate(0)"><rect x="71" y="-10" width="8.5" height="20" rx="1.5" fill="#b4b5b4" stroke="#15171c" stroke-width="1.6" /></g>
+<g stroke-linejoin="round" transform="translate(100 140) rotate(0)"><path d="M72.1 -6.67h6.3M72.1 -3.33h6.3M72.1 0h6.3M72.1 3.33h6.3M72.1 6.67h6.3" fill="none" stroke="#83858a" stroke-width="1" /></g></g>
+<path d="M65 224V196Q100 210 135 196V224Z" fill="#dfe0de" stroke="#15171c" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M65 56V84Q100 70 135 84V56Z" fill="#dfe0de" stroke="#15171c" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M82 206V224M118 206V224M82 56V74M118 56V74" fill="none" stroke="#6f757b" stroke-width="0.8" stroke-linejoin="round" />
+<path d="M65 66H71" fill="none" stroke="#15171c" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M65 214H71" fill="none" stroke="#15171c" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M135 66H129" fill="none" stroke="#15171c" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M135 214H129" fill="none" stroke="#15171c" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="100" cy="140" r="71" fill="#b4b5b4" stroke="#15171c" stroke-width="2" />
+<circle cx="100" cy="140" r="66.6" fill="#dfe0de" stroke="#15171c" stroke-width="1.3" />
+<circle cx="100" cy="140" r="63.6" fill="none" stroke="#83858a" stroke-width="1" />
+<rect x="-3.4" y="-64.6" width="6.8" height="4.6" rx=".5" fill="#83858a" stroke="#15171c" stroke-width="1" transform="translate(100 140) rotate(20)"/><rect x="-3.4" y="-64.6" width="6.8" height="4.6" rx=".5" fill="#83858a" stroke="#15171c" stroke-width="1" transform="translate(100 140) rotate(80)"/><rect x="-3.4" y="-64.6" width="6.8" height="4.6" rx=".5" fill="#83858a" stroke="#15171c" stroke-width="1" transform="translate(100 140) rotate(140)"/><rect x="-3.4" y="-64.6" width="6.8" height="4.6" rx=".5" fill="#83858a" stroke="#15171c" stroke-width="1" transform="translate(100 140) rotate(200)"/><rect x="-3.4" y="-64.6" width="6.8" height="4.6" rx=".5" fill="#83858a" stroke="#15171c" stroke-width="1" transform="translate(100 140) rotate(260)"/><rect x="-3.4" y="-64.6" width="6.8" height="4.6" rx=".5" fill="#83858a" stroke="#15171c" stroke-width="1" transform="translate(100 140) rotate(320)"/><path d="M58.45 114.03A49 49 0 0 1 91.49 91.74" fill="none" stroke="#83858a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105.12 91.27A49 49 0 0 1 139.64 111.2" fill="none" stroke="#83858a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148.26 148.51A49 49 0 0 1 124.5 182.44" fill="none" stroke="#83858a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52.46 151.85A49 49 0 0 0 72.6 180.62" fill="none" stroke="#83858a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.49 187.1A49 49 0 0 0 111.85 187.54" fill="none" stroke="#83858a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100" cy="140" r="31" fill="none" stroke="#83858a" stroke-width="0.9" />
+<path d="M80.69 124.92A24.5 24.5 0 0 1 119.31 124.92" fill="none" stroke="#83858a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83.61 158.21A24.5 24.5 0 0 0 116.39 158.21" fill="none" stroke="#83858a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100" cy="140" r="17" fill="#b4b5b4" stroke="#15171c" stroke-width="1" />
+<circle cx="100" cy="140" r="14.6" fill="none" stroke="#83858a" stroke-width="0.7" />
+
+</svg>
