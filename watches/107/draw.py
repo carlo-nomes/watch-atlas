@@ -16,8 +16,8 @@ def pill(r0,r1,a,w,off=0):
     dx,dy=cos(D(a)),sin(D(a));h=w/2;L=[(-h*cos(D(t)),r1-h+h*sin(D(t))) for t in range(0,181,30)]+[(h*cos(D(t)),r0+h-h*sin(D(t))) for t in range(0,181,30)]
     return [(100+(x+off)*dx+r*dy,140+(x+off)*dy-r*dx) for x,r in L]
 o=[]
-# bracelet: wide brushed links that narrow quickly, joined by pairs of small studs. The case ends at the first joint, 90.6 from the centre
-HW=[(90.6,48),(114.3,44.3),(146,40.5)]
+# bracelet: wide brushed links that narrow quickly, joined by pairs of small studs. The case ends at the first joint, 91.3 from the centre
+HW=[(91.3,48),(115,44.2),(146,40.4)]
 stud=lambda x,y,dx=0:f'<rect x="{f(100+x-6.8)}" y="{f(y-8.8)}" width="13.6" height="17.6" rx="2.6" fill="{GW}" stroke="{INK}" stroke-width="1.2"/>'
 def hw(d):
     for (a,p),(b,q) in zip(HW,HW[1:]):
@@ -26,39 +26,41 @@ def hw(d):
 for v in(-1,1):
     Y=lambda d:140+v*d
     s=pg([(100-hw(80),Y(80)),(100+hw(80),Y(80))]+[(100+w,Y(d)) for d,w in HW]+[(100-w,Y(d)) for d,w in HW[::-1]],G,f' stroke="{INK}" stroke-width="2" stroke-linejoin="round"')
-    s+='<path d="'+''.join(f'M{f(100-hw(d))} {f(Y(d))}H{f(100+hw(d))}' for d in(114.3,138))+f'" fill="none" stroke="{INK}" stroke-width="1.2"/>'
-    for d in(114.3,138):
+    s+='<path d="'+''.join(f'M{f(100-hw(d))} {f(Y(d))}H{f(100+hw(d))}' for d in(115,138.7))+f'" fill="none" stroke="{INK}" stroke-width="1.2"/>'
+    for d in(115,138.7):
         for x in(-22.8,22.8):s+=stud(x,Y(d))
     o.append(f'<g>{s}</g>')
 # six-sided crown
 o.append(f'<path d="M171 133.2L175.6 130.9H183L185.6 135V145L183 149.1H175.6L171 146.8Z" fill="{GL}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>')
 o.append(f'<path d="M175 136.6H185.4M175 143.4H185.4" fill="none" stroke="{GE}" stroke-width=".9"/>')
-# case: upright sides and sloping shoulders; beyond a straight edge just outside the ring each end slopes down to the bracelet
-o.append(f'<path d="M51.3 49.4H148.7L153.6 65.5L171 110Q173.5 116.500 173.5 121V159Q173.5 163.500 171 170L153.6 214.5L148.7 230.6H51.3L46.4 214.5L29 170Q26.5 163.500 26.5 159V121Q26.5 116.500 29 110L46.4 65.5Z" fill="{G}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
-for v in(-1,1):   # sloping end: brushed, with a polished edge at each side, and the studs that reach over the first joint
-    Y=lambda d:140+v*d;s=pg([(46.4,Y(74.5)),(153.6,Y(74.5)),(148.7,Y(90.6)),(51.3,Y(90.6))],G2,f' stroke="{INK}" stroke-width="1.1" stroke-linejoin="round"')
-    for h in(-1,1):s+=pg([(100+h*53.6,Y(74.5)),(100+h*48.7,Y(90.6)),(100+h*45.6,Y(90.6)),(100+h*51.4,Y(74.5))],GW)
+# case: gently bowed sides with a corner beside each ring corner, then sloping shoulders; beyond a straight edge just outside the ring each end slopes down to the bracelet
+o.append(f'<path d="M51.1 48.7H148.9L153.7 65.5L161 87.1L170.7 110.5Q176.3 140 170.7 169.5L161 192.9L153.7 214.5L148.9 231.3H51.1L46.3 214.5L39 192.9L29.3 169.5Q23.7 140 29.3 110.5L39 87.1L46.3 65.5Z" fill="{G}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
+for v in(-1,1):   # sloping end: brushed, with a polished edge along the shoulder and down each side, and the studs that reach over the first joint
+    Y=lambda d:140+v*d;s=pg([(46.3,Y(74.5)),(153.7,Y(74.5)),(148.9,Y(91.3)),(51.1,Y(91.3))],G2,f' stroke="{INK}" stroke-width="1.1" stroke-linejoin="round"')
+    for h in(-1,1):
+        s+=pg([(100+h*53.7,Y(74.5)),(100+h*48.9,Y(91.3)),(100+h*46,Y(91.3)),(100+h*51.3,Y(74.5))],GW)
+        s+=pg([(100+h*53.2,Y(74)),(100+h*60.5,Y(52.7)),(100+h*65.6,Y(40)),(100+h*51.3,Y(74))],GW)
     for x in(-23.3,23.3):s+=stud(x,Y(90.8))
     o.append(f'<g>{s}</g>')
 # eight-sided ring with gently curved sides: polished sloping edge, brushed flat top
-C8=[(28.78,-69.48),(69.48,-28.78),(69.48,28.78),(28.78,69.48),(-28.78,69.48),(-69.48,28.78),(-69.48,-28.78),(-28.78,-69.48)]
-D8=[(26.86,-64.86),(64.86,-26.86),(64.86,26.86),(26.86,64.86),(-26.86,64.86),(-64.86,26.86),(-64.86,-26.86),(-26.86,-64.86)]
+C8=[(28.9,-69.9),(69.9,-28.9),(69.9,28.9),(28.9,69.9),(-28.9,69.9),(-69.9,28.9),(-69.9,-28.9),(-28.9,-69.9)]
+D8=[(27.2,-65.1),(65.1,-27.2),(65.1,27.2),(27.2,65.1),(-27.2,65.1),(-65.1,27.2),(-65.1,-27.2),(-27.2,-65.1)]
 def octa(Q,k):
     d=f'M{f(100+Q[0][0])} {f(140+Q[0][1])}'
     for i in range(8):
         a,b=Q[i],Q[(i+1)%8];m=((a[0]+b[0])/2,(a[1]+b[1])/2);l=(m[0]**2+m[1]**2)**.5;d+=f'Q{f(100+m[0]*k/l)} {f(140+m[1]*k/l)} {f(100+b[0])} {f(140+b[1])}'
     return d+'Z'
-o.append(f'<path d="{octa(C8,72.48)}" fill="{GW}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
-o.append(f'<path d="{octa(D8,67.46)}" fill="{GL}" stroke="{INK}" stroke-width="1" stroke-linejoin="round"/>')
+o.append(f'<path d="{octa(C8,75.4)}" fill="{GW}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>')
+o.append(f'<path d="{octa(D8,70.1)}" fill="{GL}" stroke="{INK}" stroke-width="1" stroke-linejoin="round"/>')
 o.append('<path d="'+''.join(f'M{f(100+a)} {f(140+b)}L{f(100+c)} {f(140+e)}' for (a,b),(c,e) in zip(D8,C8))+f'" fill="none" stroke="{INK}" stroke-width=".9"/>')
 # eight six-sided white gold screws, each slot lying along the circle
 for i in range(8):
-    a=22.5+45*i;x,y=P(62.6,a)
+    a=22.5+45*i;x,y=P(64.1,a)
     o.append(pg([(x+3.9*sin(D(a+60*k)),y-3.9*cos(D(a+60*k))) for k in range(6)],WG,f' stroke="{INK}" stroke-width="1" stroke-linejoin="round"'))
     o.append(f'<path d="M{f(x-3.1*cos(D(a)))} {f(y-3.1*sin(D(a)))}L{f(x+3.1*cos(D(a)))} {f(y+3.1*sin(D(a)))}" fill="none" stroke="{WGD}" stroke-width="1.2"/>')
 # thin gold edge and blue dial with a pattern of small raised squares
-o.append(f'<circle cx="100" cy="140" r="54.8" fill="{GW}" stroke="{INK}" stroke-width="1.2"/>')
-o.append(f'<circle cx="100" cy="140" r="53" fill="{BL}" stroke="{GE}" stroke-width=".7"/>')
+o.append(f'<circle cx="100" cy="140" r="55.5" fill="{GW}" stroke="{INK}" stroke-width="1.2"/>')
+o.append(f'<circle cx="100" cy="140" r="52.8" fill="{BL}" stroke="{GE}" stroke-width=".7"/>')
 o.append('<defs><clipPath id="w107-c"><circle cx="100" cy="140" r="52.6"/></clipPath></defs>')
 g=''.join(f'M48 {f(140+k*3.4+1.7)}H152M{f(100+k*3.4+1.7)} 88V192' for k in range(-15,15))
 o.append(f'<path d="{g}" fill="none" stroke="{BLD}" stroke-width=".9" clip-path="url(#w107-c)"/>')
@@ -68,7 +70,7 @@ o.append('<path d="'+''.join('M%s %sL%s %s'%(*map(f,P(46.2,i*6)),*map(f,P(48.6,i
 for h in range(12):
     if h==3:continue
     for off in((-1.55,1.55) if h==0 else (0,)):
-        w=2.2 if h==0 else 2.5
+        w=2.6 if h==0 else 2.8
         o.append(pg(pill(31.6,48.9,h*30,w,off),GL,f' stroke="{INK}" stroke-width=".5" stroke-linejoin="round"'))
         o.append(pg(pill(32.3,48.2,h*30,w-1.3,off),LU))
 # date at 3: white figures on dark blue, sunk behind a sloping blue frame
@@ -81,13 +83,11 @@ o.append('<text x="100" y="126.8" font-size="2.7" letter-spacing=".3" fill="#e3e
 o.append(f'<rect x="95.6" y="156.8" width="8.8" height="4.2" rx="1.2" fill="{GL}" stroke="{INK}" stroke-width=".4"/>')
 o.append('<text x="93.2" y="184.6" font-size="2.2" fill="#e3e8f1">SWISS</text>')
 o.append('<text x="106.8" y="184.6" font-size="2.2" fill="#e3e8f1">MADE</text>')
-# hands: straight gold bars with round tips and a glowing strip; no seconds hand
+# hands: straight gold bars with round tips and a glowing strip, on a thin neck, no tails; no seconds hand
 def hand(a,L,w):
-    c,s_=cos(D(a)),sin(D(a));T=lambda x,r:(100+x*c+r*s_,140+x*s_-r*c);h=w/2
-    pts=[T(-h,-3),T(-h,L-h)]+[T(-h*cos(D(t)),L-h+h*sin(D(t))) for t in range(15,180,15)]+[T(h,L-h),T(h,-3)]
-    return pg(pts,GL,f' stroke="{INK}" stroke-width=".6" stroke-linejoin="round"')+pg([T(-h+.75,7),T(-h+.75,L-h-.6),T(h-.75,L-h-.6),T(h-.75,7)],LU)
-o.append(hand(304,28.5,2.8));o.append(hand(50,45,2.5))
-o.append(f'<circle cx="100" cy="140" r="2.5" fill="{GL}" stroke="{INK}" stroke-width=".7"/>')
-o.append(f'<circle cx="100" cy="140" r=".8" fill="{GE}"/>')
+    return pg(quad(0,6,a,1.1),GL,f' stroke="{INK}" stroke-width=".5"')+pg(pill(5,L,a,w),GL,f' stroke="{INK}" stroke-width=".6" stroke-linejoin="round"')+pg(pill(5.8,L-.8,a,w-1.4),LU)
+o.append(hand(304.5,29.7,3.1));o.append(hand(50,46.8,2.8))
+o.append(f'<circle cx="100" cy="140" r="3.2" fill="{GL}" stroke="{INK}" stroke-width=".7"/>')
+o.append(f'<circle cx="100" cy="140" r="1.1" fill="{GE}"/>')
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'front.svg'),'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">'+''.join(o)+'</svg>')
 print(len(o),'elements')

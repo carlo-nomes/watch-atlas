@@ -10,7 +10,7 @@
  "version": "Ref. 15202ST, steel, blue dial",
  "drawn": {
   "what": "ref. 15202ST",
-  "when": "2000 to 2021"
+  "when": "2012 to 2021"
  },
  "summary": "A steel watch with an eight-sided ring held by eight visible screws. The round dark blue dial has a pattern of tiny squares. The case has no separate lugs: beyond the ring its ends slope down and run straight into a bracelet that narrows quickly.",
  "identify": [
@@ -203,11 +203,11 @@
    "src": 2
   },
   "made": {
-   "v": "2000 to 2021",
+   "v": "Ref. 15202 from 2000 to 2021; this dial from 2012",
    "src": 5
   }
  },
- "story": "Audemars Piguet released the Royal Oak in 1972. Gérald Genta designed it with a bracelet built into the case, which was very unusual then. It was a steel watch priced above gold watches from Patek Philippe, and it is credited with making steel a main material for luxury watches. That is why it counts here as a first of its kind. The eight-sided ring with eight screws and the dial of tiny squares make it easy to recognise. The drawn reference 15202 is the later extra-thin model that stays close to the 39 mm original. It is only 8.1 mm thick and uses calibre 2121, the same thin automatic movement as the first Royal Oaks. A window in the back shows it.",
+ "story": "Audemars Piguet released the Royal Oak in 1972. Gérald Genta designed it with a bracelet built into the case, which was very unusual then. It was a steel watch priced above gold watches from Patek Philippe, and it is credited with making steel a main material for luxury watches. That is why it counts here as a first of its kind. The eight-sided ring with eight screws and the dial of tiny squares make it easy to recognise. The drawn reference 15202 is the later extra-thin model that stays close to the 39 mm original. It came out in 2000, and in 2012 the steel version got the dial drawn here, with small squares and the emblem above 6. It is only 8.1 mm thick and uses calibre 2121, the same thin automatic movement as the first Royal Oaks. A window in the back shows it.",
  "lookalikes": [
   {
    "id": 107,
@@ -273,12 +273,16 @@
   {
    "title": "Avi & Co, Royal Oak 15202ST, blue dial (price)",
    "url": "https://www.aviandco.com/products/audemars-piguet-royal-oak-jumbo-15202st-oo-1240st-01-blue-dial-15202st-006"
+  },
+  {
+   "title": "Monochrome, Royal Oak Jumbo 16202ST replaces the 15202ST (2012 change of dial, end of the 15202)",
+   "url": "https://monochrome-watches.com/audemars-piguet-royal-oak-jumbo-extra-thin-16202st-to-replace-the-15202st-video-review-price"
   }
  ],
  "review": {
   "front": "Measured on two straight dealer photos of the steel watch and corrected: longer case ends with their sloping face and polished edges, bowed case sides, ring as wide as the case, screws further out, wider link spacing, larger blocks and crown, minute dashes further in, round ends on the bars, hands without tails, sunken blue date frame, emblem block higher, small words on the dial.",
   "views": "Back corrected after a straight photo of the same watch: case ends, blocks, screws and frame. Side and turned views follow the new front and were compared with two angled photos.",
-  "facts": "Size, thickness, calibre, glass and water resistance checked on PrestigeTime and European Watch Company. History checked on Wikipedia. Photo licence checked on Commons. Production years checked on the maker’s own history pages.",
+  "facts": "Size, thickness, calibre, glass and water resistance checked on PrestigeTime and European Watch Company. History checked on Wikipedia. Photo licence checked on Commons. Production years, and the change to this dial in 2012, checked on the maker’s own history pages and on Monochrome.",
   "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
   "open": [

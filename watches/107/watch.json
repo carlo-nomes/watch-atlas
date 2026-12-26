@@ -24,7 +24,7 @@
  "facts": {
   "ring": "Yellow gold octagon with gently curved sides, brushed top and polished sloping edge, eight six-sided white gold screws",
   "markers": "Raised gold bars with round ends and a glowing strip, two side by side at 12, none at 3",
-  "hands": "Straight gold bars with round tips and a glowing strip, no seconds hand",
+  "hands": "Straight gold bars with round tips and a glowing strip, no tails, no seconds hand",
   "small_dials": "None",
   "date": "At 3, white figures on dark blue in a sunken blue frame",
   "crown_buttons": "Six-sided gold crown at 3, no guards"
@@ -32,7 +32,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Yellow gold, 39 mm wide and only 8.1 mm thick, brushed on top. It has upright sides in the middle and sloping shoulders. Just beyond the ring a straight edge runs across the case, and from there each end slopes down to the bracelet. A narrow polished edge runs along each side of these ends.",
+   "text": "Yellow gold, 39 mm wide and only 8.1 mm thick, brushed on top. The sides bow out gently and are level with the ring, and beside each ring corner the shoulders start to narrow. Just beyond the ring a straight edge runs across the case, and from there each end slopes down to the bracelet. A narrow polished edge follows the shoulders and each side of these ends.",
    "at": [
     47,
     85
@@ -101,7 +101,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "A straight gold bar with a round tip and a glowing strip.",
+   "text": "A straight gold bar with rounded ends and a glowing strip. A thin neck joins it to the round cap in the centre. It has no tail.",
    "at": [
     82,
     128
@@ -109,7 +109,7 @@
   },
   {
    "name": "Minute hand",
-   "text": "The same shape, longer and a little slimmer, reaching to the outer end of the bars.",
+   "text": "The same shape, longer and a little slimmer, reaching to the start of the minute lines.",
    "at": [
     126,
     118
@@ -265,8 +265,8 @@
   }
  ],
  "review": {
-  "front": "Drawn on 26 December 2026 after the straight front photo of European Watch Company no. 67616 (image 1). A second reader laid the drawing over that photo and compared it with a straight photo at Wrist Aficionado. Corrected: the case now runs on to its sloping ends and is narrower at the shoulders, the links and studs are longer, the minute lines moved inwards to the level of the bars, the bars have round ends, and the date sits in a sunken blue frame instead of a pale one.",
-  "views": "Back after the straight back photo of the same watch (image 4). The second reader opened up the winding weight, moved the large wheel to its place and added the sloping case ends. Side views built from the listed thickness and two angled photos (images 2 and 3), with the new case ends. There was no straight side photo.",
+  "front": "Drawn on 26 December 2026 after the straight front photo of European Watch Company no. 67616 (image 1). A second reader laid the drawing over that photo and compared it with a straight photo at Wrist Aficionado. Corrected: the case now runs on to its sloping ends and is narrower at the shoulders, the links and studs are longer, the minute lines moved inwards to the level of the bars, the bars have round ends, and the date sits in a sunken blue frame instead of a pale one. A later pass on the same photo made the ring as wide as the case, moved the screws outwards, bowed the case sides, narrowed the shoulders and gave them a polished edge, lengthened both hands and took away their tails.",
+  "views": "Back after the straight back photo of the same watch (image 4). The second reader opened up the winding weight, moved the large wheel to its place and added the sloping case ends. The later pass moved the back screws and widened the back frame. Side views built from the listed thickness and two angled photos (images 2 and 3), with the new case ends. There was no straight side photo.",
   "facts": "Sizes, movement and water resistance from the dealer listing. History of the reference from the maker's own article. Glass from Wristcheck. Price from two dealer listings.",
   "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
