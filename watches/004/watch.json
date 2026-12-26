@@ -12,7 +12,7 @@
   "what": "ref. 15202ST",
   "when": "2000 to 2021"
  },
- "summary": "A steel watch with an eight-sided ring held by eight visible screws. The round dark blue dial has a pattern of tiny squares. The case has no separate lugs and flows straight into a bracelet that narrows quickly.",
+ "summary": "A steel watch with an eight-sided ring held by eight visible screws. The round dark blue dial has a pattern of tiny squares. The case has no separate lugs: beyond the ring its ends slope down and run straight into a bracelet that narrows quickly.",
  "identify": [
   "Octagon ring with eight screws over a dial of tiny squares",
   "No seconds hand on this version",
@@ -20,24 +20,24 @@
  ],
  "facts": {
   "ring": "Steel octagon with eight screws",
-  "markers": "Slim white bars, doubled at 12",
-  "hands": "Slim straight bars with round tips",
+  "markers": "Slim white bars with round ends, two side by side at 12, none at 3",
+  "hands": "Slim straight bars with round tips and no tails",
   "small_dials": "None",
-  "date": "At 3, white figures on dark",
+  "date": "At 3, white figures on dark in a sunken blue frame",
   "crown_buttons": "Six-sided crown at 3"
  },
  "parts": [
   {
    "name": "Case",
-   "text": "Steel, about 39 mm. Soft barrel shape behind the octagon, widest at the middle, with sloping shoulders and no separate lugs.",
+   "text": "Steel, about 39 mm wide, brushed on top. The sides bow out gently and are level with the ring. Beside each ring corner the shoulders start to narrow. Just beyond the ring a straight edge runs across the case, and from there each end slopes down to the bracelet. Narrow polished edges follow the shoulders and the sides of these ends. There are no separate lugs.",
    "at": [
-    40,
-    95
+    47,
+    80
    ]
   },
   {
    "name": "Ring",
-   "text": "Fixed steel octagon with a flat side at 12, 3, 6 and 9. Brushed grey face and a bright sloped edge all around.",
+   "text": "Fixed steel octagon with a gently curved side at 12, 3, 6 and 9 and four more between them. It is as wide as the case. Brushed grey face and a bright sloped edge all around.",
    "at": [
     100,
     80
@@ -48,7 +48,7 @@
    "text": "Eight six-sided screws, one near each corner of the ring. Their slots follow the circle.",
    "at": [
     124,
-    82
+    81
    ]
   },
   {
@@ -69,7 +69,7 @@
   },
   {
    "name": "Lettering",
-   "text": "Two pale bars under 12 stand in for the printed name and the line below it. A short plain bar above 6 stands in for a small raised emblem. Two tiny bars sit beside the marker at 6.",
+   "text": "A pale bar under 12 stands in for the printed name, with the word AUTOMATIC below it. A small plain block above 6 stands in for a raised emblem. The words SWISS and MADE sit beside the marker at 6.",
    "at": [
     100,
     120
@@ -77,7 +77,7 @@
   },
   {
    "name": "Minute track",
-   "text": "Short white dashes at the edge, one for each minute.",
+   "text": "Short white dashes, one for each minute between the bars. They end level with the tips of the bars, a little inside the edge of the dial.",
    "at": [
     135,
     175
@@ -85,7 +85,7 @@
   },
   {
    "name": "Hour markers",
-   "text": "Slim silver-white bars at every hour, two side by side at 12. The one at 3 makes way for the date.",
+   "text": "Slim silver-white bars with round ends, two side by side at 12. The one at 3 makes way for the date.",
    "at": [
     65,
     120
@@ -93,7 +93,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "Slim straight silver bar with a white middle, a rounded tip and a short tail.",
+   "text": "Slim straight silver bar with a white middle and rounded ends. A thin neck joins it to the round cap in the centre. It has no tail.",
    "at": [
     86,
     130
@@ -101,7 +101,7 @@
   },
   {
    "name": "Minute hand",
-   "text": "Same shape, longer. It almost reaches the dashes.",
+   "text": "Same shape, a little slimmer and much longer. It reaches the dashes.",
    "at": [
     120,
     125
@@ -114,7 +114,7 @@
   },
   {
    "name": "Date",
-   "text": "Window at 3, close to the edge. White figures on a dark disc with a thin light frame.",
+   "text": "Window at 3, close to the edge. White figures on a dark disc, sunk behind a sloping blue frame.",
    "at": [
     141,
     140
@@ -135,7 +135,7 @@
   },
   {
    "name": "Band",
-   "text": "Steel bracelet of wide flat links. Two small bright blocks bridge each gap. It narrows clearly from the case down.",
+   "text": "Steel bracelet of wide flat links. Two small bright blocks bridge each joint. It narrows clearly from the case down.",
    "at": [
     100,
     25
@@ -143,7 +143,7 @@
   },
   {
    "name": "Join",
-   "text": "The band is built in. The first wide link follows the case straight away, with no gap.",
+   "text": "The band is built in. The first wide link follows the sloping end of the case straight away, and the first pair of blocks reaches into that slope.",
    "at": [
     100,
     62
@@ -152,7 +152,7 @@
  ],
  "views": {
   "back": "Eight-sided steel frame with eight round slotted screws and a window. Behind it you see a half-round gold winding weight, a large steel wheel and small red stones on a silver plate.",
-  "side": "Thin and flat, 8.1 mm. The eight-sided ring sits on a thin dark seal above the case. The case bends down into the bracelet, and the crown at 3 has six sides.",
+  "side": "Thin and flat, 8.1 mm. The eight-sided ring sits on a thin dark seal above the case. The case ends slope down into the bracelet, with one slotted screw in the side of each end. The crown at 3 has six sides.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -209,6 +209,10 @@
  },
  "story": "Audemars Piguet released the Royal Oak in 1972. Gérald Genta designed it with a bracelet built into the case, which was very unusual then. It was a steel watch priced above gold watches from Patek Philippe, and it is credited with making steel a main material for luxury watches. That is why it counts here as a first of its kind. The eight-sided ring with eight screws and the dial of tiny squares make it easy to recognise. The drawn reference 15202 is the later extra-thin model that stays close to the 39 mm original. It is only 8.1 mm thick and uses calibre 2121, the same thin automatic movement as the first Royal Oaks. A window in the back shows it.",
  "lookalikes": [
+  {
+   "id": 107,
+   "differs": "The same Jumbo in yellow gold: gold case and bracelet and a brighter blue dial."
+  },
   {
    "id": 49,
    "differs": "The Offshore is larger and thicker, with three small dials and black rubber on the crown and buttons."
@@ -272,12 +276,15 @@
   }
  ],
  "review": {
-  "front": "Fixed: added a short plain bar above 6, where the real dial has a raised emblem that the drawing left out.",
-  "views": "Checked against photos, no change.",
+  "front": "Measured on two straight dealer photos of the steel watch and corrected: longer case ends with their sloping face and polished edges, bowed case sides, ring as wide as the case, screws further out, wider link spacing, larger blocks and crown, minute dashes further in, round ends on the bars, hands without tails, sunken blue date frame, emblem block higher, small words on the dial.",
+  "views": "Back corrected after a straight photo of the same watch: case ends, blocks, screws and frame. Side and turned views follow the new front and were compared with two angled photos.",
   "facts": "Size, thickness, calibre, glass and water resistance checked on PrestigeTime and European Watch Company. History checked on Wikipedia. Photo licence checked on Commons. Production years checked on the maker’s own history pages.",
-  "by": "care pass",
+  "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
-  "open": []
+  "open": [
+   "The slope of the case ends seen from the side is an estimate, because only angled photos were found.",
+   "Corrections made after the second reading were not checked by a third person."
+  ]
  },
  "collections": [
   "genta",
