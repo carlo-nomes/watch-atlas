@@ -17,8 +17,9 @@ The full process is in [tools/ADD_WATCH.md](../../../tools/ADD_WATCH.md) and the
 These came from many rounds of corrections. A watch that breaks one is not done.
 
 - **Simplified, never wrong.** Leave detail out, but the case shape, the hand shapes, the marker layout, the sub-dial and date positions, and the button positions and angles must match the real watch.
-- **No logos, no maker or model names, no trademarks** in any drawing. Words that describe a function (a scale, "automatic", a depth) may stay.
-- **No awkward gaps** where lettering was removed. Rebalance the dial, or use plain bars where the names stood.
+- **Never simplify away what tells this watch apart.** A dial pattern, a ring profile, a case facet, a cut-out or an engraved pattern is drawn when it helps tell this watch from its lookalikes, however small. Put the drawing next to its closest lookalike before calling it done.
+- **No logos and no trademarked names** (maker, model, collection) in any drawing. Other text is allowed: numbers, scales and descriptive words are drawn when readable and when they help to recognise the watch.
+- **No awkward gaps** where a name or logo was removed. Rebalance the dial, or use plain bars where the names stood.
 - **The band visibly connects to the case** in every view, and never passes behind the place it attaches to.
 - **Leather has texture but no sheen.**
 - **Descriptions are detailed**, because they also serve people who cannot see the drawing.

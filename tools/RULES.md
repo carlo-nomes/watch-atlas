@@ -6,7 +6,9 @@
 Leave details out, but never change the ones you keep. Someone who knows the watch should recognise it without a name or logo.
 
 - **Keep these true to the photo:** shape, proportions, positions, direction, count and colour.
-- **These you may simplify:** texture, reflections, tiny print and fine engraving.
+- **These you may simplify:** reflections, tiny print, and texture or engraving that every similar watch also has.
+- **Never simplify away what tells this watch apart.** A dial pattern, a fluted or stepped ring, a case facet, a cut-out, a crown guard, a raised frame, an engraved pattern on the back: if it helps tell this watch from its lookalikes, draw it, even when it is small. Test: put the drawing next to its closest lookalike. If you cannot tell them apart, something that matters is missing.
+- **Text is allowed.** Only logos, emblems and trademarked names (maker, model, collection) stay out. Numbers, scales, and words that describe the watch (AUTOMATIC, CHRONOMETER, a depth, a city, a weekday) are drawn when they are readable at that size and help to recognise the watch.
 - **Draw this watch, not its type.** Two dive watches rarely share the same lugs, hands or markers. Never reuse a part without checking it against the photo.
 - **Find the two or three features that give it away** and get those right first. Examples are the eight screws and octagon of the Royal Oak, or the square small dials of the Monaco.
 
@@ -317,7 +319,7 @@ This watch is a good test. It has a crown at 3, a date button at 10, and a back 
 
 ## What to leave out
 
-The shape should identify the watch, not the name on it.
+The shape should identify the watch, not the name on it. This list is short on purpose: when in doubt whether a shape or a word belongs, and it is not a logo or a trademarked name, keep it.
 
 - **Logos, brand names, model names, emblems and characters.** Never leave a hole where they were. Fill it as described below.
 - **Reflections and stray light.** A red glint on a steel edge is not a red dot. If you can’t tell, look at a second photo.
@@ -361,7 +363,8 @@ Put the drawing next to the upright photo at the same size, and check one part a
 - [ ] Hour, minute and seconds hands, each with its own shape
 - [ ] Small dials, date and magnifier, and the markers right beside them
 - [ ] Colours compared with the photo, allowing for yellow or dark lighting
-- [ ] No logo or brand name, and no empty hole where one was
+- [ ] No logo or trademarked name, and no empty hole where one was
+- [ ] Next to its closest lookalike, the two are easy to tell apart, and nothing that sets this watch apart was left out
 - [ ] Still recognisable at thumbnail size, with the name hidden
 - [ ] With several views: same scale, same sizes, and the crown on the correct side in each one
 
