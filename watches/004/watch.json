@@ -223,9 +223,9 @@
   }
  ],
  "price": {
-  "range": "$74,500–83,900",
-  "covers": "pre-owned, steel, blue dial; asking prices at two dealers",
-  "estimate": false,
+  "range": "€65,000–74,000",
+  "covers": "pre-owned, steel, blue dial; asking prices at two dealers. Converted from dollars ($74,500–83,900) at the ECB rate of 1 July 2026",
+  "estimate": true,
   "date": "2026-12",
   "link": ""
  },

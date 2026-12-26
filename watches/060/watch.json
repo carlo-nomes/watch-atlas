@@ -4,7 +4,7 @@
  "brand": "Jaeger-LeCoultre",
  "model": "Memovox",
  "year": "1950",
- "type": "high-watchmaking",
+ "type": "dress",
  "tagline": "A mechanical alarm on the wrist",
  "family": "",
  "version": "Automatic with date, probably ref. E855, steel",
@@ -254,11 +254,13 @@
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. The back and the two crowns match the dealer photos of an E855.",
   "facts": "Launch, first movement, two crowns and the triangle checked in Watchonista. Reference, calibre and width from an auction lot. Thickness, glass and water resistance from a dealer listing. Photo licence confirmed on Wikimedia Commons (Ghilt, CC BY-SA 3.0). Doubts pass: the two listings read again. Their differences in width and calibre are now noted with the specs.",
-  "open": [
-   "Type is high-watchmaking in the list. Everyday or dress might suit a beginner better."
-  ],
+  "open": [],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "Settled by the owner on 26 December 2026: Type is high-watchmaking in the list. Everyday or dress might suit a beginner better.",
+   "type set to dress."
+  ]
  },
  "collections": [],
  "also_similar": [

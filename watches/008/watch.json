@@ -160,7 +160,7 @@
  "traits": {
   "case_shape": "round",
   "case_colour": "steel",
-  "material": "steel",
+  "material": "steel-and-gold",
   "dial_colour": "black",
   "display": "analog",
   "ring": "fluted",
@@ -261,8 +261,10 @@
   "facts": "Size, thickness, calibre, glass and water resistance checked on European Watch Company and Bob’s Watches. History checked on Wikipedia. Photo licence checked on Commons, where a Flickr review confirms CC BY 2.0. Year of the date lens checked on the maker’s site.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The ring is white gold, but the material is tagged as steel because the watch looks all steel."
+  "open": [],
+  "notes": [
+   "Settled by the owner on 26 December 2026: The ring is white gold, but the material is tagged as steel because the watch looks all steel.",
+   "traits.material set to steel-and-gold."
   ]
  },
  "collections": [

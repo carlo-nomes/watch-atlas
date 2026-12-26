@@ -212,9 +212,9 @@
   }
  ],
  "price": {
-  "range": "CHF 300,000–2.2 million",
-  "covers": "two auction results for ref. 6541 at Phillips, in 2022 and 2023. Weaker examples are estimated from about $70,000. Modern Milgauss watches cost far less",
-  "estimate": false,
+  "range": "€325,000–2.4 million",
+  "covers": "two auction results for ref. 6541 at Phillips, in 2022 and 2023. Weaker examples are estimated from about $70,000. Modern Milgauss watches cost far less. Converted from Swiss francs (CHF 300,000–2.2 million) at the ECB rate of 1 July 2026",
+  "estimate": true,
   "date": "2026-12",
   "link": ""
  },

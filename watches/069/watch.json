@@ -221,9 +221,9 @@
   }
  ],
  "price": {
-  "range": "CHF 441,000–$3.69 million",
-  "covers": "two auction results at Phillips for this black mother-of-pearl edition of ten watches, in 2022 and 2025",
-  "estimate": false,
+  "range": "€478,000–3.2 million",
+  "covers": "two auction results at Phillips for this black mother-of-pearl edition of ten watches, in 2022 and 2025. Converted from Swiss francs and dollars (CHF 441,000–$3.69 million) at the ECB rate of 1 July 2026",
+  "estimate": true,
   "date": "2026-12",
   "link": "https://www.phillips.com/detail/fp-journe/226437"
  },
@@ -265,13 +265,13 @@
   "date": "2026-12-26",
   "open": [
    "The back shows the silver-coloured movement of the first watches. The 2006 watch drawn here has a rose gold movement that looks different.",
-   "The side was drawn from an earlier rose gold watch, not from this exact version.",
-   "The photo licence is CC BY-NC 2.0: free, but not for commercial use."
+   "The side was drawn from an earlier rose gold watch, not from this exact version."
   ],
   "notes": [
    "The dealer listing of the earlier rose gold watch says 38 mm in the text and 40 mm in its table. The width now follows Phillips: 40 mm for the 2006 watch.",
    "The power gauge runs 0 to 40. The dealer listing confirms 40 hours of power.",
-   "Price before this pass was €215,000–11.8 million at auction. No source for 11.8 million was found."
+   "Price before this pass was €215,000–11.8 million at auction. No source for 11.8 million was found.",
+   "Settled by the owner on 26 December 2026: The photo licence is CC BY-NC 2.0: free, but not for commercial use."
   ]
  },
  "collections": [],

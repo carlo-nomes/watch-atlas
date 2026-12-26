@@ -158,7 +158,7 @@
   }
  },
  "traits": {
-  "case_shape": "tonneau",
+  "case_shape": "cushion",
   "case_colour": "steel",
   "material": "steel",
   "dial_colour": "orange",
@@ -248,11 +248,13 @@
   "front": "Checked against photos, no change.",
   "views": "Checked against photos, no change. Back and bracelet ends match the dealer photos of a 1967 watch.",
   "facts": "Case width, movement type and glass checked against the dealer listing and Monochrome. Ring patent and dive table origin checked on the maker page. Thickness is our own measurement on a photo. Ring teeth counted on a dealer photo: one for every two minutes, so 30. First showing checked in Monochrome (Basel 1966, on sale 1967).",
-  "open": [
-   "Case shape is tagged barrel. Dealers call it a cushion case."
-  ],
+  "open": [],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "notes": [
+   "Settled by the owner on 26 December 2026: Case shape is tagged barrel. Dealers call it a cushion case.",
+   "traits.case_shape set to cushion."
+  ]
  },
  "collections": [
   "first-of-kind"

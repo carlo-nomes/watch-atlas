@@ -166,7 +166,7 @@
   "ring": "other-scale",
   "markers": "mixed",
   "hands": "baton",
-  "small_dials": 4,
+  "small_dials": 3,
   "features": [
    "stopwatch",
    "pushers",
@@ -268,8 +268,11 @@
   "date": "2026-12-26",
   "open": [
    "Back and side are estimates, and so are width and thickness. No photo, reference or size of this 1980s version was found.",
-   "It is not known whether the ring is solid gold or gold-plated.",
-   "The ring trait is set to another scale because the ring carries the Roman hour numerals. The fourth circle, at 3, has no hand but is counted as a small dial."
+   "It is not known whether the ring is solid gold or gold-plated."
+  ],
+  "notes": [
+   "Settled by the owner on 26 December 2026: The ring trait is set to another scale because the ring carries the Roman hour numerals. The fourth circle, at 3, has no hand but is counted as a small dial.",
+   "traits.small_dials set to 3."
   ]
  },
  "collections": [],

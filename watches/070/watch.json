@@ -211,9 +211,9 @@
   }
  ],
  "price": {
-  "range": "CHF 203,200–$584,200",
-  "covers": "two auction results at Phillips for pink gold watches, in 2024 and 2026",
-  "estimate": false,
+  "range": "€220,000–513,000",
+  "covers": "two auction results at Phillips for pink gold watches, in 2024 and 2026. Converted from Swiss francs and dollars (CHF 203,200–$584,200) at the ECB rate of 1 July 2026",
+  "estimate": true,
   "date": "2026-12",
   "link": "https://www.phillips.com/detail/vianney-halter/230869"
  },

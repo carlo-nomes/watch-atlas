@@ -6,7 +6,7 @@
  "year": "2012",
  "type": "dive",
  "tagline": "Set the pace for the vintage revival",
- "family": "",
+ "family": "submariner",
  "version": "Black Bay 58 in yellow gold, green dial and ring",
  "summary": "A round dive watch in yellow gold with a dark green dial and a green ring. The large cream markers are dots, bars and a triangle. The hour hand has a big angular square near its tip, and the seconds hand carries a small one.",
  "identify": [
@@ -267,8 +267,10 @@
   "facts": "Size, thickness, water resistance, calibre and glass checked on the 1916 Company page. Gold, finish, screw-down crown and open back checked on Professional Watches. History checked on Wikipedia. Photo licence checked on Commons. Bracelet version, its reference, thickness and price checked on the Tudor page. Its 2024 launch checked on SJX.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "Family left empty. A candidate is the Tudor Submariner (39), which the Black Bay reinterprets."
+  "open": [],
+  "notes": [
+   "Settled by the owner on 26 December 2026: Family left empty. A candidate is the Tudor Submariner (39), which the Black Bay reinterprets.",
+   "family set to submariner."
   ]
  },
  "collections": [],

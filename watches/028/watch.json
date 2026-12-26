@@ -217,9 +217,9 @@
   }
  ],
  "price": {
-  "range": "$1.6–3.9 million",
-  "covers": "pink gold at auction, 2023 and 2024. A steel one sold for CHF 14.2 million in 2025",
-  "estimate": false,
+  "range": "€1.4–3.4 million",
+  "covers": "pink gold at auction, 2023 and 2024. A steel one sold for CHF 14.2 million in 2025. Converted from dollars ($1.6–3.9 million) at the ECB rate of 1 July 2026",
+  "estimate": true,
   "date": "2026-12",
   "link": ""
  },

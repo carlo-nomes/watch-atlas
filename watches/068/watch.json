@@ -213,9 +213,9 @@
   }
  ],
  "price": {
-  "range": "$50,900–55,000",
-  "covers": "pre-owned, from two dealers. New, it cost 95,000 Swiss francs in 2018",
-  "estimate": false,
+  "range": "€45,000–48,000",
+  "covers": "pre-owned, from two dealers. New, it cost 95,000 Swiss francs in 2018. Converted from dollars ($50,900–55,000) at the ECB rate of 1 July 2026",
+  "estimate": true,
   "date": "2026-12",
   "link": ""
  },
@@ -269,13 +269,13 @@
   "date": "2026-12-26",
   "open": [
    "No straight photo of the side was found. Its heights are worked out from angled photos.",
-   "The four small screws on the back sit between the lugs at one end. Whether that is the 12 or the 6 end is not certain.",
-   "The case is platinum in the middle, with a titanium ring and back. It is filed under platinum."
+   "The four small screws on the back sit between the lugs at one end. Whether that is the 12 or the 6 end is not certain."
   ],
   "notes": [
    "Price before this pass was €18,000–70,000, which did not fit this reference.",
    "Time and Watches gives 21,600 beats per hour. GPHG and Escapement Magazine give 18,000, now in the specs.",
-   "aBlogtoWatch and Escapement Magazine block the cloud browser, so their photos could not be seen again."
+   "aBlogtoWatch and Escapement Magazine block the cloud browser, so their photos could not be seen again.",
+   "Settled by the owner on 26 December 2026: The case is platinum in the middle, with a titanium ring and back. It is filed under platinum."
   ]
  },
  "collections": [

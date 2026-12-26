@@ -171,7 +171,7 @@
   "band": "mesh",
   "band_colour": "steel",
   "movement": "automatic",
-  "country": "Soviet Union"
+  "country": "Russia"
  },
  "specs": {
   "width_mm": {
@@ -254,8 +254,10 @@
   "front": "Fixed: the mesh band was drawn beige, after warm light in the photo; it is now steel grey. Ring numbers and hands checked against the Commons photo and a review photo, no change there.",
   "views": "Back and side compared with The Time Bum's photos: lid with a wide notched screw ring, a raised band across the brushed middle, thick case with a plain side. No change. The band colour changed in every view earlier.",
   "facts": "Launch year, designers, 200 metres and the way the seals work checked on Teddy Baldassarre. Size, thickness and movement checked on The Time Bum. Photo licence checked on Commons.",
-  "open": [
-   "Country is given as Soviet Union for the origin of the model; the watch drawn is a modern one made in Russia."
+  "open": [],
+  "notes": [
+   "Settled by the owner on 26 December 2026: Country is given as Soviet Union for the origin of the model; the watch drawn is a modern one made in Russia.",
+   "traits.country set to Russia."
   ]
  },
  "also_similar": [

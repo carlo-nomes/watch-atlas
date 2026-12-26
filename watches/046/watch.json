@@ -155,7 +155,7 @@
  },
  "traits": {
   "case_shape": "other",
-  "case_colour": "coloured",
+  "case_colour": "black",
   "material": "resin",
   "dial_colour": "screen",
   "display": "digital",
@@ -262,8 +262,10 @@
   "facts": "Checked the 1984 and 1986 history, designer, price and Clinton link against Wikipedia and Gear Patrol. Sizes come from Gear Patrol and aBlogtoWatch and are those of the reissue. Photo licence confirmed on Wikimedia Commons: CC BY-SA 4.0, by HuckleCat. Price is the euro price on Timex's European shop in December 2026, where the watch was out of stock.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [
-   "The grey case is filed under 'another colour'. It could also be filed as black, after its front."
+  "open": [],
+  "notes": [
+   "Settled by the owner on 26 December 2026: The grey case is filed under 'another colour'. It could also be filed as black, after its front.",
+   "traits.case_colour set to black."
   ]
  },
  "collections": [
