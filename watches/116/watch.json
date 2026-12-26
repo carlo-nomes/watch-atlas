@@ -1,15 +1,18 @@
 {
  "id": 116,
- "status": "draft",
  "slug": "grand-seiko-44gs",
  "brand": "Grand Seiko",
  "model": "44GS",
  "year": "1967",
  "type": "dress",
  "tagline": "The case that set the Grand Seiko style",
- "family": "",
+ "family": "grand-seiko",
  "collections": [],
  "version": "Reference 4420-9000, made in November 1967, steel, silver dial of the later type with a small symbol under the name instead of a word. Shown on a dark brown crocodile strap, which is not original.",
+ "drawn": {
+  "what": "ref. 4420-9000",
+  "when": "1967"
+ },
  "summary": "A steel dress watch of about 38 mm with a silver dial and no date. The case is its mark: wide, flat lugs with straight flanks that slant away sharply, and a broad, flat polished ring around a tall plastic glass. Twelve wide raised steel bars mark the hours, with a double bar at 12. The hands are broad, sharp triangles, and a thin seconds hand turns from the centre. The large crown sits half sunk into the case side at 3.",
  "identify": [
   "Wide flat lugs with straight flanks, so the case looks like a barrel with cut corners, not a circle with four legs.",

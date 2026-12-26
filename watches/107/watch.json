@@ -1,10 +1,9 @@
 {
  "id": 107,
- "status": "draft",
  "slug": "audemars-piguet-royal-oak-15202-jumbo",
  "brand": "Audemars Piguet",
  "model": "Royal Oak 15202 Jumbo",
- "year": "2017",
+ "year": "2000",
  "type": "luxury-sport",
  "tagline": "The Jumbo in yellow gold",
  "family": "royal-oak",
@@ -12,6 +11,10 @@
   "genta"
  ],
  "version": "Ref. 15202BA.OO.1240BA.01, the yellow gold version of 2017: gold case and bracelet, blue dial with the small-squares pattern and the emblem above 6. Ref. 15202 itself dates from 2000 and got this kind of dial in 2012.",
+ "drawn": {
+  "what": "ref. 15202BA, yellow gold",
+  "when": "2017"
+ },
  "summary": "A flat watch of 39 mm, all in brushed yellow gold, with an eight-sided ring held by eight six-sided screws in white gold. The round blue dial is covered with a pattern of small raised squares. Gold bars mark the hours, with two bars at 12, and the date is at 3. There are only two hands. The case has no separate lugs: beyond the ring its ends slope down and run directly into a gold bracelet that narrows quickly.",
  "identify": [
   "Eight-sided ring with eight silver-coloured six-sided screws on a gold case, the slots all lying along the circle.",

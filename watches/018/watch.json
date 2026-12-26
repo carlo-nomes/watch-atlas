@@ -6,7 +6,7 @@
  "year": "1953",
  "type": "dive",
  "tagline": "Developed with French combat divers",
- "family": "",
+ "family": "fifty-fathoms",
  "version": "MIL-SPEC version, late 1950s, steel, fabric strap",
  "drawn": {
   "what": "MIL-SPEC version",
@@ -204,6 +204,10 @@
  },
  "story": "In the early 1950s Captain Robert Maloubier and Lieutenant Claude Riffaud were building up the French Navy's combat diver unit and needed a watch they could trust under water. Jean-Jacques Fiechter, the head of Blancpain and a diver himself, built it to their list of demands. The Fifty Fathoms appeared in 1953, the same year as the Rolex Submariner. It had a turning ring to mark dive time, a double-sealed crown, a sealed back, pale glowing marks on a black dial and an automatic movement, so the crown was used less. The name gives the depth it was made for, about 91 metres. The navies of France, Germany and the United States used it. Around 1957 the MIL-SPEC version added a small disc on the dial that changes colour when water gets into the case.",
  "lookalikes": [
+  {
+   "id": 124,
+   "differs": "The Bathyscaphe is much smaller and has a large numeral 12 and three triangles on the dial."
+  },
   {
    "id": 1,
    "differs": "The Submariner has a ring numbered 10 to 50 and no disc above 6."

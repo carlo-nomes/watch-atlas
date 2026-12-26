@@ -1,6 +1,5 @@
 {
  "id": 101,
- "status": "draft",
  "slug": "seiko-laurel",
  "brand": "Seiko",
  "model": "Laurel",
@@ -12,6 +11,10 @@
   "first-of-kind"
  ],
  "version": "The 1913 watch as Seiko shows it: silver case with a hinged back, swinging wire loops, white enamel dial with a red 12, crown at 3, on a narrow tan suede strap. Drawn after two photos from the Seiko Museum, with the dial measured on a second silver example.",
+ "drawn": {
+  "what": "the silver 1913 watch",
+  "when": "1913"
+ },
  "summary": "A small round silver watch of about 30 mm with a white enamel dial. Broad, slanted black numerals run from 1 to 11, and the 12 is red. The seconds have their own small dial at 6, which takes the place of the 6. The hands are thin and blue. A large onion-shaped crown sits at 3. Two wire loops hang from small tubes at the top and the bottom of the case and hold a narrow tan suede strap. There is no date.",
  "identify": [
   "A red 12 above ten broad, slanted black numerals on a white enamel dial. There is no 6.",

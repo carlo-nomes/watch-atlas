@@ -1,15 +1,18 @@
 {
  "id": 108,
- "status": "draft",
  "slug": "jaeger-lecoultre-reverso-tribute-duoface",
  "brand": "Jaeger-LeCoultre",
  "model": "Reverso Tribute Duoface",
  "year": "2016",
  "type": "dress",
  "tagline": "One case, two dials, two time zones",
- "family": "",
+ "family": "reverso",
  "collections": [],
  "version": "Ref. Q3908420, shown in 2016 as the Reverso Tribute Duo: steel, silver front dial with blue markers and small seconds, blue second dial with a 24-hour display, on a blue alligator strap.",
+ "drawn": {
+  "what": "ref. Q3908420",
+  "when": "2016"
+ },
  "summary": "A tall, narrow steel rectangle in Art Deco style, with three raised ridges across the case above and below the dial. The front dial is grained silver with raised blue pointed bars, broad blue hands and a round small seconds dial at 6. The case slides out of its frame and turns over. The other side has a second, blue dial for another time zone, with a small 24-hour dial and the words NIGHT and DAY.",
  "identify": [
   "Tall rectangle with three ridges above and three below the dial, and a line where the case sits in its frame.",

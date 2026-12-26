@@ -36,7 +36,7 @@ def check(n):
     if '—' in txt:E.append('no em dashes in text')
     if len(w.get('identify',[]))!=3:E.append('identify needs exactly 3 points')
     L=w.get('lookalikes',[])
-    if not 1<=len(L)<=4:E.append('lookalikes: 1 to 4')
+    if not 1<=len(L)<=5:E.append('lookalikes: 1 to 5')
     for l in L:
         if l.get('id') not in ids or l.get('id')==n or not l.get('differs'):E.append(f'lookalike {l.get("id")}: must be another watch in the set, with "differs"')
     ph=w.get('photo')

@@ -1,6 +1,5 @@
 {
  "id": 115,
- "status": "draft",
  "slug": "a-lange-sohne-datograph",
  "brand": "A. Lange & Söhne",
  "model": "Datograph",
@@ -10,6 +9,10 @@
  "family": "",
  "collections": [],
  "version": "First version, reference 403.035, made from 1999 to 2012: platinum, 39 mm, black dial with two pale small dials, black alligator strap.",
+ "drawn": {
+  "what": "ref. 403.035",
+  "when": "1999 to 2012"
+ },
  "summary": "A round platinum stopwatch watch of 39 mm with a wide stepped polished ring and a black dial. A large date in two white panes sits under 12. Two pale small dials sit left and right, a little below the middle, so that date and small dials form a triangle. Roman numerals mark 2, 6 and 10 only, and the 6 stands upside down. A white speed scale runs around the edge. Two rectangular buttons flank the crown, and a flat button at 10 sets the date.",
  "identify": [
   "A large two-pane date under 12 and two pale small dials set below the centre line, forming a triangle.",

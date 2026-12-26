@@ -6,7 +6,7 @@
  "year": "1952",
  "type": "pilot-field",
  "tagline": "A flight computer on the bezel",
- "family": "",
+ "family": "navitimer",
  "version": "Ref. 806, around 1960, steel, all-black dial",
  "drawn": {
   "what": "ref. 806",
@@ -207,6 +207,10 @@
  },
  "story": "In 1952, according to the usual account, the American Aircraft Owners and Pilots Association asked Willy Breitling for a stopwatch watch for its members. Other sources give 1954 as the launch year. Breitling took the round slide rule from his 1940s Chronomat and put it on a turning ring with small beads for grip. With it a pilot could work out speed, fuel use, climb rates and unit conversions on the wrist. The name joins \"navigation\" and \"timer\". The first watches went only to members of the association and showed its wings on the dial. The reference 806 followed in 1956. In 1962 the astronaut Scott Carpenter wore a 24-hour version in space. The slide rule still marks every Navitimer today.",
  "lookalikes": [
+  {
+   "id": 112,
+   "differs": "The first series has more and finer beads on its ring and no name on the dial or number on the back."
+  },
   {
    "id": 2,
    "differs": "The Speedmaster has a plain black ring with a speed scale and bar markers, not a slide rule and numerals."

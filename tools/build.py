@@ -47,7 +47,7 @@ def main():
         if len(ids)>2:add('Feature','feature-'+k,n,'',ids)
     for f in sorted({w.get('family') for w in W if w.get('family')}):
         ids=[w['id'] for w in W if w.get('family')==f]
-        if len(ids)>1:add('Families','family-'+f,f.replace('-',' ').title()+' family','Versions and descendants of one model line.',ids,'family')
+        if len(ids)>1:add('Families','family-'+f,{'g-shock':'G-Shock'}.get(f,f.replace('-',' ').title())+' family','Versions and descendants of one model line.',ids,'family')
     slugs=[g['slug'] for g in G];assert len(slugs)==len(set(slugs)),'two groups share a slug'
     lab=lambda k,v:V[k].get(str(v),'').split(' (')[0] if v is not None else ''
     idx=[]

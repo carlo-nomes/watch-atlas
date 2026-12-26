@@ -6,7 +6,7 @@
  "year": "1939",
  "type": "dress",
  "tagline": "A pocket-watch movement for the wrist",
- "family": "",
+ "family": "portugieser",
  "version": "Automatic, ref. 5001 type (IW500107), steel, silver dial, blue numerals",
  "drawn": {
   "what": "Automatic, ref. 5001 type",
@@ -212,6 +212,10 @@
  },
  "story": "In the late 1930s two businessmen from Portugal came to IWC in Schaffhausen with a special request for a wristwatch. IWC built it around a pocket watch movement, calibre 74, in a steel case of 41.5 mm, which was very large for the time. The first watches were delivered in 1939. The model had no name then, and according to the IWC archives only 690 were sold up to 1981. In 1993 IWC brought it back for the 125th birthday of the company and gave it the name Portugieser. The Automatic drawn here continues the idea with a movement made by IWC itself. A first version was shown in 2000 in a series of 2,000 pieces. It runs for seven days on one winding, so the dial has a power gauge at 3. The winding system is named after Albert Pellaton, a former technical director of IWC.",
  "lookalikes": [
+  {
+   "id": 106,
+   "differs": "The Portugieser Chronograph has its two small dials one above the other, two pushers and no date."
+  },
   {
    "id": 35,
    "differs": "The Big Pilot also has a power gauge at 3, but its dial is dark with white numbers and a triangle at 12, and its crown is a large cone."

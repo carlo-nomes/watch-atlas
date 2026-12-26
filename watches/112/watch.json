@@ -1,17 +1,20 @@
 {
  "id": 112,
- "status": "draft",
- "slug": "breitling-navitimer-806",
+ "slug": "breitling-navitimer-first-series",
  "brand": "Breitling",
  "model": "Navitimer, first series (pre-806)",
  "year": "1954",
  "type": "chronograph",
  "tagline": "The pilots’ club watch that started it all",
- "family": "",
+ "family": "navitimer",
  "collections": [
   "aviation"
  ],
  "version": "First series of late 1954 to 1955, made for members of the American pilots’ club AOPA: steel, Valjoux 72, fine beads on the ring, no maker name on the dial and no reference number on the back. On a brown leather strap.",
+ "drawn": {
+  "what": "first series",
+  "when": "1954 to 1955"
+ },
  "summary": "A round steel stopwatch watch of about 40 mm with a glossy black dial full of white scales. Around it sits a cream slide-rule ring, edged with about 125 very small steel beads. The large hour numerals have aged to orange-tan. The three small dials are black too. The dial carries only the wings of a pilots’ club and the model name, not the name of the maker.",
  "identify": [
   "About 125 fine beads around the ring. Watch 16, the later reference 806, has fewer and larger ones.",

@@ -1,6 +1,5 @@
 {
  "id": 117,
- "status": "draft",
  "slug": "citizen-parawater",
  "brand": "Citizen",
  "model": "Parawater",
@@ -12,6 +11,10 @@
   "first-of-kind"
  ],
  "version": "The first Parawater as shown in Citizen’s dealer announcement of July and August 1959: steel case, silver-white dial with the maker name in script at the top and three short lines below the centre, hand-wound 19 jewel Deluxe movement, steel bracelet.",
+ "drawn": {
+  "what": "first version",
+  "when": "1959"
+ },
  "summary": "A plain round steel watch from 1959 with a silver-white dial and no date. A wide, sloping polished rim holds the domed glass, and four long lugs carry a steel bracelet with three narrow rows of links between two wide ones. The hour markers are raised steel daggers that point to the centre, with a double one at 12. The hands are sharp triangles. Nothing on the front shows what made it new: rubber rings that seal the glass, the back and the crown.",
  "identify": [
   "Raised steel daggers that point to the centre at every hour, with two side by side at 12.",

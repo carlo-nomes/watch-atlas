@@ -1,6 +1,5 @@
 {
  "id": 122,
- "status": "draft",
  "slug": "tag-heuer-formula-1-plastic",
  "brand": "TAG Heuer",
  "model": "Formula 1 (plastic and fibreglass)",
@@ -12,6 +11,10 @@
   "racing"
  ],
  "version": "First plastic series, reference 383.513: 34 mm, black case and ring, black dial with a red ring, date, black rubber strap. Drawn after an early watch that its seller dates to April 1987. The later 383.513/1 has the same dial.",
+ "drawn": {
+  "what": "ref. 383.513, first series",
+  "when": "about 1987"
+ },
  "summary": "A small, light sports watch with a black case of steel coated in fibreglass and a black plastic turning ring. The case is taller than it is wide, with flat ends that cover the strap and a bulge that guards the steel crown. The ring has twelve raised blocks with white numbers from 5 to 55. The black dial has a red ring, round glowing dots and three larger, split markers at 12, 6 and 9. The date sits at 3 in a small white window with a black frame. The strap is black rubber.",
  "identify": [
   "Black case that is taller than wide, with flat hooded ends: the strap disappears under them and there are no lugs.",

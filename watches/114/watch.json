@@ -1,10 +1,9 @@
 {
  "id": 114,
- "status": "draft",
  "slug": "longines-weems-second-setting",
  "brand": "Longines",
  "model": "Weems Second-Setting",
- "year": "2007",
+ "year": "1929",
  "type": "pilot-field",
  "tagline": "The modern remake of a watch set by radio signal",
  "family": "",
@@ -13,6 +12,10 @@
   "military-issue"
  ],
  "version": "The drawing shows the modern watch, not an original from 1929. It is the steel version of 47.5 mm brought out in 2007, reference L2.713.4.13.0: white dial with black numerals, turning silver seconds disc in the centre, brown alligator strap. The first watches of about 1929 and 1930 were about 47 mm wide and made of silver.",
+ "drawn": {
+  "what": "ref. L2.713.4, the modern remake",
+  "when": "2007"
+ },
  "summary": "The modern version of a navigator's watch from about 1929. A very large round steel case holds a white dial with bold black numerals from 1 to 12. In the middle sits a silver disc with its own track and the numbers 10 to 60. This disc can be turned, so the seconds scale is moved to the seconds hand and not the other way round. The hands are blued steel with an open ring near the tip. A big onion-shaped crown sticks out at 3, with a small button on a raised shoulder below it at 4, and the strap is brown alligator.",
  "identify": [
   "A silver disc in the centre of the dial with its own seconds track and the numbers 10, 20, 30, 40, 50 and 60.",

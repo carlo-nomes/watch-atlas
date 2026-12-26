@@ -39,11 +39,11 @@ IDX['ring']=len(o)
 o.append(f'<circle cx="100" cy="140" r="66" fill="{ML}" stroke="{INK}" stroke-width="1.8"/>')
 o.append('<path d="'+''.join(f'M{f(P(64.3,2.5*i)[0])} {f(P(64.3,2.5*i)[1])}L{f(P(65.6,2.5*i)[0])} {f(P(65.6,2.5*i)[1])}' for i in range(144))+'" fill="none" stroke="#6f7478" stroke-width=".5"/>')
 o.append(f'<circle cx="100" cy="140" r="64" fill="#1c1c1e" stroke="{INK}" stroke-width="1"/>')
-o.append(pg([P(62.4,-4.6),P(62.4,4.6),P(54.6,0)],CR))
+o.append(pg([P(62,-3.9),P(62,3.9),P(54.2,0)],CR))
 for a in(30,60,120,150,210,240,300,330):o.append(pg(quad(55.4,61.6,a,1.3),W))
-o.append(f'<text x="{f(P(58.4,90)[0])}" y="143.2" font-size="9" font-weight="bold" fill="{W}">15</text>')
-o.append(f'<text x="{f(P(58.4,270)[0])}" y="143.2" font-size="9" font-weight="bold" fill="{W}">45</text>')
-o.append(f'<text x="100" y="{f(140+58.4+3.2)}" font-size="9" font-weight="bold" fill="{W}" transform="rotate(180 100 {f(140+58.4)})">30</text>')
+# the numbers turn with the ring: their tops point outwards, so 15 and 45 lie on their sides and 30 is upside down
+for a,t in((90,15),(180,30),(270,45)):
+    x,y=P(54.4,a);o.append(f'<text transform="translate({f(x)} {f(y)}) rotate({a})" font-size="11.8" font-weight="bold" fill="{W}">{t}</text>')
 IDX['dial']=len(o)
 # ---- domed plastic glass (dark edge), glossy black dial, fine minute track at the edge
 o.append(f'<circle cx="100" cy="140" r="52.4" fill="#4b4d4f" stroke="{INK}" stroke-width="1.2"/>')
@@ -64,14 +64,14 @@ IDX['hands']=len(o)
 def hand(a,pts,fill,st=INK,sw=.6):
     c,s_=cos(D(a)),sin(D(a));return pg([(100+x*c+r*s_,140+x*s_-r*c) for x,r in pts],fill,f' stroke="{st}" stroke-width="{sw}" stroke-linejoin="round"')
 HA,MA,SA=303,53,216
-# broad lance hands: thin stem, wide glowing blade, sharp point
-o.append(hand(HA,[(-.7,2),(-.7,10),(-2.3,13.5),(-2.1,24),(0,30.8),(2.1,24),(2.3,13.5),(.7,10),(.7,2)],'#2a2b2d','#c9c6ba',.7))
-o.append(hand(HA,[(-1.4,14.2),(-1.3,23.6),(0,28),(1.3,23.6),(1.4,14.2)],CR,'none',0))
-o.append(hand(MA,[(-.7,2),(-.7,13),(-1.9,17),(-1.7,35),(0,42.6),(1.7,35),(1.9,17),(.7,13),(.7,2)],'#2a2b2d','#c9c6ba',.7))
-o.append(hand(MA,[(-1.1,17.6),(-1,34.6),(0,39.6),(1,34.6),(1.1,17.6)],CR,'none',0))
+# lance hands: narrow at the centre, slowly widening to the shoulder near the tip, then a sharp point; the glowing filling is a long drop
+o.append(hand(HA,[(-.8,2),(-2.7,23.6),(0,30.8),(2.7,23.6),(.8,2)],'#2a2b2d','#c9c6ba',.7))
+o.append(hand(HA,[(-.6,9),(-1.7,23.4),(0,27),(1.7,23.4),(.6,9)],CR,'none',0))
+o.append(hand(MA,[(-.8,2),(-2.3,34.6),(0,43.2),(2.3,34.6),(.8,2)],'#2a2b2d','#c9c6ba',.7))
+o.append(hand(MA,[(-.5,11),(-1.35,34.2),(0,38.6),(1.35,34.2),(.5,11)],CR,'none',0))
 # seconds hand: thin, with a small glowing arrowhead at the tip
-o.append(hand(SA,[(-.3,-7),(-.3,38),(.3,38),(.3,-7)],'#cfcdc6','#77796f',.3))
-o.append(hand(SA,[(-1.5,37.6),(0,42.8),(1.5,37.6)],CR,GO,.4))
+o.append(hand(SA,[(-.3,-7),(-.3,36.4),(.3,36.4),(.3,-7)],'#cfcdc6','#77796f',.3))
+o.append(hand(SA,[(-1.5,36),(0,41),(1.5,36)],CR,GO,.4))
 o.append(f'<circle cx="100" cy="140" r="3" fill="#c9cbcc" stroke="{INK}" stroke-width=".8"/>')
 o.append('<circle cx="100" cy="140" r="1.1" fill="#5c5f63"/>')
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'front.svg'),'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">'+''.join(o)+'</svg>')

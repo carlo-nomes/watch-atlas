@@ -6,7 +6,7 @@
  "year": "1932",
  "type": "dress",
  "tagline": "The definitive round dress watch",
- "family": "",
+ "family": "calatrava",
  "version": "Early type, probably ref. 96, steel, faceted markers",
  "drawn": {
   "what": "early type, probably ref. 96",
@@ -206,6 +206,10 @@
  },
  "story": "Patek Philippe launched reference 96 in 1932, the year the brothers Jean and Charles Henri Stern took control of the company. They wanted a simpler watch that more people would buy. The design follows the Bauhaus idea that form follows function: a round case of about 31 mm, a flat ring, lugs that are one piece with the case, bar markers, pointed hands and a seconds dial at 6. Monochrome credits the design to David Penney, but that is disputed. It was the first Patek Philippe with a reference number and stayed in production until 1973. Monochrome calls it the blueprint for the modern dress watch. The name Calatrava comes from the cross of the Calatrava knights, which Patek Philippe registered as a trademark in 1887.",
  "lookalikes": [
+  {
+   "id": 102,
+   "differs": "The 3919 is a yellow gold Calatrava with a hobnail ring, black Roman numerals and slim leaf hands."
+  },
   {
    "id": 71,
    "differs": "The Simplicity drawn here is rose gold, with an engraved centre and numerals at 12, 3 and 9."

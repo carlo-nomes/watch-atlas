@@ -211,6 +211,10 @@
  "story": "Vacheron Constantin launched the Overseas in 1996 as its steel sports watch with a built-in bracelet. Dino Modolo and Vincent Kaufmann designed it, and Monochrome calls it a direct descendant of the 222 of 1977. The mark of the model is the ring. Eight notches are cut into it, and they refer to the Maltese cross that the firm has used as its emblem since the eighteenth century. The first generation is 37 mm wide and only 8.5 mm thick, yet rated to 150 metres. Its automatic movement, calibre 1310, was built on a Girard-Perregaux base and tested as a chronometer. The solid back carries a medal with a sailing ship. This first version stayed until 2004, when a larger 42 mm model replaced it. Since the third generation of 2016 the ring has six notches, which is the quickest way to tell old from new.",
  "lookalikes": [
   {
+   "id": 111,
+   "differs": "The third Overseas of 2016 is larger, has a ring with six notches, a blue dial and no crown guards."
+  },
+  {
    "id": 31,
    "differs": "The Vacheron Constantin 222 has a ring with many fine notches all around and a small emblem set into the lower right corner of the case."
   },

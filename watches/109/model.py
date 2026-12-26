@@ -26,5 +26,7 @@ if __name__=='__main__':
     for i in range(6):b+=f'<g transform="rotate({30+60*i})"><rect x="-3.6" y="-54.6" width="7.2" height="6.6" fill="{MD}" stroke="{INK}" stroke-width="1"/></g>'
     # the maker's three-sided emblem is left out: a plain plate with cut corners and a bar for the names stand in its place
     b+=poly([(-7,-31),(7,-31),(31,10.6),(24,22.7),(-24,22.7),(-31,10.6)],BR,1)+bar(0,4,30,4.4,'#dfe2e4')
-    b+=f'<text x="0" y="30.4" font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="bold" letter-spacing=".3" text-anchor="middle" fill="#4c5258">STAINLESS STEEL</text>'+bar(0,38,20,2.4,MD)
+    # one line of lettering along each long side of the plate: the case number at the foot, STAINLESS STEEL on the right, a bar for the model name on the left
+    line=lambda t,a,ls:f'<text transform="rotate({a})" x="0" y="28.6" font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="bold" letter-spacing="{ls}" text-anchor="middle" fill="#4c5258">{t}</text>'
+    b+=line('02-501 JAPAN',0,.4)+line('STAINLESS STEEL',-120,.1)+f'<g transform="rotate(120)">{bar(0,26.8,34,2.8,MD)}</g>'+bar(0,35.5,22,2.6,MD)
     write_back(109,[0,1,2,3],b,F);sheet(109,parts)

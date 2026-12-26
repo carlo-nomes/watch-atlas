@@ -1,15 +1,18 @@
 {
  "id": 105,
- "status": "draft",
  "slug": "cartier-tank-louis-cartier",
  "brand": "Cartier",
- "model": "Tank Louis Cartier (WGTA0011)",
- "year": "2017",
+ "model": "Tank Louis Cartier",
+ "year": "1922",
  "type": "dress",
  "tagline": "Today’s version of the softened Tank, first shown in 1922",
- "family": "",
+ "family": "tank",
  "collections": [],
  "version": "Large model, ref. WGTA0011, launched in 2017 for the hundredth birthday of the Tank: rose gold, 33.7 by 25.5 mm, silvered dial with a patterned centre, hand-wound, on a brown alligator strap.",
+ "drawn": {
+  "what": "ref. WGTA0011, rose gold",
+  "when": "2017"
+ },
  "summary": "This is the version of 2017, not a watch from the 1920s. An upright rectangular watch in rose gold on a dark brown alligator strap. Two rounded bars run down the sides and stick out past the top and bottom, and the strap sits between their ends. The dial is silvered, with large black Roman numerals that fan out from the centre. Inside the numerals is a small rectangular minute track around a finely patterned centre. The two hands are slim blue swords, and the beaded crown narrows to a pointed blue stone.",
  "identify": [
   "Two rounded side bars that run on past the dial, with the strap held between their ends.",

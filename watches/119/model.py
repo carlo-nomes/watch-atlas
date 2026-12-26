@@ -40,5 +40,10 @@ parts.append(free(rivets,(0,0,300),('left','right')+TURN,bias=300))
 if __name__=='__main__':
     b=''
     for v in(-1,1):b+=poly([(-37.5,v*56),(37.5,v*56),(37.5,v*86.5),(-37.5,v*86.5)],MD,1.4)   # underside of the end links
-    b+=C_(71,M,1.4)+C_(64.5,ML,1.3)+C_(57.4,MD,1.1)+ticks(52.4,57.4,96,.9,INK)+C_(52.2,M,1.1)+C_(46,'#c3c7ca',.8)
+    b+=C_(71,M,1.4)+C_(64.5,ML,1.3)+C_(57.4,MD,1.1)+ticks(52.4,57.4,96,.9,INK)+C_(52.2,M,1.1)+C_(44.6,'#c3c7ca',.8)
+    # engraved ring between the teeth and the middle, twice round: a bar for the maker name, then GENEVE, then CALIBRE MANUFACTURE, tops outwards
+    G='#565b60'
+    def word(t,a0,a1):
+        n=len(t);return ''.join(f'<text x="0" y="-46.6" font-family="Georgia,\'Times New Roman\',serif" font-size="5" font-weight="bold" text-anchor="middle" fill="{G}" transform="rotate({f(a0+(a1-a0)*(i+.5)/n)})">{c}</text>' for i,c in enumerate(t))
+    for q in(0,180):b+=arcbar(48.3,48+q,73+q,2.6,G)+word('GENEVE',78+q,107+q)+word('CALIBRE',119+q,156+q)+word('MANUFACTURE',163+q,222+q)
     write_back(119,[0,1,2,3,4,5,6,7,8,10],b,F);sheet(119,parts)

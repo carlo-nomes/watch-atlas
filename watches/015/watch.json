@@ -6,7 +6,7 @@
  "year": "1983",
  "type": "electronic",
  "tagline": "Cheap, bright plastic that helped rescue Swiss watchmaking",
- "family": "",
+ "family": "swatch",
  "version": "Early 1980s model, olive green, day and date",
  "drawn": {
   "what": "olive green, day and date",
@@ -201,6 +201,10 @@
  },
  "story": "The first twelve Swatch models went on sale in Zürich on 1 March 1983. Swiss makers were losing the cheap end of the market to quartz watches from Japanese firms such as Seiko and Citizen. Ernst Thomke, then head of the movement maker ETA, drove the project, with the engineers Elmar Mock and Jacques Müller. The idea was the opposite of a traditional Swiss watch: a plastic case, a quartz movement, a low price and bright colours. The first watches cost about 40 to 50 Swiss francs. The name is short for \"second watch\", a cheap and casual extra. About a million were sold in the first year. The watch later gave its name to the Swatch Group, which Nicolas Hayek and other investors formed around it from 1985.",
  "lookalikes": [
+  {
+   "id": 123,
+   "differs": "The GB001 has the same case in black, with a white dial, black numerals 1 to 12 and no day or date."
+  },
   {
    "id": 96,
    "differs": "The MoonSwatch is larger and has three small dials, two buttons and a speed scale on its ring."

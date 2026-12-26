@@ -6,7 +6,7 @@
  "year": "1917",
  "type": "dress",
  "tagline": "A rectangle that has stayed in style for a century",
- "family": "",
+ "family": "tank",
  "version": "Tank Louis Cartier, ref. 96065, yellow gold, on a gold bracelet",
  "drawn": {
   "what": "Tank Louis Cartier, ref. 96065",
@@ -198,6 +198,10 @@
  },
  "story": "Louis Cartier created the Tank in 1917. The story goes that he took the idea from the new Renault tanks he saw on the Western Front, and that an early piece went to the American general John Pershing. According to Wikipedia it was introduced in 1918 and went into full production in 1919, with only six watches. The strap or bracelet sits between two upright side bars, which is what makes any Tank easy to spot. The Tank Louis Cartier followed in 1922. The one drawn here has rounded side bars, a cream dial, bold black Roman numerals, a railway minute track, blue sword-shaped hands and a blue stone in the crown. Jackie Kennedy, Princess Diana and Yves Saint Laurent all wore a Tank.",
  "lookalikes": [
+  {
+   "id": 105,
+   "differs": "The version of 2017 is larger, in rose gold, with a patterned dial centre and a brown leather strap."
+  },
   {
    "id": 12,
    "differs": "The Reverso has grooves across the case above and below the dial and no side bars that stick out."

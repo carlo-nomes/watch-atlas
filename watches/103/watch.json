@@ -1,6 +1,5 @@
 {
  "id": 103,
- "status": "draft",
  "slug": "rolex-yacht-master-16622",
  "brand": "Rolex",
  "model": "Yacht-Master 16622",
@@ -10,6 +9,10 @@
  "family": "",
  "collections": [],
  "version": "Ref. 16622, about 1999: 40 mm steel case, platinum ring and platinum dial, red seconds hand, steel bracelet with polished centre links. Drawn after European Watch Company no. 69621.",
+ "drawn": {
+  "what": "ref. 16622",
+  "when": "about 1999"
+ },
  "summary": "A round steel sports watch of 40 mm in which almost everything is silver-grey. The wide ring is matt grey platinum with broad, raised, shiny numerals from 10 to 50 and a large raised triangle at 12. The dial is pale grey platinum with white dots, a triangle at 12 and bars at 6 and 9. The date at 3 sits under a magnifier. The only colour is red: a thin seconds hand and one line of lettering. The steel bracelet has three rows with a shiny row in the middle.",
  "identify": [
   "A matt grey ring with broad, raised, polished numerals 10, 20, 30, 40 and 50 that stand up from the surface, where a dive watch has a flat black ring.",

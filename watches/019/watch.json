@@ -6,7 +6,7 @@
  "year": "1969",
  "type": "chronograph",
  "tagline": "A high-beat automatic chronograph pioneer",
- "family": "",
+ "family": "el-primero",
  "version": "A384 Revival, steel, white dial, black small dials",
  "drawn": {
   "what": "A384 Revival",
@@ -222,6 +222,10 @@
  },
  "story": "Zenith presented the El Primero in January 1969. It was one of the very first self-winding stopwatch movements, although Seiko and the Chronomatic group reached the shops sooner. Its balance beats 36,000 times an hour instead of the usual 28,800. The A384, with this angular case, was the first watch to hold it and was already shown in an advertisement in March 1969. In the mid-1970s Zenith turned to quartz. The watchmaker Charles Vermot hid the drawings and tools, and so the movement could be made again about ten years later. From 1988 it also went into the Rolex Daytona. In 2019, fifty years on, Zenith remade the A384 as it looked in 1969, with a ladder bracelet after the original design by Gay Frères.",
  "lookalikes": [
+  {
+   "id": 121,
+   "differs": "The A386 has the same movement in a round case, with overlapping small dials in pale grey, dark grey and blue."
+  },
   {
    "id": 6,
    "differs": "The Daytona has a round case, a speed scale on a separate black ring and no date."

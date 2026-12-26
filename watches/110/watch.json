@@ -1,18 +1,21 @@
 {
  "id": 110,
- "status": "draft",
  "slug": "casio-g-shock-dw-5000c",
  "brand": "Casio G-Shock",
  "model": "DW-5000C",
  "year": "1983",
  "type": "electronic",
  "tagline": "The first G-Shock",
- "family": "",
+ "family": "g-shock",
  "collections": [
   "first-of-kind",
   "under-500"
  ],
  "version": "DW-5000C-1A of 1983 with module 240: red line around the screen, black resin cover over a steel case, screwed steel back.",
+ "drawn": {
+  "what": "DW-5000C-1A",
+  "when": "1983"
+ },
  "summary": "The square black resin watch that started the line. A red eight-sided line frames a brick pattern, and in its middle sits a grey digital screen in a white frame. The word PROTECTION stands in white on the resin above the glass. A steel case hides under the resin and shows at the back, where a round steel lid is screwed in.",
  "identify": [
   "Red line with a brick pattern inside it. The later watch 7 has a thin bronze line and a plain black panel.",

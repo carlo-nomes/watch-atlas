@@ -211,6 +211,10 @@
  "story": "Omega introduced the Speedmaster in 1957 as a chronograph for sport and racing. Its name comes from the speed scale on the ring around the glass, which was a novelty on the first model. NASA tested watches for its astronauts and chose the Speedmaster in March 1965. Later that month it flew on Gemini 3. Buzz Aldrin wore one on the Moon during Apollo 11, which is why it is in the group of watches worn in space. The Professional has a 42 mm case that is fuller on the right side, where it shelters the crown and buttons. The drawn version is from the 1990s and keeps the familiar look: black dial, three small dials, white hands and no date. It is wound by hand.",
  "lookalikes": [
   {
+   "id": 104,
+   "differs": "The first Speedmaster of 1957 has an engraved steel ring, broad arrow hands, straight lugs and no bulge beside the crown."
+  },
+  {
    "id": 6,
    "differs": "The Daytona drawn here has a white dial with black small dials and ridged buttons that screw down."
   },

@@ -6,7 +6,7 @@
  "year": "1963",
  "type": "chronograph",
  "tagline": "Named after a deadly Mexican road race",
- "family": "",
+ "family": "carrera",
  "version": "ref. 2447S type, steel, silver dial, early dial of about 1964",
  "drawn": {
   "what": "ref. 2447S type",
@@ -200,6 +200,10 @@
  },
  "story": "Jack Heuer, who led the Swiss stopwatch maker Heuer, showed the Carrera at the Basel fair in April 1963. He had heard of the Carrera Panamericana, a dangerous road race through Mexico, at the Sebring race in 1962, and registered the name soon after. He wanted a stopwatch watch that a driver could read at a glance, so the dial was kept almost empty. The fine seconds scale moved to a sloped ring under the glass. That ring also pressed the glass tight against water. The steel case measured 36 mm and had sharp, faceted lugs, and the hand-wound Valjoux 72 movement was inside. The large pushers could be used with driving gloves. An automatic Carrera in a new case followed in 1969. In 1996 TAG Heuer brought back the first design in the same size.",
  "lookalikes": [
+  {
+   "id": 113,
+   "differs": "The Carrera 1158 is a gold cushion-shaped watch with a woven gold bracelet, two black small dials and the crown on the left."
+  },
   {
    "id": 6,
    "differs": "The Daytona has a speed scale on a wide ring around the glass and black small dials; the Carrera has a thin plain rim and silver small dials."

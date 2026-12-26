@@ -208,6 +208,10 @@
  "story": "Tudor launched the Black Bay in 2012 as a new take on its early Submariner dive watches. In 2013 it won the Revival prize at the Grand Prix d'Horlogerie de Genève. The hour hand with its angular square, called the snowflake hand, comes from older Tudor Submariners. The smaller Black Bay 58 followed in 2018. It is named after 1958, the year of the first Tudor Submariner that was water-resistant to 200 metres. The gold watch arrived in 2021 on a strap. According to Professional Watches it was the first Tudor dive watch in 18-carat yellow gold and the first with a see-through back. The gold bracelet drawn here followed in 2024. The gold is matt, not shiny, and the dial and ring are green. Most Black Bays are steel.",
  "lookalikes": [
   {
+   "id": 119,
+   "differs": "The same model in steel, with a black dial and ring, gold-coloured print and a closed back."
+  },
+  {
    "id": 39,
    "differs": "The Tudor Submariner is steel with a black dial and has pointed guards beside the crown."
   },
@@ -271,7 +275,9 @@
   "facts": "Size, thickness, water resistance, calibre and glass checked on the 1916 Company page. Gold, finish, screw-down crown and open back checked on Professional Watches. History checked on Wikipedia. Photo licence checked on Commons. Bracelet version, its reference, thickness and price checked on the Tudor page. Its 2024 launch checked on SJX.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": [],
+  "open": [
+   "In December 2026 the dial, markers and hands were made about 4 percent smaller, after measuring the maker’s photo of this watch and a straight photo of the steel version. The other dial details were scaled along and not measured one by one."
+  ],
   "notes": [
    "Settled by the owner on 26 December 2026: Family left empty. A candidate is the Tudor Submariner (39), which the Black Bay reinterprets.",
    "family set to submariner."

@@ -1,15 +1,18 @@
 {
  "id": 102,
- "status": "draft",
  "slug": "patek-philippe-calatrava-3919",
  "brand": "Patek Philippe",
  "model": "Calatrava 3919",
  "year": "1985",
  "type": "dress",
  "tagline": "The banker’s watch with the hobnail ring",
- "family": "",
+ "family": "calatrava",
  "collections": [],
  "version": "Ref. 3919J-001: 18 carat yellow gold, 33.5 mm, hobnail ring, white dial with black Roman numerals, small seconds at 6, black crocodile strap. Drawn after a watch sold by Analog:Shift.",
+ "drawn": {
+  "what": "ref. 3919J, yellow gold",
+  "when": ""
+ },
  "summary": "A small, thin round dress watch in yellow gold. The ring around the dial is cut into two rows of tiny pyramids, a pattern called hobnail. The dial is plain glossy white with twelve black Roman numerals that fan out from the centre. Two slim black leaf-shaped hands show the time, and a small dial at 6 shows the seconds. There is no minute track and no date. Four slim straight lugs hold a black crocodile strap.",
  "identify": [
   "A gold ring with two rows of tiny pyramids, like the grip of a tool, around a plain white dial.",

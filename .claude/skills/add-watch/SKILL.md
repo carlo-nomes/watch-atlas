@@ -23,7 +23,7 @@ These came from many rounds of corrections. A watch that breaks one is not done.
 - **The band visibly connects to the case** in every view, and never passes behind the place it attaches to.
 - **Leather has texture but no sheen.**
 - **Descriptions are detailed**, because they also serve people who cannot see the drawing.
-- Draw one exact version of the watch, and say which one in `version`.
+- Draw one exact version of the watch, and say which one in `version` and, in short, in `drawn`. `year` is when the model line began, never the year of the drawn version.
 
 ## Steps
 
@@ -35,7 +35,7 @@ These came from many rounds of corrections. A watch that breaks one is not done.
 6. **Model and views.** Write `model.py` with `watches/kit.py`, draw `back.svg`, run the model from `watches/` and look at every view in `sheet.png`. Then `python3 tools/turn.py N`.
 7. **Describe.** Fill every field of `watch.json`. Use only words from `vocab.json` for `traits`. Run `python3 tools/hotspots.py N` and look at where the part dots land.
 8. **Check.** `python3 tools/check.py N` must print ok.
-9. **Second look.** Start a fresh subagent that has not seen the drawing being made. Give it the folder, the two documents above and the photo links, and have it compare every view with the photos and each fact with its source. Put its findings in `review`. Faults go back to step 5, 6 or 7. If a back or side had to be estimated, say so in `views.basis` and in `review.open`.
+9. **Second look.** Start a fresh subagent that has not seen the drawing being made. Give it the folder, the two documents above and the photo links, and have it compare every view with the photos and each fact with its source. It measures the drawing against the photos and corrects what is wrong, then puts its findings in `review`. Look at every view yourself afterwards. If a back or side had to be estimated, say so in `views.basis` and in `review.open`.
 10. **Build.** Add the watch to the lists it joins in `groups/`, then `python3 tools/build.py`.
 11. **Stop and show.** Report the new page (`docs/index.html`, route `#w-<slug>`), the sheet with all views, what is still open, and which photo licence was used. Do not commit or push until the owner says so.
 

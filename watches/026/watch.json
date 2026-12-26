@@ -6,7 +6,7 @@
  "year": "1950",
  "type": "dive",
  "tagline": "Italian navy roots and a lever over the crown",
- "family": "",
+ "family": "panerai",
  "version": "Luminor Submersible, PAM00024 type, steel",
  "drawn": {
   "what": "Luminor Submersible, PAM00024 type",
@@ -208,6 +208,10 @@
  },
  "story": "Panerai began as a Florence watch shop in 1860 and later supplied the Italian navy with instruments. Between 1935 and 1970 its workshop delivered about 1,600 diving watches, mostly to that navy, and Rolex made nearly all of them. The lever bridge that presses the crown shut is the trademark of the brand. Luminor was first the name of a glowing paint, registered in 1949 and 1950. The maker says the bridge was patented in 1956 and first used on a large watch for the Egyptian navy, which also had a turning ring. Public sales began in 1993. Sylvester Stallone wore a Luminor in the film Daylight, and the Richemont group bought the company in 1997. The Submersible name appeared in 1998 on a Luminor made for professional diving. It has a turning ring and resists water to 300 metres. In 2019 the Submersible became its own collection.",
  "lookalikes": [
+  {
+   "id": 125,
+   "differs": "The Radiomir 3646 has wire loops instead of solid lugs, a plain crown without a guard and no seconds."
+  },
   {
    "id": 45,
    "differs": "The Seiko 6105 is also a cushion with a bulge on the right, but its crown sits at 4 in a low bump without a lever, and its ring is black."

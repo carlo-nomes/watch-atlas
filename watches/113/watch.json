@@ -1,17 +1,20 @@
 {
  "id": 113,
- "status": "draft",
  "slug": "heuer-carrera-1158-chn",
  "brand": "Heuer",
  "model": "Carrera 1158 CHN",
  "year": "1970",
  "type": "chronograph",
  "tagline": "The gold watch of the Ferrari drivers",
- "family": "",
+ "family": "carrera",
  "collections": [
   "racing"
  ],
  "version": "Reference 1158 CHN, first version of 1970 with a white date figure on a black disc. Solid 18-carat yellow gold, champagne dial with two black small dials, on the woven gold bracelet by Gay Frères.",
+ "drawn": {
+  "what": "ref. 1158 CHN, first version",
+  "when": "1970"
+ },
  "summary": "A solid gold stopwatch watch of 38 mm. The case is a broad barrel whose sides run into the lugs in one curve, with a wide polished ring on top. The champagne dial has two large black small dials, at 9 and 3, and a date at 6 on a black disc. The crown sits on the left, the two fluted buttons on the right. The woven gold bracelet starts in a straight notch in the case.",
  "identify": [
   "Gold all over, with two black small dials on a champagne dial.",

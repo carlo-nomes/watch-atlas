@@ -1,6 +1,5 @@
 {
  "id": 120,
- "status": "draft",
  "slug": "breguet-classique-5157",
  "brand": "Breguet",
  "model": "Classique 5157",
@@ -10,6 +9,10 @@
  "family": "",
  "collections": [],
  "version": "Reference 5157BB/11/9V6: white gold case of 38 mm, silvered gold dial engraved by hand, blued steel hands, black alligator strap.",
+ "drawn": {
+  "what": "ref. 5157BB, white gold",
+  "when": ""
+ },
  "summary": "A very thin round dress watch in white gold, 38 mm wide and only about 5.5 mm thick. A narrow polished rim surrounds a wide silver dial that is engraved by hand. The middle is covered with a fine hobnail pattern and a brushed ring around it carries slim black Roman numerals. Two slender blue hands each have an open ring near the tip. There is no seconds hand and no date. The lugs are thin straight bars and the case side is finely fluted, which shows from the side. The strap is black alligator.",
  "identify": [
   "Slim blue hands with an open ring near the tip, and no seconds hand.",
@@ -27,7 +30,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, in 18 carat white gold, 38 mm wide and about 5.5 mm thick. The side is finely fluted all the way round, like the edge of a coin. From the front you only see a narrow polished rim.",
+   "text": "Round, in 18 carat white gold, 38 mm wide and about 5.5 mm thick. A band of fine upright flutes, like the edge of a coin, runs all the way round the side, between plain polished edges. From the front you only see a narrow polished rim.",
    "at": [
     53.3,
     186.7
@@ -35,7 +38,7 @@
   },
   {
    "name": "Lugs",
-   "text": "Four thin, straight bars that are soldered to the case side and slope down a little. The strap is held between them by a bar with screws, not by a spring bar. The small screw head shows on the outer side of each lug.",
+   "text": "Four thin, straight bars that are soldered to the case side and slope down towards the wrist. Seen from the side each one ends in a round eye, thicker than the bar, that sticks out below. The strap is held between them by a bar with screws, not by a spring bar, and the small screw head sits in that eye.",
    "at": [
     60.2,
     66
@@ -59,7 +62,7 @@
   },
   {
    "name": "Dial",
-   "text": "Solid gold with a silver coating, engraved by hand on a rose engine. The middle carries a fine hobnail pattern, drawn here as a diagonal grid. Narrow beaded bands separate the zones of the dial.",
+   "text": "Solid gold with a silver coating, engraved by hand on a rose engine. The middle carries a fine hobnail pattern of tiny pyramids in diagonal rows about 0.4 mm apart, drawn here as a diagonal grid. Narrow beaded bands separate the zones of the dial.",
    "at": [
     118,
     160
@@ -99,15 +102,15 @@
   },
   {
    "name": "Hour hand",
-   "text": "Blued steel, very slim, with an open ring near the tip that sits a little off-centre towards the point. It is almost as long as the minute hand and reaches the foot of the numerals.",
+   "text": "Blued steel, with a slim stem and a round disc near the tip. The hole in the disc sits off-centre towards the point, so the blue is thick on one side and thin on the other, like a crescent moon. A sharp point follows. It is shorter than the minute hand and reaches the foot of the numerals.",
    "at": [
-    71.9,
-    121.9
+    73,
+    122.9
    ]
   },
   {
    "name": "Minute hand",
-   "text": "The same shape with a smaller ring. Its fine point reaches the row of dots.",
+   "text": "Thinner than the hour hand, with a smaller and more even ring near the tip. Its fine point reaches the row of dots.",
    "at": [
     131.8,
     110.9
@@ -154,8 +157,8 @@
   }
  ],
  "views": {
-  "back": "A white gold rim with a sapphire window. The rim is engraved: two bands of wavy lines at the sides, the reference at the top and the maker name with the watch number at the bottom, both drawn as bars. Behind the glass are striped plates and a ring, set a little off-centre, in which a half-round gold winding weight turns. The weight is engine-turned and fills the lower half. Above it you see the balance wheel, a striped bridge with four red stones and a gold wheel. The pale lining of the strap shows, with the black leather folded round the bars.",
-  "side": "Very thin, about a seventh as thick as it is wide. The case side is one band of fine upright flutes under a narrow rounded rim, with an almost flat glass. The lugs are thin straight bars that slope down slightly, each with a small screw head near its round tip. The small crown shows as a ridged disc at 3, almost as tall as the case.",
+  "back": "A white gold rim with a sapphire window. The rim is engraved: two bands of wavy lines at the sides, the reference at the top and the maker name with the watch number at the bottom, all drawn as bars. Behind the glass are striped plates and a round opening, set a little off-centre, in which a half-round gold winding weight turns. The weight is engine-turned with a fan of crossing curves and fills the lower half. Above it you see a dark grooved barrel with a gold edge, two striped bridges with four red stones, and a small gold wheel. The pale lining of the strap shows, with the black leather folded round the bars.",
+  "side": "Very thin, about a seventh as thick as it is wide. A band of fine upright flutes, about a quarter of the thickness, runs between the polished back and a plain step under the rounded rim. The glass is almost flat. The lugs are thin straight bars that slope down and end in a round eye below the back, with a small screw head in it. The small crown shows as a ridged disc at 3, almost as tall as the case.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -208,7 +211,8 @@
   },
   "made": {
    "v": "Since 2005",
-   "src": 2
+   "src": 2,
+   "note": "A second review also names the Baselworld fair of 2005."
   },
   "glass": {
    "v": "Sapphire, front and back",
@@ -284,23 +288,28 @@
   {
    "title": "European Watch Company: photo from the right, with the crown",
    "url": "https://images.europeanwatch.com/images/68/68426-4.jpg"
+  },
+  {
+   "title": "Don Indiano: The Breguet Classique 5157, a review (2005 Baselworld, predecessor 5130 of 35 mm, lugs)",
+   "url": "https://www.donindiano.net/watches/breguet/5157/"
+  },
+  {
+   "title": "Time and Watches: Breguet Classique Extra-Plate 5157, 6 April 2018, with angled press photos of the rose gold version",
+   "url": "https://www.timeandwatches.com/2018/04/breguet-classique-extra-plate-5157.html?m=0"
   }
  ],
  "review": {
-  "front": "Drawn on 26 December 2026 from the maker's straight photo of the front of 5157BB/11/9V6. Rim, dial zones, numerals, plates, hands, crown, lugs and strap were measured on it against the case width.",
-  "views": "Back drawn from the maker's straight photo of the back. Sides, top and bottom follow the listed 5.5 mm and two dealer photos taken from the left and the right at a steep angle.",
-  "facts": "Sizes, materials and movement data from the maker's page. Launch year, predecessor, lug to lug and the years 1786 and 1783 from Fratello. The year 1795, the lugs, the gold dial, the glass and the 2018 prices from Monochrome.",
-  "by": "first draw, no second reader yet",
+  "front": "Drawn on 26 December 2026 from the maker's straight photo of 5157BB/11/9V6 and measured again by the second reader. Corrected: the off-centre hole and thicker points of the hands, a tighter and clearer hobnail pattern in the measured direction, numerals drawn stroke by stroke, curved lettering bars and a wider lower plate.",
+  "views": "Back drawn from the maker's straight photo and corrected after it: direction of the stripes, bridges, barrel, stones, winding weight, window size and wavy bands. Sides, top and bottom follow the listed 5.5 mm, two dealer photos and one press photo, all at an angle. Corrected: the fluted band was twice too high and too coarse, and the round eyes of the lugs were missing.",
+  "facts": "Sizes, materials and movement data from the maker's page. The year 2005 and the predecessor from Fratello and Don Indiano. Lug to lug, 1786, 1783 and the gold of the winding weight from Fratello. The year 1795, the lugs, the gold dial, the glass and the 2018 prices from Monochrome.",
+  "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
   "open": [
-   "The list gave 2007 as the year. Fratello says the 5157 came out in 2005, so the year was set to 2005. Only this one source was found for it.",
-   "No straight side photo was found. The heights of the back, the fluted band and the rim are worked out from angled photos and the listed thickness.",
-   "The hobnail pattern is drawn as a diagonal grid. Its direction and the direction of the stripes on the movement were not measured.",
-   "The movement behind the glass is simplified to a few large shapes. The exact outline of the bridges is approximate.",
-   "The bottom lugs come out about 3 units longer than the top ones on the photo, probably from the camera angle. They are drawn equal.",
+   "No straight side photo was found. The layer heights and how far the lug ends reach below the back are worked out from angled photos.",
+   "The movement behind the glass is simplified to a few large shapes.",
    "The strap stitching is hardly visible on the photo and is drawn faintly.",
    "The euro price is the list price of 2018. Today's price is not on the maker's page.",
-   "The numerals are set in a common serif typeface and squeezed to the measured widths. Their exact letter shapes differ a little from the watch."
+   "Corrections made after the second reading were not checked by a third person."
   ]
  }
 }

@@ -43,12 +43,12 @@ if __name__=='__main__':
     cr+='<path d="'+''.join(f'M176.2 {f(130.4+2.83*i)}H186' for i in range(8))+f'" fill="none" stroke="{MK}" stroke-width=".9"/>'
     o.append(f'<g>{cr}</g>')
     # turning ring: finely toothed steel edge, black insert
-    o.append(f'<circle cx="100" cy="140" r="73.6" fill="{ML}" stroke="{INK}" stroke-width="1.9"/>')
+    o.append(f'<circle cx="100" cy="140" r="73.7" fill="{ML}" stroke="{INK}" stroke-width="1.3"/>')
     d=''
-    for i in range(120):
-        (x0,y0),(x1,y1)=P(71.9,i*3),P(73.5,i*3);d+=f'M{f(x0)} {f(y0)}L{f(x1)} {f(y1)}'
-    o.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width=".7"/>')
-    o.append(f'<circle cx="100" cy="140" r="71.6" fill="{BK}" stroke="{INK}" stroke-width="1"/>')
+    for i in range(150):
+        (x0,y0),(x1,y1)=P(71.6,i*2.4),P(73.4,i*2.4);d+=f'M{f(x0)} {f(y0)}L{f(x1)} {f(y1)}'
+    o.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width=".5"/>')
+    o.append(f'<circle cx="100" cy="140" r="71.4" fill="{BK}" stroke="{INK}" stroke-width=".5"/>')
     # ring print in a gold colour: a line for each of the first 15 minutes, bars at the fives, numbers 10 to 50 with their tops outwards
     d=''
     for i in range(1,15):

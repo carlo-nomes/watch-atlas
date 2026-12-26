@@ -1,6 +1,5 @@
 {
  "id": 119,
- "status": "draft",
  "slug": "tudor-black-bay-58",
  "brand": "Tudor",
  "model": "Black Bay 58",
@@ -10,6 +9,10 @@
  "family": "submariner",
  "collections": [],
  "version": "Black Bay Fifty-Eight, reference M79030N-0001, as shown in 2018: steel case of 39 mm, black dial and black ring with gold-coloured print, riveted steel bracelet.",
+ "drawn": {
+  "what": "ref. M79030N, steel",
+  "when": "from 2018"
+ },
  "summary": "A round steel dive watch of 39 mm with a black dial and a black turning ring. Everything printed on it is gold-coloured: the minute circle, the ring numbers and the frames of the hands and markers. The markers are cream dots, with bars at 3, 6 and 9 and a long triangle at 12. The hour hand carries a large angular lozenge and the seconds hand a small one. A red triangle with a pale dot marks the zero of the ring. The large crown has no guards and there is no date. The steel bracelet has small rivet heads on its sides and steps in at every link.",
  "identify": [
   "An hour hand with a large angular lozenge near its tip, large cream dots, no date and a big crown without guards.",
@@ -157,7 +160,7 @@
   }
  ],
  "views": {
-  "back": "A plain steel back that screws in. Around it runs a ring of fine teeth for the opening tool, inside a smooth sloping rim. No engraving could be made out on the photo, so the middle is drawn plain. From behind, the crown is on the left and the rivet heads show on both sides of the bracelet.",
+  "back": "A plain steel back that screws in. Around it runs a ring of fine teeth for the opening tool, inside a smooth sloping rim. Just inside the teeth a ring of small engraved words runs round twice: the maker name, drawn as a bar, then GENEVE and CALIBRE MANUFACTURE. The middle is plain. From behind, the crown is on the left and the rivet heads show on both sides of the bracelet.",
   "side": "About 30 percent as thick as it is wide. The polished case side is a slim slab that runs into the lugs, which bend down to below the back. On top sit the toothed edge of the ring and a domed glass that stands clearly proud. The large crown shows as a round end at 3. Round rivet heads line the edge of the bracelet.",
   "basis": {
    "back": "photo",
@@ -194,7 +197,8 @@
   },
   "lug_to_lug_mm": {
    "v": 47.75,
-   "src": 2
+   "src": 2,
+   "note": "Professional Watches measured 47.5 mm."
   },
   "water_resistance_m": {
    "v": 200,
@@ -287,23 +291,32 @@
   {
    "title": "European Watch Company: photo of the back",
    "url": "https://images.europeanwatch.com/images/69/69453-5.jpg"
+  },
+  {
+   "title": "SJX: Up close with the Tudor Black Bay Fifty-Eight, 22 March 2018 (1958, reference 7924, prices)",
+   "url": "https://watchesbysjx.com/2018/03/up-close-with-the-tudor-black-bay-fifty-eight-smaller-slimmer-and-better.html"
+  },
+  {
+   "title": "Professional Watches: Review, Tudor Black Bay Fifty-Eight, 7 October 2019, with photos of the front, side and back",
+   "url": "https://professionalwatches.com/review-tudor-black-bay-58/"
+  },
+  {
+   "title": "Professional Watches: photo of the back with its engraving",
+   "url": "https://professionalwatches.com/wp-content/uploads/2019/08/Tudor-Black-Bay-58-Ref-79030N-caseback.jpg"
   }
  ],
  "review": {
-  "front": "Drawn on 26 December 2026 from the maker's straight press photo of 2018 on the riveted bracelet. Ring, glass edge, dial, minute circle, markers, hands, crown, lugs and bracelet links were measured on that photo against the ring width. The dial parts came out about 3 percent smaller than on the gold Black Bay 58 (watch 85).",
-  "views": "Sides drawn after two dealer photos from the left and the right, taken at a slight angle, and two angled press photos. Back drawn after one dealer photo of a watch from 2021, which is small and a little blurred.",
-  "facts": "Sizes, movement, materials and launch from Monochrome and the GPHG entry. Lug to lug, glass, bracelet taper and dollar price from Worn & Wound. The 2026 model from SJX.",
-  "by": "first draw, no second reader yet",
+  "front": "Drawn on 26 December 2026 from the maker's straight press photo of 2018 and measured again by the second reader on that photo and on Tudor's own photo of the gold version. Minute circle, dots, glass and dial edge are within about 1 percent. Corrected: the toothed steel edge of the ring, which was almost hidden by its outline.",
+  "views": "Sides drawn after two dealer photos from the left and the right, taken at a slight angle, and two angled press photos. Back drawn after a dealer photo and corrected after a sharper photo by Professional Watches: the engraved ring of words was missing.",
+  "facts": "Sizes, movement, materials and launch from Monochrome and the GPHG entry. The year 1958 for reference 7924 from SJX and Professional Watches. Lug to lug, glass, bracelet taper and dollar price from Worn & Wound. The 2026 model from SJX.",
+  "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
   "open": [
-   "Watch 85 already shows the Black Bay 58 in gold. The two share the family submariner and list each other only from this side: watch 85 was not changed.",
-   "The back photo is small. No engraving could be seen on it, so the back is drawn plain. A sharper photo should confirm this.",
    "The side photos are at a slight angle. Layer heights are worked out from them and from the listed 11.9 mm.",
-   "Minute circle, markers and dial edge are drawn a little further in than on watch 85, after measuring. One of the two drawings is off by about one unit.",
-   "The name is tied to 1958 by the maker's text on the GPHG page, which names reference 7924 but not the year in so many words.",
-   "No source states that reference 79030N has ended. Tudor's page for it now leads to the whole Black Bay 58 range.",
+   "The exact place of each word on the back is read from an angled photo.",
+   "No source states that reference 79030N has ended.",
    "The euro price is a rough figure from the 2018 list price in Swiss francs.",
-   "Worn & Wound's own photos could not be opened; the site blocked the browser."
+   "Corrections made after the second reading were not checked by a third person."
   ]
  }
 }

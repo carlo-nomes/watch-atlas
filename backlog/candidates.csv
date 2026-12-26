@@ -1,29 +1,29 @@
 id,batch,maker,model,year,type,why,status
-101,1,Seiko,Laurel,1913,everyday,First Japanese wristwatch,queued
-102,1,Patek Philippe,Calatrava 3919,1985,dress,Hobnail ring classic,queued
-103,1,Rolex,Yacht-Master 16622,1999,luxury-sport,Platinum ring sports watch,queued
-104,1,Omega,Speedmaster CK2915,1957,chronograph,First Speedmaster with broad arrow hands,queued
-105,1,Cartier,Tank Louis Cartier,1922,dress,The classic rounded Tank,queued
-106,1,IWC,Portugieser Chronograph 3714,1998,chronograph,Clean two-counter chronograph,queued
-107,1,Audemars Piguet,Royal Oak 15202 Jumbo,2012,luxury-sport,Modern Jumbo,queued
-108,1,Jaeger-LeCoultre,Reverso Tribute Duoface,2016,dress,"Two dials, two time zones",queued
-109,1,Casio,Casiotron,1974,electronic,First with automatic calendar,queued
-110,1,Casio G-Shock,DW-5000C,1983,electronic,The first G-Shock,queued
-111,1,Vacheron Constantin,Overseas 4500V,2016,luxury-sport,Third generation with quick-change strap,queued
-112,1,Breitling,Navitimer 806,1954,chronograph,First Navitimer for AOPA,queued
-113,1,Heuer,Carrera 1158 CHN,1970,chronograph,Gold automatic given to Ferrari drivers,queued
-114,1,Longines,Weems Second-Setting,1929,pilot-field,Turning seconds dial,queued
-115,1,A. Lange & Söhne,Datograph,1999,chronograph,Flyback with big date,queued
-116,1,Grand Seiko,44GS,1967,dress,Defined the Grand Seiko look,queued
-117,1,Citizen,Parawater,1959,everyday,First Japanese water-resistant,queued
-118,1,Hamilton,Khaki Navy Frogman,1951,dive,Canteen crown,queued
-119,1,Tudor,Black Bay 58,2018,dive,Smaller vintage-size Black Bay,queued
-120,1,Breguet,Classique 5157,2007,dress,Thin with fluted case side,queued
-121,1,Zenith,El Primero A386,1969,chronograph,Three overlapping coloured counters,queued
-122,1,TAG Heuer,Formula 1 plastic,1986,everyday,Colourful fibreglass,queued
-123,1,Swatch,GB001 Gent,1983,everyday,First Swatch,queued
-124,1,Blancpain,Fifty Fathoms Bathyscaphe,1956,dive,Smaller civilian diver,queued
-125,1,Panerai,Radiomir 3646,1938,dive,Original cushion with wire lugs,queued
+101,1,Seiko,Laurel,1913,everyday,First Japanese wristwatch,live
+102,1,Patek Philippe,Calatrava 3919,1985,dress,Hobnail ring classic,live
+103,1,Rolex,Yacht-Master 16622,1999,luxury-sport,Platinum ring sports watch,live
+104,1,Omega,Speedmaster CK2915,1957,chronograph,First Speedmaster with broad arrow hands,live
+105,1,Cartier,Tank Louis Cartier,1922,dress,The classic rounded Tank,live
+106,1,IWC,Portugieser Chronograph 3714,1998,chronograph,Clean two-counter chronograph,live
+107,1,Audemars Piguet,Royal Oak 15202 Jumbo,2000,luxury-sport,Modern Jumbo,live
+108,1,Jaeger-LeCoultre,Reverso Tribute Duoface,2016,dress,"Two dials, two time zones",live
+109,1,Casio,Casiotron,1974,electronic,First with automatic calendar,live
+110,1,Casio G-Shock,DW-5000C,1983,electronic,The first G-Shock,live
+111,1,Vacheron Constantin,Overseas 4500V,2016,luxury-sport,Third generation with quick-change strap,live
+112,1,Breitling,"Navitimer, first series (pre-806)",1954,chronograph,First Navitimer for AOPA,live
+113,1,Heuer,Carrera 1158 CHN,1970,chronograph,Gold automatic given to Ferrari drivers,live
+114,1,Longines,Weems Second-Setting,1929,pilot-field,Turning seconds dial,live
+115,1,A. Lange & Söhne,Datograph,1999,chronograph,Flyback with big date,live
+116,1,Grand Seiko,44GS,1967,dress,Defined the Grand Seiko look,live
+117,1,Citizen,Parawater,1959,everyday,First Japanese water-resistant,live
+118,1,Hamilton,Khaki Navy Frogman,2016,dive,Canteen crown,live
+119,1,Tudor,Black Bay 58,2018,dive,Smaller vintage-size Black Bay,live
+120,1,Breguet,Classique 5157,2005,dress,Thin with fluted case side,live
+121,1,Zenith,El Primero A386,1969,chronograph,Three overlapping coloured counters,live
+122,1,TAG Heuer,Formula 1 (plastic and fibreglass),1986,everyday,Colourful fibreglass,live
+123,1,Swatch,GB001 (Gent),1983,everyday,First Swatch,live
+124,1,Blancpain,Fifty Fathoms Bathyscaphe,1956,dive,Smaller civilian diver,live
+125,1,Panerai,Radiomir 3646,1940,dive,Original cushion with wire lugs,live
 126,2,Piaget,Altiplano,1957,dress,Ultra-thin 9P,queued
 127,2,Bulgari,Bulgari Bulgari,1977,dress,Name engraved round the ring,queued
 128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,queued

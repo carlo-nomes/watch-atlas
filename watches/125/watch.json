@@ -1,43 +1,46 @@
 {
  "id": 125,
- "status": "draft",
  "slug": "panerai-radiomir-3646",
  "brand": "Panerai",
  "model": "Radiomir 3646",
  "year": "1940",
  "type": "dive",
- "tagline": "The navy divers’ cushion watch with wire lugs",
- "family": "",
+ "tagline": "The navy divers’ cushion watch, here in its bare wartime form",
+ "family": "panerai",
  "collections": [
   "military-issue"
  ],
- "version": "Reference 3646, Type D of about 1944: steel cushion case of 47 mm made by Rolex, plain black dial with 12, 3, 6, 9 and bars and no lettering, glowing paint aged to orange, dark brown leather strap.",
- "summary": "A very large steel watch of 47 mm with a cushion-shaped case: almost square, with bulging sides and wide round corners. A wire loop is soldered to the top and the bottom to hold a thick leather strap. A round polished ring slopes up to a domed plastic glass. The black dial is bare: large numerals 12, 3, 6 and 9, a bar at each other hour, two straight hands, and no name, no seconds and no date. The glowing paint has aged to orange.",
+ "version": "Reference 3646, Type D of 1943 (case number 260642): steel cushion case of 47 mm made by Rolex, tall ring, plain black dial with 12, 3, 6, 9 and bars and no lettering, glowing paint aged to orange, dark brown leather strap. The reference itself began in 1940.",
+ "drawn": {
+  "what": "ref. 3646, Type D",
+  "when": "1943"
+ },
+ "summary": "A very large steel watch of 47 mm from 1943 with a cushion-shaped case: four bulging sides that meet in four clear corners. A wire loop at the top and the bottom holds a thick leather strap. A round polished ring stands up around a domed plastic glass. The black dial is bare: large numerals 12, 3, 6 and 9, a bar at each other hour, two straight hands with short points, and no name, no seconds and no date. The glowing paint has aged to orange.",
  "identify": [
   "Large cushion case with a thin wire loop at top and bottom instead of lugs.",
   "Bare black dial: only 12, 3, 6, 9 and eight bars, cut out so the glowing layer below shows. No lettering, no seconds hand, no date.",
-  "Tapering onion-shaped crown at 3 with nothing to guard it."
+  "Onion-shaped crown at 3, widest near its outer end, with nothing to guard it."
  ],
  "facts": {
-  "ring": "Round, smooth polished steel, sloping up to the glass; no scale",
+  "ring": "Round, smooth polished steel, standing up around the glass; no scale",
   "markers": "Large numerals 12, 3, 6, 9 and bars at the other hours, cut through the dial, aged to orange",
-  "hands": "Two straight hands in dark steel frames with an orange glowing strip split in two; no seconds hand",
+  "hands": "Two straight hands with short points in blued steel frames; the orange strip in the hour hand is split in two; no seconds hand",
   "small_dials": "None",
   "date": "None",
-  "crown_buttons": "Tapering ridged onion crown at 3 that screws down; no guard, no pushers"
+  "crown_buttons": "Ridged onion crown at 3 that screws down; no guard, no pushers"
  },
  "parts": [
   {
    "name": "Case",
-   "text": "Brushed steel, 47 mm wide, cushion-shaped: almost square, with bulging sides and wide round corners. Rolex made the cases for Panerai.",
+   "text": "Brushed steel, 47 mm wide, cushion-shaped: four bulging sides that meet in four clear corners. Rolex made the watches for Panerai.",
    "at": [
-    46,
-    95
+    50,
+    98
    ]
   },
   {
    "name": "Lugs",
-   "text": "None in the usual sense. A loop of round steel wire is soldered to the case at the top and at the bottom.",
+   "text": "None in the usual sense. A loop of round steel wire is fixed to the case at the top and at the bottom.",
    "at": [
     60,
     70
@@ -45,7 +48,7 @@
   },
   {
    "name": "Ring",
-   "text": "A round polished steel ring that slopes up from the case to the glass. It does not turn.",
+   "text": "A round polished steel ring with a tall, upright wall. It does not turn.",
    "at": [
     100,
     81
@@ -53,7 +56,7 @@
   },
   {
    "name": "Glass",
-   "text": "High domed plastic glass. Its edge shows as a grey band around the dial.",
+   "text": "Domed plastic glass. Its edge shows as a grey band around the dial.",
    "at": [
     139,
     178
@@ -61,7 +64,7 @@
   },
   {
    "name": "Dial",
-   "text": "Plain black, built in two layers: the markers are cut out of the top layer so that the glowing layer below shows through. There is no lettering on this version.",
+   "text": "Plain black, built in two layers: the markers are cut out of the top layer so that the glowing layer below shows through. Earlier dials carried the words RADIOMIR PANERAI under 12; this one has no lettering at all.",
    "at": [
     112,
     158
@@ -77,7 +80,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "A straight bar in a dark steel frame with a blunt tip. The glowing strip is split in two by a small bridge.",
+   "text": "A straight bar in a blued steel frame with a short point. The glowing strip is split in two by a small bridge.",
    "at": [
     82,
     128
@@ -85,7 +88,7 @@
   },
   {
    "name": "Minute hand",
-   "text": "The same shape, longer and slimmer.",
+   "text": "The same shape, longer and slimmer, with one unbroken glowing strip.",
    "at": [
     128,
     125
@@ -108,7 +111,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "A ridged crown at 3 that tapers at both ends, like an onion. It screws down against the case. There is no guard; the lever guard came with later models.",
+   "text": "A ridged onion crown at 3: widest near its outer end and tapering towards the case. It screws down. There is no guard; the lever guard came with later models.",
    "at": [
     173,
     140
@@ -132,11 +135,11 @@
   }
  ],
  "views": {
-  "back": "A twelve-sided steel back screwed into the cushion case, plain in the drawing. The underside of the strap is paler, with the dark leather folded round each wire loop.",
-  "side": "A low cushion case with rounded edges, a sloped ring and a high domed glass that makes up a third of the height. The wire loops leave the case at mid height. The onion crown sits at 3.",
+  "back": "A plain steel back with twelve sides, screwed into the case and almost as wide as the case itself. One corner points up. The underside of the strap is paler, with the dark leather folded round each wire loop.",
+  "side": "The twelve-sided back shows as a step behind the case. The case sides taper to an edge. In front stands the tall, upright wall of the ring, with a domed glass on top. The wire loops leave the case at mid height, and the onion crown sits at 3.",
   "basis": {
-   "back": "research",
-   "side": "estimate"
+   "back": "photo",
+   "side": "photo"
   }
  },
  "traits": {
@@ -165,7 +168,7 @@
   "thickness_mm": {
    "v": 15,
    "src": "est",
-   "note": "Estimated from an angled photo. An auction house gives 5.4 mm for the middle of the case alone."
+   "note": "Estimated from side photos of a sister watch. The middle of the case alone is 6.3 mm thick on this batch (source 5)."
   },
   "movement": {
    "v": "Hand-wound, calibre 618, 17 jewels, signed Rolex",
@@ -176,15 +179,16 @@
    "src": 1
   },
   "made": {
-   "v": "From 1940; Type D in 1943 and 1944",
-   "src": 1
+   "v": "1943 (the reference from April 1940)",
+   "src": 2,
+   "note": "Case numbers 260400 to 260695 were delivered in 1943 according to source 2; source 1 dates this watch to about 1944."
   },
   "glass": {
    "v": "Plastic (Perspex), domed",
    "src": 1
   }
  },
- "story": "Panerai of Florence supplied the Italian navy with instruments and had its own glowing paste, Radiomir, named in a patent paper of 1916. Around 1936 the navy asked for a watch that its divers could wear under water. After a few prototypes, the reference 3646 followed; an auction house writes that the navy got watches from 1938 and that production of the 3646 began in April 1940. Rolex made the cushion cases and finished the movements. The watch came in types that collectors call A to G. One order of 720 pieces was made in 1943 and delivered in 1943 and 1944, almost all to the German navy. About 211 watches of this reference are known today, 79 of them of Type D, the version drawn here.",
+ "story": "Panerai of Florence supplied the Italian navy with instruments and had its own glowing paste, Radiomir, named in a patent paper of 1916. Around 1936 the navy asked for a watch that its divers could wear under water. After a few prototypes, the reference 3646 followed, delivered from April 1940. Rolex made the watches and Panerai the dials. The first ones had RADIOMIR PANERAI on the dial. The version drawn here is later: Type D of 1943, with a dial that names nobody. It comes from an order of 720 watches made in 1943, almost all of which went to the German navy and its combat swimmers. About 211 watches of this reference are known today, 79 of them of Type D.",
  "lookalikes": [
   {
    "id": 26,
@@ -196,7 +200,7 @@
   },
   {
    "id": 43,
-   "differs": "The Mark 11 is also a bare black military dial, but in a small round case with normal lugs, numerals at every hour and a seconds hand."
+   "differs": "The Mark 11 is also a bare black military dial, but in a small round case with normal lugs, numerals from 1 to 11, a triangle at 12 and a seconds hand."
   }
  ],
  "also_similar": [
@@ -205,37 +209,59 @@
   "Rolex 2533"
  ],
  "price": {
-  "range": "€55,000–93,000",
-  "covers": "Two Phillips lots of reference 3646: this Type D was estimated at 60,000 to 100,000 Swiss francs in November 2016, and a later-batch watch sold for 94,500 Swiss francs in May 2022. Converted at the rates Phillips shows on each page",
+  "range": "€56,000–93,000",
+  "covers": "Sales of reference 3646 at Phillips: a Type D watch for 65,000 Swiss francs in May 2018 and a watch of a later batch for 94,500 Swiss francs in May 2022. Converted at the rates Phillips shows on each page",
   "estimate": true,
   "date": "2026-12",
-  "link": "https://phillips.com/detail/panerai/CH080122/159"
+  "link": "https://www.phillips.com/detail/panerai/CH080118/213"
  },
  "photo": null,
  "sources": [
   {
-   "title": "Phillips, Geneva Watch Auction FOUR, November 2016, lot 152: Panerai ref. 3646 Type D (front and angled photos, size, history)",
+   "title": "Phillips, Geneva Watch Auction FOUR, November 2016, lot 152: Panerai ref. 3646 Type D, case 260642 (front and angled photos, size, history, original strap)",
    "url": "https://www.phillips.com/detail/PANERAI/CH080216/152"
   },
   {
-   "title": "Phillips, Geneva Watch Auction, May 2022, lot 159: Panerai ref. 3646 (order of 720, case height, result)",
+   "title": "Phillips, Geneva Watch Auction, May 2022, lot 159: Panerai ref. 3646 (order of 720, case numbers and delivery years, case height, result)",
    "url": "https://phillips.com/detail/panerai/CH080122/159"
+  },
+  {
+   "title": "Loupe This: Panerai 3646 Type D, case 260691, circa 1943 (straight front and back, both sides)",
+   "url": "https://loupethis.com/auctions/panerai-3646-rolex-panerai-3646-type-d-kampfschwimmer-anonymous-dial"
+  },
+  {
+   "title": "Perezcope: Vintage Panerai, a dial taxonomy (first deliveries in April 1940, dials with and without lettering)",
+   "url": "https://perezcope.com/2017/01/07/vintage-panerai-a-dial-taxonomy/"
+  },
+  {
+   "title": "Perezcope: Fake Rolex stamps on ref. 3646 (types by case number, height of case and ring)",
+   "url": "https://perezcope.com/2021/03/14/fake-rolex-stamps-on-anonymous-rolex-panerai-ref-3646-watches/"
+  },
+  {
+   "title": "Perezcope: The anonymous Panerai dials (Rolex made the watch, Panerai the dial; combat swimmers)",
+   "url": "https://perezcope.com/2017/12/08/the-anonymous-panerai-dials/"
+  },
+  {
+   "title": "Phillips, Geneva Watch Auction SEVEN, May 2018, lot 213: Panerai ref. 3646 Type D (result, numbers known)",
+   "url": "https://www.phillips.com/detail/panerai/CH080118/213"
+  },
+  {
+   "title": "Antiquorum, Geneva, November 2022, lot 478: ref. 3646 Type B with a RADIOMIR PANERAI dial (the earlier version, for comparison)",
+   "url": "https://catalog.antiquorum.swiss/en/lots/rolex-panerai-ref-3646-b-type-lot-355-478"
   }
  ],
  "review": {
-  "front": "Drawn on 26 December 2026 after the near-straight front photo of Phillips lot 152 (2016), which is taken slightly from the left. Case outline, ring, dial, numerals, bars, hands, crown, wire loops and strap were measured on it.",
-  "views": "Side and angled views built from one angled photo of the same watch; heights are estimates. The back follows the description by the auction house (twelve-sided); no back photo of this watch was found.",
-  "facts": "Size, calibre, case maker, crown, back shape, dates and numbers known from the first Phillips essay. The order of 720 and the case height from the second.",
-  "by": "first draw, no second reader yet",
+  "front": "Drawn after the near-straight front photo of Phillips lot 152 and measured again by a second reader, who added a straight front photo of a sister watch from the same batch. Corrected: the case corners (were too round), the numerals and bars (sat about a tenth too close to the centre), the hands (too short, blunt, and the minute hand was split), and the crown shape.",
+  "views": "Back and sides after straight photos of the sister watch, case number 260691. Corrected: the twelve-sided back was drawn much too small (77 instead of 95 percent of the case width), and the ring was too low and too sloped.",
+  "facts": "Type D, the bare dial, the twelve-sided back and the brown strap on wire loops were confirmed by a second auction house and a researcher. The year is now that of the watch drawn, not of the first 3646.",
+  "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
   "open": [
-   "No second reader has compared the drawing with the photos yet.",
-   "The candidate list gave 1938. The auction house says the navy got watches from 1938 but that production of reference 3646 began in April 1940; the year was set to 1940.",
-   "The front photo is not fully straight, so the ring width and the dial size may be a little off.",
-   "Back and thickness are not from photos of this watch.",
-   "The auction pages disagree on who made the movement: one names Cortébert as supplier, both call the calibre 618 signed by Rolex.",
-   "Only two sources, both from the same auction house.",
-   "The Luminor (26) and this watch could share a family value; none is set yet."
+   "Phillips dated this watch to about 1944 in 2016, but its own list of 2022 says that case numbers up to 260695 were delivered in 1943.",
+   "Researchers group the case numbers in different ways, so the limits of Type D are not agreed.",
+   "The thickness is an estimate.",
+   "Back and sides come from a sister watch of the same batch.",
+   "The corrections made after the second reading were not checked by a third person."
   ]
  }
 }

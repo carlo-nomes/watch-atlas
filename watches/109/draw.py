@@ -80,13 +80,13 @@ def digit(ch,x,y,w,h,t,sl=.08):
        'b':[(w,t*.3),(w,m-t*.1),(w-t,m-t*.6),(w-t,t*1.1)],'c':[(w,m+t*.1),(w,h-t*.3),(w-t,h-t*1.1),(w-t,m+t*.6)]}
     return ''.join('M'+'L'.join(f'{f(a)} {f(b)}' for a,b in (q(*p) for p in S[s]))+'Z' for s in SEGS[ch])
 d=''
-# row of flags: only the first and the last are lit
-d+='M74.6 126.6H78.6L80.4 128.2L78.6 129.8H74.6L73.4 128.2Z'
-d+='M120.2 126.6H124.6L126.4 128.2L124.6 129.8H120.2L121.4 128.2Z'
+# row of flags: only the first and the last are lit. The first is blunt on the left and pointed on the right, the last is notched on the left and blunt on the right
+d+='M74.1 126.7H78.1L79.8 128.4L78.1 130.1H74.1Q73.1 130.1 73.1 129.1V127.7Q73.1 126.7 74.1 126.7Z'
+d+='M120.3 126.7H125.4Q126.6 126.7 126.6 127.9V128.9Q126.6 130.1 125.4 130.1H120.3L121.8 128.4Z'
 # large time
 W,H,T,Y0=9.8,16,2.1,139
-d+=digit('1',66.6,Y0,W,H,T)+digit('0',80.2,Y0,W,H,T)
-d+='M96.6 143.8a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM95.9 150.8a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0Z'
+d+=digit('1',65.6,Y0,W,H,T)+digit('0',79.2,Y0,W,H,T)
+d+='M95.9 143a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM94.7 151.8a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0Z'
 d+=digit('5',102.8,Y0,W,H,T)+digit('8',115.3,Y0,W,H,T)
 IDX['digits']=len(o)
 o.append(f'<path d="{d}" fill="{SEG}"/>')

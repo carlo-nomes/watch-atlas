@@ -6,7 +6,7 @@
  "year": "1960",
  "type": "dress",
  "tagline": "Japan’s answer to Swiss precision",
- "family": "",
+ "family": "grand-seiko",
  "version": "The first Grand Seiko, calibre 3180, case J14070, about 1960. 14 carat gold-filled case, silver-white dial with the carved name and a small star, brown leather strap.",
  "drawn": {
   "what": "calibre 3180",
@@ -217,6 +217,10 @@
  },
  "story": "On 18 December 1960 Seiko put its best watch on sale in Japan under a new name, Grand Seiko. It was made by Suwa Seikosha. The hand-wound calibre 3180 has 25 jewels and a large balance wheel, and it was built to run between 12 seconds fast and 3 seconds slow per day. The maker tested the watches itself, to a standard meant to equal the top grade of the Swiss chronometer offices, and the dial carries the word Chronometer. The case is not solid gold but gold-filled, with a thick layer of 14 carat gold over base metal. A medallion with a lion is set into the back. The watch stayed on sale for about three years, and at most about 36,000 were made. Collectors simply call it the First.",
  "lookalikes": [
+  {
+   "id": 116,
+   "differs": "The 44GS of 1967 is steel, with wide flat lugs and a broad flat ring."
+  },
   {
    "id": 9,
    "differs": "The Calatrava drawn here is steel and has a small seconds dial at 6. The first Grand Seiko is gold-coloured with its seconds hand in the centre."

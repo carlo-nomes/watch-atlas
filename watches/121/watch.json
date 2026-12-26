@@ -1,15 +1,18 @@
 {
  "id": 121,
- "status": "draft",
  "slug": "zenith-el-primero-a386",
  "brand": "Zenith",
  "model": "El Primero A386",
  "year": "1969",
  "type": "chronograph",
  "tagline": "The three-colour automatic stopwatch",
- "family": "",
+ "family": "el-primero",
  "collections": [],
  "version": "Reference A386, first series of about 1969 to 1971, steel, white dial with three small dials in pale grey, dark grey and blue, on the steel ladder bracelet.",
+ "drawn": {
+  "what": "ref. A386, first series",
+  "when": "about 1969 to 1971"
+ },
  "summary": "A round steel stopwatch watch of 38 mm with four pointed lugs and a very narrow polished ring. The white dial has three small dials that overlap: pale grey at 9 and blue at 3 both lie over the dark grey one at 6. A dark ring with white numbers from 5 to 100 runs around the dial, and a speed scale sits on a white ring outside it. The stopwatch hand is red with a small open box near the tip. The date shows in a tilted window between 4 and 5. The steel bracelet has open gaps in the middle, like a ladder.",
  "identify": [
   "Three small dials in three colours that overlap: pale grey at 9 and blue at 3 both cover a part of the dark grey one at 6.",

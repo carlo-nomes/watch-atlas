@@ -6,7 +6,7 @@
  "year": "1931",
  "type": "dress",
  "tagline": "Flips over to survive a polo match",
- "family": "",
+ "family": "reverso",
  "version": "Reverso Tribute, two hands, steel, blue dial",
  "drawn": {
   "what": "Reverso Tribute",
@@ -201,6 +201,10 @@
  },
  "story": "The Reverso dates from 1931. The story goes that polo players asked the watch dealer César de Trey for a watch that could survive their sport. He wrote to the watchmaker Jacques-David LeCoultre, and the French engineer René-Alfred Chauvot designed the answer: a case that swivels in its carrier and turns over. The steel back then faces outward and protects the glass and the dial. The name comes from the Latin for \"I turn around\". With its straight lines and the three grooves above and below the dial, the watch is seen as a classic of Art Deco design. According to the maker, the Tribute models such as this one bring back the look of the first 1931 watch. Some later versions carry more than one dial.",
  "lookalikes": [
+  {
+   "id": 108,
+   "differs": "The Duoface has a silver front dial with small seconds and a second, blue dial on the other side."
+  },
   {
    "id": 3,
    "differs": "The Tank has two long side bars and Roman numerals, and no grooves across the case."

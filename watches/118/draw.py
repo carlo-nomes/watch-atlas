@@ -20,39 +20,55 @@ def plain():
     return r+[(-x,y) for x,y in r[::-1]]
 def case():
     """the same with the block that carries the arm at 2 and the pointed guard under the crown"""
-    r=LUG+[(53,-56.2),(64.5,-55.4),(80,-31),(80,-25.2),(71.5,-22.5)]+arc(73,86)+[(75,19),(78.2,20.6),(61.6,44)]+[(x,-y) for x,y in LUG[::-1]]
+    r=LUG+[(53.2,-53),(62.9,-54.8),(79,-31),(79,-25.2),(70.5,-21.5)]+arc(73,86)+[(74,18.4),(76.5,19.8),(76.4,23.8),(66.4,34.6),(58.6,46.8)]+[(x,-y) for x,y in LUG[::-1]]
     l=LUG+arc(56.2,123.8)+[(x,-y) for x,y in LUG[::-1]]
     return r+[(-x,y) for x,y in l[::-1]]
+def half(d):
+    """half width of the bracelet at this distance from the centre: 20 mm between the lugs, then narrower"""
+    return 32.6-max(0,abs(d)-83)*.072
+def edge(r1,r0,step=2.4,n=720):
+    """edge of the turning ring: raised to r1 around 12, 2, 4, 6, 8 and 10, cut back to r0 for about 27 degrees around 1, 3, 5, 7, 9 and 11"""
+    o=[]
+    for i in range(n):
+        a=360*i/n;k=(abs(a%60-30)-13.5)/step+.5;k=min(1,max(0,k));o.append(P(r0+(r1-r0)*k,a))
+    return o
 if __name__=='__main__':
     o=[]
     # bracelet: three rows, a wide polished middle row between two brushed outer rows; a solid end link fills the space between the lugs
-    BH=32.6;CH=16.2
+    ch=lambda d:16.5-max(0,abs(d)-83)*.016
     for v in(-1,1):
-        y0,y1=(-3,82) if v<0 else (198,283)
-        o.append(f'<rect x="{100-BH}" y="{y0}" width="{2*BH}" height="{y1-y0}" fill="{M}" stroke="{INK}" stroke-width="2"/>')
-        o.append(f'<rect x="{100-CH}" y="{y0}" width="{2*CH}" height="{y1-y0}" fill="{ML}"/>')
-        end=y0 if v<0 else y1
-        d=f'M{100-CH} {f(140+v*60)}V{end}M{100+CH} {f(140+v*60)}V{end}'
-        for y in [140+v*(77+17*i) for i in range(4)]:d+=f'M{100-CH} {f(y)}H{100+CH}'
-        for y in [140+v*(84.5+17*i) for i in range(4)]:d+=f'M{100-BH} {f(y)}H{100-CH}M{100+CH} {f(y)}H{100+BH}'
+        q=lambda x,d:(100+x,140+v*d);E=143
+        o.append(pg([q(-half(58),58),q(half(58),58),q(half(83),83),q(half(E),E),q(-half(E),E),q(-half(83),83)],M,f' stroke="{INK}" stroke-width="2"'))
+        o.append(pg([q(-ch(58),58),q(ch(58),58),q(ch(83),83),q(ch(E),E),q(-ch(E),E),q(-ch(83),83)],ML))
+        d=''.join(f'M{f(100+h*ch(60))} {f(140+v*60)}L{f(100+h*ch(83))} {f(140+v*83)}L{f(100+h*ch(E))} {f(140+v*E)}' for h in(-1,1))
+        for y in(77,92,107.5,123,138.5):d+=f'M{f(100-ch(y))} {f(140+v*y)}H{f(100+ch(y))}'
+        for y in(83,99.5,116,132):d+=''.join(f'M{f(100+h*half(y))} {f(140+v*y)}H{f(100+h*ch(y))}' for h in(-1,1))
         o.append(f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="1.1"/>')
     # case
     o.append('<path d="M'+'L'.join(f'{f(100+x)} {f(140+y)}' for x,y in case())+f'Z" fill="{M}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
     # crown at 3 under a large screw-down cap: neck, faceted barrel and a cone-shaped end. It sits a little below the middle line
     CY=142.2
-    cr=f'<rect x="169.6" y="{f(CY-10.3)}" width="3.4" height="20.6" fill="{MD}" stroke="{INK}" stroke-width="1.3"/>'
-    cr+=f'<rect x="172.3" y="{f(CY-16.1)}" width="10.4" height="32.2" rx="2.4" fill="{ML}" stroke="{INK}" stroke-width="1.8"/>'
-    cr+='<path d="'+''.join(f'M173.4 {f(CY+y)}H181.6' for y in(-10.4,-5.2,0,5.2,10.4))+f'" fill="none" stroke="{MK}" stroke-width="1.1"/>'
-    cr+=f'<path d="M187 {f(CY-15.6)}H190.4L193.9 {f(CY-11.4)}V{f(CY+11.4)}L190.4 {f(CY+15.6)}H187Z" fill="{M}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
+    cr=f'<rect x="167.6" y="{f(CY-11.2)}" width="5" height="22.4" fill="#2b2d31" stroke="{INK}" stroke-width="1.2"/>'
+    FC=(-13.4,-8.9,-3.1,3.1,8.9,13.4)                                                 # edges of the flat facets round the cap (16 in all), closer together towards the sides
+    def facets(xa,xb,H,ca,cb):
+        """a faceted barrel from xa to xb, light and dark facets in turn"""
+        Y=(-H,)+FC+(H,);g=''
+        for i,(a,b) in enumerate(zip(Y,Y[1:])):g+=f'<rect x="{f(xa)}" y="{f(CY+a)}" width="{f(xb-xa)}" height="{f(b-a)}" fill="{cb if i%2 else ca}"/>'
+        return g+'<path d="'+''.join(f'M{f(xa)} {f(CY+y)}H{f(xb)}' for y in FC)+f'" fill="none" stroke="{MK}" stroke-width=".8"/>'
+    cr+=facets(172.6,181,16.1,MD,ML)
+    cr+='<path d="M172.6 '+f'{f(CY-16.1)}L170.8 {f(CY-12.4)}V{f(CY+12.4)}L172.6 {f(CY+16.1)}Z" fill="{MD}" stroke="{MK}" stroke-width=".6"/>'
+    cr+=f'<path d="M172.6 {f(CY-16.1)}H181V{f(CY+16.1)}H172.6L170.8 {f(CY+12.4)}V{f(CY-12.4)}Z" fill="none" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
+    cr+=facets(186,190,14.6,M,ML)
+    cr+=f'<path d="M190 {f(CY-14.4)}L192.6 {f(CY-11.2)}V{f(CY+11.2)}L190 {f(CY+14.4)}Z" fill="{MD}" stroke="{MK}" stroke-width=".8"/>'
+    cr+=f'<path d="M185.6 {f(CY-15.9)}H187.6L190 {f(CY-14.6)}L192.6 {f(CY-11.2)}V{f(CY+11.2)}L190 {f(CY+14.6)}L187.6 {f(CY+15.9)}H185.6Z" fill="none" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
     o.append(f'<g>{cr}</g>')
     # the arm that keeps the cap on the watch: a pivot on the case, a short bar, and a ring round the neck of the cap
-    o.append(f'<g><path d="M174.4 115.4H185.6L187.3 117.1V{f(CY+16.3)}H182.3V124.2H174.4A4.4 4.4 0 0 1 174.4 115.4Z" fill="{ML}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/><path d="M184.8 124.6V{f(CY+15.6)}" fill="none" stroke="{MK}" stroke-width=".8"/><circle cx="174.3" cy="119.8" r="2.3" fill="{MD}" stroke="{INK}" stroke-width="1"/></g>')
-    # the plate above it, marked LOCK
-    o.append(f'<g><path d="M158.6 88L170.9 88.4L186.2 111.7L185.9 113.3L176.5 113.4L166.9 98.9L161.8 98.9Z" fill="{ML}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/><text x="173.6" y="102.2" font-size="5.3" font-weight="bold" fill="{INK}" transform="rotate(56.7 173.6 100.4)">LOCK</text></g>')
-    # turning ring: a steel edge with six short raised grips at 1, 3, 5, 7, 9 and 11, each about 27 degrees wide
-    ring=[P(70.2 if abs((a/2)%60-30)<13.5 else 68.9,a/2) for a in range(720)]
-    o.append(pg(ring,'#a4a9ad',f' stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"'))
-    o.append(f'<circle cx="100" cy="140" r="67.8" fill="{BK}" stroke="{INK}" stroke-width=".9"/>')
+    o.append(f'<g><path d="M172.9 115.3H184.2L185.3 116.4V{f(CY+16.5)}H180.8V125.5H172.9A4.4 5.1 0 0 1 172.9 115.3Z" fill="{ML}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/><path d="M182.3 118V{f(CY+15.8)}M183.8 118V{f(CY+15.8)}" fill="none" stroke="{MK}" stroke-width=".7"/><circle cx="173" cy="120.2" r="2.5" fill="{MD}" stroke="{INK}" stroke-width="1"/></g>')
+    # the plate above it, marked LOCK, with a few small grip teeth on its outer edge
+    o.append(f'<g><path d="M157.4 88.6L167.9 88.8L185.2 112.6L185 113.7L174.5 113.7L165.4 99.1L160.6 99.1Z" fill="{ML}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/><path d="'+''.join(f'M{f(169.4+1.45*i)} {f(90.9+2*i)}l-1.5 .3' for i in range(4))+f'" stroke="{MK}" stroke-width=".7" fill="none"/><text x="172.3" y="104" font-size="6.3" font-weight="bold" textLength="18" lengthAdjust="spacingAndGlyphs" fill="{INK}" transform="rotate(54.5 172.3 101.8)">LOCK</text></g>')
+    # turning ring: a steel edge that steps in and out. It is raised at 12, 2, 4, 6, 8 and 10 and cut back at the odd hours; the black insert follows it
+    o.append(pg(edge(70.4,68.8),'#c3c7ca',f' stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"'))
+    o.append(pg(edge(68.7,67),BK,f' stroke="{INK}" stroke-width=".5" stroke-linejoin="round"'))
     # ring print: triangle with a dot at 12, a line at every minute, thick bars at 5, 15, 25, 35, 45 and 55, numbers 10 to 50 with their tops outwards
     d=''
     for i in range(1,60):
@@ -69,7 +85,7 @@ if __name__=='__main__':
     o.append(f'<circle cx="100" cy="140" r="52" fill="{DIAL}" stroke="{INK}" stroke-width=".7"/>')
     d=''
     for i in range(60):
-        if i%5==0 or i in(1,59):continue
+        if i%5==0 or i in(1,14,16,29,31,44,46,59):continue
         (x0,y0),(x1,y1)=P(44.2,i*6),P(48.5,i*6);d+=f'M{f(x0)} {f(y0)}L{f(x1)} {f(y1)}'
     o.append(f'<path d="{d}" fill="none" stroke="{W}" stroke-width=".9" stroke-linecap="butt"/>')
     # markers: a large 12, triangles that point to the centre at 3, 6 and 9, framed white bars elsewhere
@@ -80,16 +96,17 @@ if __name__=='__main__':
             (bx,by),(tx,ty)=P(49.5,a),P(34,a);dx,dy=cos(D(a))*5.8,sin(D(a))*5.8
             o.append(pg([(bx-dx,by-dy),(bx+dx,by+dy),(tx,ty)],W,fr))
         else:o.append(pg(quad(37.3,48.2,a,3.5),W,fr))
-    o.append(f'<text x="100" y="105.3" font-size="19.6" font-weight="bold" textLength="17.6" lengthAdjust="spacingAndGlyphs" fill="{W}" stroke="#b9bdc0" stroke-width=".4">12</text>')
+    # the 12 has square, open figures
+    for c_,w_ in(('#b9bdc0',3.5),(W,2.7)):o.append(f'<path d="M94 91.4V105.6M97.7 93H104.6Q105.8 93 105.8 94.2V97.2Q105.8 98.4 104.6 98.4H99.2Q98 98.4 98 99.6V104H107.3" fill="none" stroke="{c_}" stroke-width="{w_}" stroke-linejoin="round" stroke-linecap="butt"/>')
     # lettering: a short bar for the emblem and a bar for the name; AUTOMATIC and the depth below the centre; SWISS and MADE beside the triangle at 6
     o.append('<rect x="97.2" y="114.6" width="5.6" height="1.8" rx=".9" fill="#b4b6b8"/>')
     o.append('<rect x="83.1" y="121.5" width="33.8" height="2.2" rx="1.1" fill="#b4b6b8"/>')
-    o.append(f'<text x="100" y="161.3" font-size="3.5" font-weight="bold" letter-spacing=".5" fill="#dcdcd8">AUTOMATIC</text>')
-    o.append(f'<text x="100" y="165.8" font-size="3.7" font-weight="bold" fill="#dcdcd8">300m/1000ft</text>')
+    o.append(f'<text x="100" y="161.3" font-size="3.5" font-weight="bold" textLength="24.6" fill="#dcdcd8">AUTOMATIC</text>')
+    o.append(f'<text x="100" y="165.8" font-size="4.1" font-weight="bold" textLength="25.4" lengthAdjust="spacingAndGlyphs" fill="#dcdcd8">300m/1000ft</text>')
     for t,a in(('SWISS',193.5),('MADE',167.5)):
-        x,y=P(46.4,a);o.append(f'<text x="{f(x)}" y="{f(y)}" font-size="2.3" font-weight="bold" fill="#c9c9c5" transform="rotate({a-180} {f(x)} {f(y)})">{t}</text>')
+        x,y=P(43.6,a);o.append(f'<text x="{f(x)}" y="{f(y)}" font-size="2.5" font-weight="bold" fill="#c9c9c5" transform="rotate({a-180} {f(x)} {f(y)})">{t}</text>')
     # date between 4 and 5: a white window turned with the dial, black figure that leans the same way
-    dx_,dy_=P(35.2,136.5)
+    dx_,dy_=P(34.1,135.6)
     o.append(f'<g transform="rotate(46.5 {f(dx_)} {f(dy_)})"><rect x="{f(dx_-4)}" y="{f(dy_-3.5)}" width="8" height="7" fill="#0c0d0f"/><rect x="{f(dx_-3.2)}" y="{f(dy_-2.8)}" width="6.4" height="5.6" fill="#f4f4f1"/><text x="{f(dx_)}" y="{f(dy_+1.9)}" font-size="5.2" font-weight="bold" fill="{INK}">8</text></g>')
     # hands: hour hand with a broad blunt arrowhead, long tapering minute hand, both white in a steel frame with a short flared tail;
     # thin seconds hand with a red tip that starts as a small white-filled dart

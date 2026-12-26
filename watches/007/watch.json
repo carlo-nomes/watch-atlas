@@ -6,7 +6,7 @@
  "year": "1983",
  "type": "electronic",
  "tagline": "Built to survive a 10-metre drop",
- "family": "",
+ "family": "g-shock",
  "version": "DW-5600E, black resin, screen light on",
  "drawn": {
   "what": "DW-5600E",
@@ -210,6 +210,10 @@
  },
  "story": "Casio engineer Kikuo Ibe had the idea in 1981, after his mechanical watch broke when he bumped into someone in the street. He wanted a watch that would survive a 10 metre fall, resist water to 10 bar and run 10 years on one battery. His small team built nearly 200 prototypes. The answer came from a rubber ball: its centre does not feel the shock of a bounce, so the module floats inside a soft case. The first G-Shock, the DW-5000C, went on sale in April 1983. The drawn DW-5600E keeps the same square shape with a resin bumper, has a backlight and is rated to 200 metres. According to Wikipedia, NASA has qualified this model for space flight. It costs well under 500 euros new.",
  "lookalikes": [
+  {
+   "id": 110,
+   "differs": "The first G-Shock of 1983 has a red line around the screen, a brick pattern and a screwed steel back."
+  },
   {
    "id": 23,
    "differs": "The F-91W is much smaller and thinner, with a blue line around a grey screen."

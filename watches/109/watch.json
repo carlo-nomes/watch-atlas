@@ -1,110 +1,113 @@
 {
  "id": 109,
- "status": "draft",
  "slug": "casio-casiotron",
  "brand": "Casio",
  "model": "Casiotron",
  "year": "1974",
  "type": "electronic",
- "tagline": "Casio’s first watch, the one that knew the date",
+ "tagline": "Casio’s first watch, the one that knew the length of the months",
  "family": "",
  "collections": [
   "first-of-kind"
  ],
- "version": "TRN-50-2A of 2024, Casio’s own re-creation of the first Casiotron of 1974: steel, dark blue striped dial, steel bracelet, limited to 4,000 pieces. It has four buttons and a modern screen.",
- "summary": "A steel digital watch with a round body and a broad hood at the top and bottom that narrows in straight lines to the bracelet. A wide flat steel ring surrounds the glass. Under the glass is a finely fluted ring, and inside it a dark blue dial with level stripes that are lighter in the middle. A grey screen in a polished steel frame with rounded corners sits in the centre and shows the weekday and date above a large time. Two small round buttons stick out on each side. The drawing shows the 2024 re-creation, which copies the case of the 1974 watch.",
+ "version": "First Casiotron, module QW02, on sale from November 1974: steel case marked 02-501 on the back and original steel bracelet with wide middle links. Drawn with the banded green dial marked 02-511, which may date from early 1975.",
+ "drawn": {
+  "what": "module QW02, green dial 02-511",
+  "when": "1974 or 1975"
+ },
+ "summary": "A steel digital watch with a round body and a broad hood at the top and bottom. The flanks curve inwards where the hoods begin. A polished ring surrounds the glass, and under the glass lies a bright fluted ring. The dial is green in level bands: pale in the middle, almost black at the top and bottom. A screen in a polished frame with rounded corners sits in the centre. Printed on it are the weekdays from Sun to Sat, a row from 0 to 50 with a red PM, and below them stands the time in large digits. One round button sticks out on the right, a little below 3.",
  "identify": [
-  "Round body with two broad hoods that narrow in straight lines to the bracelet, and a wide flat steel ring.",
-  "A finely fluted ring under the glass, around a dark blue dial with level stripes.",
-  "A grey screen with rounded corners in a polished frame, with a raised name bar above and below it."
+  "One single button, on the right and a little below 3.",
+  "A screen with printed weekdays, Sun in red, above the numbers 0 to 50 and a red PM. Below them is only the hour and minutes.",
+  "A bright fluted ring around a green dial that fades to almost black at the top and bottom."
  ],
  "facts": {
-  "ring": "Wide, flat brushed steel with a polished inner slope, fixed, no scale. A finely fluted ring lies under the glass.",
+  "ring": "Polished steel with a sloped inner edge, fixed, no scale. A fluted metal ring lies under the glass.",
   "markers": "None",
-  "hands": "None. The time is shown in dark digits on a grey screen.",
+  "hands": "None. The time is shown in dark digits on a grey-green screen.",
   "small_dials": "None",
-  "date": "Weekday and date in the top row of the screen",
-  "crown_buttons": "No crown. Four small round buttons, two on each side, at about 2, 4, 8 and 10"
+  "date": "No date window. A push of the button switches the screen to the month, date and weekday. The flags under the printed weekdays then show the day.",
+  "crown_buttons": "No crown. One round button on the right, a little below 3"
  },
  "parts": [
   {
    "name": "Case",
-   "text": "Steel, 39.1 mm wide and 42.7 mm long. The body is round. The top is brushed in a circular grain and the sides are polished.",
+   "text": "Steel, 39 mm wide and 42.5 mm long. The body is round. The top is brushed, the flanks are polished, and a narrow polished edge runs between them.",
    "at": [
-    58,
-    201
+    42,
+    170
    ]
   },
   {
    "name": "Hoods",
-   "text": "There are no separate lugs. A broad hood at the top and bottom runs out of the round body and narrows in two straight lines to the width of the bracelet. Each hood slopes down towards the wrist and ends in a polished face.",
+   "text": "There are no separate lugs. A broad hood at the top and bottom runs out of the round body. The flanks curve inwards on the way, and the last part of each hood folds down in a polished slope.",
    "at": [
-    130,
-    69
+    128,
+    69.5
    ]
   },
   {
    "name": "Ring",
-   "text": "A wide, flat steel ring with a fine circular grain, about a fifteenth of the width of the watch on each side, with a polished slope on the inside. It does not turn.",
+   "text": "A smooth, polished steel ring that stands on top of the case, with a sloped inner edge. It does not turn and has no scale.",
    "at": [
     100,
-    75.5
+    81.7
    ]
   },
   {
    "name": "Glass",
-   "text": "Flat round mineral glass that stands a little above the steel ring.",
+   "text": "Flat round glass, almost level with the ring. A thin dark gap runs around its edge.",
    "at": [
-    140,
-    100
+    139,
+    101
    ]
   },
   {
    "name": "Fluted ring",
-   "text": "A bright ring with about 120 fine ridges lies under the glass, between the steel ring and the dial. Casio calls it a knurled flange and copied it from the 1974 watch.",
+   "text": "A bright ring with fine ridges, about 120 in the drawing, lies under the glass around the dial. It is made of plated brass.",
    "at": [
-    137,
-    177
+    136,
+    176
    ]
   },
   {
    "name": "Dial",
-   "text": "Dark blue with broad level stripes. The stripes are darkest at the top and bottom and turn to a lighter blue in the middle, beside the screen.",
+   "text": "Painted brass, green in level bands. The bands are palest beside the screen and turn almost black at the top and bottom.",
    "at": [
-    72,
-    177
+    58,
+    146
    ]
   },
   {
    "name": "Lettering",
-   "text": "Two raised steel bars stand for the applied maker name above the screen and the model name below it. The word JAPAN stands in small letters at the bottom.",
+   "text": "Two raised steel bars stand for the maker name above the screen and the model name below it. At the foot, in small grey print, are a number, drawn as a bar, and the word JAPAN.",
    "at": [
     100,
-    175.6
+    176.2
    ]
   },
   {
    "name": "Screen",
-   "text": "A grey liquid crystal screen, about half as wide as the watch, in a polished steel frame with rounded corners. A thin line divides it into an upper and a lower half, and a pale strip with fine lines runs along the foot.",
+   "text": "A grey-green liquid crystal screen in a polished frame with rounded corners, about half as wide as the watch. A silver mat with fine upright lines fills the space between the frame and the screen. A thin strip of the same mat divides the screen in two.",
    "at": [
-    70.5,
-    154
+    100,
+    161
    ]
   },
   {
-   "name": "Day and date",
-   "text": "The upper half of the screen shows the weekday in two letters, here SU, and the date as month and day, here 6.30. Under them is a row of six small flags with pointed ends, and tiny words such as ALM and SIG that say which function is on.",
+   "name": "Weekdays and flags",
+   "text": "The upper half has two printed rows. The first reads Sun, Mon, Tue, Wed, Thu, Fri, Sat, with Sun in red. The second reads 0, 10, 20, 30, 40, 50 and a red PM. Between them small dark flags light up. While the time is on the screen they count the seconds in steps of ten, and the last one marks PM. The drawing shows the first ten seconds and PM. After a push of the button the same flags show the weekday.",
    "at": [
-    112,
-    123.6
+    100,
+    128.4
    ]
   },
   {
    "name": "Time",
-   "text": "The lower half shows the time in large dark digits built from segments, here 10:58, with smaller seconds to the right and a P for the afternoon on the left.",
+   "text": "The lower half shows hours and minutes in large dark digits built from segments, here 10:58. There are no digits for the seconds; the colon flashes instead.",
    "at": [
     100,
-    150.8
+    152.5
    ]
   },
   {
@@ -119,15 +122,15 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "No crown. Four small round polished buttons, two on each side, stick straight out of the case. Casio lists the four buttons among the things it added in 2024.",
+   "text": "No crown. One round steel button, about 3 mm wide, points straight to the right from a hole in the flank, a little below 3. It switches between time and calendar, and also sets the watch.",
    "at": [
-    169,
-    165
+    167.5,
+    158
    ]
   },
   {
    "name": "Band",
-   "text": "Steel bracelet, a little narrower than the end of the hood. Wide links in the middle take more than half the width, and narrow links along both sides sit half a link further. Brushed and polished surfaces alternate.",
+   "text": "Steel bracelet, almost as wide as the end of the hood and slowly narrowing. Wide links in the middle take about six tenths of the width, with a dark gap between them. The links along both sides sit a little further on, so the joints do not line up.",
    "at": [
     100,
     30
@@ -135,16 +138,16 @@
   },
   {
    "name": "Join",
-   "text": "The first links sit under the end of the hood, with no gap and no visible lugs.",
+   "text": "The first middle piece reaches right up to the end of the hood, so there is no open gap between the case and the bracelet.",
    "at": [
     100,
-    216
+    218.2
    ]
   }
  ],
  "views": {
-  "back": "A round steel back screwed into the case, with six notches around its rim. The centre is a disc of dark glass with white print along its edge, drawn here as curved bars, and a pale badge in the middle with the anniversary emblem, drawn as a plain disc with a bar. The buttons show on both sides, and the bracelet runs out from under the hoods.",
-  "side": "About a third as thick as it is wide. A low screwed back, a polished upright case side with two round button ends, then the flat steel ring and a flat glass that stands above it. The hoods slope down from the ring to the bracelet at the top and bottom.",
+  "back": "A plain steel back screwed into the case, with six square notches around its edge for the opening tool. It is smaller than the case and sits in a round step. In its middle the real back has a three-sided emblem with the maker’s name; it is drawn as a plain plate with a bar. Words run along its three long sides: 02-501 JAPAN at the foot, STAINLESS STEEL on the right and the model name, drawn as a bar, on the left. A second bar below stands for the serial number. The button is on the left.",
+  "side": "About a third as thick as it is wide, in clear layers: the screwed back, a round step, the upright polished case side and the polished ring with the flat glass. The hoods fold down in a slope before the bracelet starts. The round end of the button shows on the right side, a little below the middle; the left side is plain.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -154,133 +157,136 @@
   "case_shape": "round",
   "case_colour": "steel",
   "material": "steel",
-  "dial_colour": "blue",
+  "dial_colour": "green",
   "display": "digital",
   "ring": "plain",
   "markers": "none",
   "hands": "none",
   "small_dials": 0,
   "features": [
-   "date",
    "day",
-   "alarm",
-   "stopwatch",
-   "world-time",
-   "light",
+   "date",
+   "calendar",
    "pushers"
   ],
   "band": "steel-bracelet",
   "band_colour": "steel",
-  "movement": "solar",
+  "movement": "quartz",
   "country": "Japan"
  },
  "specs": {
   "width_mm": {
-   "v": 39.1,
-   "src": 1
-  },
-  "thickness_mm": {
-   "v": 12.3,
-   "src": 1
+   "v": 39,
+   "src": 5,
+   "note": "Read from a calliper in the photos of a worn example. Two other sellers say about 40 mm."
   },
   "lug_to_lug_mm": {
-   "v": 42.7,
-   "src": 1,
-   "note": "Length of the case over both hoods."
+   "v": 42.5,
+   "src": 5,
+   "note": "Length of the case over both hoods, read from a calliper in the same photos."
   },
-  "water_resistance_m": {
-   "v": 50,
-   "src": 1
+  "thickness_mm": {
+   "v": 12.4,
+   "src": "est",
+   "note": "Estimate from side photos. The 2024 copy is 12.3 mm, and webChronos calls the two almost the same."
   },
   "movement": {
-   "v": "Solar quartz, module 3542, set by radio signal or by phone",
-   "src": 4
-  },
-  "reference": {
-   "v": "TRN-50-2A",
-   "src": 5
-  },
-  "made": {
-   "v": "2024, 4,000 pieces. The first Casiotron came out in 1974.",
+   "v": "Quartz, module QW02, 32,768 vibrations a second",
    "src": 1
   },
-  "glass": {
-   "v": "Mineral",
-   "src": 4
+  "reference": {
+   "v": "02-501 on the back, 02-511 on the dial",
+   "src": 3
   },
-  "weight_g": {
-   "v": 111,
+  "made": {
+   "v": "First sold on 1 November 1974; the banded green dial possibly from early 1975",
    "src": 1
   }
  },
- "story": "Casio built calculators before it built watches. In 1974 it used the chips from that business for its first watch, the Casiotron. The idea was that a watch simply adds up seconds. Casio calls it the first digital watch with an automatic calendar: it showed the month, date and weekday and knew which months are long and short, though not the leap day. It cost 58,000 yen, nearly a month of starting pay for a graduate. For the fiftieth birthday in 2024 Casio made it again as the TRN-50. The old drawings were lost, so the team scanned an original watch in 3D to copy the case, the fluted ring and the finishes. Solar power, radio time, a phone link and four buttons are new. The 4,000 pieces again cost 58,000 yen in Japan.",
+ "story": "Casio made calculators before it made watches. Its first watch, the Casiotron, was announced on 7 October 1974 and went on sale on 1 November. The idea was that a watch simply adds up seconds, so the chips from a calculator maker could do it. It kept the month, date and weekday, and knew by itself which months are long and short. Only the end of February still had to be set by hand. Casio calls it the first digital watch with an automatic calendar. It cost 58,000 yen, close to a month of starting pay for a graduate in Japan. The first round models had a black, white or green dial, and square ones used the same module. For its fiftieth birthday in 2024, Casio measured an old one and made a modern copy with four buttons.",
  "lookalikes": [
   {
    "id": 21,
-   "differs": "The Pulsar is a wide steel cushion with one dark window and red digits; it has no round ring, no blue dial and no grey screen."
+   "differs": "The Pulsar is a wide steel cushion with one dark window and red digits; it has no fluted ring, no green dial and no printed weekdays."
   },
   {
    "id": 99,
    "differs": "The Seiko TV Watch is square, with two screens in one black panel."
   },
   {
-   "id": 23,
-   "differs": "The F-91W is small black plastic with cut corners and a resin strap."
-  },
-  {
    "id": 44,
    "differs": "The Databank is rectangular, with rows of small keys under its screen."
+  },
+  {
+   "id": 23,
+   "differs": "The F-91W is small black plastic with cut corners and a resin strap."
   }
  ],
  "also_similar": [
-  "Casio Casiotron QW02 (1974)",
-  "Casio Casiotron TRN-50ZE",
-  "Casio Casiotron X-1"
+  "Casio Casiotron TRN-50 (2024 re-creation, four buttons)",
+  "Casio Casiotron QW02-50 series (square)",
+  "Casio Casiotron X-1 (1976)"
  ],
  "price": {
-  "range": "about €440",
-  "covers": "Launch price of 500 US dollars in February 2024, converted at about 0.88 euro per dollar. In Japan it cost 58,000 yen before tax. The edition of 4,000 is limited, so used prices can differ.",
+  "range": "about €50–270",
+  "covers": "Worn examples only, not a serviced or unused one. Four with the case number 02-501 were sold at Yahoo Auctions Japan from October to December 2026 for 8,550, 22,499, 30,000 and 46,200 yen. Three did not run or were untested; only the one for 30,000 yen worked. Two had another bracelet. Converted at the ECB rate of 24 December 2026.",
   "estimate": true,
   "date": "2026-12",
-  "link": "https://watchesbysjx.com/2024/02/casio-casiotron-50th-anniversary-trn-50-2adr.html"
+  "link": "https://auctions.yahoo.co.jp/jp/auction/s1249069272"
  },
  "photo": null,
  "sources": [
   {
-   "title": "Casio news release, 15 February 2024: TRN-50 (straight front picture, sizes, weight)",
-   "url": "https://www.casio.com/intl/news/2024/0215-trn-50/"
+   "title": "webChronos: the 1974 QW02 next to the 2024 copy (press picture, back photo, launch dates, dial colours, and a period advertisement with the display explained)",
+   "url": "https://en.webchronos.net/features/118124/"
   },
   {
-   "title": "Casio: 50 years of watches, the 1970s (the 1974 Casiotron, price)",
-   "url": "https://www.casio.com/intl/watches/50th/Heritage/1970s/"
+   "title": "Casio: watch history, the 1970s (first Casiotron, calendar, price)",
+   "url": "https://www.casio.com/intl/watches/Heritage/1970s/"
   },
   {
-   "title": "Casio 50th anniversary magazine: Casiotron TRN-50 (how the original was copied)",
+   "title": "Yahoo Auctions Japan c1252562449, 02-501 with green dial 02-511 on its steel bracelet (straight front, side and back photos)",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1252562449"
+  },
+  {
+   "title": "Yahoo Auctions Japan s1249069272, 02-501 with green dial 02-503 on the same bracelet (front, side and back photos)",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1249069272"
+  },
+  {
+   "title": "Yahoo Auctions Japan q1254576697, 02-501 with a dark green dial (photos with a calliper: 39.0 and 42.5 mm)",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1254576697"
+  },
+  {
+   "title": "Yahoo Auctions Japan n1256450231, 02-501 with a blue dial, working (screen, side and back photos)",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1256450231"
+  },
+  {
+   "title": "Casio 50th anniversary magazine: Casiotron TRN-50 (how the original was measured)",
    "url": "https://www.casio.com/in/watches/50th/mag/casiotron-trn-50/"
   },
   {
-   "title": "SJX Watches: The Retro Digital Casiotron Makes a Comeback (dial close-up, angled side and back photos)",
-   "url": "https://watchesbysjx.com/2024/02/casio-casiotron-50th-anniversary-trn-50-2adr.html"
+   "title": "webChronos: review of the 2024 copy (one button and ten-second marks on the original, 42.7 by 39.1 mm for the copy)",
+   "url": "https://en.webchronos.net/features/109961/"
   },
   {
-   "title": "Casio, TRN-50-2A product page (functions, angled back picture)",
-   "url": "https://www.casio.com/europe/watches/casio/casiotron/trn-50-2a/"
+   "title": "Yahoo Auctions Japan l1235331321, case 02-504 with straighter flanks and a blue 02-508 dial (used to tell the cases apart)",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1235331321"
   }
  ],
  "review": {
-  "front": "Drawn on 26 December 2026 after the straight official front picture of the TRN-50 in the Casio news release (img01) and the straight dial close-up at SJX. Case outline, hoods, ring, fluted ring, dial stripes, screen frame, the place of every row on the screen, name bars, buttons and bracelet links were measured on them.",
-  "views": "Back after two angled pictures of the same reference (SJX caseback photo and Casio feature-02). Side after the angled side photo at SJX and the listed thickness. No fully straight side or back picture was found.",
-  "facts": "Sizes, weight, water resistance and edition from the Casio news release. Glass, module number and dollar price from SJX. History, the 1974 price and the 3D scan from the two Casio anniversary pages.",
-  "by": "first draw, no second reader yet",
+  "front": "Drawn on 26 December 2026 after two nearly straight photos of a green 02-511 on its steel bracelet (Yahoo Auctions Japan c1252562449, pictures 1 and 6) and a dial close-up (picture 9), checked against a green 02-503 (s1249069272, picture 1). The second reader laid the drawing over picture 1: outline, ring, dial, frame, screen, printed rows and bracelet fit. Corrected on Casio’s picture of the 02-508 and the running watch n1256450231: the shape of the two flags, the place of the colon dots and of the first two digits.",
+  "views": "Side after pictures 3, 4 and 7 of s1249069272 and picture 3 of c1252562449. Back after picture 9 of s1249069272, picture 8 of c1252562449, picture 4 of q1254576697 and the back photo on webChronos. The second reader corrected the lettering on the back: 02-501 JAPAN stands at the foot of the emblem and STAINLESS STEEL along its right side.",
+  "facts": "Width and length read from the calliper photos of q1254576697. Dates, brass dial and brass ring from webChronos. Calendar and price of 1974 from Casio. Module, frequency, button and the meaning of the flags from the Casio advertisement shown on webChronos.",
+  "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
   "open": [
-   "No second reader has compared the drawing with the pictures yet.",
-   "The drawing shows the 2024 re-creation, not a watch made in 1974. Casio says it copies the size, case and design of the original, but it has four buttons and a different screen layout.",
-   "Casio’s own history page shows another 1974 Casiotron: round case, silver dial with a pattern of small squares, one button, a screen with a weekday row, marked 02-501. Only a front picture of it was found. The owner may prefer that version.",
-   "Side and back come from angled pictures; the heights of the layers and the slope of the hoods are estimates.",
-   "The count of 120 ridges on the fluted ring is an estimate.",
-   "The print on the back and the anniversary emblem are reduced to bars.",
-   "The price in euros is converted from the US launch price; no European list price was found."
+   "The banded green dial may be later than November 1974. The launch green is listed as QW02-13S, while a Casio advertisement that names Friday 28 February, which fits 1975, shows a QW02-16S in “moss green spin”. No source links either name to the number 02-511.",
+   "The thickness is an estimate. No source gives it for the 1974 watch.",
+   "The side photos are taken slightly at an angle, so the heights of the layers are estimates.",
+   "The count of 120 ridges on the fluted ring is close but not exact, and the number of green bands is an estimate.",
+   "The type of glass, the weight and the water resistance were not found.",
+   "The same kind of dial was also sold in other cases with straighter flanks. The drawing follows the case marked 02-501.",
+   "Corrections made after the second reading were not checked by a third person."
   ]
  }
 }

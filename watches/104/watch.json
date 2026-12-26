@@ -1,6 +1,5 @@
 {
  "id": 104,
- "status": "draft",
  "slug": "omega-speedmaster-ck2915",
  "brand": "Omega",
  "model": "Speedmaster CK2915",
@@ -13,6 +12,10 @@
   "racing"
  ],
  "version": "Reference CK2915-1, the first version of 1957 and 1958: steel, engraved steel speed ring, black dial, broad arrow hands, on the steel flat-link bracelet.",
+ "drawn": {
+  "what": "ref. CK2915-1",
+  "when": "1957 to 1958"
+ },
  "summary": "A round steel stopwatch watch of 39 mm with a wide ring of bare brushed steel. The speed scale is engraved into that ring in dark numbers, from 300 down to 60, with the words TACHYMÈTRE BASE 1000. The dial is black with slim yellowed bars and three sunken small dials at 3, 6 and 9. The hour hand ends in a large arrow head filled with glowing paint. The lugs are straight, and there are no guards beside the crown. The steel bracelet has wide flat links in the middle and small links along both sides.",
  "identify": [
   "Hour hand with a large arrow head, next to a long plain blade for the minutes.",

@@ -1,6 +1,5 @@
 {
  "id": 118,
- "status": "draft",
  "slug": "hamilton-khaki-navy-frogman",
  "brand": "Hamilton",
  "model": "Khaki Navy Frogman",
@@ -11,7 +10,11 @@
  "collections": [
   "screen"
  ],
- "version": "Khaki Navy Frogman Auto 42 mm, reference H77605135: steel case, black dial, black turning ring, three-row steel bracelet. The model line dates from 2016; this reference came later and has left the catalogue.",
+ "version": "Khaki Navy Frogman Auto 42 mm, reference H77605135 of 2016: steel case, black dial, black turning ring, three-row steel bracelet. It was part of the first series and has since left the catalogue.",
+ "drawn": {
+  "what": "ref. H77605135, 42 mm",
+  "when": "2016"
+ },
  "summary": "A broad steel dive watch of 42 mm with a black dial and a black turning ring. What sets it apart sits on the right: a large screw-down cap covers the crown at 3, and a small arm with a plate marked LOCK ties that cap to the case at 2. The dial has a big 12, white triangles at 3, 6 and 9 that point to the centre, and white bars at the other hours. The hour hand ends in a broad arrowhead and the seconds hand has a red tip. A small date window sits between 4 and 5. The steel bracelet has three rows with a wide polished middle row.",
  "identify": [
   "A plate marked LOCK at 2 and an arm that runs down to a large faceted cap over the crown at 3.",
@@ -53,10 +56,10 @@
   },
   {
    "name": "Ring edge",
-   "text": "A narrow steel edge with six short raised grips, at 1, 3, 5, 7, 9 and 11. Each ends in a small step. The grips stand out only a little, so the outline stays close to a circle.",
+   "text": "A narrow steel edge that steps in and out. It stands out a little at 12, 2, 4, 6, 8 and 10 and is cut back at the six hours between them, so the ring is easy to grip. The black ring follows the same line.",
    "at": [
-    30.5,
-    140
+    39.7,
+    105.2
    ]
   },
   {
@@ -93,7 +96,7 @@
   },
   {
    "name": "Hour markers",
-   "text": "A large, wide 12 at the top. At 3, 6 and 9 are white triangles with the wide end at the edge and the point towards the centre. The other seven hours have white bars in thin steel frames. All of them glow in the dark.",
+   "text": "A large 12 with square, open figures at the top. At 3, 6 and 9 are white triangles with the wide end at the edge and the point towards the centre. The other seven hours have white bars in thin steel frames. All of them glow in the dark.",
    "at": [
     142.5,
     140
@@ -138,7 +141,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "The crown at 3 hides under a large screw-down cap, almost 10 mm across, with flat facets round its barrel and a cone-shaped end. To set the watch you unscrew the cap first. No pushers.",
+   "text": "The crown at 3 hides under a large screw-down cap, almost 10 mm across. The cap has broad flat facets round its barrel, a dark neck on the case side and a narrower faceted end with a flat face. To set the watch you unscrew the cap first. No pushers.",
    "at": [
     178,
     142
@@ -146,7 +149,7 @@
   },
   {
    "name": "Crown guard",
-   "text": "A steel plate marked LOCK lies at 2. Under it a short arm turns on a pivot and ends in a ring round the neck of the cap, so the cap stays on the watch when it is unscrewed. A pointed piece of the case guards the cap from below.",
+   "text": "A steel plate marked LOCK lies at 2. It is only a marking: what holds the cap is its thread. Below the plate a short arm turns on a pivot and ends in a grooved ring round the neck of the cap, so the cap stays on the watch when it is unscrewed. A blunt point of the case guards the cap from below.",
    "at": [
     173,
     101
@@ -154,7 +157,7 @@
   },
   {
    "name": "Band",
-   "text": "A steel bracelet with three rows: a wide polished row in the middle and a narrower brushed row on each side. It closes with a folding clasp.",
+   "text": "A steel bracelet with three rows: a wide polished row in the middle and a narrower brushed row on each side. It is 20 mm wide at the lugs and gets narrower from there. It closes with a folding clasp.",
    "at": [
     100,
     25
@@ -210,7 +213,7 @@
   "lug_to_lug_mm": {
    "v": 52,
    "src": 6,
-   "note": "Measured by a reviewer on the 2016 reference H77705145, which has the same case size."
+   "note": "Measured by a reviewer on H77705145, the blue version of the same year with the same case."
   },
   "water_resistance_m": {
    "v": 300,
@@ -225,9 +228,9 @@
    "src": 1
   },
   "made": {
-   "v": "Model line since 2016. This reference is listed by the maker as a past collection",
-   "src": 1,
-   "note": "The year 2016 comes from Time and Watches."
+   "v": "Shown in January 2016. The maker now lists this reference as a past collection",
+   "src": 10,
+   "note": "The past collection status comes from the maker's page. The year it ended was not found."
   },
   "glass": {
    "v": "Sapphire",
@@ -242,7 +245,7 @@
   },
   {
    "id": 77,
-   "differs": "The SKX007 has large dots, a weekday and date window at 3 and a bare crown near 4. The Frogman has triangles and a big 12, and its crown at 3 hides under a cap."
+   "differs": "The SKX007 has large dots, a weekday and date window at 3 and an open crown near 4. The Frogman has triangles and a big 12, and its crown at 3 hides under a cap."
   },
   {
    "id": 20,
@@ -298,24 +301,32 @@
   {
    "title": "Press photo of the 42 mm watch at an angle, as shown by Time and Watches",
    "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1zH72ZmPzsJKbqeox4dEAyTm-4Zt-acGk_okg21RKiUmK7gzQammmGh7fvkrXQtgDNU8pZGWz5aB01nBa5SCC-zrPf4SAITjiD-I87bw7gQObD4zwiBjD1MZZQZGaU3vwrxILhmr6vns/s1600/Hamilton-Khaki-Navy-Frogman-007.jpg"
+  },
+  {
+   "title": "Master Horologer: Hamilton Khaki Navy Frogman 2016, 28 January 2016, launch list with reference numbers",
+   "url": "https://masterhorologer.com/2016/01/28/hamilton-khaki-navy-frogman-2016-diving-watch-46mm-titanium-model-with-100atm-and-42mm-steel-model-with-30atm-water-resistance-h10-automatic-calibre/"
+  },
+  {
+   "title": "Time Transformed: Hamilton Khaki Navy Frogman, 6 February 2016, with H77605135 as the black 42 mm watch",
+   "url": "https://timetransformed.com/2016/02/06/hamilton-khaki-navy-frogman/"
+  },
+  {
+   "title": "SeriousWatches: H77605135 sold with papers dated 17 August 2016",
+   "url": "https://www.seriouswatches.com/products/hamilton-khaki-navy-frogman-auto-h77605135-pre-owned-pre2187"
   }
  ],
  "review": {
-  "front": "Drawn on 26 December 2026 from the maker's straight product photo of H77605135 (2000 pixels). Case, lugs, ring, markers, hands, date, cap, arm and plate were measured on that photo against the ring width.",
-  "views": "Back drawn from the press photo of the steel back shown by Time and Watches, which is taken at an angle. Sides, top and bottom follow the listed thickness and two angled press photos (one of the 42 mm watch on a rubber strap, one of the 46 mm watch). No straight side photo was found.",
-  "facts": "Sizes, movement and water resistance from the maker's page. Launch, versions, prices of 2016, back motif and film from Time and Watches and aBlogtoWatch. Lug to lug from WristWatchReview. Ring materials and list price from Prestige Time.",
-  "by": "first draw, no second reader yet",
+  "front": "Drawn on 26 December 2026 from the maker's straight product photo of H77605135 (2000 pixels) and measured again by the second reader. Corrected: the raised and cut-back parts of the ring edge were swapped, the crown cap got its facets, dark neck and true width, the arm, plate and guard were moved in, the 12 got its square figures, LOCK was made larger, the date moved, and the bracelet now narrows.",
+  "views": "Back drawn from the press photo of the steel back shown by Time and Watches, which is taken at an angle; the start of the reference on it, H776050, belongs to the black 42 mm watch. Sides, top and bottom follow the listed thickness and two angled press photos. They were corrected together with the front: ring edge, cap, arm, plate, guard and bracelet.",
+  "facts": "Sizes, movement and water resistance from the maker's page. The year 2016 for this exact reference from two launch articles and from a watch with papers of August 2016. Launch prices, back motif and film from Time and Watches and aBlogtoWatch. Lug to lug and the use of the cap from WristWatchReview. Ring materials and list price from Prestige Time.",
+  "by": "first draw, checked and corrected by a second reader",
   "date": "2026-12-26",
   "open": [
-   "The list gave 1951 as the year. That is the year of the film The Frogmen; the Khaki Navy Frogman as drawn is the model of 2016, so the year was set to 2016.",
-   "No straight side photo was found. Layer heights, the slope of the lugs and the thickness of the plate and arm are worked out from angled photos.",
+   "No straight side photo was found. Layer heights and the slope of the lugs are worked out from angled photos.",
    "The back photo is angled and a little blurred. The small diver figure in the middle is left out and the lettering is drawn as bars.",
-   "The back photo may show the 2016 reference, not H77605135. It is not known whether the engraving changed.",
-   "It is not known in which year H77605135 replaced the 2016 reference H77705145.",
-   "The six grips of the ring edge are small on the photo. Their width and height are measured, but only to about half a unit.",
-   "The crown cap sits a little below the middle line on the product photo and is drawn that way. This may be an effect of the photo.",
    "Lug to lug of 52 mm is a reviewer's own measurement. The drawing works out at about 51 mm.",
-   "The collection tag for watches famous on screen rests on the 1951 film with the earlier watch and on the 2023 film Supercell."
+   "The tag for watches famous on screen rests on the 1951 film with the earlier watch and on the 2023 film Supercell.",
+   "Corrections made after the second reading were not checked by a third person."
   ]
  }
 }

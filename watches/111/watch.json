@@ -1,6 +1,5 @@
 {
  "id": 111,
- "status": "draft",
  "slug": "vacheron-constantin-overseas-4500v",
  "brand": "Vacheron Constantin",
  "model": "Overseas 4500V",
@@ -10,6 +9,10 @@
  "family": "overseas",
  "collections": [],
  "version": "Third generation, reference 4500V/110A-B128, launched in 2016. Steel, 41 mm, blue dial, steel bracelet.",
+ "drawn": {
+  "what": "ref. 4500V/110A-B128",
+  "when": "2016"
+ },
  "summary": "A steel sports watch with a barrel-shaped case that runs straight into its bracelet. A polished round ring sits on top, with six wide notches cut into its outer edge. The dial is deep blue, with a paler blue sloped ring around it that carries the minute numbers from 5 to 60. Slim white bars mark the hours, with wider tapered blocks at 12, 6 and 9 and a white date window at 3. Each bracelet link has a narrower middle that reaches into the next link, with a long polished wedge on both sides of it, like half a cross.",
  "identify": [
   "Round polished ring with six wide notches in its outer edge, at 12, 2, 4, 6, 8 and 10.",

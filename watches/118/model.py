@@ -7,23 +7,23 @@ M,ML,MD,MK='#b7bbbe','#d6d9db','#8e9396','#666b70';BK='#1d1e21'
 F=Front('118/front.svg');w=contour(dr.plain());N=len(F.kids)-1
 top=[(0,27),(52,27)]+smooth([(60,25.4),(68,21.5),(76,15.5),(83.5,8.5)])
 low=[(0,5),(50,5)]+smooth([(60,4),(70,1.5),(83.5,-2.5)])
-blk=[(50,-57),(53,-56.2),(64.5,-55.4),(80,-31),(80,-25.2),(71.5,-22.5),(62,-20)]          # block at 2 that carries the arm
-wing=[(62,2),(70.6,5),(75,19),(78.2,20.6),(61.6,44),(52,44)]                              # pointed guard under the crown
-plate=[(58.6,-52),(70.9,-51.6),(86.2,-28.3),(85.9,-26.7),(76.5,-26.6),(66.9,-41.1),(61.8,-41.1)]
-arm=[(70.2,-22.4),(71.4,-24.6),(86,-24.6),(87.3,-23),(87.3,-15.8),(71.4,-15.8),(70.2,-18)]
-ring=resample([(x-100,y-140) for x,y in [dr.P(70.2 if abs((a/2)%60-30)<13.5 else 68.9,a/2) for a in range(720)]],240)
+blk=[(50,-55),(53.2,-53),(62.9,-54.8),(79,-31),(79,-25.2),(70.5,-21.5),(62,-20)]          # block at 2 that carries the arm
+wing=[(62,2),(70.6,5),(74,18.4),(76.5,19.8),(76.4,23.8),(66.4,34.6),(58.6,46.8),(50,46.8)]                              # pointed guard under the crown
+plate=[(57.4,-51.4),(67.9,-51.2),(85.2,-27.4),(85,-26.3),(74.5,-26.3),(65.4,-40.9),(60.6,-40.9)]
+arm=[(68.6,-22),(70.2,-24.6),(84.2,-24.7),(85.3,-23.6),(85.3,-14.5),(70.2,-14.6),(68.6,-17.2)]
+ring=resample([(x-100,y-140) for x,y in dr.edge(70.4,68.8)],240);insert=resample([(x-100,y-140) for x,y in dr.edge(68.7,67)],240)
 parts=[body(circle(59),[(-3,0),(0,1.6),(0,6)],ML,bottom=ML,bias=-6),                      # screwed steel back
  body(circle(dr.RC),[(0,5),(0,27)],M,s=1.5,bias=-3),                                      # round middle of the case
  solid([(blk,8),(blk,27)],M,ML,bias=-2),solid([(wing,6),(wing,25)],M,ML,bias=-2),
  solid([(plate,22),(plate,30)],M,ML,bias=2),solid([(arm,21),(arm,29)],M,ML,bias=3),
- body(ring,[(0,26.5),(0,34)],ML,cap=BK,layer=1),                                          # steel edge of the turning ring with its six grips
- body(circle(67.8),[(0,34),(-.8,35.6),(-13.8,37.6)],BK,cap=BK,s=1.1,layer=1),             # sloping black insert
- flat(F,(11,N),37.6),
+ body(ring,[(0,26.5),(0,34)],ML,cap=BK,layer=1),                                          # steel edge of the turning ring with its six raised parts
+ body(insert,[(0,34),(-.8,35.6),(-13.8,37.6)],BK,cap=BK,s=1.1,layer=1),             # sloping black insert
+ flat(F,(11,N),37.6),flat(F,(9,9),30),
  body(circle(53),[(0,37.6),(-.4,40),(-2.4,41)],GL,s=1.1,layer=1,views=SIDES,bias=5),       # flat sapphire glass, a little proud
- turned_part(90,[(69,10.3),(72.3,10.3),(72.3,16.1),(82.4,16.1),(82.4,17.2),(87.2,17.2),(87.2,15.6),(90.4,15.6),(93.9,11.4)],17.2,M,ML,at_xy=(0,2.2),n=16,bias=4,ring=.5)]
+ turned_part(90,[(67.6,11.2),(70.8,12.4),(72.6,16.1),(80.9,16.1),(80.9,16.5),(85.3,16.5),(85.6,15.9),(87.6,15.9),(90,14.6),(92.6,11.2)],17.2,M,ML,at_xy=(0,2.2),n=16,bias=4,ring=.5,ridges=16,rr=(72.6,80.9,16.1))]
 parts+=plank2(top,low,32.8,w,w,ML,M,MD)
 curve=smooth([(60,24),(70,20.5),(80,14),(90,6.5),(100,-2),(110,-12),(124,-28)])
-parts+=Bracelet(curve,32.6,10,M,MD,None,F,(0,5),joints=(84.5,101.5,118.5)).parts()
+parts+=Bracelet(curve,dr.half,10,M,MD,None,F,(0,5),joints=(83,99.5,116)).parts()
 if __name__=='__main__':
     G='#70757a'
     b=''
