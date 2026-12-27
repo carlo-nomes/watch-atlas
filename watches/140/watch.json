@@ -33,7 +33,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case, 36 mm wide, with brushed sides.",
+   "text": "Round steel case, 36 mm wide, with smooth, shiny sides.",
    "at": null
   },
   {
@@ -73,7 +73,7 @@
   },
   {
    "name": "Small dial at 9",
-   "text": "Black, finely grooved, for the running seconds. White numbers 20, 40 and 60 and short white lines. The numbers stand with their feet to the centre.",
+   "text": "Black, finely grooved, for the running seconds. White numbers 20, 40 and 60 and short white lines. The 60 stands upright at the top. The 20 and 40 lean, with their heads to the centre.",
    "at": null
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "name": "Small dial at 6",
-   "text": "The same size, for 12 stopwatch hours, with 3, 6, 9 and 12.",
+   "text": "The same size, for 12 stopwatch hours, with 3, 6, 9 and 12. The 3 and 9 lie on their sides and the 6 stands upright.",
    "at": null
   },
   {
@@ -191,6 +191,10 @@
    "differs": "The Carrera has no speed ring at all. Its dial is plain silver, with small dials in the same colour."
   },
   {
+   "id": 172,
+   "differs": "The Sherpa Graph has the colours the other way round: a black dial with silver small dials. Its speed scale is silver and lies under the glass."
+  },
+  {
    "id": 2,
    "differs": "The Speedmaster has a black dial with black small dials and thin white hands."
   },
@@ -205,8 +209,8 @@
   "Universal Genève Tri-Compax"
  ],
  "price": {
-  "range": "about €16,000 to €28,000",
-  "covers": "Pre-owned. Hairspring sold one for 18,500 US dollars and listed a full set for 26,800 dollars, and names another at 27,500 euros. Rare dials cost more.",
+  "range": "about €16,000 to €27,500",
+  "covers": "Pre-owned. Hairspring lists one as sold at 18,500 US dollars. In 2022 it pointed to a full set at a German dealer for 27,500 euros. Rare dials cost more.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://hairspring.com/products/885103-02-nina-rindt-compax-steel"
@@ -248,17 +252,21 @@
   {
    "title": "Phillips 2018, lot 180: the blue Exotic Nina Rindt 885.108",
    "url": "https://www.phillips.com/detail/universal/CH080218/180"
+  },
+  {
+   "title": "Swisswatches Magazine 2025: the return of the Nina, with the story of the gift, the red hand and the strap",
+   "url": "https://swisswatches-magazine.com/universal-geneve-compax-chronograph/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side from straight Analog:Shift photos of the drawn watch.",
-  "facts": "Reference, size and glass from Analog:Shift, movement from Sotheby’s, years from Hairspring. The story of Nina Rindt from the Federation of the Swiss Watch Industry and Revolution.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Reference, size, glass and year from Analog:Shift, movement from Sotheby’s and Watchpool24, years of the model from Hairspring. The story of Nina Rindt from the Federation of the Swiss Watch Industry, Revolution and Swisswatches Magazine.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The thickness is worked out from a photo, not listed by a source.",
-   "That Jochen Rindt had the watch changed for her is hearsay. The watch federation speaks of a red hand, Revolution of a different dial.",
+   "That Jochen Rindt had the watch changed for her is hearsay. The watch federation, Revolution and Swisswatches all call it a legend or a rumour.",
    "Sellers give 36, 36.5 and 37 mm for the width.",
    "The strap in the photo is a later choice. These watches were also sold on a steel bracelet."
   ]

@@ -63,7 +63,7 @@
   },
   {
    "name": "Date numbers",
-   "text": "Small thin white numbers 1 to 31 at the outer edge. The 1 stands at the top, just right of 12. The numbers turn with the circle.",
+   "text": "Small thin white numbers 1 to 31 at the outer edge. The 1 stands at the top, straight above the 12. The numbers follow the circle: 24 to 31 and 1 to 8 have their feet to the centre, 9 to 23 have their heads to the centre, so none is upside down.",
    "at": null
   },
   {
@@ -103,7 +103,7 @@
   },
   {
    "name": "Date hand",
-   "text": "A thin steel needle as long as the seconds hand. At its end sits a red crescent with the open side outwards, which holds the date between its horns.",
+   "text": "A thin steel needle as long as the seconds hand. At its end sits a red crescent. It looks like a small arrowhead that points to the centre, with a hollow outer side that cups the date.",
    "at": null
   },
   {
@@ -167,7 +167,7 @@
   "movement": {
    "v": "Automatic, calibre 754, based on the Sellita SW200-1, about 38 hours",
    "src": 2,
-   "note": "The base movement is named by Bob’s Watches."
+   "note": "The base movement is named by Bob’s Watches. For the current version Oris gives 41 hours."
   },
   "reference": {
    "v": "01 754 7741 4065-07 5 20 63",
@@ -176,14 +176,14 @@
   "made": {
    "v": "Shown in March 2018. The first Big Crown dates from 1938",
    "src": 4,
-   "note": "The year 1938 comes from Monochrome."
+   "note": "The year 1938 comes from Oris and Monochrome."
   },
   "glass": {
    "v": "Domed sapphire",
    "src": 2
   }
  },
- "story": "In 1938 Oris made a watch for pilots with an extra large crown, so that they could set it without taking off their gloves. The name says just that: Big Crown. The other half of the name is the hand that points to the date. Before little windows became normal, this was a common way to show it, and for most makers it disappeared. At Oris it became the signature. In 1982 the managers bought the company from its parent group and chose to make only mechanical watches. Two years later came the modern version, with calibre 754, the coin-edged ring, the church window hands and the crescent tip. The blue watch described here was shown in 2018, the year in which the Big Crown turned eighty. The line now comes in many colours, in steel and in bronze.",
+ "story": "In 1938 Oris made a watch for pilots with an extra large crown, so that they could set it without taking off their gloves. The name says just that: Big Crown. The other half of the name is the hand that points to the date. Before little windows became normal, this was a common way to show it, and for most makers it disappeared. At Oris it became the signature. In 1982 the managers bought the company from its parent group and chose to make only mechanical watches. Two years later came the modern version, with the coin-edged ring, the church window hands and the crescent tip. The blue watch described here was shown in 2018, the year in which the Big Crown turned eighty. The line now comes in many colours, in steel and in bronze.",
  "lookalikes": [
   {
    "id": 91,
@@ -196,6 +196,10 @@
   {
    "id": 35,
    "differs": "The Big Pilot’s Watch also has a huge crown, but shaped like a cone. It is much larger, with a smooth ring, a triangle at 12 and a power gauge at 3."
+  },
+  {
+   "id": 168,
+   "differs": "The Geosphere also has church-window hands and a ridged ring, but two turning globes on a black dial. Its date is in a window at 3."
   }
  ],
  "also_similar": [
@@ -255,19 +259,26 @@
   {
    "title": "WatchTime: vintage eye for the modern guy, the Oris Big Crown Pointer Date",
    "url": "https://www.watchtime.com/featured/vintage-eye-for-the-modern-guy-oris-big-crown-pointer-date/"
+  },
+  {
+   "title": "Oris: company history 1904 to 1969, with the pilot’s watch of 1938",
+   "url": "https://www.oris.ch/en/history/1904-1969"
+  },
+  {
+   "title": "Oris: company history 1970 to 1989, with the management buyout of 1982",
+   "url": "https://www.oris.ch/en-HU/history/1970-1989"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back from a photo of the current reference 7785 at Gundersons. Side from an angled photo of the same watch and from a low photo of the red 7741 at Monochrome.",
-  "facts": "Reference from Bob’s Watches, data from Oris, measured sizes from Watch Clicker, launch from Time+Tide. History from Webchronos and Monochrome.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Reference from Bob’s Watches, data from Oris, measured sizes from Watch Clicker, launch from Time+Tide. History from Oris, Webchronos and Monochrome. Oris itself says that the watch of 1938 already had the date hand.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No photo of the back or side of the drawn reference itself was found. The current version, with a slightly changed case, was used for the back.",
-   "Sources disagree on whether the watch of 1938 already had the date hand. Webchronos says it did, WatchTime says it was added later.",
    "Sources also differ on whether it was made without a break since 1938. The modern form dates from 1984.",
-   "The screw-down crown is confirmed for the older case only."
+   "The screw-down crown is confirmed for the older case only, by Time+Tide, Monochrome and Watch Clicker."
   ]
  }
 }

@@ -166,7 +166,7 @@
   },
   "water_resistance_m": {
    "v": 200,
-   "src": 1,
+   "src": 2,
    "note": "Written on the back in the photos."
   },
   "movement": {
@@ -191,6 +191,10 @@
  "story": "Ulysse Nardin founded his firm in Le Locle in 1846. It became known for marine chronometers, the exact clocks that ships needed to find their position at sea. In 1983 the businessman Rolf Schnyder bought the company and gave it a new start with the watchmaker Ludwig Oechslin. For the 150th birthday in 1996 they looked back at the old ship's clocks. The result was a wristwatch with the same kind of face: Roman numerals, a power gauge at the top and a large seconds dial at the bottom. The year 1846 stands on it in red. A Swiss testing office checked each movement, so the word chronometer is more than decoration. The watch opened a whole family. Larger Marine models followed in the years after 2000.",
  "lookalikes": [
   {
+   "id": 190,
+   "differs": "The Senator Chronometer has the same layout, with a power gauge at 12 and seconds at 6. It is white gold with a smooth ring, has a large date at 3 and no red number."
+  },
+  {
    "id": 27,
    "differs": "The Portugieser has its two small dials at 3 and 9, upright Arabic numerals, a very thin smooth rim and no red number."
   },
@@ -213,8 +217,8 @@
   "Ulysse Nardin Marine Torpilleur"
  ],
  "price": {
-  "range": "about €2,500 to €3,500",
-  "covers": "Pre-owned in steel. Reference 263-22 reached 3,500 euros at Uhren Muser in 2023 and 3,380 euros at Dorotheum in 2024, in both cases with papers.",
+  "range": "about €2,000 to €3,500",
+  "covers": "Pre-owned in steel, at auction. Reference 263-22 reached 2,125 Swiss francs at Antiquorum in 2020, 3,500 euros at Uhren Muser in 2023 and 3,380 euros at Dorotheum in 2024. The last two had papers.",
   "link": "https://dorotheum.com/en/l/8909825",
   "estimate": true,
   "date": "2026-12"
@@ -257,13 +261,13 @@
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and both sides described from Heritage's photos of the same watch as the front.",
-  "facts": "Size, back and front from Heritage. Movement from Sotheby's and Dorotheum. History from Quill and Pad and Wikiwand.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, back and front from Heritage and European Watch Company. Movement from Sotheby’s and Dorotheum. History from Quill and Pad and Wikiwand. Prices from three auction houses.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Heritage gives no year for the watch in the photos. A watch with a slightly higher number has papers of October 2000, so it is probably older than that.",
    "The same reference came with other dials and backs. Some have Arabic or blue numerals, and some have a see-through back.",
-   "Dorotheum lists a screw-down crown. The photos do not show whether it is one.",
+   "Only Dorotheum calls the crown screw-down. The photos do not show whether it is one.",
    "Quill and Pad speaks of an enamel dial for the watch of 1996. No source says so for the steel 263-22."
   ]
  }

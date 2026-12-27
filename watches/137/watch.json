@@ -61,7 +61,7 @@
   },
   {
    "name": "Numerals",
-   "text": "Twelve black Arabic numerals in a slanting script with thick and thin strokes. They follow the circle with their feet to the centre, so 6 stands upside down.",
+   "text": "Twelve black Arabic numerals in a slanting script with thick and thin strokes. They follow the circle with their feet to the centre, so 5 and 7 stand almost upside down. Only the 6 stands upright.",
    "at": null
   },
   {
@@ -116,7 +116,7 @@
   }
  ],
  "views": {
-  "back": "A flat brushed steel back held by small slotted screws near its edge. A raised crest with a square emblem at its centre sits in a round field in the middle, and AR4.810 and a number are engraved around it. The lower edge is cut straight where the strap starts. At the other end the steel loop holds the folded strap. From behind, the crown is on the left.",
+  "back": "A flat brushed steel back held by five small slotted screws near its edge. A raised crest with an H in an oval sits in a round field in the middle, and AR4.810 and a number are engraved around it. The lower edge is cut straight where the strap starts. At the other end the steel loop holds the folded strap. From behind, the crown is on the left.",
   "side": "A fairly thin case with a smooth, rounded polished wall. The ring runs into it without a step. At the top the loop starts low on the wall and curves away from the case. At the bottom the strap leaves from under the back. The crown is small, with a dome.",
   "basis": {
    "back": "photo",
@@ -150,7 +150,7 @@
   "water_resistance_m": {
    "v": 30,
    "src": 3,
-   "note": "The shop WatchSpare lists only 0.5 bar for its watch. Prestige Time gives 50 m for the later AR7.710."
+   "note": "The shop WatchSpare lists only 0.5 bar for its watch."
   },
   "movement": {
    "v": "Automatic, ETA 2892-A2, 21 jewels, about 42 hours",
@@ -195,9 +195,9 @@
   "Hermès Arceau Le Temps Suspendu"
  ],
  "price": {
-  "range": "about €1,500 to €2,700",
-  "covers": "Pre-owned large automatic models in steel. The Luxury Closet asks 1,769 US dollars for a grey AR4.810, and Royal Jewelers asked 2,900 US dollars for another. Collector Square lists the similar AR7.710 at 2,260 US dollars. Converted roughly.",
-  "link": "https://royaljewelers.com/products/hermes-arceau-model-ar4-810",
+  "range": "about €1,900 to €2,600",
+  "covers": "Pre-owned AR4.810 in steel. WatchSpare asks 1,850 Swiss francs for one with a white dial, and Royal Jewelers sold one with a grey dial that was priced at 2,900 US dollars. Converted roughly.",
+  "link": "https://en.watch-spare.com/hermes-arceau-41mm-automatic-ref-ar4-810.html",
   "estimate": true,
   "date": "2026-12"
  },
@@ -232,16 +232,8 @@
    "url": "https://lepage.fr/en/20661-hermes-arceau-large-model-automatic-41-mm-full-set-2006-ar4810.html"
   },
   {
-   "title": "Prestige Time: Arceau Automatic TGM 41 mm, AR7.710",
-   "url": "https://www.prestigetime.com/Hermes-Arceau-Automatic-TGM-41mm-w035185WW00.html"
-  },
-  {
    "title": "Royal Jewelers: Arceau AR4.810 with grey dial",
    "url": "https://royaljewelers.com/products/hermes-arceau-model-ar4-810"
-  },
-  {
-   "title": "The Luxury Closet: Arceau AR7.710, with the asking price of a grey AR4.810",
-   "url": "https://theluxurycloset.com/men/hermes-silver-dial-stainless-steel-leather-arcear7710-mens-wristwatch-41-mm-p1177641"
   },
   {
    "title": "Collector Square: Arceau AR7.710, with a straight front photo",
@@ -251,13 +243,13 @@
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and sides described from tilted 1stDibs photos of another AR4.810 with a white dial, on a blue strap.",
-  "facts": "Size, date and dial from Collector Square. Movement from WatchSpare and Lepage. History from WorldTempus, SJX and Watchonista.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, date and dial from Collector Square. Movement from WatchSpare and Lepage. History from WorldTempus, SJX and Watchonista. Prices from WatchSpare and Royal Jewelers.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The drawn version is a later one. The first Arceau of 1978 was gold-plated with a steel loop.",
    "Sellers disagree on the size: 38, 40, 41, 41.5 or 43 mm for the same reference.",
-   "No thickness and no straight back or side photo were found. In the photo of the back five screws can be seen, and one more may be hidden.",
+   "No thickness and no straight back or side photo were found.",
    "The strap may have been replaced."
   ]
  }

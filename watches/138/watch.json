@@ -111,7 +111,7 @@
   }
  ],
  "views": {
-  "back": "The same figure eight in rose gold, with a glass over the whole movement. Under the left half sits a gold winding rotor: an open wheel with curved blades and a silver hub with three screws. The tourbillon shows in the middle. The right half has striped silver plates with the names of the makers. A gold tab at the far right carries a screw and the number 34. Small screws sit around the rim, and the crown is on the right.",
+  "back": "The same figure eight in rose gold, with a glass over the whole movement. Under the left half sits a gold winding rotor: an open wheel with curved blades and a silver hub with three screws. The tourbillon shows in the middle. The right half has striped silver plates with the names of the makers. A gold tab at the far right carries a screw and the number 34. Four screws sit around the rim. The words read upright when the watch is turned over from top to bottom, so in this view the crown is on the right.",
   "side": "About 14 mm thick. A flat front frame, a thin step below it, and a tall brushed wall that curves in towards the back. Short round studs and screws sit in the wall. The lugs are separate pieces that curve downwards and end in a round eye with a six-sided screw. The crown is ribbed and sits low.",
   "basis": {
    "back": "photo",
@@ -150,12 +150,12 @@
   "movement": {
    "v": "Automatic, own calibre with 376 parts, 81 jewels and four mainsprings, runs for seven days",
    "src": 2,
-   "note": "Phillips lists it as hand-wound. MB&F describes a gold winding rotor and says it can also be wound by hand."
+   "note": "Phillips lists it as hand-wound. MB&F and Antiquorum say that it winds itself with a gold rotor and can also be wound by hand."
   },
   "reference": {
    "v": "10.TR41",
    "src": 1,
-   "note": "Listed by Phillips as part of the case number, and engraved on the back."
+   "note": "Listed by Phillips as part of the case number, and engraved on the back. Antiquorum gives the same reference."
   },
   "made": {
    "v": "The drawn watch dates from about 2007. Phillips counts 25 made like this one",
@@ -170,7 +170,7 @@
  "lookalikes": [
   {
    "id": 69,
-   "differs": "The Résonance also puts two dials side by side, but inside one round case. Each of its dials is a complete clock, and its crown is at the top."
+   "differs": "The Résonance also puts two dials side by side, but inside one round case. Each of its dials is a complete clock, and its main crown is at the top."
   },
   {
    "id": 70,
@@ -178,7 +178,7 @@
   },
   {
    "id": 144,
-   "differs": "The UR-103 is also a rose or white gold machine without a normal dial, but it is tall, with a grooved metal front and one low window."
+   "differs": "The UR-103 is also a gold machine without a normal dial, but it is tall, with a grooved metal front and one low window."
   }
  ],
  "also_similar": [
@@ -187,8 +187,8 @@
   "MB&F Legacy Machine No. 1"
  ],
  "price": {
-  "range": "about €40,000",
-  "covers": "Pre-owned, at auction. The drawn watch sold for 40,640 Swiss francs at Phillips in March 2024, taken as roughly the same in euros.",
+  "range": "about €42,000",
+  "covers": "Pre-owned, at auction. The drawn watch sold for 40,640 Swiss francs at Phillips in March 2024, converted at the rate that Phillips shows for its estimate. This is one sale only.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://phillips.com/detail/mbf/191372"
@@ -222,19 +222,22 @@
   {
    "title": "Grail Watch Wiki: MB&F Horological Machine No. 1",
    "url": "https://wiki.grail-watch.com/index.php/MB%26F_Horological_Machine_No._1"
+  },
+  {
+   "title": "Antiquorum 2009, lot 110: HM1 in pink gold, number 15, reference 10.TR41, with sizes and a description of the winding",
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-216-110"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back from a nearly straight photo of the drawn watch at Phillips. Side from two angled maker photos of the rose gold watch on Master Horologer.",
-  "facts": "Size, number, material and price from Phillips. Thickness, movement and materials from MB&F and Master Horologer. People from Gear Patrol and SJX Watches.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, number, material and price from Phillips. Thickness, movement and materials from MB&F, Master Horologer and Antiquorum. People from Gear Patrol and SJX Watches.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No straight photo of the side was found.",
-   "Phillips calls the movement hand-wound. The maker describes an automatic with a gold rotor.",
-   "Phillips says 25 were made in this form. One wiki gives 100 for all versions together and 2006 as the year. MB&F itself says 2007.",
-   "The depth to which it resists water was not found.",
+   "Phillips says 25 were made in this form. One wiki gives 100 for all versions together. The wiki and Antiquorum give 2006 as the year, MB&F itself says 2007.",
+   "Antiquorum calls it water-resistant, but no source gives a depth.",
    "The strap in the photo is tan. Maker photos show the rose gold watch on a black strap too."
   ]
  }

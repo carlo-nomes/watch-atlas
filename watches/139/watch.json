@@ -48,7 +48,7 @@
   },
   {
    "name": "Edge scale",
-   "text": "A black sloping rim around the dial with a white speed scale. It starts at 65 near the 11 and ends at 700 near the 1, with the word TACHYMETER beside the 2.",
+   "text": "A black sloping rim around the dial with a white speed scale. It starts at 65 near the 11 and ends at 700 near the 1, with the word TACHYMETER between the 1 and the 2.",
    "at": null
   },
   {
@@ -68,7 +68,7 @@
   },
   {
    "name": "Big date",
-   "text": "A wide window below the 12 with two large black digits on white. A thick frame around it has slanting red and white stripes.",
+   "text": "A wide window below the 12 with two large dark digits. The ground behind them is pale and partly see-through. A thick frame around it has slanting red and white stripes.",
    "at": null
   },
   {
@@ -157,13 +157,13 @@
  "specs": {
   "width_mm": {
    "v": 40,
-   "src": 2,
-   "note": "Sotheby’s measured 42 mm and Phillips 41 mm on other examples."
+   "src": 9,
+   "note": "Sotheby’s measured 42 mm and Phillips 41 mm on other examples. Wrist Aficionado gives both 40 and 42.7 mm."
   },
   "thickness_mm": {
-   "v": 16,
-   "src": 2,
-   "note": "Luxury Bazaar gives 16.15 mm."
+   "v": 16.15,
+   "src": 9,
+   "note": "Revolution gives the same."
   },
   "lug_to_lug_mm": {
    "v": 50,
@@ -173,7 +173,7 @@
   "water_resistance_m": {
    "v": 50,
    "src": 5,
-   "note": "Engraved on the back of the titanium watch."
+   "note": "Engraved on the back of the titanium watch. WorldTempus gives 100 m."
   },
   "movement": {
    "v": "Automatic, calibre RMAC1, 68 jewels, about 50 hours",
@@ -191,7 +191,7 @@
    "note": "The years of the model come from Luxury Bazaar."
   }
  },
- "story": "The Brazilian Formula One driver Felipe Massa was a friend of Richard Mille and told him what he thought of his watches. In 2007 the brand put his name on a new chronograph. Its lower button does two jobs: while the stopwatch runs, one press sends the hand back to zero and starts it again at once. The small dial at 9 counts down 60 minutes. The date knows the short months and needs a hand only at the end of February. The automatic movement came from Vaucher, with an extra plate by Dubois-Dépraz for the stopwatch and calendar. The case middle is titanium, also on many versions with a gold front and back. The RM 011 stayed on sale for nine years, in a long row of colours and materials, until the RM 11-03 replaced it in 2016.",
+ "story": "The Brazilian Formula One driver Felipe Massa was a friend of the brand and told it what he thought of its watches. In 2007 the brand put his name on a new chronograph. Its lower button does two jobs: while the stopwatch runs, one press sends the hand back to zero and starts it again at once. The small dial at 9 counts down 60 minutes. The date knows the short months and needs a hand only at the end of February. The automatic movement came from Vaucher, with an extra plate by Dubois-Dépraz for the stopwatch and calendar. The case middle is titanium, also on many versions with a gold front and back. The RM 011 stayed on sale for nine years, in a long row of colours and materials, until the RM 11-03 replaced it in 2016.",
  "lookalikes": [
   {
    "id": 41,
@@ -212,8 +212,8 @@
   "Richard Mille RM 011 Le Mans Classic"
  ],
  "price": {
-  "range": "about €130,000 to €170,000",
-  "covers": "Pre-owned, titanium. One dealer asks 180,000 US dollars for a watch from 2014, and another says prices start near 150,000 dollars. Turned into euros roughly. Special versions cost more.",
+  "range": "from about €130,000",
+  "covers": "Pre-owned, titanium. Luxury Bazaar says prices start near 150,000 US dollars, converted roughly. Sotheby’s estimate for the drawn watch in 2023 was 1.2 to 1.8 million Hong Kong dollars, and its final price was not visible. Special versions can cost more.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://www.luxurybazaar.com/grey-market/richard-mille-rm-11-watches/"
@@ -226,7 +226,7 @@
   },
   {
    "title": "Wrist Aficionado: RM 011 Felipe Massa in titanium, 2014, with sizes and a straight front photo",
-   "url": "https://wristaficionado.com/products/richard-mille-rm-011-felipe-massa-flyback-chronograph-titanium-2014.oembed"
+   "url": "https://wristaficionado.com/products/richard-mille-rm-011-felipe-massa-flyback-chronograph-titanium-2014"
   },
   {
    "title": "Richard Mille: official page of the RM 011",
@@ -251,19 +251,24 @@
   {
    "title": "Luxury Bazaar: understanding the RM 11 watches",
    "url": "https://www.luxurybazaar.com/grey-market/richard-mille-rm-11-watches/"
+  },
+  {
+   "title": "WorldTempus: RM 011 Felipe Massa, competition chameleon, with sizes and movement of the titanium watch",
+   "url": "https://en.worldtempus.com/article/watch-reviews/rm-011-chronographe-flyback-automatique-felipe-massa-competition-chameleon-richard-mille-77215.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back from two tilted Phillips photos, of a titanium Le Mans version and of a black titanium version. Side from a maker photo of the crown side of the blue ceramic version.",
-  "facts": "Drawn watch from Sotheby’s. Sizes and movement from Wrist Aficionado and Luxury Bazaar. Functions from Richard Mille and Watchfinder. History from Revolution. The depth of 50 m is read from the back in the Phillips photo.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Drawn watch from Sotheby’s. Sizes from WorldTempus, movement from Wrist Aficionado and Phillips. Functions from Richard Mille and Watchfinder. History from Revolution and Luxury Bazaar. The depth of 50 m is read from the back in the Phillips photo.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No photo of the back or side of the drawn watch itself was found. Other versions with the same case were used.",
-   "Sources give 40, 41 and 42 mm for the width.",
+   "Sources give 40, 41, 42 and 42.7 mm for the width.",
    "Revolution says the dial at 3 counts stopwatch minutes. Watchfinder and Wrist Aficionado say it shows the running seconds, which fits the photos.",
-   "The movement is called RMAC1 by the maker and 6201 by Sotheby’s."
+   "The movement is called RMAC1 by the maker and 6201 by Sotheby’s.",
+   "The back says 50 m, WorldTempus says 100 m."
   ]
  }
 }
