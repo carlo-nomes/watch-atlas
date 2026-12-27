@@ -1,0 +1,19 @@
+# Patek Philippe Calatrava 3919J: Roman numerals and leaf hands. Measured on Analog:Shift AS11304 and European Watch 69874 (watches/102).
+# Its hobnail ring and small seconds are not in these four parts.
+watch: 102
+mm: 4.06
+colours: {black: '#26272c', print: '#1c1c1f', pin: '#c9c2ae'}
+markers:
+  from: Analog:Shift AS11304
+  each: {shape: numeral, style: roman, four: IIII, at: 48.6, height: 7.8, thick: 1.45, thin: .5, serif: 2.5, facing: out, fill: print}
+  except: none
+hands:
+  from: Analog:Shift AS11304
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: leaf, start: 1.5, base_width: .9, width: 2.5, widest_at: 14, tip_width: .2, length: 34.6, tail: 0, fill: black, line: [ink, .4]}
+  minute: {shape: leaf, start: 1.5, base_width: .9, width: 2.1, widest_at: 20, tip_width: .2, length: 47.6, tail: 0, fill: black, line: [ink, .4]}
+  hub:
+  - {r: 2.8, fill: black, line: [ink, .7]}
+  - {r: .9, fill: pin, line: none}

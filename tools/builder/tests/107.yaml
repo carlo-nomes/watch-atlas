@@ -1,0 +1,33 @@
+# Audemars Piguet Royal Oak 15202BA. Numbers measured on European Watch 67616, image 1 (watches/107).
+watch: 107
+mm: 3.77
+colours: {gold: '#efd896', edge: '#f6e7b8', gold_dark: '#8f6d2a', screw: '#e6e8ea', slot: '#70757b', print: '#e9edf3', lume: '#f6f3e8'}
+ring:
+  from: European Watch 67616, image 1
+  layers:
+  - {corners: &c [[28.9, -69.9], [69.9, -28.9], [69.9, 28.9], [28.9, 69.9], [-28.9, 69.9], [-69.9, 28.9], [-69.9, -28.9], [-28.9, -69.9]], bulge: 72.7, fill: edge, line: [ink, 1.6]}
+  - {corners: [[27.2, -65.1], [65.1, -27.2], [65.1, 27.2], [27.2, 65.1], [-27.2, 65.1], [-65.1, 27.2], [-65.1, -27.2], [-27.2, -65.1]], bulge: 67.6, fill: gold, line: [ink, 1], corner_lines: .9}
+  edge: smooth
+  scale: none
+  screws: {count: 8, first: 22.5, at: 64.1, size: 3.9, head: six-sided, slot: along, slot_length: 6.2, slot_width: 1.2, slot_colour: slot, fill: screw, line: [ink, 1]}
+track:
+  from: European Watch 67616, image 1
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 46.2, to: 48.6, width: .5, fill: print, line: none}
+markers:
+  from: European Watch 67616, image 1
+  each: {shape: bar, ends: round, from: 31.6, to: 48.9, width: 2.8, fill: gold, line: [ink, .5], strip: {side: .65, end: .7, fill: lume}}
+  except:
+    12: {width: 2.6, double: 3.1}
+    3: none
+hands:
+  from: European Watch 67616, image 1
+  time: 10:08:20
+  seconds: none
+  order: [hour, minute]
+  hour: &h {shape: baton, ends: round, start: 5, length: 29.7, width: 3.1, tail: 0, neck: {to: 6, width: 1.1}, fill: gold, line: [ink, .55], strip: {from: 5.8, to: 28.9, width: 1.7, ends: round, fill: lume}}
+  minute: {shape: baton, ends: round, start: 5, length: 46.8, width: 2.8, tail: 0, neck: {to: 6, width: 1.1}, fill: gold, line: [ink, .55], strip: {from: 5.8, to: 46, width: 1.4, ends: round, fill: lume}}
+  hub:
+  - {r: 3.2, fill: gold, line: [ink, .7]}
+  - {r: 1.1, fill: gold_dark, line: none}

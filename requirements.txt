@@ -2,3 +2,4 @@ shapely
 svgelements
 cairosvg
 pillow
+pyyaml

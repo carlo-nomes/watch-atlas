@@ -87,7 +87,7 @@ sym=lambda L:L+[(-r,x) for r,x in L[::-1]]
 o.append(hand(52,sym([(.3,-4.4),(.3,6),(.12,13.4)]),K,100,cy,.2))
 o.append(f'<circle cx="100" cy="{cy}" r="1.25" fill="{K}"/>')
 # slim black leaf hands
-HA,MA=302,48
+HA,MA=304,48
 o.append(hand(HA,sym([(.45,1.5),(.75,6),(1.25,13),(1.1,20),(.6,28),(.1,34.6)]),'#26272c'))
 o.append(hand(MA,sym([(.45,1.5),(.7,8),(1.05,18),(.95,28),(.5,39),(.1,47.6)]),'#26272c'))
 o.append(f'<circle cx="100" cy="140" r="2.8" fill="#26272c" stroke="{INK}" stroke-width=".7"/>')
