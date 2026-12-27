@@ -1,0 +1,33 @@
+{
+ "slug": "vostok",
+ "name": "Vostok",
+ "founded": "1942",
+ "founded_note": "The factory was moved from Moscow in 1941. It took the name Vostok in 1969.",
+ "founder": "",
+ "place": "Chistopol, Soviet Union (now Russia)",
+ "now": "Still makes watches in Chistopol, Russia.",
+ "story": "In 1941 the Soviet Union moved watch factories away from Moscow because of the German advance. One ended up in Chistopol in Tatarstan. In 1965 the factory became an official supplier to the defence ministry and brought out the Komandirskie, the commander's watch. The Amphibia for navy divers followed in 1967. Two years later the factory took the name Vostok, after one of its own watches. It passed into private hands in 1993 and went bankrupt in 2010, but new companies carried on the work. The factory still makes its own movements. The Amphibia costs very little for a dive watch and has fans far outside Russia.",
+ "known": [
+  "Amphibia: an arrow for the hour hand and a plain pencil shape for the minute hand, on many models.",
+  "Amphibia: a steel turning ring with painted marks and often small cut-outs around the edge.",
+  "Some Amphibia dials carry a picture, such as a scuba diver or a ship's wheel."
+ ],
+ "sources": [
+  {
+   "title": "Teddy Baldassarre, 2026: Vostok Amphibia review",
+   "url": "https://teddybaldassarre.com/en-int/blogs/watches/vostok-amphibia-review"
+  },
+  {
+   "title": "Wikipedia: Vostok watches",
+   "url": "https://en.wikipedia.org/wiki/Vostok_watches"
+  },
+  {
+   "title": "Brandmine, 2026: Vostok",
+   "url": "https://brandmine.pages.dev/brands/vostok/"
+  }
+ ],
+ "uncertain": [
+  "Sources differ on whether the factory should be counted from 1941 or 1942."
+ ],
+ "checked": true
+}

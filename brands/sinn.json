@@ -1,0 +1,35 @@
+{
+ "slug": "sinn",
+ "name": "Sinn",
+ "founded": "1961",
+ "founded_note": "",
+ "founder": "Helmut Sinn",
+ "place": "Frankfurt am Main, Germany",
+ "now": "Still in Frankfurt, owned and run by the engineer Lothar Schmidt.",
+ "story": "Helmut Sinn had been a military pilot in the Second World War and later taught pilots to fly by instruments. In 1961 he started a firm in Frankfurt for cockpit clocks and pilot's stopwatches. He sold straight to customers, without shops in between. In 1985 a Sinn watch flew on a Spacelab mission with the astronaut Reinhard Furrer. The engineer Lothar Schmidt, who had worked at IWC, bought the company in 1994. He turned it towards technical solutions: hardened steel that resists scratches, dry gas inside against fog, and cases of the steel used for German submarines. Helmut Sinn died in 2018 at the age of 101. The firm still makes mainly tool watches for pilots, divers and rescue workers.",
+ "known": [
+  "103: a black turning ring with a toothed edge, three small dials, and day and date in one white frame at 3.",
+  "U1 dive watch: a plain steel case with the crown at 4 instead of 3.",
+  "U1 dive watch: wide, flat, block-shaped hands and hour markers that look like toy bricks."
+ ],
+ "sources": [
+  {
+   "title": "Sinn: about us",
+   "url": "https://www.sinn.de/en/our-world/about-us/"
+  },
+  {
+   "title": "WatchTime Germany, 2026: Sinn at Watches and Wonders",
+   "url": "https://www.watchtime.net/brands/deutsche-uhrenhersteller/sinn-2026-erstmals-auf-der-watches-and-wonders"
+  },
+  {
+   "title": "Wikipedia: Sinn",
+   "url": "https://en.wikipedia.org/wiki/Sinn_(watchmaker)"
+  },
+  {
+   "title": "Worn & Wound: the Sinn U1 S E",
+   "url": "https://wornandwound.com/review/sinn-u1-s-e-review/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

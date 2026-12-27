@@ -1,0 +1,35 @@
+{
+ "slug": "tissot",
+ "name": "Tissot",
+ "founded": "1853",
+ "founded_note": "",
+ "founder": "Charles-Félicien Tissot and his son Charles-Émile Tissot",
+ "place": "Le Locle, Switzerland",
+ "now": "Still in Le Locle and owned by the Swatch Group.",
+ "story": "Charles-Félicien Tissot and his son Charles-Émile opened a watch business in Le Locle in 1853. Russia became an important market. In 1917 the firm began to make its watches in its own factory. In 1930 it joined forces with Omega in a group that, after a merger in 1983, grew into the Swatch Group. The family stayed involved until 1971. Tissot liked to try things: a watch against magnetism around 1930, a plastic movement in 1971, a case of granite in 1985 and the T-Touch in 1999, whose glass reacts to a finger. The PRX, a flat steel watch from 1978, returned in 2021 and became one of its best-known models.",
+ "known": [
+  "PRX: a flat steel barrel case with straight ends that runs into a wide, flat bracelet.",
+  "T-Touch: broad hands above a small digital screen, on a glass that you tap.",
+  "Navigator: city names that spread out from the centre of the dial like spokes."
+ ],
+ "sources": [
+  {
+   "title": "Historical Dictionary of Switzerland: Tissot",
+   "url": "https://hls-dhs-dss.ch/de/articles/041957/"
+  },
+  {
+   "title": "Wikipedia: Tissot",
+   "url": "https://en.wikipedia.org/wiki/Tissot"
+  },
+  {
+   "title": "WatchTime Germany: five facts about Tissot",
+   "url": "https://www.watchtime.net/brands/eta-uhrwerke/5-fakten-ueber-tissot"
+  },
+  {
+   "title": "Time+Tide: the Tissot T-Touch Expert Solar",
+   "url": "https://timeandtidewatches.com/in-depth-the-tissot-t-touch-expert-solar/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

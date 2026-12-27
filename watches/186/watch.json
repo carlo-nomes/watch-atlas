@@ -141,7 +141,7 @@
   "band": "leather",
   "band_colour": "brown",
   "movement": "hand-wound",
-  "country": "Switzerland"
+  "country": "United States"
  },
  "specs": {
   "width_mm": {
@@ -171,7 +171,7 @@
    "src": 1
   }
  },
- "story": "Albert Wittnauer, a Swiss immigrant, set up his firm in New York in 1885. For years it imported Swiss watches, and Longines bought it in the 1950s. The 242T of the 1960s is one of its best known stopwatches. The inside is the Valjoux 72, a movement that many good stopwatches of the time shared. The dial is what sets it apart. Its edge counts the minute in hundredths instead of seconds, while the inner circle of dots has the usual 60 steps. The watch is often said to have been tested by NASA for space flight, when Omega won. That seems to be wrong. A Fratello writer saw the letter from Longines-Wittnauer, and it named another model, the 235T. A rare version has a white dial and a speed scale.",
+ "story": "Albert Wittnauer, a Swiss immigrant, set up his firm in New York in 1885. For years it imported Swiss watches. In 1936 the family sold it, and it became Longines-Wittnauer, which sold Longines watches in America. The 242T of the 1960s is one of its best known stopwatches. The inside is the Valjoux 72, a movement that many good stopwatches of the time shared. The dial is what sets it apart. Its edge counts the minute in hundredths instead of seconds, while the inner circle of dots has the usual 60 steps. The watch is often said to have been tested by NASA for space flight, when Omega won. That seems to be wrong. A Fratello writer saw the letter from Longines-Wittnauer, and it named another model, the 235T. A rare version has a white dial and a speed scale.",
  "lookalikes": [
   {
    "id": 2,
@@ -231,6 +231,14 @@
   {
    "title": "Fratello: Wittnauer 242T chronograph, with size, scales and price",
    "url": "https://www.fratellowatches.com/tbt-wittnauer-242t-chronograph/"
+  },
+  {
+   "title": "Times Ticking: the Longines-Wittnauer partnership, with the owners",
+   "url": "https://www.timesticking.com/what-was-the-longines-wittnauer-partnership"
+  },
+  {
+   "title": "Vintage Watch Inc: Wittnauer history, with the sale of 1936",
+   "url": "https://vintagewatchinc.com/wittnauer/"
   }
  ],
  "review": {
@@ -240,7 +248,7 @@
    "Fratello says the 235T was the Wittnauer that NASA tested, after seeing the letter. Older pages, such as Gear Patrol and Analog Shift, still name the 242T.",
    "The exact first year was not found. Sources say about 1960 to the middle of the 1960s.",
    "Most sources give 38 mm for the width, Gear Patrol 39 mm.",
-   "The year in which Longines bought the firm is given as 1950 or only as the 1950s.",
+   "Many pages say that Longines bought the firm in 1950. Others say that the family sold it to another American company in 1936 and that Westinghouse bought it in 1969, so the page no longer names Longines as owner.",
    "The crown of the drawn watch has no emblem. Fratello and the guide of Analog Shift say the original crown is signed, so this one is probably a replacement.",
    "Craft & Tailored says the firm was founded in 1885. Analog Shift says Albert Wittnauer took over a family business in the 1880s."
   ],

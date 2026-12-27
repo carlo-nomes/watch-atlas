@@ -1,0 +1,31 @@
+{
+ "slug": "swatch",
+ "name": "Swatch",
+ "founded": "1983",
+ "founded_note": "",
+ "founder": "Ernst Thomke, Elmar Mock and Jacques Müller developed the watch",
+ "place": "Switzerland; first shown in Zürich",
+ "now": "Based in Biel/Bienne, Switzerland, as part of the Swatch Group.",
+ "story": "Around 1980 cheap quartz watches from Asia had pushed Swiss makers close to collapse. Ernst Thomke, head of a movement maker, wanted an answer. His engineers Elmar Mock and Jacques Müller built a plastic watch with 51 parts where 91 were usual. Twelve models went on sale in Zürich on 1 March 1983 for about 50 francs. New colours and patterns kept coming, and artists such as Keith Haring designed some. People began to collect them. By 1992 a hundred million had been made. The adviser Nicolas Hayek took control of its parent company in 1985, which has carried the watch's name since 1998. In 2022 the MoonSwatch, made with Omega, drew long lines at shops.",
+ "known": [
+  "A light plastic case and a plastic strap that flow into each other, often in one colour.",
+  "No lugs: the strap hooks into the case with teeth, like a hinge.",
+  "Bright colours and printed pictures on dial and strap that change with every model, while the shape stays the same."
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Swatch",
+   "url": "https://en.wikipedia.org/wiki/Swatch"
+  },
+  {
+   "title": "Highsnobiety: history of Swatch",
+   "url": "https://highsnobiety.com/p/swatch-watches-history"
+  },
+  {
+   "title": "Wikipedia: The Swatch Group",
+   "url": "https://en.wikipedia.org/wiki/The_Swatch_Group"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "stowa",
+ "name": "Stowa",
+ "founded": "1927",
+ "founded_note": "",
+ "founder": "Walter Storz",
+ "place": "Hornberg, Germany",
+ "now": "Based in Pforzheim, Germany, and part of the Tempus Arte group.",
+ "story": "Walter Storz started the firm in Hornberg in the Black Forest in 1927 and made the name from the first letters of his own. In 1935 it moved to Pforzheim. In the late 1930s it sold plain watches in the spirit of the Bauhaus design school. From 1939 it was one of five makers of large observer's watches for the German air force. A bombing raid destroyed the factory in February 1945, and production went on in Rheinfelden. The founder's son sold the brand to the watchmaker Jörg Schauer in 1996. Schauer brought back the old designs and sold them directly to buyers. Stowa joined the Tempus Arte group in 2021 and returned to Pforzheim in 2023.",
+ "known": [
+  "Flieger: a black dial with white numerals and a triangle with two dots at 12, often without any name.",
+  "Marine: a white dial with blue hands, on many versions with black Roman numerals.",
+  "Antea: a very plain light dial with angular numerals, blue stick hands and long, straight lugs."
+ ],
+ "sources": [
+  {
+   "title": "Stowa: history since 1927",
+   "url": "https://www.stowa.de/history-since-1927"
+  },
+  {
+   "title": "Wikipedia: Stowa",
+   "url": "https://en.wikipedia.org/wiki/Stowa"
+  },
+  {
+   "title": "Oracle Time: history of Stowa",
+   "url": "https://oracleoftime.com/history-of-stowa-german-watchmaker/"
+  },
+  {
+   "title": "Worn & Wound: the Stowa Antea KS",
+   "url": "https://wornandwound.com/review/stowa-antea-ks-review/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}
