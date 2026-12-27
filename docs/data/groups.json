@@ -1,7 +1,7 @@
 [
 {"slug": "top-100", "kind": "list", "section": "Lists", "name": "Top 100 most iconic watches", "text": "An editorial ranking of the hundred watches that shaped how watches look.", "ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]},
 {"slug": "c-space", "kind": "collection", "section": "Collections", "name": "Worn in space", "text": "", "ids": [2, 78, 98]},
-{"slug": "c-genta", "kind": "collection", "section": "Collections", "name": "Designed by Gérald Genta", "text": "", "ids": [4, 5, 52, 83, 94, 107, 160]},
+{"slug": "c-genta", "kind": "collection", "section": "Collections", "name": "Designed by Gérald Genta", "text": "", "ids": [4, 5, 52, 83, 94, 107, 127, 160]},
 {"slug": "c-first-of-kind", "kind": "collection", "section": "Collections", "name": "A recognised first of its kind", "text": "", "ids": [4, 8, 13, 14, 17, 21, 28, 32, 37, 47, 51, 68, 86, 101, 104, 109, 110, 117, 174, 175]},
 {"slug": "c-military-issue", "kind": "collection", "section": "Collections", "name": "Issued to armed forces", "text": "", "ids": [18, 26, 35, 39, 43, 55, 87, 91, 97, 98, 114, 125, 187, 192, 193, 194]},
 {"slug": "c-screen", "kind": "collection", "section": "Collections", "name": "Famous on screen", "text": "", "ids": [1, 21, 26, 45, 47, 97, 99, 118, 193]},

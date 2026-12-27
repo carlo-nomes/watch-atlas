@@ -8,7 +8,9 @@
  "type": "dress",
  "tagline": "A gold ring with the name on it twice",
  "family": "",
- "collections": [],
+ "collections": [
+  "genta"
+ ],
  "version": "Reference BB 33 GL, the 33 mm model in yellow gold: black dial with a 12, a 6 and gold lines, date at 3, quartz, black leather strap.",
  "drawn": {
   "what": "ref. BB 33 GL, yellow gold, quartz with date",
