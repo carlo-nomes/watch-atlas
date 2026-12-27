@@ -81,12 +81,12 @@
   },
   {
    "name": "Hour hand",
-   "text": "A broad blade, widest near the middle of the dial and sharply pointed, with luminous filling. It just reaches the ring of dots.",
+   "text": "A broad blade, widest near the middle of the dial and sharply pointed, with luminous filling. It ends just short of the ring of dots.",
    "at": null
   },
   {
    "name": "Minute hand",
-   "text": "The same shape, longer and slimmer. It ends near the bars.",
+   "text": "The same shape, longer and slimmer. It ends near the outer end of the bars.",
    "at": null
   },
   {
@@ -148,7 +148,7 @@
   "water_resistance_m": {
    "v": 100,
    "src": 1,
-   "note": "WatchPool writes 600 m, which does not fit a simple watch of this period."
+   "note": "Revolution gives this for the KonTiki in general, not for one reference. WatchPool writes 600 m, which does not fit a simple watch of this period."
   },
   "movement": {
    "v": "Automatic, Eterna calibre 1414UD",
@@ -168,7 +168,7 @@
    "src": 2
   }
  },
- "story": "In 1947 Thor Heyerdahl and five companions sailed a balsa raft called Kon-Tiki from Peru towards Polynesia. After 101 days it struck the reef of Raroia, and everyone reached land. The crew wore Eterna watches. Eleven years later Eterna used the name for a new sturdy automatic. The first version had a black dial with four oversized triangles, easy to read in the dark. The movement ran on Eterna's own automatic calibre. Soon the name covered many different watches: silver dials, date windows, slim markers and versions for women. The Super-KonTiki, a true dive watch with a turning ring, came next. Sources place it between 1959 and 1962. The first dial, with a numeral in each triangle, remains the easiest KonTiki to recognise.",
+ "story": "In 1947 Thor Heyerdahl and five companions sailed a balsa raft called Kon-Tiki from Peru towards Polynesia. After 101 days it struck the reef of Raroia, and everyone reached land. The crew wore Eterna watches. Eleven years later Eterna used the name for a new sturdy automatic. The first version had a black dial with four oversized triangles, easy to read in the dark. Inside was Eterna's own automatic calibre. Soon the name covered many different watches: silver dials, date windows, slim markers and versions for women. The Super-KonTiki, a true dive watch with a turning ring, came next. Revolution dates it to 1959, Phillips to 1962. The first dial, with a numeral in each triangle, remains the easiest KonTiki to recognise.",
  "lookalikes": [
   {
    "id": 124,
@@ -193,7 +193,7 @@
  ],
  "price": {
   "range": "from about €700",
-  "covers": "A 130 T with the plainer silver dial had a highest bid of €680 on Catawiki, and a shop asked 1,500 US dollars for another. No sale price was found for the black dial with triangles, which dealers call very rare.",
+  "covers": "A 130 T with the plainer silver dial sold for €680 on Catawiki, and a shop asked 1,500 US dollars for another, now sold. No sale price was found for the black dial with triangles, which one dealer calls extremely rare.",
   "link": "https://www.catawiki.com/de/l/102076625-eterna-matic-kontiki-130t-130t-1958",
   "date": "2026-12",
   "estimate": true
@@ -219,19 +219,28 @@
   {
    "title": "Phillips: Eterna Super-KonTiki 130 PTX/1, with notes on the model",
    "url": "https://www.phillips.com/detail/eterna/122011"
+  },
+  {
+   "title": "Coronet: the story of the Eterna KonTiki",
+   "url": "https://www.coronet.org/new-long-reads/the-story-of-the-eterna-kontiki"
+  },
+  {
+   "title": "World History Encyclopedia: Kon-Tiki expedition",
+   "url": "https://www.worldhistory.org/Kon-Tiki_Expedition/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side after WatchPool's photos of a reference 130 T with the same dial design. The side photo is taken from below.",
-  "facts": "History, year and 100 m from Revolution. Reference, size, calibre and glass from WatchPool. Length from Catawiki.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "History and year from Revolution, checked against Coronet and Phillips. The voyage from World History Encyclopedia. Reference, size, calibre and glass from WatchPool. Length from Catawiki.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The straight photo is captioned only with the model and 1958, so the reference 130 T is taken from a second watch with the same dial design.",
    "The two black watches differ: one has silver markers and no model name on the dial, the other has gold-coloured markers and the word KonTiki.",
-   "The first Super-KonTiki is dated 1959, 1960 or 1962, depending on the source.",
-   "The list called this a dive watch. The first version has no dive scale, so it is filed under everyday."
+   "The list called this a dive watch. The first version has no dive scale, so it is filed under everyday.",
+   "The first Super-KonTiki is dated 1959 by Revolution and 1962 by Phillips.",
+   "Coronet gives the first reference as 130TT, not 130 T."
   ]
  }
 }

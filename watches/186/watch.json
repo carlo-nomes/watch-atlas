@@ -61,12 +61,12 @@
   },
   {
    "name": "Hour dots",
-   "text": "Twelve round cream dots on the inner side of the numbers. Those at 12, 3, 6 and 9 are a little larger.",
+   "text": "Twelve round cream dots just inside the lines, in the gaps between the numbers. Only the one at 12 sits lower, under the 100. Those at 12, 3, 6 and 9 are a little larger.",
    "at": null
   },
   {
    "name": "Dotted circle",
-   "text": "A ring of 60 fine white dots halfway to the centre, with a bigger dot every five minutes. The small dials cut into it.",
+   "text": "A ring of 60 fine white dots about two thirds of the way out from the centre, with a bigger dot every five minutes. The small dials cut into it.",
    "at": null
   },
   {
@@ -147,7 +147,7 @@
   "width_mm": {
    "v": 38,
    "src": 1,
-   "note": "Gear Patrol gives 39 mm."
+   "note": "Antiquorum and Fratello also give 38 mm. Gear Patrol gives 39 mm."
   },
   "thickness_mm": {
    "v": 13,
@@ -171,7 +171,7 @@
    "src": 1
   }
  },
- "story": "Albert Wittnauer, a Swiss immigrant, set up his firm in New York in 1885. For years it imported Swiss watches, and Longines bought it in the 1950s. The 242T of the 1960s is its best known stopwatch. The inside is the Valjoux 72, a movement that many good stopwatches of the time shared. The dial is what sets it apart. Its edge counts the minute in hundredths, which makes sums easier in a laboratory or a factory. The watch is often said to have been tested by NASA for space flight, when Omega won. There is no firm proof. Gear Patrol names the 235T as another candidate, and Loupe This knows of no surviving papers. A rare version has a white dial and a speed scale.",
+ "story": "Albert Wittnauer, a Swiss immigrant, set up his firm in New York in 1885. For years it imported Swiss watches, and Longines bought it in the 1950s. The 242T of the 1960s is one of its best known stopwatches. The inside is the Valjoux 72, a movement that many good stopwatches of the time shared. The dial is what sets it apart. Its edge counts the minute in hundredths instead of seconds, while the inner circle of dots has the usual 60 steps. The watch is often said to have been tested by NASA for space flight, when Omega won. That seems to be wrong. A Fratello writer saw the letter from Longines-Wittnauer, and it named another model, the 235T. A rare version has a white dial and a speed scale.",
  "lookalikes": [
   {
    "id": 2,
@@ -193,7 +193,7 @@
  ],
  "price": {
   "range": "about €3,500 to €6,500",
-  "covers": "Pre-owned. Loupe This put 4,000 to 6,000 US dollars on one from the middle of the 1960s, and Craft & Tailored asked 7,250. Antiquorum sold one for 2,125 US dollars in 2014. Euros are a rough conversion.",
+  "covers": "Pre-owned. Loupe This put 4,000 to 6,000 US dollars on one from the middle of the 1960s, and Craft & Tailored asked 7,250. Fratello also names 4,000 to 6,000. Antiquorum sold one for 2,125 US dollars in 2014. Euros are a rough conversion.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://loupethis.com/auctions/wittnauer-professional-chronograph-242t-black-dial"
@@ -223,20 +223,29 @@
   {
    "title": "Gear Patrol: this chronograph watch almost went to the moon",
    "url": "https://gearpatrol.com/2019/06/04/this-chronograph-watch-almost-went-to-the-moon/"
+  },
+  {
+   "title": "Fratello: the other NASA-tested watches, on the 235T and the 242T",
+   "url": "https://www.fratellowatches.com/the-other-nasa-tested-watches/"
+  },
+  {
+   "title": "Fratello: Wittnauer 242T chronograph, with size, scales and price",
+   "url": "https://www.fratellowatches.com/tbt-wittnauer-242t-chronograph/"
   }
  ],
  "review": {
   "views": "Back after a straight photo of the drawn watch, sides after two angled photos of it (Analog Shift). No exact side photo was found.",
-  "facts": "Size and movement from Analog Shift and Antiquorum, history from Craft & Tailored, Gear Patrol and Loupe This.",
+  "facts": "Size and movement from Analog Shift, Antiquorum and Fratello, history from Craft & Tailored and Analog Shift, the NASA test from Fratello.",
   "open": [
-   "Whether NASA ever tested this model is not known. Sources call it a rumour or say another Wittnauer may have been the one.",
+   "Fratello says the 235T was the Wittnauer that NASA tested, after seeing the letter. Older pages, such as Gear Patrol and Analog Shift, still name the 242T.",
    "The exact first year was not found. Sources say about 1960 to the middle of the 1960s.",
-   "Sources give 38 or 39 mm for the width.",
+   "Most sources give 38 mm for the width, Gear Patrol 39 mm.",
    "The year in which Longines bought the firm is given as 1950 or only as the 1950s.",
-   "The crown of the drawn watch has no emblem. Analog Shift's guide says the original crown is signed."
+   "The crown of the drawn watch has no emblem. Fratello and the guide of Analog Shift say the original crown is signed, so this one is probably a replacement.",
+   "Craft & Tailored says the firm was founded in 1885. Analog Shift says Albert Wittnauer took over a family business in the 1880s."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

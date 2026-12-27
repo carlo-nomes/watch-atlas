@@ -23,7 +23,7 @@
  "facts": {
   "ring": "Narrow, smooth polished steel, no scale",
   "markers": "Thin gold-coloured Arabic numerals, 3 and 9 left out",
-  "hands": "Slim dark leaf-shaped hands, thin stopwatch hand, thin date hand with a red tip",
+  "hands": "Slim polished steel leaf-shaped hands that look dark in some light, thin stopwatch hand, thin date hand with a red tip",
   "small_dials": "Two: seconds at 9, 45 minutes at 3",
   "date": "1 to 31 at the edge, shown by a hand. Month under 12, weekday above 6",
   "crown_buttons": "Ridged crown at 3, rectangular pushers at 2 and 4, three tiny buttons for the calendar"
@@ -76,17 +76,17 @@
   },
   {
    "name": "Small dial at 9",
-   "text": "A slightly lower circle with fine rings in it and thin gold-coloured lines. It carries 60, 15, 30 and 45. A thin dark hand shows the seconds.",
+   "text": "A slightly lower circle with fine rings in it and thin gold-coloured lines. It carries 60, 15, 30 and 45. A thin steel hand shows the seconds.",
    "at": null
   },
   {
    "name": "Small dial at 3",
-   "text": "The same size, with 45 at the top, 15 at the lower right and 30 at the lower left. A small dark leaf-shaped hand counts up to 45 minutes.",
+   "text": "The same size, with 45 at the top, 15 at the lower right and 30 at the lower left. A small steel leaf-shaped hand counts up to 45 minutes.",
    "at": null
   },
   {
    "name": "Hour and minute hand",
-   "text": "Slim dark steel leaves with a wide belly close to the centre and a needle tip. The hour hand ends at the inner side of the numerals, the minute hand at the minute scale.",
+   "text": "Slim polished steel leaves, dark or bright depending on the light, with a wide belly close to the centre and a needle tip. The hour hand ends at the inner side of the numerals, the minute hand at the minute scale.",
    "at": null
   },
   {
@@ -96,7 +96,7 @@
   },
   {
    "name": "Date hand",
-   "text": "A thin dark needle with a small red triangle at its tip. It ends at the inner edge of the black ring.",
+   "text": "A thin steel needle with a small red triangle at its tip. It ends at the inner edge of the black ring.",
    "at": null
   },
   {
@@ -168,10 +168,10 @@
   "made": {
    "v": "The drawn watch dates from the 1940s. The model came out in 1942",
    "src": 1,
-   "note": "Phillips says 1943."
+   "note": "Angelus itself says 1942. Phillips says 1943."
   }
  },
- "story": "Angelus was founded in Le Locle in 1891 by the Stolz brothers and later made its own movements. In the 1940s it joined two useful things on one dial: a stopwatch and a full calendar. Several writers call it the first stopwatch wristwatch with a calendar made in series. Phillips is more careful and calls it one of the first. The date is not in a window but on a ring around the dial, where a hand with a red tip points to it. The calendar does not know how long a month is, so the owner corrects it with tiny buttons in the case. At first the name was also written Chronodate. Fratello says it was made for about ten years. A more luxurious version with a moon display and a large date came next, and the old name Angelus was revived much later.",
+ "story": "Angelus was founded in Le Locle in 1891 by the Stolz brothers and later made its own movements. In the 1940s it joined two useful things on one dial: a stopwatch and a full calendar. Several writers call it the first stopwatch wristwatch with a calendar made in series. Phillips is more careful and calls it one of the first. The date is not in a window but on a ring around the dial, where a hand with a red tip points to it. The calendar does not know how long a month is, so the owner corrects it with tiny buttons in the case. At first the name was also written Chronodate. Fratello says it was made for about ten years. The Chrono-Datoluxe of 1948 added a moon display and a large date, and the old name Angelus was revived much later.",
  "lookalikes": [
   {
    "id": 84,
@@ -193,7 +193,8 @@
  "also_similar": [
   "Angelus Chronodato in gold or gold-plated",
   "Angelus Chrono-Datoluxe with moon display and large date",
-  "Angelus Chronodato with light dial"
+  "Angelus Chronodato with light dial",
+  "Angelus Chronodate of 2022, a modern version"
  ],
  "price": {
   "range": "about €1,500 to €12,000",
@@ -227,19 +228,22 @@
   {
    "title": "Chronopedia: Angelus Chronodate",
    "url": "https://chronopedia.club/Angelus_Chronodate"
+  },
+  {
+   "title": "Angelus: history of the brand, with the Chronodate of 1942 and the Chrono-Datoluxe of 1948",
+   "url": "https://angelus-watches.com/history"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side after straight photos of the drawn watch.",
-  "facts": "Size, movement and date from Analog:Shift. Thickness, calendar buttons and the length of production from Fratello. Prices from Phillips and Fratello.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, movement and date from Analog:Shift. Thickness, movement, calendar buttons and the length of production from Fratello. The years 1942 and 1948 from Angelus. Prices from Phillips and Fratello.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "Analog:Shift, Fratello, Gear Patrol and Chronopedia say 1942, Phillips says 1943.",
    "Whether it was the first stopwatch wristwatch with a calendar made in series is not certain. Phillips calls it one of the first.",
    "The dealer calls the dial grey. On the straight photo it looks grey-brown. We do not know how dark it was when new.",
-   "The strap is modern."
+   "The strap is modern. The dealer calls it blue, on the straight photo it looks black."
   ]
  }
 }

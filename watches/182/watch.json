@@ -154,7 +154,7 @@
   "width_mm": {
    "v": 42,
    "src": 1,
-   "note": "The text on the same page says 43 mm, and an auction house lists 44 mm for a Searambler."
+   "note": "The text on the same page says 43 mm, which also fits what Gear Patrol says about the new version. An auction house lists 44 mm for a Searambler."
   },
   "movement": {
    "v": "Hand-wound, calibre 287, based on Eberhard 310-82, with a column wheel",
@@ -232,14 +232,15 @@
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Side after a straight photo of the crown side of the drawn watch. Back after a photo of a black Sharkhunter of the same model, turned and slightly tilted.",
-  "facts": "Reference and size from Analog:Shift. The movement from SJX and Chronopedia. The year 1969 from three sources. The number made from Chronopedia.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Checked against close photos of the drawn watch. Reference and size from Analog:Shift. The movement from SJX, Chronopedia and an auction listing. The year 1969 from three sources. The number made from Chronopedia.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The width is given as 42, 43 and 44 mm.",
    "How many were made is not known. Chronopedia speaks of hundreds, Hairspring of 300 with an orange dial.",
    "The back was seen on a Sharkhunter, not on an orange one.",
-   "No source gave the thickness or the depth rating of the first version. The re-edition is rated for 200 metres."
+   "No source gave the thickness or the depth rating of the first version. The re-edition is rated for 200 metres.",
+   "No sale of an old T.Graph with a public price was found. The price rests on one asking price from about 2019."
   ]
  }
 }

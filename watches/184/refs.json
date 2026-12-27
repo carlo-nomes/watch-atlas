@@ -48,7 +48,7 @@
   "date_ring": "#23262a",
   "date_numbers": "#8f9294",
   "numerals": "#cdb377",
-  "hands": "#33353a",
+  "hands": "#8b8e92",
   "red": "#d8202a",
   "windows": "#17181a",
   "window_text": "#e6e3dc",
@@ -69,6 +69,7 @@
   "The small dial at 3 counts to 45 minutes, not 30.",
   "The brown specks are age: leave them out or keep them very light.",
   "The date ring lies under the curved glass edge and looks blurred in the straight photo. Use the wrist photo for its numbers.",
-  "31 dates share the circle, so they do not line up with the minute lines."
+  "31 dates share the circle, so they do not line up with the minute lines.",
+  "The hands are polished steel. They look black in the straight photo and white in the wrist photo."
  ]
 }

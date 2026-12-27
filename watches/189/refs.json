@@ -52,7 +52,7 @@
   "strap": "#141416"
  },
  "measures": {
-  "width_mm": 38,
+  "width_mm": "36 to 38",
   "battery_lids": 2,
   "pits_per_lid": 2
  },

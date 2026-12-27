@@ -9,21 +9,21 @@
  "tagline": "A barrel of steel for 750 metres",
  "family": "sea-wolf",
  "collections": [],
- "version": "Super Sea Wolf of the 1970s: steel, 43 mm, black dial with a date and pale steel hands, black ring, automatic calibre 72 B, steel bracelet. Other versions of the same case have an orange minute hand or show the weekday too.",
+ "version": "Super Sea Wolf, reference 722.936, 1970s: steel, 43 mm, black dial with orange-framed blocks, a date and an orange minute hand, black bakelite ring, automatic calibre 72 B, steel Zodiac bracelet. Another version of the same case also shows the weekday.",
  "drawn": {
-  "what": "steel, black dial, date, steel hands",
+  "what": "ref. 722.936, orange minute hand",
   "when": "1970s"
  },
- "summary": "A big steel dive watch of 43 mm with a barrel-shaped case that swallows the lugs. The black turning ring carries only the numbers 15, 30 and 45. Inside it stands a second, polished steel ring with many flat sides, like a large nut, that holds the glass. The black dial has big square blocks of glow paint, aged to orange-cream, with double-sized ones at 12, 6 and 9. The date at 3 has a raised steel frame. Under the centre the dial says 75 ATM, which stands for 750 metres.",
+ "summary": "A big steel dive watch of 43 mm with a barrel-shaped case that swallows the lugs. The black turning ring carries only the numbers 15, 30 and 45. Inside it stands a second, polished steel ring with many flat sides, like a large nut, that holds the glass. The black dial has big blocks of pale glow paint in orange frames, with larger ones at 12, 6 and 9. The minute hand is bright orange with a broad arrow-shaped tip. The date at 3 has a raised steel frame. Under the centre the dial says 75 ATM, which stands for 750 metres.",
  "identify": [
   "A polished steel ring with many flat sides between the glass and the black turning ring.",
   "A black ring with only 15, 30 and 45, and fine lines only from 0 to 15.",
-  "Large square glowing blocks at the hours and 75 ATM on the dial."
+  "An orange minute hand with a broad arrow-shaped tip, large blocks at the hours and 75 ATM on the dial."
  ],
  "facts": {
   "ring": "Black turning ring with 15, 30 and 45, a triangle at 12, and a steel edge with coarse teeth",
-  "markers": "Square blocks of aged glow paint, larger ones at 12, 6 and 9, a date at 3",
-  "hands": "Straight steel bars with a pale strip and short tails, thin seconds hand",
+  "markers": "Blocks of pale glow paint in orange frames, larger ones at 12, 6 and 9, a date at 3",
+  "hands": "Short dark-edged hour hand, orange minute hand with a broad arrow tip, thin seconds hand with a small pale block near its end",
   "small_dials": "None",
   "date": "At 3, black on cream, in a raised steel frame",
   "crown_buttons": "Ridged screw-down crown at 3 with a domed end, no guards"
@@ -36,12 +36,12 @@
   },
   {
    "name": "Ring",
-   "text": "A turning ring in shiny black with a steel edge underneath. The edge has coarse square teeth that stick out around it.",
+   "text": "A turning ring in shiny black bakelite, an early plastic, with a steel edge underneath. The edge has coarse square teeth that stick out around it.",
    "at": null
   },
   {
    "name": "Ring marks",
-   "text": "A cream triangle at 12 points inwards. Thin white lines stand at every five minutes, and short ones at every minute from 0 to 15. The numbers 15, 30 and 45 stand with their feet to the centre, so 30 is upside down.",
+   "text": "A pale green-white triangle at 12 points inwards. Thin white lines stand at every five minutes, and short ones at every minute from 0 to 15. The numbers 15, 30 and 45 stand with their feet to the centre, so 30 is upside down.",
    "at": null
   },
   {
@@ -66,22 +66,22 @@
   },
   {
    "name": "Hour blocks",
-   "text": "Upright blocks of orange-cream glow paint. Those at 12 and 6 are tall and wide, the one at 9 is wide and lies flat. The smaller ones at 1, 2, 4, 5, 7, 8, 10 and 11 turn with the dial.",
+   "text": "Upright blocks of pale green-cream glow paint, each in an orange frame. Those at 12 and 6 are tall and wide, the one at 9 is wide and lies flat. The smaller ones at 1, 2, 4, 5, 7, 8, 10 and 11 turn with the dial.",
    "at": null
   },
   {
    "name": "Hour hand",
-   "text": "A straight steel bar with a square end that gets a little wider outwards. Its outer half has a pale green-white strip. It reaches halfway and has a short wide tail.",
+   "text": "A short steel bar with a dark edge, a pale strip and a blunt pointed end. It reaches about halfway and has a short wide tail.",
    "at": null
   },
   {
    "name": "Minute hand",
-   "text": "The same shape, longer. It ends in the middle of the hour blocks. Its tail crosses that of the hour hand under the centre.",
+   "text": "Bright orange and much longer. A pale strip runs along the stem, and the end is a broad arrow-shaped blade filled with pale glow paint. It reaches the hour blocks and has a short orange tail.",
    "at": null
   },
   {
    "name": "Seconds hand",
-   "text": "A very thin steel needle with a flat, wider tail. It reaches the hour blocks.",
+   "text": "A very thin dark steel needle with a small upright block of glow paint just before its tip. It has a thin tail.",
    "at": null
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "name": "Lettering",
-   "text": "A round emblem with a cross stands under 12, then a bar for the maker name, then AUTOMATIC. Below the centre stand Super Sea Wolf in script and 75 ATM in pale orange capitals. SWISS T and < 25 mc follow the lower edge.",
+   "text": "A round emblem with a cross stands under 12, then a bar for the maker name, then AUTOMATIC. Below the centre stand Super Sea Wolf in script and 75 ATM in small pale capitals. SWISS T and < 25 mc follow the lower edge.",
    "at": null
   },
   {
@@ -101,12 +101,12 @@
   },
   {
    "name": "Bracelet",
-   "text": "Brushed steel, made of broad flat links. Two dark rectangular gaps sit side by side between each pair of links.",
+   "text": "Steel, in three columns: a broad middle row with a narrower rounded link on each side, set half a step apart. The Craft and Tailored page says it is the original Zodiac bracelet.",
    "at": null
   },
   {
    "name": "Join",
-   "text": "The bracelet starts straight from a slot in the top and bottom of the case. No lugs can be seen.",
+   "text": "The bracelet goes straight into a slot in the top and bottom of the case. No lugs can be seen.",
    "at": null
   }
  ],
@@ -125,7 +125,7 @@
   "dial_colour": "black",
   "ring": "dive-scale",
   "markers": "bars",
-  "hands": "baton",
+  "hands": "arrow",
   "small_dials": 0,
   "features": [
    "date",
@@ -141,7 +141,7 @@
  "specs": {
   "width_mm": {
    "v": 43,
-   "src": 1,
+   "src": 3,
    "note": "The version with weekday, 862.836, is listed as 44 mm."
   },
   "water_resistance_m": {
@@ -151,19 +151,23 @@
   },
   "movement": {
    "v": "Automatic, calibre 72 B, 17 jewels",
-   "src": 1
+   "src": 2
   },
   "made": {
    "v": "The drawn watch dates from the 1970s. The model came out in 1968",
-   "src": 1,
+   "src": 3,
    "note": "The year 1968 comes from WatchTime. Craft and Tailored says the early 1970s."
   },
   "glass": {
    "v": "Mineral glass",
-   "src": 1
+   "src": 3
+  },
+  "reference": {
+   "v": "722.936",
+   "src": 3
   }
  },
- "story": "The Sea Wolf of 1953 was one of the early watches made for divers. Fifteen years later Zodiac built a much tougher one beside it. WatchTime dates the Super Sea Wolf to 1968 and says it was aimed at professional divers. It was rated for 750 metres, far more than a diver with an air bottle needs. The heavy barrel case came from the case maker EPSA, known for its Super Compressor dive cases. The turning ring could be locked, so a bump under water would not change the time that a diver had left. Zodiac made it with several dials: black with steel hands, black with an orange minute hand, and one with the weekday next to the date. The brand returned to the design later with the Super Sea Wolf 68, which keeps the barrel case and is a little larger.",
+ "story": "The Sea Wolf of 1953 was one of the early watches made for divers. Fifteen years later Zodiac built a much tougher one beside it. WatchTime dates the Super Sea Wolf to 1968 and says it was aimed at professional divers. It was rated for 750 metres, far more than a diver needs. The heavy barrel case came from the case maker EPSA, known for its Super Compressor dive cases. The turning ring could be locked, so a bump under water would not change the time that a diver had left. Zodiac advertised its minute hand and markers in Blaze Orange, easy to see at any depth. One version also shows the weekday next to the date. The brand returned to the design later with the Super Sea Wolf 68, which keeps the barrel case, is 44 mm wide and is rated for 1,000 metres.",
  "lookalikes": [
   {
    "id": 95,
@@ -171,7 +175,7 @@
   },
   {
    "id": 97,
-   "differs": "The Amphibia is also a heavy barrel-shaped dive watch, but its ring is bare steel with cut-outs, its hour hand is an arrow and its seconds hand is red."
+   "differs": "The Amphibia is also a heavy barrel-shaped dive watch, but its ring is bare steel with cut-outs, its arrow is on the hour hand and its seconds hand is red."
   },
   {
    "id": 51,
@@ -183,21 +187,21 @@
   }
  ],
  "also_similar": [
-  "Zodiac Super Sea Wolf 722.936 with orange minute hand",
   "Zodiac Super Sea Wolf 862.836 with weekday",
+  "Zodiac Super Sea Wolf 722.937 and 722.938",
   "Zodiac Super Sea Wolf 68"
  ],
  "price": {
-  "range": "about €1,500 to €3,000",
-  "covers": "Vintage examples. Craft and Tailored listed one at 1,650 US dollars and Emmy Watch one at 3,000. Worn and Wound names 1,000 to 2,000. Taken as roughly the same in euros, not converted at an exact rate.",
-  "link": "https://www.emmywatch.com/?p=18063",
+  "range": "about €1,500 to €4,000",
+  "covers": "Vintage examples of this reference. Monaco Legend sold one for 3,750 euros, premium included. Craft and Tailored asked 1,650 US dollars for the drawn watch and Emmy Watch 3,000 for another. Dollars were not converted at an exact rate.",
+  "link": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-24/lot-71",
   "estimate": true,
   "date": "2026-12"
  },
  "photo": null,
  "sources": [
   {
-   "title": "Heritage Auctions 2020, lot 12123: Zodiac Super SeaWolf 75 ATM, 1970s, with a straight front photo",
+   "title": "Heritage Auctions 2020, lot 12123: Zodiac Super SeaWolf 75 ATM, 1970s, with replaced hands and another bracelet",
    "url": "https://jewelry.ha.com/itm/timepieces/zodiac-super-seawolf-75-atm-steel-automatic-circa-1970-s/a/21151-12123.s"
   },
   {
@@ -205,7 +209,7 @@
    "url": "https://www.emmywatch.com/?p=18063"
   },
   {
-   "title": "Craft and Tailored: 1970s Zodiac Super Sea Wolf 722.936",
+   "title": "Craft and Tailored: 1970s Zodiac Super Sea Wolf 722.936, the drawn watch, with straight front photo and an old advertisement",
    "url": "https://www.craftandtailored.com/products/1970s-zodiac-super-sea-wolf-ref-722-936"
   },
   {
@@ -219,19 +223,24 @@
   {
    "title": "Analog:Shift: Zodiac Super SeaWolf 862.836 with weekday, with photos of the front and the end of the case",
    "url": "https://www.analogshift.com/products/zodiac-super-seawolf-as04254"
+  },
+  {
+   "title": "Monaco Legend Auctions, lot 71: Zodiac Super Sea Wolf 722.936, 1970s, with a price",
+   "url": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-24/lot-71"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a photo of a 722.936 at Emmy Watch, almost straight. Sides after a photo of the crown side of the same watch, a close photo at Craft and Tailored and a view of the end of the case at Analog:Shift.",
-  "facts": "Size, movement and glass from Heritage Auctions. The year and the depth from WatchTime. The case maker, the locking ring and the price range from Worn and Wound.",
-  "by": "facts gathered, no second reader yet",
+  "views": "Back after a photo of a 722.936 at Emmy Watch, almost straight. Sides after a photo of the crown side of the same watch, a photo of the left side at Craft and Tailored and a view of the end of the case at Analog:Shift.",
+  "facts": "Size, glass and bracelet from Craft and Tailored. The movement from Emmy Watch and Heritage. The year and the depth from WatchTime. The case maker and the locking ring from Worn and Wound. The price from Monaco Legend.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Sources disagree on the start: WatchTime says 1968, Craft and Tailored the early 1970s.",
-   "Heritage gives no reference number for the drawn watch. It looks like a 722.936 with other hands. We do not know whether the hands are the first ones.",
-   "Back and side were seen on a 722.936 with an orange minute hand.",
-   "No source gave the thickness or the length."
+   "The first version of this page showed a watch at Heritage. Its hands were replaced later and its bracelet is from another maker, so the page now shows a watch with its own hands.",
+   "An old advertisement shows a ring with numbers every ten minutes. We do not know which ring came first.",
+   "The orange is stronger on some examples and almost gone on others.",
+   "No source gave the thickness or the length of the old model."
   ]
  }
 }

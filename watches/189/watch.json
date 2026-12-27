@@ -138,7 +138,7 @@
   "width_mm": {
    "v": 38,
    "src": 2,
-   "note": "The auction of General de Gaulle's own watch lists 45 mm, without saying how it was measured."
+   "note": "Christie's and Antiquorum give 36 mm for gold ones. The auction of General de Gaulle's own watch lists 45 mm, without saying how it was measured."
   },
   "weight_g": {
    "v": 45,
@@ -178,7 +178,7 @@
  ],
  "price": {
   "range": "about €500 to €2,000",
-  "covers": "Pre-owned R27 in steel or gold. Crazywatches gives 500 to 2,000 US dollars, depending on condition, metal and box, without a date. Taken as roughly the same in euros. Solid gold may now cost more.",
+  "covers": "Pre-owned R27 in steel or gold. Crazywatches gives 500 to 2,000 US dollars, depending on condition, metal and box, without a date, taken as roughly the same in euros. A French auction in June 2026 estimated a gold one with two batteries at €1,000 to €1,500; the result was not shown.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://crazywatches.pl/lip-r27-electric-1958"
@@ -200,20 +200,36 @@
   {
    "title": "Electric Watches: history of Lip's electric watches, by Nick Downes",
    "url": "https://electric-watches.co.uk/makers/lip/lip-history/"
+  },
+  {
+   "title": "Christie's, lot 193: Lip R27 in pink gold, 36 mm",
+   "url": "https://www.christies.com.cn/lot/lot-1913378"
+  },
+  {
+   "title": "Antiquorum 2000, lot 302: Lip Electronic R27 in pink gold, 36 mm",
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-66-302?page=0"
+  },
+  {
+   "title": "Heritage inventory of Bourgogne-Franche-Comté: electric calibres of Lip (in French)",
+   "url": "https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM25005312"
+  },
+  {
+   "title": "Interencheres, June 2026, lot 53: Lip with two batteries in 18 carat gold, estimate",
+   "url": "https://www.interencheres.com/en-US/art-decoration/vente-elegance-669342/lot-87347259.html"
   }
  ],
  "review": {
   "views": "Back and side after angled photos of the drawn watch (Crazywatches), and the back also after a clearer photo of another gold R27 (Electric Watches).",
-  "facts": "The story from Nick Downes on Electric Watches, numbers and size from the same site, the years of sale from the auction catalogue.",
+  "facts": "The story from Nick Downes on Electric Watches, numbers and size from the same site, the years of sale from the auction catalogue. The year 1962 for the next movement comes from the heritage inventory of the region.",
   "open": [
    "No fully straight front photo was found. The best one is taken from above, with the watch turned.",
-   "The width is given as 38 mm by one source and 45 mm by another.",
-   "Electric Watches describes gold R27 watches as rose gold. The drawn one looks yellow on two photos and warmer on a third.",
    "Some sources call it the first electric watch of Europe. That was not checked further, so the page does not claim it.",
-   "The price is old and rough."
+   "The width is given as 38 mm by Electric Watches, 36 mm by Christie's and Antiquorum, and 45 mm for the General's watch. The drawn watch itself was not measured by its seller.",
+   "Christie's, Antiquorum and Electric Watches all describe gold R27 watches as pink or rose gold. The drawn one looks yellow on two photos and warmer on a third, and its seller only says solid gold.",
+   "No recent sale result was found, only an estimate of 2026."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

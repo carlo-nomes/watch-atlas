@@ -173,21 +173,21 @@
    "src": 1
   },
   "made": {
-   "v": "From 1984 to the early 2000s. The drawn watch is from the 1980s",
-   "src": 2,
-   "note": "The end year is when Lemania stopped making the movement."
+   "v": "From 1984 to about 2005. The drawn watch is from the 1980s",
+   "src": 5,
+   "note": "The end year is from WatchTime Germany, which starts deliveries in 1983. SJX says 1984."
   },
   "glass": {
    "v": "Sapphire",
    "src": 2
   },
   "weight_g": {
-   "v": 100,
-   "src": 4,
-   "note": "Listed by a dealer for a similar watch on a fabric strap."
+   "v": 120,
+   "src": 5,
+   "note": "The steel watch on a fabric flight strap. A dealer lists 100 g."
   }
  },
- "story": "In 1982 the West German air force wrote down what it wanted from a new pilot's watch. Tutima won a contract, together with the firms Arctos and Tengler. The result came out in 1984, and NATO gave it a store number. Everything serves use in the cockpit. The case has no sharp edges, and Tutima says the large flat buttons are easy to press with gloves on. The glass is fixed so firmly that it stays in place when the air pressure drops. Inside is the Lemania 5100, a sturdy movement that shows the stopped minutes with a hand from the centre. Watches from before German reunification are marked W-Germany. Versions for sale to the public look nearly the same. When Lemania ended the 5100 in the early 2000s, the 798 used up the last stock.",
+ "story": "In 1982 the West German air force wrote down what it wanted from a new pilot's watch. About a year later Tutima won a contract, together with the firms Arctos and Tengler. The result came out in 1984, and NATO gave it a store number. Everything serves use in the cockpit. The case has no sharp edges, and Tutima says the large flat buttons are easy to press with gloves on. The glass is fixed so firmly that it stays in place when the air pressure drops. Inside is the Lemania 5100, a sturdy movement that shows the stopped minutes with a hand from the centre. Watches from before German reunification are marked W-Germany. Versions for sale to the public look nearly the same. Lemania ended the 5100 in the early 2000s. Tutima went on with its last stock until about 2005.",
  "lookalikes": [
   {
    "id": 128,
@@ -236,20 +236,28 @@
   {
    "title": "1stDibs: Tutima Military Chronograph 798 with speed scale",
    "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/tutima-military-chronograph-798/id-j_25758772"
+  },
+  {
+   "title": "WatchTime Germany: the Tutima Military in titanium for the Bundeswehr, with the history of the 798 (in German)",
+   "url": "https://www.watchtime.net/brands/fliegeruhren/der-tutima-military-titan-fliegerchronograph-fuer-die-bundeswehr"
+  },
+  {
+   "title": "Right Time: Tutima 798-01, later version, with sizes",
+   "url": "https://www.righttime.com/rt/tutima/798-01ref.htm"
   }
  ],
  "review": {
   "views": "Back after a tilted photo of the drawn watch (Loupe This). Side after two angled photos of it and a low photo of the crown side of a similar watch at SJX.",
-  "facts": "History, thickness, case and movement from SJX, width and year from Loupe This, sale price from Dorotheum.",
+  "facts": "History, thickness, case and movement from SJX, width and year from Loupe This, sale price from Dorotheum. End year and weight from WatchTime Germany.",
   "open": [
    "The drawn watch says MILITARY on the dial and has no military store number on the back, so it was probably sold to the public.",
-   "The first year is given as 1984 by SJX and about 1983 by a dealer on 1stDibs.",
-   "Dorotheum lists a screw-down crown for a watch of about 1995. That was not confirmed for the drawn one.",
+   "The first year is given as 1984 by SJX and Loupe This, and as 1983 by WatchTime Germany and a dealer on 1stDibs.",
+   "Later watches have a screw-down crown (Dorotheum, Right Time). That was not confirmed for the drawn one.",
    "Loupe This lists the movement once as hand-wound and once as automatic. The Lemania 5100 is automatic.",
    "The brown strap is a replacement. The watch was also sold on a steel bracelet and on black leather with a pad."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

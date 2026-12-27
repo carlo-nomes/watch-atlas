@@ -9,7 +9,7 @@
  "tagline": "The world from above and below",
  "family": "",
  "collections": [],
- "version": "Reference 117837, the first steel version of 2018: 42 mm, black dial, black ring with compass points, black woven strap. The same watch on a leather strap has another reference. Bronze, green and blue versions followed.",
+ "version": "Reference 117837, the first steel version of 2018: 42 mm, black dial, black ring with compass points, black woven strap. On leather straps the same watch is 117838 or 119286. A bronze version came out at the same time. Green and blue ones followed.",
  "drawn": {
   "what": "ref. 117837, steel, black dial",
   "when": "2018"
@@ -41,7 +41,7 @@
   },
   {
    "name": "Ring",
-   "text": "A steel ring with small, regular teeth around the edge. It turns both ways. It holds a glossy black insert.",
+   "text": "A steel ring with small, regular teeth around the edge. It turns both ways. It holds a glossy black ceramic insert.",
    "at": null
   },
   {
@@ -76,7 +76,7 @@
   },
   {
    "name": "North globe",
-   "text": "A domed black half globe at 12 with white grid lines, beige continents seen from above the North Pole, and small red dots. It is about a third as wide as the dial.",
+   "text": "A domed black half globe at 12 with white grid lines, beige continents seen from above the North Pole, and small red dots. With its ring it is about 40 percent as wide as the dial.",
    "at": null
   },
   {
@@ -121,7 +121,7 @@
   }
  ],
  "views": {
-  "back": "Closed, in titanium. A raised picture of the Mont Blanc fills the left part of the middle. Over it lie a compass with the maker's star and two crossed ice axes. Around the rim stand the maker name, 1858 GEOSPHERE and the names of the highest mountains of the continents. The woven strap covers most of it when it is on the watch.",
+  "back": "Closed. On the bronze version in the photo it is titanium with a bronze-coloured layer. A raised picture of the Mont Blanc fills the left part of the middle. Over it lie a compass with the maker's star and two crossed ice axes. Around the rim stand the maker name, 1858 GEOSPHERE and the names of the highest mountains of the continents. The woven strap covers most of it when it is on the watch.",
   "side": "12.8 mm high. The satin side curves in one line from lug to lug. The toothed ring stands on top like a separate disc, and the domed glass rises above it. The crown at 3 has deep ribs. On the other side a small flush button lies near 10.",
   "basis": {
    "back": "photo",
@@ -157,12 +157,11 @@
   },
   "thickness_mm": {
    "v": 12.8,
-   "src": 2
+   "src": 10
   },
   "water_resistance_m": {
    "v": 100,
-   "src": 2,
-   "note": "Listed for the bronze version of the same watch."
+   "src": 10
   },
   "movement": {
    "v": "Automatic, calibre MB 29.25, 26 jewels, 42 hours",
@@ -182,11 +181,11 @@
    "src": 2
   }
  },
- "story": "The number 1858 is the year in which the Minerva watch factory in Villeret began. That factory is now part of Montblanc. The Geosphere was shown at the Geneva watch fair in 2018 and became one of the best known models of the 1858 line. It shows world time in its own way. In place of a ring with city names it has two half globes that turn once a day in opposite directions, so you can see where it is day and night. Red dots mark the highest mountain on each continent, known to climbers as the Seven Summits. The base movement is a Sellita, but the globes were added by Montblanc itself. A bronze version limited to 1,858 pieces followed. Green, blue and titanium versions followed later.",
+ "story": "The number 1858 is the year in which the Minerva watch factory in Villeret began. That factory is now part of Montblanc. The Geosphere was shown at the Geneva watch fair in 2018 and became one of the best known models of the 1858 line. It shows world time in its own way. In place of a ring with city names it has two half globes that turn once a day, the north one against the clock and the south one with it, so you can see where it is day and night. Red dots mark the highest mountain on each continent, known to climbers as the Seven Summits. The base movement is a Sellita, but the globes were added by Montblanc itself. A bronze version, limited to 1,858 pieces, was shown at the same time. Green, blue and titanium versions followed later.",
  "lookalikes": [
   {
    "id": 75,
-   "differs": "The Patek Philippe 2523 shows world time with a ring of city names around a gold centre and has a crown on each side. It has no globes."
+   "differs": "The Patek Philippe 2523 shows world time with a ring of city names around a gold centre and has a crown on each side. It has no globes. The case is rose gold."
   },
   {
    "id": 10,
@@ -195,6 +194,10 @@
   {
    "id": 141,
    "differs": "The Big Crown Pointer Date also has a church-window hour hand and a ridged ring, but no globes. A long hand with a red tip points to the date."
+  },
+  {
+   "id": 133,
+   "differs": "The Tissot Navigator also shows world time, but with city names that spread like spokes on a cream dial. It has no globes and no small dials."
   }
  ],
  "also_similar": [
@@ -203,10 +206,10 @@
   "Montblanc 1858 Geosphere 0 Oxygen"
  ],
  "price": {
-  "range": "about €5,200 new",
-  "covers": "The price at launch in 2018: €5,190. A US dealer later listed it new at 6,200 dollars. It is sold out there. No used prices were checked.",
-  "estimate": false,
-  "link": "https://timeandtidewatches.com/?p=3208",
+  "range": "about €3,750 used, €5,190 new in 2018",
+  "covers": "The used price is what one dealer asks for a full set in excellent condition. The new price is the one at launch. A US dealer listed it new at 6,200 dollars and is sold out.",
+  "estimate": true,
+  "link": "https://www.wewatches.com/en/marketplace/montblanc/1858/montblanc1858-117837-excellent-full-set291665",
   "date": "2026-12"
  },
  "photo": null,
@@ -246,19 +249,31 @@
   {
    "title": "MR PORTER: Watch of the week, Montblanc 1858 Geosphere",
    "url": "https://www.mrporter.com/en-kw/journal/watches/luxury-watch-pick-montblanc-1858-geosphere-automatic-1336260"
+  },
+  {
+   "title": "Monochrome: hands-on with the 1858 Geosphere at the Geneva fair of 2018, with references",
+   "url": "https://monochrome-watches.com/montblanc-1858-geosphere-worldtime-watch-hands-on-sihh-2018/"
+  },
+  {
+   "title": "Time and Watches: Montblanc 1858 Geosphere, 2018",
+   "url": "https://www.timeandwatches.com/2018/01/sihh-2018-montblanc-1858-geosphere.html"
+  },
+  {
+   "title": "WeWatches: used Montblanc 117837, listing with price",
+   "url": "https://www.wewatches.com/en/marketplace/montblanc/1858/montblanc1858-117837-excellent-full-set291665"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after WatchTime's angled photo of the bronze version. Sides after angled photos of the bronze and green version by Deployant. The steel version has the same shape.",
-  "facts": "Size, strap and movement of this reference from Manfredi. Height, glass, water resistance and globes from WatchTime. Launch from Gear Patrol. Price from Time and Tide.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Strap and movement of this reference from Manfredi. Height, ceramic ring, water resistance, globes and strap references from Monochrome, checked against WatchTime. Launch from Gear Patrol. New price from Time and Tide.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Back and side were only seen on the bronze versions. The back of the steel version may have other words on the rim.",
    "The button for the second time zone is described from texts. It could not be seen on the photos.",
-   "The material of the black ring insert is given as ceramic for the bronze version. It was not confirmed for this one.",
-   "WatchTime and MR PORTER disagree on which globe turns which way. WatchTime says the north globe turns against the clock and the south globe with it."
+   "The bronze back is titanium. No source names the metal of the back of the steel version.",
+   "MR PORTER says the south globe turns against the clock. Monochrome, WatchTime and Time and Watches all say with it."
   ]
  }
 }

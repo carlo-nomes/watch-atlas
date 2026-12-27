@@ -61,6 +61,7 @@
   "The pressure numbers fall as you go clockwise: 750 follows the red triangle at 12, 560 stands near 10. A thin blue line and the words mm Hg fill the gap between 560 and 790.",
   "All numbers on scale and ring have their heads outwards, so the bottom ones are upside down.",
   "The small red triangle at 12 is printed on the scale, above the hour marker.",
-  "Other dials are blue or black with a small seconds dial. A ring for feet has other numbers."
+  "Other dials are blue or black with a small seconds dial. A ring for feet runs from 0 to 100, so it is not this one. WatchPool says feet by mistake for this ring.",
+  "The ring edge has 60 teeth."
  ]
 }

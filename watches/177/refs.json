@@ -67,7 +67,7 @@
  "measures": {
   "width_mm": "37 to 38 without crown",
   "lug_width_mm": "19 (Watchnet) or 20 (Gear Patrol)",
-  "small_dial": "about a third of the dial wide",
+  "small_dial": "about 0.41 of the dial width",
   "dots": 6,
   "large_markers": 3
  },
@@ -75,7 +75,7 @@
   "Do not draw a circle around the seconds hand at 9: there is none.",
   "On the drawn watch the glow paint of some dots has crumbled at the edge: draw clean dots.",
   "The marker at 9 is wider and shorter than those at 12 and 6.",
-  "The re-edition of 2020 looks nearly the same but is larger. Do not use its photos.",
+  "The re-edition of 2020 looks nearly the same but is larger, 40.5 mm. Do not use its photos.",
   "The ring turns: in the photo its dot stands at 12."
  ]
 }

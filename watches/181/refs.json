@@ -1,10 +1,25 @@
 {
- "version": "Zodiac Super Sea Wolf 75 ATM, 1970s, steel, black dial, date, steel hands, steel bracelet (Heritage 21151, lot 12123)",
+ "version": "Zodiac Super Sea Wolf 722.936, 75 ATM, 1970s, steel, black dial, date, orange minute hand, steel Zodiac bracelet (Craft and Tailored ZDSEWLFSPR)",
  "front": [
+  {
+   "page": "https://www.craftandtailored.com/products/1970s-zodiac-super-sea-wolf-ref-722-936",
+   "image": "https://cdn.shopify.com/s/files/1/1104/9180/products/DSC01628_5eb3b8be-5c96-4a31-9ffa-9b57e7acfe75.jpg?v=1571439818",
+   "note": "straight, very sharp, the drawn watch"
+  },
+  {
+   "page": "https://www.craftandtailored.com/products/1970s-zodiac-super-sea-wolf-ref-722-936",
+   "image": "https://cdn.shopify.com/s/files/1/1104/9180/products/DSC01638.JPG?v=1571439818",
+   "note": "close view of dial and hands, turned, the drawn watch"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-24/lot-71",
+   "image": "https://cdn2.monacolegendauctions.com/lot_main_images/74388-0071-00_v039.jpg",
+   "note": "another 722.936, slightly turned, bright orange, different bracelet"
+  },
   {
    "page": "https://jewelry.ha.com/itm/timepieces/zodiac-super-seawolf-75-atm-steel-automatic-circa-1970-s/a/21151-12123.s",
    "image": "https://dyn1.heritagestatic.com/ha?p=2-2-0-0-1-22001515&it=product",
-   "note": "straight, 1940 px wide, the drawn watch"
+   "note": "straight, 1940 px wide. NOT original: hands replaced later, bracelet by JB Champion. Use only for case and ring"
   },
   {
    "page": "https://www.analogshift.com/products/zodiac-super-seawolf-as04254",
@@ -32,6 +47,11 @@
   },
   {
    "page": "https://www.craftandtailored.com/products/1970s-zodiac-super-sea-wolf-ref-722-936",
+   "image": "https://cdn.shopify.com/s/files/1/1104/9180/products/DSC01629.JPG?v=1571439818",
+   "note": "left side at an angle, the drawn watch, shows toothed edge and flat sides of the glass ring"
+  },
+  {
+   "page": "https://www.craftandtailored.com/products/1970s-zodiac-super-sea-wolf-ref-722-936",
    "image": "https://www.craftandtailored.com/cdn/shop/products/DSC01631.JPG?v=1571439818",
    "note": "722.936, close and steep, shows the flat sides of the glass ring"
   },
@@ -52,13 +72,15 @@
   "case": "#cfcdc9",
   "ring": "#17181a",
   "dial": "#1d1d1f",
-  "blocks": "#d9a55c",
-  "hands": "#cfcbc2",
+  "blocks": "#c9cda0",
+  "hands": "#3a3432",
   "hands_glow": "#d4dcc0",
   "date_window": "#e6dcb8",
-  "triangle": "#cbb98c",
+  "triangle": "#c3d0b4",
   "lettering": "#e9ddb6",
-  "atm_text": "#c99250"
+  "atm_text": "#c9c9a8",
+  "block_frames": "#d98f45",
+  "minute_hand": "#f0a23a"
  },
  "measures": {
   "width_mm": 43,
@@ -71,9 +93,10 @@
   ]
  },
  "watch_out": [
-  "The turning ring in the photo stands a little to the left: put the triangle at 12.",
-  "The blocks are chipped on the photo: draw them clean.",
-  "The minute hand in this version is steel. The orange arrow-shaped one belongs to another version.",
+  "The Heritage watch has replaced steel hands and a bracelet from another maker: do not copy those.",
+  "The blocks are chipped and spotted on the photo: draw them clean.",
+  "The orange arrow is on the minute hand, not on the hour hand.",
+  "The seconds hand has a small pale block near its tip.",
   "The polished glass ring has flat sides on its outer edge, its inner edge is round.",
   "There is no block at 3: the date takes its place."
  ]

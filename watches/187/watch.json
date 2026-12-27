@@ -171,18 +171,18 @@
   "made": {
    "v": "1960s",
    "src": 2,
-   "note": "Antiquorum dates the drawn watch to about the 1970s."
+   "note": "Antiquorum dates the drawn watch to about the 1970s. Analog Shift dates a watch with the same store number to the 1950s, with a new tritium dial from the 1960s."
   },
   "glass": {
    "v": "Domed acrylic",
    "src": 3
   }
  },
- "story": "Around 1950 the British Ministry of Defence ordered stopwatches with one button from several Swiss firms. Lemania became the best known supplier. Its watches went to the Royal Navy and the Royal Air Force. The button does everything in a fixed order: start, stop, back to zero. Collectors divide the watches into three series. The second still has an even case and the calibre 15 CHT. The third has a thicker right side that protects the button. Marks on dial and back tell where a watch served. The broad arrow stands for government property and the T for tritium paint. Some watches were first engraved HS for the hydrographic service, which made sea charts. Those letters were later struck out when the watch moved to the fleet.",
+ "story": "From the late 1940s the British armed forces ordered stopwatches with one button from several Swiss firms. Lemania became the best known supplier. Its watches went to the Royal Navy and the Royal Air Force. The button does everything in a fixed order: start, stop, back to zero. Collectors divide the watches into three series. The second still has an even case and the calibre 15 CHT. The third has a thicker right side that protects the button. Marks on dial and back tell where a watch served. The broad arrow stands for government property and the T for tritium paint. Some watches were first engraved HS for the hydrographic service, which made sea charts. Those letters were later struck out when the watch moved to the fleet.",
  "lookalikes": [
   {
    "id": 43,
-   "differs": "The Mark 11 has the same circled T and broad arrow, but it is not a stopwatch: no small dials and no button."
+   "differs": "The Mark 11 has the same circled T and broad arrow, but the arrow is above the centre and the T below it. It is not a stopwatch: no small dials and no button."
   },
   {
    "id": 55,
@@ -235,18 +235,30 @@
   {
    "title": "Hairspring: a Lemania RAF monopusher Series 3",
    "url": "https://hairspring.com/blogs/finds/a-lemania-raf-monopusher-series-3"
+  },
+  {
+   "title": "Mr Jones Watches: Lemania HS9, on the first orders, the HS mark and the series",
+   "url": "https://us.mrjoneswatches.com/products/lemania-hs9-3"
+  },
+  {
+   "title": "Analog Shift: Lemania Royal Navy monopusher with the same store number, 0552/920-3305",
+   "url": "https://analogshift.com/products/lemania-royal-navy-monopusher-chronograph-as01959"
+  },
+  {
+   "title": "Phillips: a Lemania of the third series, made in 1964",
+   "url": "https://phillips.com/article/30699037/the-lemania-royal-navy-nuclear-submarine"
   }
  ],
  "review": {
   "views": "Back after a photo of the drawn watch. Sides after two low photos of a similar watch of Bulang & Sons, which has a slightly different back.",
-  "facts": "Calibre and width from Antiquorum, other sizes from Those Watch Guys (read from a stored copy; the site itself has closed), the series from Craft & Tailored and Gear Patrol.",
+  "facts": "Calibre and width from Antiquorum, other sizes from Those Watch Guys (read from a stored copy; the site itself has closed), the series from Craft & Tailored and Gear Patrol. First orders and the HS mark checked with Mr Jones Watches, the shape of the third series with Phillips.",
   "open": [
    "Dealers do not use the word series in the same way. Craft & Tailored goes by the notches in the back: at the outer edge for the first series, further in for the second.",
-   "The first year of the second series was not found. Sellers date these watches to the 1960s, Antiquorum to the 1970s.",
+   "The years of the second series are not certain. Dealers say 1950s or 1960s, Antiquorum about the 1970s. A watch of the third series was already made in 1964, so the 1970s look too late.",
    "The auction photo shows a black leather strap. The fabric strap on the page follows another watch with the same dial."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

@@ -182,8 +182,8 @@
   "Glashütte Original Sixties"
  ],
  "price": {
-  "range": "about €400 to €1,000",
-  "covers": "Pre-owned and serviced. Poljot24 asks €385 to €425 for plated versions. Dumarko asked 1,200 US dollars for the drawn watch, which has sold out.",
+  "range": "about €350 to €1,000",
+  "covers": "Pre-owned and serviced. Poljot24 asks €345 to €395 for the watches we saw, most of them 36 mm wide. Dumarko asked 1,200 US dollars for the drawn watch, which has sold out.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://www.poljot24.de/en/glashuette-gub-spezimatic-g320.html"
@@ -225,16 +225,16 @@
  ],
  "review": {
   "views": "Back after a clear photo of the drawn watch (Dumarko). The side is worked out from angled front photos; no side photo was found.",
-  "facts": "Years and numbers from the watch museum in Glashütte and Oracle Time, size and movement from Dumarko and Poljot24, the diving version from Seveke.",
+  "facts": "Years and numbers from the watch museum in Glashütte and Oracle Time, size and movement from Dumarko and Poljot24, the diving version from Seveke. The meaning of the name checked with WatchTime and SJX.",
   "open": [
    "No fully straight front photo of the drawn version was found. The best one is taken from above, with the watch turned.",
-   "Production is given as about four million watches and movements by the museum and as over 3.7 million by Oracle Time.",
+   "Production is given as about four million watches and movements up to 1980 by the museum, over 3.7 million by Oracle Time and about 3.6 million from 1964 to 1979 by Seveke.",
    "The thickness of the drawn watch is not known.",
    "The seller reads the number on the back as 739066. On the photo it looks like 739966.",
    "The back says 14 carat plating. The seller adds a thickness of 40 micron, which was not checked."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

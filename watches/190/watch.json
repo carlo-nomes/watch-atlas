@@ -26,7 +26,7 @@
   "hands": "Blue: pear-shaped hour hand, slim minute hand, small hands in both small dials",
   "small_dials": "Two: power gauge at 12, seconds at 6",
   "date": "Large two-digit date at 3, black on white",
-  "crown_buttons": "Ribbed crown at 3; a tiny sunken button in the side near 4"
+  "crown_buttons": "Ribbed crown at 3; a tiny sunken button for the date in the side near 4"
  },
  "parts": [
   {
@@ -106,7 +106,7 @@
   },
   {
    "name": "Corrector",
-   "text": "A tiny round sunken button in the wall of the case, a little below the crown.",
+   "text": "A tiny round sunken button in the wall of the case, a little below the crown. Press it with a thin stick to move the date.",
    "at": null
   },
   {
@@ -229,18 +229,24 @@
   {
    "title": "aBlogtoWatch: Glashütte Original Senator Chronometer watch review",
    "url": "https://ablogtowatch.com/glashutte-original-senator-chronometer-watch-review"
+  },
+  {
+   "title": "SJX: Senator Chronometer with blue dial, on the date button and the German test",
+   "url": "https://watchesbysjx.com/2016/09/hands-on-with-the-glashutte-original-senator-chronometer-blue-a-top-of-the-line-time-only-watch.html"
+  },
+  {
+   "title": "WorldTempus: Glashütte Original takes the test, on setting the date",
+   "url": "https://en.worldtempus.com/article/watch-reviews/glashutte-original-takes-test-glashutte-original-81701.html"
   }
  ],
  "review": {
   "views": "Back and both sides after photos of the drawn watch at Phillips. The side photos are taken from a low angle, not exactly from the side.",
-  "facts": "Launch and functions from Swatch Group and Monochrome, sizes from Phillips and European Watch Company.",
+  "facts": "Launch and functions from Swatch Group and Monochrome, sizes from Phillips and European Watch Company. The date button and the German test of the whole watch checked with SJX and WorldTempus.",
   "open": [
-   "European Watch Company calls the watch COSC certified. Monochrome and aBlogtoWatch say it holds a German certificate, and the page follows them.",
-   "What the tiny button in the side does is not explained by the sources we opened. It probably sets the date.",
    "The ring looks satin on one photo and polished on another."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

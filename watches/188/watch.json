@@ -91,7 +91,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "A short straight bar with a dark edge and a cream fill.",
+   "text": "A short straight bar with a dark edge, a cream fill and a small dark point.",
    "at": null
   },
   {
@@ -172,7 +172,7 @@
   "movement": {
    "v": "Automatic. An early Superman holds the French FE 3611",
    "src": 2,
-   "note": "The calibre of the drawn watch is not given."
+   "note": "The calibre of the drawn watch is not given. A reader of Fratello doubts the FE 3611, and Proantic names an FE 5611 in a watch of the early 1970s."
   },
   "reference": {
    "v": "530016 on the back",
@@ -190,8 +190,16 @@
    "note": "Given for an early Superman."
   }
  },
- "story": "Louis Belmont founded Yema in 1948. In the 1960s the firm was one of the big names among French watch exporters. Most sources date the Superman to 1963. Many dive watches of that time had a ring that could slip when a diver knocked it. Yema fitted a small steel frame around the crown. Screw the crown down and the frame grips the ring. Unscrew it and the ring is free. The drawback is that you must set the time of your dive before you enter the water. Some watches carry the name LeJour on the dial. The French Air Force chose the Superman for its crews; Yema says this was in the 1970s. The brand brought the watch back in 2018, lock included.",
+ "story": "Henry Louis Belmont founded Yema in 1948. Most sources date the Superman to 1963. Many dive watches of that time had a ring that could slip when a diver knocked it. Yema fitted a small steel frame around the crown. Screw the crown down and the frame grips the ring. Unscrew it and the ring is free. The drawback is that you must set the time of your dive before you enter the water. Some watches carry the name LeJour on the dial. The French Air Force chose the Superman for its crews; Yema says this was in the 1970s. The brand brought the watch back in 2018, lock included.",
  "lookalikes": [
+  {
+   "id": 176,
+   "differs": "The Squale has the same dots, bars at 6 and 9 and triangle at 12, also in blue. Its crown sits at 4 without guards, its minute hand is orange, and no bracket lies over the ring."
+  },
+  {
+   "id": 145,
+   "differs": "The Captain Cook also has a blue dial and an arrow-shaped hand, but the arrow is on the hours. Its ring is blue and slopes inwards, and there is no bracket or guard at the crown."
+  },
   {
    "id": 1,
    "differs": "The Submariner has a black dial, bars at 3, 6 and 9 and no date. Nothing lies over its ring, and its small crown stands free."
@@ -216,8 +224,8 @@
   "Yema Sous Marine"
  ],
  "price": {
-  "range": "from about €500",
-  "covers": "Pre-owned. The only euro price found is €500, asked for a blue 24.11.17 with a cracked glass and a stuck ring. Watches in good condition cost more; no sale price for the drawn version was found.",
+  "range": "about €500 to €2,500",
+  "covers": "Pre-owned. The low end is an asking price of €500 for a blue 24.11.17 with a cracked glass and a stuck ring. The high end is old: in 2017 Fratello gave 1,500 to 2,500 US dollars for a good one, taken as roughly the same in euros. No sale price for the drawn version was found.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://www.proantic.com/en/1659447-yema-superman-980-feet-automatic-men039s-wristwatch-241117-ftn25sup001.html"
@@ -259,19 +267,24 @@
   {
    "title": "Antiquorum 2025, lot 176: Yema Pre-Superman of 1960",
    "url": "https://catalog.antiquorum.swiss/en/lots/yema-pre-superman-lot-375-176"
+  },
+  {
+   "title": "Gear Patrol: Yema Superman Steel Blue, with the year of the ring lock",
+   "url": "https://www.gearpatrol.com/watches/yema-superman-steel-blue/"
   }
  ],
  "review": {
   "views": "Back and sides after photos of the drawn watch (Analog Shift). One of them is a level view from the end of the watch, the other is angled.",
-  "facts": "Size and depth from Analog Shift, the year and the lock from Fratello, WatchGecko and Worn & Wound, the air force from Yema.",
+  "facts": "Size and depth from Analog Shift, the year and the lock from Fratello, WatchGecko and Worn & Wound, the air force from Yema. Founder checked with Antiquorum, 1963 also with Gear Patrol.",
   "open": [
    "Sources disagree on the start. Most say 1963. One seller links the first model to a patent of May 1967, and Antiquorum puts the 300 metre Superman in 1968.",
    "The seller gives no year for the drawn watch.",
    "Thickness and length come from another Superman of about the same size.",
-   "The tip of the seconds hand cannot be seen clearly on the photos. It may carry a small glowing spot."
+   "The tip of the seconds hand cannot be seen clearly on the photos. It may carry a small glowing spot.",
+   "Worn & Wound calls the founder Louis Belmont, Antiquorum Henry Louis Belmont."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

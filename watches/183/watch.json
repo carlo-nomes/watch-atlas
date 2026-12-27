@@ -141,7 +141,8 @@
  "specs": {
   "width_mm": {
    "v": 44,
-   "src": 1
+   "src": 1,
+   "note": "Serious Watches measures 44.5 mm."
   },
   "thickness_mm": {
    "v": 13.15,
@@ -174,7 +175,7 @@
    "src": 1
   }
  },
- "story": "The 4 in the name stands for four promises. In 1938 Alpina brought out a watch called the Alpina 4. It had to resist magnets, knocks and water, and it had to be made of stainless steel. That sounds normal now, but it was a strong list at the time. The brand used the idea again in 2014 for a new line, the Alpiner 4. The first simple version with three hands and a date came in September 2016, in silver, black and the blue shown here. It meets the Swiss norms for magnets and shocks and is good for 100 metres. The movement is based on a Sellita that many brands use, so any watchmaker can service it. Later came versions of 40 mm, a stopwatch and one with a second time zone. The mountain on the back points to the name of the brand.",
+ "story": "The 4 in the name stands for four promises. In 1938 Alpina brought out a watch called the Alpina 4. It had to resist magnets, knocks and water, and it had to be made of stainless steel. That sounds normal now, but it was a strong list at the time. The brand used the idea again in 2014 for a new line, the Alpiner 4, first with a stopwatch and with a second time zone. The first simple version with three hands and a date came in September 2016, in silver, black and the blue shown here. It meets the Swiss norms for magnets and shocks and is good for 100 metres. The movement is based on a Sellita that many brands use, so any watchmaker can service it. A smaller version of 40 mm exists too. The mountain on the back points to the name of the brand.",
  "lookalikes": [
   {
    "id": 118,
@@ -197,7 +198,7 @@
  ],
  "price": {
   "range": "about €800 to €1,400",
-  "covers": "Serious Watches offered a used one for 785 euros and gives a list price of 1,395 euros when new.",
+  "covers": "Serious Watches offered a used one for 785 euros, now sold, and gives a list price of 1,395 euros when new.",
   "link": "https://www.seriouswatches.com/products/alpina-alpiner-4-automatic-al-525ns5aq6-pre-owned",
   "estimate": true,
   "date": "2026-12"
@@ -227,17 +228,21 @@
   {
    "title": "Serious Watches: Alpiner 4 Automatic AL-525NS5AQ6, pre-owned, with price and sizes",
    "url": "https://www.seriouswatches.com/products/alpina-alpiner-4-automatic-al-525ns5aq6-pre-owned"
+  },
+  {
+   "title": "Watchonista 2014: Alpina at Baselworld, with the first two Alpiner 4 models and the Alpina 4 of 1938",
+   "url": "https://www.watchonista.com/node/354919"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after a tilted press photo at WatchTime of the same model. Side after two angled photos of the crown side at Chronomaster.",
-  "facts": "Launch, dial colours and norms from WatchTime. Sizes and movement from Gnomon Watches. The year 1938 and the four points from WatchTime, Gnomon and Monochrome.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Launch, dial colours and norms from WatchTime. Sizes and movement from Gnomon Watches. The year 1938 and the four points from WatchTime, Gnomon and Watchonista. The first models of 2014 from Watchonista.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The list had this as a watch of 1938. The watch of 1938 was called Alpina 4 in most sources, and we found no clear photo of one. The page therefore shows the modern line of 2014.",
-   "Chronomaster gives 1933 for the first watch, all other sources 1938.",
+   "Chronomaster gives 1933 for the first watch, all other sources 1938. Watchonista names 1933 for an earlier Alpina watch, the Block Uhr, which may explain the mix-up.",
    "Monochrome says the red triangle is at the tip of the seconds hand. All photos show it on the short end.",
    "No straight side photo was found."
   ]

@@ -156,7 +156,8 @@
   },
   "made": {
    "v": "The drawn watch dates from the 1960s. The model came out in 1959",
-   "src": 4
+   "src": 4,
+   "note": "Chronopedia says that calibre 25-651 came at the end of 1960, so the watch is not older than that."
   },
   "glass": {
    "v": "Plastic",
@@ -176,6 +177,10 @@
   {
    "id": 8,
    "differs": "The Datejust has a fluted ring and a magnifier over the date."
+  },
+  {
+   "id": 191,
+   "differs": "The Spezimatic is also a simple automatic with raised bars and a date at 3, but it is smaller, gold-plated and blue, with bars instead of numerals at 12, 6 and 9."
   }
  ],
  "also_similar": [
@@ -215,16 +220,20 @@
   {
    "title": "Temppus: Certina DS Tortuga, first series, with other bars and no DS on the dial",
    "url": "https://temppus.com/en/product/certina-ds-tortuga-1st-series-automatic-vintage-year-1959/"
+  },
+  {
+   "title": "Europa Star: Certina, 60 years of Double Security",
+   "url": "https://www.europastar.com/highlights/1004091548-certina-60-years-of-double-security.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after a photo of a DS 5601-113 from 1964, which has the same turtle medal and waves; of the drawn watch only the open back was shown, with the waves on the inside. Side after an angled photo of the drawn watch.",
-  "facts": "Sizes and movement from the dealer. The floating movement, the water resistance and the dates of the backs from Chronopedia and Fratello. The Dhaulagiri expedition from Fratello and The Coronet.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes and movement from the dealer. The floating movement, the water resistance and the dates of the backs from Chronopedia and Fratello. The Dhaulagiri expedition from Fratello, The Coronet and Europa Star, which also confirms the six metres and the 200 metres.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The dealer lists 346.825 as the serial number. That is the number of the Swiss patent, printed in every back. The real reference of the drawn watch is not known.",
+   "The real reference of the drawn watch is not known. The dealer's serial number 346.825 is the number of the Swiss patent.",
    "We do not know whether the bracelet is the original one.",
    "The outside of the back was seen on another DS, not on the drawn one.",
    "The front photo was taken from slightly below."

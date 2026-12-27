@@ -190,8 +190,8 @@
   "Glycine Airman No. 1"
  ],
  "price": {
-  "range": "about €1,000 to €1,500",
-  "covers": "Vintage examples in steel. Oracle of Time puts most of them around 1,000 British pounds, depending on age and condition. Our range in euros is an estimate.",
+  "range": "about €1,000 to €2,500",
+  "covers": "Vintage examples in steel. Oracle of Time put most of them around 1,000 British pounds in 2022. In the same year Dr. Crott sold a black Airman Special of about 1965 for €2,400. No sale of the drawn early type was found.",
   "link": "https://oracleoftime.com/glycine-airman-vintage-pilot-watch/",
   "estimate": true,
   "date": "2026-12"
@@ -213,16 +213,24 @@
   {
    "title": "Oracle of Time: the Glycine Airman as a vintage pilot's watch, with prices",
    "url": "https://oracleoftime.com/glycine-airman-vintage-pilot-watch/"
+  },
+  {
+   "title": "Dr. Crott, 107th auction, 2022: Glycine Airman Special of about 1965, sold for €2,400",
+   "url": "https://uhren-muser.de/en/archives/107/56405"
+  },
+  {
+   "title": "Glycintennial: timeline of Glycine models, with the early hands and the magnifier",
+   "url": "https://glycintennial.com/models-timeline"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after a straight photo of the drawn watch. Sides after two photos of the same watch, each turned to one side. No true side view was found.",
-  "facts": "Size, length and movement from the dealer. The story and the dates of the changes from Glycintennial, a site about old Glycine watches. Chronopedia agrees on 1953.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, length and movement from the dealer. The story and the dates of the changes from Glycintennial, a site about old Glycine watches. Chronopedia agrees on 1953 and on the pin that stops the seconds hand.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The dealer calls the watch about 1954 to 1955 in the text and 1960s in the table. The details on the dial point to 1955 or early 1956.",
+   "The dealer calls the watch about 1954 to 1955 in the text and 1960s in the table. The tail on the minute hand and the magnifier point to March 1955 or later. The back shows a full patent number, while Glycintennial says that early ones only had a mark for a pending patent. So 1956 is possible too.",
    "No source gave the thickness.",
    "The leather strap is not original."
   ]

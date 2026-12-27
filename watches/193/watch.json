@@ -151,8 +151,8 @@
  "specs": {
   "width_mm": {
    "v": 39,
-   "src": 3,
-   "note": "Analog Shift lists the drawn watch as 38 mm."
+   "src": 5,
+   "note": "Dr. Crott also gives 39 mm. Analog Shift lists the drawn watch as 38 mm."
   },
   "movement": {
    "v": "Hand-wound, Hanhart calibre 42, 17 jewels, restarts from zero with one push (flyback)",
@@ -173,6 +173,10 @@
   {
    "id": 55,
    "differs": "The drawn Type XX has a small dial at 3 that is clearly bigger than the one at 9, and a large onion-shaped crown. The 417 has two equal small dials, a flat crown and a ridged ring with one red mark."
+  },
+  {
+   "id": 187,
+   "differs": "The Lemania has only one button, at 2, a smooth ring that does not turn, and a broad arrow under the centre. Only its 12 and 6 are orange."
   },
   {
    "id": 131,
@@ -214,18 +218,33 @@
   {
    "title": "Analog Shift: Hanhart Pilot Flyback Chronograph 'McQueen', plated case",
    "url": "https://www.analogshift.com/collections/0-inventory/products/hanhart-pilot-flyback-chronograph-mcqueen-as10825"
+  },
+  {
+   "title": "Hanhart: 417 ES 1954, the original returns",
+   "url": "https://www.hanhart.com/en/?p=7996"
+  },
+  {
+   "title": "InsideHook: the watches of Steve McQueen, on The War Lover",
+   "url": "https://www.insidehook.com/watches/watches-of-steve-mcqueen"
+  },
+  {
+   "title": "WatchTime: Hanhart 417 ES Steve McQueen edition",
+   "url": "https://www.watchtime.com/brands/chronographs/hanhart-417-es-steve-mcqueen-edition"
+  },
+  {
+   "title": "Time+Tide: Hanhart 417ES, with other years for the original",
+   "url": "https://timeandtidewatches.com/hanhart-417es-pilots-watch-mcqueen/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side after photos of the drawn watch itself at Analog Shift.",
-  "facts": "Dates, movement and history from Monochrome. Size and price from Dr. Crott. Steve McQueen and the 500 made in steel from Analog Shift.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Dates, movement and history from Monochrome and Hanhart itself. Size from Hanhart and Dr. Crott, price from Dr. Crott. The 500 made in steel from Analog Shift and Monochrome. Steve McQueen from WatchTime, the film from InsideHook.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The list gave 1956 as the first year. Monochrome gives 1954.",
+   "Hanhart and Monochrome give 1954 as the first year. Time+Tide gives 1956 to 1958 for the steel version.",
    "The number made is an estimate: about 500 in steel, out of about 1,000 or more in all.",
-   "Sources say 38 or 39 mm for the width.",
    "The strap with a pad was fitted by the dealer. It fits the period but may not be the first one."
   ]
  }

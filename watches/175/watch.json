@@ -88,7 +88,7 @@
   },
   {
    "name": "Alarm hand",
-   "text": "A thin black hand with a small arrowhead that reaches the blue track. It has a short tail.",
+   "text": "A thin black hand with a small arrowhead that reaches the blue track. It has no visible tail.",
    "at": null
   },
   {
@@ -164,7 +164,7 @@
    "src": 1
   }
  },
- "story": "A loud alarm needs power, space and a hollow body. Robert Ditisheim, the head of Vulcain, worked on that problem for about five years with two engineers. A friend pointed him to the cricket, a small insect that makes a great noise. The answer was a thin membrane that the hammer strikes, under a second back with openings. A separate spring drives the alarm for about 25 seconds. The Cricket was ready in 1947. It was not the first alarm wristwatch: Eterna sold one in 1914, but it rang for less than ten seconds. The Swiss National Museum calls the Cricket the first that could be made in series. Harry Truman, Dwight Eisenhower, Richard Nixon and Lyndon Johnson wore one, and so it became known as the watch of presidents.",
+ "story": "A loud alarm needs power, space and a hollow body. Robert Ditisheim, the head of Vulcain, worked on that problem for about five years with two engineers. A friend pointed him to the cricket, a small insect that makes a great noise. The answer was a thin membrane that the hammer strikes, under a second back with openings. A separate spring drives the alarm for about 25 seconds. The Cricket was ready in 1947. It was not the first alarm wristwatch: Eterna showed one in 1914, but it rang for less than ten seconds. The Swiss National Museum calls the Cricket the first that could be made in series. Harry Truman, Dwight Eisenhower, Richard Nixon and Lyndon Johnson wore one, and so it became known as the watch of presidents.",
  "lookalikes": [
   {
    "id": 60,
@@ -216,13 +216,17 @@
   {
    "title": "Analog:Shift: Vulcain Cricket, 35 mm in steel",
    "url": "https://www.analogshift.com/products/vulcain-cricket-as08605"
+  },
+  {
+   "title": "Gear Patrol: watches you should know, the Vulcain Cricket",
+   "url": "https://www.gearpatrol.com/watches/a601634/watches-you-should-know-vulcain-cricket/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after Antiquorum's photo of the drawn watch. Side after an angled Fratello photo of a steel watch with the same type of case.",
-  "facts": "Size, weight, movement and date from Antiquorum. Development and presidents from the Swiss National Museum. The earlier Eterna from Worn and Wound. Use of crown and button from Fratello.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, weight, movement and date from Antiquorum. Development and presidents from the Swiss National Museum. The earlier Eterna from Worn and Wound. Use of crown and button from Fratello and Gear Patrol, which also confirm the two springs and the 25 seconds.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Many sellers call the Cricket the first alarm wristwatch. Eterna was earlier, so this page does not repeat it.",

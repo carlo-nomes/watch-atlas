@@ -86,7 +86,7 @@
   },
   {
    "name": "Small seconds",
-   "text": "A round dial at 6, slightly sunken, with fine circles like a record. Twelve black strokes mark it, and those at 12, 3, 6 and 9 are thicker. It is about 30 percent as wide as the main dial.",
+   "text": "A round dial at 6, slightly sunken, with fine circles like a record. Twelve black strokes mark it, and those at 12, 3, 6 and 9 are thicker. It is about a third as wide as the main dial.",
    "at": null
   },
   {
@@ -151,7 +151,7 @@
   "thickness_mm": {
    "v": 8.5,
    "src": 2,
-   "note": "Others give 8.7 and 9 mm."
+   "note": "Measured on another A481. The seller of the drawn watch gives 9 mm, an owner 8.7 mm."
   },
   "lug_to_lug_mm": {
    "v": 41.5,
@@ -172,7 +172,7 @@
    "src": 1
   },
   "made": {
-   "v": "The year of the drawn watch is not given. Other A481 watches date from the 1990s. The movement dates from 1943",
+   "v": "The year of the drawn watch is not given. Other A481 watches date from the 1990s. The model and its movement date from 1943",
    "src": 2,
    "note": "The year 1943 comes from Phillips."
   },
@@ -198,6 +198,10 @@
   {
    "id": 146,
    "differs": "The Orion has thin gold lines and no numerals, and blue hands."
+  },
+  {
+   "id": 196,
+   "differs": "The Junghans Meister also has gold-coloured numerals on a silvery dial, but only at the even hours. It has a long seconds hand from the centre and no small dial."
   }
  ],
  "also_similar": [
@@ -207,9 +211,9 @@
  ],
  "price": {
   "range": "about €2,000 to €5,000",
-  "covers": "Pre-owned steel A481 watches. Listings were €2,000 for one with Roman numerals, 2,350 pounds for a black one and €5,000 for one with a salmon dial. No price was given for the drawn watch.",
+  "covers": "Asking prices for pre-owned steel A481 watches. Salmon dials were offered at €5,000 in 2022 and €4,000 in 2026, one with Roman numerals at €2,000 in 2015 and a black one at 2,350 pounds. Phillips estimated one lower, at €860 to €1,700, in 2020. The drawn watch is sold and has no price.",
   "estimate": true,
-  "link": "https://www.watchprosite.com/page-c.collection.detail/minerva-a481-ar-a481-ar/ti-1507796/",
+  "link": "https://www.watchprosite.com/page-c.collection.detail/minerva-a481-ar-a481-ar/ti-1561246/",
   "date": "2026-12"
  },
  "photo": null,
@@ -239,22 +243,29 @@
    "url": "https://www.the1916company.com/blog/time-reconsidered-why-the-minerva-pythagore-is-the-great-horological-litmus-test.html"
   },
   {
-   "title": "WatchProSite: Minerva A481-AR with salmon dial, listing",
+   "title": "WatchProSite: Minerva A481-AR with salmon dial, sold listing of 2022, with measurements",
    "url": "https://www.watchprosite.com/page-c.collection.detail/minerva-a481-ar-a481-ar/ti-1507796/"
   },
   {
    "title": "WatchProSite: Minerva A481 with Roman numerals, 1996, listing",
    "url": "https://www.watchprosite.com/page-c.collection.detail/minerva-a481-r8/ti-1022993/"
+  },
+  {
+   "title": "Time and Watches: history of Minerva from its foundation",
+   "url": "https://www.timeandwatches.com/p/history-of-minerva-from-its-foundation.html"
+  },
+  {
+   "title": "WatchProSite: Minerva A481-AR of 1998 with salmon dial, listing of 2026",
+   "url": "https://www.watchprosite.com/page-c.collection.detail/minerva-a481-ar-a481-ar/ti-1561246/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after a straight, sharp photo of the drawn watch. Sides after two angled photos from the left and the right.",
-  "facts": "Size, dial and glass from European Watch Company. Lug to lug and movement from Kibble Watches. History from Phillips, WatchProSite and The 1916 Company.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, dial and glass from European Watch Company. Lug to lug and movement from Kibble Watches. History from Phillips, WatchProSite and The 1916 Company, checked against Time and Watches.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The year 1943 is that of the movement. It is not clear from the sources when the name Pythagore was first used on a watch.",
    "The front photo was taken from close by and slightly from below, so the lower lugs look longer than the upper ones.",
    "The movement of the drawn watch is marked UNADJUSTED and has a plain regulator. The Phillips watch has a swan's neck regulator.",
    "The year of the drawn watch and the reason for the name Anniversary dial are not given."

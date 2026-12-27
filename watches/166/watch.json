@@ -41,7 +41,7 @@
   },
   {
    "name": "Ring",
-   "text": "A round, smooth, polished yellow gold ring with a sloping outer edge. It is narrow, about one tenth of its own width on each side.",
+   "text": "A round, smooth, polished yellow gold ring with a sloping outer edge. It is narrow: on each side it takes about 7 percent of its own full width.",
    "at": null
   },
   {
@@ -150,7 +150,7 @@
   "width_mm": {
    "v": 34,
    "src": 2,
-   "note": "37 mm with the crown."
+   "note": "Right Time gives 34.5 mm. It is 37 mm with the crown."
   },
   "thickness_mm": {
    "v": 6.3,
@@ -200,6 +200,14 @@
   {
    "id": 107,
    "differs": "The Royal Oak 15202 has eight six-sided screws in an eight-sided ring and a dial covered with small squares."
+  },
+  {
+   "id": 93,
+   "differs": "The Panthère is also steel and gold with black Roman numerals, but it is square, with eight screws and a bracelet like small bricks."
+  },
+  {
+   "id": 136,
+   "differs": "The Hublot is all gold with an empty black dial, twelve screws in the ring itself and a rubber strap."
   }
  ],
  "also_similar": [
@@ -209,7 +217,7 @@
  ],
  "price": {
   "range": "about €800 to €1,200",
-  "covers": "Pre-owned. Three dealers asked 995, 1,100 and 1,250 US dollars for this reference. Taken as euros roughly, not at an exact rate.",
+  "covers": "Pre-owned. Three US dealers asked 995, 1,100 and 1,250 dollars for this reference. The 1,100 dollar watch was sold more than two years ago, and the 1,250 dollar one is on a leather strap. Taken as euros roughly, not at an exact rate.",
   "estimate": true,
   "link": "https://www.righttime.com/rt/pre-owned/1187141_a.htm",
   "date": "2026-12"
@@ -243,17 +251,21 @@
   {
    "title": "Europa Star: Ebel Sport Classic, the version of 2017",
    "url": "https://www.europastar.com/swisstime/1004097067-ebel-ebel-sport-classic.html"
+  },
+  {
+   "title": "Monochrome: Ebel Sport Classic 37 mm automatic, with notes on the first model",
+   "url": "https://monochrome-watches.com/introducing-ebel-sport-classic-37mm-automatic-collection-elegant-sports-watch-integrated-bracelet-specs-price"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and sides after angled photos of the drawn watch on 1stDibs.",
-  "facts": "Reference and year from 1stDibs. Sizes from Gray and Sons and Right Time. History from Phillips and Monochrome.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Reference and year from 1stDibs, where the warranty card is dated 1995. Sizes from Gray and Sons and Right Time. History from Phillips and two Monochrome articles. Sponsoring from 1986 from Monochrome.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Dealers use several names for this reference: Classic Wave, Sport Classique and Wave. The booklet beside the drawn watch starts with the words Sport Classic.",
-   "The gold in the bracelet is listed as solid gold by some dealers, but the clasp is marked with 24 carat gold-plated trim.",
+   "Dealers disagree on the gold: 14 or 18 carat for the ring, and 18 carat for the bracelet, while the clasp itself is marked with 24 carat gold-plated trim.",
    "Widths of 34 and 37 mm are both listed. The larger one includes the crown.",
    "No straight back or side photo was found."
   ]

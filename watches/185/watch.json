@@ -168,7 +168,7 @@
    "src": "est"
   }
  },
- "story": "In 1936 Schmitz Freres, a case maker in Grenchen, had a design for a case that keeps water out. Gallet bought the rights and used it for its MultiChron stopwatches. The back is a deep bucket that slides into the front. Four screws in the lugs pull both parts together and squeeze the edge of the glass, like a clam closing its shell. Collectors later chose the nickname. Gallet also sold the watch under other names, and firms such as Mulco and Fortis used similar cases. Advertisements called it the first waterproof wrist chronograph. That claim is hard to prove, because the case was not Gallet's own idea. The dials came in black, silver and two tones, full of scales for speed and distance. Production ended in 1951.",
+ "story": "In 1936 Schmitz Freres, a case maker in Grenchen, had a design for a case that keeps water out. Gallet bought the rights and used it for its MultiChron stopwatches. The back is a deep bucket that slides into the front. Four screws in the lugs press both parts together, like a clam closing its shell. That is probably where the nickname comes from. Gallet also sold the watch under other names, and firms such as Mulco and Fortis used similar cases. It was claimed to be the first waterproof wrist chronograph. That claim is hard to prove, because the case was not Gallet's own idea. The dials came in black, silver and two tones, full of scales for speed and distance. Production ended in 1951.",
  "lookalikes": [
   {
    "id": 82,
@@ -191,7 +191,7 @@
  ],
  "price": {
   "range": "about €3,000 to €9,000",
-  "covers": "Pre-owned. The drawn watch was offered at 3,500 US dollars and a black one at 4,500. Fratello gave about 4,000 to 10,000 US dollars in 2023. Euros are a rough conversion.",
+  "covers": "Pre-owned. Antiquorum sold a black one for 5,625 Swiss francs. The drawn watch was offered at 3,500 US dollars and Wind Vintage asked 6,900 for another. Fratello gave about 4,000 to 10,000 US dollars in 2023. Euros are a rough conversion.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case-1"
@@ -225,11 +225,15 @@
   {
    "title": "Menta Watches: Gallet Clamshell chronograph, 34 mm",
    "url": "https://mentawatches.com/product/gallet-clamshell-chronograph"
+  },
+  {
+   "title": "Antiquorum, lot 377-8: Gallet Clamshell with black dial, Venus 150, 34 mm, with the price paid",
+   "url": "https://catalog.antiquorum.swiss/en/lots/gallet-lot-377-8?page=1"
   }
  ],
  "review": {
   "views": "Back after a tilted photo of the drawn watch and a photo of a black dial version. Side after two angled photos of the drawn watch; no exact side photo was found.",
-  "facts": "Size, production years and scales from Fratello, the case patent from Fratello, Wikipedia and Coronet, the movement from Coronet and the seller.",
+  "facts": "Size, production years and scales from Fratello, the case patent from Fratello, Wikipedia and Coronet, the movement from Coronet, Fratello, Antiquorum and the seller.",
   "open": [
    "Sources give 1936 for the design or first watches, and 1939 for the start of production.",
    "The claim that this was the first waterproof wrist chronograph is not proven. Schmitz Freres had the case design first, and other brands used it too.",
@@ -238,7 +242,7 @@
    "The dial looks more two-toned on one photo than on the other, because of the light."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

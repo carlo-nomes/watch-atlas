@@ -121,7 +121,7 @@
   }
  ],
  "views": {
-  "back": "A round steel back with a flat centre and a wide sloping edge that has six square notches. The words INCABLOC, STAINLESS STEEL, WATERPROOF and COMPENSAMATIC run around the centre. The maker name, a small shield and a number stand in the middle, turned a quarter to the left. From behind, crown and buttons are on the left.",
+  "back": "A round steel back with a flat centre and a wide sloping edge that has six square notches. The words INCABLOC, STAINLESS STEEL, WATERPROOF and COMPENSAMATIC run around the centre. The maker name, a small shield and a number stand in the middle, turned a quarter to the right, so you read them from top to bottom. From behind, crown and buttons are on the left.",
   "side": "From low down you see four layers: a high domed glass, a thin ring with fine teeth that sticks out on both sides, a plain steel wall and a back that slopes inwards. The lugs curve down to the level of the back. The holes for the strap bars go right through them.",
   "basis": {
    "back": "photo",
@@ -163,15 +163,15 @@
   "made": {
    "v": "Papers dated 21 March 1966. The model came out in about 1963",
    "src": 1,
-   "note": "The year 1963 comes from Analog:Shift's article and from Gear Patrol."
+   "note": "Analog:Shift, Fratello and Gear Patrol all give 1963. Monochrome says 1961."
   },
   "reference": {
-   "v": "Not stated for the drawn watch",
+   "v": "1581 M 8222 according to the dealer",
    "src": 1,
-   "note": "The back shows 1581 M 8222."
+   "note": "That is the number on the back. It may be a case number, because auction houses give the model references such as 85004 and 85017."
   }
  },
- "story": "Nivada started in Grenchen in the 1920s and made its name with tough watches such as the Antarctic. The Chronomaster arrived in about 1963 and tried to serve everyone. Its long name lists the jobs: Chronomaster, Aviator, Sea Diver. A turning ring keeps track of minutes or hours, a speed scale runs around the dial, and the red sector counts down the last minutes before a sailing race. The watch stayed in production for about fifteen years, with many different hands, dials and movements bought from Valjoux, Venus and Landeron. In the United States it was sold with the name Croton, partly because Nivada sounded too much like Movado. Collectors shorten the name to CASD. After a revival in 2020 the firm makes it again, also with these arrow hands.",
+ "story": "Nivada started in Grenchen in 1926 and made its name with tough watches such as the Antarctic. The Chronomaster arrived in about 1963 and tried to serve everyone. Its long name lists the jobs: Chronomaster, Aviator, Sea Diver. A turning ring keeps track of minutes or hours, a speed scale runs around the dial, and the red sector counts down the last minutes before a sailing race. The watch stayed in production for about fifteen years, with many different hands, dials and movements bought from Valjoux, Venus and Landeron. In the United States many carried the name of the importer, Croton. One dealer adds that Nivada sounded too much like Movado. Collectors shorten the name to CASD. After a revival in 2020 the firm makes it again, also with these arrow hands.",
  "lookalikes": [
   {
    "id": 42,
@@ -188,6 +188,10 @@
   {
    "id": 131,
    "differs": "The Sinn 103 has three small dials, day and date, and guards beside the crown."
+  },
+  {
+   "id": 177,
+   "differs": "The Deepstar has one large pale small dial at 3 and only a loose white hand at 9. Its ring is bare steel with black figures."
   }
  ],
  "also_similar": [
@@ -227,19 +231,27 @@
   {
    "title": "Worn and Wound: review of the new Chronomaster Aviator Sea Diver",
    "url": "https://wornandwound.com/review/review-nivada-grenchen-chronomaster-aviator-sea-diver/"
+  },
+  {
+   "title": "Fratello: the history of Nivada Grenchen, with the launch of the Chronomaster and the use of the red sector",
+   "url": "https://fratellowatches.com/a-brief-history-of-time-nivada-grenchens-complete-brand-history"
+  },
+  {
+   "title": "Monochrome: review of the new Chronomaster Aviator Sea Diver, with the movements of the old ones",
+   "url": "https://monochrome-watches.com/nivada-grenchen-chronomaster-aviator-sea-diver-reedition-review-price/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after Analog:Shift's straight photo of the drawn watch. Side after their straight photo from the 6 end and two angled photos of the same watch.",
-  "facts": "Size, papers and ring from Analog:Shift. History from their article. Possible calibre and reference from Bonhams.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, papers and ring from Analog:Shift. History from their article and from Fratello. The red sector as a countdown for sailing races from Fratello, Monochrome and Gear Patrol. Possible calibre and reference from Bonhams.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The year of launch is uncertain. Two sources say 1963, one of them roughly, while Bonhams dates a watch to about 1960. The list had 1961.",
-   "The exact calibre and reference of the drawn watch are not stated.",
-   "Thickness was not found for the old watch. The new automatic one is 14.8 mm.",
-   "The use of the red sector for sailing races is based on Gear Patrol, which calls it a regatta countdown."
+   "The year of launch: three sources say 1963, Monochrome says 1961 and Bonhams dates one watch to about 1960.",
+   "The end of production: Analog:Shift says 1978, Monochrome the early 1970s.",
+   "The exact calibre of the drawn watch is not stated, and the number the dealer gives as its reference may be a case number.",
+   "Thickness was not found for the old watch. The new automatic one is 14.8 mm."
   ]
  }
 }

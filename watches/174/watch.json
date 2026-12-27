@@ -16,7 +16,7 @@
   "what": "ref. 53203, silver dial",
   "when": "about 1964"
  },
- "summary": "A steel watch with a built-in barometer. A long red hand shows the air pressure on a scale around the silver dial. The black ring outside turns and translates that into altitude, from 0 to 3,000 metres. The hours are marked with thick faceted steel bars, and the two steel hands are short and simple. There is no seconds hand, so the red one often gets mistaken for it. The edge of the ring has coarse teeth.",
+ "summary": "A steel watch with a built-in barometer. A long red hand shows the air pressure on a scale around the silver dial. The black ring outside turns and translates that into altitude, from 0 to 3,000 metres. The hours are marked with thick faceted steel bars, and the two steel hands are short and simple. There is no seconds hand, so the red one is easily mistaken for it. The edge of the ring has coarse teeth.",
  "identify": [
   "A long red hand with a broad tail that shows air pressure, not seconds.",
   "Numbers from 560 to 790 around the silver dial, falling as you go clockwise, with a small red triangle at 12.",
@@ -147,12 +147,12 @@
   "width_mm": {
    "v": 40,
    "src": 2,
-   "note": "Auctions list 38 and 39 mm for the same reference."
+   "note": "Uhren-Muser also gives 40 mm. Antiquorum lists 38 and 39 mm for the same reference."
   },
   "movement": {
    "v": "Hand-wound calibre 10032",
    "src": 1,
-   "note": "WatchPool names a Peseux 320 and Uhren-Muser a calibre F320 for the same reference."
+   "note": "WatchPool names a Peseux 320 and Uhren-Muser a calibre F320. A seller on Omega Forums describes a Peseux 320 with the altimeter on top."
   },
   "reference": {
    "v": "53203",
@@ -190,7 +190,7 @@
  ],
  "price": {
   "range": "about €1,000 to €5,000",
-  "covers": "Reference 53203. A German auction got €1,000 for one and Antiquorum 2,500 Swiss francs for another. The estimate for the drawn one was 3,000 to 5,000 Swiss francs in 2025. A shop asked 6,500 US dollars for a blue dial.",
+  "covers": "Reference 53203. A German auction got €1,000 for one in 2016 and Antiquorum 2,500 Swiss francs for another in 2019. The estimate for the drawn one was 3,000 to 5,000 Swiss francs in 2025. A shop asked 6,500 US dollars for a blue dial.",
   "link": "https://catalog.antiquorum.swiss/en/lots/favre-leuba-ref-53203-bivouac-lot-381-52",
   "date": "2026-12",
   "estimate": true
@@ -224,19 +224,22 @@
   {
    "title": "Craft and Tailored: Favre-Leuba Bivouac reference 53203 with blue dial",
    "url": "https://www.craftandtailored.com/products/1960s-favre-leuba-bivouac-ref-53203-blue-dial"
+  },
+  {
+   "title": "Omega Forums: a Bivouac 53203 for sale, with the ring for feet that runs from 0 to 100",
+   "url": "https://omegaforums.net/threads/favre-leuba-bivouac-ref-53203.133426/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and crown side after WatchPool's photos of a silver reference 53203. The side photo is taken from slightly below.",
-  "facts": "Reference, date and calibre from Antiquorum. Size and glass from WatchPool. Year, use and climbs from Europa Star and Watchonista.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Reference, date and calibre from Antiquorum. Size and glass from WatchPool. Year, use and climbs from Europa Star and Watchonista. The ring with 2 to 30 is the one for metres: the ring for feet runs from 0 to 100.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Sources disagree on the width: 38, 39 or 40 mm. The ring may be wider than the case.",
-   "Sources name two different calibres.",
-   "WatchPool says that the ring reads feet. The numbers fit metres, as Europa Star describes, and WatchPool mentions a second ring.",
-   "That it was the first of its kind comes from two watch magazines, not from an independent study.",
+   "Sources name the calibre 10032, F320 or Peseux 320. These may be names for the same movement.",
+   "That it was the first of its kind comes from watch magazines and sellers, not from an independent study.",
    "Thickness was not found."
   ]
  }
