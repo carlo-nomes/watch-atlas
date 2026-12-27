@@ -1,7 +1,7 @@
 # The gold Black Bay 58 is the same watch in other colours: colours, bracelet, height and back differ.
 like: '119'
 watch: 85
-colours: {steel: '#d2ac5c', insert: '#2f4a3a', print: '#c9cbb8', lume: '#f4eed8', pip: '#ecd6bd', pearl: '#f6f1e2', pearl_rim: ink, rim: '#d2ac5c', hub: '#e6c985', hub_line: '#b08a3f', ring_print: '#ecd6bd', hours: '#d2ac5c', metal: '#d2ac5c', metal_side: '#e6c985', metal_dark: '#b08a3f', groove: '#8f6d2d', glass: '#5c6a62', dial: '#1d2e26'}
+colours: {steel: '#d2ac5c', insert: '#46583a', print: '#cda56c', print_dark: '#b98f58', letters: '#cda56c', lume: '#f4eed8', pip: '#ecd6bd', pearl: '#f6f1e2', pearl_rim: ink, rim: '#d2ac5c', hub: '#e6c985', hub_line: '#b08a3f', ring_print: '#ecd6bd', hours: '#d2ac5c', metal: '#d2ac5c', metal_side: '#e6c985', metal_dark: '#b08a3f', groove: '#8f6d2d', glass: '#6f7763', dial: '#323d26'}
 hands:
   second: {fill: hub}
 case:
@@ -24,8 +24,3 @@ heights:
   ring: {r: 73.6, profile: [[-1.4, 27], [0, 28.4], [0, 35], [-1.6, 37]], face: 37}
   dial: 36.6
   glass: {profile: [[0, 37], [-.3, 41], [-2, 44.4], [-8, 46.6], [-20, 47.5]]}
-custom:
-- after: markers
-  z: dial
-  from: scaled from the first drawing, not measured
-  svg: '<rect x="97.7" y="118.56" width="4.594" height="2.297" rx="1.148" fill="#a6a692" /><rect x="89.71" y="124.45" width="20.575" height="2.201" rx="1.101" fill="#a6a692" /><rect x="92.97" y="128.76" width="14.068" height="1.627" rx="0.813" fill="#a6a692" /><text x="100" y="158.01" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="4.306" fill="#a6a692" text-anchor="middle" textLength="21.054" lengthAdjust="spacingAndGlyphs">200m 660ft</text><rect x="85.64" y="160" width="28.71" height="1.531" rx="0.766" fill="#a6a692" /><rect x="79.52" y="163.16" width="40.96" height="1.531" rx="0.766" fill="#a6a692" /><path d="M91.86 191.42A52.061 52.061 0 0 0 98.18 192.03" fill="none" stroke="#a6a692" stroke-width="1" stroke-linecap="round" /><path d="M101.82 192.03A52.061 52.061 0 0 0 108.14 191.42" fill="none" stroke="#a6a692" stroke-width="1" stroke-linecap="round" />'

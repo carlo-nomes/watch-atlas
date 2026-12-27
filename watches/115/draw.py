@@ -71,7 +71,7 @@ def sub(cx,nums,n,ha,tail):
     return f'<g>{o}</g>'
 S.add('subs',sub(73.9,['60','10','20','30','40','50'],60,236,5.6),sub(126.1,['30','5','10','15','20','25'],30,0,0))
 # hands: alpha-shaped with a glowing strip; stopwatch hand at rest on 12 with a diamond-shaped tail
-HA,MA=306,47
+HA,MA=303.9,47
 S.add('hands',hand(HA,[(-.7,3),(-1.9,8.5),(0,34.6),(1.9,8.5),(.7,3)],'#d9dcdf',.6),hand(HA,[(-.8,11),(0,27),(.8,11)],'#f4f3ea',0))
 S.add('hands',hand(MA,[(-.7,3),(-1.8,9),(0,46.2),(1.8,9),(.7,3)],'#d9dcdf',.6),hand(MA,[(-.75,12),(0,37),(.75,12)],'#f4f3ea',0))
 S.add('hands',hand(0,[(-.35,-21),(-.3,48.6),(.3,48.6),(.35,-21)],'#d9dcdf',.25),pg([(100,161.2),(102.8,164.2),(100,167.2),(97.2,164.2)],BK,.9,'#d9dcdf'))

@@ -1,0 +1,98 @@
+# Not a real watch: options that no test watch uses. Look at it with specimen.py options out.png
+watch: 0
+mm: 3.6
+colours: {steel: '#b9bdc0', light: '#dcdfe1', dark: '#8f9498', rubber: '#26282b', rubber_line: '#3c3f43', dial: '#2c4a6e', dial_edge: '#152436', white: '#f4f3ec', sky: '#1d2f57', moon: '#e9d9a0', red: '#c4392f', green: '#3c6b4a'}
+case:
+  from: sample
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 2]
+  curved: true
+  sides: [[0, 71], [15, 70], [30, 66], [50, 58], [70, 50], [82, 45], [84, 42]]
+  lug_gap: 74
+  lug_root: 48
+  tip_width: 74
+  top: [[0, 24], [35, 24], [60, 20], [84, 8]]
+  below: [[0, 6], [50, 5], [84, -3]]
+  middle: {r: 69, low: 6, high: 24}
+  back: {r: 60, profile: [[-6, 0], [0, 3], [0, 6]], fill: light}
+  facets: none
+  studs: none
+guards:
+- &g {points: [[60, -40], [70, -27], [78, -19], [79.5, -12.5], [68, -11]], low: 8, high: 20, fill: steel, line: [ink, 1.8]}
+- {<<: *g, points: [[60, 40], [70, 27], [78, 19], [79.5, 12.5], [68, 11]]}
+crowns:
+- {from: sample, angle: 90, z: 14, shape: round, profile: [[68, 6], [73, 6], [73, 10], [84, 10], [85, 9]], ridges: {count: 22, inner: 73, outer: 84, width: .8}, cap_ring: .7, fill: light, cap: light}
+- {from: sample, angle: 60, z: 14, shape: block, inner: 66, outer: 80, width: 14, low: 9, high: 19, fill: light, cap: light}
+- {from: sample, angle: 120, z: 14, shape: block, inner: 66, outer: 80, width: 14, low: 9, high: 19, fill: light, cap: light}
+band:
+  from: sample
+  kind: rubber
+  joins: moulded
+  start: 56
+  gap: none
+  fill: {face: rubber, edge: rubber, lining: none}
+  line: [ink, 2]
+  thickness: 9
+  curve: [[56, 18], [66, 16], [76, 12], [88, 5], [100, -5], [114, -19], [128, -36], [144, -58]]
+  half: [[56, 36.5], [90, 36.5], [146, 32]]
+  grain: {kind: lines, at: [-20, -10, 0, 10, 20], colour: rubber_line, width: 1.6}
+  stitching: none
+ring:
+  from: sample
+  layers:
+  - {r: 66, fill: light, line: [ink, 1.6]}
+  edge: {count: 120, from: 64, to: 66, width: .6, fill: ink}
+  scale: none
+  screws: {count: 6, first: 30, at: 61.5, size: 2.4, head: round, slot: [10, 80, 40, 120, 15, 70], slot_length: 3.6, slot_width: .9, slot_colour: ink, fill: light, line: [ink, .8]}
+dial:
+  from: sample
+  layers:
+  - {r: 57, fill: dial, fade: dial_edge, line: [ink, 1.2]}
+  patterns:
+  - {kind: waves, step: 5, height: 1, length: 9, r: 40, colour: dial_edge, line_width: .6, leave_out: [{centre: [0, 24], r: 13}]}
+track: {from: sample, circles: none, marks: [{count: 60, first: 0, shape: bar, ends: square, from: 52, to: 55, width: .6, fill: white, line: none}]}
+small_dials:
+  from: sample
+  list:
+  - centre: [0, -24]
+    shows: power reserve
+    layers: [{r: 11, fill: dial_edge, line: none}]
+    marks: [{labels: [[300, 0], [60, 40]], shape: numeral, style: sans, at: 8, height: 2.6, width: 4, weight: normal, stroke: 0, facing: upright, fill: white}, {count: 5, first: 300, skip: [84, 156, 228], shape: bar, ends: square, from: 9, to: 10.6, width: .6, fill: white, line: none}]
+    hands: [{angle: 20, shape: dauphine, length: 9, width: 1.8, widest_at: 2, base_width: 1, tip_width: 0, tail: 0, fill: red, line: none}]
+    hub: [{r: 1.2, fill: white, line: none}]
+markers:
+  from: sample
+  each: {shape: bar, ends: square, from: 42, to: 51, width: 2.4, fill: white, line: [ink, .5]}
+  except: {12: {double: 3.4}}
+windows:
+  from: sample
+  list:
+  - {shows: moon, centre: [0, 30], turn: 0, shape: moon, r: 13, hump: 4.6, hump_x: 8.4, fill: sky, line: [white, .8], frame: none, moon: {r: 4.2, x: 1.5, y: 7, fill: moon, line: none}, text: none}
+  - {shows: day, centre: [-28, 0], turn: 0, shape: rectangle, width: 14, height: 7, corner: 1, fill: white, line: [ink, .5], frame: none, text: [{value: MON, height: 3.4, width: 10, style: sans, weight: bold, fill: ink}]}
+  - {shows: date, centre: [30, 0], turn: 0, shape: round, r: 5, fill: white, line: [ink, .5], frame: [{grow: 1.4, fill: light, line: [ink, .4]}], text: [{value: 28, height: 4.4, width: 6.4, style: sans, weight: bold, fill: red}]}
+hands:
+  from: sample
+  time: 10:09
+  seconds: 36
+  order: [zone, hour, minute, second]
+  hour: {shape: sword, length: 33, width: 5, widest_at: 26, base_width: 2, tip_width: 0, tail: 0, fill: white, line: [ink, .6]}
+  minute: {shape: dauphine, length: 50, width: 5, widest_at: 9, base_width: 2.4, tip_width: 0, tail: 8, tail_width: 1, fill: white, line: [ink, .6]}
+  second: {shape: baton, ends: square, length: 52, width: .8, tail: 14, fill: red, line: none, extras: [{shape: disc, at: 38, size: 2.2, fill: red, line: none}]}
+  zone: {angle: 215, shape: baton, ends: square, length: 46, width: 1.2, tail: 0, fill: red, line: none, extras: [{shape: lozenge, from: 42, to: 51, width: 6, fill: red, line: none}]}
+  hub: [{r: 3, fill: light, line: [ink, .6]}]
+heights:
+  from: sample
+  ring: {r: 66, profile: [[0, 24], [0, 29], [-1.5, 31]], teeth: 100, fill: light, cap: light, face: 31}
+  dial: 31
+  glass: {r: 57, profile: [[0, 31], [-1, 34], [-8, 36]]}
+back:
+  from: sample
+  strap: {fold: 8, stitching: none}
+  items:
+  - {kind: shape, r: 66, fill: steel, line: [ink, 1.6]}
+  - {kind: notches, count: 6, first: 0, at: 57, width: 7, height: 5, fill: dark, line: [ink, 1]}
+  - {kind: around, text: STAINLESS STEEL, r: 48, a0: 310, a1: 410, height: 4, style: sans, weight: bold, facing: out, fill: dark}
+  - {kind: around, text: WATER RESISTANT, r: 48, a0: 230, a1: 130, height: 4, style: sans, weight: bold, facing: in, fill: dark}
+  - {kind: shape, r: 40, fill: light, line: [ink, 1]}
+  - {kind: pattern, pattern: stripes, step: 8, turn: 30, r: 39, colour: dark, line_width: .8}

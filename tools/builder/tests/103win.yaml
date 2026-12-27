@@ -1,0 +1,9 @@
+# Yacht-Master 16622: date at 3 under a magnifier. The date is drawn as large as you see it through the lens.
+watch: 103
+mm: 3.6
+colours: {frame: '#7f8489', white: '#fafaf7', lens: '#dfe1e1', lens_edge: '#f6f8f9'}
+windows:
+  from: dealer photo named in watches/103
+  list:
+  - {shows: date, centre: [33.1, 0], turn: 0, shape: rectangle, width: 17.8, height: 10.6, corner: 1, fill: white, line: [frame, .7], frame: none, text: [{value: 2, height: 7.6, width: 5.9, style: sans, weight: normal, fill: ink}]}
+magnifier: {from: dealer photo named in watches/103, centre: [33.1, 0], width: 25, height: 20.4, corner: 6.4, fill: lens, opacity: .28, line: [lens_edge, 1.3]}

@@ -111,7 +111,7 @@ def hand(a,pts,fill,st=INK,sw=.6,c=(100,140)):
     cs,sn=cos(D(a)),sin(D(a));return pg([(c[0]+x*cs+r*sn,c[1]+x*sn-r*cs) for x,r in pts],fill,f' stroke="{st}" stroke-width="{sw}" stroke-linejoin="round"')
 def subhand(c,a):return hand(a,[(-.5,1),(-.9,4.5),(0,12),(.9,4.5),(.5,1)],WH,INK,.3,c)+f'<circle cx="{f(c[0])}" cy="{f(c[1])}" r="1.7" fill="{WH}" stroke="{INK}" stroke-width=".4"/><circle cx="{f(c[0])}" cy="{f(c[1])}" r=".55" fill="{INK}"/>'
 o.append('<g>'+subhand(c9,205)+subhand(c3,0)+subhand(c6,0)+'</g>')
-HA,MA=306,53
+HA,MA=304.4,53
 # hour hand: a shaft that gets slimmer, then a large arrow head filled with glowing paint (the broad arrow)
 o.append(hand(HA,[(-2.4,0),(-2.4,2.5),(-1.2,20.6),(-6.6,20),(0,32.4),(6.6,20),(1.2,20.6),(2.4,2.5),(2.4,0)],HS))
 o.append(hand(HA,[(-4.3,21.6),(0,29.8),(4.3,21.6)],LU,'none',0))

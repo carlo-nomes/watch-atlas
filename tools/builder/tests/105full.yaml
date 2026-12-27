@@ -1,0 +1,97 @@
+# Cartier Tank Louis Cartier WGTA0011: rectangular, side bars that run on as lugs, fanned Roman numerals, railway track. Numbers from watches/105 (straight official pictures of front and back).
+watch: 105
+mm: 4.31
+colours: {gold: '#e2b091', light: '#f4d6c0', dark: '#c08a6a', leather: '#4d3d37', edge: '#332723', scale: '#2f2420', stitch: '#6f5a51', lining: '#a59c94', silver: '#ecebe7', centre: '#e2e1dc', wave: '#cfcec8', print: '#1b1a1a', blue: '#2b4fa0', blue_dark: '#162a5c', pin: '#aebbdc', bar: '#6d6b68', small: '#4b4a48', thread: '#d8d2cb', engraved: '#a8765a'}
+case:
+  from: official front picture shown by Watches of Switzerland
+  kind: bars
+  fill: {top: gold, side: gold, under: dark}
+  line: [ink, 2]
+  curved: false
+  sides: [[0, 55], [66.9, 55], [70.2, 54.1], [72.4, 52], [73.4, 48.5]]
+  lug_gap: 84.8
+  top: [[0, 27], [73.4, 27]]
+  below: [[0, 6], [73.4, 6]]
+  middle: {width: 85, height: 112, corner: 0, low: 6, high: 23.6, line: [ink, 1.6]}
+  back: {width: 103.8, height: 112, corner: 0, profile: [[0, 0], [0, 6]], fill: dark}
+  facets:
+  - {points: [[70.8, 47], [0, 47]], line: [light, 2.8]}
+  - {points: [[66.4, 53], [0, 53]], line: [dark, 1.6]}
+  studs: none
+crowns:
+- {from: official front picture, angle: 90, z: 16, shape: round, profile: [[53, 5], [54, 8.8], [55, 9.6], [59.6, 9.6], [60.6, 8.4]], ridges: {count: 18, inner: 54.2, outer: 60, width: .8}, cap_ring: none, fill: gold, cap: gold}
+- {from: official front picture, angle: 90, z: 16, shape: round, profile: [[60.6, 8.4], [66.2, 5.8]], ridges: none, cap_ring: none, fill: light, cap: light}
+- {from: official front picture, angle: 90, z: 16, shape: round, profile: [[66.2, 5.4], [70, 4.4], [72.6, 2.6], [73.9, .4]], ridges: none, cap_ring: none, fill: blue, cap: blue}
+band:
+  from: official front picture
+  kind: leather
+  joins: pins
+  start: 56
+  gap: none
+  fill: {face: leather, edge: edge, lining: lining}
+  line: [ink, 2]
+  thickness: 9.5
+  curve: [[56, 15.5], [66, 14.8], [75, 12.2], [85, 7.2], [95, .5], [106, -9], [116, -19.5], [127, -32], [143, -52]]
+  half: [[56, 41.7], [143, 39.4]]
+  grain: {kind: crocodile, middle: 52, scale: 12, small: 6, seed: 5, colour: scale, width: .9}
+  stitching: {inset: 6, start: 65, colour: stitch, width: 1, dash: 2.8 2, across: false}
+dial:
+  from: official front picture
+  layers:
+  - {width: 80.6, height: 97, corner: 0, fill: silver, line: [ink, 1.2]}
+  - {width: 37.8, height: 49.6, corner: 0, fill: centre, line: none}
+  patterns:
+  - {kind: rings, first: 5, step: 4, width: 37.8, height: 49.6, corner: 0, colour: wave, line_width: .4}
+track:
+  from: official front picture
+  circles: none
+  marks: none
+  box: {inner: [37.8, 49.6], outer: [43.8, 55.6], colour: print, line_width: .45, block: 2.1}
+markers:
+  from: official front picture
+  fan: {inner: [25, 31], outer: [36.4, 42.4], thick: 2.2, thin: .56, serif: .75, fill: print, list: [[top, XI, -16.6], [top, XII, 0], [top, I, 18.5], [right, II, -17.2], [right, III, 0], [right, IIII, 18], [bottom, V, 19.7], [bottom, VI, 0], [bottom, VII, -16.2], [left, VIII, 20.2], [left, IX, 0], [left, X, -17.2]]}
+lettering:
+  from: official front picture
+  lines:
+  - {kind: bar, x: 0, y: -17.45, width: 27.6, height: 2.3, fill: bar}
+  - {kind: text, text: SWISS MADE, x: 0, y: 44.5, height: 1.4, width: 13.5, style: sans, weight: normal, fill: small}
+hands:
+  from: official front picture
+  time: 10:09:40
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: sword, length: 23.4, width: 2.5, widest_at: 19, base_width: 1.3, tip_width: 0, tail: 0, fill: blue, line: [blue_dark, .5]}
+  minute: {shape: sword, length: 33, width: 2.4, widest_at: 28.6, base_width: 1.3, tip_width: 0, tail: 0, fill: blue, line: [blue_dark, .5]}
+  hub:
+  - {r: 3.7, fill: blue, line: [blue_dark, .7]}
+  - {r: .9, fill: pin, line: none}
+heights:
+  from: official picture of the side
+  ring: none
+  dial: 23.7
+  glass: {width: 80.6, height: 97, corner: 0, profile: [[0, 23.6], [-1.5, 28.4]]}
+custom:
+- after: case
+  z: dial
+  from: official front picture
+  items:
+  - {kind: line, through: [[-42.4, -54.3], [42.4, -54.3]], colour: light, width: 1.6}
+  - {kind: line, through: [[-42.4, 54.3], [42.4, 54.3]], colour: dark, width: 1.6}
+back:
+  from: official picture of the back
+  strap: {fold: 9, stitching: thread}
+  items:
+  - {kind: shape, width: 103.8, height: 112, corner: 0, fill: gold, line: [ink, 1.8]}
+  - {kind: shape, width: 92.4, height: 101, corner: 0, fill: gold, line: [dark, .7]}
+  - {kind: line, through: [[-51.9, -56], [-46.2, -50.5]], colour: dark, width: .7}
+  - {kind: line, through: [[51.9, -56], [46.2, -50.5]], colour: dark, width: .7}
+  - {kind: line, through: [[-51.9, 56], [-46.2, 50.5]], colour: dark, width: .7}
+  - {kind: line, through: [[51.9, 56], [46.2, 50.5]], colour: dark, width: .7}
+  - {kind: screws, size: 2.4, fill: light, slot: ink, at: [[-48.6, -51.6, 110], [-48.6, -20.7, 5], [-48.6, 19.9, 60], [-48.6, 51.6, 150], [48.6, -51.6, 125], [48.6, -20.7, 20], [48.6, 19.9, 75], [48.6, 51.6, 165]]}
+  - {kind: bar, x: 0, y: -27, width: 48, height: 4.2, fill: dark}
+  - {kind: bar, x: 0, y: -6.5, width: 30, height: 2.4, fill: dark}
+  - {kind: text, text: SWISS MADE, x: 0, y: 3, height: 4, width: 36, style: sans, weight: normal, fill: engraved}
+  - {kind: bar, x: -12, y: 12.5, width: 11, height: 2.2, fill: dark}
+  - {kind: bar, x: 11, y: 12.5, width: 14, height: 2.2, fill: dark}
+  - {kind: bar, x: 0, y: 21, width: 40, height: 2.4, fill: dark}
+  - {kind: bar, x: 0, y: 31, width: 34, height: 2.2, fill: dark}

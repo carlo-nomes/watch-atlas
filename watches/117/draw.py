@@ -57,7 +57,7 @@ for y,wd,h,c in((116,35,2.7,'#74777b'),(121,22.5,1.3,'#8b8e91'),(159.9,32,1.8,'#
 # hands: slim steel dauphine hands, thin seconds needle
 def hand(a,pts,fill,st='#4b4f54',sw=.6):
     c,s_=cos(D(a)),sin(D(a));return pg([(100+x*c+r*s_,140+x*s_-r*c) for x,r in pts],fill,f' stroke="{st}" stroke-width="{sw}" stroke-linejoin="round"')
-HA,MA,SA=306,52,208
+HA,MA,SA=304.3,52,208
 for a_,Ln,w in((HA,35.5,2.8),(MA,51.5,2.4)):
     o.append(hand(a_,[(0,-7),(-w,0),(0,Ln),(w,0)],'#7f858a'))
     o.append(hand(a_,[(0,-6.2),(-w+.4,0),(0,Ln-1.2)],'#dfe2e4','none',0))

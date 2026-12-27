@@ -1,0 +1,71 @@
+# Panerai Radiomir 3646 Type D: cushion case, wire loops, tapered crown. Numbers from watches/125 (auction photos 260642 and 260691).
+watch: 125
+mm: 2.81
+colours: {steel: '#b9bdc0', light: '#dcdfe1', dark: '#8f9498', leather: '#4a3126', edge: '#38241c', lining: '#8a6a52', thread: '#a9683c', lume: '#c9773d', glass: '#57595b', dial: '#19191a', hand: '#2c3a52', hand_edge: '#9aa3ad', plate: '#c6c9cb', seam: '#7d8286'}
+case:
+  from: straight auction photo of case number 260691
+  kind: wires
+  fill: {top: steel, side: steel, under: dark}
+  line: [ink, 2]
+  body: {corners: [[-52.6, -53.2], [52.6, -53.2], [52.6, 53.2], [-52.6, 53.2]], bulge: [64.5, 66], soft: 5, profile: [[-5, 4], [0, 9.5], [0, 16], [-5, 21.5]]}
+  wire: {x: 42.5, reach: 74.5, corner: 4, thickness: 2.8, z: 9, root: 50, fill: light}
+  back: {points: [[0, -62], [31, -53.69], [53.69, -31], [62, 0], [53.69, 31], [31, 53.69], [0, 62], [-31, 53.69], [-53.69, 31], [-62, 0], [-53.69, -31], [-31, -53.69]], profile: [[-3, -2], [-1, -.6], [0, .6], [0, 4.6]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- {from: straight auction photo, angle: 90, z: 13, shape: round, profile: [[64, 3.8], [67.6, 3.8], [67.7, 6.5], [70.6, 8.4], [74.4, 9.7], [76.6, 8], [77.8, 4]], ridges: {count: 22, inner: 68.8, outer: 76.4, width: .8}, cap_ring: .5, fill: light, cap: light}
+band:
+  from: straight auction photo
+  kind: leather
+  joins: pins
+  start: 68.5
+  gap: 5.7
+  fill: {face: leather, edge: edge, lining: lining}
+  line: [ink, 2]
+  thickness: 6.5
+  curve: [[66, 7.5], [72, 10.5], [76, 10], [84, 6], [96, -3], [110, -15], [124, -30], [142, -52]]
+  half: [[68.5, 34.5], [146, 34.5]]
+  grain: none
+  stitching: {inset: 3.5, start: 78, colour: thread, width: 1.1, dash: 3.2 2, across: only}
+ring:
+  from: straight auction photo
+  layers:
+  - {r: 61, fill: light, line: [ink, 1.6]}
+  - {r: 58.4, fill: light, line: [dark, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: straight auction photo
+  layers:
+  - {r: 55.4, fill: glass, line: [ink, 1.2]}
+  - {r: 51, fill: dial, line: [ink, .8]}
+markers:
+  from: straight auction photo
+  each: {shape: bar, ends: square, from: 34.6, to: 47.4, width: 2, fill: lume, line: none}
+  except:
+    12: &n {shape: numeral, style: sans, at: 40.7, height: 14.4, width: 22.4, weight: normal, stroke: 0, facing: upright, fill: lume}
+    3: *n
+    6: *n
+    9: *n
+hands:
+  from: straight auction photo
+  time: 10:10:20
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[2, 1.15], [6.5, 2.3], [34.2, 2.3], [37.4, 0]], fill: hand, line: [hand_edge, .6], strip: [{from: 8, to: 18.9, width: 3, ends: square, fill: lume}, {from: 19.9, to: 33, width: 3, ends: square, fill: lume}]}
+  minute: {shape: points, curved: false, points: [[2, .88], [6.5, 1.75], [46.2, 1.75], [49.4, 0]], fill: hand, line: [hand_edge, .6], strip: {from: 9, to: 45, width: 2.1, ends: square, fill: lume}}
+  hub:
+  - {r: 3.8, fill: hand, line: [ink, .8]}
+  - {r: 1.6, fill: dark, line: none}
+heights:
+  from: photos of the sister watch; total thickness is an estimate
+  ring: {r: 61, profile: [[-1.2, 21.5], [0, 22.6], [0, 30], [-2.4, 31.6]], teeth: none, fill: light, cap: light, face: 31.8}
+  dial: 31.8
+  glass: {r: 55.4, profile: [[0, 31.6], [-1.5, 35], [-7, 38.6], [-17, 40.6], [-30, 41.4]]}
+back:
+  from: straight photo of the back of the sister watch
+  strap: {fold: 12, stitching: none}
+  items:
+  - {kind: shape, points: [[0, -62], [31, -53.69], [53.69, -31], [62, 0], [53.69, 31], [31, 53.69], [0, 62], [-31, 53.69], [-53.69, 31], [-62, 0], [-53.69, -31], [-31, -53.69]], fill: light, line: [ink, 1.5]}
+  - {kind: shape, r: 58.4, fill: plate, line: [seam, .9]}

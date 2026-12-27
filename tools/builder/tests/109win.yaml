@@ -1,0 +1,24 @@
+# Casiotron: liquid crystal screen in a polished frame. Numbers from watches/109 (Casio press picture and auction photos).
+watch: 109
+mm: 3.54
+colours: {frame: '#e6e7e8', edge: '#6a6f73', mat: '#b9bdbd', mat_line: '#8b9091', lcd: '#8d927b', lit: '#15171c', white: '#f4f5ef', red: '#a01f26'}
+screen:
+  from: Casio press picture of the 1974 watch
+  layers:
+  - {width: 71.4, height: 52.6, corner: 6, fill: frame, line: [ink, 1.4]}
+  - {width: 63.2, height: 48.2, corner: 4, fill: mat, line: [edge, .8]}
+  - {centre: [0, -13.6], width: 56.4, height: 15, corner: .6, fill: lcd, line: [edge, .5]}
+  - {centre: [0, 6], width: 56.4, height: 21, corner: .6, fill: lcd, line: [edge, .5]}
+  patterns: none
+  figures:
+  - {show: "10", x: -19.8, y: 6.2, width: 9.7, height: 15.6, stroke: 2, gap: 3.2, lean: .08, fill: lit}
+  - {show: ":", x: -.6, y: 6.2, width: 9.7, height: 15.6, stroke: 2, gap: 0, lean: .08, colon: 3, dot: 1.4, fill: lit}
+  - {show: "58", x: 16.6, y: 6.2, width: 9.7, height: 15.6, stroke: 2, gap: 2.6, lean: .08, fill: lit, unlit: lcd}
+  words:
+  - {kind: text, text: Sun, x: -24, y: -17.2, height: 3.2, width: 6, style: sans, weight: bold, fill: red}
+  - {kind: text, text: Mon, x: -16, y: -17.2, height: 3.2, width: 6.4, style: sans, weight: bold, fill: white}
+  - {kind: text, text: Sat, x: 23.2, y: -17.2, height: 3.2, width: 5.2, style: sans, weight: bold, fill: white}
+  - {kind: text, text: PM, x: 23.2, y: -8.2, height: 2.1, width: 4.6, style: sans, weight: bold, fill: red}
+  signs:
+  - {kind: shape, points: [[-26.8, -14.6], [-22.2, -14.6], [-20.4, -12.8], [-22.2, -11], [-26.8, -11]], fill: lit, line: none}
+  - {kind: shape, points: [[20.4, -14.6], [26.4, -14.6], [26.4, -11], [20.4, -11], [22.2, -12.8]], fill: lit, line: none}

@@ -63,7 +63,7 @@ o.append('<rect x="87" y="160.2" width="26" height="2.6" rx="1.3" fill="#b9b7b0"
 IDX['hands']=len(o)
 def hand(a,pts,fill,st=INK,sw=.6):
     c,s_=cos(D(a)),sin(D(a));return pg([(100+x*c+r*s_,140+x*s_-r*c) for x,r in pts],fill,f' stroke="{st}" stroke-width="{sw}" stroke-linejoin="round"')
-HA,MA,SA=303,53,216
+HA,MA,SA=304.4,53,216
 # lance hands: narrow at the centre, slowly widening to the shoulder near the tip, then a sharp point; the glowing filling is a long drop
 o.append(hand(HA,[(-.8,2),(-2.7,23.6),(0,30.8),(2.7,23.6),(.8,2)],'#2a2b2d','#c9c6ba',.7))
 o.append(hand(HA,[(-.6,9),(-1.7,23.4),(0,27),(1.7,23.4),(.6,9)],CR,'none',0))

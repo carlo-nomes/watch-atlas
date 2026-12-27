@@ -113,7 +113,7 @@ if __name__=='__main__':
     def hand(a,pts,fill,st='#3c3f44',sw=.6):
         c,s_=cos(D(a-90)),sin(D(a-90));return pg([(100+x*c-r*s_,140+x*s_+r*c) for x,r in pts],fill,f' stroke="{st}" stroke-width="{sw}" stroke-linejoin="round"')
     sym=lambda L:L+[(x,-r) for x,r in L[::-1]]
-    HA,MA,SA=301,55.4,221.6;ST='#c9cccf'
+    HA,MA,SA=304.6,55.4,221.6;ST='#c9cccf'
     o.append(hand(MA,sym([(-9.2,2.7),(-3,1.7),(3,2.9),(8,2.9),(45.4,1),(46.5,.5)]),ST))
     o.append(hand(MA,sym([(8.6,1.9),(44,.5)]),W,'none',0))
     o.append(hand(HA,sym([(-9.2,2.7),(-3,1.7),(3,2.7),(8,2.7),(20.4,2),(20.4,5),(31.6,2.2),(33,1.4)]),ST))

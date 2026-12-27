@@ -2,7 +2,7 @@
 # Read by model.py through tools/builder. Change numbers here, never in front.svg.
 watch: 119
 mm: 3.74
-colours: {steel: '#d6d9db', insert: '#1c1d20', print: '#cfa869', ring_print: '#cfa869', hours: '#cfa869', print_dark: '#a9843f', lume: '#f1e9cc', pip: '#b3262b', pearl: '#f3efe2', pearl_rim: '#cfa869', rim: '#cfa869', hub: '#cfa869', hub_line: '#a9843f', metal: '#b7bbbe', metal_side: '#d6d9db', metal_dark: '#8e9396', groove: '#666b70', glass: '#63676b', dial: '#17181a'}
+colours: {steel: '#d6d9db', insert: '#1c1d20', print: '#cfa869', ring_print: '#cfa869', hours: '#cfa869', print_dark: '#a9843f', letters: '#cfa869', lume: '#f1e9cc', pip: '#b3262b', pearl: '#f3efe2', pearl_rim: '#cfa869', rim: '#cfa869', hub: '#cfa869', hub_line: '#a9843f', metal: '#b7bbbe', metal_side: '#d6d9db', metal_dark: '#8e9396', groove: '#666b70', glass: '#63676b', dial: '#17181a'}
 ring:
   from: maker's press photo 2018
   layers:
@@ -105,8 +105,14 @@ heights:
   ring: {r: 73.6, profile: [[-1.4, 25], [0, 26.4], [0, 33], [-1.8, 35]], teeth: 120, fill: metal_side, cap: insert, face: 35}
   dial: 34.6
   glass: {r: 59.4, profile: [[0, 35], [-.3, 39], [-2, 42], [-8, 44], [-20, 44.5]]}
-custom:
-- after: markers
-  z: dial
+lettering:
   from: press photo 2018
-  svg: '<rect x="97.7" y="117.6" width="4.6" height="2.6" rx="1.2" fill="#a9843f" /><rect x="89.9" y="124.3" width="20.2" height="2.6" rx="1.3" fill="#a9843f" /><text x="100" y="130.6" font-size="3.1" font-weight="bold" textLength="13.6" lengthAdjust="spacingAndGlyphs" fill="#cfa869">GENEVE</text><text x="100" y="157.8" font-size="3.4" font-weight="bold" textLength="20.6" lengthAdjust="spacingAndGlyphs" fill="#cfa869">200m : 660ft</text><text x="100" y="161.7" font-size="3.1" font-weight="bold" textLength="28.6" lengthAdjust="spacingAndGlyphs" fill="#cfa869">CHRONOMETER</text><text x="100" y="165.5" font-size="3.1" font-weight="bold" textLength="40.2" lengthAdjust="spacingAndGlyphs" fill="#cfa869">OFFICIALLY CERTIFIED</text><path d="M92.2 192.22A52.8 52.8 0 0 0 98.16 192.77" fill="none" stroke="#a9843f" stroke-width="1" stroke-linecap="round" /><path d="M101.84 192.77A52.8 52.8 0 0 0 107.8 192.22" fill="none" stroke="#a9843f" stroke-width="1" stroke-linecap="round" />'
+  lines:
+  - {kind: bar, x: 0, y: -21.1, width: 4.6, height: 2.6, fill: print_dark}
+  - {kind: bar, x: 0, y: -14.4, width: 20.2, height: 2.6, fill: print_dark}
+  - {kind: text, text: GENEVE, x: 0, y: -10.5, height: 2.2, width: 13.6, style: sans, weight: bold, fill: letters}
+  - {kind: text, text: "200m : 660ft", x: 0, y: 16.6, height: 2.4, width: 20.6, style: sans, weight: bold, fill: letters}
+  - {kind: text, text: CHRONOMETER, x: 0, y: 20.6, height: 2.2, width: 28.6, style: sans, weight: bold, fill: letters}
+  - {kind: text, text: OFFICIALLY CERTIFIED, x: 0, y: 24.4, height: 2.2, width: 40.2, style: sans, weight: bold, fill: letters}
+  - {kind: around, r: 52.8, a0: 188.5, a1: 182, height: 1, fill: print_dark}
+  - {kind: around, r: 52.8, a0: 178, a1: 171.5, height: 1, fill: print_dark}

@@ -1,0 +1,125 @@
+# Omega Speedmaster CK2915-1: chronograph with three small dials, engraved speed ring, broad arrow hands. Measured on Menta Watches IMG_7120 and Analog:Shift AS04480 (watches/104).
+watch: 104
+mm: 3.54
+colours: {metal: '#bdc2c6', light: '#d9dcdf', dark: '#8f959a', ring: '#a9aeb2', engraving: '#34373b', dial: '#17181a', sub: '#1e1f22', sub_edge: '#34363a', sub_line: '#2b2d31', white: '#eceae3', lume: '#dfbd62', hand: '#c5c9cc', needle: '#e6e8e9', bar: '#9b9c9d', fine: '#b9b8b3', bright: '#c3c7ca', glass: '#c5cace', glass_line: '#e9ecee', step: '#303236'}
+case:
+  from: Menta Watches IMG_7120; heights from side photos of the same watch
+  kind: flanks
+  fill: {top: metal, side: metal, under: dark}
+  line: [ink, 2]
+  curved: false
+  sides: [[0, 69], [6, 68.7], [12, 67.95], [18, 66.6], [24.3, 64.6], [82, 42.8], [83, 42]]
+  lug_gap: 68.4
+  lug_root: 40
+  tip_width: 68.4
+  top: [[0, 30], [36, 30], [46, 29.3], [58, 26], [70, 20.5], [83, 14]]
+  below: [[0, 9], [52, 9], [64, 8.2], [83, 5]]
+  middle: {r: 68.6, low: 9, high: 30}
+  back: {r: 64, profile: [[-11, 0], [-9.5, 1.2], [-1.5, 5.5], [0, 9]], fill: light}
+  facets:
+  - {points: [[81.8, 39.9], [37.5, 58.4]], line: [light, 1.5]}
+  studs: none
+crowns:
+- &crown {from: Menta Watches IMG_7120, angle: 90, z: 19, shape: round, profile: [[67, 4.6], [70.5, 4.6], [70.7, 10.2], [71.5, 11.2], [79.2, 11.2], [80.2, 10]], ridges: {count: 28, inner: 71.5, outer: 79.2, width: .8}, cap_ring: .7, fill: light, cap: light}
+- &two {from: Menta Watches IMG_7120, angle: 66, z: 19, shape: round, neck: {until: 74.2, fill: dark}, profile: [[66, 2.7], [74.2, 2.7], [74.2, 5], [84.6, 5]], ridges: none, cap_ring: .8, fill: light, cap: light}
+- {<<: *two, angle: 114}
+band:
+  from: Menta Watches IMG_7120
+  kind: links
+  joins: end-link
+  start: 56
+  gap: none
+  fill: {face: metal, edge: metal, lining: none}
+  line: [ink, 1.6]
+  thickness: 7.5
+  curve: [[68, 26.5], [83, 20], [90, 17], [100, 12.5], [112, 5], [124, -4.5], [140, -20]]
+  half: [[60, 33.7], [83, 33.7], [83.01, 31.7], [146, 29.2]]
+  rows:
+  - {x0: -18.8, x1: 18.8, d0: 56, d1: 83, joints: none, mirror: false, fill: metal, line: [ink, 1.1]}
+  - {x0: 19.6, x1: 31, d0: 83.8, d1: 150, joints: [102.4, 121, 139.6], mirror: true, fill: light, line: [ink, 1.4]}
+  - {x0: -18.8, x1: 18.8, d0: 75, d1: 150, joints: [93.6, 112.2, 130.8], mirror: false, fill: metal, line: [ink, 1.4]}
+  joints: [83]
+  studs: none
+  rivets: none
+ring:
+  from: Menta Watches IMG_7120
+  layers:
+  - {r: 69, fill: ring, line: [ink, 2]}
+  - {r: 67.3, fill: ring, line: [bright, .8]}
+  edge: smooth
+  scale:
+  - {speeds: [300, 275, 250, 225, 200, 190, 180, 170, 160, 150, 140, 130, 120, 110, 100, 90, 85, 80, 75, 70, 65, 60], shape: bar, ends: square, from: 60.3, to: 61.2, width: .7, fill: engraving, line: none}
+  - {speeds: [300, 275, 250, 225, 200, 190, 180, 170, 160, 150, 140, 130, 120, 110, 100, 90, 85, 80, 75, 70, 65, 60], shape: numeral, style: sans, at: 64.4, height: 3, width: 4.4, weight: bold, stroke: 0, facing: upright, fill: engraving}
+  screws: none
+dial:
+  from: Analog:Shift AS04480
+  layers:
+  - {r: 59.6, fill: glass, line: [ink, 1.3]}
+  - {r: 56.4, fill: glass, line: [glass_line, 1.8]}
+  - {r: 52.4, fill: dial, line: [ink, .9]}
+  - {r: 44.9, fill: dial, line: [step, .7]}
+track:
+  from: Analog:Shift AS04480
+  circles: none
+  marks:
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 50.3, to: 51.6, width: .25, fill: white, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 45.7, to: 51.6, width: .5, fill: white, line: none}
+small_dials:
+  from: Analog:Shift AS04480
+  list:
+  - centre: [-24.2, 0]
+    shows: running seconds
+    layers: &layers [{r: 15.9, fill: sub, line: [sub_edge, .7]}, {r: 10, fill: sub, line: [sub_line, .3]}, {r: 7, fill: sub, line: [sub_line, .3]}, {r: 4, fill: sub, line: [sub_line, .3]}]
+    marks:
+    - {count: 12, first: 0, shape: bar, ends: square, from: 13.7, to: 15.4, width: .45, fill: white, line: none}
+    - &fig {labels: [[0, 60], [121, 20], [239, 40]], shape: numeral, style: sans, at: 11.1, height: 2.8, width: 4.3, weight: normal, stroke: 0, facing: upright, fill: white}
+    hands: [&sh {angle: 205, shape: points, curved: false, points: [[1, .5], [4.5, .9], [12, 0]], fill: white, line: [ink, .3]}]
+    hub: &hub [{r: 1.7, fill: white, line: [ink, .4]}, {r: .55, fill: ink, line: none}]
+  - centre: [24.2, 0]
+    shows: stopwatch minutes, up to 30
+    layers: *layers
+    marks:
+    - {count: 30, first: 0, skip_every: 5, shape: bar, ends: square, from: 14.3, to: 15.4, width: .45, fill: white, line: none}
+    - {count: 6, first: 0, shape: bar, ends: square, from: 13.7, to: 15.4, width: .45, fill: white, line: none}
+    - {<<: *fig, labels: [[0, 30], [121, 10], [239, 20]]}
+    hands: [{<<: *sh, angle: 0}]
+    hub: *hub
+  - centre: [0, 24.2]
+    shows: stopwatch hours, up to 12
+    layers: *layers
+    marks:
+    - {count: 12, first: 0, skip_every: 3, shape: bar, ends: square, from: 14.3, to: 15.4, width: .45, fill: white, line: none}
+    - {count: 4, first: 0, shape: bar, ends: square, from: 13.7, to: 15.4, width: .45, fill: white, line: none}
+    - {<<: *fig, labels: [[0, 12], [90, 3], [180, 6], [270, 9]], at: 11.4}
+    hands: [{<<: *sh, angle: 0}]
+    hub: *hub
+markers:
+  from: Analog:Shift AS04480
+  each: {shape: bar, ends: square, from: 40.6, to: 51.4, width: 1.8, fill: lume, line: none}
+  except: none
+lettering:
+  from: Analog:Shift AS04480
+  lines:
+  - {kind: bar, x: 0, y: -32.1, width: 5.2, height: 2.6, fill: bar}
+  - {kind: bar, x: 0, y: -25.1, width: 13.2, height: 2.1, fill: bar}
+  - {kind: bar, x: 0, y: -20.5, width: 20.4, height: 1.7, fill: bar}
+  - {kind: text, text: SWISS MADE, x: 0, y: 53, height: 1.2, width: 12, style: sans, weight: normal, fill: fine}
+  - {kind: around, text: TACHYMÈTRE BASE 1000, r: 64.5, a0: 9.7, a1: 61.7, height: 2.65, style: sans, weight: bold, facing: out, fill: engraving}
+hands:
+  from: Analog:Shift AS04480
+  time: 10:08:50
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 2.4], [2.5, 2.4], [20.6, 1.2], [20, 6.6], [32.4, 0]], fill: hand, line: [ink, .6], strip: {points: [[21.6, 4.3], [29.8, 0]], fill: lume}}
+  minute: {shape: points, curved: false, points: [[0, 2.4], [5, 2.5], [46.3, 0]], fill: hand, line: [ink, .6], strip: {points: [[8, 1.2], [33, .35]], fill: lume}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-10, .45], [43, .4], [44.5, .95], [51.4, 0]], fill: needle, line: [ink, .3]}
+  hub:
+  - {r: 3.3, fill: hand, line: [ink, .6]}
+  - {r: 1.5, fill: needle, line: [ink, .5]}
+heights:
+  from: side photos at Menta Watches, estimate
+  ring: {r: 69, profile: [[-.4, 29.5], [0, 31.6], [-1.2, 34], [-9.4, 35.6]], teeth: none, fill: ring, cap: ring, face: 35.6}
+  dial: 35.6
+  glass: {r: 59.6, profile: [[0, 35.6], [-.5, 40.5], [-2.6, 43.6], [-8, 45.6], [-22, 46.5]]}
+custom:
+- {after: markers, z: dial, from: Analog:Shift AS04480, svg: '<circle cx="97.2" cy="98.9" r="1.1" fill="#dfbd62"/><circle cx="102.8" cy="98.9" r="1.1" fill="#dfbd62"/>'}

@@ -1,7 +1,7 @@
 # Audemars Piguet Royal Oak 15202BA. Numbers measured on European Watch 67616, image 1 (watches/107).
 watch: 107
 mm: 3.77
-colours: {gold: '#efd896', edge: '#f6e7b8', gold_dark: '#8f6d2a', screw: '#e6e8ea', slot: '#70757b', print: '#e9edf3', lume: '#f6f3e8', body: '#dcb968', slope: '#cfa957', under: '#b9933f', dial: '#27467f'}
+colours: {gold: '#efd896', edge: '#f6e7b8', gold_dark: '#8f6d2a', screw: '#e6e8ea', slot: '#70757b', print: '#e9edf3', lume: '#f6f3e8', body: '#dcb968', slope: '#cfa957', under: '#b9933f', dial: '#27467f', rose: '#e3ae80', rose_dark: '#a8744a', plate: '#b7bcc0', rim: '#6d6a63', bridge: '#cdd1d4', wheel: '#aab0b4', dark: '#4a4e53', brass: '#c79a45', gold_wheel: '#c9b27a', ruby: '#a8386b', steel: '#d9dcdf', grey: '#8f959a', seam: '#9da3a9'}
 ring:
   from: European Watch 67616, image 1
   layers:
@@ -85,3 +85,27 @@ dial:
 custom:
 - {after: dial, z: dial, from: European Watch 67616, svg: '<defs><clipPath id="w107-c"><circle cx="100" cy="140" r="52.6" /></clipPath></defs><path d="M48 90.7H152M50.7 88V192M48 94.1H152M54.1 88V192M48 97.5H152M57.5 88V192M48 100.9H152M60.9 88V192M48 104.3H152M64.3 88V192M48 107.7H152M67.7 88V192M48 111.1H152M71.1 88V192M48 114.5H152M74.5 88V192M48 117.9H152M77.9 88V192M48 121.3H152M81.3 88V192M48 124.7H152M84.7 88V192M48 128.1H152M88.1 88V192M48 131.5H152M91.5 88V192M48 134.9H152M94.9 88V192M48 138.3H152M98.3 88V192M48 141.7H152M101.7 88V192M48 145.1H152M105.1 88V192M48 148.5H152M108.5 88V192M48 151.9H152M111.9 88V192M48 155.3H152M115.3 88V192M48 158.7H152M118.7 88V192M48 162.1H152M122.1 88V192M48 165.5H152M125.5 88V192M48 168.9H152M128.9 88V192M48 172.3H152M132.3 88V192M48 175.7H152M135.7 88V192M48 179.1H152M139.1 88V192M48 182.5H152M142.5 88V192M48 185.9H152M145.9 88V192M48 189.3H152M149.3 88V192" fill="none" stroke="#1b3360" stroke-width=".9" clip-path="url(#w107-c)" />'}
 - {after: markers, z: dial, from: European Watch 67616, svg: '<rect x="135.6" y="134.9" width="12.6" height="10.2" fill="#3f63a3" stroke="#1b3360" stroke-width=".5" /><rect x="136.9" y="136" width="10" height="8" fill="#101d3a" /><text x="141.9" y="142.6" font-size="7.2" fill="#f4f4f4">25</text><rect x="82.2" y="119.6" width="35.6" height="2.6" rx="1.3" fill="#c3cde0" /><text x="100" y="126.8" font-size="2.7" letter-spacing=".3" fill="#e3e8f1">AUTOMATIC</text><rect x="95.6" y="156.8" width="8.8" height="4.2" rx="1.2" fill="#efd896" stroke="#15171c" stroke-width=".4" /><text x="93.2" y="184.6" font-size="2.2" fill="#e3e8f1">SWISS</text><text x="106.8" y="184.6" font-size="2.2" fill="#e3e8f1">MADE</text>'}
+back:
+  from: European Watch 67616, image 4
+  items:
+  - {kind: line, through: [[-53.6, 76], [53.6, 76]], colour: ink, width: 1.1}
+  - {kind: line, through: [[-53.6, -76], [53.6, -76]], colour: ink, width: 1.1}
+  - {kind: shape, corners: [[28.9, -69.9], [69.9, -28.9], [69.9, 28.9], [28.9, 69.9], [-28.9, 69.9], [-69.9, 28.9], [-69.9, -28.9], [-28.9, -69.9]], bulge: 72, fill: gold, line: [ink, 1.8]}
+  - {kind: screws, size: 4.7, fill: steel, slot: ink, at: [[-24.7, -59.5, 45], [24.7, -59.5, 110], [59.5, -24.7, 40], [59.5, 24.7, 80], [24.7, 59.5, 75], [-24.7, 59.5, 175], [-59.5, 24.7, 35], [-59.5, -24.7, 90]]}
+  - {kind: bar, x: 0, y: -62, width: 26, height: 2.6, fill: under}
+  - {kind: bar, x: 0, y: 62.5, width: 22, height: 2.6, fill: under}
+  - {kind: shape, r: 55.5, fill: edge, line: [ink, 1.2]}
+  - {kind: shape, r: 53.5, fill: plate, line: [ink, .9]}
+  - {kind: shape, r: 44, fill: rim, line: [ink, .9]}
+  - {kind: shape, r: 39.5, fill: bridge, line: [ink, .9]}
+  - {kind: line, through: [[-28, -27], [-12, -39]], colour: seam, width: .7}
+  - {kind: line, through: [[12, -39], [34, -18]], colour: seam, width: .7}
+  - {kind: wheel, centre: [-10.7, -21.6], r: 16.2, teeth: 60, hub: 2.4, fill: wheel, line: [ink, 1.1]}
+  - {kind: wheel, centre: [-24.8, -1.7], r: 9, teeth: none, hub: 6, fill: gold_wheel, line: [ink, 1]}
+  - {kind: wheel, centre: [11.3, -5.9], r: 6.2, teeth: none, hub: 1.2, fill: wheel, line: [ink, 1]}
+  - {kind: wheel, centre: [23.5, -4.8], r: 7.2, teeth: none, hub: 1.6, fill: wheel, line: [ink, 1]}
+  - {kind: balance, centre: [-10, 19], r: 9.5, width: 1.8, turn: 0, fill: brass}
+  - {kind: jewels, r: 1.2, fill: ruby, rim: steel, at: [[14, -22.7], [25.6, -28], [32, -20.6], [35.5, -8.6], [22, 13], [7, 22]]}
+  - {kind: rotor, outer: 53.5, inner: 36, a0: 90, a1: 270, hub: 9, arm: 9, arms: [90, 270], fill: rose, line: [ink, 1.2], axle: {r: 5.6, fill: gold, line: [ink, 1]}}
+  - {kind: around, r: 50.6, a0: 97, a1: 263, height: 1.2, fill: rose_dark}
+  - {kind: jewels, r: 1.2, fill: ruby, rim: gold, at: [[0, .5]]}

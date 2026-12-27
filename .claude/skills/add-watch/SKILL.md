@@ -46,3 +46,5 @@ Follow "Batches with agents" in `tools/ADD_WATCH.md`: at most ten watches per ag
 ## Adding a group or list
 
 That is a single file in `groups/`; see "A new group" in `tools/ADD_WATCH.md`.
+
+Draw with the builder: `python3 tools/builder/new_spec.py NNN <example>`, then replace every number in `spec.yaml` by one measured on photos of this watch. Lay the front over a straight photo with `tools/builder/overlay.py` before the second reader starts. Both are explained in `tools/builder/README.md`.

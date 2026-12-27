@@ -3,6 +3,7 @@
 Input is a dict from a spec file (see README.md), output is a list of named SVG groups.
 Units are drawing units; "14.2mm" is converted with the spec's `mm`. Angles are degrees from 12, clockwise. Centre is 100,140.
 Nothing has a silent default: a missing or unknown key stops the build and says where."""
+import re
 from math import sin,cos,pi,radians as D
 INK='#15171c'
 class SpecError(Exception):pass
@@ -28,6 +29,7 @@ class Node:
     def raw(s,k):
         s.seen.add(k)
         if s.d.get(k) is None:raise SpecError(f'{s.where}.{k} is missing: measure it, or write it down as none')
+        if k=='from' and str(s.d[k]).startswith('TODO'):raise SpecError(f'{s.where}.from: name the photo or page these numbers were measured on')
         return s.d[k]
     def num(s,k):return s.ctx.num(s.raw(k),f'{s.where}.{k}')
     def nums(s,k):return [s.ctx.num(v,f'{s.where}.{k}') for v in s.raw(k)]
@@ -86,7 +88,7 @@ def roman(s,h,thick,thin,serif):
 def facing(how,a):
     """turn of a figure at angle a. out: tops outwards. in: tops inwards. upright: as you read it. readable: out, but turned round in the lower half"""
     return {'out':a,'in':a+180,'upright':0,'readable':a if min(a%360,360-a%360)<=90 else a+180}[how]
-CAP=.716   # height of a capital in Arial, as a share of the font size
+CAP={'sans':.716,'serif':.662}   # height of a capital, as a share of the font size
 def mark(n,a,c=(0,0),label=None):
     """one mark at angle a"""
     sh=n.pick('shape','bar','dot','triangle','numeral','points');o=''
@@ -115,7 +117,7 @@ def mark(n,a,c=(0,0),label=None):
                 d+='M'+'L'.join(f'{f(x+px*cos(D(turn))+py*sin(D(turn)))} {f(y+px*sin(D(turn))-py*cos(D(turn)))}' for px,py in q)+'Z'
             o=f'<path d="{d}" fill="{fill}"/>'
         else:
-            size=h/CAP;fam='Times New Roman, Liberation Serif, serif' if style=='serif' else 'Arial, Helvetica, sans-serif'
+            size=h/CAP[style];fam='Times New Roman, Liberation Serif, serif' if style=='serif' else 'Arial, Helvetica, sans-serif'
             w=n.num('width')*(len(t)/2 if len(t)!=2 else 1)          # width of two figures
             bold=n.pick('weight','normal','bold');st=n.num('stroke')
             o=f'<text x="{f(x)}" y="{f(y+h/2)}" font-family="{fam}" font-weight="{bold}" font-size="{f(size)}" text-anchor="middle" textLength="{f(w)}" lengthAdjust="spacingAndGlyphs" fill="{fill}"'+(f' stroke="{fill}" stroke-width="{f(st)}"' if st else '')+f' transform="rotate({f(turn)} {f(x)} {f(y)})">{t}</text>'
@@ -123,17 +125,75 @@ def mark(n,a,c=(0,0),label=None):
 def marks(n,c=(0,0)):
     """a group of equal marks. count and first (first in degrees), or minutes: a list"""
     if n.has('minutes'):A=[(m*6,m) for m in n.nums('minutes')]
+    elif n.has('labels'):A=[(n.ctx.num(a,n.where),str(t)) for a,t in n.raw('labels')]            # [angle, text]
+    elif n.has('speeds'):A=[((21600/v)%360,f'{v:g}') for v in n.nums('speeds')]                  # tachymeter: 60 stands at 12
     else:
         k,a0=int(n.num('count')),n.num('first');skip=[round(x,3) for x in n.nums('skip')] if n.has('skip') else []
         A=[(a0+360*i/k,i) for i in range(k)];A=[(a,i) for a,i in A if round(a%360,3) not in skip]
         if n.has('skip_every'):e=int(n.num('skip_every'));A=[(a,i) for a,i in A if i%e]
-    rest={k:v for k,v in n.d.items() if k not in('minutes','count','first','skip','skip_every')};out='';paths={}
+    rest={k:v for k,v in n.d.items() if k not in('minutes','count','first','skip','skip_every','labels','speeds')};out='';paths={}
     if n.d.get('shape')=='bar' and n.d.get('ends')=='square' and n.d.get('line') in(None,'none') and 'line' in n.d and not n.d.get('strip') and not n.d.get('double'):
         q=Node(rest,n.where,n.ctx);q.raw('shape'),q.raw('ends');q.line();r0,r1,w,fill=q.num('from'),q.num('to'),q.num('width'),q.colour('fill');q.done()
         d=''.join(f'M{f(P(r0,a,c)[0])} {f(P(r0,a,c)[1])}L{f(P(r1,a,c)[0])} {f(P(r1,a,c)[1])}' for a,_ in A)
         return f'<path d="{d}" fill="none" stroke="{fill}" stroke-width="{f(w)}" stroke-linecap="butt"/>'
-    for a,i in A:out+=mark(Node(rest,n.where,n.ctx),a,c,label=f'{i:g}' if n.has('minutes') else i or 12)
+    for a,i in A:out+=mark(Node(rest,n.where,n.ctx),a,c,label=f'{i:g}' if n.has('minutes') else i if isinstance(i,str) else i or 12)
     return out
+
+# ---------------- outlines ----------------
+def rounded_box(w,h,r,m=10):
+    """rectangle with round corners, centred, clockwise, y down"""
+    if r<=0:return [(-w/2,-h/2),(w/2,-h/2),(w/2,h/2),(-w/2,h/2)]
+    r=min(r,w/2,h/2);o=[]
+    for x,y,a in((w/2-r,-h/2+r,0),(w/2-r,h/2-r,90),(-w/2+r,h/2-r,180),(-w/2+r,-h/2+r,270)):o+=[(x+r*sin(D(a+90*i/m)),y-r*cos(D(a+90*i/m))) for i in range(m+1)]
+    return o
+def outline(n,m=96):
+    """r (round) | width, height, corner | corners with bulge (one reach for all sides, or one for each) and soft | points"""
+    if n.has('r'):r=n.num('r');return [(r*sin(2*pi*i/m),-r*cos(2*pi*i/m)) for i in range(m)]
+    if n.has('width'):return rounded_box(n.num('width'),n.num('height'),n.num('corner'))
+    if n.has('corners'):
+        C=[(n.ctx.num(a,n.where),n.ctx.num(b,n.where)) for a,b in n.raw('corners')];b=n.raw('bulge');B=[None if b=='none' else n.ctx.num(b[i%len(b)] if isinstance(b,list) else b,n.where+'.bulge') for i in range(len(C))];o=[]
+        for i,(p,q) in enumerate(zip(C,C[1:]+C[:1])):
+            c=((p[0]+q[0])/2,(p[1]+q[1])/2);r=(c[0]**2+c[1]**2)**.5;k=1 if B[i] is None else (2*B[i]-r)/r;c=(c[0]*k,c[1]*k)
+            o+=[tuple((1-t)**2*p[j]+2*t*(1-t)*c[j]+t*t*q[j] for j in(0,1)) for t in(u/16 for u in range(16))] if B[i] else [p]
+        if n.has('soft'):
+            from shapely.geometry import Polygon
+            s=n.num('soft');o=list(Polygon(o).buffer(-s,quad_segs=8).buffer(s,quad_segs=8).exterior.coords)[:-1]
+        return o
+    if n.has('points'):
+        o=[(n.ctx.num(a,n.where),n.ctx.num(b,n.where)) for a,b in n.raw('points')]
+        return smooth(o+o[:1])[:-1] if n.has('curved') else o
+    raise SpecError(f'{n.where}: give the outline: r, or width, height and corner, or corners and bulge, or points')
+def area(n,fill=None,line=None):
+    """the outline as a filled shape. fade: another colour at the edge"""
+    L=n.line() if line is None else line;c=n.colour('fill') if fill is None else fill;pre=''
+    if n.has('fade'):
+        i=f'f{n.ctx.watch}-'+re.sub(r'\W+','-',n.where);pre=f'<defs><radialGradient id="{i}" gradientUnits="userSpaceOnUse" cx="100" cy="140" r="{f(max((x*x+y*y)**.5 for x,y in outline(n)))}"><stop offset=".35" stop-color="{c}"/><stop offset="1" stop-color="{n.colour("fade")}"/></radialGradient></defs>';c=f'url(#{i})'
+    if n.has('r'):return pre+disc(n.num('r'),c,*L)
+    return pre+poly([(100+x,140+y) for x,y in outline(n)],c,*L)
+def pattern(n):
+    """lines within an outline: squares, stripes, waves, rings, rays. Cut off exactly at the edge"""
+    from shapely.geometry import LineString,Polygon,MultiLineString
+    from shapely.ops import unary_union
+    k=n.pick('kind','squares','stripes','waves','rings','rays');c,w=n.colour('colour'),n.num('line_width');g=Polygon(outline(n)).buffer(0);t=n.num('turn') if n.has('turn') else 0;L=[];R=max(abs(v) for v in g.bounds)*1.5
+    if n.has('leave_out'):
+        for q in n.subs('leave_out'):x,y=q.nums('centre') if q.has('centre') else (0,0);g=g.difference(Polygon([(a+x,b+y) for a,b in outline(q)]).buffer(0));q.done()
+    def tn(p):return (p[0]*cos(D(t))-p[1]*sin(D(t)),p[0]*sin(D(t))+p[1]*cos(D(t)))
+    if k in('squares','stripes','waves'):
+        s=n.num('step');o=n.num('offset') if n.has('offset') else 0;m=int(R/s)+1;amp,wl=(n.num('height'),n.num('length')) if k=='waves' else (0,1)
+        for i in range(-m,m+1):
+            y=i*s+o;L.append([tn((x,y+amp*sin(2*pi*x/wl))) for x in ([-R+R*j/60 for j in range(121)] if amp else (-R,R))])
+            if k=='squares':L.append([tn((y,-R)),tn((y,R))])
+    if k=='rings':
+        r=n.num('first')
+        while r<R:L.append([(r*sin(D(3*i)),-r*cos(D(3*i))) for i in range(121)]);r+=n.num('step')
+    if k=='rays':
+        r0,m=n.num('inner'),int(n.num('count'));L=[[(r0*sin(2*pi*i/m),-r0*cos(2*pi*i/m)),(R*sin(2*pi*i/m),-R*cos(2*pi*i/m))] for i in range(m)]
+    n.done();d=''
+    for l in L:
+        q=LineString(l).intersection(g)
+        for p in getattr(q,'geoms',[q]):
+            if p.geom_type=='LineString' and p.length>.3:d+='M'+'L'.join(f'{f(100+x)} {f(140+y)}' for x,y in p.coords)
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{f(w)}"/>'
 
 # ---------------- ring ----------------
 def corners(pts,bulge):
@@ -155,7 +215,7 @@ def ring(n):
                 w=q.num('corner_lines')
                 s+='<path d="'+''.join(f'M{f(100+a)} {f(140+b_)}L{f(100+x)} {f(140+y)}' for (a,b_),(x,y) in zip(pts,last))+f'" fill="none" stroke="{INK}" stroke-width="{f(w)}"/>'
             last=pts
-        else:s=disc(q.num('r'),q.colour('fill'),*q.line())
+        else:s=area(q)
         q.done();out.append(('ring',s))
         if i==0:
             if not n.has('edge'):raise SpecError(n.where+'.edge is missing: smooth, or count and size of the teeth')
@@ -181,10 +241,42 @@ def track(n):
     if n.raw('circles')!='none':
         for q in n.subs('circles'):l=q.line();o.append(('track',disc(q.num('r'),'none',*l)));q.done()
     if n.raw('marks')!='none':o+=[('track',marks(q)) for q in n.subs('marks')]
+    if n.has('box'):o+=[('track',box_track(n.sub('box')))]
     n.done();return o
+def ray_hit(a,hw,hh):
+    dx,dy=sin(D(a)),-cos(D(a));t=min(hw/abs(dx) if abs(dx)>1e-9 else 1e9,hh/abs(dy) if abs(dy)>1e-9 else 1e9);return dx*t,dy*t
+def box_track(n):
+    """railway minute track around a rectangular dial: two rectangles, a line at each minute, a block at the fives"""
+    a,b=[v/2 for v in n.nums('inner')];A,B=[v/2 for v in n.nums('outer')];c,w,bw=n.colour('colour'),n.num('line_width'),n.num('block')/2;n.done();d='';k=''
+    for x,y in((A,B),(a,b)):d+=f'M{f(100-x)} {f(140-y)}H{f(100+x)}V{f(140+y)}H{f(100-x)}Z'
+    for i in range(60):
+        x0,y0=ray_hit(i*6,a,b);side=abs(abs(x0)-a)<.01
+        x1,y1=(A*(1 if x0>0 else -1),y0*A/a) if side else (x0*B/b,B*(1 if y0>0 else -1))
+        if i%5:d+=f'M{f(100+x0)} {f(140+y0)}L{f(100+x1)} {f(140+y1)}'
+        else:u,v=(0,bw) if side else (bw,0);k+='M'+'L'.join(f'{f(100+x)} {f(140+y)}' for x,y in((x0-u,y0-v),(x0+u,y0+v),(x1+u*1.1,y1+v*1.1),(x1-u*1.1,y1-v*1.1)))+'Z'
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{f(w)}" stroke-linecap="butt" stroke-linejoin="miter"/><path d="{k}" fill="{c}"/>'
+def fan(n):
+    """Roman numerals that fan out from the centre of a rectangular dial, feet inwards. list: [side, numeral, place along that side]"""
+    (xi,yi),(xo,yo)=n.nums('inner'),n.nums('outer');h=n.num('thick')/2;u=n.num('thin')/2;sf=n.num('serif');c=n.colour('fill');out=[]
+    m={'top':lambda c0,q,v:((c0+q)*(1+v*(yo-yi)/yi),-yi-v*(yo-yi)),'bottom':lambda c0,q,v:((c0-q)*(1+v*(yo-yi)/yi),yi+v*(yo-yi)),'right':lambda c0,q,v:(xi+v*(xo-xi),(c0+q)*(1+v*(xo-xi)/xi)),'left':lambda c0,q,v:(-xi-v*(xo-xi),(c0-q)*(1+v*(xo-xi)/xi))}
+    for side,t,c0 in n.raw('list'):
+        S=[];x=0;gap=0
+        for ch in str(t):
+            if ch=='I':S.append((x+h,x+h,h));gap=1;x+=2*h+1
+            elif ch=='V':S+=[(x+3.1,x+h,h),(x+3.1,x+5.6,u)];gap=1;x+=7.2
+            elif ch=='X':S+=[(x+5.4,x+h,h),(x+.6,x+5.8,u)];gap=1.25;x+=7.65
+            else:raise SpecError(f'{n.where}: {t!r} is not a Roman numeral')
+        w=x-gap;g=m[side];d='';e=''
+        for a,b,k in[(p-w/2,q-w/2,k) for p,q,k in S]:
+            d+='M'+'L'.join(f'{f(100+X)} {f(140+Y)}' for X,Y in(g(c0,a-k,0),g(c0,a+k,0),g(c0,b+k,1),g(c0,b-k,1)))+'Z'
+            for q,v in((a,0),(b,1)):p,r=g(c0,q-k-sf,v),g(c0,q+k+sf,v);e+=f'M{f(100+p[0])} {f(140+p[1])}L{f(100+r[0])} {f(140+r[1])}'
+        out.append(('marker-numeral',f'<g><path d="{d}" fill="{c}"/><path d="{e}" fill="none" stroke="{c}" stroke-width=".45" stroke-linecap="butt"/></g>'))
+    n.done();return out
 def markers(n):
     """each: the ordinary hour. except: {12: {...}, 3: none}"""
-    n.raw('from');each=n.raw('each');ex=n.raw('except');ex={} if ex=='none' else ex;o=[]
+    n.raw('from')
+    if n.has('fan'):o=fan(n.sub('fan'));n.done();return o
+    each=n.raw('each');ex=n.raw('except');ex={} if ex=='none' else ex;o=[]
     for h in range(1,13):
         q=ex.get(h,each)
         if q=='none' or q is None:continue
@@ -219,10 +311,10 @@ def one_hand(n,a,c=(0,0)):
     if n.has('neck'):q=n.sub('neck');o+=poly(polar(bar(0,q.num('to'),q.num('width'),'square'),a,c),fill,*line);q.done()
     o+=poly(polar(both(L),a,c),fill,*line)
     if n.has('strip'):
-        q=n.sub('strip')
-        if q.has('from'):o+=poly(polar(bar(q.num('from'),q.num('to'),q.num('width'),q.pick('ends','square','round')),a,c),q.colour('fill'))
-        else:o+=poly(polar([(x,d) for x,d in both([(d,w) for d,w in q.raw('points')])],a,c),q.colour('fill'))
-        q.done()
+        for q in(n.subs('strip') if isinstance(n.d['strip'],list) else [n.sub('strip')]):
+            if q.has('from'):o+=poly(polar(bar(q.num('from'),q.num('to'),q.num('width'),q.pick('ends','square','round')),a,c),q.colour('fill'))
+            else:o+=poly(polar([(x,d) for x,d in both([(d,w) for d,w in q.raw('points')])],a,c),q.colour('fill'))
+            q.done()
     if n.has('extras'):
         for q in n.subs('extras'):
             if q.pick('shape','lozenge','disc')=='disc':o+=disc(q.num('size'),q.colour('fill'),*q.line(),at=P(q.num('at'),a,c))
@@ -232,11 +324,14 @@ def one_hand(n,a,c=(0,0)):
 def hands(n):
     n.raw('from');T=list(map(int,str(n.raw('time')).split(':')));h,m=T[0],T[1]+(T[2]/60 if len(T)>2 else 0);s=n.raw('seconds');A={'hour':(h%12)*30+m/2,'minute':m*6,'second':None if s=='none' else n.num('seconds')*6};o=[]
     order=n.raw('order')
-    for k in('hour','minute','second'):
+    for k in('stopwatch','stopwatch_minutes','zone','alarm','date'):       # their angle is given, not worked out from the time
+        if n.has(k) and n.raw(k)!='none':q=dict(n.raw(k));A[k]=Node(q,f'{n.where}.{k}',n.ctx).num('angle')
+    for k in A:
         if k not in order and n.has(k) and n.raw(k)!='none':raise SpecError(f'{n.where}.order leaves out {k}')
     for k in order:
+        if k not in A:raise SpecError(f'{n.where}.{k} is missing')
         if A[k] is None:raise SpecError(n.where+'.seconds is none, but there is a second hand')
-        o.append((f'hand-{k}',one_hand(n.sub(k),A[k])))
+        o.append((f'hand-{k}',one_hand(Node({a:b for a,b in n.raw(k).items() if a!='angle'},f'{n.where}.{k}',n.ctx),A[k])))
     for q in n.subs('hub'):o.append(('hub',disc(q.num('r'),q.colour('fill'),*q.line())));q.done()
     n.seen|={'hour','minute','second'};n.done();return o
 PARTS={'ring':ring,'track':track,'markers':markers,'hands':hands}

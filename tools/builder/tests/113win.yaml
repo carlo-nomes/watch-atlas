@@ -1,0 +1,8 @@
+# Carrera 1158: date at 6 in a gold frame with a wide black slope, white on black.
+watch: 113
+mm: 3.92
+colours: {gold: '#b98e3f', black: '#1a1718', slope: '#55514e', disc: '#0d0d0e', edge: '#6a6662', white: '#f3f1ea'}
+windows:
+  from: photos at OnTheDash named in watches/113
+  list:
+  - {shows: date, centre: [0, 42.7], turn: 0, shape: rectangle, width: 8.5, height: 10.25, corner: 0, fill: disc, line: [edge, .5], frame: [{width: 16.35, height: 17.8, corner: 0, fill: gold, line: [ink, .5]}, {width: 14.3, height: 15.7, corner: 0, fill: black, line: none, corner_lines: [slope, .5]}], text: [{value: 15, height: 4.3, width: 6.2, style: sans, weight: normal, fill: white}]}

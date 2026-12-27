@@ -49,4 +49,4 @@ Before a front goes to the second reader, lay it over at least one straight phot
 
 ## Drawing with the builder
 
-New watches start from `spec.yaml` (copy the nearest example named in `tools/builder/README.md`), with a short `model.py` like the one in `watches/119`. Every part names the photo its numbers come from. Use `like:` only when a photo shows that the parts really are the same: the gold Black Bay shares its case with the steel one, but not its bracelet.
+New watches start with `python3 tools/builder/new_spec.py NNN <example>` (examples in `tools/builder/README.md`). The builder refuses a part until its numbers name a photo. Every part names the photo its numbers come from. Use `like:` only when a photo shows that the parts really are the same: the gold Black Bay shares its case with the steel one, but not its bracelet.

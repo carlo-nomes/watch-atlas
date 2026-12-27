@@ -110,7 +110,7 @@ o.append(f'<text x="100" y="185.2" font-size="1.9" letter-spacing=".3" fill="#4b
 IDX['hands']=len(o)
 def hand(a,pts,fill,st=BLD,sw=.5):
     c,s_=cos(D(a)),sin(D(a));return pg([(100+x*c+r*s_,140+x*s_-r*c) for x,r in pts],fill,f' stroke="{st}" stroke-width="{sw}" stroke-linejoin="round"')
-o.append(hand(301,[(-.65,0),(-1.25,19),(0,23.4),(1.25,19),(.65,0)],BLU))
+o.append(hand(304.8,[(-.65,0),(-1.25,19),(0,23.4),(1.25,19),(.65,0)],BLU))
 o.append(hand(58,[(-.65,0),(-1.2,28.6),(0,33),(1.2,28.6),(.65,0)],BLU))
 o.append(f'<circle cx="100" cy="140" r="3.7" fill="{BLU}" stroke="{BLD}" stroke-width=".7"/>')
 o.append('<circle cx="100" cy="140" r=".9" fill="#aebbdc"/>')

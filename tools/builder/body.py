@@ -7,7 +7,7 @@ from common import *                       # flank, plank2, bridge, body, turned
 from shapely.geometry import Polygon as Poly,box as Box
 from shapely.ops import unary_union as union
 from parts import SpecError,Node,f as fm,disc,P as at_angle
-from parts import poly as pg
+from parts import poly as pg,outline,area
 FRONT=kit.View('front',lambda x,y,z:(x,y),(0,0,1))
 def pairs(n,k):return [(n.ctx.num(a,n.where),n.ctx.num(b,n.where)) for a,b in n.raw(k)]
 def curve_or_line(n,k,curved):
@@ -28,10 +28,11 @@ def studs(n,out,z_of=None):
 class Case:
     """kind flanks: case sides that run into the lugs. kind lugs: a round case with separate lugs. kind ends: no lugs, the case runs on to the first link"""
     def __init__(s,n):
-        n.raw('from');s.kind=n.pick('kind','flanks','lugs','ends');s.front=[];s.parts=[];q=n.sub('fill');top,side,under=q.colour('top'),q.colour('side'),q.colour('under');q.done();line=n.line()
-        if s.kind in('flanks','ends'):
+        n.raw('from');s.kind=n.pick('kind','flanks','lugs','ends','bars','wires');s.front=[];s.parts=[];s.under=[];s.closed=[(0,0),(1,0),(0,1)];q=n.sub('fill');top,side,under=q.colour('top'),q.colour('side'),q.colour('under');q.done();line=n.line()
+        if s.kind in('flanks','ends','bars'):
             out,p=curve_or_line(n,'sides',n.raw('curved'));s.L=p[-1][0];s.end=n.num('tip_width')/2 if s.kind=='flanks' else p[-1][1]
-            zt,_=curve_or_line(n,'top',True if s.kind=='flanks' else False);zb,_=curve_or_line(n,'below',True if s.kind=='flanks' else False)
+            zt,_=curve_or_line(n,'top',n.raw('curved') if s.kind=='bars' else s.kind=='flanks');zb,_=curve_or_line(n,'below',n.raw('curved') if s.kind=='bars' else s.kind=='flanks')
+            s.zt=zt
             ds=sorted({0,s.L,*[a for a,_ in p],*[s.L*i/60 for i in range(61)]});right=[(out(d),-d) for d in ds[::-1]]+[(out(d),d) for d in ds[1:]]
         if s.kind=='flanks':
             s.inside=n.num('lug_gap')/2
@@ -41,7 +42,22 @@ class Case:
             pts=[(s.inside,-root)]+ring+[(s.inside,root)];pts+=[(-x,y) for x,y in pts[::-1]]
             s.outline=Poly(pts).buffer(0);s.front.append(('case',shape(pts,top,*line)))
             s.parts+=[flank(h,s.L,s.inside,(lambda y:max(out(y),s.inside+.2)),zt,zb,top,side,under,None) for h in(1,-1)]
-            q=n.sub('middle');s.parts.append(body(circle(q.num('r')),[(0,q.num('low')),(0,q.num('high'))],under,bias=-20));q.done()
+            q=n.sub('middle');s.closed=outline(q);s.parts.append(body(s.closed,[(0,q.num('low')),(0,q.num('high'))],under,bias=-20));q.done()
+        if s.kind=='bars':                                               # two separate side bars with the closed middle of the case between them, as on a Tank
+            s.inside=n.num('lug_gap')/2;q=n.sub('middle');s.closed=outline(q);lo,hi=q.num('low'),q.num('high');ml=q.line();q.done()
+            s.front.append(('case-middle',shape(s.closed,top,*ml)));s.parts.append(solid([(s.closed,lo),(s.closed,hi)],side,top,1.6,bias=-6))
+            for h in(1,-1):
+                b=[(h*s.inside,-s.L)]+[(h*x,y) for x,y in right]+[(h*s.inside,s.L)];s.front.append(('case',shape(b,top,*line)));s.outline=Poly(b).buffer(0) if h>0 else s.outline.union(Poly(b).buffer(0))
+                s.parts.append(flank(h,s.L,s.inside,(lambda y:max(out(y),s.inside+.2)),zt,zb,top,side,under,None))
+            s.outline=s.outline.union(Poly(s.closed).buffer(0))
+        if s.kind=='wires':                                              # closed body with wire loops
+            q=n.sub('body');o=outline(q);prof=pairs(q,'profile');q.done();s.outline=Poly(o).buffer(0);s.closed=o;s.front.append(('case',shape(o,top,*line)));s.parts.append(body(o,prof,side,cap=top,s=1.6,bias=-3))
+            q=n.sub('wire');x,s.L,c,w,z,root=q.num('x'),q.num('reach'),q.num('corner'),q.num('thickness'),q.num('z'),q.num('root');wc=q.colour('fill');q.done();s.inside=x-w/2
+            U=lambda v:[(-x,v*root),(-x,v*(s.L-c)),(-x+c*.3,v*(s.L-c*.3)),(-x+c,v*s.L),(x-c,v*s.L),(x-c*.3,v*(s.L-c*.3)),(x,v*(s.L-c)),(x,v*root)]
+            for v in(-1,1):
+                d=M(*U(v));s.under.append(('lug',stroke(d,INK,w+2.6)+stroke(d,wc,w)))
+                fn=lambda V,v=v:(lambda d:path(d,s=w+2.6)+path(d,s=w,c=wc))(pd([V.pr(a,b,z) for a,b in U(v)],False))
+                s.parts+=[free(fn,(0,v*s.L*.95,z),('top','bottom'),-2),free(fn,(0,v*s.L*.95,z),('left','right')+TURN,-90)]      # behind the case and inside the fold of the strap
         if s.kind=='ends':
             pts=right+[(-x,y) for x,y in right[::-1]];s.inside=s.end;s.outline=Poly(pts).buffer(0);s.front.append(('case',shape(pts,top,*line)))
             s.fold=None
@@ -51,13 +67,13 @@ class Case:
                 s.front.append(('case-ends',''.join(shape([(-out(d0),v*d0),(out(d0),v*d0)]+[(out(d),v*d) for d in E]+[(-out(d),v*d) for d in E[::-1]],fill,*l) for v in(-1,1))))
             s.top_fn=zt;s.bridge=(s.L,out,zt,zb,top,side)
         if s.kind=='lugs':
-            q=n.sub('body');r=q.num('r');prof=pairs(q,'profile');s.outline=Poly(circle(r));s.parts.append(body(circle(r),prof,side,s=1.5,bias=-3));q.done()
+            q=n.sub('body');bo=outline(q);prof=pairs(q,'profile');s.closed=bo;s.outline=Poly(bo).buffer(0);s.parts.append(body(bo,prof,side,s=1.5,bias=-3));rr=q.num('r') if q.has('r') else None;q.done()
             zt,p=curve_or_line(n,'top',False);zb,p2=curve_or_line(n,'below',False);s.L=p[-1][0];s.inside=n.num('lug_gap')/2;wo,wp=curve_or_line(n,'lug_outside',False);root=n.num('lug_root');c=n.num('corner')
             for h in(-1,1):
                 for v in(-1,1):
                     o=[(h*s.inside,v*root)]+[(h*s.inside,v*(s.L-c)),(h*(s.inside+c*.3),v*(s.L-c*.3)),(h*(s.inside+c),v*s.L),(h*(wo(s.L)-c),v*s.L),(h*(wo(s.L)-c*.3),v*(s.L-c*.3)),(h*wo(s.L-c),v*(s.L-c))]+[(h*x,v*d) for d,x in wp[::-1] if root<d<s.L-c]+[(h*wo(root),v*root)]
                     s.front.append(('lug',shape(o,top,*line)));s.outline=s.outline.union(Poly(o).buffer(0))
-            s.front.append(('case',disc(r,side,*line)));s.parts+=plank2(p,p2,s.inside,wo,wo,top,side,under)
+            s.front.append(('case',disc(rr,side,*line) if rr else shape(bo,top,*line)));s.parts+=plank2(p,p2,s.inside,wo,wo,top,side,under)
         if n.raw('facets')!='none':
             d=''
             for q in n.subs('facets'):
@@ -66,11 +82,14 @@ class Case:
                 else:l=q.line();s.front.append(('case-facet',stroke(''.join(M(*g) for g in four(p)),*l)))
                 q.done()
         if n.raw('studs')!='none':s.front.append(('case-studs',studs(n.sub('studs'),s.L)))
-        q=n.sub('back');s.parts.insert(0,body(circle(q.num('r')),pairs(q,'profile'),q.colour('fill'),bottom=q.colour('fill'),bias=-22));q.done()
+        q=n.sub('back');s.parts.insert(0,body(outline(q),pairs(q,'profile'),q.colour('fill'),bottom=q.colour('fill'),bias=-22));q.done()
         n.done()
     def finish(s,F):
         """parts that need the finished front drawing"""
-        if s.kind!='ends':return s.parts
+        if s.kind!='ends':
+            ids=[i for i,k in enumerate(F.kids) if k.get('data-part') in('case-facet','case-studs')]
+            if ids and s.kind in('flanks','bars'):s.parts.append(lay(F,ids,lambda x,y:s.zt(y),(0,0,s.zt(0)),bias=60 if s.kind=='bars' else 0))
+            return s.parts
         L,out,zt,zb,top,side=s.bridge;ids=[i for i,k in enumerate(F.kids) if k.get('data-part') in('case-ends','case-studs','case-facet')]
         ex=lambda V:on(F,ids,lambda x,y:zt(y),V) if V.v[2]>.01 else ''
         return s.parts[:1]+[bridge(L,out,zt,zb,top,side,ex)]+s.parts[1:]
@@ -83,7 +102,10 @@ def knob(n):
     if sh=='block':
         r0,r1,w,z0,z1=n.num('inner'),n.num('outer'),n.num('width'),n.num('low'),n.num('high');n.done();p=block(a,r0,r1,w,z0,z1,side,cap,at_xy=at)
     else:
-        prof=pairs(n,'profile');turn=D(n.num('turn')) if sh=='six-sided' else 0;k=dict(n=6,phase=turn) if sh=='six-sided' else {};edges=None   # turn 0: a flat face to the front
+        prof=pairs(n,'profile');neck=None
+        if n.has('neck'):                                                # a thinner stem in another colour: profile up to this distance
+            q=n.sub('neck');e=q.num('until');c=q.colour('fill');q.done();a_=[p for p in prof if p[0]<=e];b_=[p for p in prof if p[0]>=e];neck=turned_part(a,a_[:-1] if len(a_)>2 and a_[-1][0]==a_[-2][0] else a_,z,c,c,at_xy=at,bias=-4);prof=[p for p in b_ if p[0]>e or p is b_[-1] or p==a_[-1]]
+        turn=D(n.num('turn')) if sh=='six-sided' else 0;k=dict(n=6,phase=turn) if sh=='six-sided' else {};edges=None   # turn 0: a flat face to the front
         if n.raw('ridges')!='none' and sh=='six-sided':q=n.sub('ridges');edges=(q.num('inner'),q.num('outer'),q.num('width'));q.done()
         elif n.raw('ridges')!='none':q=n.sub('ridges');k.update(ridges=int(q.num('count')),rr=(q.num('inner'),q.num('outer'),max(w for d,w in prof if q.num('inner')<=d<=q.num('outer'))),lw=q.num('width'));q.done()
         ring=n.num('cap_ring') if n.raw('cap_ring')!='none' else 0;n.done();p=turned_part(a,prof,z,side,cap,at_xy=at,ring=ring,bias=-3,**k)
@@ -97,7 +119,10 @@ def knob(n):
                     if dot(nn,V.v)>.2:q+=path(pd([V.pr(*pt(i,t)),V.pr(*pt(o,t))],False),s=w)
                 return q+(old(V) if old else '')
             p.extra=ex
-    return p,f'<g transform="translate(100 140)" stroke-linejoin="round" stroke-linecap="round">{p.svg(FRONT)}</g>'
+        if neck:
+            cap_=p;p=[neck,cap_]
+    P_=p if isinstance(p,list) else [p]
+    return P_,'<g transform="translate(100 140)" stroke-linejoin="round" stroke-linecap="round">'+''.join(q.svg(FRONT) for q in P_)+'</g>'
 def guards(n):
     """crown guards or other fixed pieces beside the case: own outline and height"""
     p=pairs(n,'points');lo,hi=n.num('low'),n.num('high');c=n.colour('fill');l=n.line();n.done()
@@ -110,15 +135,15 @@ class Strap:
         how=n.pick('joins','end-link','pins','case-end','moulded');s.start=n.num('start');E=146.;s.front=[];s.k=dict(thick=n.num('thickness'),fill=face,edge=edge,lining=lin_)
         s.curve=smooth(pairs(n,'curve'));s.joints=[]
         ds=lambda a,b:sorted({a,b,*[d+e for d,_ in p for e in(0,.01) if a<d+e<b]})
-        area=lambda a,b:[(x*h,d) for h,D_ in((1,ds(a,b)),(-1,ds(a,b)[::-1])) for d in D_ for x in(half(d),)]
-        both=lambda pts:[[(x,v*d) for x,d in pts] for v in(-1,1)];s.outline=union([Poly(g).buffer(0) for g in both(area(s.start,E))]);g=''
+        area_=lambda a,b:[(x*h,d) for h,D_ in((1,ds(a,b)),(-1,ds(a,b)[::-1])) for d in D_ for x in(half(d),)]
+        both=lambda pts:[[(x,v*d) for x,d in pts] for v in(-1,1)];s.outline=union([Poly(g).buffer(0) for g in both(area_(s.start,E))]);g=''
         if n.has('steps'):                                             # links that get narrower step by step: [from, to, half width], outside first
             for r in n.raw('steps'):
                 a,b,w=[n.ctx.num(v,n.where) for v in r]
                 for h in both([(w,a),(w,b),(-w,b),(-w,a)]):g+=shape(h,face,*line)
                 s.joints.append(b)
         else:
-            for h in both(area(s.start,E)):g+=shape(h,face,*line)
+            for h in both(area_(s.start,E)):g+=shape(h,face,*line)
         rv=''
         if s.kind=='links' and n.raw('rivets')!='none':
             q=n.sub('rivets');r,o=q.num('r'),q.num('out');s.rivets=q.nums('at');c=q.colour('fill');l=q.line();q.done();s.rv=(r,c)
@@ -149,18 +174,22 @@ class Strap:
                 else:
                     for x in q.nums('at'):d+=''.join(M((x,v*s.start),(x,v*E)) for v in(-1,1))
                 q.done();s.front.append(('band-grain',stroke(d,c,w)))
+            if n.has('stripes'):
+                for q in n.subs('stripes'):                              # coloured stripes along the band: from x to x
+                    a,b=q.num('x0'),q.num('x1');c=q.colour('fill');q.done();s.front.append(('band-stripe',''.join(shape([(a,v*s.start),(b,v*s.start),(b,v*E),(a,v*E)],c,None,0) for v in(-1,1))))
+                s.front.append(('band-edge',''.join(shape(h,'none',*line) for h in both(area_(s.start,E)))))
             if n.raw('stitching')!='none':
                 q=n.sub('stitching');i=q.num('inset');a=q.num('start');c=q.colour('colour');w=q.num('width');dash=q.raw('dash');cross=q.raw('across');q.done()
-                d=''.join(M((h*(half(a)-i),v*a),(h*(half(E)-i),v*E)) for h in(-1,1) for v in(-1,1))
+                d='' if cross=='only' else ''.join(M((h*(half(a)-i),v*a),(h*(half(E)-i),v*E)) for h in(-1,1) for v in(-1,1))
                 if cross:d+=''.join(M((-(half(a)-i),v*a),(half(a)-i,v*a)) for v in(-1,1))
                 s.front.append(('band-stitching',stroke(d,c,w,dash)))
-        gap=n.raw('gap');n.seen|={'grain','stitching','rows','studs','rivets','joints'};n.done();s.check(case,how,gap,n)
+        gap=n.raw('gap');n.seen|={'stripes','grain','stitching','rows','studs','rivets','joints'};n.done();s.check(case,how,gap,n)
     def check(s,case,how,gap,n):
         """the band must reach the case. A visible space needs a measured `gap`"""
-        lim=min(case.inside,min(s.half(d) for d in(s.start,s.start+5)))*.9;seen=0
+        lim=min(case.inside,min(s.half(d) for d in(s.start,s.start+5)))-.6;seen=0
         for v in(-1,1):
-            win=Box(-lim,min(v*30,v*case.L),lim,max(v*30,v*case.L));open_=win.difference(union([case.outline.buffer(.05),s.outline.buffer(.05),Poly(circle(case_r(case)))]));seen=max(seen,open_.area/(2*lim))
-        if gap=='none' and seen>.8:raise SpecError(f'{n.where}: there is a space of about {seen:.1f} units between band and case. Move `start`, or give the measured `gap`')
+            win=Box(-lim,min(v*30,v*case.L),lim,max(v*30,v*case.L));open_=win.difference(union([case.outline.buffer(.05),s.outline.buffer(.05),Poly(case.cover).buffer(0)]));seen=max(seen,open_.area/(2*lim))
+        if gap=='none' and seen>.12:raise SpecError(f'{n.where}: there is a space of about {seen:.1f} units between band and case. Move `start`, or give the measured `gap`')
         if gap!='none' and abs(n.ctx.num(gap,n.where)-seen)>1:raise SpecError(f'{n.where}.gap is {gap}, but the drawing has {seen:.1f}')
         if how in('end-link','pins','moulded') and s.half(s.start+3)>case.inside+.6:raise SpecError(f'{n.where}: the band is wider ({s.half(s.start+3)*2:.1f}) than the space between the lugs ({case.inside*2:.1f})')
     def parts(s,F):
@@ -172,4 +201,3 @@ class Strap:
                 return ''.join(path(pd([V.pr(h*s.half(y),v*y+r*1.1*cos(i*pi/8),B.z(y)-s.k['thick']/2+r*1.1*sin(i*pi/8)) for i in range(16)]),c,.9) for v in(-1,1) for y in s.rivets if y<kit.END-2) if h else ''
             o.append(free(rv,(0,0,300),('left','right')+TURN,bias=300))
         return o
-def case_r(case):return getattr(case,'ring_r',0) or 1

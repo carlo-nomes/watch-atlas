@@ -1,8 +1,20 @@
 # Watch builder
 
-Draws shared parts from a file with measurements. One file, `watches/NNN/spec.yaml`, gives the front AND the side, top, bottom and turned views. Done: **ring, track, markers, hands, dial discs, case, lugs, crown, buttons, band**. Small dials, date windows, lettering and dial patterns go in `custom` for now; the back is drawn in `model.py`.
+Draws shared parts from a file with measurements. One file, `watches/NNN/spec.yaml`, gives the front, both sides, top, bottom, the turned views and the back.
 
-Examples: `watches/119` (steel, full spec), `watches/085` (the same watch in gold: only what differs), `tests/102full.yaml` (round case, separate lugs, leather), `tests/107full.yaml` (no lugs, angular ring, six-sided crown).
+Start a new watch with `python3 tools/builder/new_spec.py 126 <example>`, using the nearest one:
+
+| Example | For |
+|---|---|
+| `119` | sides that run into the lugs, steel bracelet, turning ring |
+| `102full` | round case, separate lugs, leather, Roman numerals |
+| `104full` | chronograph: small dials, speed scale, buttons, stopwatch hand |
+| `105full` | rectangle with side bars, rectangular track, fanned numerals |
+| `107full` | no lugs, angular ring, six-sided crown, movement at the back |
+| `125full` | cushion case, wire loops |
+| `103win` `113win` `115win` `121win` | date under a magnifier, in a sloping frame, in two panes, turned |
+| `109win` | digital screen |
+| `options` `options2` | guards, square buttons, rubber, fabric, moon, power reserve, day, second time zone, fade |
 
 ```
 python3 watches/119/model.py           # front, back and sheet of a watch with a spec
@@ -34,7 +46,16 @@ python3 tools/builder/specimen.py out.png
 - **guards:** fixed pieces beside the crown, with their own outline.
 - **band:** `links` (steps, rows, joints, rivets, studs), `leather`, `rubber`, `fabric`. `joins` says how it is fixed. The builder refuses a band that is wider than the space between the lugs, and a space between band and case that is not given as a measured `gap`. Leather has a grain and no sheen.
 - **heights:** ring, dial and glass in the side views.
-- **custom:** own SVG after a part, lying on the `dial`, the `ring` or the `slope` of the ring. For everything that makes a watch special and is not a part yet.
+- **Outlines** (case, ring, dial, glass, plates): `r`, or `width, height, corner`, or `corners` with `bulge` (and `soft`), or `points` (with `curved`).
+- **dial:** `layers`, with `fade` for another colour at the edge, and `patterns`: squares, stripes, waves, rings, rays. `leave_out` keeps small dials free.
+- **screen:** digital screen: `layers`, `figures` (seven segments, `unlit` for the segments that are off), `words`, `signs`.
+- **small_dials:** a list in drawing order, so a dial that lies over another comes later. Each says what it `shows`.
+- **windows:** date, day, moon. Give the size you see. `turn` turns window and figures together.
+- **magnifier:** the raised lens. The date below it is drawn as large as you see it.
+- **lettering:** `text`, `around` (along a circle) and `bar`. Names of makers and of the model itself are refused: draw a bar.
+- **order:** if the dial parts lie in another order than usual.
+- **back:** `items`: shape, teeth, notches, screws, text, around, bar, pattern, rotor, wheel, balance, jewels, line. Seen from the back.
+- **custom:** the same items, or own SVG, after any part, for what makes a watch special.
 
 ## Photo overlay
 
