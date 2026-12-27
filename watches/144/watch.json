@@ -117,7 +117,7 @@
   "case_shape": "rectangle",
   "case_colour": "steel",
   "material": "white-gold",
-  "dial_colour": "blue",
+  "dial_colour": "grey",
   "display": "analog",
   "ring": "none",
   "markers": "arabic",
@@ -166,7 +166,7 @@
    "src": 6
   }
  },
- "story": "Urwerk was started in 1995 by the watchmakers Felix and Thomas Baumgartner and the designer Martin Frei. The UR-101 and UR-102 came first. For the UR-103, shown at the Basel fair in 2003, they took an old idea, the wandering hour, and rebuilt it. Four discs ride on a turning cross. Each carries three hour numbers. While one crosses the minute scale, the others turn to get the next hour ready. The front stayed closed except for a crescent. The makers moved everything else to the back and called it a control board, with a power gauge, a seconds dial and a screw to make the watch run faster or slower. In 2005 a wider window let people see the discs at work, and that version made the bigger impact. Production ended in 2010.",
+ "story": "Urwerk began in the 1990s with the watchmakers Felix and Thomas Baumgartner and the designer Martin Frei. Some sources say 1995, others 1997. The UR-101 and UR-102 came first. For the UR-103, shown at the Basel fair in 2003, they took an old idea, the wandering hour, and rebuilt it. Four discs ride on a turning cross. Each carries three hour numbers. While one crosses the minute scale, the others turn to get the next hour ready. The front stayed closed except for a crescent. The makers moved everything else to the back and called it a control board, with a power gauge, a seconds dial and a screw to make the watch run faster or slower. In 2005 the UR-103.03 got a much larger window that showed the discs, and that version made the bigger impact. Production ended in 2010.",
  "lookalikes": [
   {
    "id": 68,
@@ -178,7 +178,15 @@
   },
   {
    "id": 138,
-   "differs": "The HM1 lies sideways, with two open round dials and normal hands."
+   "differs": "The HM1 lies sideways, with two open round dials that each have one hand."
+  },
+  {
+   "id": 152,
+   "differs": "The Opus 3 also shows numbers without hands, but in six round windows on a square gold case."
+  },
+  {
+   "id": 162,
+   "differs": "The Type 1 also moves its hour ring around, but on a round, open blue dial with white pointers under a domed glass. It has no crown."
   }
  ],
  "also_similar": [
@@ -187,8 +195,8 @@
   "Urwerk UR-110"
  ],
  "price": {
-  "range": "about €45,000 to €50,000",
-  "covers": "Pre-owned. The drawn watch sold for 47,880 Swiss francs at Phillips in 2020, and A Collected Man listed another for 41,500 pounds. Taken as rough amounts in euros.",
+  "range": "about €38,000 to €57,000",
+  "covers": "Pre-owned, first version in white gold. At Phillips the watch shown here sold for 47,880 Swiss francs in 2020 and number 3 for 53,340 in 2024. A Collected Man asked 33,000 and 41,500 pounds for two listings. Rough conversions.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://phillips.com/detail/urwerk/CH080320/230"
@@ -226,20 +234,25 @@
   {
    "title": "European Watch Company: UR-103.03 in white gold, with straight photos",
    "url": "https://www.europeanwatch.com/watch/urwerk-ur-10303-103-manual-wind-18k-white-gold-full-set-just-serv-46699"
+  },
+  {
+   "title": "Phillips 2024, lot 30: Urwerk UR-103 of 2003, number 3 of 25, with price",
+   "url": "https://www.phillips.com/zh/detail/urwerk/CH080324/30"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side from angled Phillips photos of the drawn watch.",
-  "facts": "Drawn watch, sizes and number made from Phillips. Movement from the Urwerk press document. Versions from Monochrome and Watch-Wiki, history from Phillips and Revolution.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Checked again: sizes, number made and movement in two Phillips lots and the maker's press document. Versions from Monochrome and Watch-Wiki. Front, back and side compared with the Phillips photos.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No straight photo of the back or the side was found, only angled ones.",
-   "The minute scale looks blue-grey in the Phillips photos and dark grey in others. The coating on the glass may add blue.",
    "Sources name the movement of the first version 3.03 or UR-03.01.",
    "Phillips lists the watch as UR-103 without a version number. UR-103.01 follows from the same watch at A Collected Man.",
-   "The depth to which it resists water was not found."
+   "The depth to which it resists water was not found.",
+   "Sources disagree on when Urwerk began: 1995 (A Collected Man) or 1997 (Phillips).",
+   "The scale looks blue-grey in the Phillips photos. The maker says the plate is coated black, so the blue may come from the glass."
   ]
  }
 }

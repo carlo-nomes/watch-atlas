@@ -56,7 +56,7 @@
   },
   {
    "name": "Numbers",
-   "text": "Pale rounded numbers at every five minutes, from 5 to 60. They stand along the edge and turn with it, so 30 at the bottom is upright and the others lean.",
+   "text": "Pale rounded numbers at every five minutes, from 5 to 60. They stand along the edge and turn with it, so 15 and 45 lie on their side. In the lower half they are turned over, so 60 and 30 are both upright.",
    "at": null
   },
   {
@@ -173,7 +173,8 @@
   },
   "movement": {
    "v": "Automatic, calibre 7754, certified chronometer",
-   "src": 1
+   "src": 1,
+   "note": "Fratello names a La Joux-Perret 8206, based on the Valjoux 7750, for the Hemipode in general."
   },
   "made": {
    "v": "Hemipode from 1997 on. The drawn watch dates from about 2000",
@@ -185,7 +186,7 @@
    "src": 1
   }
  },
- "story": "Designer Marc Newson and Swiss businessman Oliver Ike founded Ikepod in 1994. The name joins Ike and Pod, the title of a watch Newson made in 1986. Their first model was the Seaslug. The Hemipode followed in 1997, thicker and 44 mm wide. It has no lugs and no loose back. The case is one shell that opens from above, which makes a repair a hard job. Because the lugs are missing, it feels smaller on the wrist than its size suggests. The firm went bankrupt in 2003 and came back some years later with simpler watches. Newson left in 2012 and also worked on the Apple Watch. New owners restarted the brand in 2018. At the end of 2025 they brought back the chronograph as the Hemipod, in titanium.",
+ "story": "Designer Marc Newson and Swiss businessman Oliver Ike founded Ikepod in 1994. The name joins Ike and Pod, the title of a watch Newson made in 1986. Their first model was the Seaslug. The Hemipode followed in 1997, thicker and 44 mm wide. It has no lugs and no loose back. The case is one shell that opens from above, which makes a repair a hard job. Because the lugs are missing, it feels smaller on the wrist than its size suggests. The firm went bankrupt in 2003 and came back some years later with simpler watches. Newson left in 2012. New owners restarted the brand in 2018. At the end of 2025 they brought back the chronograph as the Hemipod, in titanium.",
  "lookalikes": [
   {
    "id": 66,
@@ -198,6 +199,10 @@
   {
    "id": 2,
    "differs": "The Speedmaster has a black speed ring, three small dials and long twisted lugs."
+  },
+  {
+   "id": 160,
+   "differs": "The Gefica Safari also has four circles in a cross, with the date at 3 and 24 hours at 6. But it is bronze with beads around the edge, shows a blue moon window at 12 and has no stopwatch."
   }
  ],
  "also_similar": [
@@ -207,8 +212,8 @@
   "Ikepod Megapode"
  ],
  "price": {
-  "range": "about €1,500 to €3,000",
-  "covers": "Pre-owned, steel. Antiquorum sold the drawn watch for 1,875 Swiss francs in 2023 and a steel one with large date for €1,950. The new titanium Hemipod costs €5,900 with four small dials.",
+  "range": "about €1,100 to €3,000",
+  "covers": "Pre-owned, steel. Antiquorum sold the drawn watch for 1,875 Swiss francs in 2023 and a steel one with large date for €1,950. Artcurial sold one with pale small dials for €1,105. The top end is what auction houses hoped for, not a result. The new titanium Hemipod costs €5,900 with four small dials.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://catalog.antiquorum.swiss/en/lots/ikepod-by-marc-newson-hemipode-lot-366-94"
@@ -250,7 +255,7 @@
  ],
  "review": {
   "views": "Back after a slightly turned photo of the drawn watch at Antiquorum. Sides after angled photos of a rose gold Hemipode with the same case at Monaco Legend.",
-  "facts": "Size, calibre and number from Antiquorum. Years from Wikipedia, Europa Star and Monochrome. The case that opens from the front from Fratello.",
+  "facts": "Size, calibre, steel case and number from Antiquorum. Years from Wikipedia, Europa Star and Monochrome. The case that opens from the front from Fratello.",
   "open": [
    "The candidate list gave 1994. That is the year of the brand. Three sources date the Hemipode to 1997 and one to 1998.",
    "The thickness of the old Hemipode was not found. The new Hemipod is 18 mm thick.",
@@ -259,7 +264,7 @@
    "9999 is the engraved limit. Nothing was found on how many were really made."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

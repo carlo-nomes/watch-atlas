@@ -66,7 +66,7 @@
   },
   {
    "name": "Hour disc",
-   "text": "A plain round blue disc inside the hour ring, about a quarter as wide as the watch, with a white tapered pointer.",
+   "text": "A plain round blue disc inside the hour ring, about a third as wide as the watch, with a white tapered pointer.",
    "at": null
   },
   {
@@ -116,7 +116,7 @@
   }
  ],
  "views": {
-  "back": "A matt round titanium back. A lever in the shape of a half ring lies flush around its upper half and folds out. The hand emblem, the maker name and TYPE 1 with a small raised s are engraved in the middle, with the number of the watch. Three arrows at the bottom explain the turns: SET DAY, SET TIME and WINDING. A small ridged catch sits at the edge above the lever.",
+  "back": "A matt round titanium back. A lever in the shape of a half ring lies flush around its upper half and folds out. The hand emblem, the maker name and TYPE 1 with a small raised s are engraved in the middle, with the number of the watch. Three arrows at the bottom explain the turns: SET DAY, SET TIME and WINDING. A small grey tab with the word AUTOMATIC sits in a notch at the edge above the lever.",
   "side": "About 11 mm thick, much of it glass. The domed glass rises from the edge without a visible ring. The polished wall below it curves inwards to the back, so the case seems to float over the wrist. The strap leaves from a slot low in the wall. No crown breaks the line on either side.",
   "basis": {
    "back": "photo",
@@ -168,7 +168,7 @@
   "made": {
    "v": "Type 1 since 2014, Slim since 2019",
    "src": 2,
-   "note": "2014 comes from Ethos and Wikipedia."
+   "note": "2014 comes from Ethos, Wikipedia and Time and Watches."
   },
   "glass": {
    "v": "Double-domed sapphire",
@@ -232,20 +232,23 @@
   {
    "title": "Exquisite Timepieces: pre-owned Type 1N Night Blue Slim",
    "url": "https://www.exquisitetimepieces.com/ressence-type-1n-night-blue-slim-00366601.html"
+  },
+  {
+   "title": "Time and Watches, March 2014: the new Ressence Type 1, 42 by 13 mm, without a crown",
+   "url": "https://www.timeandwatches.com/2014/03/ressence-type-1.html"
   }
  ],
  "review": {
   "views": "Back after the maker photo, taken at an angle with the strap closed. Side after a maker photo from the 6 o'clock end and a dealer photo of the earlier case.",
-  "facts": "Sizes, movement and price from the maker. The Slim launch from SJX. Dates of the first Type 1 from Ethos and Wikipedia.",
+  "facts": "Sizes, movement and price from the maker. The Slim launch from SJX. Dates of the first Type 1 from Ethos, Wikipedia and a report of March 2014.",
   "open": [
-   "The candidate list gave 2012. That is the year of the Series One, which still had a crown. Two sources put the Type 1 in 2014.",
    "The disc layout is drawn at one moment, as in the maker photo at about 10:10. At other times the discs sit elsewhere.",
    "The maker's own page calls the case oval, SJX calls it barrel-shaped and dealers call it round.",
    "No photo from straight beside the case was found.",
    "It is listed as sold out by the maker. Whether it is still made was not found."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

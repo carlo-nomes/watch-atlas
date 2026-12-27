@@ -56,7 +56,7 @@
   },
   {
    "name": "Hour circle",
-   "text": "A raised brushed silver ring in the upper half, a little over half as wide as the opening. A beaded edge runs around it. The disc inside it has the hobnail pattern again.",
+   "text": "A raised brushed silver ring in the upper half, almost two thirds as wide as the opening. A beaded edge runs around it. The disc inside it has the hobnail pattern again.",
    "at": null
   },
   {
@@ -192,6 +192,10 @@
   {
    "id": 41,
    "differs": "The Richard Mille RM 001 also shows a tourbillon at the bottom, but in a tall barrel case with screws and a fully open technical dial."
+  },
+  {
+   "id": 132,
+   "differs": "The Girard-Perregaux also has its tourbillon at the bottom, but it is round, with three gold bridges that end in arrow points. The C187 has one plain steel bar and a silver dial above it."
   }
  ],
  "also_similar": [
@@ -201,7 +205,7 @@
  ],
  "price": {
   "range": "about €195,000 to €275,000",
-  "covers": "Pre-owned. Phillips sold a yellow gold C187 from 1991 for 254,000 Swiss francs in November 2026, about €275,000, far above its estimate of about €65,000 to €130,000. Hairspring listed an early one at 219,000 US dollars, about €195,000. One with a plain closed back brought only £71,000 in 2022.",
+  "covers": "Pre-owned. Phillips sold a yellow gold C187 from 1991 for 254,000 Swiss francs in November 2026, about €275,000, far above its estimate of about €65,000 to €130,000. Hairspring listed an early one at 219,000 US dollars, about €195,000. A white gold one brought 241,300 Swiss francs at Phillips in May 2026. A yellow gold one with a plain closed back brought only £71,000 in 2022.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://www.phillips.com/detail/daniel-roth/234197"
@@ -235,20 +239,28 @@
   {
    "title": "SJX, 2023: Daniel Roth returns with the Tourbillon Souscription",
    "url": "https://watchesbysjx.com/2023/03/daniel-roth-tourbillon-souscription.html"
+  },
+  {
+   "title": "Federation of the Swiss Watch Industry, July 2000: Bulgari to buy Gerald Genta and Daniel Roth",
+   "url": "https://www.fhs.swiss/eng/2000-07-05_44.html"
+  },
+  {
+   "title": "Phillips 2026: C187 number 21 in white gold, about 1989",
+   "url": "https://www.phillips.com/detail/daniel-roth/230434"
   }
  ],
  "review": {
   "views": "Back after a straight photo of the same watch as the front. Sides after angled photos of that watch and of Phillips number 89. No straight side photo was found.",
-  "facts": "Sizes, glass and functions from A Collected Man. Years from Phillips, A Collected Man and SJX. Prices from Phillips, Hairspring and A Collected Man.",
+  "facts": "Sizes, glass and functions from A Collected Man, sizes also from Phillips. Years from Phillips, A Collected Man and SJX. The sale to Bulgari from the Swiss watch federation. Prices from Phillips, Hairspring and A Collected Man.",
   "open": [
-   "Sources differ by a year on the start: 1988 or 1989.",
+   "Sources differ by a year on the start: designed in 1988 and released in 1989 (A Collected Man), 1989 (Phillips) or 1988 (SJX).",
    "The drawn watch has no known date. Its hobnail dial belongs to the early type, so about 1990 is a guess.",
    "The height is given as 38 mm by most sources and 40.5 mm by Sotheby's, which probably counts the lugs.",
    "A water resistance was not found.",
    "How many were made is not known. SJX speaks of several hundred tourbillons in the 1990s, all types together."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

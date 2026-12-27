@@ -51,7 +51,7 @@
   },
   {
    "name": "Numerals",
-   "text": "Tall, thin, black Roman numerals that all point outward from the centre, with IIII at 4. Each is about a third as long as the dial's radius. There is none at 6.",
+   "text": "Tall, thin, black Roman numerals that all point outward from the centre, with IIII at 4. Each is about a third as long as the dial's radius. There is none at 6. The maker calls the colour slate grey, but they look black.",
    "at": null
   },
   {
@@ -176,7 +176,7 @@
    "src": 3
   }
  },
- "story": "Laurent Ferrier worked at Patek Philippe for almost forty years and led its technical side before he started his own brand. This was its first watch, shown in 2010. Galet is French for pebble, and the case has the rounded shape of a stone from a river. The movement has a tourbillon, a cage that turns the balance once a minute. Inside it are two balance springs that work in opposite directions, so that errors cancel out. Many brands would cut a hole in the dial to show this. Here the dial only names it, in letters so pale that you can miss them. The watch won the men's prize at the Geneva Grand Prix in the same year. It has since been made in white gold, pink gold, steel and with many dials. The maker still sells the yellow gold version with white enamel.",
+ "story": "Laurent Ferrier worked at Patek Philippe for 37 years and led its technical side before he started his own brand. This was its first watch, shown in 2010. Galet is French for pebble, and the case has the rounded shape of a stone from a river. The movement has a tourbillon, a cage that turns the balance once a minute. Inside it are two balance springs that work in opposite directions, so that errors cancel out. Many brands would cut a hole in the dial to show this. Here the dial only names it, in letters so pale that you can miss them. The watch won the men's prize at the Geneva Grand Prix in the same year. It has since been made in white gold, pink gold, steel and with many dials. The maker still sells the yellow gold version with white enamel.",
  "lookalikes": [
   {
    "id": 102,
@@ -193,6 +193,10 @@
   {
    "id": 120,
    "differs": "The Classique 5157 is much thinner. It has an engraved silver dial, blue ring hands and no seconds dial."
+  },
+  {
+   "id": 156,
+   "differs": "The Chronomètre Contemporain has only five numerals and a thin line that steps around them. The first series has a black or white dial."
   }
  ],
  "also_similar": [
@@ -232,13 +236,17 @@
   {
    "title": "Revolution 2025: 30 pioneering watches, the Galet Classic Tourbillon Double Spiral",
    "url": "https://revolutionwatch.com/the-revolutionary-list-30-pioneering-watches-the-laurent-ferrier-galet-classic-tourbillon-double-spiral"
+  },
+  {
+   "title": "Revolution: Laurent Ferrier, the master of neo-classical watchmaking",
+   "url": "https://revolutionwatch.com/laurent-ferrier-the-master-of-neo-classical-watchmaking"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after the maker's straight photo of a yellow gold sister model with an ivory dial, and a steel one. Side after an angled photo of the crown side of a steel one (European Watch Company). The case shape is the same.",
-  "facts": "Reference, sizes, dial and movement from the maker. Prize and launch from Revolution, the prize entry and the badge on the maker's photo.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Reference, sizes, dial, movement and price from the maker. Career, first watch and the men's prize of 2010 agree in Revolution and on the maker's photo. Front, back and side compared with the photos.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The maker's text says J1 in the reference and the name of its photo says J2.",

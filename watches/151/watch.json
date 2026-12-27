@@ -101,7 +101,7 @@
   },
   {
    "name": "Double tourbillon",
-   "text": "In the opening a large toothed silver ring holds a smaller, tilted golden cage with the balance wheel. Four thin curved blue pointers spread from its centre.",
+   "text": "In the opening a large toothed silver ring holds a smaller, tilted golden cage with the balance wheel. Four thin curved blue pointers spread from its centre. A small copper-coloured plate with the watch number sits at the bottom of the opening.",
    "at": null
   },
   {
@@ -121,7 +121,7 @@
   }
  ],
  "views": {
-  "back": "A flat ring held by six small two-hole screws, with raised letters for the maker name and the model, and an engraved number. Through the round glass you see a gold-coloured plate with a frosted finish and a large curved bridge, three blue screws and red jewels. The tourbillon sits at the lower edge under a straight steel arm. The crown is on the left.",
+  "back": "A flat ring held by six small two-hole screws, with raised letters for the maker name and the model, and an engraved number. Through the round glass you see a gold-coloured plate with a frosted finish and a large curved bridge, several blue screws and red jewels. The tourbillon sits at the lower edge under a straight steel arm. The crown is on the left.",
   "side": "Very thick, more than a third of its width. A smooth domed ring sits on a sunken wall with raised, slanting waves. The lugs start high, bend down steeply and end in a rounded foot below the case. The crown is wide and deeply ribbed.",
   "basis": {
    "back": "photo",
@@ -171,6 +171,11 @@
   "made": {
    "v": "2004 to 2010, 144 pieces in all metals",
    "src": 1
+  },
+  "glass": {
+   "v": "Sapphire in the back",
+   "src": 4,
+   "note": "The sources do not name the front glass."
   }
  },
  "story": "Robert Greubel and Stephen Forsey met at the movement firm Renaud & Papi. They showed this watch in Basel in 2004, after about four years of work. It was the first watch under their joint name. A tourbillon turns the balance so that errors caused by gravity cancel out. In a pocket watch, which stands upright, a flat one is enough. A wristwatch moves in every direction, so they tilted a cage of one minute by 30 degrees and put it inside a second cage that takes four minutes. The maker lists 144 watches of this first type in white gold, red gold and platinum, made until 2010. The Technique version of 2009 shows the same idea without a normal dial.",
@@ -190,6 +195,10 @@
   {
    "id": 150,
    "differs": "The DB28 has hinged arms instead of lugs, a crown at 12 and a ball-shaped moon at 6."
+  },
+  {
+   "id": 159,
+   "differs": "The Daniel Roth C187 also has a tourbillon at the bottom behind a straight steel bridge. Its case has straight sides and cut corners, and the time is on a small dial at the top."
   }
  ],
  "also_similar": [
@@ -221,18 +230,26 @@
   {
    "title": "Sotheby's 2023, lot 108: Double Tourbillon 30° in white gold, number 135",
    "url": "https://www.sothebys.com/en/buy/auction/2023/important-watches/double-tourbillon-30-a-white-gold-double"
+  },
+  {
+   "title": "Greubel Forsey: Double Tourbillon Technique, with years and number made",
+   "url": "https://greubelforsey.com/history-timepieces/double-tourbillon-30-technique"
+  },
+  {
+   "title": "Quill & Pad 2014: ten years of Greubel Forsey, on the first watch and Renaud & Papi",
+   "url": "https://quillandpad.com/2014/06/04/greubel-forsey-celebrates-10th-anniversary-and-i-reminisce-back-when/"
   }
  ],
  "review": {
   "views": "Back after a tilted Phillips photo of number 34 in pink gold, which has the same case and movement. Side after angled photos of the same watch. No straight side photo was found.",
-  "facts": "Sizes, number made and years from the maker. Movement and prices from Phillips. History from Phillips, Sotheby's and the maker.",
+  "facts": "Sizes, years and number made from the maker. Start in 2004 and the four years of work agree in Phillips and Sotheby's. Quill & Pad confirms the first watch and Renaud & Papi. Front, back and side compared with the photos.",
   "open": [
    "The maker calls the watch Double Tourbillon 30°. Auction houses and dealers add the name Vision.",
    "Back and sides are described from the pink gold version. The white gold one was seen only from the front.",
    "Whether every year of production had exactly this dial was not checked."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

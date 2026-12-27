@@ -192,7 +192,11 @@
   },
   {
    "id": 9,
-   "differs": "The Calatrava has raised, faceted bars and wide dagger-shaped hands, with a closed minute track. The Orion has thin lines and needle-thin blue hands."
+   "differs": "The Calatrava is much smaller. It has raised, faceted bars, wide dagger-shaped hands and a ring of tiny raised dots. The Orion has thin gold lines and needle-thin blue hands."
+  },
+  {
+   "id": 126,
+   "differs": "The Altiplano also has only thin lines, but they are black and double at the even hours. Its hands are black and it has no seconds dial."
   }
  ],
  "also_similar": [
@@ -202,11 +206,11 @@
   "Nomos Ludwig 38"
  ],
  "price": {
-  "range": "about €2,300 to €2,600",
-  "covers": "New. Wempe lists reference 384 at 2,340 euros, but with data of the older movement. The maker asks 62,000 Czech crowns for the current one; the upper figure is a rough conversion.",
-  "estimate": true,
+  "range": "about €2,340",
+  "covers": "New. The price on the maker's German page for the current reference 384 with calibre DUW 4001, tax included.",
+  "estimate": false,
   "date": "2026-12",
-  "link": "https://www.wempe.com/en-int/watches/nomos-glashuette/orion/orion-38-384"
+  "link": "https://nomos-glashuette.com/en-de/orion/orion-38-384"
  },
  "photo": null,
  "sources": [
@@ -241,20 +245,28 @@
   {
    "title": "Wempe: Orion 38, reference 384, with a price in euros",
    "url": "https://www.wempe.com/en-int/watches/nomos-glashuette/orion/orion-38-384"
+  },
+  {
+   "title": "Nomos, German shop: Orion 38, reference 384, with the price in euros",
+   "url": "https://nomos-glashuette.com/en-de/orion/orion-38-384"
+  },
+  {
+   "title": "Wikiwand: Nomos Glashütte, with the founding and the first collection",
+   "url": "https://www.wikiwand.com/en/articles/Nomos_Glash%C3%BCtte"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after the maker's straight photo of reference 384. Side after a tilted photo of the crown side of an older reference 384 (aBlogtoWatch), which has the same case.",
-  "facts": "Sizes, movement, strap and glass from the maker's page. History from Teddy Baldassarre, Revolution and aBlogtoWatch. Sources differ by 0.1 mm on the thickness.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes, movement, strap, glass and price from the maker's pages. Founding, first models and designer agree in Teddy Baldassarre, Revolution and Wikiwand. Front, back and side compared with the photos.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No straight side photo was found.",
    "The words on the back changed. The older watch has a full ring of German text, the current one only ORION and a number.",
    "It is not known here in which year the 38 mm size and the newer movement started.",
    "SJX and Wempe describe the older movement.",
-   "Sources disagree on whether the gold lines are stamped into the dial or set on top."
+   "aBlogtoWatch calls the gold lines stamped. SJX and Revolution call them applied, so raised is more likely."
   ]
  }
 }

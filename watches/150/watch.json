@@ -166,6 +166,11 @@
    "src": 3,
    "note": "Measured on the version with the blue ring. The arms move, so it can change."
   },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 10,
+   "note": "3 ATM in the maker's document."
+  },
   "movement": {
    "v": "Hand-wound, calibre DB2115, six days",
    "src": 2,
@@ -185,7 +190,7 @@
    "src": 1
   }
  },
- "story": "David Zanetta and Denis Flageollet founded De Bethune in 2002. The workshop is in Sainte-Croix in Switzerland. The DB28 of 2010 became the watch most people know them for. It looks like a spaceship, but part of the idea is old: the crown stands at 12, as on a pocket watch. The arms that hold the strap are hinged and sprung, so they follow the wrist. De Bethune had patented them in 2006. The moon is a real ball that turns, and it should be one day off only after 122 years. The movement runs for six days, and a gauge on the back shows how much is left. In November 2011 the DB28 won the Aiguille d'Or, the top prize of the Geneva Grand Prix. A series of fifty followed in 2012 to mark it, and many more versions have come since.",
+ "story": "David Zanetta and Denis Flageollet founded De Bethune in 2002. The workshop is in Sainte-Croix in Switzerland. The DB28 of 2010 is one of their best-known watches. It looks like a spaceship, but part of the idea is old: the crown stands at 12, as on a pocket watch. The arms that hold the strap are hinged and sprung, so they follow the wrist. De Bethune had patented them in 2006. The moon is a real ball that turns, and it should be one day off only after 122 years. The movement runs for six days, and a gauge on the back shows how much is left. In November 2011 the DB28 won the Aiguille d'Or, the top prize of the Geneva Grand Prix. A series of fifty followed in 2012 to mark it, and many more versions have come since.",
  "lookalikes": [
   {
    "id": 41,
@@ -198,6 +203,10 @@
   {
    "id": 70,
    "differs": "The Antiqua has four separate round windows with rivets on a gold case, not one open dial."
+  },
+  {
+   "id": 151,
+   "differs": "The Double Tourbillon 30° also shows its regulator in the lower half, but behind a white dial with numerals. It has normal lugs, the crown at 3 and no moon."
   }
  ],
  "also_similar": [
@@ -250,20 +259,24 @@
   {
    "title": "WorldTempus: DB28, De Bethune's 911, with a list of versions",
    "url": "https://en.worldtempus.com/article/watches/trends-and-style/de-bethune-db28-de-bethunes-911-19972.html"
+  },
+  {
+   "title": "De Bethune: press document on the prize of 2011, with patents and water resistance",
+   "url": "https://www.debethune.ch/application/files/4915/4141/3618/DeBethune_DB28_GPHG_ENG.pdf"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after Phillips' photo of a DB28TIS8C3PN with number 35 (closed) and the maker's photo of a DB28TIS8 (open). Side after the maker's photo of the arms of a DB28TIS8 and angled photos.",
-  "facts": "Sizes and movement from the maker, prize from GPHG, start in 2010 from Phillips, price of 2011 from GPHG.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes from the maker and GPHG, prize and lug patent from the maker's document, start in 2010 from three Phillips lots, crown that screws down and closed back from WorldTempus. Front and back compared with the photos.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The maker and GPHG describe the hour ring of this reference as blue. Their own photos show a silver-coloured one, and the page follows the photos.",
    "Sources disagree on the thickness: 9.3 or 11.3 mm.",
-   "It is not certain whether this reference had the closed or the open back. Photos of both exist for the TIS8 case.",
    "The middle plate is polished steel. It looks black in the maker's photos and silver in daylight.",
-   "The side photo by the maker shows the case on black with a mirrored copy, so the wall is hard to see."
+   "The side photo by the maker shows the case on black with a mirrored copy, so the wall is hard to see.",
+   "WorldTempus described a closed back in 2011. The maker's page also shows an open one, and it is not clear since when."
   ]
  }
 }

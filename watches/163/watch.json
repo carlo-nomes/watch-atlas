@@ -56,7 +56,7 @@
   },
   {
    "name": "Floor",
-   "text": "A flat dark blue disc, almost black, with many tiny sparkles. It looks like aventurine glass.",
+   "text": "A flat dark blue disc, almost black, with many tiny sparkles. It is made of aventurine, a glittering glass.",
    "at": null
   },
   {
@@ -81,7 +81,7 @@
   },
   {
    "name": "Numerals",
-   "text": "Black Roman XII, III, VI and IX, set in the ring with their feet to the centre.",
+   "text": "Black Roman XII, III, VI and IX, set in the ring. XII and VI are both upright. III and IX lie on their side with their feet to the centre.",
    "at": null
   },
   {
@@ -164,7 +164,7 @@
   "movement": {
    "v": "Hand-wound, 60 hours, tourbillon on three axes",
    "src": 1,
-   "note": "The calibre is called JCAM10 by The Watch Pages and JCEM01 by aBlogtoWatch."
+   "note": "The calibre is called JCAM10 by The Watch Pages and Sotheby's, and JCEM01 by aBlogtoWatch."
   },
   "reference": {
    "v": "AT100.40.AC.SD.A",
@@ -202,7 +202,7 @@
  ],
  "price": {
   "range": "about €500,000 to €600,000",
-  "covers": "New. aBlogtoWatch gives 540,000 Swiss francs in 2015 and The Watch Pages lists 660,000 US dollars. Taken as euros roughly, not at an exact rate. No sale of a used one was checked.",
+  "covers": "New. List prices from different years: 540,000 Swiss francs in 2015 (aBlogtoWatch) and 660,000 US dollars later (The Watch Pages). Taken as euros roughly, not at an exact rate. No sale of a used one was checked.",
   "estimate": true,
   "link": "https://www.thewatchpages.com/watches/jacob-co-astronomia-tourbillon-at10040acsda/",
   "date": "2026-12"
@@ -228,20 +228,24 @@
   {
    "title": "aBlogtoWatch: Jacob & Co. Astronomia Tourbillon at Baselworld 2015",
    "url": "https://www.ablogtowatch.com/jacob-co-astronomia-tourbillon-watch-baselworld-2015/"
+  },
+  {
+   "title": "Sotheby's 2019, lot 2333: the diamond-set Astronomia Tourbillon, number 9 of 18, with calibre JCAM10",
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/important-watches-hk0892/lot.2333.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after SJX's straight photo of piece 7 of 18. Side after two almost straight photos by SJX.",
-  "facts": "Size, turning times, winding and number of pieces from SJX. Reference and water resistance from Watchonista. Launch and people from Revolution and SJX.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, floor, turning times, winding and number of pieces from SJX. Reference and water resistance from Watchonista. Launch and people from Revolution and SJX.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The watch photographed by SJX has a blue strap and carries another reference on its back that starts with 750.100. The maker photos of AT100.40.AC.SD.A show a black strap. Case and movement look the same.",
    "Sources disagree on the globe: aluminium (SJX) or titanium (aBlogtoWatch). They also disagree on whether it turns once a second or once a minute.",
-   "The calibre has two names in the sources.",
+   "The calibre has two names in the sources. JCAM10 has the better support.",
    "The number of gold spokes is counted from photos on which the arms hide some of them.",
-   "No source names the material of the dark blue floor."
+   "Revolution dates the first showing to Basel 2014. aBlogtoWatch reported it as new in 2015."
   ]
  }
 }

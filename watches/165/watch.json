@@ -174,7 +174,7 @@
    "src": 4
   }
  },
- "story": "Vincent Calabrese taught himself watchmaking. In the 1970s a client brought him an old pocket watch and wanted only the case repaired, not the movement. That gave him an idea: a movement so good to look at that nobody could leave it out. He lined up all the wheels in one narrow bar, and in 1977 his design won a prize at the inventors' fair in Geneva. René Bannwart, the founder of Corum, bought the patent. The Golden Bridge appeared at the Basel fair of 1980 and became the best known watch of the brand. The first type was delicate and not very reliable. Years later Laurent Besse and his workshop designed a stronger movement. An automatic version followed in 2011, wound by a weight that slides up and down.",
+ "story": "Vincent Calabrese taught himself watchmaking. In the 1970s a client brought him an old pocket watch and wanted only the case repaired, not the movement. That gave him an idea: a movement so good to look at that nobody could leave it out. He lined up all the wheels in one narrow bar, and in 1977 his design won a prize at the inventors' fair in Geneva. René Bannwart, the founder of Corum, bought the patent. The Golden Bridge appeared at the Basel fair of 1980 and became one of the best known watches of the brand. The first type was delicate and not very reliable. Years later Laurent Besse and his workshop designed a stronger movement. An automatic version followed in 2011, wound by a weight that slides up and down.",
  "lookalikes": [
   {
    "id": 142,
@@ -187,6 +187,10 @@
   {
    "id": 32,
    "differs": "The Spaceview shows its movement too, but it is electric, with copper coils and green plates that fill a wide steel case."
+  },
+  {
+   "id": 132,
+   "differs": "The Girard-Perregaux also shows gold bridges and no closed dial, but it is round, with three bridges lying across and a turning tourbillon at the bottom. Here one single bar runs from top to bottom."
   }
  ],
  "also_similar": [
@@ -226,19 +230,23 @@
   {
    "title": "Phillips 2026, lot 981: Corum Golden Bridge Black Baton, a modern version with the crown at 6",
    "url": "https://www.phillips.com/detail/corum/232670"
+  },
+  {
+   "title": "Worldtempus: Corum and Vincent Calabrese, with the 1977 prize and the patent",
+   "url": "https://en.worldtempus.com/article/industry-news/people-and-interviews/corum-partnership-with-vincent-calabrese-13788.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side after Antiquorum's angled photos of the drawn watch. All photos are taken from slightly above or at an angle.",
-  "facts": "Sizes, year and jewels from Antiquorum. History from Phillips and SJX. The folding crown from a listing on WatchProSite.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes, year and jewels from Antiquorum. History from Phillips and SJX, with the 1977 prize and the patent also in Worldtempus. The folding crown from a listing on WatchProSite.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No perfectly straight front photo of this reference was found. The best ones look down a little from above.",
    "Listings differ by 1 to 2 mm on the size.",
-   "SJX says Calabrese thought of the watch in 1980. Phillips puts the idea in the 1970s and a prize in 1977, and that is used here.",
-   "The strap on the drawn watch may not be the first one."
+   "SJX says Calabrese thought of the watch in 1980. Phillips and Worldtempus both have a prize in 1977, and that is used here.",
+   "The strap on the drawn watch is most likely a later one: the photo of its inside shows the stamp of a strap maker, not of Corum. The first strap was not found."
   ]
  }
 }

@@ -41,7 +41,7 @@
   },
   {
    "name": "Lugs",
-   "text": "Four short, solid lugs shaped like water drops: round and thick at the outer end, narrow where they meet the case.",
+   "text": "Four short, solid lugs shaped like water drops. They bulge outwards in the middle and get narrower at the tip and where they meet the case.",
    "at": null
   },
   {
@@ -153,7 +153,7 @@
   "movement": {
    "v": "Hand-wound, calibre 28, 65 hours",
    "src": 2,
-   "note": "The hours come from the prize entry of 2011. Auction pages give 21, 25 or 35 jewels."
+   "note": "The hours come from the prize entry of 2011. Auction pages give 21, 25 or 35 jewels. Monochrome gave 50 hours in an early article."
   },
   "reference": {
    "v": "Vingt-8, movement 28-031",
@@ -230,19 +230,28 @@
   {
    "title": "Phillips 2018, lot 144: Vingt-8 R in platinum, with the history of the maker",
    "url": "https://www.phillips.com/detail/voutilainen/CH080218/144"
+  },
+  {
+   "title": "Hairspring: Vingt-8 in white gold, on the start in 2011, the hands and the lugs",
+   "url": "https://hairspring.com/blogs/finds/voutilainen-vingt-8-white-gold"
+  },
+  {
+   "title": "Monochrome: the Twenty-8 and its movement",
+   "url": "https://monochrome-watches.com/kari-voutilainen-twenty-8-in-house-movement/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after the straight photo of the same watch. Side after an angled photo of its crown side. Both from European Watch Company.",
-  "facts": "Sizes from European Watch Company and the prize entry of 2011, which agree. History from SJX and Phillips.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes, 65 hours and water resistance read on the prize entry of 2011. Start in 2011 from Phillips and Hairspring, history from SJX and Phillips, prices from Phillips. Front, back and side compared with the photos.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The seller's title calls the dial white and one field calls the case rose gold. The photos show a blue dial and pale metal, and the text says white gold.",
    "Dials are made to order. There is no single standard version.",
    "The number of jewels differs between auction pages.",
-   "No straight side photo was found."
+   "No straight side photo was found.",
+   "Sources give 65 or 50 hours of running time."
   ]
  }
 }

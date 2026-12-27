@@ -81,7 +81,7 @@
   },
   {
    "name": "Minute hand",
-   "text": "Blue, slim and leaf-shaped, about twice as long. It reaches over the 2.",
+   "text": "Blue, slim and leaf-shaped, about one and a half times as long. It reaches over the 2.",
    "at": null
   },
   {
@@ -175,7 +175,7 @@
    "src": 1
   }
  },
- "story": "The watchmaker Franck Muller was first known for round watches with complicated movements. Then he met Vartan Sirmakes, who ran a case workshop near Geneva that also worked for other famous names. Together they looked for one shape that nobody would mistake. They chose a barrel that bends in three directions and called it Cintrée Curvex. The maker dates it to 1992. Such a case is hard to make, because the dial and the glass must bend with the gold. The numerals were stretched and tilted to fill the corners, and they became as well known as the case. Many later models use the same form, from chronographs to the Crazy Hours, which puts the numerals in the wrong order. The 5850 SC is the simple version: three hands, no date.",
+ "story": "The watchmaker Franck Muller made his name with complicated movements. He asked for cases from Vartan Sirmakes, who ran a case workshop near Geneva that also worked for other famous names. Muller had already made one barrel-shaped watch for a rich Italian client. Both men saw that this shape could set a new brand apart. The case bends in three directions and is called Cintrée Curvex. The maker dates it to 1992. Such a case is hard to make, because the dial and the glass must bend with the gold. The numerals were stretched and tilted to fill the corners, and they became as well known as the case. Many later models use the same form, from chronographs to the Crazy Hours, which puts the numerals in the wrong order. The 5850 SC is the simple version: three hands, no date.",
  "lookalikes": [
   {
    "id": 67,
@@ -188,6 +188,10 @@
   {
    "id": 33,
    "differs": "The Crash is bent out of shape on purpose, with an uneven outline. This barrel is the same left and right."
+  },
+  {
+   "id": 170,
+   "differs": "The Movado Polyplan is also long, curved along the wrist and has curly numerals. But it is a narrow gold rectangle with a crown at 12 and a small seconds dial. This one bulges at the sides and has its crown at 3."
   }
  ],
  "also_similar": [
@@ -196,8 +200,8 @@
   "Franck Muller Vanguard"
  ],
  "price": {
-  "range": "about €4,500 to €6,000",
-  "covers": "Pre-owned. The drawn watch was listed at 5,605 US dollars and a steel one at 4,750 US dollars. Taken as euros roughly, not at an exact rate.",
+  "range": "about €4,200 to €5,000",
+  "covers": "Pre-owned. Two dealer prices, both watches now sold: the drawn one at 5,605 US dollars and a steel one at 4,750 US dollars. Taken as euros roughly, not at an exact rate.",
   "estimate": true,
   "link": "https://www.fashionphile.com/products/franck-muller-18k-white-gold-alligator-32mm-cintree-curvex-automatic-watch-5850sc-1671346",
   "date": "2026-12"
@@ -227,19 +231,24 @@
   {
    "title": "The WatchBox: Franck Muller 5850 SC Relief, 45 by 32 mm",
    "url": "https://www.thewatchbox.com/shop/4365656.html"
+  },
+  {
+   "title": "Webchronos: the story of the Tonneau Curvex",
+   "url": "https://en.webchronos.net/features/80986/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after Fashionphile's photo of the drawn watch. No straight side photo was found: the side is described from tilted photos of this watch and of a 5850 Chronometro with the same case.",
-  "facts": "Material and dial from Fashionphile. Height, thickness, water resistance and movement from PrestigeTime, for the steel version. Year from the maker.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Material and dial from Fashionphile. Height, thickness, water resistance and movement from PrestigeTime, for the steel version. Year from the maker, the story of the shape from Revolution.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No straight side photo was found, so the exact arc of the case is not certain.",
    "Thickness is listed for a steel watch of the same reference.",
-   "European Watch Company gives 38 mm for the height of a 5850. Two other dealers give 45 mm, which fits the photo when the horns are counted.",
-   "The year of the drawn watch is unknown."
+   "European Watch Company gives 34.5 by 38 mm for a 5850. Two other dealers give 32 by 45 mm, which fits the photo when the horns are counted.",
+   "The year of the drawn watch is unknown.",
+   "The year 1992 comes from the maker. Webchronos places the idea of the shape in the 1980s, which may be the single watch made before the brand."
   ]
  }
 }

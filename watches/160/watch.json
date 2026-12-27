@@ -33,7 +33,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round case of bronze that turns darker and spotted with age. Sources give 33 to 36 mm.",
+   "text": "Round case of bronze that turns darker and spotted with age. Sources give 32 to 36 mm.",
    "at": null
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "name": "Side pieces",
-   "text": "Small round pieces with a dot in the middle are set into the smooth band of the case side, two on the right and two on the left.",
+   "text": "Small round pieces with a dot in the middle are set into the smooth band of the case side, above and below the crown and again on the left. One seller of a sister model calls them correctors, so they probably set the calendar.",
    "at": null
   },
   {
@@ -201,6 +201,10 @@
   {
    "id": 127,
    "differs": "The Bulgari Bulgari has a wide smooth ring with the name engraved twice, four straight lugs and a plain dial with a 12 and a 6. It has no beads and no small dials."
+  },
+  {
+   "id": 161,
+   "differs": "The Ikepod Hemipode also has four circles in a cross, with the date at 3 and 24 hours at 6. But its case is smooth, it has stopwatch minutes at 12 instead of a moon, and there are push buttons beside the crown."
   }
  ],
  "also_similar": [
@@ -209,8 +213,8 @@
   "Gérald Genta Gefica Safari chronograph"
  ],
  "price": {
-  "range": "about €2,000 to €3,000",
-  "covers": "Pre-owned, bronze with quartz movement. Cambi put €2,000 to €3,000 on one in June 2026. A dark one with a broken movement brought €1,820 at Antiquorum in 2021.",
+  "range": "about €1,800 to €3,000",
+  "covers": "Pre-owned, bronze with quartz movement. Cambi expected €2,000 to €3,000 for one in June 2026; this is an estimate, not a result. A dark one whose alarm did not work brought €1,820 at Antiquorum in 2021.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://www.cambiaste.com/uk/auction-1158/gerald-genta-gefica-safari-ref-g-2796-4-in-bronze-with-vendome-lugs-si-366109"
@@ -260,13 +264,13 @@
   "open": [
    "The start is given as 1984 by Phillips and Gear Patrol, and as 1988 by Dr. Crott and Iconeek.",
    "The width differs from 32 to 36 mm between auction houses for what looks like the same case.",
-   "Gear Patrol calls it the first bronze watch and says the back is titanium. Neither claim was confirmed. Auction photos and texts show a steel back.",
+   "Gear Patrol calls it the first bronze watch and says the back is titanium. Neither claim was confirmed. Pandolfini and Dr. Crott list a screwed steel back, Antiquorum a snap-on one.",
    "It is not clear what the thin orange hand shows: the seconds or the alarm.",
-   "The use of the small round pieces in the case side was not found. They are probably correctors or push buttons.",
+   "One seller lists correctors on a sister model (Iconeek). That these are the small round pieces in the case side is likely, but not confirmed.",
    "No photo of the back of the drawn watch itself was found."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }
