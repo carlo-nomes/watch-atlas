@@ -1,0 +1,82 @@
+{
+ "version": "White gold, blue engraved dial with Roman numerals, movement 28-031, papers 2014",
+ "front": [
+  {
+   "page": "https://www.europeanwatch.com/watch/kari-voutilainen-vingt-8-vingt-8-white-opaline-dial-roman-numeral-54399",
+   "image": "https://images.europeanwatch.com/images/54/54399-1.jpg",
+   "note": "straight, black background, 1080 px"
+  },
+  {
+   "page": "https://www.phillips.com/detail/kari-voutilainen/230874",
+   "image": "https://dist.phillips.com/auction-assets/NY080226/230874_001.jpg?fit=bounds&width=960&height=960",
+   "note": "slightly turned, other dial: black with XII, III, IX and bars"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.europeanwatch.com/watch/kari-voutilainen-vingt-8-vingt-8-white-opaline-dial-roman-numeral-54399",
+   "image": "https://images.europeanwatch.com/images/54/54399-4.jpg",
+   "note": "straight, same watch"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/kari-voutilainen-vingt-8-vingt-8-white-opaline-dial-roman-numeral-54399",
+   "image": "https://images.europeanwatch.com/images/54/54399-6.jpg",
+   "note": "close, turned, same watch"
+  },
+  {
+   "page": "https://gphg.org/en/watches/vingt-8",
+   "image": "https://cms.gphg.org/uploads/gphg2011_voutilainen_0704_vingt_8_2_94badb61bf.jpg",
+   "note": "small and tilted, white gold watch of 2011"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.europeanwatch.com/watch/kari-voutilainen-vingt-8-vingt-8-white-opaline-dial-roman-numeral-54399",
+   "image": "https://images.europeanwatch.com/images/54/54399-3.jpg",
+   "note": "angled, crown side, same watch"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.europeanwatch.com/watch/kari-voutilainen-vingt-8-vingt-8-white-opaline-dial-roman-numeral-54399",
+   "image": "https://images.europeanwatch.com/images/54/54399-5.jpg",
+   "note": "close, dial turned, patterns and numerals"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/kari-voutilainen-vingt-8-vingt-8-white-opaline-dial-roman-numeral-54399",
+   "image": "https://images.europeanwatch.com/images/54/54399-7.jpg",
+   "note": "strap and buckle"
+  }
+ ],
+ "colours": {
+  "case": "#d8d3cc",
+  "dial_middle": "#5470b0",
+  "dial_band": "#1f3f7a",
+  "dial_edge": "#16305f",
+  "ring_on_hands": "#1c6fb0",
+  "numerals": "#3b4450",
+  "strap": "#26304a"
+ },
+ "measures": {
+  "width_mm": 39,
+  "thickness_mm": 11.5,
+  "numerals": 9,
+  "back_screws": 6,
+  "metal_pins_on_dial": 4,
+  "read_from_front_photo_mm": {
+   "lug_to_lug": 47.5,
+   "small_dial_diameter": 13,
+   "small_dial_centre_below_centre": 8,
+   "hour_hand": 10.6,
+   "minute_hand": 15.9
+  },
+  "note": "Values read from the photo are rough, from a 568 px wide case"
+ },
+ "watch_out": [
+  "VIII and IV are turned around compared with the other numerals.",
+  "4 is written IV, not IIII.",
+  "The ring on each hand has two parts: a gold inner line and a blue outer edge.",
+  "The seconds hand has its ring at the tail, not at the tip.",
+  "The seller's text for this watch has mistakes: trust the photos."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "version": "Ref. LCF001.02.J1.E10, yellow gold, white enamel dial, brown alligator strap",
+ "front": [
+  {
+   "page": "https://laurentferrier.ch/products/classic-tourbillon-white-enamel-grand-feu",
+   "image": "https://laurentferrier.ch/cdn/shop/files/Laurent-Ferrier_Classic-Tourbillon-White_Watch_LCF001.02.J2.E10_Packshot_Front-GPHG_1024x.png?v=1749566375",
+   "note": "straight, transparent background, with a prize badge in the corner"
+  },
+  {
+   "page": "https://www.phillips.com/detail/laurent-ferrier/CH080125/29",
+   "image": "https://dist.phillips.com/auction-assets/CH080125/209782_001.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "straight, pink gold, special dial with a red XII"
+  },
+  {
+   "page": "https://monochrome-watches.com/laurent-ferrier-galet-classic-tourbillon-double-spiral-reviewing-an-understated-masterpiece-photos-specs-and-price",
+   "image": "https://monochrome-watches.com/app/uploads/2015/07/Laurent-Ferrier-Tourbillon-Double-Spiral-Enamal-dial-White-gold-9.jpg",
+   "note": "turned, white gold, same dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://laurentferrier.ch/products/classic-tourbillon-white-enamel-grand-feu",
+   "image": "https://laurentferrier.ch/cdn/shop/files/Laurent-Ferrier_Classic-Tourbillon-Ivory-Enamel-Grand-Feu_Watch_LCF001.02.J1.E09_Caseback-Soldat-Big_6d27ec58-3735-4e35-8f48-4216627f4925_800x.png?v=1749566375",
+   "note": "straight, yellow gold, sister model with ivory dial"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/laurent-ferrier-lcf001ace10-galet-classic-double-spiral-tourbillo-50054",
+   "image": "https://images.europeanwatch.com/images/50/50054-4.jpg",
+   "note": "straight, steel, with extra engraving on the rim"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.europeanwatch.com/watch/laurent-ferrier-lcf001ace10-galet-classic-double-spiral-tourbillo-50054",
+   "image": "https://images.europeanwatch.com/images/50/50054-3.jpg",
+   "note": "angled, crown side, steel. Best view of the curled lug tips"
+  },
+  {
+   "page": "https://monochrome-watches.com/laurent-ferrier-galet-classic-tourbillon-double-spiral-reviewing-an-understated-masterpiece-photos-specs-and-price",
+   "image": "https://monochrome-watches.com/app/uploads/2015/07/Laurent-Ferrier-Galet-Classic-Tourbillon-Double-Spiral-10.jpg",
+   "note": "low angle from 6, white gold, shows the wall and glass"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#d3c07c",
+  "dial": "#f4f4f4",
+  "numerals": "#1b1b1b",
+  "hands": "#3a3a3c",
+  "seconds_marks": "#c4686c",
+  "pale_text": "#d5d5d5",
+  "strap": "#5d524b"
+ },
+ "measures": {
+  "width_mm": 41,
+  "thickness_mm": 12.5,
+  "case_without_glass_mm": 9.5,
+  "numerals": 11,
+  "read_from_front_photo_mm": {
+   "lug_to_lug": 48.8,
+   "small_dial_diameter": 11,
+   "small_dial_centre_below_centre": 9.5,
+   "numeral_length": 5.6
+  },
+  "note": "Values read from the photo are rough, from a 528 px wide case"
+ },
+ "watch_out": [
+  "The numerals are very thin and tall. Normal Roman numerals look wrong.",
+  "All numerals point outward from the centre. V and VII are cut by the small dial.",
+  "The tourbillon must not show on the front.",
+  "The case has no sharp step between ring and lugs: it narrows in one long curve.",
+  "The Phillips watch with a red XII is a special order."
+ ]
+}

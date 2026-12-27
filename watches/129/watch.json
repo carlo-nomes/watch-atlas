@@ -58,7 +58,7 @@
   },
   {
    "name": "Numerals",
-   "text": "Black 12, 2, 4, 6, 8 and 10, all upright, tall and narrow. The strokes swell and thin out like brush lettering. The 2 and the 6 have long curved necks and the 4 is open at the top.",
+   "text": "Black 12, 2, 4, 6, 8 and 10, all upright, tall and narrow. The strokes swell and thin out like brush lettering. The 6 has a long curved neck.",
    "at": null
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "name": "Hour hand",
-   "text": "A narrow black bar that ends in a short point. It is about half as long as the radius of the dial.",
+   "text": "A narrow black bar that ends in a short point. It is a bit over half as long as the radius of the dial.",
    "at": null
   },
   {
@@ -181,7 +181,7 @@
    "src": 1
   }
  },
- "story": "Timex sold cheap, tough watches to millions of Americans. The Marlin was named after the fish, to say that it could stand water. In television adverts Timex tied a watch to the propeller of a boat and showed that it still ran. The line changed its look often. Early ones resembled army watches, and in the 1960s came slim, elegant ones with curved numerals. In 2017 Timex brought one of those back, with the same width of 34 mm and a movement that is wound by hand. Timex had made no mechanical watch for decades. The first batch sold out quickly, and more colours, a 40 mm automatic and many special versions followed. The new one is not an exact copy: its case is solid steel, while the old one was plated metal. Timex now sells it as the Marlin 1965 Reissue.",
+ "story": "Timex was known in America for cheap, tough watches. The Marlin got its name to say that it could stand water. In television adverts Timex tied a watch to the propeller of a boat and showed that it still ran. The line changed its look often. Early ones resembled army watches, and in the 1960s came slim, elegant ones with curved numerals. In 2017 Timex brought one of those back, with the same width of 34 mm and a movement that is wound by hand. Timex had made no mechanical watch for decades. The first batch sold out quickly, and more colours, a 40 mm automatic and many special versions followed. The new one is not an exact copy: its case is solid steel, while the old one was plated metal. Timex now sells it as the Marlin 1965 Reissue.",
  "lookalikes": [
   {
    "id": 89,

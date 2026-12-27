@@ -1,0 +1,86 @@
+{
+ "version": "Ref. DB28TIS8C6PN/S, polished titanium, silver-coloured hour ring, black strap",
+ "front": [
+  {
+   "page": "https://www.debethune.ch/collections/db28/db28-db28tis8c6pns/",
+   "image": "https://www.debethune.ch/wp-content/uploads/2025/03/DeBethune_DB28TIS8C6PN_soldat-682x1024.png",
+   "note": "straight, transparent background, whole watch"
+  },
+  {
+   "page": "https://gphg.org/en/watches/de-bethune-db-28",
+   "image": "https://cms.gphg.org/uploads/debethune_soldat_001_1_813b1103d5.jpg",
+   "note": "straight, white background, 2152 px, strap cut off. Best for detail"
+  },
+  {
+   "page": "https://www.debethune.ch/collections/db28/db28-db28tis8c6pns/",
+   "image": "https://www.debethune.ch/wp-content/uploads/2025/03/DeBethune_DB28TIS8C6PN_soldat_2-1024x1024.jpg",
+   "note": "straight, black background"
+  },
+  {
+   "page": "https://www.acollectedman.com/collections/paul-gerber/products/de-bethune-db28-titanium",
+   "image": "https://www.acollectedman.com/cdn/shop/files/De_Bethune_DB28__titanium_A_Collected_Man_London_Thumbnail_00_2048x2048.jpg?v=1786528561",
+   "note": "straight, no strap, sister version with blue ring and blue hands. Good for the outline of the arms"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/de-bethune/153736",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/19_003.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "turned about 45 degrees, closed back of a DB28-TIS8"
+  },
+  {
+   "page": "https://www.debethune.ch/collections/db28/db28-db28tis8c6pns/",
+   "image": "https://www.debethune.ch/wp-content/uploads/2025/03/DeBethune_DB28TIS8_open-back-1-1024x766.jpg",
+   "note": "turned a quarter, open back"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.debethune.ch/collections/db28/db28-db28tis8c6pns/",
+   "image": "https://www.debethune.ch/wp-content/uploads/2025/03/De-Bethune-DB28TIS8_profil_berceaux-766x1024.jpg",
+   "note": "profile of the arms with the pivot, shown twice as a mirror image, on black"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.acollectedman.com/collections/paul-gerber/products/de-bethune-db28-titanium",
+   "image": "https://www.acollectedman.com/cdn/shop/files/De_Bethune_DB28__titanium_A_Collected_Man_London_05_2048x2048.jpg?v=1786528564",
+   "note": "turned, blue ring version, shows the depth of the parts"
+  },
+  {
+   "page": "https://www.acollectedman.com/collections/paul-gerber/products/de-bethune-db28-titanium",
+   "image": "https://www.acollectedman.com/cdn/shop/files/De_Bethune_DB28__titanium_A_Collected_Man_London_08_2048x2048.jpg?v=1786528564",
+   "note": "held in the hand, blue ring version, daylight"
+  }
+ ],
+ "colours": {
+  "case": "#c4c5c7",
+  "hour_ring": "#dcdcdd",
+  "minute_ring": "#c9c9ca",
+  "middle_plate": "#0b0b0c",
+  "striped_plate": "#55565a",
+  "hands": "#e2e2e3",
+  "moon_blue": "#1f55c4",
+  "stones": "#8c2433",
+  "strap": "#1d1d1e"
+ },
+ "measures": {
+  "width_mm": 42.6,
+  "thickness_mm": 9.3,
+  "tip_to_tip_mm": 55,
+  "strap_mm_at_arms": 26,
+  "hour_balls": 11,
+  "minute_lines": 60,
+  "arms": 4,
+  "pivots": 2,
+  "back_screws_seen": 8
+ },
+ "watch_out": [
+  "The text of the maker says blue ring, the photos of this reference show silver. Follow the photos.",
+  "The crown is at 12. The caps at 3 and 9 are pivots.",
+  "No hour ball at 6: the moon is there.",
+  "The middle plate is mirror-polished, so it is black or silver depending on the light.",
+  "The left and right arms are mirror images. Their angle to the case can differ between photos, because they swing.",
+  "The version with the blue ring also has blue hands and blue balance supports."
+ ]
+}

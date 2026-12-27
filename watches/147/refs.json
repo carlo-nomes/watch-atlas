@@ -1,0 +1,92 @@
+{
+ "version": "Yellow gold, no. 4 of 35, black alligator strap",
+ "front": [
+  {
+   "page": "https://www.acollectedman.com/collections/all-watches/products/george-daniels-anniversary-watch",
+   "image": "https://www.acollectedman.com/cdn/shop/products/George_Daniels_Roger_Smith_Anniversary_Yellow_Gold_Independant_Watchmaking_A_Collected_Man_London13.jpg?v=1632325602",
+   "note": "almost perfectly straight, white background, 2154 px, no. 4"
+  },
+  {
+   "page": "https://phillips.com/detail/george-daniels/NY080222/12",
+   "image": "https://dist.phillips.com/auction-assets/NY080222/12_001.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "slightly turned, platinum with blue hands, same layout"
+  },
+  {
+   "page": "https://phillips.com/detail/george-daniels/CH080322/30",
+   "image": "https://dist.phillips.com/auction-assets/CH080322/173161_001.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "tilted, no. 24, very sharp dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://phillips.com/detail/george-daniels/NY080223/14",
+   "image": "https://dist.phillips.com/auction-assets/NY080223/190065_003.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "slightly tilted, whole back, no. 16"
+  },
+  {
+   "page": "https://phillips.com/detail/george-daniels/NY080223/14",
+   "image": "https://dist.phillips.com/auction-assets/NY080223/190065_005.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "close, movement"
+  },
+  {
+   "page": "https://watchesbysjx.com/2019/04/george-daniels-anniversary-watch.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2019/04/George-Daniels-Anniversary-Watch-yellow-gold-no24-10.jpg",
+   "note": "close, movement of no. 24"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://phillips.com/detail/george-daniels/CH080322/30",
+   "image": "https://dist.phillips.com/auction-assets/CH080322/173161_002.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "tilted, crown side, lugs and wall"
+  },
+  {
+   "page": "https://watchesbysjx.com/2019/04/george-daniels-anniversary-watch.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2019/04/George-Daniels-Anniversary-Watch-yellow-gold-no24-17.jpg",
+   "note": "tilted, lower side with the two steps of the ring and a lug"
+  },
+  {
+   "page": "https://watchesbysjx.com/2019/04/george-daniels-anniversary-watch.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2019/04/George-Daniels-Anniversary-Watch-yellow-gold-no24-15.jpg",
+   "note": "close, hallmarks and rope-cut edge of the back"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://phillips.com/detail/george-daniels/CH080322/30",
+   "image": "https://dist.phillips.com/auction-assets/CH080322/173161_004.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "dial at a low angle: patterns, hands, rings"
+  }
+ ],
+ "colours": {
+  "case": "#d9b56a",
+  "dial": "#e6e6e4",
+  "gold_rings": "#cbb07a",
+  "numerals": "#1d1a18",
+  "hands": "#cfae6a",
+  "strap": "#1c1f24"
+ },
+ "measures": {
+  "width_mm": 40,
+  "thickness_mm": 12.4,
+  "numerals": 8,
+  "seconds_dots": 60,
+  "gauge_dots": 5,
+  "read_from_front_photo_mm": {
+   "lug_to_lug": 44,
+   "small_dials_diameter": 13,
+   "time_centre_above_case_centre": 2,
+   "small_dial_centres_below_time_centre": 7.5,
+   "small_dial_centres_left_right_of_middle": 7.6
+  },
+  "note": "Values read from the photo are rough, from a 547 px wide case"
+ },
+ "watch_out": [
+  "The time ring is not in the middle of the case: it sits higher.",
+  "VI is upside down, and the date numbers at the bottom are too.",
+  "31 and 1 stand together at the top of the date dial, so it reads like 311.",
+  "The thin gold arcs inside both lower dials are easy to miss.",
+  "Two different small dials: the left has a wide ring with numbers, the right a narrow ring with dots.",
+  "Platinum and white gold versions have blue hands."
+ ]
+}

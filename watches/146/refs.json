@@ -1,0 +1,72 @@
+{
+ "version": "Orion 38, ref. 384, steel, white dial, gold lines, current back with calibre DUW 4001",
+ "front": [
+  {
+   "page": "https://nomos-glashuette.com/en-cz/orion/orion-38-384",
+   "image": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=2560,bg=gray,sf=png/webshop/d4/4f/c8/1743074154/0387_0384_orion_38-2d-front-masked.jpg",
+   "note": "straight, plain background, 1832 px. Shared by ref. 384 and 387"
+  },
+  {
+   "page": "https://ablogtowatch.com/nomos-orion-watch-review",
+   "image": "https://ablogtowatch.com/wp-content/uploads/2013/11/Nomos-Orion-38-7.jpg",
+   "note": "tilted, ref. 384 of 2013"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://nomos-glashuette.com/en-cz/orion/orion-38-384",
+   "image": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=2560,bg=gray,sf=png/webshop/0e/70/a9/1777288015/0384_Orion_38_GB_DUW_1Bn_PR.jpg",
+   "note": "straight, plain background, ref. 384, current back"
+  },
+  {
+   "page": "https://ablogtowatch.com/nomos-orion-watch-review/2",
+   "image": "https://ablogtowatch.com/wp-content/uploads/2013/11/Nomos-Orion-38-10.jpg",
+   "note": "tilted, older back with a ring of text and calibre Alpha"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://ablogtowatch.com/nomos-orion-watch-review",
+   "image": "https://ablogtowatch.com/wp-content/uploads/2013/11/Nomos-Orion-38-15.jpg",
+   "note": "crown side seen from the back, tilted, older ref. 384. Shows the lug holes and the bend of the lugs"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://ablogtowatch.com/nomos-orion-watch-review",
+   "image": "https://ablogtowatch.com/wp-content/uploads/2013/11/Nomos-Orion-38-5.jpg",
+   "note": "upper half of the dial, hands and gold lines"
+  }
+ ],
+ "colours": {
+  "case": "#c9cbce",
+  "dial": "#ececeb",
+  "hour_lines": "#c9a45a",
+  "hands": "#1f5a80",
+  "minute_lines": "#2b2b2b",
+  "strap": "#232324"
+ },
+ "measures": {
+  "width_mm": 38,
+  "thickness_mm": 8.9,
+  "lug_to_lug_mm": 48,
+  "strap_mm": 19,
+  "hour_lines": 11,
+  "minute_lines_between_hours": 4,
+  "read_from_front_photo_mm": {
+   "small_dial_diameter": 9.2,
+   "small_dial_centre_below_centre": 6.4,
+   "hour_hand": 10.4,
+   "minute_hand": 16,
+   "hour_line_length": 4.5
+  },
+  "note": "Values read from the photo are rough, from a 485 px wide case"
+ },
+ "watch_out": [
+  "No hour line at 6, only a small black dot at the edge.",
+  "The small dial sits high. On the 33 and 35 mm versions it is lower.",
+  "Versions with a date have a window at 6. Other dials have silver-coloured lines and hands.",
+  "Raised or sunken lines: aBlogtoWatch calls them stamped, Revolution calls them applied. Look at the maker's detail photo before you draw the shading.",
+  "The seconds hand hides the top mark of the small dial in the maker's photo."
+ ]
+}
