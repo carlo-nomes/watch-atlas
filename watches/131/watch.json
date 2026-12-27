@@ -1,6 +1,5 @@
 {
  "id": 131,
- "status": "page",
  "slug": "sinn-103",
  "brand": "Sinn",
  "model": "103",
@@ -32,101 +31,158 @@
   {
    "name": "Case",
    "text": "Round polished steel case, 41 mm wide and almost 16 mm thick with the glass.",
-   "at": null
+   "at": [
+    173,
+    121
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four wide straight lugs with sharp edges. A flat slanted face runs along the outer side of each. They slope down steeply and get a little narrower towards the ends.",
-   "at": null
+   "at": [
+    57,
+    69
+   ]
   },
   {
    "name": "Turning ring",
    "text": "A flat matt black ring of aluminium, as wide as the case. Its outer edge has groups of small teeth all the way round.",
-   "at": null
+   "at": [
+    36.5,
+    114
+   ]
   },
   {
    "name": "Ring scale",
    "text": "A pale triangle at 12 that points inwards. Silver-coloured numbers 5 to 55 in steps of five stand with their tops outwards, so the 30 is upside down. Below each number is a small block, with thin lines for the minutes in between.",
-   "at": null
+   "at": [
+    100,
+    75
+   ]
   },
   {
    "name": "Glass",
    "text": "Thick clear acrylic, a high dome that stands well above the ring.",
-   "at": null
+   "at": [
+    59.3,
+    99.5
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt black with white printing. Thin white minute lines run around the edge.",
-   "at": null
+   "at": [
+    138,
+    154
+   ]
   },
   {
    "name": "Hour blocks",
    "text": "White rectangles at all twelve hours at the edge of the dial, all pointing at the centre.",
-   "at": null
+   "at": [
+    124,
+    182
+   ]
   },
   {
    "name": "Numerals",
-   "text": "Large pale upright numerals 1, 2, 4, 5, 7, 8, 10 and 11, with open rounded shapes. The small dials take the place of 12, 6 and 9 and the day and date the place of 3.",
-   "at": null
+   "text": "Large pale upright numerals 1, 2, 4, 5, 7, 8, 10 and 11, with open rounded shapes. The 1 has a small flag at the top. The small dials take the place of 12, 6 and 9 and the day and date the place of 3.",
+   "at": [
+    134.2,
+    119.5
+   ]
   },
   {
    "name": "Small dial at 12",
    "text": "The 30-minute counter: black, slightly sunk, white lines, with 30 at the top and 10 and 20 below. A thin white hand with an arrow tip.",
-   "at": null
+   "at": [
+    89,
+    115
+   ]
   },
   {
    "name": "Small dial at 9",
    "text": "The running seconds: a little smaller, with 60 at the top, 20 and 40 below. A plain white needle.",
-   "at": null
+   "at": [
+    71.1,
+    140
+   ]
   },
   {
    "name": "Small dial at 6",
    "text": "The 12-hour counter with small numbers 1 to 12 and a thin white hand with an arrow tip.",
-   "at": null
+   "at": [
+    111,
+    170
+   ]
   },
   {
    "name": "Hour and minute hands",
    "text": "Two wide pale bars with a white rim. Each ends in a thin needle. The hour hand reaches the numerals, the minute hand the white blocks. Both start at a round silver-coloured hub.",
-   "at": null
+   "at": [
+    118,
+    123.5
+   ]
   },
   {
    "name": "Stopwatch hand",
    "text": "A thin white hand from the centre to the minute lines, with a small pale diamond shortly before its tip.",
-   "at": null
+   "at": [
+    100,
+    105.5
+   ]
   },
   {
    "name": "Day and date",
    "text": "At 3 one thin white frame with a line in the middle: the day in three capitals on the left, the date on the right, white on black.",
-   "at": null
+   "at": [
+    131.8,
+    140
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A white script name above the day and date, which is not drawn as text. The word Automatik in white script curves above the small dial at 6. Tiny words follow the bottom edge.",
-   "at": null
+   "text": "A white script name above the day and date, which is not drawn as text. The word Automatik in white script curves above the small dial at 6. Some of these watches also have the words Made in Germany beside the block at 6. The drawn one does not.",
+   "at": [
+    127.4,
+    130.2
+   ]
   },
   {
    "name": "Crown and guards",
    "text": "A ribbed steel crown at 3 that screws down. The case rises in a point on each side of it.",
-   "at": null
+   "at": [
+    181,
+    140
+   ]
   },
   {
    "name": "Pushers",
    "text": "Two plain round steel pushers at about 2 and 4, polished, pointing outwards.",
-   "at": null
+   "at": [
+    165.5,
+    103
+   ]
   },
   {
    "name": "Band",
    "text": "Thick padded black calf leather with one row of light stitching along each edge, 20 mm wide at the case. Steel pin buckle.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap is padded up to the case and ends straight between the lugs. A little light shows between the strap and the round case.",
-   "at": null
+   "at": [
+    80,
+    216
+   ]
   }
  ],
  "views": {
-  "back": "A closed steel back that screws in, with six small notches at the edge. The disc in the middle carries a ring of German words: stainless steel, shock-proof, antimagnetic, water-resistant, 20 bar. Inside it are the maker's script, Chronograph and a number. From behind, the crown and pushers are on the left.",
+  "back": "A closed steel back that screws in, with six small round notches at the edge. The disc in the middle carries a ring of German words: stainless steel, shock-proof, antimagnetic, water-resistant, 20 bar. Inside it are the maker's script, Chronograph and a number. From behind, the crown and pushers are on the left.",
   "side": "Thick. From the top: a high clear dome, the black ring with groups of fine teeth, then a steel wall with the crown in the middle between two cut-out guards and a round pusher on each side. The lugs are wide with a sharp fold along them and slope down to the level of the back.",
   "basis": {
    "back": "photo",
@@ -290,17 +346,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and crown side after straight photos of a 103 St from 2016 with a matte steel case (Bernard Watch), and the side also after an older 103.B.AUTO (Chronos Japan). The drawn watch is polished.",
+  "front": "Measured on the straight Classic-Watch photo (same watch on the bracelet): ring, dial, small dials, hands, lugs, crown and pushers. Strap, seams and lug edges after the straight Ocarat photo on leather. Hub and hand shoulders checked on a tilted Bernard Watch photo. The second reader laid the drawing over two photos again, gave the 1, 10 and 11 their small flags and made the weekday wider.",
+  "views": "Crown side after straight photos of an older 103.B.AUTO (Chronos Japan) and a matte 103 St from 2016 (Bernard Watch), scaled to the published 15.9 mm. Back after the Bernard Watch photo. The left side, top and bottom follow from these. The second reader changed the six notches on the back to round ones that are open to the edge, and added the stitching on the lining of the strap.",
   "facts": "Sizes, movement and price from Sinn's data sheet. The turning ring from WatchBuys and Worn and Wound. Reference from WatchCharts. History from Chronos Japan and Worn and Wound.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The exact first year is not known. Chronos Japan says the late 1960s.",
    "No photo of the back of a polished 103.031 was seen. The matte one from 2016 carries another number.",
    "Sinn changed the movement from the Valjoux 7750 to the Concepto C99001. The year was not found.",
    "The turning ring looks like a diver's ring, but it turns both ways and is meant for pilots.",
-   "Bernard Watch gives 40 mm for the width; Sinn gives 41."
+   "Bernard Watch gives 40 mm for the width; Sinn gives 41.",
+   "The heights of ring, lugs and case wall come from photos taken slightly from above, so they can be off by about half a millimetre.",
+   "The back screws in, so where its text stops differs from watch to watch. It is drawn with the text upright.",
+   "The WatchBuys photo shows Made in Germany along the bottom edge of the dial. The other front photos do not, so it is not drawn."
   ]
  }
 }

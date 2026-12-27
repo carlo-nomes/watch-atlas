@@ -1,6 +1,5 @@
 {
  "id": 140,
- "status": "page",
  "slug": "universal-geneve-compax-nina-rindt",
  "brand": "Universal Genève",
  "model": "Compax Nina Rindt",
@@ -34,92 +33,146 @@
   {
    "name": "Case",
    "text": "Round steel case, 36 mm wide, with smooth, shiny sides.",
-   "at": null
+   "at": [
+    42.8,
+    186
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four broad steel lugs. The outer side bends inwards and a slanting polished face runs along each one, so they look twisted. The ends are cut at an angle.",
-   "at": null
+   "at": [
+    53,
+    72
+   ]
   },
   {
    "name": "Speed ring",
    "text": "A flat black metal ring in a narrow polished steel rim. White numbers run from 60 at 12 down the left side in reverse: 65, 70, 75, 80 and so on by way of 120 at 6, up the right side to 500 near 1. Small white dots stand beside the numbers.",
-   "at": null
+   "at": [
+    36,
+    160
+   ]
   },
   {
    "name": "Ring word",
    "text": "TACHYMÈTRE in white capitals between 60 and 500, along the curve just after 12.",
-   "at": null
+   "at": [
+    124.4,
+    78
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear domed acrylic that stands well above the ring.",
-   "at": null
+   "at": [
+    59,
+    97
+   ]
   },
   {
    "name": "Dial",
    "text": "White with a faint silver grain. A fine black track of short lines runs around the edge.",
-   "at": null
+   "at": [
+    80,
+    107
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Slim black bars, with a small yellowed block at the outer end. The bar at 12 has a double block. At 3, 6 and 9 the small dials leave room only for a short block.",
-   "at": null
+   "at": [
+    122.6,
+    179
+   ]
   },
   {
    "name": "Emblem and lettering",
    "text": "A small applied metal U below 12. Two lines of black text below it are the maker name, drawn as bars. COMPAX follows in a shallow curve above the small dial at 6. SWISS T stands at the very bottom.",
-   "at": null
+   "at": [
+    90,
+    117.2
+   ]
   },
   {
    "name": "Small dial at 9",
    "text": "Black, finely grooved, for the running seconds. White numbers 20, 40 and 60 and short white lines. The 60 stands upright at the top. The 20 and 40 lean, with their heads to the centre.",
-   "at": null
+   "at": [
+    62,
+    130
+   ]
   },
   {
    "name": "Small dial at 3",
    "text": "The same size, for 30 stopwatch minutes, with 10, 20 and 30 and a line for each minute.",
-   "at": null
+   "at": [
+    139,
+    146
+   ]
   },
   {
    "name": "Small dial at 6",
    "text": "The same size, for 12 stopwatch hours, with 3, 6, 9 and 12. The 3 and 9 lie on their sides and the 6 stands upright.",
-   "at": null
+   "at": [
+    107,
+    178
+   ]
   },
   {
    "name": "Small hands",
    "text": "White bars with a round hub and a small slot of glowing paint, one in each small dial.",
-   "at": null
+   "at": [
+    100,
+    163
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A steel bar, broad at the centre and narrower towards a square tip. It reaches about two thirds of the way to the edge of the dial. A thin slot near the tip holds yellowed paint, and a wide short tail sticks out behind.",
-   "at": null
+   "at": [
+    80,
+    126.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer, reaching the inner end of the hour bars.",
-   "at": null
+   "at": [
+    123,
+    123.7
+   ]
   },
   {
    "name": "Stopwatch hand",
    "text": "A dark blue hand from the centre to the minute track. It is widest near the middle and gets thinner to a point, with an orange-tan strip near the tip and a short square tail.",
-   "at": null
+   "at": [
+    100,
+    102
+   ]
   },
   {
    "name": "Crown",
    "text": "A steel crown at 3 with fine ribs and a large raised U on its end.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Buttons",
    "text": "Two plain round steel buttons like small drums on short stems, at about 2 and 4.",
-   "at": null
+   "at": [
+    170.5,
+    99
+   ]
   },
   {
    "name": "Band",
    "text": "Dark blue, almost black leather with blue stitching. A row of large holes runs down the middle, with pairs of small holes between them. It fits straight between the lugs, 19 mm wide.",
-   "at": null
+   "at": [
+    113,
+    45
+   ]
   }
  ],
  "views": {
@@ -259,16 +312,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side from straight Analog:Shift photos of the drawn watch.",
+  "front": "Measured on the straight Analog:Shift photo of the watch itself, with its slight tilt taken out, and checked against the straight Sotheby’s photo of the same reference. Hands, small dials and hour marks also after the close Analog:Shift photo. The second reader laid it over both photos again. Lugs and buttons fit. The hour bars and the hour and minute hand became slightly longer, the blocks at 3, 6 and 9 narrower, the face on the lugs a smooth curve, and SWISS and T now stand apart.",
+  "views": "Crown side and back after straight Analog:Shift photos of the drawn watch, without the personal engraving on the back. The left side, top and bottom follow from these. The second reader compared the heights, lugs and buttons with the side photo and the back photo and changed nothing there.",
   "facts": "Reference, size, glass and year from Analog:Shift, movement from Sotheby’s and Watchpool24, years of the model from Hairspring. The story of Nina Rindt from the Federation of the Swiss Watch Industry, Revolution and Swisswatches Magazine.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The thickness is worked out from a photo, not listed by a source.",
    "That Jochen Rindt had the watch changed for her is hearsay. The watch federation, Revolution and Swisswatches all call it a legend or a rumour.",
    "Sellers give 36, 36.5 and 37 mm for the width.",
-   "The strap in the photo is a later choice. These watches were also sold on a steel bracelet."
+   "The strap in the photo is a later choice. These watches were also sold on a steel bracelet.",
+   "The two front photos are taken from slightly different angles. The lugs and buttons are drawn between the two and can be off by about half a millimetre.",
+   "The word COMPAX is the model name and is drawn as a curved bar.",
+   "The holes in the strap are drawn dark. On the photo the white background shows through them."
   ]
  }
 }

@@ -68,7 +68,7 @@ const sorters = { rank: (a, b) => (a.rank || 999) - (b.rank || 999), year: (a, b
 function browse() {
   const types = Object.keys(V.type).filter((t) => W.some((w) => w.type === t)), drawnOnes = W.filter((w) => !w.ph), soon = W.length - drawnOnes.length;
   app.innerHTML = `<div class="stack"><section class="day bleed" id="day" aria-label="Watch of the day"></section>
-  <div class="intro"><p class="lead">${W.length} well-known watches, ${soon ? `${drawnOnes.length} of them drawn so far,` : 'drawn'} without logos. Turn them, look at the back and learn to tell them apart by shape.</p><p><a class="btn" href="#identify">Identify a watch in front of you</a></p></div>
+  <div class="intro"><p class="lead">${W.length} well-known watches, ${soon ? `${drawnOnes.length} of them drawn so far` : 'all drawn'}. Turn them, look at the back and learn to tell them apart by shape.</p><p><a class="btn" href="#identify">Identify a watch in front of you</a></p></div>
   <div><div class="find bleed"><input id="q" type="search" autocomplete="off" aria-label="Search the watches" placeholder="Search: blue dial, octagon" value="${esc(state.q)}"><select id="sort" aria-label="Sort by"><option value="rank">By rank</option><option value="year">By year</option><option value="maker">By maker</option></select></div>
   <div class="types bleed" role="group" aria-label="Type of watch">${types.map((t) => `<button data-type="${t}" style="--bg:${TYPE[t]}" aria-pressed="${state.type === t}">${esc(V.type[t])}<small>${W.filter((w) => w.type === t).length}</small></button>`).join('')}</div>
   <div id="res" style="gap:0"></div></div><p class="status" role="status" id="st"></p></div>`;
@@ -139,17 +139,16 @@ async function watch(slug) {
   const looks = (w.lookalikes || []).filter((l) => byId[l.id]);
   const specs = Object.entries(w.specs || {}).filter(([k, v]) => SPEC[k] && v && v.v !== undefined && v.v !== null);
   const src = (n) => (typeof n === 'number' && w.sources[n - 1] ? ` <a href="${esc(w.sources[n - 1].url)}" aria-label="Source ${n}">[${n}]</a>` : n === 'est' ? ' (estimate)' : '');
-  const groups = G.filter((g) => g.ids.includes(w.id) && ['Lists', 'Collections', 'Type', 'Maker', 'Families'].includes(g.section));
+  const groups = G.filter((g) => g.ids.includes(w.id) && ['Lists', 'Collections', 'Brands', 'Type', 'Families'].includes(g.section));
   const traitRows = DIFF.map(([k, n]) => [n, label(k, t[k])]).filter((r) => r[1]);
   const feats = (t.features || []).map((f) => label('features', f)).join(', ');
-  const rv = w.review || {};
   // the row of watches you came from (a search, a group, the candidates), else the Top 100 order
   const seq = state.seq && state.seq.includes(w.id) ? state.seq : [...W].sort(sorters.rank).map((x) => x.id);
   const at = seq.indexOf(w.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
   const pager = (cls) => `<nav class="pager ${cls}" aria-label="Previous and next watch">${prev ? `<a rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(prev.model)}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a rel="next" href="#w-${next.slug}"><span class="pn">${esc(next.model)}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>`;
   app.innerHTML = `<article class="wpage" style="${colours(w)}"><div class="wtop"><div class="poster">
   ${pager('first')}
-  <header class="wh"><p class="crumb"><a href="#browse">All watches</a> / <a href="#g-type-${w.type}">${esc(V.type[w.type])}</a>${idx.rank ? ` / No. ${idx.rank} in the Top 100` : ''}</p><h1>${esc(w.model)}</h1><p class="sub">${esc(w.brand)}. ${esc(w.tagline)}</p><p class="since"><span><b>Model since</b> ${esc(w.year)}</span>${w.drawn ? `<span><b>${idx.ph ? 'Described here' : 'Drawn here'}</b> ${esc(w.drawn.what)}${w.drawn.when ? `, ${esc(w.drawn.when)}` : ''}</span>` : ''}</p></header>
+  <header class="wh"><p class="crumb"><a href="#browse">All watches</a> / <a href="#g-type-${w.type}">${esc(V.type[w.type])}</a>${idx.rank ? ` / No. ${idx.rank} in the Top 100` : ''}</p><h1>${esc(w.model)}</h1><p class="sub">${(() => { const g = G.find((x) => x.kind === 'brand' && x.ids.includes(w.id)); return g ? `<a href="#g-${g.slug}">${esc(w.brand)}</a>` : esc(w.brand); })()}. ${esc(w.tagline)}</p><p class="since"><span><b>Model since</b> ${esc(w.year)}</span>${w.drawn ? `<span><b>${idx.ph ? 'Described here' : 'Drawn here'}</b> ${esc(w.drawn.what)}${w.drawn.when ? `, ${esc(w.drawn.when)}` : ''}</span>` : ''}</p></header>
     <section class="viewer${idx.ph ? ' ph' : ''}" aria-label="${idx.ph ? 'Placeholder' : 'Drawing you can turn'}">
       <div class="stage" id="stage"></div>
       ${idx.ph ? '<p class="note"><b>The drawing is still to come.</b> This rough stand-in only shows the shape of the case and the main colours. The text on this page describes the real watch.</p>' : ''}
@@ -173,7 +172,7 @@ async function watch(slug) {
     <section class="prose"><h2>Price guide</h2><p><b>${esc(w.price.range)}</b> ${esc(w.price.covers)}${w.price.estimate ? ' (estimate)' : ''}. A rough guide from ${esc(w.price.date)}.</p><p><a href="${esc(w.price.link || 'https://www.chrono24.com/search/index.htm?dosearch=true&query=' + encodeURIComponent(name(w)))}">${w.price.link ? 'Read more' : 'See live prices'}</a></p></section>
     ${w.photo ? `<section class="prose"><h2>Photo</h2><figure class="photo"><img loading="lazy" id="ph" alt="Photo of the ${esc(name(w))}"><figcaption>${w.photo.shows ? `Shows: ${esc(w.photo.shows)}. ` : ''}Photo: <a href="${esc(w.photo.url)}">${esc(w.photo.by)}</a>, ${esc(w.photo.licence)}.</figcaption></figure></section>` : ''}
     <section class="prose"><h2>Found in</h2><div class="glist">${groups.map((g) => `<a class="chip gl" href="#g-${g.slug}">${esc(g.name)}</a>`).join('')}</div></section>
-    <section class="prose"><h2>How sure is this page</h2>${rv.front ? `<dl class="kv"><dt>Front</dt><dd>${esc(rv.front)}</dd><dt>Other views</dt><dd>${esc(rv.views)}</dd><dt>Facts</dt><dd>${esc(rv.facts)}</dd>${rv.open?.length ? `<dt>Still open</dt><dd>${rv.open.map(esc).join(' ')}</dd>` : ''}<dt>Checked</dt><dd>${/no second reader/.test(rv.by || '') ? `Not yet by a second reader. Written ${esc(rv.date)}` : esc(rv.date)}</dd></dl>` : '<p class="note">This watch has not been through the review yet.</p>'}</section>
+    ${w.uncertain?.length ? `<section class="prose"><h2>Still uncertain</h2><ul>${w.uncertain.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
     <section class="prose"><h2>Sources</h2><ol class="src">${w.sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>
   </div></div>${pager('end')}</article>`;
   (fit($('.wh h1')), stick());
@@ -278,19 +277,35 @@ async function compare(a, b) {
 
 // ---------- groups, parts, about ----------
 function groups() {
-  const secs = [...new Set(G.map((g) => g.section))], big = ['Lists', 'Collections'], open = ['Type', 'Families'];
+  const secs = [...new Set(G.map((g) => g.section))].filter((s) => s !== 'Brands'), big = ['Lists', 'Collections'], open = ['Type', 'Families'];
   const card = (g) => `<a class="gcard" href="#g-${g.slug}"><span class="gpics">${g.ids.slice(0, 3).map((i) => `<span style="${colours(byId[i])}"><img loading="lazy" src="${front(byId[i])}" alt=""></span>`).join('')}</span><b>${esc(g.name)}</b><small>${g.ids.length} ${g.ids.length === 1 ? 'watch' : 'watches'}</small></a>`;
   const chips = (s) => `<div class="glist">${G.filter((g) => g.section === s).map((g) => `<a class="chip gl" href="#g-${g.slug}">${esc(g.name)} <small>${g.ids.length}</small></a>`).join('')}</div>`;
-  app.innerHTML = `<div class="stack"><div><h1>Groups</h1><p class="lead">Lists are hand-picked and ordered. Collections are hand-picked. All other groups follow from what each watch looks like.</p></div>${secs.map((s) => big.includes(s) ? `<section class="gsec"><h2>${esc(s)}</h2><div class="gcards">${G.filter((g) => g.section === s).map(card).join('')}</div></section>` : open.includes(s) ? `<section class="gsec"><h2>${esc(s)}</h2>${chips(s)}</section>` : `<details class="more gsec"><summary>${esc(s)} <small>${G.filter((g) => g.section === s).length} groups</small></summary>${chips(s)}</details>`).join('')}</div>`;
+  app.innerHTML = `<div class="stack"><div><h1>Groups</h1><p class="lead">Watches that belong together: by story, by family or by one thing you can see.</p></div>${secs.map((s) => big.includes(s) ? `<section class="gsec"><h2>${esc(s)}</h2><div class="gcards">${G.filter((g) => g.section === s).map(card).join('')}</div></section>` : open.includes(s) ? `<section class="gsec"><h2>${esc(s)}</h2>${chips(s)}</section>` : `<details class="more gsec"><summary>${esc(s)} <small>${G.filter((g) => g.section === s).length} groups</small></summary>${chips(s)}</details>`).join('')}</div>`;
+}
+// every brand from A to Z
+function brands() {
+  const L = G.filter((g) => g.kind === 'brand'), letters = [...new Set(L.map((g) => g.letter))];
+  const row = (g) => `<a class="brow" href="#g-${g.slug}"><span class="bn"><b style="font-stretch:${wide(g.name, innerWidth < 720 ? 6.4 : 11)}%">${esc(g.name)}</b><small>${[g.country, g.founded && `since ${g.founded}`, `${g.ids.length} ${g.ids.length === 1 ? 'watch' : 'watches'}`].filter(Boolean).map(esc).join(', ')}</small></span><span class="bp">${g.ids.slice(0, 3).map((i) => `<span style="${colours(byId[i])}"><img loading="lazy" src="${front(byId[i])}" alt=""></span>`).join('')}</span></a>`;
+  app.innerHTML = `<div class="stack"><div><h1>Brands</h1><p class="lead">${L.length} brands from A to Z, with their watches in this atlas.</p></div>
+  <div><div class="letters bleed" role="group" aria-label="Jump to a letter">${letters.map((l) => `<button data-l="${l}">${l}</button>`).join('')}</div>
+  ${letters.map((l) => `<section class="bsec bleed" id="b-${l}" tabindex="-1"><h2>${l}</h2><div>${L.filter((g) => g.letter === l).map(row).join('')}</div></section>`).join('')}</div></div>`;
+  $$('.letters button').forEach((b) => b.addEventListener('click', () => { const s = $(`#b-${b.dataset.l}`); s.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); s.focus({ preventScroll: true }); }));
 }
 function group(slug) {
   const g = gBySlug[slug];
   if (!g) return missing();
   const list = g.ids.map((i) => byId[i]), ordered = g.kind === 'list';
-  app.innerHTML = `<div class="stack"><div><p class="crumb"><a href="#groups">Groups</a> / ${esc(g.section)}</p><h1>${esc(g.name)}</h1>${g.text ? `<p class="lead">${esc(g.text)}</p>` : ''}</div>
-  <div class="bar"><p class="status">${list.length} ${list.length === 1 ? 'watch' : 'watches'}${ordered ? ', in order' : ''}.</p>${list.length >= 4 ? '<button class="btn ghost" id="gq">Quiz me on these</button>' : ''}</div>${grid(ordered ? list : [...list].sort(sorters.rank), ordered ? list.map((_, i) => i + 1) : null)}</div>`;
+  app.innerHTML = `<div class="stack"><div><p class="crumb">${g.kind === 'brand' ? '<a href="#brands">Brands</a>' : `<a href="#groups">Groups</a> / ${esc(g.section)}`}</p><h1>${esc(g.name)}</h1>${g.kind === 'brand' ? `<p class="lead">${g.country ? `${esc(g.country)}. ` : ''}${list.length === 1 ? `One watch here, a model that began in ${g.years[0]}.` : g.years[0] === g.years[1] ? `Both models began in ${g.years[0]}.` : `Models that began between ${g.years[0]} and ${g.years[1]}.`}</p>` : g.text ? `<p class="lead">${esc(g.text)}</p>` : ''}</div>
+  ${g.info ? '<div class="cols" id="brand" style="min-height:300px"></div>' : ''}<div class="bar"><p class="status">${list.length} ${list.length === 1 ? 'watch' : 'watches'}${ordered ? ', in order' : ''}.</p>${list.length >= 4 ? '<button class="btn ghost" id="gq">Quiz me on these</button>' : ''}</div>${grid(ordered ? list : [...list].sort(sorters.rank), ordered ? list.map((_, i) => i + 1) : null)}${g.info ? '<div class="cols" id="bsrc"></div>' : ''}</div>`;
   $('#gq')?.addEventListener('click', () => { state.quizScope = slug; state.quiz = null; gBySlug[slug].quizzable = true; location.hash = 'quiz'; });
   document.title = `${g.name} · Watch Atlas`;
+  if (g.info) fetch(`data/b/${slug.replace('maker-', '')}.json`).then((x) => x.json()).then((b) => {
+    const el = $('#brand');
+    if (!el) return;
+    el.innerHTML = `<section class="prose"><h2>How to recognise one</h2><ul>${b.known.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>
+    <section class="prose"><h2>The story</h2><p>${esc(b.story)}</p><dl class="kv">${[['Founded', [b.founded, b.founded_note].filter(Boolean).join('. ').replace('..', '.')], ['Founder', b.founder], ['Began in', b.place], ['Today', b.now]].filter((x) => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>`;
+    $('#bsrc').innerHTML = `${b.uncertain?.length ? `<section class="prose"><h2>Still uncertain</h2><ul>${b.uncertain.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}<section class="prose"><h2>Sources</h2><ol class="src">${b.sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;
+  }).catch(() => {});
 }
 // ---------- anatomy ----------
 function anatomy() {
@@ -327,10 +342,9 @@ function anatomy() {
 function about() {
   const cr = W.filter((w) => w.credit);
   app.innerHTML = `<div class="stack"><div><h1>About this atlas</h1><p class="lead">A reference for learning to recognise watches by their shape, not by the name on the dial.</p></div><div class="cols">
-  <section class="prose"><h2>The drawings</h2><p>Every watch is drawn by the same rules. Shape and proportions come first, then the ring, the dial layout, the markers, the hands and the band. Colours stay close to the real watch.</p><p>No drawing carries a logo or a name. Where a name stood, there is a plain bar. Words that describe a function, such as a scale or AUTOMATIC, may stay.</p><p>Simplified is fine. Wrong is not.</p><p>Some watches have a page before they have a drawing. They show a blocky stand-in with only the case shape and the main colours, and they are left out of the quiz.</p></section>
-  <section class="prose"><h2>The views</h2><p>Each watch is described once as a small 3D model. The side, top, bottom and turned views are worked out from it, so all sizes agree. The back is drawn by hand.</p><p>Most photos of watches are taken at an angle, so depth is judged by eye. Each watch page says what was drawn from photos and what was estimated, and what is still uncertain.</p></section>
-  <section class="prose"><h2>The facts</h2><p>Sizes carry the number of their source. Prices are rough guides with a date. The Top 100 ranking is an editorial judgement, not an official one.</p><p>Texts were written with help from AI and checked against the listed sources. Mistakes are still possible.</p></section>
-  <section class="prose"><h2>Adding watches</h2><p>Each watch lives in its own folder with its drawings, its model and one file of facts. A new watch is researched, drawn, described, and then reviewed by someone who did not draw it. A script checks the rest. The steps are in the repository under tools.</p></section>
+  <section class="prose"><h2>What you can do here</h2><p>Look a watch up, turn it and see its back. Pick the shapes and colours you see on a wrist and find out which watch it is. Put two lookalikes side by side, or test yourself in the quiz.</p></section>
+  <section class="prose"><h2>The drawings</h2><p>They are simplified, but shapes, sizes and colours follow the real watch. Brand names and logos are left off, so you learn to see the watch itself. A plain bar shows where a name stands on the real dial.</p><p>Depth is hard to read from photos, so take the side views as close, not exact. A watch in large square blocks is still waiting for its drawing.</p></section>
+  <section class="prose"><h2>The facts</h2><p>Sizes carry the number of their source, listed at the bottom of each page. Prices are rough guides with a date. The Top 100 is a personal ranking, not an official one.</p><p>The texts and drawings were made with the help of AI and checked against the listed sources. Mistakes are still possible.</p></section>
   <section class="prose"><h2>Names and rights</h2><p>Watch Atlas is independent and not connected to any watch maker. Maker and model names are used only to say which watch is meant and belong to their owners.</p></section></div>
   <section class="prose"><h2>Photo credits</h2><div class="credits">${cr.map((w) => `<p>${esc(name(w))}: <a href="${esc(w.credit[2])}">${esc(w.credit[0])}</a>, ${esc(w.credit[1])}</p>`).join('')}</div></section></div>`;
 }
@@ -350,10 +364,10 @@ let first = true;
 function route() {
   const r = location.hash.slice(1) || 'browse';
   document.title = 'Watch Atlas';
-  const nav = r.startsWith('w-') || r.startsWith('compare-') ? 'browse' : r.startsWith('g-') ? 'groups' : r === 'parts' ? 'anatomy' : r;
+  const nav = r.startsWith('w-') || r.startsWith('compare-') ? 'browse' : r.startsWith('g-maker-') ? 'brands' : r.startsWith('g-') ? 'groups' : r === 'parts' ? 'anatomy' : r;
   $$('[data-nav]').forEach((a) => (a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   const cmp = r.match(/^compare-(\d+)-(\d+)$/);
-  if (r === 'browse') browse(); else if (r === 'identify') identify(); else if (r === 'quiz') quiz(); else if (r === 'groups') groups();
+  if (r === 'browse') browse(); else if (r === 'identify') identify(); else if (r === 'quiz') quiz(); else if (r === 'groups') groups(); else if (r === 'brands') brands();
   else if (r === 'anatomy' || r === 'parts') anatomy(); else if (r === 'about') about(); else if (r.startsWith('w-')) watch(r.slice(2));
   else if (r.startsWith('g-')) group(r.slice(2)); else if (cmp) compare(+cmp[1], +cmp[2]); else missing();
   if (!first) { scrollTo(0, 0); app.focus({ preventScroll: true }); }

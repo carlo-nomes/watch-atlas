@@ -1,0 +1,164 @@
+# Universal Genève Compax 885103/02, early dial, about 1966. Ring 36 mm wide = 144 units.
+# Front measured on the straight Analog:Shift photo 1 of the exact watch (its slight tilt taken out), checked on the Sotheby's front photo; hands and small dials also on photo 8; crown side on photo 4; back on photo 5.
+watch: 140
+mm: 4
+colours: {steel: '#b9b9b6', light: '#dcdddb', dark: '#83847f', bevel: '#cfd0cd', ring: '#1e1b1a', white: '#edede9', wall: '#a9a7a0', wall_line: '#6d6b66', dial: '#e6e0d6', edge: '#8f8a80', print: '#1c1c1e', bar: '#77736b', emblem: '#a29c8f', glow: '#a79b6b', glow_line: '#5f5a42', sub: '#17181c', groove: '#24262b', small: '#e3efef', hand: '#b9b5ac', hand_line: '#6b675f', blue: '#1f4a66', tan: '#d99a5c', brass: '#c9a24e', leather: '#26333b', lining: '#36444c', stitch: '#2f6a92', hole: '#0c1114', hole_rim: '#566770'}
+case:
+  from: Analog:Shift photo 1 (front) and photo 4 (heights)
+  kind: flanks
+  fill: {top: steel, side: steel, under: dark}
+  line: [ink, 1.7]
+  curved: false
+  sides: [[0, 69], [12, 68], [24, 65.7], [36, 61.5], [49, 57], [54, 55.2], [67.5, 50.4], [75, 47.6], [81.2, 45.4], [84.2, 43.7], [86.7, 38]]
+  lug_gap: 75
+  lug_root: 46
+  tip_width: 76
+  top: [[0, 35.7], [34, 35.7], [50, 34.6], [64, 32.6], [76, 28.6], [82.4, 24.4], [86.7, 19]]
+  below: [[0, 10], [40, 10], [58, 10], [68, 8.8], [78, 5.2], [83.4, 3.4], [86.7, 4]]
+  middle: {r: 68.6, low: 10, high: 35.7}
+  back: {r: 68.6, profile: [[-10.4, 0], [-7.3, 1.6], [-7.3, 7.2], [0, 7.2], [0, 10]], fill: light}
+  facets:
+  - {points: [[83.8, 38], [77, 38.7], [72, 39.8], [68, 41.4], [64, 43.6], [60, 45.8], [54, 49.2], [49, 52], [46, 53], [46, 38]], fill: light, line: [dark, .8]}
+  studs: none
+crowns:
+- {from: Analog:Shift photo 1; height from photo 4, angle: 90, z: 21.2, shape: round, profile: [[67, 7], [72.6, 7.4], [73, 11.2], [73.6, 11.9], [79.6, 11.9], [80.4, 10.8], [81.6, 9.6]], ridges: {count: 44, inner: 73.6, outer: 79.6, width: .8}, cap_ring: .74, fill: light, cap: light}
+- &b {from: Analog:Shift photo 1; height from photo 4, angle: 60, z: 20.6, shape: round, neck: {until: 74.8, fill: dark}, profile: [[64, 4.6], [74.8, 4.6], [74.8, 7.6], [86.4, 7.6], [87.2, 7]], ridges: none, cap_ring: none, fill: light, cap: light}
+- {<<: *b, angle: 120}
+band:
+  from: Analog:Shift photo 1 (front) and photo 4 (side)
+  kind: leather
+  joins: pins
+  start: 73.6
+  gap: 5
+  fill: {face: leather, edge: leather, lining: lining}
+  line: [ink, 1.8]
+  thickness: 7.4
+  curve: [[72.8, 9], [73.6, 15], [77, 19.8], [83, 21.6], [92, 19.8], [102, 14.6], [114, 5], [128, -9], [146, -35]]
+  half: [[73.6, 37], [146, 36.6]]
+  grain: none
+  stitching: {inset: 7.4, start: 88.6, colour: stitch, width: 1.1, dash: "3.6 1.6", across: false}
+ring:
+  from: Analog:Shift photo 1, checked on the Sotheby's front photo
+  layers:
+  - {r: 72, fill: light, line: [ink, 1.6]}
+  - {r: 70, fill: ring, line: [dark, .7]}
+  edge: smooth
+  scale:
+  - {speeds: [61, 62, 63, 64, 66, 67, 68, 69, 71, 72, 73, 74, 76, 77, 78, 79], shape: bar, ends: square, from: 62.4, to: 64.9, width: .55, fill: white, line: none}
+  - {speeds: [81, 82, 83, 84, 86, 87, 88, 89, 91, 92, 93, 94, 96, 97, 98, 99], shape: bar, ends: square, from: 62.3, to: 64.5, width: .55, fill: white, line: none}
+  - {speeds: [95, 105, 115, 125, 135], shape: bar, ends: square, from: 62.3, to: 66, width: .55, fill: white, line: none}
+  - {speeds: [60, 65, 70, 75, 80, 85, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 225, 250, 275, 300, 350, 400, 450, 500], shape: dot, at: 63.4, size: .75, fill: white, line: none}
+  - {labels: [[0, 60, 67.4], [333.2, 65, 66.7], [309.8, 70, 66.7], [288.8, 75, 66.7], [271, 80, 66.7], [255, 85, 66.6], [239.8, 90, 66.8], [215.6, 100, 66.6], [196, 110, 66.8], [180, 120, 67], [166, 130, 66.8], [154, 140, 66.8], [144.5, 150, 66.4], [136, 160, 66.4], [128.1, 170, 66.4], [121.2, 180, 66.4], [115.2, 190, 66.4], [109.2, 200, 66.4], [98.3, 225, 66.1], [83.7, 250, 66.1], [75.6, 275, 66.6], [70, 300, 66.6], [60.2, 350, 66.5], [52.8, 400, 66.5], [42.9, 500, 66.6]], shape: numeral, style: sans, at: 66.5, height: 4, width: 4.4, weight: normal, stroke: .22, facing: upright, fill: white}
+  screws: none
+dial:
+  from: Analog:Shift photo 1
+  layers:
+  - {r: 61.6, fill: wall, line: [ink, .9]}
+  - {r: 59.4, fill: light, line: [wall_line, .8]}
+  - {r: 57.2, fill: dial, line: [edge, .7]}
+track:
+  from: Analog:Shift photo 1
+  circles: none
+  marks:
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 52.3, to: 53.5, width: .28, fill: print, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 50.2, to: 53.5, width: .42, fill: print, line: none}
+markers:
+  from: Analog:Shift photo 1 and photo 8
+  each: {shape: bar, ends: square, from: 40.5, to: 53.6, width: 2.7, fill: print, line: none}
+  except:
+    3: &short {from: 49, width: 2.1, fill: glow, line: [glow_line, .4]}
+    6: *short
+    9: *short
+    12: {to: 51.6}
+small_dials:
+  from: Analog:Shift photo 1 and photo 8
+  list:
+  - centre: [-31.1, 0]
+    shows: running seconds
+    layers: &layers [{r: 15.9, fill: sub, line: none}, {r: 12, fill: sub, line: [groove, .35]}, {r: 9, fill: sub, line: [groove, .35]}, {r: 6, fill: sub, line: [groove, .35]}]
+    marks:
+    - {count: 12, first: 0, skip: [0, 120, 240], shape: bar, ends: square, from: 11, to: 14.8, width: .42, fill: white, line: none}
+    - &up {labels: [[0, 60]], shape: numeral, style: sans, at: 12.8, height: 3.7, width: 3.8, weight: normal, stroke: 0, facing: out, fill: white}
+    - &lean {<<: *up, labels: [[120, 20], [240, 40]], facing: in}
+    hands: [&sh {angle: 205, shape: points, curved: false, points: [[0, 1.05], [14.4, 1.05]], fill: small, line: none, strip: {points: [[6.8, .45], [11.4, .45]], fill: glow}}]
+    hub: &hub [{r: 3.1, fill: small, line: none}, {r: .6, fill: sub, line: none}]
+  - centre: [31.1, 0]
+    shows: stopwatch minutes, up to 30
+    layers: *layers
+    marks:
+    - {count: 30, first: 0, skip: [0, 36, 60, 72, 108, 120, 180, 240, 300], shape: bar, ends: square, from: 13.2, to: 14.9, width: .4, fill: white, line: none}
+    - {count: 6, first: 0, skip: [0, 120, 240], shape: bar, ends: square, from: 10.9, to: 14.8, width: .42, fill: white, line: none}
+    - {minutes: [6, 12, 18], shape: bar, ends: square, from: 8.2, to: 14.8, width: .42, fill: white, line: none}
+    - {<<: *up, labels: [[0, 30]]}
+    - {<<: *lean, labels: [[120, 10], [240, 20]]}
+    hands: [{<<: *sh, angle: 0}]
+    hub: *hub
+  - centre: [0, 30.8]
+    shows: stopwatch hours, up to 12
+    layers: *layers
+    marks:
+    - {count: 12, first: 0, skip_every: 3, shape: bar, ends: square, from: 11, to: 14.8, width: .42, fill: white, line: none}
+    - {<<: *up, labels: [[0, 12], [90, 3], [270, 9]]}
+    - {<<: *lean, labels: [[180, 6]]}
+    hands: [{<<: *sh, angle: 0}]
+    hub: *hub
+lettering:
+  from: Analog:Shift photo 1
+  lines:
+  - {kind: bar, x: 0, y: -29.4, width: 6, height: 3, fill: emblem}
+  - {kind: bar, x: 0, y: -22.8, width: 24.6, height: 2, fill: bar}
+  - {kind: bar, x: 0, y: -19, width: 14.6, height: 1.6, fill: bar}
+  - {kind: around, centre: [0, 43], r: 29.8, a0: -19, a1: 19, height: 1.8, fill: bar}
+  - {kind: text, text: SWISS, x: .1, y: 55.1, height: 1.2, width: 7.8, style: sans, weight: normal, fill: print}
+  - {kind: text, text: T, x: 7, y: 54.7, height: 1.2, width: 1.5, style: sans, weight: normal, fill: print}
+  - {kind: around, text: TACHYMÈTRE, r: 66.6, a0: 7.4, a1: 35.6, height: 3.3, style: sans, weight: bold, facing: out, fill: white}
+hands:
+  from: Analog:Shift photo 1 and photo 8
+  time: 10:09
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[-10, 3.1], [0, 3.7], [36.9, 1.55]], fill: hand, line: [hand_line, .6], strip: {points: [[22.5, .42], [32.5, .42]], fill: glow}}
+  minute: {shape: points, curved: false, points: [[-9, 2.9], [0, 3.5], [50.2, 1.45]], fill: hand, line: [hand_line, .6], strip: {points: [[28, .42], [45.4, .42]], fill: glow}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-13.4, 1.65], [-2.4, 1.05], [2.4, 1], [31, 1.4], [51.4, .85], [52.6, .4]], fill: blue, line: none, strip: {points: [[31.6, .42], [49.3, .38]], fill: tan}}
+  hub:
+  - {r: 2.9, fill: blue, line: none}
+  - {r: 1, fill: brass, line: none}
+  - {r: .4, fill: ink, line: none}
+heights:
+  from: Analog:Shift photo 4 (crown side)
+  ring: {r: 72, profile: [[-3.4, 35.7], [-1.6, 36.8], [0, 40.4], [0, 42.4], [-.8, 43.4], [-2, 43.8]], teeth: none, fill: light, cap: ring, face: 43.8}
+  dial: 43.8
+  glass: {r: 60.8, profile: [[0, 43.8], [-1.2, 46.4], [-6.4, 49.8], [-14, 52], [-24, 53.6], [-38, 54.4]]}
+custom:
+- {after: markers, z: dial, from: Analog:Shift photo 1 and photo 8 (glowing blocks), svg: '<path d="M124.33 95.16L126.67 96.51L127.92 94.34L125.58 92.99ZM143.49 113.33L144.84 115.67L147.01 114.42L145.66 112.08ZM144.84 164.33L143.49 166.67L145.66 167.92L147.01 165.58ZM126.67 183.49L124.33 184.84L125.58 187.01L127.92 185.66ZM75.67 184.84L73.33 183.49L72.08 185.66L74.42 187.01ZM56.51 166.67L55.16 164.33L52.99 165.58L54.34 167.92ZM55.16 115.67L56.51 113.33L54.34 112.08L52.99 114.42ZM73.33 96.51L75.67 95.16L74.42 92.99L72.08 94.34ZM97.00 89.00L99.65 89.00L99.65 86.50L97.00 86.50ZM100.35 89.00L103.00 89.00L103.00 86.50L100.35 86.50Z" fill="#a79b6b" stroke="#5f5a42" stroke-width=".4"/>'}
+- {after: band, z: band, from: Analog:Shift photo 1 (holes in the strap), svg: '<path d="M100.0 19.3L101.4 19.5L102.8 19.9L104.0 20.7L105.0 21.7L105.8 22.9L106.2 24.3L106.4 25.7L106.2 27.1L105.8 28.5L105.0 29.7L104.0 30.7L102.8 31.5L101.4 31.9L100.0 32.1L98.6 31.9L97.2 31.5L96.0 30.7L95.0 29.7L94.2 28.5L93.8 27.1L93.6 25.7L93.8 24.3L94.2 22.9L95.0 21.7L96.0 20.7L97.2 19.9L98.6 19.5ZM100.0 247.9L101.4 248.1L102.8 248.5L104.0 249.3L105.0 250.3L105.8 251.5L106.2 252.9L106.4 254.3L106.2 255.7L105.8 257.1L105.0 258.3L104.0 259.3L102.8 260.1L101.4 260.5L100.0 260.7L98.6 260.5L97.2 260.1L96.0 259.3L95.0 258.3L94.2 257.1L93.8 255.7L93.6 254.3L93.8 252.9L94.2 251.5L95.0 250.3L96.0 249.3L97.2 248.5L98.6 248.1ZM100.0 -6.0L101.4 -6.0L102.8 -6.0L104.0 -6.0L105.0 -6.0L105.8 -5.6L106.2 -4.2L106.4 -2.8L106.2 -1.4L105.8 -0.0L105.0 1.2L104.0 2.2L102.8 3.0L101.4 3.4L100.0 3.6L98.6 3.4L97.2 3.0L96.0 2.2L95.0 1.2L94.2 -0.0L93.8 -1.4L93.6 -2.8L93.8 -4.2L94.2 -5.6L95.0 -6.0L96.0 -6.0L97.2 -6.0L98.6 -6.0ZM100.0 276.4L101.4 276.6L102.8 277.0L104.0 277.8L105.0 278.8L105.8 280.0L106.2 281.4L106.4 282.8L106.2 284.2L105.8 285.6L105.0 286.0L104.0 286.0L102.8 286.0L101.4 286.0L100.0 286.0L98.6 286.0L97.2 286.0L96.0 286.0L95.0 286.0L94.2 285.6L93.8 284.2L93.6 282.8L93.8 281.4L94.2 280.0L95.0 278.8L96.0 277.8L97.2 277.0L98.6 276.6ZM81.4 7.7L82.1 7.8L82.7 8.0L83.3 8.4L83.7 8.8L84.1 9.4L84.3 10.0L84.4 10.7L84.3 11.4L84.1 12.0L83.7 12.6L83.3 13.0L82.7 13.4L82.1 13.6L81.4 13.7L80.7 13.6L80.1 13.4L79.5 13.0L79.1 12.6L78.7 12.0L78.5 11.4L78.4 10.7L78.5 10.0L78.7 9.4L79.1 8.8L79.5 8.4L80.1 8.0L80.7 7.8ZM81.4 266.3L82.1 266.4L82.7 266.6L83.3 267.0L83.7 267.4L84.1 268.0L84.3 268.6L84.4 269.3L84.3 270.0L84.1 270.6L83.7 271.2L83.3 271.6L82.7 272.0L82.1 272.2L81.4 272.3L80.7 272.2L80.1 272.0L79.5 271.6L79.1 271.2L78.7 270.6L78.5 270.0L78.4 269.3L78.5 268.6L78.7 268.0L79.1 267.4L79.5 267.0L80.1 266.6L80.7 266.4ZM118.6 7.7L119.3 7.8L119.9 8.0L120.5 8.4L120.9 8.8L121.3 9.4L121.5 10.0L121.6 10.7L121.5 11.4L121.3 12.0L120.9 12.6L120.5 13.0L119.9 13.4L119.3 13.6L118.6 13.7L117.9 13.6L117.3 13.4L116.7 13.0L116.3 12.6L115.9 12.0L115.7 11.4L115.6 10.7L115.7 10.0L115.9 9.4L116.3 8.8L116.7 8.4L117.3 8.0L117.9 7.8ZM118.6 266.3L119.3 266.4L119.9 266.6L120.5 267.0L120.9 267.4L121.3 268.0L121.5 268.6L121.6 269.3L121.5 270.0L121.3 270.6L120.9 271.2L120.5 271.6L119.9 272.0L119.3 272.2L118.6 272.3L117.9 272.2L117.3 272.0L116.7 271.6L116.3 271.2L115.9 270.6L115.7 270.0L115.6 269.3L115.7 268.6L115.9 268.0L116.3 267.4L116.7 267.0L117.3 266.6L117.9 266.4Z" fill="#0c1114" stroke="#566770" stroke-width=".9"/>'}
+back:
+  from: Analog:Shift photo 5; the personal engraving is left out
+  strap: {fold: 13, stitching: stitch}
+  items:
+  - {kind: shape, centre: [0, -114.3], r: 6.4, fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [0, 114.3], r: 6.4, fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [0, -134], points: [[-6.4, -8.8], [-6.3, -7.5], [-5.8, -6.2], [-5.2, -5.0], [-4.3, -4.0], [-3.2, -3.3], [-2.0, -2.7], [-0.7, -2.4], [0.7, -2.4], [2.0, -2.7], [3.2, -3.3], [4.3, -4.0], [5.2, -5.0], [5.8, -6.2], [6.3, -7.5], [6.4, -8.8]], fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [0, 134], points: [[-6.4, 8.8], [-6.3, 7.5], [-5.8, 6.2], [-5.2, 5.0], [-4.3, 4.0], [-3.2, 3.3], [-2.0, 2.7], [-0.7, 2.4], [0.7, 2.4], [2.0, 2.7], [3.2, 3.3], [4.3, 4.0], [5.2, 5.0], [5.8, 6.2], [6.3, 7.5], [6.4, 8.8]], fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [-18.6, -129.3], r: 3, fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [-18.6, 129.3], r: 3, fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [18.6, -129.3], r: 3, fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, centre: [18.6, 129.3], r: 3, fill: hole, line: [hole_rim, .8]}
+  - {kind: shape, r: 70.6, fill: steel, line: [ink, 1.6]}
+  - {kind: shape, r: 68.4, fill: light, line: [dark, .9]}
+  - {kind: shape, points: [[16.31, -60.85], [41.09, -47.75], [57.74, -25.19], [62.96, 2.36], [55.70, 29.44], [37.41, 50.69], [11.71, 61.90], [-16.31, 60.85], [-41.09, 47.75], [-57.74, 25.19], [-62.96, -2.36], [-55.70, -29.44], [-37.41, -50.69], [-11.71, -61.90]], fill: bevel, line: [ink, 1]}
+  - {kind: line, through: [[16.3, -60.9], [14.5, -54.3]], colour: dark, width: .7}
+  - {kind: line, through: [[41.1, -47.8], [36.7, -42.6]], colour: dark, width: .7}
+  - {kind: line, through: [[57.7, -25.2], [51.5, -22.5]], colour: dark, width: .7}
+  - {kind: line, through: [[63.0, 2.4], [56.2, 2.1]], colour: dark, width: .7}
+  - {kind: line, through: [[55.7, 29.4], [49.7, 26.3]], colour: dark, width: .7}
+  - {kind: line, through: [[37.4, 50.7], [33.4, 45.2]], colour: dark, width: .7}
+  - {kind: line, through: [[11.7, 61.9], [10.4, 55.2]], colour: dark, width: .7}
+  - {kind: line, through: [[-16.3, 60.9], [-14.5, 54.3]], colour: dark, width: .7}
+  - {kind: line, through: [[-41.1, 47.8], [-36.7, 42.6]], colour: dark, width: .7}
+  - {kind: line, through: [[-57.7, 25.2], [-51.5, 22.5]], colour: dark, width: .7}
+  - {kind: line, through: [[-63.0, -2.4], [-56.2, -2.1]], colour: dark, width: .7}
+  - {kind: line, through: [[-55.7, -29.4], [-49.7, -26.3]], colour: dark, width: .7}
+  - {kind: line, through: [[-37.4, -50.7], [-33.4, -45.2]], colour: dark, width: .7}
+  - {kind: line, through: [[-11.7, -61.9], [-10.4, -55.2]], colour: dark, width: .7}
+  - {kind: shape, r: 56, fill: steel, line: [ink, .8]}
