@@ -1,0 +1,126 @@
+# Vulcain Cricket of the 1950s in 14 carat yellow gold: alarm track in blue, black alarm hand. Case 34 mm = 146 units.
+# Front and back measured on Antiquorum's photos of this watch, heights estimated from an angled photo of a steel sister.
+watch: 175
+mm: 4.294
+colours: {gold: '#d9b364', light: '#ecd193', bright: '#f3e0b0', dark: '#a87f35', deep: '#7d5b22', rehaut: '#cfd0c4', dial: '#ece9e0', dial_out: '#d6dad3', disc: '#c3cbc6', boss: '#a4aaa4', applied: '#cfa65c', hand: '#d2a045', hand_dark: '#8a611d', blue: '#2f6190', print: '#2a2a2a', alarm: '#1b1518', leather: '#3f2016', leather_edge: '#2a130c', scale: '#7a452c', lining: '#6d4132', stitch: '#2a130c', slot: '#c7a25a'}
+case:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit); heights are an estimate from Fratello photo vulcain_crickets_00012 (angled, steel watch with the same type of case)"
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-5, 9], [-2, 11], [0, 12.6], [0, 27.4]]}
+  lug_gap: 77
+  lug_wall: 47            # Fratello photo 00012: the lugs start as separate pieces on the wall
+  lug_root: 42
+  lug_outside: [[42, 60.3], [50, 57.8], [60, 55.2], [70, 52.6], [80, 50.2], [83, 48.6], [87.8, 39.6]]
+  corner: .6
+  top: [[0, 27.4], [47, 27.2], [56, 25], [66, 20.4], [76, 14.4], [87.8, 7]]
+  below: [[0, 12.6], [46, 12.6], [56, 10], [66, 5.6], [76, 1], [87.8, -4]]
+  back: {r: 68, profile: [[-20, 0], [-18.4, .8], [-6, 6.6], [-1, 9.4], [0, 11]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit); height is an estimate from Fratello photo vulcain_crickets_00012 (angled, steel watch with the same type of case)"
+  angle: 90
+  z: 20
+  shape: round
+  profile: [[71, 7], [73.4, 7], [73.8, 10.6], [75, 11.6], [80, 11.6], [81.6, 10.4], [83.8, 7.6], [85, 4]]
+  ridges: {count: 30, inner: 74.4, outer: 80.6, width: 1}
+  cap_ring: none
+  fill: gold
+  cap: light
+- from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit); height is an estimate from Fratello photo vulcain_crickets_00012 (angled, steel watch with the same type of case)"
+  angle: 64.4
+  z: 20
+  shape: round
+  profile: [[70, 5.2], [76.2, 5.2], [76.4, 7.2], [82, 7.4], [83.2, 6.6], [83.8, 4]]
+  ridges: none
+  cap_ring: none
+  fill: gold
+  cap: light
+band:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit); the curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 70
+  gap: 2.2
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 7
+  curve: [[70, 9], [72.4, 13], [77, 14], [86, 10.4], [97, 2.6], [110, -9], [123, -23], [142, -46]]
+  half: [[70, 37.7], [87, 37.7], [93, 39.8], [120, 40], [146, 39]]
+  grain: {kind: crocodile, middle: 44, scale: 15, small: 7, seed: 8, colour: scale, width: .9}
+  stitching: none
+ring:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit)"
+  layers:
+  - {r: 73, fill: light, line: [ink, 1.7]}
+  - {r: 64.4, fill: gold, line: [dark, .7]}
+  - {r: 62.2, fill: rehaut, line: [deep, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit)"
+  layers:
+  - {r: 59.4, fill: dial_out, line: [deep, .6]}
+  - {r: 44.8, fill: dial, line: none}
+  - {r: 33.8, fill: disc, line: none}
+  - {r: 5.8, fill: boss, line: none}
+  patterns: none
+track:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit)"
+  circles:
+  - {r: 57, line: [blue, .35]}
+  - {r: 50.4, line: [print, .35]}
+  marks:
+  - {count: 12, first: 0, shape: bar, ends: square, from: 51.5, to: 57, width: .9, fill: blue, line: none}
+  - {count: 72, first: 0, skip_every: 6, shape: bar, ends: square, from: 55.3, to: 57, width: .8, fill: blue, line: none}
+  - {labels: [[5, 10], [10, 20], [15, 30], [20, 40], [25, 50], [35, 10], [40, 20], [45, 30], [50, 40], [55, 50], [65, 10], [70, 20], [75, 30], [80, 40], [85, 50], [95, 10], [100, 20], [105, 30], [110, 40], [115, 50], [245, 10], [250, 20], [255, 30], [260, 40], [265, 50], [275, 10], [280, 20], [285, 30], [290, 40], [295, 50], [305, 10], [310, 20], [315, 30], [320, 40], [325, 50], [335, 10], [340, 20], [345, 30], [350, 40], [355, 50]], shape: numeral, style: sans, at: 53.2, height: 3, width: 3.2, weight: normal, stroke: .12, facing: out, fill: blue}
+  - {labels: [[125, 10], [130, 20], [135, 30], [140, 40], [145, 50], [155, 10], [160, 20], [165, 30], [170, 40], [175, 50], [185, 10], [190, 20], [195, 30], [200, 40], [205, 50], [215, 10], [220, 20], [225, 30], [230, 40], [235, 50]], shape: numeral, style: sans, at: 53.2, height: 3, width: 3.2, weight: normal, stroke: .12, facing: in, fill: blue}
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 48.9, to: 50.4, width: .28, fill: print, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 46.3, to: 50.4, width: .35, fill: print, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 48.9, to: 50.4, width: .8, fill: print, line: none}
+  - {labels: [[30, 5], [60, 10], [90, 15], [270, 45], [300, 50], [330, 55], [0, 60]], shape: numeral, style: sans, at: 47.3, height: 3, width: 5.8, weight: normal, stroke: 0, facing: out, fill: print}
+  - {labels: [[120, 20], [150, 25], [180, 30], [210, 35], [240, 40]], shape: numeral, style: sans, at: 47.3, height: 3, width: 5.8, weight: normal, stroke: 0, facing: in, fill: print}
+markers:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit)"
+  each: {shape: dot, at: 39.4, size: 1.6, fill: applied, line: [hand_dark, .4]}
+  except: {3: {shape: numeral, style: sans, at: 39.3, height: 10.6, width: 17, weight: normal, stroke: .55, facing: upright, fill: applied}, 6: {shape: numeral, style: sans, at: 39.3, height: 10.6, width: 17, weight: normal, stroke: .55, facing: upright, fill: applied}, 9: {shape: numeral, style: sans, at: 39.3, height: 10.6, width: 17, weight: normal, stroke: .55, facing: upright, fill: applied}, 12: {shape: numeral, style: sans, at: 39.3, height: 10.6, width: 12, weight: normal, stroke: .55, facing: upright, fill: applied}}
+lettering:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch, 5.7 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -23.2, width: 25.6, height: 4, fill: print}
+  - {kind: bar, x: 0, y: -18.4, width: 18, height: 1.8, fill: print}
+  - {kind: around, text: SWITZERLAND, r: 58.1, a0: 189.6, a1: 170.4, height: 1, style: sans, weight: normal, facing: in, fill: print}
+hands:
+  from: "antiquorum.swiss photo 388-39 (straight front of this watch); the seconds hand is turned away from the alarm hand, which hides it in the photo; its length from Fratello photo 00007"
+  time: 10:10
+  seconds: 36
+  order: [alarm, hour, minute, second]
+  alarm: {angle: 147, shape: points, curved: false, points: [[0, .65], [46.6, .4], [46.8, 2.5], [54, 0]], fill: alarm, line: none}
+  hour: {shape: points, curved: false, points: [[-9, 0], [4, 4.4], [18, 2.35], [33.4, 0]], fill: hand, line: [hand_dark, .5]}
+  minute: {shape: points, curved: false, points: [[-8, 0], [4, 3.3], [23, 1.8], [34, 1.1], [47, 0]], fill: hand, line: [hand_dark, .5]}
+  second: {shape: points, curved: false, points: [[-18, 0], [-14.6, 1.15], [-9, .4], [0, .4], [48.6, .2]], fill: alarm, line: none}
+  hub:
+  - {r: 3, fill: alarm, line: none}
+  - {r: .8, fill: boss, line: none}
+heights:
+  from: "estimate from Fratello photo vulcain_crickets_00012 (angled, steel watch with the same type of case)"
+  ring: {r: 73, profile: [[0, 27.4], [0, 28.8], [-8.6, 37]], teeth: none, fill: light, cap: light, face: [[59.4, 37], [64.4, 37], [73, 28.8]]}
+  dial: 34
+  glass: {r: 62.2, profile: [[0, 37], [-.8, 40], [-4, 42.6], [-16, 45.6], [-34, 47]]}
+back:
+  from: "antiquorum.swiss photo 388-39_3 (back of this watch, turned upright; slightly tilted, so places are averaged)"
+  strap: {fold: 24, stitching: none}
+  items:
+  - {kind: shape, r: 68.4, fill: light, line: [ink, 1.2]}
+  - {kind: shape, r: 49.6, fill: bright, line: [dark, .7]}
+  - {kind: shape, r: 47.8, fill: gold, line: [deep, .8]}
+  - {kind: shape, points: [[44.0, -41.0], [46.0, -38.6], [48.0, -36.2], [49.8, -33.6], [51.5, -31.0], [53.1, -28.2], [54.5, -25.4], [55.7, -22.5], [56.8, -19.6], [57.8, -16.6], [58.6, -13.5], [58.5, -11.7], [57.5, -10.2], [55.9, -9.3], [54.1, -9.4], [52.6, -10.3], [51.7, -11.9], [51.0, -14.6], [50.2, -17.3], [49.2, -19.9], [48.1, -22.4], [46.9, -24.9], [45.5, -27.3], [44.0, -29.7], [42.4, -32.0], [40.7, -34.1], [38.8, -36.2], [38.0, -37.8], [38.0, -39.6], [39.0, -41.2], [40.6, -42.0], [42.4, -41.9]], fill: slot, line: [ink, 1.1]}
+  - {kind: shape, points: [[59.5, 8.4], [59.0, 11.5], [58.3, 14.5], [57.5, 17.6], [56.5, 20.6], [55.3, 23.5], [54.0, 26.3], [52.6, 29.1], [51.0, 31.8], [49.2, 34.5], [47.4, 37.0], [45.9, 38.1], [44.1, 38.3], [42.4, 37.6], [41.4, 36.2], [41.1, 34.4], [41.8, 32.7], [43.5, 30.5], [45.0, 28.1], [46.4, 25.7], [47.7, 23.3], [48.9, 20.7], [49.9, 18.2], [50.8, 15.5], [51.5, 12.8], [52.1, 10.1], [52.6, 7.4], [53.3, 5.7], [54.7, 4.6], [56.5, 4.4], [58.2, 5.1], [59.3, 6.6]], fill: slot, line: [ink, 1.1]}
+  - {kind: shape, points: [[-47.4, 37.0], [-49.2, 34.5], [-51.0, 31.8], [-52.6, 29.1], [-54.0, 26.3], [-55.3, 23.5], [-56.5, 20.6], [-57.5, 17.6], [-58.3, 14.5], [-59.0, 11.5], [-59.5, 8.4], [-59.3, 6.6], [-58.2, 5.1], [-56.5, 4.4], [-54.7, 4.6], [-53.3, 5.7], [-52.6, 7.4], [-52.1, 10.1], [-51.5, 12.8], [-50.8, 15.5], [-49.9, 18.2], [-48.9, 20.7], [-47.7, 23.3], [-46.4, 25.7], [-45.0, 28.1], [-43.5, 30.5], [-41.8, 32.7], [-41.1, 34.4], [-41.4, 36.2], [-42.4, 37.6], [-44.1, 38.3], [-45.9, 38.1]], fill: slot, line: [ink, 1.1]}
+  - {kind: shape, points: [[-58.6, -13.5], [-57.8, -16.6], [-56.8, -19.6], [-55.7, -22.5], [-54.5, -25.4], [-53.1, -28.2], [-51.5, -31.0], [-49.8, -33.6], [-48.0, -36.2], [-46.0, -38.6], [-44.0, -41.0], [-42.4, -41.9], [-40.6, -42.0], [-39.0, -41.2], [-38.0, -39.6], [-38.0, -37.8], [-38.8, -36.2], [-40.7, -34.1], [-42.4, -32.0], [-44.0, -29.7], [-45.5, -27.3], [-46.9, -24.9], [-48.1, -22.4], [-49.2, -19.9], [-50.2, -17.3], [-51.0, -14.6], [-51.7, -11.9], [-52.6, -10.3], [-54.1, -9.4], [-55.9, -9.3], [-57.5, -10.2], [-58.5, -11.7]], fill: slot, line: [ink, 1.1]}
+  - {kind: shape, centre: [0, 28.6], width: 13.6, height: 6.2, corner: 1.2, fill: gold, line: [deep, .6]}
+  - {kind: text, text: 14K, x: 0, y: 28.6, width: 9.6, height: 3.8, style: serif, weight: normal, fill: deep}
+  - {kind: text, text: "4 8 0 9 8 9", x: 0, y: 36.4, width: 30, height: 4, style: serif, weight: normal, fill: deep}

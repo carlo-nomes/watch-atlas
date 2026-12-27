@@ -24,7 +24,7 @@ id,batch,maker,model,year,type,why,status
 123,1,Swatch,GB001 (Gent),1983,everyday,First Swatch,live
 124,1,Blancpain,Fifty Fathoms Bathyscaphe,1956,dive,Smaller civilian diver,live
 125,1,Panerai,Radiomir 3646,1940,dive,Original cushion with wire lugs,live
-126,2,Piaget,Altiplano,1957,dress,Ultra-thin 9P,page
+126,2,Piaget,Altiplano,1957,dress,Ultra-thin 9P,live
 127,2,Bulgari,Bulgari Bulgari,1977,dress,Name engraved round the ring,live
 128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,live
 129,2,Timex,Marlin,1960,dress,Hand-wound reissue hero,page
@@ -73,7 +73,7 @@ id,batch,maker,model,year,type,why,status
 172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,page
 173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,page
 174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,page
-175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,page
+175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,live
 176,4,Squale,1521,1970,dive,500 m with crown at 4,page
 177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,page
 178,4,Glycine,Airman,1953,pilot-field,24-hour dial for pilots,page
@@ -94,7 +94,7 @@ id,batch,maker,model,year,type,why,status
 193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",page
 194,4,Laco,B-Uhr Type A,1940,pilot-field,55 mm observer,page
 195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,page
-196,4,Junghans,Meister,1936,dress,Domed classic,page
+196,4,Junghans,Meister,1936,dress,Domed classic,live
 197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,page
 198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,page
 199,4,Braun,AW 10,1989,everyday,Dietrich Lubs design,page

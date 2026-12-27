@@ -1,6 +1,5 @@
 {
  "id": 196,
- "status": "page",
  "slug": "junghans-meister",
  "brand": "Junghans",
  "model": "Meister",
@@ -32,82 +31,130 @@
   {
    "name": "Case",
    "text": "Round brass case with chrome plating, 34 mm wide. On the photographed watch the plating is worn in spots.",
-   "at": null
+   "at": [
+    152,
+    190.5
+   ]
   },
   {
    "name": "Ring",
    "text": "A narrow, smooth, sloping polished rim, one piece with the look of the case.",
-   "at": null
+   "at": [
+    167.6,
+    120
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear and high-domed. It bends the light at the edge.",
-   "at": null
+   "at": [
+    35,
+    132
+   ]
   },
   {
    "name": "Dial",
    "text": "Silvery white with a warm tone, slightly curved down at the edge, where it has yellowed.",
-   "at": null
+   "at": [
+    120,
+    165
+   ]
   },
   {
    "name": "Minute track",
    "text": "A ring of very fine short black lines close to the edge, five steps to each minute.",
-   "at": null
+   "at": [
+    145,
+    176.5
+   ]
   },
   {
    "name": "Glowing dots",
    "text": "Twelve tiny pale green-grey dots on the track, one at each hour.",
-   "at": null
+   "at": [
+    157.8,
+    140
+   ]
   },
   {
    "name": "Numerals",
    "text": "Raised, upright, gold-coloured: 12, 2, 4, 6, 8 and 10, in a plain rounded style with slim strokes.",
-   "at": null
+   "at": [
+    142.3,
+    164.4
+   ]
   },
   {
    "name": "Hour bars",
    "text": "Short raised gold bars at 1, 3, 5, 7, 9 and 11, with a pointed inner end.",
-   "at": null
+   "at": [
+    54,
+    140
+   ]
   },
   {
    "name": "Lettering",
    "text": "Two short lines under 12: the maker's name and MEISTER below it. The name becomes a bar in a drawing.",
-   "at": null
+   "at": [
+    100,
+    115.5
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A gold triangle with a fold down the middle, wide near the centre and sharp at the tip, with a thin dark-aged glowing line. It ends at the inner side of the 10.",
-   "at": null
+   "at": [
+    82,
+    126.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer, up to the track.",
-   "at": null
+   "at": [
+    130,
+    129
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin gold needle from the centre to the track, with a short, slightly wider tail.",
-   "at": null
+   "at": [
+    98.4,
+    165
+   ]
   },
   {
    "name": "Crown",
    "text": "A small round ribbed chrome crown at 3, standing a little away from the case.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four slim lugs with flat faceted tops. They narrow towards the ends.",
-   "at": null
+   "at": [
+    57.5,
+    68
+   ]
   },
   {
    "name": "Band",
    "text": "The photographed watch has no strap, only brass pins between the lugs. A plain brown leather strap is assumed.",
-   "at": null
+   "at": [
+    100,
+    32
+   ]
   },
   {
    "name": "Join",
    "text": "A straight pin between the lugs, about as wide as half the case.",
-   "at": null
+   "at": [
+    100,
+    214
+   ]
   }
  ],
  "views": {
@@ -115,7 +162,7 @@
   "side": "A thin chrome wall with a sloping rim, a steel back below and a high domed glass above. The slim lugs bend down. This is worked out from the front and back photos.",
   "basis": {
    "back": "photo",
-   "side": "research"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -222,17 +269,18 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after the straight photo of the drawn watch on Junghans Vintage. No side photo was found.",
+  "front": "Drawn from the straight photo of this watch at Junghans Vintage, without the wear.",
+  "views": "Back after the straight photo of the same watch, without its engraved emblem. The side is an estimate, because no side photo was found.",
   "facts": "Size, movement and date from Junghans Vintage. The years 1936 and 1951 from a history in the Junghans archive, 1936 also in Europa Star. The year 1960 is the end of this movement, not of the Meister name.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Meister is a line with many cases and dials. This page describes one typical watch.",
    "The strap is an assumption: the photographed watch has none.",
-   "The side is not based on a photo, and no thickness was found.",
    "The first Meister of 1936 looked different. No photo of it was looked at.",
-   "How long the old Meister line ran without a break was not found."
+   "How long the old Meister line ran without a break was not found.",
+   "No thickness was found.",
+   "The heights in the side view, the dome of the glass and the bend of the lugs are estimates."
   ]
  }
 }

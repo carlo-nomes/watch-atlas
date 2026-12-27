@@ -1,6 +1,5 @@
 {
  "id": 126,
- "status": "page",
  "slug": "piaget-altiplano",
  "brand": "Piaget",
  "model": "Altiplano",
@@ -32,57 +31,90 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat white gold, 38 mm wide and about 6 mm thick, polished all over.",
-   "at": null
+   "at": [
+    165.5,
+    175
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth polished ring, narrow compared with the dial, that slopes down towards the outside. A thin inner step runs around the glass.",
-   "at": null
+   "at": [
+    166.5,
+    118
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four short straight lugs, two at the top and two at the bottom. From the front they are plain narrow blocks with square ends and parallel sides. They stand close to the strap, so the round case sticks out well past them on both sides.",
-   "at": null
+   "at": [
+    58.3,
+    66
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat sapphire, about level with the ring.",
-   "at": null
+   "at": [
+    63.6,
+    86.4
+   ]
   },
   {
    "name": "Dial",
    "text": "Plain white, without a minute track or any pattern.",
-   "at": null
+   "at": [
+    120,
+    165
+   ]
   },
   {
    "name": "Single lines",
    "text": "One thin black line each at 1, 3, 5, 7, 9 and 11. They start near the edge and run about a third of the way to the centre.",
-   "at": null
+   "at": [
+    145,
+    140
+   ]
   },
   {
    "name": "Double lines",
    "text": "Two thin black lines close together at 2, 4, 6, 8, 10 and 12, with the same length as the single ones.",
-   "at": null
+   "at": [
+    100,
+    185
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in black capitals with small feet, just below the lines at 12. SWISS MADE in tiny letters follows the edge at the very bottom, on both sides of 6.",
-   "at": null
+   "at": [
+    100,
+    116.2
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A very thin straight black bar. It ends about where the hour lines begin.",
-   "at": null
+   "at": [
+    82,
+    128
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same thin shape, longer. It reaches to about the middle of the hour lines.",
-   "at": null
+   "at": [
+    120,
+    122
+   ]
   },
   {
    "name": "Centre",
    "text": "A small round black hub under both hands.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Seconds, date and small dials",
@@ -92,17 +124,26 @@
   {
    "name": "Crown",
    "text": "A small crown at 3 with upright ribs. It stands out only a little. A letter P is on its end. No pushers.",
-   "at": null
+   "at": [
+    176.5,
+    140
+   ]
   },
   {
    "name": "Strap",
    "text": "Black alligator leather with large square scales and black stitching along both edges. It fills the space between the lugs and gets a little narrower.",
-   "at": null
+   "at": [
+    100,
+    34
+   ]
   },
   {
    "name": "Join",
    "text": "The strap runs straight in between the lugs. There is a small gap between the curved case and the straight end of the strap.",
-   "at": null
+   "at": [
+    62.5,
+    72
+   ]
   },
   {
    "name": "Buckle",
@@ -115,7 +156,7 @@
   "side": "Very flat, about 16 percent as thick as it is wide. The polished wall has a fine groove along it. The short lugs start high on the case, bend down and end in a squared block. The ribbed crown takes up most of the height of the wall.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -234,16 +275,18 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a tilted photo of this reference (Monochrome). Side after a tilted photo of the crown side of the same watch.",
+  "front": "Drawn from the maker's straight picture of this reference.",
+  "views": "Back after a tilted photo of this reference (Monochrome), with the places worked out from it. Side after a tilted photo of the crown side of the same watch and the listed 6 mm.",
   "facts": "Sizes and movement from Monochrome, checked with WatchCharts. The name from WorldTempus. The 9P and 12P from Time and Watches and Analog:Shift, the Altiplano Ultimate Concept from Analog:Shift.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The start of the line can be counted in two ways: 1957, when the 9P movement came, or 1998, when the name Altiplano was first used. This page uses 1998.",
    "The size from lug tip to lug tip was not found.",
-   "The number of small screws in the rim of the back could not be counted in the photo.",
-   "No straight side photo was found."
+   "Four small screws can be seen in the rim of the back. Two more, on the side that is out of view in the photo, are assumed from the even spacing.",
+   "No straight side photo was found.",
+   "The coat of arms and the maker name on the back are left out or drawn as a bar.",
+   "The heights in the side view and the bend of the lugs are estimates, because the photo of the side is tilted."
   ]
  }
 }

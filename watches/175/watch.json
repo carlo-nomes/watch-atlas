@@ -1,6 +1,5 @@
 {
  "id": 175,
- "status": "page",
  "slug": "vulcain-cricket",
  "brand": "Vulcain",
  "model": "Cricket",
@@ -34,87 +33,138 @@
   {
    "name": "Case",
    "text": "Round case of 14 carat yellow gold, 34 mm wide, polished.",
-   "at": null
+   "at": [
+    151.5,
+    192
+   ]
   },
   {
    "name": "Rim",
    "text": "A wide smooth gold rim that slopes down to the outside.",
-   "at": null
+   "at": [
+    166,
+    120
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four straight, sharply cut lugs that get narrower. They are fairly long for such a small case.",
-   "at": null
+   "at": [
+    56,
+    68
+   ]
   },
   {
    "name": "Glass",
    "text": "Domed glass that rises a little above the rim.",
-   "at": null
+   "at": [
+    40,
+    131
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver in two tones: a darker, matt disc in the middle and a lighter band with a satin shine around it.",
-   "at": null
+   "at": [
+    76,
+    146
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Applied gold numerals 12, 3, 6 and 9, upright and rounded in shape. A small gold dot marks each other hour.",
-   "at": null
+   "at": [
+    139.3,
+    140
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine black strokes on a thin circle, with black figures 5 to 60 in steps of five. The figures lean with the circle, and those at the bottom are upright.",
-   "at": null
+   "at": [
+    53.2,
+    140
+   ]
   },
   {
    "name": "Alarm track",
    "text": "A ring of pale silver on the outside with blue print. A long blue stroke marks each hour. Between two hours stand the small figures 10, 20, 30, 40 and 50 with short strokes.",
-   "at": null
+   "at": [
+    100,
+    193.2
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in thick black letters below 12, and the word cricket in small thin letters under it.",
-   "at": null
+   "at": [
+    100,
+    119
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A broad gold blade with a sharp point that ends at the edge of the darker disc.",
-   "at": null
+   "at": [
+    86,
+    130.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape and longer. It ends at the black minute track.",
-   "at": null
+   "at": [
+    122,
+    127.3
+   ]
   },
   {
    "name": "Alarm hand",
    "text": "A thin black hand with a small arrowhead that reaches the blue track. It has no visible tail.",
-   "at": null
+   "at": [
+    116,
+    164.6
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A very thin dark needle from the middle with a leaf-shaped tail.",
-   "at": null
+   "at": [
+    85.3,
+    160
+   ]
   },
   {
    "name": "Crown",
    "text": "A ribbed gold crown at 3. It winds the watch in one direction and the alarm in the other.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Alarm button",
    "text": "A small round gold button on a short stem at 2. It stops the alarm and frees the crown to set it.",
-   "at": null
+   "at": [
+    172,
+    105.4
+   ]
   },
   {
    "name": "Band",
    "text": "Dark brown crocodile leather with a pattern of large and small scales, almost as wide as the gap between the lugs.",
-   "at": null
+   "at": [
+    100,
+    32
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends run straight between the lugs. A thin gap shows between strap and case.",
-   "at": null
+   "at": [
+    66,
+    72.6
+   ]
   }
  ],
  "views": {
@@ -122,7 +172,7 @@
   "side": "The wall is upright, with the sloping rim above and the back below, so the case looks deep for its width. The back sticks out to give the sound some room. The lugs are flat on their sides, bend down and have a hole near the tip. The button at 2 is smaller and flatter than the crown.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -223,16 +273,17 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Antiquorum's photo of the drawn watch. Side after an angled Fratello photo of a steel watch with the same type of case.",
+  "front": "Drawn from Antiquorum's straight photo of this watch. The seconds hand is turned to another place, because in the photo it lies on top of the alarm hand.",
+  "views": "Back after Antiquorum's photo of the drawn watch, which is slightly tilted. Side worked out from an angled Fratello photo of a steel watch with the same type of case.",
   "facts": "Size, weight, movement and date from Antiquorum. Development and presidents from the Swiss National Museum. The earlier Eterna from Worn and Wound. Use of crown and button from Fratello and Gear Patrol, which also confirm the two springs and the 25 seconds.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Many sellers call the Cricket the first alarm wristwatch. Eterna was earlier, so this page does not repeat it.",
    "The first Crickets in steel have all numerals and a diamond at 12. The gold version was chosen because it has a straight photo and a photo of its back.",
    "Thickness was not found.",
-   "No straight side photo was found."
+   "No straight side photo was found.",
+   "The heights in the side view and the bend of the lugs are estimates."
   ]
  }
 }

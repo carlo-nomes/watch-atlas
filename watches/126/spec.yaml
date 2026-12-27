@@ -1,0 +1,97 @@
+# Piaget Altiplano 38 mm, reference G0A29112: white gold, white dial, black lines. Case 38 mm = 146 units.
+# Front measured on the maker's straight picture, back and heights worked out from tilted photos.
+watch: 126
+mm: 3.842
+colours: {gold: '#c6c8cb', light: '#e2e4e6', bright: '#f3f4f5', dark: '#8d9094', deep: '#5d6064', dial: '#fafaf8', black: '#17181a', leather: '#1d1d20', leather_edge: '#131315', scale: '#46464b', lining: '#2b2a2b', stitch: '#5a5a60', plate: '#d3d5d7', brush: '#c3c6c9'}
+case:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit); heights from Monochrome photo Piaget-Altiplano-2255 (crown side, tilted) and total height 6 mm"
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-10, 2.4], [-5, 4.8], [-1.4, 8.4], [0, 9.6], [0, 12.6], [-.5, 12.9], [0, 13.2], [0, 16.8]]}
+  lug_gap: 76.4
+  lug_wall: 53            # the lugs start here on the case side (photo 2255)
+  lug_root: 50
+  lug_outside: [[50, 46.8], [58, 46.4], [68, 45.8], [80.2, 45.1]]
+  corner: .5
+  top: [[0, 16.8], [56, 16.8], [62, 16], [68, 13.8], [73, 11], [80.2, 9]]
+  below: [[0, 9.6], [53, 10.4], [58, 10.2], [63, 9], [68.2, 7], [69, 2.4], [80.2, .6]]   # thin arm, then a step down to the squared tip (photo 2255)
+  back: {r: 62.5, profile: [[-3.4, 0], [-1, .6], [0, 2.4], [0, 6]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit); height from Monochrome photo Piaget-Altiplano-2255 (crown side, tilted) and total height 6 mm"
+  angle: 90
+  z: 13.2
+  shape: round
+  profile: [[71, 4], [73.8, 4], [74, 7.2], [78, 7.4], [78.7, 5.4]]
+  ridges: {count: 22, inner: 74.4, outer: 78.2, width: .7}
+  cap_ring: none
+  fill: light
+  cap: light
+band:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit); the curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 70.4
+  gap: 1.6
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 5.4
+  curve: [[70.4, 9.4], [73, 12.2], [78, 12], [86, 8.4], [97, 1.2], [110, -9.6], [123, -23], [142, -46]]
+  half: [[70.4, 37.5], [94, 36.7], [120, 35], [146, 33.2]]
+  grain: {kind: crocodile, middle: 52, scale: 21, small: 10, seed: 3, colour: scale, width: .9}
+  stitching: {inset: 4, start: 84, colour: stitch, width: 1.1, dash: 3.2 1.5, across: false}
+ring:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit)"
+  layers:
+  - {r: 73, fill: light, line: [ink, 1.7]}
+  - {r: 66.8, fill: gold, line: [deep, 1]}
+  - {r: 64.4, fill: bright, line: [dark, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit)"
+  layers:
+  - {r: 61.8, fill: dial, line: [deep, .8]}
+  patterns: none
+markers:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit)"
+  each: {shape: bar, ends: square, from: 33.5, to: 55.1, width: .65, fill: black, line: none}
+  except: {2: {double: 1.35}, 4: {double: 1.35}, 6: {double: 1.35}, 8: {double: 1.35}, 10: {double: 1.35}, 12: {double: 1.35}}
+lettering:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -23.8, width: 22, height: 5, fill: black}
+  - {kind: around, text: "SWISS  MADE", r: 57, a0: 189.6, a1: 170.4, height: 1.5, style: sans, weight: normal, facing: in, fill: black}
+hands:
+  from: "thehourglass.com photo GOA-29112 (straight front, 2.68 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[0, .6], [18, .8], [33, .72], [36.5, .1]], fill: black, line: none}
+  minute: {shape: points, curved: false, points: [[0, .6], [22, .72], [41, .62], [44.8, .1]], fill: black, line: none}
+  hub:
+  - {r: 3.7, fill: black, line: none}
+  - {r: 1, fill: deep, line: none}
+heights:
+  from: "Monochrome photo Piaget-Altiplano-2255 (crown side, tilted) and total height 6 mm"
+  ring: {r: 73, profile: [[0, 16.8], [0, 17.2], [-6.2, 21.4]], teeth: none, fill: light, cap: light, face: [[61.8, 21.4], [66.8, 21.4], [73, 17.2]]}
+  dial: 19.4
+  glass: {r: 64.4, profile: [[0, 21.4], [-.6, 22.6], [-2, 23]]}
+back:
+  from: "Monochrome photo Piaget-Altiplano-2254 (tilted): places worked out from the ellipse; two of the six screws are hidden there"
+  strap: {fold: 26, stitching: stitch}
+  items:
+  - {kind: shape, r: 71.2, fill: light, line: [ink, 1]}
+  - {kind: shape, r: 62.5, fill: bright, line: [ink, 1]}
+  - {kind: shape, r: 59, fill: plate, line: [deep, .9]}
+  - {kind: pattern, pattern: stripes, r: 57.8, step: 3, turn: 90, offset: 0, colour: brush, line_width: .8}
+  - {kind: screws, size: 2.1, fill: gold, slot: ink, at: [[0.0, -66.9, 20], [57.9, -33.5, 70], [57.9, 33.4, 140], [0.0, 66.9, 35], [-57.9, 33.5, 100], [-57.9, -33.5, 160]]}
+  - {kind: bar, x: 0, y: -1.8, width: 37, height: 7, fill: deep}
+  - {kind: text, text: Mécanique, x: 0, y: 16.4, width: 35, height: 4.6, style: serif, weight: normal, fill: black}
+  - {kind: text, text: SWISS MADE, x: 0, y: 27, width: 24, height: 2.8, style: sans, weight: normal, fill: black}
+  - {kind: around, text: P10584, r: 47.4, a0: 219, a1: 193, height: 3, style: sans, weight: normal, facing: in, fill: black}
+  - {kind: around, text: Au750, r: 47.4, a0: 176, a1: 158, height: 3, style: sans, weight: normal, facing: in, fill: black}
+  - {kind: around, r: 47.4, a0: 149, a1: 127, height: 2.2, fill: deep}

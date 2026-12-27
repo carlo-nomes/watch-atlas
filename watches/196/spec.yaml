@@ -1,0 +1,103 @@
+# Junghans Meister of 1956, calibre J82/5: chrome-plated brass, silvery dial, gold numerals. Case 34 mm = 146 units.
+# Front measured on the straight photo at Junghans Vintage. The strap is assumed, the heights are estimates.
+watch: 196
+mm: 4.294
+colours: {steel: '#b4b4bb', light: '#d2d2d8', bright: '#e8e8ec', dark: '#85858d', deep: '#5a5a62', dial: '#e6e1d9', dial_edge: '#d9d1c2', print: '#8a6420', gold: '#b98d36', gold_dark: '#6b4c17', black: '#2a2623', dot: '#a9ac9a', dot_dark: '#74776a', lume: '#57513f', leather: '#7b4b2b', leather_edge: '#5c361e', lining: '#a98360', stitch: '#4a2a16'}
+case:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees); heights are an estimate"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-6, 6], [-3, 9], [0, 12], [0, 22], [-.6, 24]]}
+  lug_gap: 74.4
+  lug_wall: 48            # estimate
+  lug_root: 46
+  lug_outside: [[46, 57], [52.4, 52.6], [60, 50.4], [70, 47.6], [80, 44.9], [85.6, 43.2], [88.7, 37.8]]
+  corner: .3
+  top: [[0, 24], [50, 23.6], [60, 21], [72, 16], [82, 11], [88.7, 6.5]]
+  below: [[0, 12], [50, 12], [60, 10], [72, 6], [82, 2], [88.7, -.5]]
+  back: {r: 68, profile: [[-24, 0], [-10, 1.4], [-3, 4.2], [0, 7.4], [0, 9]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees); height is an estimate"
+  angle: 90
+  z: 17.6
+  shape: round
+  profile: [[70, 5], [74, 5], [74.6, 8], [77, 12.6], [77.6, 13.1], [81, 13.1], [82, 11.6], [83, 8.4]]
+  ridges: {count: 28, inner: 77.4, outer: 81.2, width: 1}
+  cap_ring: .74
+  fill: steel
+  cap: light
+band:
+  from: assumed, the photographed watch has no strap; its pins lie about 79 units from the centre
+  kind: leather
+  joins: pins
+  start: 74.6
+  gap: 5.4
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 7
+  curve: [[74.6, 7], [76.6, 11], [81, 12.4], [88, 9.6], [98, 2], [110, -9.4], [123, -23.4], [142, -46.6]]
+  half: [[74.6, 36.6], [90, 36], [118, 33.4], [146, 31]]
+  grain: none
+  stitching: {inset: 4.6, start: 88, colour: stitch, width: 1.3, dash: 3.4 1.5, across: false}
+ring:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees)"
+  layers:
+  - {r: 73, fill: steel, line: [ink, 1.7]}
+  - {r: 68, fill: bright, line: [deep, .9]}
+  - {r: 66, fill: light, line: [dark, .6]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees)"
+  layers:
+  - {r: 64, fill: dial_edge, line: [ink, 1]}
+  - {r: 61, fill: dial, line: none}
+  patterns: none
+track:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees)"
+  circles: none
+  marks:
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 56.8, to: 58.5, width: .32, fill: black, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 55.2, to: 58.5, width: .45, fill: black, line: none}
+  - {count: 12, first: 0, shape: dot, at: 57.8, size: 1.45, fill: dot, line: [dot_dark, .3]}
+markers:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees)"
+  each: {shape: points, points: [[-1.2, 53.4], [1.2, 53.4], [1.2, 42.6], [0, 39.9], [-1.2, 42.6]], fill: gold, line: [gold_dark, .5]}
+  except:
+    2: {shape: numeral, style: sans, at: 48.4, height: 10.6, width: 14.6, weight: normal, stroke: .45, facing: upright, fill: print}
+    4: {shape: numeral, style: sans, at: 48.8, height: 10.6, width: 14.6, weight: normal, stroke: .45, facing: upright, fill: print}
+    6: {shape: numeral, style: sans, at: 48.4, height: 10.6, width: 14.6, weight: normal, stroke: .45, facing: upright, fill: print}
+    8: {shape: numeral, style: sans, at: 48.8, height: 10.6, width: 14.6, weight: normal, stroke: .45, facing: upright, fill: print}
+    10: {shape: numeral, style: sans, at: 48.4, height: 10.6, width: 10.8, weight: normal, stroke: .45, facing: upright, fill: print}
+    12: {shape: numeral, style: sans, at: 47.6, height: 10.6, width: 10.2, weight: normal, stroke: .45, facing: upright, fill: print}
+lettering:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees)"
+  lines:
+  - {kind: bar, x: 0, y: -27, width: 26, height: 2.7, fill: black}
+  - {kind: bar, x: 0, y: -22, width: 23.6, height: 2.7, fill: black}
+hands:
+  from: "junghans-vintage.de, straight front photo of this watch (3.67 pixels per unit, turned by 0.9 degrees)"
+  time: 10:11:30
+  seconds: 30.6
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-9.7, 0], [4, 4.6], [12, 3.6], [23, 2.1], [39.5, 0]], fill: gold, line: [gold_dark, .5], strip: [{from: -8, to: 36, width: .4, ends: square, fill: gold_dark}, {points: [[9, 1], [18, .8], [25.5, .15]], fill: lume}]}
+  minute: {shape: points, curved: false, points: [[-8, 0], [3, 3.7], [32, 1.9], [56.6, 0]], fill: gold, line: [gold_dark, .5], strip: [{from: -6.5, to: 52, width: .4, ends: square, fill: gold_dark}, {points: [[8.3, .95], [20, .75], [33.5, .2]], fill: lume}]}
+  second: {shape: points, curved: false, points: [[-16.4, 1.15], [-3, .5], [0, .5], [56.6, .3]], fill: gold, line: [gold_dark, .3]}
+  hub:
+  - {r: 3, fill: gold, line: [gold_dark, .6]}
+  - {r: .5, fill: ink, line: none}
+heights:
+  from: "estimate: no side photo was found; worked out from the bend of the light on front and back photos and the usual height of such a watch"
+  ring: {r: 73, profile: [[-.6, 24], [-1, 24.6], [-5, 28.4]], teeth: none, fill: light, cap: steel, face: [[64, 28.4], [68, 28.4], [72, 24.6]]}
+  dial: 27
+  glass: {r: 66, profile: [[0, 28.4], [-.4, 32], [-3, 35.6], [-10, 38.8], [-24, 41.4], [-42, 42.6]]}
+back:
+  from: "junghans-vintage.de, straight back photo of this watch; the engraved company emblem of this one watch is left out"
+  strap: {fold: 27, stitching: stitch}
+  items:
+  - {kind: shape, r: 68.4, fill: light, line: [ink, 1.3]}
+  - {kind: shape, r: 65.4, fill: steel, line: [dark, .8]}
