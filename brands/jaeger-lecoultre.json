@@ -1,0 +1,31 @@
+{
+ "slug": "jaeger-lecoultre",
+ "name": "Jaeger-LeCoultre",
+ "founded": "1833",
+ "founded_note": "The double name is younger: it dates from 1937.",
+ "founder": "Antoine LeCoultre",
+ "place": "Le Sentier, Switzerland",
+ "now": "Still in the Vallée de Joux in Switzerland, and part of the Richemont group.",
+ "story": "Antoine LeCoultre started a workshop in the village of Le Sentier in 1833, after building a machine that cut small watch gears. His family's firm grew into a full factory by 1866. In 1903 the Paris watchmaker Edmond Jaeger asked Swiss makers for very thin movements, and LeCoultre's grandson Jacques-David took up the challenge. The two names were joined in 1937. The best-known watch came before that: the Reverso of 1931, with a case that turns over. The tiny Calibre 101 dates from 1929 and the Memovox, a wristwatch with an alarm, from 1950. The firm also makes the Atmos clock. It has belonged to Richemont since 2000.",
+ "known": [
+  "On the Reverso: a tall rectangle with three straight grooves above the dial and three below",
+  "Also on the Reverso: a thin line around the case, where the body slides out of its frame and turns over",
+  "On the Memovox: two crowns of the same size on the right, and a disc in the middle of the dial with a small triangle that points to the alarm time"
+ ],
+ "sources": [
+  {
+   "title": "Jaeger-LeCoultre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaeger-LeCoultre"
+  },
+  {
+   "title": "Jaeger-LeCoultre, Richemont",
+   "url": "https://www.richemont.com/our-maisons/jaeger-lecoultre/"
+  },
+  {
+   "title": "Richemont, results and list of houses, May 2026",
+   "url": "https://www.richemont.com/news-media/press-releases-news/richemont-delivers-strong-sales-growth-and-solid-results-for-the-year-ended-31-march-2026/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

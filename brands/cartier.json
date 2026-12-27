@@ -1,0 +1,35 @@
+{
+ "slug": "cartier",
+ "name": "Cartier",
+ "founded": "1847",
+ "founded_note": "",
+ "founder": "Louis-François Cartier",
+ "place": "Paris, France",
+ "now": "It is based in Paris and belongs to the Swiss group Richemont.",
+ "story": "Louis-François Cartier took over the workshop of his master in Paris in 1847, and the firm became one of the best known jewellers in the world. Three brothers, Louis, Pierre and Jacques, later led the houses in Paris, New York and London. Louis Cartier cared about the shape of a watch more than its works, which came from specialists. In 1904 he made the square Santos for the pilot Alberto Santos-Dumont, and in 1917 he drew the Tank. The London house added the bent Crash in 1967. After the family sold the three houses, investors brought them together again between 1972 and 1976. Cartier is now part of Richemont.",
+ "known": [
+  "Large black Roman numerals on a light dial, on most models",
+  "Slim blue hands shaped like swords",
+  "A blue stone set in the end of the crown"
+ ],
+ "sources": [
+  {
+   "title": "Cartier, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cartier_(jeweler)"
+  },
+  {
+   "title": "Cartier watches, The Cartiers",
+   "url": "https://the-cartiers.com/glossary/cartier-watches/"
+  },
+  {
+   "title": "The Cartier secret signature, Sotheby's",
+   "url": "https://www.sothebys.com/en/articles/hiding-in-plain-sight-the-cartier-secret-signature"
+  },
+  {
+   "title": "Cartier Paris, London and New York, Sotheby's",
+   "url": "https://www.sothebys.com/en/articles/collectors-guide-to-understanding-cartier-paris-london-new-york"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

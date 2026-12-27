@@ -1,0 +1,35 @@
+{
+ "slug": "movado",
+ "name": "Movado",
+ "founded": "1881",
+ "founded_note": "The name Movado dates from 1905.",
+ "founder": "Achille Ditesheim",
+ "place": "La Chaux-de-Fonds, Switzerland",
+ "now": "Part of Movado Group, a listed company based in Paramus, New Jersey, in the United States.",
+ "story": "Achille Ditesheim was 19 when he opened a workshop in La Chaux-de-Fonds in 1881 with six watchmakers. His brothers joined him. In 1905 the firm took the name Movado, which means \"always in motion\" in the language Esperanto. It made many unusual shapes, such as the long curved Polyplan of 1912. The dial it is known for today came from outside. The American designer Nathan George Horwitt drew it in 1947, with one dot at 12 and nothing else. The Museum of Modern Art in New York took it into its collection in 1960. Movado was tied to Zenith from 1969. In 1983 the American firm of Gedalio Grinberg bought it.",
+ "known": [
+  "On the Museum watches: one round dot at 12 on a plain dark dial, with no numerals",
+  "On the same watches: two plain straight hands, usually with no seconds hand",
+  "On the Polyplan: a very long, narrow case bent along the wrist, with the crown at the top end instead of the side"
+ ],
+ "sources": [
+  {
+   "title": "Movado, Historical Dictionary of Switzerland",
+   "url": "https://hls-dhs-dss.ch/fr/articles/048895/2010-01-28/"
+  },
+  {
+   "title": "Movado, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Movado"
+  },
+  {
+   "title": "History, Movado Group",
+   "url": "https://www.movadogroup.com/history"
+  },
+  {
+   "title": "Movado Group results, Business Wire, May 2026",
+   "url": "https://www.businesswire.com/news/home/20260527355048/en/movado-group-inc.-announces-first-quarter-fiscal-2027-results/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "chronoswiss",
+ "name": "Chronoswiss",
+ "founded": "1983",
+ "founded_note": "",
+ "founder": "Gerd-Rüdiger Lang",
+ "place": "Munich, Germany",
+ "now": "It is based in Lucerne, Switzerland, and belongs to Oliver Ebstein and his family.",
+ "story": "Gerd-Rüdiger Lang, a watchmaker who had worked for Heuer, founded Chronoswiss in Munich in 1983. Quartz watches had almost pushed out mechanical ones, and he bet on the old kind. His best known idea came in 1987: the Régulateur, a wristwatch that shows hours, minutes and seconds in separate places, like the exact wall clocks once used to set other clocks. Later models had open works or a case that turns over. In 2012 the Swiss couple Oliver and Eva Ebstein bought the firm and moved it to Lucerne. It has its own workshop there for engraved and enamelled dials. Many of its newer watches have dials built up in layers.",
+ "known": [
+  "Régulateur models: one long hand in the centre for the minutes, with hours and seconds on small dials of their own",
+  "A round, ribbed crown shaped like an onion",
+  "A ring with fine ridges like the edge of a coin, and straight bar lugs with a screw through the end"
+ ],
+ "sources": [
+  {
+   "title": "About Chronoswiss",
+   "url": "https://chronoswiss.com/en/company"
+  },
+  {
+   "title": "Chronoswiss, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chronoswiss"
+  },
+  {
+   "title": "Chronoswiss, Monochrome",
+   "url": "https://monochrome-watches.com/chronoswiss/"
+  },
+  {
+   "title": "Gerd-Rüdiger Lang has died, Watchtime (in German)",
+   "url": "https://www.watchtime.net/stories/chronoswiss/ein-pionier-der-mechanikuhrenrenaissance-gerd-ruediger-lang-gestorben"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

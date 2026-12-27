@@ -1,0 +1,39 @@
+{
+ "slug": "patek-philippe",
+ "name": "Patek Philippe",
+ "founded": "1839",
+ "founded_note": "That was the first firm, Patek, Czapek & Cie. The present name dates from 1851.",
+ "founder": "Antoni Patek and Franciszek Czapek, later joined by Adrien Philippe",
+ "place": "Geneva, Switzerland",
+ "now": "Owned by the Stern family and based in Plan-les-Ouates near Geneva, with Thierry Stern as president.",
+ "story": "Antoni Patek started a watch firm in Geneva in 1839 with Franciszek Czapek. They parted in 1845. Patek went on with Adrien Philippe, a watchmaker who had invented a way to wind and set a watch by the crown instead of a key. The firm made pocket watches with many functions, among them the one delivered to the banker Henry Graves in 1933. The depression brought it into trouble, and in 1932 the brothers Stern, who made dials, took over. In that year came the Calatrava, a plain round watch. The first Nautilus followed in 1976. Patek Philippe is still in the hands of the Stern family. Its watches with calendars and stopwatches often reach very high prices at auction.",
+ "known": [
+  "On the Nautilus: a soft eight-sided ring, a flat ear on each side of the case and grooves across the dial",
+  "On the Calatrava: a small, thin, round case with a plain dial, slim hands and often a small seconds dial at 6",
+  "On its classic calendar stopwatches, such as the 1518 and 2499: two small windows side by side under 12 and a moon display at 6"
+ ],
+ "sources": [
+  {
+   "title": "Patek Philippe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Patek_Philippe"
+  },
+  {
+   "title": "Patek Philippe, Europa Star, 2026",
+   "url": "https://www.europastar.com/1004116186.html"
+  },
+  {
+   "title": "Obituary: Philippe Stern, SJX Watches, 2026",
+   "url": "https://watchesbysjx.com/2026/06/obituary-philippe-stern-patek-philippe.html"
+  },
+  {
+   "title": "Adrien Philippe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adrien_Philippe"
+  },
+  {
+   "title": "5 facts about Patek Philippe, WatchTime, 2026",
+   "url": "https://www.watchtime.com/brands/luxury-watches/5-facts-about-patek-philippe"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "chanel",
+ "name": "Chanel",
+ "founded": "1910",
+ "founded_note": "Sources give 1909 or 1910 for the first hat shop. The first watch came in 1987.",
+ "founder": "Gabrielle \"Coco\" Chanel",
+ "place": "Paris, France",
+ "now": "Its head office is in London, and it belongs to the brothers Alain and Gérard Wertheimer.",
+ "story": "Coco Chanel started with a hat shop in Paris around 1910. The house became famous for clothes and for the perfume N°5. It came to watches in 1987 with the Première, a small eight-sided watch on a chain, designed for women. In 1993 Chanel bought a watch factory in La Chaux-de-Fonds in Switzerland, so it could make watches itself. The J12 of 2000 changed its place in the watch world: a sports watch for men and women, in glossy black ceramic and later also in white. Since then Chanel has bought shares in several watchmakers, such as Kenissi, which makes movements, and F.P. Journe. The house is privately owned.",
+ "known": [
+  "J12: case and bracelet all in glossy ceramic of one colour, usually black or white, with a toothed steel edge around the ring",
+  "J12: upright numerals around a small circle in the middle of the dial",
+  "Première: a tall eight-sided case with an empty black dial, usually on a chain with black leather woven through it"
+ ],
+ "sources": [
+  {
+   "title": "Chanel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chanel"
+  },
+  {
+   "title": "Chanel watchmaking, Phillips",
+   "url": "https://www.phillips.com/article/131772265/chanel-watchmaking-journe-gauthier-j12-kenissi-bell-ross-helleu"
+  },
+  {
+   "title": "25 years of the J12, WorldTempus",
+   "url": "https://en.worldtempus.com/article/watch-knowledge/25-years-j12-chanel-81695.html"
+  },
+  {
+   "title": "Chanel co-owner Gérard Wertheimer, Swissinfo, October 2026",
+   "url": "https://www.swissinfo.ch/eng/chanel-tycoon-with-%2443-billion-fortune-adds-swiss-family-office/92190286"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

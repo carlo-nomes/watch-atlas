@@ -1,0 +1,35 @@
+{
+ "slug": "mido",
+ "name": "Mido",
+ "founded": "1918",
+ "founded_note": "",
+ "founder": "Georges Schaeren",
+ "place": "Biel, Switzerland",
+ "now": "Based in Le Locle, Switzerland, and part of the Swatch Group.",
+ "story": "Georges Schaeren founded Mido in November 1918. The name comes from the Spanish words for \"I measure\". In the 1920s the firm made colourful enamel watches and watches shaped like the radiators of cars, for example Bugatti. The Multifort of 1934 set a new course: a daily watch that could stand water, knocks and magnets. It stayed the best seller until the late 1950s. A crown sealed with cork kept the water out. The Ocean Star of 1959 had a case without a separate back, and the Commander line grew from it. Mido joined a large Swiss watch group around 1970, and that group later became part of the Swatch Group.",
+ "known": [
+  "On early Multiforts: a small round case with long slim lugs, clear numerals and often a coloured ring for the minutes",
+  "On early automatic Multiforts: the words SUPER-AUTOMATIC in a curve above 6",
+  "On the first Ocean Stars and Commanders: a slim case made in one piece, so there is no separate lid on the back"
+ ],
+ "sources": [
+  {
+   "title": "Mido history, Time+Tide",
+   "url": "https://timeandtidewatches.com/mido-history-watch-education/"
+  },
+  {
+   "title": "Mido (watch), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mido_(watch)"
+  },
+  {
+   "title": "History, Mido",
+   "url": "https://www.midowatches.com/en/mido-universe-history"
+  },
+  {
+   "title": "Mido, Swatch Group",
+   "url": "https://www.swatchgroup.com/en/companies-brands/watches-jewelry/mido"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}
