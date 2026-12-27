@@ -1,5 +1,6 @@
 """Builds the website into docs/ from watches/, groups/, vocab.json and site/.  python3 tools/build.py"""
 import json,os,re,shutil,sys
+from placeholder import placeholder
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));OUT=f'{R}/docs' if '--pack' not in sys.argv else os.path.join(os.path.dirname(R),'pv')
 V=json.load(open(f'{R}/vocab.json'))
 def clean(d):
@@ -14,10 +15,12 @@ def main():
     for d in sorted(os.listdir(f'{R}/watches')):
         if not d.isdigit():continue
         w=json.load(open(f'{R}/watches/{d}/watch.json'))
-        if w.get('status')=='draft':continue   # being made; not on the site yet
+        if w.get('status')=='draft' or 'dropped' in w:continue   # being made; not on the site yet
         src=f'{R}/watches/{d}';dst=f'{OUT}/img/{w["slug"]}';os.makedirs(dst)
-        shutil.copy(f'{src}/front.svg',dst)
-        w['turn']=os.path.exists(f'{src}/turn.svg')
+        w['placeholder']=w.get('status')=='page'                         # facts are done, the drawing is still to come
+        if w['placeholder']:open(f'{dst}/front.svg','w').write(placeholder(w['traits']))
+        else:shutil.copy(f'{src}/front.svg',dst)
+        w['turn']=not w['placeholder'] and os.path.exists(f'{src}/turn.svg')
         if w['turn']:open(f'{dst}/turn.svg','w').write(prefix(open(f'{src}/turn.svg').read(),f'w{w["id"]}_'))
         if w.get('photo'):shutil.copy(f'{src}/{w["photo"]["file"]}',f'{dst}/photo.jpg')
         W.append(w)
@@ -54,7 +57,7 @@ def main():
     for w in W:
         t=w.get('traits') or {}
         hay=' '.join([w['brand'],w['model'],str(w['year']),V['type'][w['type']],w['tagline'],w['summary'],w.get('version','')]+[str(x) for x in w['facts'].values()]+[p['name']+' '+p['text'] for p in w['parts']]+[lab(k,t.get(k)) for k in('case_shape','dial_colour','ring','markers','hands','band','movement')]+[V['features'].get(x,'') for x in t.get('features',[])]+[t.get('country','')]+w.get('identify',[]))
-        idx.append(dict(id=w['id'],slug=w['slug'],brand=w['brand'],model=w['model'],year=w['year'],y=yr(w),type=w['type'],tagline=w['tagline'],rank=rank.get(w['id']),traits=t,look=[l['id'] for l in w.get('lookalikes',[])],credit=[w['photo']['by'],w['photo']['licence'],w['photo']['url']] if w.get('photo') else None,hay=hay.lower()))
+        idx.append(dict(id=w['id'],slug=w['slug'],brand=w['brand'],model=w['model'],year=w['year'],y=yr(w),type=w['type'],tagline=w['tagline'],rank=rank.get(w['id']),**({'ph':1} if w['placeholder'] else {}),traits=t,look=[l['id'] for l in w.get('lookalikes',[])],credit=[w['photo']['by'],w['photo']['licence'],w['photo']['url']] if w.get('photo') else None,hay=hay.lower()))
         json.dump(w,open(f'{OUT}/data/w/{w["slug"]}.json','w'),ensure_ascii=False)
     open(f'{OUT}/data/watches.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in idx)+'\n]')
     open(f'{OUT}/data/groups.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in G)+'\n]')

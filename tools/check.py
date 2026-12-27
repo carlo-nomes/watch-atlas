@@ -8,7 +8,13 @@ def check(n):
     E=[];d=f'{R}/watches/{n:03d}'
     try:w=json.load(open(f'{d}/watch.json'))
     except Exception as e:return [f'watch.json does not parse: {e}']
-    for f in('front.svg','back.svg','model.py'):
+    page=w.get('status')=='page'                                        # facts are done, the drawing is still to come: the site shows a placeholder
+    if page and not os.path.exists(f'{d}/refs.json'):E.append('missing refs.json (photo links for the drawing)')
+    elif page:
+        try:
+            if not json.load(open(f'{d}/refs.json')).get('front'):E.append('refs.json: no front photo')
+        except Exception as e:E.append(f'refs.json does not parse: {e}')
+    for f in() if page else('front.svg','back.svg','model.py'):
         if not os.path.exists(f'{d}/{f}'):E.append(f'missing {f}')
     if os.path.exists(f'{d}/turn.svg'):                                # the page shows turn.svg, so it must be made from the files as they are now
         from turn import stamp
@@ -23,7 +29,8 @@ def check(n):
     if not t.get('country'):E.append('traits.country missing')
     if any(c not in V['collections'] for c in w.get('collections',[])):E.append('collections: only words from vocab.json')
     P=w.get('parts',[]);at=[p for p in P if p.get('at')]
-    if len(at)<8:E.append(f'only {len(at)} parts have a position (at), need 8')
+    if page and len(P)<10:E.append(f'only {len(P)} parts, need 10')
+    if len(at)<8 and not page:E.append(f'only {len(at)} parts have a position (at), need 8')
     for p in at:
         if not(isinstance(p['at'],list) and len(p['at'])==2 and 0<=p['at'][0]<=200 and 0<=p['at'][1]<=280):E.append(f'part {p["name"]}: at must be [x,y] inside 200 x 280')
     if any(not p.get('text') for p in P):E.append('a part has no text')
@@ -56,7 +63,7 @@ def check(n):
                 if any(b in x.lower() for b in brand):E.append(f'{f} contains the name "{x.strip()}"')
     return E
 if __name__=='__main__':
-    draft=lambda n:json.load(open(f'{R}/watches/{n:03d}/watch.json')).get('status')=='draft'
+    draft=lambda n:json.load(open(f'{R}/watches/{n:03d}/watch.json')).get('status')=='draft' or 'dropped' in json.load(open(f'{R}/watches/{n:03d}/watch.json'))
     ns=[int(a) for a in sys.argv[1:]] or sorted(n for n in ids if not draft(n));bad=0   # without numbers: every watch that is not a draft
     for n in ns:
         E=check(n);bad+=bool(E);print(f'{n:03d}','ok' if not E else '\n    '+'\n    '.join(E))
