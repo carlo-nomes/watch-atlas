@@ -1,6 +1,5 @@
 {
  "id": 178,
- "status": "page",
  "slug": "glycine-airman",
  "brand": "Glycine",
  "model": "Airman",
@@ -39,90 +38,138 @@
   {
    "name": "Lugs",
    "text": "Four long straight steel lugs with a flat polished top. They stand almost parallel and get only slightly narrower towards a square end. A clear gap stays between case and strap.",
-   "at": null
+   "at": [
+    51,
+    62
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, flat, brushed steel ring that slopes down a little to the outside. Its edge has fine teeth.",
-   "at": null
+   "at": [
+    166,
+    130
+   ]
   },
   {
    "name": "Ring numbers",
    "text": "The even numbers 2 to 24 are cut into the ring in a rounded style, with a wedge between each pair that points to the centre. All are filled with glow paint that has aged to yellow-green. They stand with their feet to the centre.",
-   "at": null
+   "at": [
+    100,
+    73.4
+   ]
   },
   {
    "name": "Glass",
    "text": "A high domed plastic glass that mirrors the numerals at its edge.",
-   "at": null
+   "at": [
+    152,
+    113
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver-coloured with a light brushed finish. It has aged to a warm cream around the centre.",
-   "at": null
+   "at": [
+    120,
+    147
+   ]
   },
   {
    "name": "Hour numbers",
    "text": "Black numerals 1 to 24 near the edge, tall and narrow, with 24 at the top. All are turned so that their feet point to the centre in the upper half. In the lower half, from about 7 to 17, they are flipped so that they can be read upright.",
-   "at": null
+   "at": [
+    51,
+    140
+   ]
   },
   {
    "name": "Minute scale",
    "text": "Inside the hour numbers runs a circle of thin black minute lines with small black numbers from 5 to 60 on its inner side. The 15 is hidden by the date.",
-   "at": null
+   "at": [
+    112.6,
+    102.4
+   ]
   },
   {
    "name": "Glowing markers",
    "text": "On the minute scale stand small orange-brown bars at every five minutes, a triangle pointing down at 60 and one pointing up at 30, and a small round dot halfway between each pair.",
-   "at": null
+   "at": [
+    120.2,
+    105
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A short dark pencil hand with a fine needle tip and a long orange-brown strip. It ends well inside the minute scale and goes around once in 24 hours.",
-   "at": null
+   "at": [
+    84,
+    129.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, half as long again. Its tip reaches the hour numbers. Behind the centre it has a thin, pointed tail.",
-   "at": null
+   "at": [
+    122,
+    127.3
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A very thin dark needle.",
-   "at": null
+   "at": [
+    122,
+    159.8
+   ]
   },
   {
    "name": "Date",
    "text": "A small white window at 3 with a red number. A clear round magnifier is part of the glass above it and covers part of the 6.",
-   "at": null
+   "at": [
+    139.6,
+    140
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A bar stands for the maker name under 12, then AIRMAN, then a bar for the shop name. Below the centre stand AUTOMATIQUE and 23 RUBIS, and SWISS MADE at the very bottom.",
-   "at": null
+   "text": "Three bars under 12 stand for the names of the maker, the model and the shop that sold the watch. Below the centre stand AUTOMATIQUE and 23 RUBIS, and SWISS MADE at the very bottom.",
+   "at": [
+    100,
+    121.5
+   ]
   },
   {
    "name": "Crown at 3",
    "text": "A round ridged steel crown with a slightly domed end. It has no guards.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Crown at 4",
    "text": "A ridged crown of nearly the same size, set at an angle on a curved steel plate. Screwing it in presses the plate against the ring and locks it.",
-   "at": null
+   "at": [
+    176,
+    174.5
+   ]
   },
   {
    "name": "Band",
    "text": "Brown leather with a grainy surface and a row of thick beige thread across it. This strap is a later one.",
-   "at": null
+   "at": [
+    100,
+    43
+   ]
   }
  ],
  "views": {
-  "back": "A screw-down steel back in the shape of a flat nut: the edge has about ten straight sides that slope down. The brushed round middle carries PAT, the patent number 314 050 between two small crosses and a case number, all turned a quarter. Outside it lies the smooth ring of the case, and at the edge the teeth of the turning ring just show. From behind, both crowns are on the left.",
+  "back": "A screw-down steel back in the shape of a flat nut: the edge has about ten straight sides that slope down. The brushed round middle carries PAT, the patent number 314 050 between two small crosses and a case number (here a bar), all turned about a quarter. Outside it lies the smooth ring of the case, and at the edge the teeth of the turning ring just show. From behind, both crowns are on the left.",
   "side": "A straight-sided steel case with the toothed ring as a separate layer on top. The dome of the glass rises high above it. The lugs start near the middle of the wall and bend down slightly. On the right side the crown at 3 and the locking crown at 4 sit close together, the second one on its own small curved block.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -224,14 +271,14 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a straight photo of the drawn watch. Sides after two photos of the same watch, each turned to one side. No true side view was found.",
+  "front": "Drawn on 27 December 2026 from the straight dealer photo of the drawn watch and compared with it side by side. The ring is turned so that 24 stands at 12, and the seconds hand is moved off the date.",
+  "views": "Back after a straight photo of the drawn watch. Side and turned views worked out from two photos of the same watch, each turned to one side. No true side view was found, so the heights are estimates.",
   "facts": "Size, length and movement from the dealer. The story and the dates of the changes from Glycintennial, a site about old Glycine watches. Chronopedia agrees on 1953 and on the pin that stops the seconds hand.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The dealer calls the watch about 1954 to 1955 in the text and 1960s in the table. The tail on the minute hand and the magnifier point to March 1955 or later. The back shows a full patent number, while Glycintennial says that early ones only had a mark for a pending patent. So 1956 is possible too.",
-   "No source gave the thickness.",
+   "No source gave the thickness, so the height of case, ring and glass is an estimate.",
    "The leather strap is not original."
   ]
  }

@@ -1,0 +1,139 @@
+# Glycine Airman, first type, about 1955. Steel, 36 mm = 146 units. A true 24-hour watch: the hour hand goes round once a day.
+# Case and ring measured from the middle of the ring, dial and hands from the middle of the dial (the photo is taken a little from the side).
+watch: 178
+mm: 4.056
+colours: {steel: '#bdb7b3', light: '#d6d1cd', bright: '#ebe8e5', dark: '#8f8985', deep: '#56504d', ring: '#aea6a1', glow_ring: '#a3a45c', glow_edge: '#5d5e33', dial: '#e3dfd4', black: '#1c1b1b', glow: '#e3a765', hand: '#26221f', date: '#f3f0ea', red: '#b5202c', lens: '#ffffff', lens_edge: '#8f8b83', leather: '#8c6f52', leather_edge: '#5c4330', lining: '#7b4a28', thread: '#cbbb98', grain: '#6d523a', plate: '#8b8785', stamp: '#dcd9d6'}
+case:
+  from: &front "wannabuyawatch.com photo 49349 (straight front photo of the drawn watch, 5.96 pixels per unit)"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.6]
+  body: {r: 72, profile: [[-1.6, 10.8], [0, 12.4], [0, 27.4]]}
+  lug_gap: 81.6
+  lug_wall: 42
+  lug_inside: [[0, 40.6], [70, 40.6], [91.4, 41.6]]
+  lug_root: 42
+  lug_outside: [[42, 58.6], [48, 57.7], [60, 55.8], [75, 53.4], [86, 51.6], [91.4, 50.7]]
+  corner: .8
+  top: [[0, 25], [46, 25], [60, 23], [75, 18.6], [86, 13.6], [91.4, 10.6]]
+  below: [[0, 15.8], [46, 15.8], [60, 12], [75, 5.6], [86, -.6], [91.4, -4]]
+  back: {r: 64, profile: [[-10.4, 0], [-3, 4.6], [0, 6], [0, 11.8]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: &front_side "wannabuyawatch.com photo 49349 (straight front photo); height from photo 49349proR (turned to the crown side)"
+  angle: 90
+  z: 19
+  shape: round
+  profile: [[69, 7], [73.6, 7], [73.7, 10.6], [74.4, 11.2], [80.4, 11.2], [81.8, 10.2], [82.9, 8]]
+  ridges: {count: 15, inner: 73.8, outer: 80, width: 1}
+  cap_ring: none
+  fill: steel
+  cap: light
+- from: *front_side
+  angle: 114.7
+  shape: round
+  z: 18
+  profile: [[74, 5.4], [79.8, 5.4], [79.9, 10], [80.5, 10.6], [86.4, 10.6], [87.8, 9.6], [88.8, 7.6]]
+  ridges: {count: 14, inner: 80, outer: 86.2, width: 1}
+  cap_ring: none
+  fill: steel
+  cap: light
+band:
+  from: "wannabuyawatch.com photo 49349 (straight front photo); curve and thickness estimated from photos 49349proR and 49349proL"
+  kind: leather
+  joins: pins
+  start: 76.6
+  gap: 7.3
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 1.7]
+  thickness: 8
+  curve: [[76.6, 6.6], [78.4, 10.4], [83, 12], [91, 9], [101, 1.6], [112, -9], [124, -23], [142, -48]]
+  half: [[76.6, 40.2], [92, 40.2], [146, 38.6]]
+  grain: none
+  stitching: {inset: 0, start: 103.6, colour: thread, width: 4.8, dash: 12.6 .9, across: only}
+ring:
+  from: *front
+  layers:
+  - {r: 73, fill: ring, line: [ink, 1.3]}
+  - {r: 61.6, fill: deep, line: [ink, .9]}
+  - {r: 59.8, fill: bright, line: [deep, .5]}
+  edge: {count: 180, from: 71.6, to: 73.6, width: .9, fill: deep}
+  scale:
+  - {count: 12, first: 15, shape: points, points: [[-2.4, 70.2], [2.4, 70.2], [.9, 62.8], [-.9, 62.8]], fill: glow_ring, line: [glow_edge, .5]}
+  screws: none
+dial:
+  from: *front
+  layers:
+  - {r: 58.2, fill: dial, line: [deep, .8]}
+  patterns: none
+track:
+  from: *front
+  circles: none
+  marks:
+  - {minutes: [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 26, 27, 28, 29, 31, 32, 33, 34, 36, 37, 38, 39, 41, 42, 43, 44, 46, 47, 48, 49, 51, 52, 53, 54, 56, 57, 58, 59], shape: bar, ends: square, from: 38.8, to: 40.8, width: .4, fill: black, line: none}
+  - {count: 12, first: 15, shape: dot, at: 40.4, size: 1.2, fill: glow, line: [black, .35]}
+  - {labels: [[0, 60], [30, 5], [60, 10], [120, 20], [150, 25], [180, 30], [210, 35], [240, 40], [270, 45], [300, 50], [330, 55]], shape: numeral, style: sans, at: 31.4, height: 2.7, width: 5.9, weight: normal, stroke: 0, facing: readable, fill: black}
+  - {labels: [[0, 24], [15, 1], [30, 2], [45, 3], [60, 4], [75, 5], [90, 6], [105, 7], [120, 8], [135, 9], [150, 10], [165, 11], [180, 12], [195, 13], [210, 14], [225, 15], [240, 16], [255, 17], [270, 18], [285, 19], [300, 20], [315, 21], [330, 22], [345, 23]], shape: numeral, style: sans, at: 49, height: 8.2, width: 9.1, weight: normal, stroke: 0, facing: readable, fill: black}
+markers:
+  from: *front
+  each: {shape: bar, ends: square, from: 36.2, to: 43.8, width: 2.5, fill: glow, line: [black, .45]}
+  except:
+    3: none
+    12: &tri {shape: points, points: [[-4, 39.4], [4, 39.4], [0, 33.4]], fill: glow, line: [black, .45]}
+    6: *tri
+windows:
+  from: *front
+  list:
+  - {shows: date, centre: [39.8, 0], turn: 0, shape: rectangle, width: 12.6, height: 9.4, corner: .3, fill: date, line: [lens_edge, .5], frame: [{grow: 1.2, fill: bright, line: [dark, .5]}], text: [{value: 12, height: 6.3, width: 8.8, style: serif, weight: bold, fill: red}]}
+magnifier: {from: *front, centre: [39.6, 0], width: 20.4, height: 20.4, corner: 10.2, fill: lens, opacity: .12, line: [lens_edge, .9]}
+lettering:
+  from: *front
+  lines:
+  - {kind: bar, x: 0, y: -22.8, width: 24, height: 2.7, fill: black}
+  - {kind: bar, x: 0, y: -18.5, width: 17, height: 2, fill: black}
+  - {kind: bar, x: 0, y: -13.1, width: 21, height: 2.3, fill: black}
+  - {kind: text, text: AUTOMATIQUE, x: 0, y: 17.2, width: 24.8, height: 2.1, style: sans, weight: normal, fill: black}
+  - {kind: text, text: 23 RUBIS, x: 0, y: 20.9, width: 20.6, height: 2.5, style: sans, weight: normal, fill: black}
+  - {kind: around, text: SWISS MADE, r: 56, a0: 189, a1: 171, height: 1.5, style: sans, weight: normal, facing: in, fill: black}
+hands:
+  from: "wannabuyawatch.com photo 49349 (straight front photo); length of the minute hand checked on photos 49349proR and 49349proL"
+  time: 20:10                # shown as 20:10 on a 24-hour dial
+  seconds: 22
+  order: [zone, minute, second]
+  # The hour hand of a 24-hour watch. `hour` turns twice a day, so its true angle is given here: 20 hours and 10 minutes = 302.5 degrees.
+  zone: {angle: 302.5, shape: points, curved: false, points: [[2, 1], [5, 1], [7.2, 2.1], [25.4, 2.1], [28.4, .45], [35.8, .12]], fill: hand, line: [ink, .3], strip: {points: [[7.6, 1.25], [24.6, 1.25], [26.6, .4]], fill: glow}}
+  minute: {shape: points, curved: false, points: [[-22, .1], [-6, 1.2], [2, 1], [5, 1], [7.2, 2], [34.8, 2], [37.8, .45], [47.4, .12]], fill: hand, line: [ink, .3], strip: {points: [[7.6, 1.15], [34, 1.15], [36, .4]], fill: glow}}
+  second: {shape: points, curved: false, points: [[0, .5], [30, .35], [46.6, .12]], fill: hand, line: [ink, .2]}
+  hub:
+  - {r: 4.4, fill: hand, line: [ink, .4]}
+  - {r: 3.4, fill: hand, line: [light, .7]}
+  - {r: 1, fill: dark, line: [ink, .4]}
+heights:
+  from: "estimated from photos 49349proR and 49349proL of wannabuyawatch.com, both turned by about 32 degrees; no source gives the thickness"
+  ring: {r: 73, profile: [[-1.4, 27.4], [0, 28.4], [0, 32.6], [-1, 33.4]], teeth: 180, fill: steel, cap: ring, face: [[59.8, 35.4], [61.6, 35.6], [73, 33.4]]}
+  dial: 33.8
+  magnifier: 40.5
+  glass: {r: 59.6, profile: [[0, 35.2], [0, 38.4], [-2.4, 41.4], [-8, 43.8], [-20, 45.8], [-38, 46.8]]}
+custom:
+- {after: crowns, z: case, from: *front, svg: '<path d="M176.8 155.6L175.8 160.0L174.5 164.4L173.0 168.7L171.2 172.8L169.2 176.9L166.9 180.8L164.5 184.6L161.8 188.3L152.0 180.6L154.3 177.6L156.3 174.4L158.2 171.0L159.9 167.6L161.4 164.1L162.7 160.5L163.8 156.9L164.7 153.2Z" fill="#8b8785" stroke="#15171c" stroke-width="1.4" stroke-linejoin="round"/>'}      # curved plate of the crown at 4; model.py makes it solid
+- {after: ring, z: ring, from: *front, svg: '<g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M94.7 71.8L95.4 70.7L96.9 70.4L98.5 70.8L99.0 72.0L98.3 73.3L96.2 74.8L94.5 76.4L99.3 76.4M104.2 76.4L104.2 70.4L100.7 74.6L105.5 74.6M132.1 79.8L133.4 79.3L134.8 79.7L136.0 80.9L135.9 82.2L134.5 82.9L132.0 83.1L129.8 83.8L133.8 86.1M155.6 109.2L160.8 106.2L155.5 105.3L157.8 109.3M169.3 141.7L169.2 140.0L167.8 138.4L165.6 137.8L164.0 138.5L163.6 140.0L164.1 141.6L165.4 142.1L166.6 141.4L167.0 140.0L166.5 138.5L165.6 137.8M157.9 173.4L159.2 172.3L160.2 172.6L160.6 173.8L160.3 174.8L159.6 175.6L158.3 175.8L157.5 175.1L157.9 173.4L158.1 171.4L157.4 170.5L156.0 170.8L155.1 171.8L154.7 173.1L155.2 174.5L156.2 174.6L157.9 173.4M138.0 197.2L137.2 198.9L134.2 193.7M132.1 201.8L130.2 202.3L128.6 200.4L127.8 198.1L129.1 196.6L131.0 196.2L132.7 198.1L133.4 200.4L132.1 201.8M104.3 208.5L102.7 209.6L102.7 203.6M99.1 208.2L98.4 209.3L96.9 209.6L95.3 209.2L94.8 208.0L95.5 206.7L97.6 205.2L99.3 203.6L94.5 203.6M69.5 201.5L67.6 201.7L70.6 196.5M64.6 193.0L61.6 198.2L66.7 196.2L62.6 193.9M42.8 178.0L41.1 177.2L46.3 174.2M37.5 170.5L38.5 171.9L40.6 172.7L42.7 172.1L43.7 170.6L43.4 169.1L42.1 168.0L40.8 168.2L40.1 169.5L40.4 170.8L41.6 171.8L42.7 172.1M31.5 144.3L30.4 142.7L36.4 142.7M33.2 136.9L32.6 138.5L31.6 138.8L30.6 137.9L30.4 136.9L30.6 135.9L31.6 135.0L32.6 135.3L33.2 136.9L34.0 138.8L35.0 139.1L36.1 138.3L36.4 136.9L36.1 135.5L35.0 134.7L34.0 135.0L33.2 136.9M38.3 110.5L37.6 109.4L38.2 107.9L39.4 106.6L40.6 106.9L41.3 108.2L41.6 110.7L42.2 112.9L44.5 108.8M41.3 102.5L42.7 101.2L45.0 102.0L46.9 103.6L46.5 105.5L45.0 106.8L42.7 106.1L40.8 104.4L41.3 102.5M61.3 83.6L61.3 82.2L62.5 81.3L64.2 80.8L65.1 81.6L65.1 83.1L64.1 85.5L63.5 87.6L67.6 85.3M66.6 80.5L66.8 79.1L67.9 78.2L69.5 77.7L70.5 78.5L70.6 80.0L69.4 82.4L68.8 84.5L72.9 82.2" stroke="#5d5e33" stroke-width="2.3"/><path d="M94.7 71.8L95.4 70.7L96.9 70.4L98.5 70.8L99.0 72.0L98.3 73.3L96.2 74.8L94.5 76.4L99.3 76.4M104.2 76.4L104.2 70.4L100.7 74.6L105.5 74.6M132.1 79.8L133.4 79.3L134.8 79.7L136.0 80.9L135.9 82.2L134.5 82.9L132.0 83.1L129.8 83.8L133.8 86.1M155.6 109.2L160.8 106.2L155.5 105.3L157.8 109.3M169.3 141.7L169.2 140.0L167.8 138.4L165.6 137.8L164.0 138.5L163.6 140.0L164.1 141.6L165.4 142.1L166.6 141.4L167.0 140.0L166.5 138.5L165.6 137.8M157.9 173.4L159.2 172.3L160.2 172.6L160.6 173.8L160.3 174.8L159.6 175.6L158.3 175.8L157.5 175.1L157.9 173.4L158.1 171.4L157.4 170.5L156.0 170.8L155.1 171.8L154.7 173.1L155.2 174.5L156.2 174.6L157.9 173.4M138.0 197.2L137.2 198.9L134.2 193.7M132.1 201.8L130.2 202.3L128.6 200.4L127.8 198.1L129.1 196.6L131.0 196.2L132.7 198.1L133.4 200.4L132.1 201.8M104.3 208.5L102.7 209.6L102.7 203.6M99.1 208.2L98.4 209.3L96.9 209.6L95.3 209.2L94.8 208.0L95.5 206.7L97.6 205.2L99.3 203.6L94.5 203.6M69.5 201.5L67.6 201.7L70.6 196.5M64.6 193.0L61.6 198.2L66.7 196.2L62.6 193.9M42.8 178.0L41.1 177.2L46.3 174.2M37.5 170.5L38.5 171.9L40.6 172.7L42.7 172.1L43.7 170.6L43.4 169.1L42.1 168.0L40.8 168.2L40.1 169.5L40.4 170.8L41.6 171.8L42.7 172.1M31.5 144.3L30.4 142.7L36.4 142.7M33.2 136.9L32.6 138.5L31.6 138.8L30.6 137.9L30.4 136.9L30.6 135.9L31.6 135.0L32.6 135.3L33.2 136.9L34.0 138.8L35.0 139.1L36.1 138.3L36.4 136.9L36.1 135.5L35.0 134.7L34.0 135.0L33.2 136.9M38.3 110.5L37.6 109.4L38.2 107.9L39.4 106.6L40.6 106.9L41.3 108.2L41.6 110.7L42.2 112.9L44.5 108.8M41.3 102.5L42.7 101.2L45.0 102.0L46.9 103.6L46.5 105.5L45.0 106.8L42.7 106.1L40.8 104.4L41.3 102.5M61.3 83.6L61.3 82.2L62.5 81.3L64.2 80.8L65.1 81.6L65.1 83.1L64.1 85.5L63.5 87.6L67.6 85.3M66.6 80.5L66.8 79.1L67.9 78.2L69.5 77.7L70.5 78.5L70.6 80.0L69.4 82.4L68.8 84.5L72.9 82.2" stroke="#a3a45c" stroke-width="1.4"/></g>'}
+- {after: band, z: band, from: *front, svg: '<path d="M81.0 233.7l-1.4 -0.2M130.1 264.1l0.9 0.6M82.8 272.2l-1.0 -0.3M109.1 13.8l0.0 -0.6M98.1 272.5l-1.6 -0.4M114.8 16.7l-0.2 -0.4M96.5 225.8l-1.3 -0.1M135.8 46.7l-1.4 0.7M109.7 21.3l0.4 -0.5M87.3 233.5l-1.2 0.8M84.9 268.9l0.8 0.8M65.3 27.4l1.2 0.7M113.0 253.7l-0.7 -0.4M107.1 226.3l-0.1 -0.2M121.9 49.1l-0.2 -0.5M68.3 234.0l0.3 0.1M106.0 28.3l0.9 -0.2M135.1 18.8l-1.5 -0.1M81.9 44.2l-1.5 -0.4M101.8 255.9l-1.4 0.8M104.7 41.7l-0.0 -0.7M79.2 267.7l1.0 0.1M111.1 20.2l-1.4 0.8M133.2 220.8l0.9 -0.4M125.7 261.9l0.8 0.8M79.7 252.7l-1.2 0.6M120.4 230.5l-1.1 0.2M122.9 42.6l-1.5 0.2M99.2 27.8l-1.3 0.7M129.2 44.1l1.5 -0.1M78.8 9.2l-1.3 -0.7M108.7 19.0l-1.4 0.7M78.1 42.3l1.0 -0.6M126.9 257.8l-0.8 0.9M64.4 220.1l-0.0 0.4M98.9 260.3l-0.5 0.5M135.0 266.3l0.1 0.7M120.3 16.8l0.4 -0.1M74.1 21.8l-1.3 -0.6M122.2 225.4l0.2 -0.3M108.7 221.5l-0.5 -0.2M76.6 231.5l1.0 0.6M132.6 223.5l0.8 0.8M72.4 9.6l1.1 0.3M127.4 269.1l-0.4 0.4M102.7 20.0l1.5 -0.3M95.6 274.9l0.6 0.2M90.2 48.2l-0.1 0.8M109.4 48.5l0.8 -0.0M110.1 43.0l1.4 -0.8M73.6 271.7l-1.5 -0.5M118.1 220.6l-0.7 0.7M110.3 233.9l1.2 0.4M104.3 264.6l-1.1 0.6M98.9 252.9l0.0 0.1M85.8 20.4l1.5 -0.4M112.7 41.8l-1.2 0.2M65.1 230.5l1.2 -0.1M116.7 53.6l-1.3 0.2M129.6 7.0l0.3 -0.8M109.5 7.9l0.9 -0.0M124.0 236.9l0.5 0.4M107.5 41.2l-1.0 -0.8M101.4 268.3l0.9 0.7M114.2 229.6l-1.4 -0.5M83.7 236.9l-0.1 -0.6M89.9 23.1l0.4 -0.2M76.4 9.4l0.2 -0.4M78.9 25.6l1.2 0.8M83.9 4.2l-0.6 0.2M82.4 255.9l0.6 0.3M108.1 58.4l0.4 0.4M131.3 5.3l0.8 0.3M64.6 223.2l-1.2 0.8" stroke="#6d523a" stroke-width="1" stroke-linecap="round" fill="none"/>'}
+back:
+  from: wannabuyawatch.com photo 49349back (straight back photo of the drawn watch)
+  strap: {fold: 17, stitching: none}
+  items:
+  - {kind: shape, points: [[-76.8, 15.6], [-75.8, 20.0], [-74.5, 24.4], [-73.0, 28.7], [-71.2, 32.8], [-69.2, 36.9], [-66.9, 40.8], [-64.5, 44.6], [-61.8, 48.3], [-52.0, 40.6], [-54.3, 37.6], [-56.3, 34.4], [-58.2, 31.0], [-59.9, 27.6], [-61.4, 24.1], [-62.7, 20.5], [-63.8, 16.9], [-64.7, 13.2]], fill: plate, line: [ink, 1.4]}
+  - {kind: shape, r: 72.4, fill: steel, line: [ink, .8]}
+  - {kind: teeth, count: 180, from: 71.4, to: 73.6, width: .9, colour: deep}
+  - {kind: shape, r: 71.4, fill: light, line: [ink, 1]}
+  - {kind: shape, r: 65, fill: dark, line: [ink, 1.2]}
+  - {kind: shape, points: [[28.63, -54.77], [55.35, -27.48], [60.93, 10.31], [43.24, 44.15], [9.03, 61.14], [-28.63, 54.77], [-55.35, 27.48], [-60.93, -10.31], [-43.24, -44.15], [-9.03, -61.14]], fill: bright, line: [ink, 1]}
+  - {kind: shape, r: 52.6, fill: plate, line: [deep, .9]}
+  - {kind: text, text: PAT., x: -12.6, y: .6, turn: 82, height: 5.6, width: 13.4, style: sans, weight: normal, fill: stamp}
+  - {kind: text, text: 314 050, x: -25.4, y: 3.6, turn: 82, height: 6.4, width: 38, style: sans, weight: normal, fill: stamp}
+  - {kind: shape, points: [[-26.5, -23.0], [-26.3, -21.4], [-28.1, -21.1], [-27.8, -19.3], [-29.4, -19.1], [-29.7, -20.9], [-31.5, -20.6], [-31.7, -22.2], [-29.9, -22.5], [-30.2, -24.3], [-28.6, -24.5], [-28.3, -22.7]], fill: stamp, line: none}
+  - {kind: shape, points: [[-18.5, 27.4], [-18.3, 29.0], [-20.1, 29.3], [-19.8, 31.1], [-21.4, 31.3], [-21.7, 29.5], [-23.5, 29.8], [-23.7, 28.2], [-21.9, 27.9], [-22.2, 26.1], [-20.6, 25.9], [-20.3, 27.7]], fill: stamp, line: none}
+  - {kind: bar, x: -35, y: 3, turn: 82, width: 38, height: 2.4, fill: stamp}
+  - {kind: shape, points: [[-39, 101.4], [39, 101.4], [39, 106], [-39, 106]], fill: thread, line: none}
+  - {kind: shape, points: [[-39, -101.4], [39, -101.4], [39, -106], [-39, -106]], fill: thread, line: none}

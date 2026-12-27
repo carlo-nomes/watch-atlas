@@ -27,7 +27,7 @@ with sync_playwright() as p:
     if P.get('back'):rows.append([cut(P['back'],98),draw('back.svg',2,42,196,196,S)])
     if P.get('side'):
         L=[]
-        for f in P['side'][:2]:
+        for f in P['side'][:1]:
             im=Image.open(f if isinstance(f,str) else f['photo']).convert('RGB');im.thumbnail((S,S));L.append(im)
         rows.append(L+[draw('sheet.svg',0,0,420,400,S)])
     b.close()

@@ -1,6 +1,5 @@
 {
  "id": 182,
- "status": "page",
  "slug": "doxa-sub-200-t-graph",
  "brand": "Doxa",
  "model": "SUB 200 T.Graph",
@@ -32,92 +31,146 @@
   {
    "name": "Case",
    "text": "A wide cushion-shaped steel case with rounded left and right sides and a flat cut at the top and bottom. The top is brushed, and a bevel runs along the sides.",
-   "at": null
+   "at": [
+    34,
+    165
+   ]
   },
   {
    "name": "Ring",
    "text": "A flat steel ring that covers most of the case. Its edge has groups of fine teeth with wide smooth notches between them, so the outline looks wavy.",
-   "at": null
+   "at": [
+    41.5,
+    161
+   ]
   },
   {
    "name": "Depth figures",
    "text": "On the outer row stands a round orange-red dot at 12, then FT, then clockwise 190, 150, 140, 130, 120, 110, 100, 90, 80, 70 and 60, all in orange-red with the feet to the centre.",
-   "at": null
+   "at": [
+    161,
+    140
+   ]
   },
   {
    "name": "Minute figures",
    "text": "Inside a thin black circle stand black figures from 5 to 55 in steps of five, each between two short lines, with lines for the other minutes. A cream glowing dot sits at 12.",
-   "at": null
+   "at": [
+    100,
+    193.4
+   ]
   },
   {
    "name": "Glass",
    "text": "Set lower than the ring, so the steel edge around the dial is clearly visible.",
-   "at": null
+   "at": [
+    148,
+    146
+   ]
   },
   {
    "name": "Dial",
    "text": "Bright, even orange.",
-   "at": null
+   "at": [
+    100,
+    121
+   ]
   },
   {
    "name": "Minute scale",
    "text": "Thin dark lines around the edge with fine steps for parts of a minute, and small dark numbers at every five.",
-   "at": null
+   "at": [
+    56.4,
+    140
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Black blocks with a cream strip along the middle at 12, 1, 2, 4, 5, 7, 8, 10 and 11. The small dials replace 3 and 9 and the date replaces most of 6. All point to the centre.",
-   "at": null
+   "at": [
+    82.3,
+    109.3
+   ]
   },
   {
    "name": "Small dial at 9",
    "text": "A white circle in a wide black ring with thin white lines. It carries 60, 15, 30 and 45. A short orange hand with a small open frame near its end shows the seconds.",
-   "at": null
+   "at": [
+    73.5,
+    133
+   ]
   },
   {
    "name": "Small dial at 3",
    "text": "A white circle of the same size with 10 and 20 in black. Its ring has black blocks and yellow blocks in turn. An orange-red hand with an arrow tip counts up to 30 minutes.",
-   "at": null
+   "at": [
+    126.5,
+    146
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A narrow black hand, very short, that ends near the edge of the small dials. It has a short cream strip and a blunt point.",
-   "at": null
+   "at": [
+    87,
+    130.9
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A broad black hand with a blunt pointed tip and a wide cream field in its outer half. It reaches the minute scale.",
-   "at": null
+   "at": [
+    119,
+    129
+   ]
   },
   {
    "name": "Stopwatch hand",
    "text": "A thin black needle that carries a large triangle at its end, cream with a black outline, pointing outwards. A small black square sits in the centre.",
-   "at": null
+   "at": [
+    84,
+    154
+   ]
   },
   {
    "name": "Date",
    "text": "An upright cream window at 6 in a thin black frame with a large black number.",
-   "at": null
+   "at": [
+    100,
+    176.4
+   ]
   },
   {
    "name": "Lettering",
-   "text": "At the upper left a bar for the maker name with T. GRAPH below it. At the lower right SUB. 200 and professional in thin letters. SWISS T and < 25 MC stand beside the date.",
-   "at": null
+   "text": "At the upper left two bars stand for the names of the maker and the model. At the lower right two more bars stand for the rest of the model name, the last one long and thin. SWISS T and < 25 MC stand beside the date.",
+   "at": [
+    86.3,
+    121.4
+   ]
   },
   {
    "name": "Crown and pushers",
    "text": "A ridged steel crown at 3 and two smooth round pushers at 2 and 4. The pushers stick out of the bevelled side at an angle.",
-   "at": null
+   "at": [
+    181,
+    140
+   ]
   },
   {
    "name": "Bracelet",
    "text": "Steel, with a wide half-round link at each side and five rows of long shiny beads between them, set like bricks. It gets narrower downwards.",
-   "at": null
+   "at": [
+    73,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "A flat brushed end piece with a curved inner edge fills the opening in the case at the top and bottom. The first row of beads is hooked into it.",
-   "at": null
+   "at": [
+    84,
+    69
+   ]
   }
  ],
  "views": {
@@ -230,16 +283,16 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Side after a straight photo of the crown side of the drawn watch. Back after a photo of a black Sharkhunter of the same model, turned and slightly tilted.",
+  "front": "Drawn on 27 December 2026 from the straight dealer photo of the drawn watch and compared with it side by side. That photo looks at the watch slightly from one end, so the lengths from 12 to 6 were averaged over both ends and checked on a sharp turned photo.",
+  "views": "Side after a straight photo of the crown side of the drawn watch. Back after a photo of a black Sharkhunter of the same model, turned and slightly tilted. The depth of the dial below the ring was measured on one turned photo.",
   "facts": "Checked against close photos of the drawn watch. Reference and size from Analog:Shift. The movement from SJX, Chronopedia and an auction listing. The year 1969 from three sources. The number made from Chronopedia.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The width is given as 42, 43 and 44 mm.",
    "How many were made is not known. Chronopedia speaks of hundreds, Hairspring of 300 with an orange dial.",
    "The back was seen on a Sharkhunter, not on an orange one.",
-   "No source gave the thickness or the depth rating of the first version. The re-edition is rated for 200 metres.",
+   "No source gave the thickness or the depth rating of the first version. On the side photo it measures about 15 mm. The re-edition is rated for 200 metres.",
    "No sale of an old T.Graph with a public price was found. The price rests on one asking price from about 2019."
   ]
  }
