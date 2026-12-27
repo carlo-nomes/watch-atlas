@@ -224,6 +224,18 @@
   {
    "id": 27,
    "differs": "The Portugieser is much larger and has two small dials and a date."
+  },
+  {
+   "id": 126,
+   "differs": "The Altiplano has only thin black lines, no numerals, black hands and no small seconds dial."
+  },
+  {
+   "id": 129,
+   "differs": "The Marlin also has numerals at the even hours, but they are curved and bold. Its dial shines in rays, its three hands are black and all start at the centre."
+  },
+  {
+   "id": 146,
+   "differs": "The Orion has no numerals at all, only thin gold lines. Its case is rounded, with long lugs that taper and curve down."
   }
  ],
  "price": {

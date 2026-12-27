@@ -229,6 +229,14 @@
     {
       "id": 128,
       "differs": "The Lunar Pilot also has three small dials on black, but its speed scale is inside the glass, its buttons are two long flat bars and it has a small tilted date."
+    },
+    {
+      "id": 172,
+      "differs": "The Sherpa Graph has three silver small dials, a bare steel rim and a silver speed scale under the glass."
+    },
+    {
+      "id": 186,
+      "differs": "The Wittnauer 242T has a plain steel ring, dots instead of bars, numbers from 10 to 100 around the dial and a round disc on the stopwatch hand."
     }
   ],
   "price": {

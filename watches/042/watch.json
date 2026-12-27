@@ -219,6 +219,26 @@
   {
    "id": 6,
    "differs": "The Daytona has three small dials and a fixed ring with a speed scale, not a minute scale."
+  },
+  {
+   "id": 131,
+   "differs": "The Sinn 103 has three small black dials, day and date at 3 and large numerals."
+  },
+  {
+   "id": 172,
+   "differs": "The Sherpa Graph has three small dials, not two, and a smooth fixed steel rim. A silver speed scale lies under the glass."
+  },
+  {
+   "id": 173,
+   "differs": "The Chronomaster Aviator Sea Diver has two black small dials, a bright red sector in the one at 3 and a fat arrowhead for the hour hand."
+  },
+  {
+   "id": 177,
+   "differs": "The Aquastar Deepstar has one large pale small dial at 3 and only a loose white hand at 9. Its ring is bare steel with two rows of black figures."
+  },
+  {
+   "id": 193,
+   "differs": "The Hanhart has a ridged steel ring without a scale, large numerals almost all around and black small dials."
   }
  ],
  "price": {

@@ -166,7 +166,7 @@
    "src": 4
   }
  },
- "story": "Walter Storz started Stowa in 1927. In the Second World War it was one of five makers of the huge observer's watches for the German air force. Watchmaker Jörg Schauer took over the brand in 1996. A year later, for its seventieth birthday, a new 40 mm pilot's watch came out, and Stowa says it is still made in almost the same form. The dial follows the first wartime layout, called Type A: hours 1 to 11, a triangle with two dots and no name, since the old ones had none on the dial either. Buyers can choose hand-wound or automatic, 36 or 40 mm, and also the later Type B dial with large minutes. Schauer sold the watches directly for many years. Since 2021 Stowa has belonged to the Tempus Arte group.",
+ "story": "Walter Storz started Stowa in 1927. In the Second World War it was one of five makers of the huge observer's watches for the German air force. Watchmaker Jörg Schauer took over the brand in 1996. A year later, for its seventieth birthday, a new 40 mm pilot's watch came out in a run of 70. Stowa says the model is still made in almost the same form. The dial follows the first wartime layout, called Type A: hours 1 to 11, a triangle with two dots and no name, since the old ones had none on the dial either. Buyers can choose hand-wound or automatic, 36 or 40 mm, and also the later Type B dial with large minutes. Schauer sold the watches directly for many years. Since 2021 Stowa has belonged to the Tempus Arte group.",
  "lookalikes": [
   {
    "id": 194,
@@ -178,7 +178,7 @@
   },
   {
    "id": 43,
-   "differs": "The Mark 11 has a triangle without dots, pale blocks at 3, 6 and 9, a blunt hour hand and a small flat crown."
+   "differs": "The Mark 11 has a triangle without dots, pale blocks at 3, 6 and 9, a blunt hour hand and a flatter ridged crown close to the case."
   },
   {
    "id": 197,
@@ -192,9 +192,9 @@
   "Archimede Pilot 39"
  ],
  "price": {
-  "range": "about €1,130 to €1,310",
-  "covers": "New from the maker, depending on the movement, as listed in December 2026. The amounts may be without German sales tax. The hand-wound one cost €950 in 2017.",
-  "link": "https://www.stowa.de/flieger-classic-series",
+  "range": "about €1,350 to €1,560",
+  "covers": "New from the maker, depending on the movement, in December 2026. The site shows €1,134 to €1,311 without sales tax. The range here adds 19 percent German tax. The hand-wound one cost €950 in 2017.",
+  "link": "https://www.stowa.de/flieger-classic-40",
   "date": "2026-12",
   "estimate": true
  },
@@ -219,19 +219,26 @@
   {
    "title": "Stowa: Flieger Classic series, current models and prices",
    "url": "https://www.stowa.de/flieger-classic-series"
+  },
+  {
+   "title": "Stowa: Flieger Classic 40, product page with price and engraving choices",
+   "url": "https://www.stowa.de/flieger-classic-40"
+  },
+  {
+   "title": "Wikipedia: Stowa, with the years of ownership and direct sales",
+   "url": "https://en.wikipedia.org/wiki/Stowa"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after Fratello's photo of the drawn watch. The side is worked out from angled front photos and the listed thickness, as no side photo was found.",
-  "facts": "History from Stowa's own page. Movement and price in 2017 from Fratello. Sizes from Kibble Watches and Worn & Wound.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "History from Stowa's own page, ownership also on Wikipedia. Movement, 42 hours and price in 2017 from Fratello. Sizes from Kibble Watches and Worn & Wound. Current price from Stowa's product page.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "Stowa says the first watch of 1997 had a hand-wound Unitas movement and that 70 were made. Fratello says it was automatic.",
+   "Stowa says the first watch of 1997 had a hand-wound Unitas movement and that 70 were made. Fratello says it was automatic. The maker is followed here.",
    "The name is now also written Flieger Classic.",
-   "The front photos are tilted. The closest is seen from the lower edge.",
-   "The listed prices look like prices without German sales tax, although the page says tax is included."
+   "The front photos are tilted. The closest is seen from the lower edge."
   ]
  }
 }

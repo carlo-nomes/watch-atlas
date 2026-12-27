@@ -230,6 +230,14 @@
     {
       "id": 89,
       "differs": "The Max Bill also has a domed glass, but its hands are plain lines, its numerals are 1 to 12 in thin Arabic figures, and its rim is very thin."
+    },
+    {
+      "id": 129,
+      "differs": "The Marlin is only 34 mm wide, with curved numerals, black hands and no date."
+    },
+    {
+      "id": 196,
+      "differs": "The Meister is much smaller, 34 mm, with raised gold-coloured numerals in ordinary figures, gold hands and no date."
     }
   ],
   "also_similar": [

@@ -218,6 +218,18 @@
   {
    "id": 16,
    "differs": "The Breitling Navitimer has three small dials and a dense slide rule scale around the dial."
+  },
+  {
+   "id": 131,
+   "differs": "The Sinn 103 has three small dials of about the same size, day and date at 3 and a black ring with minute numbers."
+  },
+  {
+   "id": 187,
+   "differs": "The Lemania has only one button, at 2, a flat ribbed crown, two equal small dials and a broad arrow under the centre."
+  },
+  {
+   "id": 193,
+   "differs": "The Hanhart has a ridged ring with one red mark, two equal small dials and a flat ribbed crown."
   }
  ],
  "price": {

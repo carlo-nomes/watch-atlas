@@ -215,6 +215,22 @@
     {
       "id": 143,
       "differs": "The Bambino also has a domed glass, but with Roman numerals, blue pointed hands, a wider steel rim and longer lugs."
+    },
+    {
+      "id": 129,
+      "differs": "The Marlin has numerals only at the even hours, with bars between them, on a silver dial with rays and no ring of minute numbers."
+    },
+    {
+      "id": 146,
+      "differs": "The Orion has thin gold lines and no numerals, fine blue hands and a small seconds dial below the centre."
+    },
+    {
+      "id": 196,
+      "differs": "The Meister has raised gold-coloured numerals at the even hours only, and gold hands shaped like long triangles."
+    },
+    {
+      "id": 199,
+      "differs": "The Braun has a black ring on a flat steel plate with straight sides, and a yellow seconds hand."
     }
   ],
   "price": {

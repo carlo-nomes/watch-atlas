@@ -222,6 +222,14 @@
   {
    "id": 200,
    "differs": "The Porsche Design has the same places for the small dials and the day and date, but it is black all over, with a red stopwatch hand, no hour numerals and a speed scale instead of a turning ring."
+  },
+  {
+   "id": 173,
+   "differs": "The Chronomaster Aviator Sea Diver has two small dials instead of three, a red sector in the one at 3, an arrow hour hand and no day or date."
+  },
+  {
+   "id": 193,
+   "differs": "The Hanhart has a plain ridged ring with one red mark, only two small dials and no day or date."
   }
  ],
  "also_similar": [

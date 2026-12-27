@@ -249,6 +249,18 @@
     {
       "id": 118,
       "differs": "The Khaki Navy Frogman has a similar arrow hour hand, but its dial is black with a big 12, and a large cap on an arm covers its crown."
+    },
+    {
+      "id": 176,
+      "differs": "The Squale 1521 has a flat blue ring with 10 to 50, an orange minute hand, round dots on the dial and its crown at 4."
+    },
+    {
+      "id": 183,
+      "differs": "The Alpiner 4 has a flat steel ring with black numbers and a red triangle, a red 4 in a circle on the dial and a brown leather strap."
+    },
+    {
+      "id": 188,
+      "differs": "The Yema has a black ring that a steel bracket locks beside the crown, pointed crown guards, and the arrow on the minute hand instead of the hour hand."
     }
   ],
   "also_similar": [

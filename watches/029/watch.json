@@ -224,6 +224,14 @@
   {
    "id": 54,
    "differs": "The first Grand Seiko has all its hands in the centre of a plain silver-white dial, with no date and no small dials."
+  },
+  {
+   "id": 130,
+   "differs": "The Tourbillon Souverain has its time dial on the right and an opening with a turning tourbillon on the left. It has no date."
+  },
+  {
+   "id": 190,
+   "differs": "The Senator Chronometer has its hands in the centre, small dials at 12 and 6 in line, and its large date at 3."
   }
  ],
  "price": {

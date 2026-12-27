@@ -151,6 +151,10 @@
    "src": 1,
    "note": "Swisswatches Magazine gives 14.5 mm."
   },
+  "lug_to_lug_mm": {
+   "v": 44.5,
+   "src": 7
+  },
   "water_resistance_m": {
    "v": 100,
    "src": 1
@@ -172,7 +176,7 @@
    "src": 1
   }
  },
- "story": "Ferdinand Alexander Porsche, who shaped the 911, opened his own design studio in 1972. A stopwatch was its first product. Orfina made it, with a steel case blackened by a coating, and its look came from the dials of a sports car. Later versions got another movement and another dial, and Tom Cruise wore one in Top Gun. In January 2022 the brand marked fifty years with this reissue of the first layout. From a distance the two are easy to mix up. The reissue is titanium with a carbide coating, has a closed back and a movement of its own, and shows the old PD emblem where the first watch says ORFINA. All 500 were sold soon after the launch. A related watch with a glass back was offered only to buyers of a special 911.",
+ "story": "Ferdinand Alexander Porsche, who shaped the 911, opened his own design studio in 1972. A stopwatch was its first product. Orfina made it, with a steel case blackened by a coating, and its look came from the dials of a sports car. Later versions got another movement and another dial, and Tom Cruise wore one in Top Gun. In January 2022 the brand marked fifty years with this reissue of the first layout. From a distance the two are easy to mix up. The reissue is titanium with a carbide coating, has a closed back and a movement of its own, and shows the old PD emblem where the first watch says ORFINA. WatchTime reported that all 500 sold soon after the launch. A related watch with a glass back was offered only to buyers of a special 911.",
  "lookalikes": [
   {
    "id": 131,
@@ -185,17 +189,22 @@
   {
    "id": 42,
    "differs": "The Autavia is a steel watch on leather with a ring that turns and separate lugs. Here everything is black and the case runs straight into the bracelet."
+  },
+  {
+   "id": 192,
+   "differs": "The Tutima has a grey steel case, orange stopwatch hands and two long flat buttons. This watch is black all over, with a speed scale and round buttons."
   }
  ],
  "also_similar": [
   "Orfina Porsche Design Chronograph I of 1972, steel with a black coating and ORFINA on the dial",
   "Orfina Porsche Design 7176 and 7177 with the Lemania 5100",
+  "Chronograph 1 All Black Numbered Edition, same size, with a glass back",
   "Chronograph 1 – 911 Edition 50 Years Porsche Design",
   "Chronograph 1 All Titanium Numbered Edition"
  ],
  "price": {
   "range": "about €7,000 when new",
-  "covers": "List price at the launch in 2022: €6,972. The edition is sold out. No sale of a used one was looked up.",
+  "covers": "List price at the launch in 2022: €6,972. The edition was reported as sold out. No sale of a used one was looked up.",
   "link": "https://media.porsche.com/mediakit/50-y-porsche-design-155387465/02-downloads/uhren-broschuere/PD_Chronograph-1-1972-Limited-Edition_Factsheet.pdf",
   "date": "2026-12",
   "estimate": true
@@ -225,19 +234,32 @@
   {
    "title": "Worn & Wound: the new Chronograph 1 – 1972 Limited Edition",
    "url": "https://wornandwound.com/porsche-design-celebrates-50-years-with-new-chronograph-1-1972-limited-edition/"
+  },
+  {
+   "title": "Worn & Wound: hands-on with the 1972 Limited Edition, with measured sizes",
+   "url": "https://wornandwound.com/review/video-hands-on-with-the-porsche-design-chronograph-1-1972-limited-edition/"
+  },
+  {
+   "title": "Monochrome: introducing the 1972 Limited Edition, on the original and its movements",
+   "url": "https://monochrome-watches.com/introducing-porsche-design-chronograph-1-1972-limited-edition-50-years-of-porsche-design-price"
+  },
+  {
+   "title": "Porsche shop: Chronograph 1 All Black Numbered Edition",
+   "url": "https://shop.porsche.com/us/en-US/p/chronograph-1-all-black-numbered-edition-P-WAP0710090PBLK"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and crown side after the maker's tilted photos on Revolution. The front after the straight photo in the Porsche shop.",
-  "facts": "Sizes, movement, number made and price from the maker's fact sheet. The differences from 1972 from Revolution, WatchTime and photos of both.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes, movement, number made and price from the maker's fact sheet, checked with Monochrome and Worn & Wound. The differences from 1972 from Revolution, WatchTime and photos of both.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "Sources disagree on the size of the 1972 watch: 38 mm in Swisswatches Magazine, 40.8 mm in Worn & Wound.",
-   "It is often called the first all-black watch. The claim comes from the brand and the press and was not checked further.",
+   "Sources disagree on the size of the 1972 watch: 38 mm in Swisswatches Magazine and Monochrome, 40.8 mm in Worn & Wound.",
+   "It is often called the first all-black watch. Monochrome says the first one on sale with a black coating, the auction site Loupe This only one of the first. The page does not claim it.",
    "No straight photo of the back or the side was found.",
-   "The bracelet is titanium. The site's list of bands has no word for that, so it is filed under steel bracelet with the colour black."
+   "The bracelet is titanium. The site's list of bands has no word for that, so it is filed under steel bracelet with the colour black.",
+   "WatchTime says the edition sold out soon after January 2022, but a stored copy of the US Porsche shop page from September 2026 still showed a cart button at 7,700 dollars."
   ]
  }
 }

@@ -223,6 +223,18 @@
   {
    "id": 25,
    "differs": "The Explorer only has the numerals 3, 6 and 9, with bars at the other hours, and comes on a steel bracelet."
+  },
+  {
+   "id": 187,
+   "differs": "The Lemania is a stopwatch: two small dials and one round button at 2. Its circled T stands above the centre and the broad arrow below it."
+  },
+  {
+   "id": 195,
+   "differs": "The Stowa has a dot on each side of its triangle, blue-edged pointed hands and a small round crown like an onion."
+  },
+  {
+   "id": 197,
+   "differs": "The Damasko has a yellow seconds hand, thin white lines crossing the dial, a day and date and two shoulders around the crown."
   }
  ],
  "price": {

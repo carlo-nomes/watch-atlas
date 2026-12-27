@@ -168,10 +168,10 @@
   "glass": {
    "v": "Sapphire",
    "src": 3,
-   "note": "Listed for a gold automatic one from the 1990s."
+   "note": "Listed by Antiquorum for a gold one with the automatic calibre 122."
   }
  },
- "story": "A regulator is a very exact wall clock that workshops and observatories used to set other clocks. Its hours, minutes and seconds have separate places, so no hand covers another. Gerd-Rüdiger Lang, a watchmaker who had worked for Heuer, founded Chronoswiss in Munich in 1983 and put this layout on a wristwatch. The brand dates it to 1987 and calls it the first regulator wristwatch made in series. Classic Driver gives 1988. The first edition was wound by hand and used a reworked Unitas movement. When it was sold out, an automatic one with calibre 122 followed in 1990. The ridged ring, onion crown and screwed bar lugs became the look of the whole brand. In 2012 the Ebstein family bought Chronoswiss and moved it to Lucerne in Switzerland.",
+ "story": "A regulator is a very exact wall clock that workshops and observatories used to set other clocks. Its hours, minutes and seconds have separate places, so no hand covers another. Gerd-Rüdiger Lang, a watchmaker who had worked for Heuer, founded Chronoswiss in Munich in 1983 and put this layout on a wristwatch. The brand dates it to 1987 and calls it the first regulator wristwatch made in series. A few single ones existed before. Two magazines say it was shown in 1988. The first edition was wound by hand and used a reworked Unitas movement. When it was sold out, an automatic one with calibre 122 followed in 1990. The ridged ring, onion crown and screwed bar lugs became the look of the whole brand. In 2012 the Ebstein family bought Chronoswiss and moved it to Lucerne in Switzerland.",
  "lookalikes": [
   {
    "id": 120,
@@ -188,6 +188,10 @@
   {
    "id": 141,
    "differs": "The Big Crown also has a ridged ring and a large crown, but all its hands turn around the centre and one of them points to the date."
+  },
+  {
+   "id": 190,
+   "differs": "The Senator Chronometer also has two small dials in line and blue hands, but both main hands turn in the centre. The upper dial is a power gauge, and there is a large date at 3."
   }
  ],
  "also_similar": [
@@ -214,7 +218,7 @@
    "url": "https://www.classicdriver.com/en/article/icons-watchmaking-history-no5-chronoswiss-regulator"
   },
   {
-   "title": "Antiquorum 2003, lot 43: Régulateur no. 2070 in yellow gold",
+   "title": "Antiquorum 2003, lot 43: Régulateur no. 2070 in yellow gold, calibre 122",
    "url": "https://catalog.antiquorum.swiss/en/lots/lot-42-43"
   },
   {
@@ -228,19 +232,27 @@
   {
    "title": "Sotheby's: Régulateur CH 1223, steel, automatic, about 2005",
    "url": "https://sothebys.com/en/buy/_chronoswiss-regulateur-steel-and-leather-reference-1223-c169"
+  },
+  {
+   "title": "Monochrome: the evolution of the regulator watch by Chronoswiss",
+   "url": "https://monochrome-watches.com/the-evolution-of-the-regulator-watch-by-chronoswiss/"
+  },
+  {
+   "title": "Watchtime: the favourite watch of founder Gerd-Rüdiger Lang (German)",
+   "url": "https://www.watchtime.net/stories/regulator/lieblingsuhr-chronoswiss-gruender-gerd-ruediger-lang"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side after tilted photos of the drawn watch at Dr. Crott.",
-  "facts": "Reference, size, movement and price from Dr. Crott. History from Chronoswiss and Classic Driver.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Reference, size, movement and price from Dr. Crott. History from Chronoswiss, Classic Driver, Monochrome and Watchtime.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The first year is 1987 for the brand and 1988 for Classic Driver.",
-   "The claim to be the first is the brand's own. Classic Driver repeats it, and it was not checked further.",
-   "The brand's page ties the first model to calibre 122. Auction houses list the early hand-wound watches with calibre 6376, and that is used here.",
-   "No thickness was found."
+   "The first year is 1987 for the brand and Monochrome, and 1988 for Classic Driver and Watchtime, which says it was shown in Basel that year.",
+   "First in series is the brand's claim, and Monochrome agrees. Monochrome adds that very rare regulator wristwatches existed earlier.",
+   "The brand's page ties the first model to calibre 122. Watchtime, Classic Driver and Monochrome all say the first ones were wound by hand, and that is used here.",
+   "No thickness and no number made were found."
   ]
  }
 }

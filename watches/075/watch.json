@@ -224,6 +224,14 @@
   {
    "id": 16,
    "differs": "The Navitimer is a steel stopwatch with three small dials and a beaded ring around a slide rule."
+  },
+  {
+   "id": 133,
+   "differs": "The Tissot Navigator is a steel watch with its city names in the middle, spread like spokes. It has a small pusher at 2 and no crown at 9."
+  },
+  {
+   "id": 168,
+   "differs": "The Geosphere shows world time with two turning half globes on a black dial, without place names. It is steel with one crown."
   }
  ],
  "price": {

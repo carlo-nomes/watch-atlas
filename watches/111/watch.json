@@ -230,6 +230,14 @@
   {
    "id": 5,
    "differs": "The Nautilus has a soft eight-sided ring without notches, two ears on the case sides and a dial with horizontal grooves."
+  },
+  {
+   "id": 157,
+   "differs": "The Tonda PF has a full circle of fine ridges in place of six notches, a dark grey dial and only two hands."
+  },
+  {
+   "id": 158,
+   "differs": "The Excalibur has 24 short notches in its ring, huge Roman numerals, a seconds dial at 9 and three lugs on each side of a leather strap."
   }
  ],
  "also_similar": [

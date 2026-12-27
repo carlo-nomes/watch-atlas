@@ -214,6 +214,18 @@
   {
    "id": 30,
    "differs": "The Marie-Antoinette is a see-through pocket watch with normal hands."
+  },
+  {
+   "id": 150,
+   "differs": "The DB28 has two normal hands and a crown at 12. Long hinged arms hold its strap, and a small ball at 6 shows the moon."
+  },
+  {
+   "id": 162,
+   "differs": "The Ressence Type 1 has no crown either, but its dial is closed: flat blue discs with white pointers turn inside each other, and no wheels or bridges show."
+  },
+  {
+   "id": 163,
+   "differs": "The Jacob & Co. Astronomia also has a turning movement and no crown, but it is very tall under a glass dome, with four arms that hold a small dial, a tourbillon, a globe and a diamond."
   }
  ],
  "price": {

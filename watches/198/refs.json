@@ -8,26 +8,26 @@
   },
   {
    "page": "https://uhren-muser.de/en/archives/111/60285",
-   "image": "",
+   "image": "https://uhren-muser.de/images/111/60285/jpg/111_60285_1.jpg",
    "note": "First photo on the lot page: the drawn watch, straight, brown strap"
   },
   {
    "page": "https://catalog.antiquorum.swiss/en/lots/lot-42-43",
    "image": "https://images-catalog.antiquorum.swiss/images/42/lots/43/43.jpg",
-   "note": "Straight, gold, same dial"
+   "note": "Straight, gold, same dial. The catalogue lists the automatic calibre 122 for this one."
   }
  ],
  "back": [
   {
    "page": "https://uhren-muser.de/en/archives/111/60285",
-   "image": "",
+   "image": "https://uhren-muser.de/images/111/60285/jpg/111_60285_4.jpg",
    "note": "Fourth photo on the lot page: turned about 20 degrees and slightly tilted"
   }
  ],
  "side": [
   {
    "page": "https://uhren-muser.de/en/archives/111/60285",
-   "image": "",
+   "image": "https://uhren-muser.de/images/111/60285/jpg/111_60285_2.jpg",
    "note": "Second photo on the lot page: tilted, shows the brushed wall, both ridged bands and the crown"
   }
  ],
@@ -53,9 +53,10 @@
   "notches in the back": 6
  },
  "watch_out": [
-  "The automatic version has numerals outside the track, a 60 and a 30, and the words C 122 and Automatique. Do not mix them.",
+  "Later automatic watches have numerals outside the track, a 60 and a 30, and the words C 122 and Automatique. Do not mix them.",
   "The minute track is a complete circle. There is no 60 and no 30 beside it.",
   "The feet of the minute numerals point to the centre.",
-  "The strap on the straight Classic Driver photo is almost black. Dr. Crott's is brown."
+  "The strap on the straight Classic Driver photo is almost black. Dr. Crott's is brown.",
+  "Antiquorum lists a gold watch with the early dial and the automatic calibre 122. Only the back shows for sure which movement is inside."
  ]
 }

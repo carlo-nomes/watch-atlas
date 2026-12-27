@@ -120,7 +120,7 @@
  ],
  "views": {
   "back": "A plain, one-piece, domed grey back that snaps on. Only H3162 is stamped in the middle. From behind, the rivets of the strap show as rings with a hole.",
-  "side": "A deep, smooth case wall with a sloping rim above and a domed back below. The large crown stands well clear of the wall. Sources place the marking FL23883 on the left side, away from the crown.",
+  "side": "A deep, smooth case wall with a sloping rim above and a domed back below. The large crown stands well clear of the wall. The marking FL23883 is engraved in the left wall, opposite the crown.",
   "basis": {
    "back": "photo",
    "side": "research"
@@ -151,7 +151,7 @@
   "thickness_mm": {
    "v": 21,
    "src": 3,
-   "note": "Listed for the type, not measured on the drawn watch."
+   "note": "Listed for the type, not measured on the drawn watch. Laco's modern copy is also 21 mm."
   },
   "movement": {
    "v": "Hand-wound, Durowe calibre D5, 22 jewels, seconds hand stops for setting",
@@ -167,7 +167,7 @@
    "src": 3
   }
  },
- "story": "Bomber crews in the Second World War had to know the exact time to find their way. The German air ministry therefore ordered large observer's watches, and five firms made them: Lange, IWC, Wempe, Stowa and Laco, short for Lacher & Co in Pforzheim. Laco's movement came from its sister firm Durowe. The watches were set at the airbase from a time signal and had to be handed back after service. Two dials existed. The first, now called Type A, shows the hours 1 to 11 and a triangle with two dots. From 1941 the second, Type B, put the minutes outside in large numerals, because a navigator needs those most. The watch on this page has that second dial. Laco still sells smaller watches in both styles.",
+ "story": "Bomber crews in the Second World War had to know the exact time to find their way. The German air ministry therefore ordered large observer's watches, and five firms made them: Lange, IWC, Wempe, Stowa and Laco, short for Lacher & Co in Pforzheim. Laco's movement came from its sister firm Durowe. The watches were set at the airbase from a time signal and had to be handed back after service. Two dials existed. The first, now called Type A, shows the hours 1 to 11 and a triangle with two dots. From 1941 the second, Type B, put the minutes outside in large numerals, because a navigator needs those most. The watch on this page has that second dial. Laco still sells watches in both styles. Most are smaller, but there is also a 55 mm copy.",
  "lookalikes": [
   {
    "id": 195,
@@ -179,7 +179,7 @@
   },
   {
    "id": 43,
-   "differs": "The Mark 11 is far smaller, 36 mm, with one ring of hour numerals and a small plain crown."
+   "differs": "The Mark 11 is far smaller, 36 mm, with one ring of hour numerals, a blunt hour hand and a flatter crown close to the case."
   },
   {
    "id": 141,
@@ -191,7 +191,8 @@
   "IWC 52 T.S.C.",
   "Stowa B-Uhr with Unitas movement",
   "Wempe B-Uhr",
-  "Laco Dortmund and Leipzig, modern versions"
+  "Laco Dortmund and Leipzig, modern versions",
+  "Laco Replika 55, a modern 55 mm copy with the Type A dial"
  ],
  "price": {
   "range": "about €4,500 to €8,000",
@@ -221,18 +222,26 @@
   {
    "title": "BADA: German Luftwaffe watch by Lacher & Co, sold by Timewise",
    "url": "https://www.bada.org/object/german-luftwaffe-watch-world-war-2"
+  },
+  {
+   "title": "Laco: Replika 55 Erbstück, the modern 55 mm copy, with sizes and side engraving",
+   "url": "https://laco.de/en/watches/pilot-watch-original/replika-55-erbstueck"
+  },
+  {
+   "title": "Worn & Wound: military watches of Germany, with the five makers and the two dials",
+   "url": "https://wornandwound.com/military-watches-of-the-world-germany-part-1-19th-century-through-world-war-ii/"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after Phillips' photo of the drawn watch and Antiquorum's photo of number H2214. No straight side photo was found. The side is worked out from the angled front photos.",
-  "facts": "Number, size, jewels and sale from Phillips. Thickness, movement name and number made from Quill & Pad. Dial types from Quill & Pad and Monochrome.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Number, size, jewels and sale from Phillips. Thickness, movement name and number made from Quill & Pad. The five makers and the two dials also in Worn & Wound. Thickness and place of the engraving agree with Laco's own copy.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The list asked for an original Laco with the Type A dial. Every original found (Phillips, Antiquorum, BADA, Monochrome) has the Type B dial, so that one is described. Whether Laco made Type A dials in wartime was not settled.",
+   "The list asked for an original Laco with the Type A dial. Every original found (Phillips, Antiquorum, BADA, Monochrome) has the Type B dial, so that one is described. Laco now sells a copy with a Type A dial, but no wartime one was found.",
    "Phillips dates the watch to about 1940, but Type B dials are said to start in 1941, so it is probably a little later.",
-   "Sources disagree on where FL23883 is engraved. Monochrome puts it on the case side, Phillips' text mentions the band.",
+   "The number made, about 6,500, rests on one source.",
    "No straight front photo was found. The best one is turned a little to the left."
   ]
  }

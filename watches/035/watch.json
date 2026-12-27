@@ -219,6 +219,18 @@
   {
    "id": 81,
    "differs": "The Lindbergh Hour Angle has a turning ring with numbers and a white dial with a turning centre."
+  },
+  {
+   "id": 141,
+   "differs": "The Big Crown Pointer Date also has a very large crown, but it is a flat drum and not a cone. It has a ridged ring, a 12 at the top and a hand for the date."
+  },
+  {
+   "id": 194,
+   "differs": "The Laco is a wartime watch of 55 mm with large minute numerals outside and small hours in a circle. It has no power gauge and no date."
+  },
+  {
+   "id": 195,
+   "differs": "The Stowa is only 40 mm, with numerals 1 to 11, blue-edged hands, a small round ribbed crown, no power gauge and no date."
   }
  ],
  "price": {

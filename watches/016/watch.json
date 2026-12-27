@@ -226,6 +226,10 @@
   {
    "id": 6,
    "differs": "The Daytona has a pale dial, a speed scale on a black ring and no numerals."
+  },
+  {
+   "id": 131,
+   "differs": "The Sinn 103 has small dials at 6, 9 and 12, day and date at 3 and a simple black minute ring instead of a slide rule."
   }
  ],
  "price": {

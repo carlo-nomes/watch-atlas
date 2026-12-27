@@ -216,6 +216,18 @@
   {
    "id": 34,
    "differs": "The Constellation has a gold-coloured dial with arrowhead markers and a centre seconds hand, and no small dial."
+  },
+  {
+   "id": 148,
+   "differs": "The Vingt-8 has hands with a large open ring and lugs shaped like drops. Its seconds dial has numbers."
+  },
+  {
+   "id": 154,
+   "differs": "The Duality by the same maker has its seconds dial at the lower left, between 7 and 8, a railway circle well inside the markers and a fourth numeral at 6. Two balance wheels show at the back."
+  },
+  {
+   "id": 153,
+   "differs": "The Moser Endeavour Perpetual Calendar has bars and no numerals, a large date at 3, a power gauge at 9 and a tiny arrow in the centre for the month."
   }
  ],
  "price": {

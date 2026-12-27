@@ -170,7 +170,7 @@
    "src": 1
   },
   "movement": {
-   "v": "Automatic, ETA 2836-2, 25 jewels, runs about 40 hours",
+   "v": "Automatic, ETA 2836-2, 25 jewels, runs about 41 hours",
    "src": 1
   },
   "reference": {
@@ -178,7 +178,7 @@
    "src": 2
   },
   "made": {
-   "v": "On sale by May 2006. The first year was not found",
+   "v": "Known by May 2006. The first year was not found",
    "src": 5
   },
   "glass": {
@@ -186,7 +186,7 @@
    "src": 1
   }
  },
- "story": "Konrad Damasko made precision metal parts before he turned to watches, and his firm works in Barbing, near Regensburg in Bavaria. It learned to harden stainless steel all the way through, not only at the surface, and supplied hard cases to the Sinn company until 2002. After that it went on with watches under its own name. The DA36 is the plain one: three hands, a day and a date. The crown has its own grease chamber, and an inner shell keeps magnetism away from the movement. Fans on a Spanish forum were already discussing it in May 2006. The DA36 uses a Swiss ETA movement.",
+ "story": "Konrad Damasko made precision metal parts before he turned to watches, and his firm works in Barbing, near Regensburg in Bavaria. It learned to harden stainless steel all the way through, not only at the surface, and supplied hard cases to the Sinn company until 2002. Its own watches reached the shops in the early 2000s. The DA36 is the plain one: three hands, a day and a date. It was known by May 2006. The crown has its own grease chamber, and an inner shell keeps magnetism away from the movement. The DA36 uses a Swiss ETA movement.",
  "lookalikes": [
   {
    "id": 195,
@@ -238,17 +238,21 @@
   {
    "title": "Relojes Especiales forum: thread on the DA36, May 2006 (Spanish)",
    "url": "https://relojes-especiales.com/threads/damasko-da36.6670"
+  },
+  {
+   "title": "Worn & Wound: a look inside the Damasko workshop, with the history of the firm",
+   "url": "https://wornandwound.com/damasko-a-look-inside-the-manufacture"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and crown side after photos of a used watch from 2014 at Serious Watches.",
-  "facts": "Sizes and materials from Worn & Wound. The history from Worn & Wound and Wikipedia.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes and materials from Worn & Wound, checked against Long Island Watch. The history from two Worn & Wound articles and Wikipedia.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "No source with the first year was found. The list said 2004. A forum thread shows it was on sale in May 2006.",
-   "Sources give 38 to 41 hours for how long it runs.",
+   "No source with the first year was found. The list said 2004. A forum thread shows it was known in May 2006.",
+   "The firm's start is given as 1989 by Worn & Wound and as 1994 by Wikipedia, so the story names no year.",
    "Several shops list it as sold out, so it may no longer be made.",
    "No fully straight side photo was found."
   ]

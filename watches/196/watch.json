@@ -143,7 +143,7 @@
   "lug_to_lug_mm": {
    "v": 43,
    "src": 3,
-   "note": "From the listing of that other Meister."
+   "note": "From the listing of another Meister, of 35 mm. The drawn watch is probably a little shorter."
   },
   "movement": {
    "v": "Hand-wound, Junghans J82/5, 17 jewels, protected against shocks",
@@ -158,7 +158,7 @@
    "src": 1
   }
  },
- "story": "Junghans of Schramberg in the Black Forest was known for its clocks. Its Meister watches, named after the German word for master, go back to 1936. Their mark was a finely finished movement with striped decoration, first the calibre J80. In 1951 the larger J82 followed, with a big balance wheel held by small screws. A version of the same movement was also used in the brand's chronometers. The one drawn here has the emblem of a steel company from Bochum on its back. Junghans ended the line in 1960. The name later returned, and today's Meister watches borrow the domed glass and slim markers of the old ones.",
+ "story": "Junghans of Schramberg in the Black Forest was known for its clocks. Its Meister watches, named after the German word for master, go back to 1936. Their mark was a finely finished movement with striped decoration, first the calibre J80. In 1951 the newer J82 followed, with a large balance wheel that has small screws around its rim. A version of the same movement was also used in the brand's chronometers. The one drawn here has the emblem of a steel company from Bochum on its back. This movement was made until 1960, and Meister watches with other movements were sold too. The name is still in use, and today's Meister watches borrow the domed glass and slim markers of the old ones.",
  "lookalikes": [
   {
    "id": 89,
@@ -166,7 +166,7 @@
   },
   {
    "id": 143,
-   "differs": "The Bambino is larger, automatic and has a date at 3."
+   "differs": "The Bambino is larger, at 40.5 mm. It has Roman numerals, blue hands and a date at 3."
   },
   {
    "id": 169,
@@ -175,6 +175,10 @@
   {
    "id": 88,
    "differs": "The Tangente has flat printed numerals, thin blue bars for hands and a small seconds dial."
+  },
+  {
+   "id": 191,
+   "differs": "The Spezimatic has gold blocks and no numerals, straight flat hands, a gold-plated case and a date at 3."
   }
  ],
  "also_similar": [
@@ -185,7 +189,7 @@
  ],
  "price": {
   "range": "about €150 to €400",
-  "covers": "Used watches from the 1950s with a plated or steel case. A Meister of 1955 was sold for €240 on Catawiki. The rest of the range is an estimate.",
+  "covers": "Used watches from the 1950s with a plated or steel case. A gold-plated Meister of 1955 was sold for €240 on Catawiki. The rest of the range is an estimate.",
   "link": "https://www.catawiki.com/de/l/100768525-junghans-meister-1955",
   "date": "2026-12",
   "estimate": true
@@ -207,19 +211,28 @@
   {
    "title": "A Blog to Watch: Junghans Meister Handwind, the modern model",
    "url": "https://ablogtowatch.com/junghans-meister-handwind-review"
+  },
+  {
+   "title": "Europa Star: Junghans, on the start of the Meister line in 1936",
+   "url": "https://www.europastar.com/the-watch-files/watchmaking-in-germany/1004114525-junghans-germany-s-industrial-champion.html"
+  },
+  {
+   "title": "Junghans Vintage: a Meister of 1958 with the other calibre J84/S",
+   "url": "https://junghans-vintage.de/en/uhren/junghans-armbanduhr-kaliber/kaliberfamilie-junghans-684-junghans-j84/junghans-j84/s-junghans-684.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after the straight photo of the drawn watch on Junghans Vintage. No side photo was found.",
-  "facts": "Size, movement and date from Junghans Vintage. The years 1936, 1951 and 1960 from a history in the Junghans archive.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, movement and date from Junghans Vintage. The years 1936 and 1951 from a history in the Junghans archive, 1936 also in Europa Star. The year 1960 is the end of this movement, not of the Meister name.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Meister is a line with many cases and dials. This page describes one typical watch.",
    "The strap is an assumption: the photographed watch has none.",
    "The side is not based on a photo, and no thickness was found.",
-   "The first Meister of 1936 looked different. No photo of it was looked at."
+   "The first Meister of 1936 looked different. No photo of it was looked at.",
+   "How long the old Meister line ran without a break was not found."
   ]
  }
 }

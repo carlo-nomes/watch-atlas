@@ -198,6 +198,10 @@
   {
    "id": 178,
    "differs": "The Glycine Airman also has 24 hours on the dial, but its hour hand goes round once a day. It has a date at 3, a second crown at 4 and no city names."
+  },
+  {
+   "id": 168,
+   "differs": "The Geosphere shows world time with two turning half globes on a black dial. Its ring carries N, E, S and W."
   }
  ],
  "also_similar": [

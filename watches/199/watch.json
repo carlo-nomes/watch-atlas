@@ -164,7 +164,7 @@
    "src": 1
   }
  },
- "story": "Braun made radios, shavers and clocks before it sold a wristwatch with hands. The AW 10 of 1989 was the first. Dietrich Lubs, who had joined Dieter Rams' design team in 1962, designed it with the rules of the brand's clocks: thin numerals, plain bars and one yellow hand. The ring was made of a new strengthened plastic, and the crown sits low so the watch could stay flat. It won a design prize in Germany in 1990, and museums in Rotterdam and New York own one. The AW 50 followed in 1991 without numerals. Round, soft shapes became popular in the 1990s, and the AW 10 left the shops. In 2017 it returned in almost the same form. A larger AW 10 EVO followed, also by Lubs.",
+ "story": "Braun made radios, shavers and clocks before it sold a wristwatch with hands. The AW 10 of 1989 was the first. Dietrich Lubs, who had joined Dieter Rams' design team in 1962, designed it. Some sources name Rams as well. It follows the rules of the brand's clocks: thin numerals, plain bars and one yellow hand. The ring was made of a new strengthened plastic, and the crown sits low so the watch could stay flat. It won a design prize in Germany in 1990, and museums in Rotterdam and New York own one. The AW 50 followed in 1991 without numerals. Round, soft shapes became popular in the 1990s, and the AW 10 left the shops. In 2017 it returned in almost the same form. A larger AW 10 EVO followed, also by Lubs.",
  "lookalikes": [
   {
    "id": 89,
@@ -221,18 +221,22 @@
   {
    "title": "Finn.no: original AW 10, type 4789, with a white dial and date",
    "url": "https://www.finn.no/441444245"
+  },
+  {
+   "title": "Core77: a history of Braun design, part 2, with the AW 10, AW 20 and AW 50",
+   "url": "https://www.core77.com/posts/24660/A-History-of-Braun-Design-Part-2-Timepieces"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and side after the maker's photos of the re-edition.",
-  "facts": "Sizes and price from the shop page. Design history from Wallpaper and Classic Driver. Museum pieces from the two museums.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes and price from the shop page. Design history from Wallpaper, Classic Driver and Core77. Museum pieces from the two museums, the prize from the prize's own page.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "The drawn watch is the re-edition, because straight photos of it exist. Classic Driver calls it an exact replica of the first one.",
-   "Cooper Hewitt names Dieter Rams and Dietrich Lubs as designers. The Rotterdam museum and Wallpaper name Lubs alone.",
-   "Classic Driver says the date came only with the AW 50, but a seller's photo shows an AW 10 with a date at 3 and a red arrow.",
+   "The drawn watch is the re-edition, because straight photos of it exist. Classic Driver calls it a replica of the first one.",
+   "Cooper Hewitt, Classic Driver and Braun's shop name Dieter Rams and Dietrich Lubs together. The Rotterdam museum, Wallpaper and Core77 name Lubs alone.",
+   "Core77 says the date came with the AW 20 of 1990, but a seller's photo shows an AW 10 with a date at 3 and a red arrow. The year of that watch was not proved.",
    "No straight photo of a watch from 1989 was found."
   ]
  }
