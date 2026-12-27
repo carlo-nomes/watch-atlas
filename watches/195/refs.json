@@ -1,0 +1,65 @@
+{
+ "version": "Flieger Klassik 40, hand-wound, no logo, no date, tan riveted strap, 2017",
+ "front": [
+  {
+   "page": "https://www.fratellowatches.com/stowa-flieger-klassik-40/",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/2017/05/Stowa-Flieger-No-Logo-Manual1702075255.jpg",
+   "note": "Upright, seen slightly from below. Best photo of the whole watch."
+  },
+  {
+   "page": "https://www.stowa.de/flieger-classic-series",
+   "image": "https://www.stowa.de/bilder/kk_dropper_uploads/FL02-18-0-0-1-N-Flieger-Klassik-40-0642.jpg",
+   "note": "Maker's close view of the upper dial, very sharp, turned a little"
+  },
+  {
+   "page": "https://www.fratellowatches.com/stowa-flieger-klassik-40/",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/2017/05/Stowa-Flieger-No-Logo-Manual1702075271.jpg",
+   "note": "From above, turned about 50 degrees"
+  },
+  {
+   "page": "https://www.fratellowatches.com/stowa-flieger-klassik-40/",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/2017/05/Stowa-Flieger-No-Logo-Manual1702075262.jpg",
+   "note": "From above, turned the other way"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.fratellowatches.com/stowa-flieger-klassik-40/",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/2017/05/Stowa-Flieger-No-Logo-Manual1702075308.jpg",
+   "note": "Almost straight, turned about 30 degrees, all text readable"
+  }
+ ],
+ "side": [],
+ "detail": [
+  {
+   "page": "https://www.fratellowatches.com/stowa-flieger-klassik-40/",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/2017/05/Stowa-Flieger-No-Logo-Manual1702075280.jpg",
+   "note": "In the dark: shows which parts glow"
+  }
+ ],
+ "colours": {
+  "case": "#B4B1AC",
+  "dial": "#232222",
+  "numerals": "#E4E7DE",
+  "hands edge": "#174A78",
+  "hands fill": "#E3E8D6",
+  "strap": "#A9682F",
+  "stitching": "#3B2113",
+  "rivets": "#C8C8C8"
+ },
+ "measures": {
+  "diameter_mm": 40,
+  "lug_to_lug_mm": 49,
+  "lug width_mm": 20,
+  "thickness_mm": 9,
+  "screws in the back": 6,
+  "minute bars": 60
+ },
+ "watch_out": [
+  "Other versions carry a name, a date or the Type B dial.",
+  "The seconds hand has two colours: white needle, blue tail.",
+  "The photos make the dial look dark brown. It is black.",
+  "The Vintage series has a cream-coloured glow. This one is white-green.",
+  "The current back differs: Fratello's version has six slotted screws and German words."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "version": "DA36, uncoated blasted steel, black dial, white numerals, day and date",
+ "front": [
+  {
+   "page": "https://longislandwatch.com/products/damasko-da36-german-watch-da36",
+   "image": "https://longislandwatch.com/cdn/shop/files/apiti7b3n__30369.1619741562.1280.1280.jpg?v=1779790799&width=800",
+   "note": "Straight, large, on white. Best photo."
+  },
+  {
+   "page": "https://longislandwatch.com/products/damasko-da36-german-watch-da36",
+   "image": "https://longislandwatch.com/cdn/shop/files/apiixnvha__25371.1619741565.1280.1280.jpg?v=1779790799&width=800",
+   "note": "Straight, whole head with both strap ends"
+  },
+  {
+   "page": "https://longislandwatch.com/products/damasko-da36-german-watch-da36",
+   "image": "https://longislandwatch.com/cdn/shop/files/api0xcike__04253.1619741566.1280.1280.jpg?v=1779790799&width=800",
+   "note": "Turned, shows Made in Germany beside the 6"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.seriouswatches.com/products/damasko-da36-pre-owned-pre1731",
+   "image": "https://www.seriouswatches.com/cdn/shop/files/PRE1731-2_800x.jpg",
+   "note": "Straight, crown down, text readable"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.seriouswatches.com/products/damasko-da36-pre-owned-pre1731",
+   "image": "https://www.seriouswatches.com/cdn/shop/files/PRE1731-3_800x.jpg",
+   "note": "Crown side at about 45 degrees, shows shoulders and lug hole"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.seriouswatches.com/products/damasko-da36-pre-owned-pre1731",
+   "image": "https://www.seriouswatches.com/cdn/shop/files/PRE1731-4_800x.jpg",
+   "note": "Hands, cross and day and date close up"
+  },
+  {
+   "page": "https://longislandwatch.com/products/damasko-da36-german-watch-da36",
+   "image": "https://longislandwatch.com/cdn/shop/files/apilplr3o__45288.1619741567.1280.1280.jpg?v=1779790799&width=800",
+   "note": "In the dark: hands, triangle and square blocks glow, numerals do not"
+  }
+ ],
+ "colours": {
+  "case": "#A6A6A4",
+  "dial": "#1A1A1C",
+  "numerals": "#F4F4F4",
+  "seconds hand": "#D6EB28",
+  "strap": "#1C1C1C",
+  "stitching": "#EDEDED"
+ },
+ "measures": {
+  "diameter_mm": 40,
+  "thickness_mm": 12.2,
+  "lug_to_lug_mm": 48,
+  "lug width_mm": 20,
+  "dial opening": "about 0.80 of the case width without the crown",
+  "notches in the back": 6
+ },
+ "watch_out": [
+  "The glowing squares are separate from the thin minute lines.",
+  "Day and date are below the middle line, not on it.",
+  "The seconds hand is yellow-green on photos. Texts call it yellow.",
+  "The DA36 Black has a black case.",
+  "Some straps have yellow stitching."
+ ]
+}

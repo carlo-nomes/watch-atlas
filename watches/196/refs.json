@@ -1,0 +1,41 @@
+{
+ "version": "Meister with calibre J82/5, chrome-plated brass, 34 mm, October 1956",
+ "front": [
+  {
+   "page": "https://junghans-vintage.de/en/uhren/junghans-armbanduhr-kaliber/kaliberfamilie-junghans-682-junghans-j82/junghans-j82/5-junghans-68275-meister.html",
+   "image": "https://junghans-vintage.de/content/images/1aedeb270443fda3cfd71d0bb5b04aee.png",
+   "note": "Straight, without a strap. The glass reflects on the left side."
+  }
+ ],
+ "back": [
+  {
+   "page": "https://junghans-vintage.de/en/uhren/junghans-armbanduhr-kaliber/kaliberfamilie-junghans-682-junghans-j82/junghans-j82/5-junghans-68275-meister.html",
+   "image": "https://junghans-vintage.de/content/images/c8ffaa91e837e95407f9432e374799eb.png",
+   "note": "Straight. The watch was turned over top to bottom, so the crown is on the right"
+  }
+ ],
+ "side": [],
+ "detail": [],
+ "colours": {
+  "case": "#9C99A3",
+  "dial": "#E3DDD6",
+  "dial edge": "#D9C08A",
+  "numerals and bars": "#8A6420",
+  "hands": "#B4852C",
+  "glowing dots": "#A9AC9A",
+  "back": "#8C8B95"
+ },
+ "measures": {
+  "diameter_mm": 34,
+  "dial opening": "about 0.86 of the case width",
+  "gap between the lugs": "about 0.50 of the case width",
+  "dots": 12
+ },
+ "watch_out": [
+  "Ignore the worn plating and the yellowed edge: draw it clean.",
+  "The 10 looks white in the photo because of a reflection. It is gold like the others.",
+  "The gold parts look dark in the photo.",
+  "Other Meister watches have a small seconds dial at 6.",
+  "The emblem on the back belongs to this one watch."
+ ]
+}

@@ -91,14 +91,14 @@ id,batch,maker,model,year,type,why,status
 190,4,Glashütte Original,Senator Chronometer,2009,dress,German chronometer,queued
 191,4,GUB Glashütte,Spezimatic,1964,everyday,East German automatic,queued
 192,4,Tutima,Military Chronograph 798,1985,chronograph,NATO issue,queued
-193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",queued
-194,4,Laco,B-Uhr Type A,1940,pilot-field,55 mm observer,queued
-195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,queued
-196,4,Junghans,Meister,1936,dress,Domed classic,queued
-197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,queued
-198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,queued
-199,4,Braun,AW 10,1989,everyday,Dietrich Lubs design,queued
-200,4,Porsche Design,Chronograph 1 1972,2022,chronograph,All black reissue,queued
+193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",page
+194,4,Laco,B-Uhr Type A,1940,pilot-field,55 mm observer,page
+195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,page
+196,4,Junghans,Meister,1936,dress,Domed classic,page
+197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,page
+198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,page
+199,4,Braun,AW 10,1989,everyday,Dietrich Lubs design,page
+200,4,Porsche Design,Chronograph 1 1972,2022,chronograph,All black reissue,page
 201,5,Mondaine,Swiss Railways Classic,1986,everyday,Station clock dial,queued
 202,5,Victorinox,I.N.O.X.,2014,everyday,130 tests,queued
 203,5,Luminox,Navy SEAL 3001,1994,dive,Tritium tubes,queued

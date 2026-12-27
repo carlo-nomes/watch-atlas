@@ -1,0 +1,232 @@
+{
+ "id": 193,
+ "status": "page",
+ "slug": "hanhart-417-es",
+ "brand": "Hanhart",
+ "model": "417 ES",
+ "year": "1954",
+ "type": "chronograph",
+ "tagline": "One red mark on a ridged steel ring",
+ "family": "",
+ "collections": [
+  "military-issue",
+  "aviation",
+  "screen"
+ ],
+ "version": "Original steel 417 ES from the 1950s, with 17 STEINE on the dial, on a black leather strap with a pad behind the case (Analog Shift, AS03069). Not the reissue sold since 2020.",
+ "drawn": {
+  "what": "417 ES, steel, 17 STEINE dial",
+  "when": "1950s"
+ },
+ "summary": "A steel stopwatch for pilots, about 39 mm wide. A finely ridged ring that turns goes all around it, plain except for one red mark. The black dial has large numerals in aged orange-yellow, but no 3 and no 9, because two small dials stand there. The hands are white with the same aged fill. Two thick round buttons sit above and below a flat ribbed crown. The black strap lies on a wide leather pad.",
+ "identify": [
+  "A ridged steel ring with no scale, only one small red mark.",
+  "Two small dials, left and right, where 3 and 9 would be.",
+  "Hands shaped like pencils, white at the edges, and long thin lugs."
+ ],
+ "facts": {
+  "ring": "Finely ridged steel ring that turns, with one red mark",
+  "markers": "Large aged yellow numerals, without 3 and 9",
+  "hands": "White pencil-shaped hands with aged fill, thin stopwatch needle",
+  "small_dials": "Two: running seconds at 9, 30 minutes at 3",
+  "date": "None",
+  "crown_buttons": "Flat ribbed crown at 3, thick round buttons at 2 and 4"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round brushed steel case, about 39 mm wide.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A turning steel ring with fine upright ridges all the way round, on its top and its side. No numerals or lines.",
+   "at": null
+  },
+  {
+   "name": "Red mark",
+   "text": "One small red block set into the ring. It stands at 12 here, but it moves with the ring.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Clear and strongly domed. It rises above the ring.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Black and slightly glossy, with a script name and small capitals under 12 and two short lines of text above 6. In a drawing these become bars.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine white lines at the edge with small upright white numerals every five minutes: 5, 10 and on to 60. Some hide behind the ring in photos.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "text": "Large upright numerals 12, 1, 2, 4, 5, 6, 7, 8, 10 and 11, filled with aged orange-yellow. 3 and 9 are missing.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "White, straight, with a short point and an orange-yellow fill. It reaches the 10.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, longer and slimmer, up to the hour numerals and just past them.",
+   "at": null
+  },
+  {
+   "name": "Stopwatch hand",
+   "text": "A thin needle from the centre to the edge, yellowish near the middle and white at the tip, with a short narrow tail.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 9",
+   "text": "Running seconds. Black with thin lines around the edge and the numerals 60, 10, 20, 30, 40 and 50. White needle with a round hub.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 3",
+   "text": "Counts 30 minutes, with 30, 5, 10, 15, 20 and 25. White hand with a small arrow tip.",
+   "at": null
+  },
+  {
+   "name": "Crown",
+   "text": "Flat, wide and ribbed, at 3, close to the case. No guards.",
+   "at": null
+  },
+  {
+   "name": "Buttons",
+   "text": "Two thick round polished buttons on thinner stems at about 2 and 4, both pointing slightly outwards. They stand equally far from the crown.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long slim lugs that narrow to a small square end and bend down.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Black leather with black stitching. A wide pad with curved sides lies behind the case, and a leather loop above and below holds the strap to it.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap runs on a pin between the lugs and leaves a small gap at the case.",
+   "at": null
+  }
+ ],
+ "views": {
+  "back": "A plain polished steel back that screws on. Its flat brushed middle carries no text and is full of scratches. Six rectangular notches for the tool sit around the edge.",
+  "side": "A brushed steel wall, with the ridged ring as a separate thick band above it and a high glass dome on top. The lugs curve down below the level of the case. A thin polished edge of the back shows underneath.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "black",
+  "display": "analog",
+  "ring": "fluted",
+  "markers": "arabic",
+  "hands": "pencil",
+  "small_dials": 2,
+  "features": [
+   "stopwatch",
+   "pushers",
+   "small-seconds",
+   "turning-ring"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "hand-wound",
+  "country": "Germany"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 39,
+   "src": 3,
+   "note": "Analog Shift lists the drawn watch as 38 mm."
+  },
+  "movement": {
+   "v": "Hand-wound, Hanhart calibre 42, 17 jewels, restarts from zero with one push (flyback)",
+   "src": 2
+  },
+  "reference": {
+   "v": "417 ES",
+   "src": 3
+  },
+  "made": {
+   "v": "From 1954 to about 1963",
+   "src": 2,
+   "note": "Dr. Crott dates its watch to about 1957."
+  }
+ },
+ "story": "Hanhart in the Black Forest built pilots' stopwatches during the war. In 1954 it brought out a new one, which West Germany's armed forces bought for almost ten years. The plain 417 had a brass case with chrome. The 417 ES was steel, and ES stands for Edelstahl, the German word for stainless steel. A push on the lower button sends the running hand back to zero and starts it again at once, so a pilot can time one leg after the other. Few were made: sources speak of about 500 in steel. Hanhart stopped making wristwatches around 1963 and went on with hand-held stopwatches. Steve McQueen wore a 417, also in the film The War Lover, and that keeps old ones in demand. Hanhart has sold a reissue since 2020, first in 42 mm and later also in 39 mm.",
+ "lookalikes": [
+  {
+   "id": 55,
+   "differs": "The drawn Type XX has a small dial at 3 that is clearly bigger than the one at 9, and a large onion-shaped crown. The 417 has two equal small dials, a flat crown and a ridged ring with one red mark."
+  },
+  {
+   "id": 131,
+   "differs": "The Sinn 103 has a black ring with a scale, three small dials and a day and date."
+  },
+  {
+   "id": 42,
+   "differs": "The Autavia has a black ring with a scale and faceted hands, and no large numerals all around."
+  }
+ ],
+ "also_similar": [
+  "Hanhart 417 ES 1954, the reissue",
+  "Hanhart 417 in chrome-plated brass",
+  "Hanhart 415 ES",
+  "Tutima Military Chronograph 798",
+  "Junghans J88 Bundeswehr chronograph"
+ ],
+ "price": {
+  "range": "about €4,000 to €8,500",
+  "covers": "Originals. One in steel sold for €4,300 at Dr. Crott in 2024. A dealer asked 9,950 US dollars for a plated one, taken as roughly €8,500, not converted at an exact rate.",
+  "link": "https://uhren-muser.de/en/archives/110/59002",
+  "date": "2026-12",
+  "estimate": true
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Analog Shift: Hanhart flyback chronograph 417ES, with photos of front, back and both sides",
+   "url": "https://analogshift.com/products/hanhart-flyback-chronograph-as03069"
+  },
+  {
+   "title": "Monochrome: Hanhart 417 ES 1954 39 mm, with the history of the original",
+   "url": "https://monochrome-watches.com/hanhart-417-es-1954-39mm-pilots-chronograph-hands-on-price/"
+  },
+  {
+   "title": "Auktionen Dr. Crott 2024, lot 342: Hanhart 417 ES, about 1957",
+   "url": "https://uhren-muser.de/en/archives/110/59002"
+  },
+  {
+   "title": "Analog Shift: Hanhart Pilot Flyback Chronograph 'McQueen', plated case",
+   "url": "https://www.analogshift.com/collections/0-inventory/products/hanhart-pilot-flyback-chronograph-mcqueen-as10825"
+  }
+ ],
+ "review": {
+  "front": "Placeholder. The drawing is still to come.",
+  "views": "Back and side after photos of the drawn watch itself at Analog Shift.",
+  "facts": "Dates, movement and history from Monochrome. Size and price from Dr. Crott. Steve McQueen and the 500 made in steel from Analog Shift.",
+  "by": "facts gathered, no second reader yet",
+  "date": "2026-12-27",
+  "open": [
+   "The list gave 1956 as the first year. Monochrome gives 1954.",
+   "The number made is an estimate: about 500 in steel, out of about 1,000 or more in all.",
+   "Sources say 38 or 39 mm for the width.",
+   "The strap with a pad was fitted by the dealer. It fits the period but may not be the first one."
+  ]
+ }
+}

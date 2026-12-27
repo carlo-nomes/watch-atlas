@@ -1,0 +1,59 @@
+{
+ "version": "Original observer's watch no. 3162, Type B dial, 55 mm grey steel, 1940s",
+ "front": [
+  {
+   "page": "https://www.phillips.com/detail/lacher-co/123504",
+   "image": "https://dist.phillips.com/auction-assets/CH080119/210_001.jpg",
+   "note": "Very large and sharp, turned about 15 degrees so the crown side shows. Best photo."
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/laco-ref-fl23883-beobachtungsuhr-flieger-lot-335-73",
+   "image": "https://images-catalog.antiquorum.swiss/images/335/lots/73/73.jpg",
+   "note": "Another one, strongly tilted, shows strap and buckle parts"
+  },
+  {
+   "page": "https://www.bada.org/object/german-luftwaffe-watch-world-war-2",
+   "image": "https://www.bada.org/sites/default/files/styles/large/public/object/2021-09-14/Laco_0.jpeg?itok=Rtbjh3UY",
+   "note": "Another one with small dots on the hour circle, tilted"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/lacher-co/123504",
+   "image": "https://dist.phillips.com/auction-assets/CH080119/210_002.jpg",
+   "note": "The drawn watch, nearly straight, crown up"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/laco-ref-fl23883-beobachtungsuhr-flieger-lot-335-73",
+   "image": "https://images-catalog.antiquorum.swiss/images/335/lots/73/73_2.jpg",
+   "note": "Number H2214, straight, crown up, whole lugs visible"
+  }
+ ],
+ "side": [],
+ "detail": [],
+ "colours": {
+  "case": "#555A62",
+  "dial": "#111214",
+  "numerals": "#DDE0CC",
+  "hands fill": "#EFE2B4",
+  "crown": "#4A4E54",
+  "strap": "#3A2320",
+  "stitching": "#8A4A34",
+  "rivets": "#77736E"
+ },
+ "measures": {
+  "diameter_mm": 55,
+  "thickness_mm": 21,
+  "hour circle": "about 0.46 of the dial opening",
+  "minute bars": 60,
+  "minute numerals": 11,
+  "hour numerals": 12
+ },
+ "watch_out": [
+  "Correct the slight turn of the Phillips photo: it makes the watch look narrower than tall.",
+  "The dial on the BADA watch has dots on the hour circle. The drawn one does not.",
+  "Type A dials have a triangle with two dots and hours 1 to 11. Do not mix them.",
+  "Modern Laco watches are 39 to 45 mm and may carry a name.",
+  "The minute hand touches the track, the hour hand only the inner circle."
+ ]
+}

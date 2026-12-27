@@ -1,0 +1,66 @@
+{
+ "version": "AW10 re-edition of 2017, black dial, no date, black leather strap",
+ "front": [
+  {
+   "page": "https://us.braun-clocks.com/products/aw-10-classic-watch-with-leather-strap",
+   "image": "https://us.braun-clocks.com/cdn/shop/products/f3218a70-9823-4f71-8cc3-4bd0d25d1d1c@2x.jpg?v=1692882230",
+   "note": "Straight, large, on white. Best photo."
+  },
+  {
+   "page": "https://us.braun-clocks.com/products/aw-10-classic-watch-with-leather-strap",
+   "image": "https://us.braun-clocks.com/cdn/shop/products/5d9598e0-4b88-4877-8c4d-3803bd593845@2x.jpg?v=1692882231",
+   "note": "Turned a little, shows prongs and crown"
+  },
+  {
+   "page": "https://www.finn.no/441444245",
+   "image": "https://images.finncdn.no/dynamic/1280w/2025/12/vertical-5/11/5/441/444/245_598be1dc-e202-4925-8d6d-c124ee96a360.jpg",
+   "note": "An original type 4789 with white dial and date, tilted, only to compare"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://us.braun-clocks.com/products/aw-10-classic-watch-with-leather-strap",
+   "image": "https://us.braun-clocks.com/cdn/shop/products/2b4dd32a-4118-421f-822f-0f0b75d4c9a4@2x.jpg?v=1692882231",
+   "note": "Straight, very sharp"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://us.braun-clocks.com/products/aw-10-classic-watch-with-leather-strap",
+   "image": "https://us.braun-clocks.com/cdn/shop/products/81fae876-91f9-451e-aa5e-37c9bbe37103@2x.jpg?v=1692882232",
+   "note": "Seen from the 9 o'clock side, tilted, shows ring height, arms and pin holes"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://us.braun-clocks.com/products/aw-10-classic-watch-with-leather-strap",
+   "image": "https://us.braun-clocks.com/cdn/shop/products/bfcc28f5-d137-44cc-a8c4-d04bc58aa5d2@2x.jpg?v=1692882232",
+   "note": "Dial and hands close up"
+  }
+ ],
+ "colours": {
+  "ring": "#242424",
+  "case": "#8F8F8F",
+  "inner rim": "#C9C9C9",
+  "dial": "#161616",
+  "print": "#E8E8E8",
+  "hands": "#F5F5F5",
+  "seconds hand": "#E3A50E",
+  "strap": "#1C1C1C",
+  "back": "#B4B4B4"
+ },
+ "measures": {
+  "diameter_mm": 33,
+  "thickness_mm": 7.2,
+  "strap width_mm": 18,
+  "dial opening": "about 0.84 of the ring width",
+  "steel block width": "about 0.65 of the ring width",
+  "height with prongs": "about 1.24 of the ring width"
+ },
+ "watch_out": [
+  "The round ring is wider than the steel case under it. Do not draw round lugs.",
+  "The original of 1989 can have a white dial and a date with a red arrow at 3.",
+  "The AW 10 EVO is larger, with other lugs and print.",
+  "The crown is tiny and sits low."
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "version": "Ref. 6041.7.01.001, black titanium, 2022, 500 made",
+ "front": [
+  {
+   "page": "https://shop.porsche.com/us/en-US/p/chronograph-1-1972-limited-edition-P-WAP0710090N072/WAP0710090N072",
+   "image": "https://product-domain-assets.ppim.aws.porsche.cloud/porsche-prod/25/10/20/2109/wap0710090n072-01.webp",
+   "note": "Straight, large, on white. Best photo."
+  },
+  {
+   "page": "https://shop.porsche.com/us/en-US/p/chronograph-1-1972-limited-edition-P-WAP0710090N072/WAP0710090N072",
+   "image": "https://product-domain-assets.ppim.aws.porsche.cloud/porsche-prod/25/10/20/2028/wap0710090n072-02.webp",
+   "note": "Turned a little to the right, shows the button side"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://revolutionwatch.com/?p=132314",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2022/01/PD_50Y_Chronograph-1-1972-LE_Back_W-1024x1024.jpg",
+   "note": "Tilted and turned, all text readable"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://revolutionwatch.com/?p=132314",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2022/01/PD_50Y_Chronograph-1-1972-LE_Side_W-1024x1024.jpg",
+   "note": "Three-quarter view of the crown side, not a straight profile"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://revolutionwatch.com/?p=132314",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2020/12/04-Porsche-Design-1024x683.jpg",
+   "note": "The 1972 ORFINA original, only to see the difference"
+  }
+ ],
+ "colours": {
+  "case": "#242424",
+  "dial": "#141414",
+  "scale ring": "#1E1E1E",
+  "markers": "#F2F2F0",
+  "stopwatch hand": "#FB2B3A",
+  "back": "#A9A9A9"
+ },
+ "measures": {
+  "diameter_mm": 40.8,
+  "thickness_mm": 14.15,
+  "dial opening": "about 0.89 of the case width across the scale ring outer edge",
+  "small dials": "centres about 0.20 of the case width from the middle",
+  "tool notches in the back": 6
+ },
+ "watch_out": [
+  "The 1972 original has ORFINA above the day and date. This one has the PD emblem.",
+  "The 911 Edition 50 Years sibling has the modern emblem and a glass back.",
+  "Versions with the Lemania 5100 have another dial.",
+  "The scale has no numeral at 6 o'clock other than 120, and the dots are not all evenly spaced: follow the photo.",
+  "The back is bare silver-grey titanium, not black."
+ ]
+}

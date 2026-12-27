@@ -1,0 +1,61 @@
+{
+ "version": "Ref. CH 6321, 18 carat yellow gold, hand-wound, 38 mm, about 1988",
+ "front": [
+  {
+   "page": "https://www.classicdriver.com/en/article/icons-watchmaking-history-no5-chronoswiss-regulator",
+   "image": "https://www.classicdriver.com/sites/default/files/import/articlesv2/images/_de/6483/Chronoswiss_Regulateur_01pop.jpg",
+   "note": "Straight, large, on white, same dial and case, dark strap. Best photo."
+  },
+  {
+   "page": "https://uhren-muser.de/en/archives/111/60285",
+   "image": "",
+   "note": "First photo on the lot page: the drawn watch, straight, brown strap"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/lot-42-43",
+   "image": "https://images-catalog.antiquorum.swiss/images/42/lots/43/43.jpg",
+   "note": "Straight, gold, same dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://uhren-muser.de/en/archives/111/60285",
+   "image": "",
+   "note": "Fourth photo on the lot page: turned about 20 degrees and slightly tilted"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://uhren-muser.de/en/archives/111/60285",
+   "image": "",
+   "note": "Second photo on the lot page: tilted, shows the brushed wall, both ridged bands and the crown"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://sothebys.com/en/buy/_chronoswiss-regulateur-steel-and-leather-reference-1223-c169",
+   "image": "https://sothebys-md.brightspotcdn.com/dims4/default/270a887/2147483647/strip/true/crop/2000x2000+0+0/resize/800x800!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fce%2Ffb%2Fdc2dc3f84e90a1fb0d367d2ff4d4%2Fhkmrkt-cpzw3-t3-01.jpg",
+   "note": "The later steel automatic, only to see what differs"
+  }
+ ],
+ "colours": {
+  "case": "#D9B04C",
+  "dial": "#EDE9E2",
+  "print": "#1A1A1A",
+  "hands": "#1D3E8C",
+  "strap": "#5A3222"
+ },
+ "measures": {
+  "diameter_mm": 38,
+  "dial opening": "about 0.83 of the ring width",
+  "hour dial": "centre about 0.20 of the ring width above the middle",
+  "seconds dial": "centre about 0.20 of the ring width below the middle",
+  "notches in the back": 6
+ },
+ "watch_out": [
+  "The automatic version has numerals outside the track, a 60 and a 30, and the words C 122 and Automatique. Do not mix them.",
+  "The minute track is a complete circle. There is no 60 and no 30 beside it.",
+  "The feet of the minute numerals point to the centre.",
+  "The strap on the straight Classic Driver photo is almost black. Dr. Crott's is brown."
+ ]
+}
