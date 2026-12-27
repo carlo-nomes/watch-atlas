@@ -1,0 +1,78 @@
+{
+ "version": "Alpina Alpiner 4 Automatic, ref. AL-525NS5AQ6, 2016, steel 44 mm, blue dial, dark brown strap with red lining",
+ "front": [
+  {
+   "page": "https://www.chronomaster.co.uk/watches/alpina-alpiner-4-automatic-nww-1948/",
+   "image": "https://www.chronomaster.co.uk/images/3000/2740/fancybox_B278_Alpina_1.jpg",
+   "note": "straight press photo, best"
+  },
+  {
+   "page": "https://www.watchtime.com/brands/wristwatch-industry-news/alpina-extends-alpiner-4-collection-with-new-automatic-and-gmt-models",
+   "image": "https://cdn.watchtime.com/watchtime_en-us/2016/09/Alpina_Alpiner4_Automatic_bluedial_1000_640.webp",
+   "note": "the same press photo, smaller, whole strap"
+  },
+  {
+   "page": "https://www.chronomaster.co.uk/watches/alpina-alpiner-4-automatic-nww-1948/",
+   "image": "https://www.chronomaster.co.uk/images/3000/2740/fancybox_B278_Alpina_2.JPG",
+   "note": "photo of a real watch, almost straight, reflections"
+  },
+  {
+   "page": "https://monochrome-watches.com/alpina-alpiner-4-automatic-gmt-price/",
+   "image": "https://monochrome-watches.com/wp-content/uploads/2016/09/Alpina-Alpiner-4-Automatic-1.jpg",
+   "note": "all three dial colours, straight"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.watchtime.com/brands/wristwatch-industry-news/alpina-extends-alpiner-4-collection-with-new-automatic-and-gmt-models",
+   "image": "https://cdn.watchtime.com/watchtime_en-us/2016/09/Alpina_Alpiner4_Automatic_Caseback_1000_640.webp",
+   "note": "tilted, partly out of focus"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.chronomaster.co.uk/watches/alpina-alpiner-4-automatic-nww-1948/",
+   "image": "https://www.chronomaster.co.uk/images/3000/2740/fancybox_B278_Alpina_6.JPG",
+   "note": "crown side at an angle"
+  },
+  {
+   "page": "https://www.chronomaster.co.uk/watches/alpina-alpiner-4-automatic-nww-1948/",
+   "image": "https://www.chronomaster.co.uk/images/3000/2740/fancybox_B278_Alpina_4.JPG",
+   "note": "rotated, slightly tilted, shows crown and lugs"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#c4c4c2",
+  "ring": "#b9b8b5",
+  "dial": "#0f4a63",
+  "dial_light": "#1c7690",
+  "dial_dark": "#07222b",
+  "markers": "#f1f3f4",
+  "red": "#c22a33",
+  "ring_triangle": "#8e1f27",
+  "band": "#3b2015",
+  "band_edge": "#b3202d",
+  "stitch": "#cfc3a9"
+ },
+ "measures": {
+  "width_mm": 44,
+  "thickness_mm": 13.15,
+  "lug_to_lug_mm": 52.5,
+  "lug_width_mm": "22, strap narrows to 20",
+  "ring_numbers": [
+   10,
+   20,
+   30,
+   40,
+   50
+  ],
+  "ring_dots": 6
+ },
+ "watch_out": [
+  "The open red triangle belongs to the short end of the seconds hand, not to the tip.",
+  "The GMT version has a ring from 0 to 36 and a red extra hand.",
+  "The 40 mm version has a dial with lines across it.",
+  "The strap is dark brown in the press photo and redder on real watches."
+ ]
+}

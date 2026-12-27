@@ -1,0 +1,245 @@
+{
+ "id": 184,
+ "status": "page",
+ "slug": "angelus-chronodato",
+ "brand": "Angelus",
+ "model": "Chronodato",
+ "year": "1942",
+ "type": "chronograph",
+ "tagline": "Stopwatch and calendar on one dial",
+ "family": "",
+ "collections": [],
+ "version": "Chronodato of the 1940s, case number 234165: steel, 38 mm, grey-brown dial with a black date ring, hand-wound calibre SF217, English day and month, black leather strap.",
+ "drawn": {
+  "what": "steel, dark dial, case no. 234165",
+  "when": "1940s"
+ },
+ "summary": "A round steel stopwatch watch of 38 mm that also shows the full date. A small window under 12 gives the month and one above 6 gives the weekday. The numbers 1 to 31 run around the edge on a black ring, and a long thin hand with a red tip points to the date. Two small dials sit left and right. The dial is grey with brown specks from age, with thin gold-coloured numerals. Three tiny copper-coloured buttons in the case side set the calendar.",
+ "identify": [
+  "Two windows in line above and below the centre: month under 12, weekday above 6.",
+  "A black ring with the dates 1 to 31 and a hand with a red tip.",
+  "Two small dials at 9 and 3, with rectangular pushers at 2 and 4."
+ ],
+ "facts": {
+  "ring": "Narrow, smooth polished steel, no scale",
+  "markers": "Thin gold-coloured Arabic numerals, 3 and 9 left out",
+  "hands": "Slim dark leaf-shaped hands, thin stopwatch hand, thin date hand with a red tip",
+  "small_dials": "Two: seconds at 9, 45 minutes at 3",
+  "date": "1 to 31 at the edge, shown by a hand. Month under 12, weekday above 6",
+  "crown_buttons": "Ridged crown at 3, rectangular pushers at 2 and 4, three tiny buttons for the calendar"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round steel case of 38 mm with a polished ring and a brushed wall.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "Four slim steel lugs that start wide at the case and get narrower towards a flat square end. A line runs along each one where the brushed side meets the polished top. The pin holes show in the sides.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "A high domed plastic glass.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Grey with a brown tone and small rust-brown specks from age. The surface is matt.",
+   "at": null
+  },
+  {
+   "name": "Date ring",
+   "text": "A black ring around the dial with the numbers 1 to 31 in thin grey-white figures. All have their feet to the centre, so those at the bottom are upside down. The 1 stands just right of 12.",
+   "at": null
+  },
+  {
+   "name": "Minute scale",
+   "text": "Fine gold-coloured lines at the edge of the grey dial, with small numbers from 5 to 60. It serves the stopwatch hand.",
+   "at": null
+  },
+  {
+   "name": "Numerals",
+   "text": "Gold-coloured 12, 1, 2, 4, 5, 6, 7, 8, 10 and 11, thin and rounded. The small dials take the place of 3 and 9.",
+   "at": null
+  },
+  {
+   "name": "Month window",
+   "text": "A black window just under 12 with rounded sides and three white letters, for example FEB. The dial slopes down around it.",
+   "at": null
+  },
+  {
+   "name": "Weekday window",
+   "text": "The same window just above 6, for example TUE.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 9",
+   "text": "A slightly lower circle with fine rings in it and thin gold-coloured lines. It carries 60, 15, 30 and 45. A thin dark hand shows the seconds.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 3",
+   "text": "The same size, with 45 at the top, 15 at the lower right and 30 at the lower left. A small dark leaf-shaped hand counts up to 45 minutes.",
+   "at": null
+  },
+  {
+   "name": "Hour and minute hand",
+   "text": "Slim dark steel leaves with a wide belly close to the centre and a needle tip. The hour hand ends at the inner side of the numerals, the minute hand at the minute scale.",
+   "at": null
+  },
+  {
+   "name": "Stopwatch hand",
+   "text": "A very thin steel needle with a small drop-shaped tail.",
+   "at": null
+  },
+  {
+   "name": "Date hand",
+   "text": "A thin dark needle with a small red triangle at its tip. It ends at the inner edge of the black ring.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "A thin frame in the shape of a low roof surrounds the maker name between the month window and the centre, with Chronodato in script under it. Bars stand for the names.",
+   "at": null
+  },
+  {
+   "name": "Crown and pushers",
+   "text": "A ridged flat steel crown at 3. Two rectangular pushers follow the curve of the case at 2 and 4.",
+   "at": null
+  },
+  {
+   "name": "Calendar buttons",
+   "text": "Three tiny round buttons of copper-coloured metal: one at the top between 12 and 1, one on the left at about 9 and one at the bottom between 6 and 7.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Smooth black leather with two short thick cream stitches near each end. It is a later strap, 19 mm wide.",
+   "at": null
+  }
+ ],
+ "views": {
+  "back": "A plain round steel back with a soft edge and no slots. The brushed middle carries the maker name in a small frame shaped like a roof, with the case number under it. A polished rim runs around it. From behind, the crown and pushers are on the left, and one small calendar button shows on the right.",
+  "side": "The high domed glass takes up almost a third of the height. Below it follow a polished ring, a brushed steel wall and a rounded back. The two pushers are long, flat pills in slots, one on each side of the round toothed crown. The lugs slope down in a straight line to below the level of the back edge, each with a pin hole near its end.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "grey",
+  "ring": "plain",
+  "markers": "arabic",
+  "hands": "leaf",
+  "small_dials": 2,
+  "features": [
+   "stopwatch",
+   "pushers",
+   "small-seconds",
+   "day",
+   "calendar",
+   "pointer-date"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "hand-wound",
+  "display": "analog",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 38,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 13,
+   "src": 2,
+   "note": "Fratello says close to 13 mm for its own example."
+  },
+  "movement": {
+   "v": "Hand-wound, Angelus calibre SF217, 17 jewels, with a column wheel",
+   "src": 2
+  },
+  "made": {
+   "v": "The drawn watch dates from the 1940s. The model came out in 1942",
+   "src": 1,
+   "note": "Phillips says 1943."
+  }
+ },
+ "story": "Angelus was founded in Le Locle in 1891 by the Stolz brothers and later made its own movements. In the 1940s it joined two useful things on one dial: a stopwatch and a full calendar. Several writers call it the first stopwatch wristwatch with a calendar made in series. Phillips is more careful and calls it one of the first. The date is not in a window but on a ring around the dial, where a hand with a red tip points to it. The calendar does not know how long a month is, so the owner corrects it with tiny buttons in the case. At first the name was also written Chronodate. Fratello says it was made for about ten years. A more luxurious version with a moon display and a large date came next, and the old name Angelus was revived much later.",
+ "lookalikes": [
+  {
+   "id": 84,
+   "differs": "The Tri-Compax has a moon display, more small dials and a wide ring with Roman numerals. Its day and month stand in small dials, not in line above and below the centre."
+  },
+  {
+   "id": 82,
+   "differs": "The Longines 13ZN is also a steel stopwatch watch with two small dials and leaf hands, but it has no calendar at all."
+  },
+  {
+   "id": 141,
+   "differs": "The Oris Big Crown also points to the date with a red-tipped hand, but it has no stopwatch, no weekday and no month."
+  },
+  {
+   "id": 28,
+   "differs": "The Patek Philippe 1518 has day and month side by side under 12, three small dials and a moon display."
+  }
+ ],
+ "also_similar": [
+  "Angelus Chronodato in gold or gold-plated",
+  "Angelus Chrono-Datoluxe with moon display and large date",
+  "Angelus Chronodato with light dial"
+ ],
+ "price": {
+  "range": "about €1,500 to €12,000",
+  "covers": "Vintage examples. Fratello named 1,200 to 1,500 euros for a decent one in 2016. A steel one with a dark dial made 12,600 Swiss francs at Phillips in 2022, and 21,250 in 2015. Taken as roughly the same in euros, not converted at an exact rate.",
+  "link": "https://phillips.com/detail/angelus/CH080122/255",
+  "estimate": true,
+  "date": "2026-12"
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Analog:Shift: Angelus Chronodato, 1940s, case 234165, with straight photos of the front, the side and the back",
+   "url": "https://www.analogshift.com/products/angelus-chronodato-triple-calendar-chronograph-as09062"
+  },
+  {
+   "title": "Fratello: Angelus Chronodato chronograph, with size, movement and calendar buttons",
+   "url": "https://www.fratellowatches.com/tbt-angelus-chronodato-31727-2/"
+  },
+  {
+   "title": "Phillips 2022, lot 255: Angelus Chronodato in steel with two-tone dark dial",
+   "url": "https://phillips.com/detail/angelus/CH080122/255"
+  },
+  {
+   "title": "Phillips 2015, lot 137: the same watch",
+   "url": "https://phillips.com/detail/angelus/CH080515/137"
+  },
+  {
+   "title": "Gear Patrol: watches you should know, the Angelus Chronodato",
+   "url": "https://www.gearpatrol.com/watches/a698954/watches-you-should-know-angelus-chronodato/"
+  },
+  {
+   "title": "Chronopedia: Angelus Chronodate",
+   "url": "https://chronopedia.club/Angelus_Chronodate"
+  }
+ ],
+ "review": {
+  "front": "Placeholder. The drawing is still to come.",
+  "views": "Back and side after straight photos of the drawn watch.",
+  "facts": "Size, movement and date from Analog:Shift. Thickness, calendar buttons and the length of production from Fratello. Prices from Phillips and Fratello.",
+  "by": "facts gathered, no second reader yet",
+  "date": "2026-12-27",
+  "open": [
+   "Analog:Shift, Fratello, Gear Patrol and Chronopedia say 1942, Phillips says 1943.",
+   "Whether it was the first stopwatch wristwatch with a calendar made in series is not certain. Phillips calls it one of the first.",
+   "The dealer calls the dial grey. On the straight photo it looks grey-brown. We do not know how dark it was when new.",
+   "The strap is modern."
+  ]
+ }
+}

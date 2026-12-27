@@ -1,0 +1,74 @@
+{
+ "version": "Angelus Chronodato, 1940s, steel 38 mm, case no. 234165, grey dial with black date ring, calibre SF217 (Analog:Shift AS09062)",
+ "front": [
+  {
+   "page": "https://www.analogshift.com/products/angelus-chronodato-triple-calendar-chronograph-as09062",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS09062_40991636_ANGELUS_CHRONODATOTRIPLECALENDARCHRONOGRAPH_234165-1.jpg?v=1730493530&width=1500",
+   "note": "straight, the drawn watch"
+  },
+  {
+   "page": "https://www.analogshift.com/products/angelus-chronodato-triple-calendar-chronograph-as09062",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS09062_40991636_ANGELUS_CHRONODATOTRIPLECALENDARCHRONOGRAPH_234165-2.jpg?v=1730493554&width=1500",
+   "note": "on the wrist, rotated, dial very clear"
+  },
+  {
+   "page": "https://phillips.com/detail/angelus/CH080122/255",
+   "image": "https://dist.phillips.com/auction-assets/CH080122/255_001.jpg",
+   "note": "another example, slightly turned, sharp; dates at the bottom are upright and the lugs have a sharper shape"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.analogshift.com/products/angelus-chronodato-triple-calendar-chronograph-as09062",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS09062_40991636_ANGELUS_CHRONODATOTRIPLECALENDARCHRONOGRAPH_234165-7.jpg?v=1730493545&width=1500",
+   "note": "straight, the drawn watch"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.analogshift.com/products/angelus-chronodato-triple-calendar-chronograph-as09062",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS09062_40991636_ANGELUS_CHRONODATOTRIPLECALENDARCHRONOGRAPH_234165-6.jpg?v=1730493541&width=1500",
+   "note": "straight crown side, the drawn watch"
+  },
+  {
+   "page": "https://www.analogshift.com/products/angelus-chronodato-triple-calendar-chronograph-as09062",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS09062_40991636_ANGELUS_CHRONODATOTRIPLECALENDARCHRONOGRAPH_234165-5.jpg?v=1730493534&width=1500",
+   "note": "turned to show the crown side"
+  },
+  {
+   "page": "https://phillips.com/detail/angelus/CH080122/255",
+   "image": "https://dist.phillips.com/auction-assets/CH080122/255_002.jpg",
+   "note": "crown side of the Phillips example from above"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#c9cbcc",
+  "dial": "#6d6357",
+  "date_ring": "#23262a",
+  "date_numbers": "#8f9294",
+  "numerals": "#cdb377",
+  "hands": "#33353a",
+  "red": "#d8202a",
+  "windows": "#17181a",
+  "window_text": "#e6e3dc",
+  "buttons": "#a0705a",
+  "band": "#2b2828",
+  "stitch": "#ddd5c6"
+ },
+ "measures": {
+  "width_mm": 38,
+  "thickness_mm": "close to 13",
+  "lug_width_mm": 19,
+  "dates": 31,
+  "numerals": 10,
+  "calendar_buttons": 3
+ },
+ "watch_out": [
+  "The Phillips example has upright date numbers at the bottom and red marks in the dial at 3: do not mix the two versions.",
+  "The small dial at 3 counts to 45 minutes, not 30.",
+  "The brown specks are age: leave them out or keep them very light.",
+  "The date ring lies under the curved glass edge and looks blurred in the straight photo. Use the wrist photo for its numbers.",
+  "31 dates share the circle, so they do not line up with the minute lines."
+ ]
+}

@@ -63,12 +63,12 @@
   },
   {
    "name": "Hour numbers",
-   "text": "Black numerals 1 to 24 near the edge, tall and narrow, with 24 at the top. All are turned so that their feet point to the centre in the upper half. In the lower half, from 7 to 17, they are flipped so that they can be read upright.",
+   "text": "Black numerals 1 to 24 near the edge, tall and narrow, with 24 at the top. All are turned so that their feet point to the centre in the upper half. In the lower half, from about 7 to 17, they are flipped so that they can be read upright.",
    "at": null
   },
   {
    "name": "Minute scale",
-   "text": "Inside the hour numbers runs a circle of thin black minute lines with small black numbers from 5 to 60 on its inner side. The numbers 15 is hidden by the date.",
+   "text": "Inside the hour numbers runs a circle of thin black minute lines with small black numbers from 5 to 60 on its inner side. The 15 is hidden by the date.",
    "at": null
   },
   {
@@ -165,7 +165,7 @@
    "note": "The dealer says about 1954 to 1955. The magnifier and the stop for the seconds came in March 1955, and the tail moved to the hour hand in mid-1956, so the watch fits between the two."
   }
  },
- "story": "In July 1953 the sales manager of Glycine, Samuel Glur, wrote to the owner of the firm about a talk with a pilot, Captain Chet Brown of Thai Airways. The pilot wanted a waterproof automatic watch with a date, a 24-hour dial and a turning 24-hour ring. Glycine listened and shipped the first Airman before Christmas of the same year. Pilots who cross time zones could now read home time and local time at one glance, without mixing up day and night. In 1955 a neat trick was added. When the crown is pulled out, a tiny pin comes up through the dial at 24 and stops the seconds hand there, so the watch can be set to the second. Many American airmen bought one during the Vietnam war, although it was never official kit.",
+ "story": "In July 1953 the sales manager of Glycine, Samuel Glur, wrote to the owner of the firm about a talk with a pilot, Captain Ched Brown of Thai Airways. The pilot wanted a waterproof automatic watch with a date, a 24-hour dial and a turning 24-hour ring. Glycine listened and shipped the first Airman before Christmas of the same year. Pilots who cross time zones could now read home time and local time at one glance, without mixing up day and night. In 1955 a neat trick was added. When the crown is pulled out, a tiny pin comes up through the dial at 24 and stops the seconds hand there, so the watch can be set to the second. Later the Airman became closely linked with the war in Vietnam, although it was not standard kit for soldiers there.",
  "lookalikes": [
   {
    "id": 62,
@@ -223,7 +223,6 @@
   "date": "2026-12-27",
   "open": [
    "The dealer calls the watch about 1954 to 1955 in the text and 1960s in the table. The details on the dial point to 1955 or early 1956.",
-   "The pilot's first name is spelled Ched on Glycintennial. We follow the more common spelling Chet, which we could not check.",
    "No source gave the thickness.",
    "The leather strap is not original."
   ]

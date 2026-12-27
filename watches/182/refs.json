@@ -1,0 +1,99 @@
+{
+ "version": "Doxa SUB 200 T.Graph Professional, vintage, ref. 28799-4, 1970s, steel, orange dial, beads bracelet (Analog:Shift AS08728)",
+ "front": [
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200T.GRAPH_28799-4-1.jpg?v=1730490511&width=1500",
+   "note": "straight, the drawn watch"
+  },
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200T.GRAPH_28799-4-6.jpg?v=1730490538&width=1500",
+   "note": "from above, rotated about 25 degrees, sharp"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-sharkhunter-as03458",
+   "image": "https://www.analogshift.com/cdn/shop/products/DOXA_AS03458_3.jpg?v=1573662178&width=1500",
+   "note": "Sharkhunter, rotated and slightly tilted, one side of the bracelet off"
+  },
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-sharkhunter-as03458",
+   "image": "https://www.analogshift.com/cdn/shop/products/DOXA_AS03458_5.jpg?v=1573662178&width=1500",
+   "note": "Sharkhunter, partly behind the clasp"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200T.GRAPH_28799-4-4.jpg?v=1730490526&width=1500",
+   "note": "straight crown side, the drawn watch"
+  },
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200T.GRAPH_28799-4-2.jpg?v=1730490515&width=1500",
+   "note": "turned to show the crown side"
+  },
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200T.GRAPH_28799-4-3.jpg?v=1730490518&width=1500",
+   "note": "turned to show the left side"
+  },
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-sharkhunter-as03458",
+   "image": "https://www.analogshift.com/cdn/shop/products/DOXA_AS03458_4.jpg?v=1573662178&width=1500",
+   "note": "Sharkhunter from the 6 o'clock end"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200TGRAPH-7.jpg?v=1730490530&width=1500",
+   "note": "very close view of hands, small dials and markers"
+  },
+  {
+   "page": "https://analogshift.com/products/doxa-sub-200-t-graph-professional-as08728",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS08728_40991438_DOXA_SUB200T.GRAPH_28799-4-8.jpg?v=1730490542&width=1500",
+   "note": "close view of ring and dial"
+  }
+ ],
+ "colours": {
+  "case": "#a9a8a5",
+  "ring": "#c0c2c4",
+  "dial": "#fb6a2c",
+  "ring_orange": "#e8492f",
+  "black": "#191c22",
+  "glow": "#f0d7a8",
+  "small_dials": "#eeeeea",
+  "yellow": "#e8d23a",
+  "seconds_hand": "#d2822c",
+  "minute_counter_hand": "#e8502c",
+  "band": "#b3b2ae"
+ },
+ "measures": {
+  "width_mm": "42 to 43",
+  "lug_width_mm": 20,
+  "back_slots": 6,
+  "depth_figures": [
+   190,
+   150,
+   140,
+   130,
+   120,
+   110,
+   100,
+   90,
+   80,
+   70,
+   60
+  ]
+ },
+ "watch_out": [
+  "The re-edition of 2019 (805.10.351.10) looks almost the same. Do not use its photos.",
+  "The hour hand is much shorter than the minute hand. That is correct.",
+  "The yellow and black blocks at 3 alternate: check their order on the close photo.",
+  "The Sharkhunter has other figures on its ring: use it only for the back.",
+  "The first depth figure after FT is 190."
+ ]
+}

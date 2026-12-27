@@ -1,0 +1,80 @@
+{
+ "version": "Zodiac Super Sea Wolf 75 ATM, 1970s, steel, black dial, date, steel hands, steel bracelet (Heritage 21151, lot 12123)",
+ "front": [
+  {
+   "page": "https://jewelry.ha.com/itm/timepieces/zodiac-super-seawolf-75-atm-steel-automatic-circa-1970-s/a/21151-12123.s",
+   "image": "https://dyn1.heritagestatic.com/ha?p=2-2-0-0-1-22001515&it=product",
+   "note": "straight, 1940 px wide, the drawn watch"
+  },
+  {
+   "page": "https://www.analogshift.com/products/zodiac-super-seawolf-as04254",
+   "image": "https://www.analogshift.com/cdn/shop/products/AS04254_40990154_ZODIAC_SUPERSEAWOLF_862.836-1.jpg",
+   "note": "straight, but the version 862.836 with weekday and orange minute hand"
+  },
+  {
+   "page": "https://www.emmywatch.com/?p=18063",
+   "image": "https://www.emmywatch.com/wp-content/uploads/2024/06/superseawolf4-800x800.jpg",
+   "note": "722.936, rotated and slightly tilted"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.emmywatch.com/?p=18063",
+   "image": "https://www.emmywatch.com/wp-content/uploads/2024/06/superseawolf7-800x800.jpg",
+   "note": "722.936, almost straight, turned 90 degrees"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.emmywatch.com/?p=18063",
+   "image": "https://www.emmywatch.com/wp-content/uploads/2024/06/superseawolf6-800x800.jpg",
+   "note": "722.936, crown side, rotated about 35 degrees"
+  },
+  {
+   "page": "https://www.craftandtailored.com/products/1970s-zodiac-super-sea-wolf-ref-722-936",
+   "image": "https://www.craftandtailored.com/cdn/shop/products/DSC01631.JPG?v=1571439818",
+   "note": "722.936, close and steep, shows the flat sides of the glass ring"
+  },
+  {
+   "page": "https://www.analogshift.com/products/zodiac-super-seawolf-as04254",
+   "image": "https://www.analogshift.com/cdn/shop/products/AS04254_40990154_ZODIAC_SUPERSEAWOLF-4.jpg",
+   "note": "862.836, seen from the 6 o'clock end"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.emmywatch.com/?p=18063",
+   "image": "https://www.emmywatch.com/wp-content/uploads/2024/06/superseawolf8-800x800.jpg",
+   "note": "movement"
+  }
+ ],
+ "colours": {
+  "case": "#cfcdc9",
+  "ring": "#17181a",
+  "dial": "#1d1d1f",
+  "blocks": "#d9a55c",
+  "hands": "#cfcbc2",
+  "hands_glow": "#d4dcc0",
+  "date_window": "#e6dcb8",
+  "triangle": "#cbb98c",
+  "lettering": "#e9ddb6",
+  "atm_text": "#c99250"
+ },
+ "measures": {
+  "width_mm": 43,
+  "back_slots": 6,
+  "hour_blocks": 11,
+  "ring_numbers": [
+   15,
+   30,
+   45
+  ]
+ },
+ "watch_out": [
+  "The turning ring in the photo stands a little to the left: put the triangle at 12.",
+  "The blocks are chipped on the photo: draw them clean.",
+  "The minute hand in this version is steel. The orange arrow-shaped one belongs to another version.",
+  "The polished glass ring has flat sides on its outer edge, its inner edge is round.",
+  "There is no block at 3: the date takes its place."
+ ]
+}
