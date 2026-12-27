@@ -1,0 +1,70 @@
+{
+ "version": "MultiChron 30M Clamshell, 1940s, steel, two-tone silver dial with red scales, luminous numerals, tan strap (Oliver & Clarke, OC1060)",
+ "front": [
+  {
+   "page": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case-1",
+   "image": "https://oliverandclarke.com/cdn/shop/files/GALLET_CHRONO_WEB_1.jpg?v=1699906926&width=1600",
+   "note": "straight, the drawn watch"
+  },
+  {
+   "page": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case-1",
+   "image": "https://oliverandclarke.com/cdn/shop/files/GALLET_CHRONO_WHITE_WEB_13.jpg?v=1711411615&width=1600",
+   "note": "on the wrist, nearly straight, the drawn watch; the dial looks lighter here"
+  },
+  {
+   "page": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case",
+   "image": "https://oliverandclarke.com/cdn/shop/products/GALLET_CHRONO_STRAP_WEB_1.jpg?v=1696241866&width=1600",
+   "note": "straight, black dial version of the same case"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case-1",
+   "image": "https://oliverandclarke.com/cdn/shop/files/GALLET_CHRONO_WEB_5.jpg?v=1711411615&width=1600",
+   "note": "tilted, the drawn watch, all four screws visible"
+  },
+  {
+   "page": "https://www.windvintage.com/gallet-clamshell-multichron-30",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b213f95506fbec9b54e014c/12ebd1a7-eae3-4db4-b645-9b032ccb7fe9/DSC06348.JPG",
+   "note": "nearly straight but turned, black dial version"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case-1",
+   "image": "https://oliverandclarke.com/cdn/shop/files/GALLET_CHRONO_WEB_4.jpg?v=1711411615&width=1600",
+   "note": "low view from the 12 side, the drawn watch"
+  },
+  {
+   "page": "https://oliverandclarke.com/products/gallet-multichron-30m-chronograph-clamshell-case-1",
+   "image": "https://oliverandclarke.com/cdn/shop/files/GALLET_CHRONO_WEB_3.jpg?v=1711411615&width=1600",
+   "note": "angled view of the crown side, the drawn watch"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#C9CBCC",
+  "dial_centre": "#E8E0D3",
+  "dial_hour_band": "#B4B6B1",
+  "minute_track": "#E6DCCB",
+  "scales": "#E2583F",
+  "numerals": "#4A4A40",
+  "hands": "#23232B",
+  "hand_fill": "#E3C98C",
+  "strap": "#B25A22"
+ },
+ "measures": {
+  "width_mm": "34 to 35, sources differ",
+  "lug_to_lug_mm": "about 42",
+  "lug_width_mm": 18,
+  "back_screws": 4,
+  "small_dials": 2
+ },
+ "watch_out": [
+  "Many dials exist in this case: black, silver, two-tone, with and without glowing paint. Do not mix them.",
+  "No numerals 3 and 9: the small dials stand there.",
+  "The red spiral in the middle is a speed scale; the red ring at the edge is a distance scale. They are two separate scales.",
+  "The four screws sit on the back, at the root of the lugs. They cannot be seen from the front.",
+  "Some crowns on photographed watches are later replacements."
+ ]
+}

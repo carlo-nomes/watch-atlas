@@ -1,0 +1,74 @@
+{
+ "version": "Series 2 for the Royal Navy, steel, 38 mm, black dial with circled T and broad arrow (Antiquorum 2026, lot 12), on a khaki fabric strap as on the watch of Bulang & Sons",
+ "front": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/lemania-series-2-lot-387-12",
+   "image": "https://images-catalog.antiquorum.swiss/images/387/lots/12/12.jpg",
+   "note": "straight, the drawn watch, on a black leather strap"
+  },
+  {
+   "page": "https://bulangandsons.eu/fr/products/lemania-military-mono-pusher-chronograph-black-dial-second-series-for-british-armed-forces-w2931",
+   "image": "https://bulangandsons.eu/cdn/shop/files/W-2931LemaniaMilitaryMonopusherchronographBlackdial_001.jpg?v=1730455850&width=2048",
+   "note": "slightly tilted and turned, same dial, on the fabric strap"
+  },
+  {
+   "page": "https://bulangandsons.eu/fr/products/lemania-military-mono-pusher-chronograph-black-dial-second-series-for-british-armed-forces-w2931",
+   "image": "https://bulangandsons.eu/cdn/shop/files/W-2931LemaniaMilitaryMonopusherchronographBlackdial_002.jpg?v=1730455850&width=2048",
+   "note": "dial close up, same type of dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/lemania-series-2-lot-387-12",
+   "image": "https://images-catalog.antiquorum.swiss/images/387/lots/12/12_2.jpg",
+   "note": "straight from above but turned, the drawn watch, without a strap"
+  },
+  {
+   "page": "https://bulangandsons.eu/fr/products/lemania-military-mono-pusher-chronograph-black-dial-second-series-for-british-armed-forces-w2931",
+   "image": "https://bulangandsons.eu/cdn/shop/files/W-2931LemaniaMilitaryMonopusherchronographBlackdial_003.jpg?v=1730455850&width=2048",
+   "note": "tilted, a back with notches in the outer edge and the fixed strap bars in view"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://bulangandsons.eu/fr/products/lemania-military-mono-pusher-chronograph-black-dial-second-series-for-british-armed-forces-w2931",
+   "image": "https://bulangandsons.eu/cdn/shop/files/W-2931LemaniaMilitaryMonopusherchronographBlackdial_006.jpg?v=1730455850&width=2048",
+   "note": "low view of the crown side"
+  },
+  {
+   "page": "https://bulangandsons.eu/fr/products/lemania-military-mono-pusher-chronograph-black-dial-second-series-for-british-armed-forces-w2931",
+   "image": "https://bulangandsons.eu/cdn/shop/files/W-2931LemaniaMilitaryMonopusherchronographBlackdial_005.jpg?v=1730455850&width=2048",
+   "note": "low view of the left side"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://bulangandsons.eu/fr/products/lemania-military-mono-pusher-chronograph-black-dial-second-series-for-british-armed-forces-w2931",
+   "image": "https://bulangandsons.eu/cdn/shop/files/W-2931LemaniaMilitaryMonopusherchronographBlackdial_007.jpg?v=1730455850&width=2048",
+   "note": "button and crown close up"
+  }
+ ],
+ "colours": {
+  "case": "#C4C2BF",
+  "dial": "#101114",
+  "numerals": "#DDEBEA",
+  "aged_paint": "#C8874A",
+  "hand_fill": "#D9C08C",
+  "strap": "#8F8462"
+ },
+ "measures": {
+  "width_mm": "38 to 38.5",
+  "thickness_mm": 13,
+  "height_mm": 46,
+  "lug_width_mm": 20,
+  "back_notches": 6,
+  "button_angle": "about 2 o'clock"
+ },
+ "watch_out": [
+  "Only one button, at 2. There is nothing at 4.",
+  "The case is the same left and right. The lopsided case belongs to the third series.",
+  "The 12 and the 6 have aged orange paint; the other numerals are plain white.",
+  "The back of the Bulang & Sons watch has notches in the outer edge. Craft & Tailored counts that as Series 1. Follow the Antiquorum back, with six square notches in the sloping edge.",
+  "White dials are more common than black ones."
+ ]
+}

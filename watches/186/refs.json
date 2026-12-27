@@ -1,0 +1,57 @@
+{
+ "version": "Reference 242T, also listed as 8024, 1960s, steel, matt black dial, on an olive-brown perforated strap (Analog Shift, AS10235)",
+ "front": [
+  {
+   "page": "https://www.analogshift.com/products/wittnauer-professional-chronograph-242t-as10235",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS10235_40992200_WITTNAUER_242TCHRONOGRAPH_242T.jpg?v=1730518282",
+   "note": "straight, the drawn watch"
+  },
+  {
+   "page": "https://www.analogshift.com/products/wittnauer-professional-chronograph-242t-as10235",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS10235_40992200_WITTNAUER_242TCHRONOGRAPH_242T-1.jpg?v=1730518314",
+   "note": "straight from above but turned, sharp dial details, the drawn watch"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.analogshift.com/products/wittnauer-professional-chronograph-242t-as10235",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS10235_40992200_WITTNAUER_242TCHRONOGRAPH_242T-4.jpg?v=1730518292",
+   "note": "straight, the drawn watch"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.analogshift.com/products/wittnauer-professional-chronograph-242t-as10235",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS10235_40992200_WITTNAUER_242TCHRONOGRAPH_242T-2.jpg?v=1730518285",
+   "note": "angled, crown side, the drawn watch"
+  },
+  {
+   "page": "https://www.analogshift.com/products/wittnauer-professional-chronograph-242t-as10235",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS10235_40992200_WITTNAUER_242TCHRONOGRAPH_242T-3.jpg?v=1730518289",
+   "note": "angled, left side, the drawn watch"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#CFCDC9",
+  "dial": "#1E2021",
+  "print": "#E9EDEC",
+  "dots": "#E8D5A4",
+  "hand_fill": "#E9E3D0",
+  "strap": "#5E4E3C"
+ },
+ "measures": {
+  "width_mm": 38,
+  "thickness_mm": 13,
+  "lug_width_mm": 20,
+  "back_notches": 6,
+  "outer_scale": "100 lines, numbers every 10, no 50",
+  "small_dials": 3
+ },
+ "watch_out": [
+  "The outer scale counts to 100, not to 60. The number 50 is left out because the 6 o'clock dot stands there.",
+  "The small dials are not framed: only their lines and figures show on the black dial.",
+  "The rare white dial (8024-242T) has other hands and a speed scale.",
+  "The strap is modern. Another photographed watch has its own steel bracelet."
+ ]
+}

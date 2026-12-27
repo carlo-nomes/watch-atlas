@@ -1,0 +1,60 @@
+{
+ "version": "Reference 58-01-01-04-04 (also written 1-58-01-01-04-04), white gold, 42 mm, silver grained dial, about 2009, black alligator strap (Phillips, lot 8148)",
+ "front": [
+  {
+   "page": "https://www.phillips.com/detail/glashutte-original/236984",
+   "image": "https://dist.phillips.com/auction-assets/HK080326/236984_001.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "straight, the drawn watch"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/glashutte-original-58-01-01-04-04-senator-chronometer-18k-white-g-34743",
+   "image": "https://images.europeanwatch.com/images/34/34743-1.jpg",
+   "note": "almost straight, dial very clear, same reference; ends of the lugs and strap cut off"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/glashutte-original/236984",
+   "image": "https://dist.phillips.com/auction-assets/HK080326/236984_003.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "straight, the drawn watch, glass back with the movement"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/glashutte-original/236984",
+   "image": "https://dist.phillips.com/auction-assets/HK080326/236984_004.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "low view of the crown side, with the small corrector button, the drawn watch"
+  },
+  {
+   "page": "https://www.phillips.com/detail/glashutte-original/236984",
+   "image": "https://dist.phillips.com/auction-assets/HK080326/236984_005.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "low view of the left side, the drawn watch"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#C9C6C0",
+  "dial": "#E4E1D8",
+  "numerals": "#1A1A1C",
+  "hands": "#1F5C86",
+  "date": "#F2F2EE",
+  "movement": "#D8D6D3",
+  "movement_gold": "#D79A3C",
+  "strap": "#17181B"
+ },
+ "measures": {
+  "width_mm": 42,
+  "thickness_mm": 12.3,
+  "small_dials": 2,
+  "back_screws": 5,
+  "gauge": "9, 18, 27, 36 between AUF and AB, 45 hours in all"
+ },
+ "watch_out": [
+  "The two small dials are not the same size: the one at 6 is clearly larger. Both are sunk into the dial.",
+  "The XII cuts into the top of the power gauge, so its circle is open there.",
+  "There is no VI and no III. The I is one stroke. V and VII are cut off by the seconds dial.",
+  "The 4 is written IIII.",
+  "The small round hole at the bottom of the power gauge is white by day and black by night.",
+  "Later watches have a blue dial, and the Regulator version has quite another dial."
+ ]
+}

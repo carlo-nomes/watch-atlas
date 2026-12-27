@@ -1,0 +1,68 @@
+{
+ "version": "Spezimatic with date, gold-plated, 33 mm, blue dial that darkens towards the edge, back number 739966, black grained strap (Dumarko)",
+ "front": [
+  {
+   "page": "https://dumarko.com/products/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s",
+   "image": "https://dumarko.com/cdn/shop/files/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s-5039247.jpg?v=1757066648&width=1600",
+   "note": "almost straight from above but turned about 20 degrees, the drawn watch"
+  },
+  {
+   "page": "https://dumarko.com/products/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s",
+   "image": "https://dumarko.com/cdn/shop/files/5H9A4390.jpg?v=1756994961&width=1600",
+   "note": "on the wrist, slightly tilted, the drawn watch"
+  },
+  {
+   "page": "https://dumarko.com/products/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s",
+   "image": "https://dumarko.com/cdn/shop/files/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s-5641561.jpg?v=1757066649&width=1600",
+   "note": "slightly tilted, the drawn watch on another strap"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://dumarko.com/products/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s",
+   "image": "https://dumarko.com/cdn/shop/files/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s-6240594.jpg?v=1757066648&width=1600",
+   "note": "straight from above but turned, the drawn watch, all text readable"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://dumarko.com/products/glashutte-spezimatic-vintage-german-watch-blue-dial-gold-plated-case-from-1970s",
+   "image": "https://dumarko.com/cdn/shop/files/5H9A4422.jpg?v=1756994962&width=1600",
+   "note": "angled front view that shows a little of the crown side and the lugs, no real side photo"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.poljot24.de/en/glashuette-gub-spezimatic-g320.html",
+   "image": "https://www.poljot24.de/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/1/7/17.04.2024glash_tte1.jpg",
+   "note": "other version of 1969: gold-plated, blue dial with numerals 12, 6 and 9"
+  },
+  {
+   "page": "https://www.poljot24.de/en/g651.html",
+   "image": "https://www.poljot24.de/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/0/5/05.05.202630.jpg",
+   "note": "almost straight, other version: chrome-plated, black and white dial, no date"
+  }
+ ],
+ "colours": {
+  "case": "#D2A94E",
+  "dial_centre": "#1F5A8C",
+  "dial_edge": "#2B2D33",
+  "markers": "#C9A03E",
+  "marker_sides": "#E8E6DF",
+  "hands": "#B58E2C",
+  "strap": "#121214",
+  "back": "#C9C9C9"
+ },
+ "measures": {
+  "width_mm": 33,
+  "lug_to_lug_mm": 38,
+  "lug_width_mm": 18
+ },
+ "watch_out": [
+  "There are hundreds of Spezimatic dials. Follow only the photos of this one.",
+  "The blocks at 12, 6 and 9 have white strips along both long sides. The block at 12 is the widest. The others are plain gold.",
+  "No block at 3: the date stands there in a thin pale frame.",
+  "The dark edge of the dial is part of the dial, not a shadow.",
+  "Hour and minute hands have short square tails that form a small cross."
+ ]
+}

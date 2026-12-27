@@ -1,0 +1,66 @@
+{
+ "version": "R27 of 1958, solid gold, plain silver dial with lightning emblem and kite-shaped markers, black leather strap (Crazywatches)",
+ "front": [
+  {
+   "page": "https://crazywatches.pl/lip-r27-electric-1958",
+   "image": "https://www.crazywatches.pl/images/upload/electric/lipr27electric1.jpg",
+   "note": "almost straight but turned, the drawn watch"
+  },
+  {
+   "page": "https://crazywatches.pl/lip-r27-electric-1958",
+   "image": "https://www.crazywatches.pl/images/upload/electric/lipr27electric3.jpg",
+   "note": "slightly tilted and turned, the drawn watch"
+  },
+  {
+   "page": "https://electric-watches.co.uk/makers/lip/",
+   "image": "https://electric-watches.co.uk/wp/wp-content/uploads/LIP-R27-Gold-1.jpg",
+   "note": "almost straight, other gold R27 with an engraved wave pattern on the dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://crazywatches.pl/lip-r27-electric-1958",
+   "image": "https://www.crazywatches.pl/images/upload/electric/lipr27electric5.jpg",
+   "note": "tilted, the drawn watch, number 22825"
+  },
+  {
+   "page": "https://electric-watches.co.uk/makers/lip/",
+   "image": "https://electric-watches.co.uk/wp/wp-content/uploads/LIP-R27-Gold-3.jpg",
+   "note": "nearly straight but turned, other gold R27, very clear"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://crazywatches.pl/lip-r27-electric-1958",
+   "image": "https://www.crazywatches.pl/images/upload/electric/lipr27electric2.jpg",
+   "note": "angled, shows ring, wall and one lug, the drawn watch"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://electric-watches.co.uk/makers/lip/",
+   "image": "https://electric-watches.co.uk/wp/wp-content/uploads/LIP-R27-1-Back.jpg",
+   "note": "steel version of the back, with four pits in each battery lid instead of two"
+  }
+ ],
+ "colours": {
+  "case": "#D9AE62",
+  "dial": "#DAD8CC",
+  "markers": "#C99A5B",
+  "hands": "#8A5A45",
+  "emblem_print": "#1B1B1B",
+  "strap": "#141416"
+ },
+ "measures": {
+  "width_mm": 38,
+  "battery_lids": 2,
+  "pits_per_lid": 2
+ },
+ "watch_out": [
+  "There is no crown on the side. The time is set with a round flat key on the back.",
+  "The tail of the seconds hand is a small lightning bolt.",
+  "The dial of the General de Gaulle watch and the engraved wave dial are other versions.",
+  "Do not take the modern Lip General de Gaulle as an example.",
+  "The colour of the gold differs from photo to photo, between yellow and rose."
+ ]
+}

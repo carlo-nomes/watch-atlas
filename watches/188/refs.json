@@ -1,0 +1,68 @@
+{
+ "version": "53 00 16 on the back, steel, 38.5 mm, blue dial with triangle, dots and bars, black ring with bracket lock, blue leather strap (Analog Shift, AS03502)",
+ "front": [
+  {
+   "page": "https://analogshift.com/products/yema-superman-as03502",
+   "image": "https://www.analogshift.com/cdn/shop/products/YEMA_SUPERMAN_AS03502.jpg?v=1576791105&width=1500",
+   "note": "straight, the drawn watch"
+  },
+  {
+   "page": "https://analogshift.com/products/yema-superman-as03502",
+   "image": "https://www.analogshift.com/cdn/shop/products/YEMA_SUPERMAN_AS03502_5.jpg?v=1576791105&width=1500",
+   "note": "from above but turned, the drawn watch; the dial looks almost black"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://analogshift.com/products/yema-superman-as03502",
+   "image": "https://www.analogshift.com/cdn/shop/products/YEMA_SUPERMAN_AS03502_3.jpg?v=1576791105&width=1500",
+   "note": "straight from above but turned, the drawn watch"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://analogshift.com/products/yema-superman-as03502",
+   "image": "https://www.analogshift.com/cdn/shop/products/YEMA_SUPERMAN_AS03502_2.jpg?v=1576791105&width=1500",
+   "note": "angled, left side, the drawn watch"
+  },
+  {
+   "page": "https://analogshift.com/products/yema-superman-as03502",
+   "image": "https://www.analogshift.com/cdn/shop/products/YEMA_SUPERMAN_AS03502_4.jpg?v=1576791105&width=1500",
+   "note": "level view from the 6 or 12 side, shows the heights and the bracket, the drawn watch"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.analogshift.com/collections/all/products/yema-superman-diver-as11127",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS11127_40992635_YEMA_SUPERMAN_550016-1_f3e22c50-dd39-4db6-a7b8-f778e4cb0a66.jpg?v=1763411996&width=1500",
+   "note": "straight and very sharp, other dial (55 00 16), good for the bracket, crown and guards"
+  },
+  {
+   "page": "https://www.fratellowatches.com/tbt-yema-superman-early-diver/",
+   "image": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2017/06/P7030622.jpg?ssl=1",
+   "note": "early version sold as LeJour, bracket and guards from above"
+  }
+ ],
+ "colours": {
+  "case": "#C8C5BE",
+  "dial": "#3E5C94",
+  "ring": "#17191D",
+  "ring_print": "#C9C7B8",
+  "paint": "#EAD9A0",
+  "strap": "#24365F"
+ },
+ "measures": {
+  "width_mm": "38.5 to 39",
+  "thickness_mm": "14, from another reference",
+  "height_mm": "48, from another reference",
+  "lug_width_mm": 19,
+  "back_notches": 6
+ },
+ "watch_out": [
+  "The bracket is a separate steel frame that lies over the ring at 3. It has a window through which the ring shows.",
+  "The numerals on the ring turn with it: they stand with their feet towards the centre, so 30 is upside down at the bottom.",
+  "The arrowhead is on the long minute hand. On the 55 00 16 shown under detail it is also on the longer hand, but the markers there are square.",
+  "Superman dials differ a lot: big wedges, square blocks, or dots and bars. Use only dots, bars and the triangle here.",
+  "The dial shifts from mid blue to almost black with the light."
+ ]
+}
