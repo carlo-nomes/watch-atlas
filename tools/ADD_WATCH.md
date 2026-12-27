@@ -42,3 +42,7 @@ Two fields, shown side by side at the top of every page:
 - `drawn`: `{"what": "ref. 15202ST", "when": "2000 to 2021"}`: the exact version in the drawing and when it was made. Leave `when` empty if no source gives it. Never guess.
 
 If the title names a reference, `year` is the start of that reference.
+
+## Overlay before the second reader
+
+Before a front goes to the second reader, lay it over at least one straight photo with `tools/builder/overlay.py` (see `tools/builder/README.md`). Correct what is really wrong, and write what stays different, and why, in `review.open`.

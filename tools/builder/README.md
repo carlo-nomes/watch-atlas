@@ -26,6 +26,26 @@ python3 tools/builder/specimen.py out.png
 - **hands:** `time` sets the angles, so hour and minute hand always agree. Shapes: baton, pencil, dauphine, sword, leaf, points. `extras` adds a lozenge or disc, `neck` a thin start, `strip` the glowing part.
 - **mark shapes** (scale, track, markers): bar, dot, triangle, numeral, points. Numerals: sans, serif or roman; `facing` out, in, upright or readable.
 
+## Photo overlay
+
+```
+python3 tools/builder/overlay.py watches/004/front.svg photo.jpg --hands 63-68 --out over.jpg
+python3 tools/builder/test_overlay.py
+```
+
+Works on every front drawing, also those not made by the builder. It finds the watch in the photo, turns the hands to the time shown, and then lists:
+
+1. drawn edges that lie more than 1 unit from the nearest edge in the photo, with place, size and direction;
+2. clear edges in the photo where nothing is drawn. This is how a missing facet or a case that ends too early shows up.
+
+In the picture: green within 0.5 unit, yellow within 1, red more, grey no edge found, pink photo edge with nothing drawn.
+
+- **It points, it does not decide.** Reflections, shadows and links that sit differently also show up. Look at the picture before you change a drawing, and confirm on a second photo.
+- It needs a photo taken straight from the front, preferably with 3.5 pixels per unit or more (a case about 500 pixels wide).
+- It refuses when it cannot find the watch, and when the photo is full of lines (an engraved dial). `WEAK FIT` means: far off, another watch, or placed wrongly.
+- It does not judge colour, lettering, dial patterns or the sides and back.
+- Do not put other people's photos in the repo.
+
 ## Known limits
 
 Sans and serif figures use the font of the reader's device; height and width are fixed, details are not. Special figures need `points`.

@@ -3,3 +3,5 @@ svgelements
 cairosvg
 pillow
 pyyaml
+opencv-python-headless
+numpy
