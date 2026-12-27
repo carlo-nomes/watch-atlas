@@ -1,0 +1,56 @@
+{
+ "version": "Glycine Airman, first type, about 1955, steel, silver 24-hour dial, retailer name Türler (Wanna Buy A Watch 49349)",
+ "front": [
+  {
+   "page": "https://wannabuyawatch.com/?p=51900",
+   "image": "https://i0.wp.com/wannabuyawatch.com/wp-content/uploads/2018/05/49349.jpg?fit=956%2C1281&ssl=1",
+   "note": "straight, the drawn watch"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://wannabuyawatch.com/?p=51900",
+   "image": "https://i0.wp.com/wannabuyawatch.com/wp-content/uploads/2018/05/49349back.jpg?fit=960%2C1280&ssl=1",
+   "note": "straight, same watch"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://wannabuyawatch.com/?p=51900",
+   "image": "https://i0.wp.com/wannabuyawatch.com/wp-content/uploads/2018/05/49349proR.jpg?fit=960%2C1280&ssl=1",
+   "note": "turned to show the crown side"
+  },
+  {
+   "page": "https://wannabuyawatch.com/?p=51900",
+   "image": "https://i0.wp.com/wannabuyawatch.com/wp-content/uploads/2018/05/49349proL.jpg?fit=960%2C1280&ssl=1",
+   "note": "turned to show the left side"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#bdb7b3",
+  "ring": "#a59d98",
+  "ring_glow": "#a3a45c",
+  "dial": "#e3dfd4",
+  "numerals": "#1c1b1b",
+  "glow": "#e3a765",
+  "hands": "#26221f",
+  "date": "#b5202c",
+  "band": "#8c6f52"
+ },
+ "measures": {
+  "width_mm": 36,
+  "lug_to_lug_mm": 45,
+  "lug_width_mm": "20 (strap size)",
+  "hour_numbers": 24,
+  "ring": "12 numbers and 12 wedges",
+  "hands": "in the front photo the minute hand is about 1.6 times as long as the hour hand"
+ },
+ "watch_out": [
+  "The ring in the photo is turned by about 20 degrees: 24 stands near 12:30. Draw it with 24 at 12.",
+  "It is a true 24-hour watch: the hour hand at the 10 o'clock place means 20.",
+  "The tail is on the minute hand on this early type. Later ones have it on the hour hand, often with an arrow.",
+  "Numbers in the lower half of the dial are upright, those on the ring are not.",
+  "The crown at 4 sits on its own curved plate."
+ ]
+}

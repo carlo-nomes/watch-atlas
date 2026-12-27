@@ -1,0 +1,243 @@
+{
+ "id": 174,
+ "status": "page",
+ "slug": "favre-leuba-bivouac",
+ "brand": "Favre-Leuba",
+ "model": "Bivouac",
+ "year": "1962",
+ "type": "pilot-field",
+ "tagline": "An altimeter for mountaineers, without a battery",
+ "family": "",
+ "collections": [
+  "first-of-kind"
+ ],
+ "version": "Reference 53203 of about 1964: steel, silver dial with a pressure scale in mm Hg and a long red hand, black turning ring for altitude numbered 2 to 30, hand-wound, on a steel bracelet.",
+ "drawn": {
+  "what": "ref. 53203, silver dial",
+  "when": "about 1964"
+ },
+ "summary": "A steel watch with a built-in barometer. A long red hand shows the air pressure on a scale around the silver dial. The black ring outside turns and translates that into altitude, from 0 to 3,000 metres. The hours are marked with thick faceted steel bars, and the two steel hands are short and simple. There is no seconds hand, so the red one often gets mistaken for it. The edge of the ring has coarse teeth.",
+ "identify": [
+  "A long red hand with a broad tail that shows air pressure, not seconds.",
+  "Numbers from 560 to 790 around the silver dial, falling as you go clockwise, with a small red triangle at 12.",
+  "A black ring with even numbers from 2 to 30, for hundreds of metres, and a coarse toothed edge."
+ ],
+ "facts": {
+  "ring": "Black, turns, altitude in hundreds of metres: 2 to 30, with 10, 20 and 30 larger",
+  "markers": "Thick faceted steel bars, longer at 12, 3, 6 and 9",
+  "hands": "Two steel bars with pointed tips and luminous strips, and a long red pressure hand",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "Ribbed steel crown at 3 with an hourglass emblem, no buttons"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round steel case with an almost straight body from lug to lug. The ring covers its full width.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "Four broad, flat brushed lugs that get only a little narrower. Their ends are cut straight.",
+   "at": null
+  },
+  {
+   "name": "Altitude ring",
+   "text": "A flat black ring that turns, with thin pale strokes on its inner edge.",
+   "at": null
+  },
+  {
+   "name": "Ring numbers",
+   "text": "Even numbers 2 to 28 in pale grey and a 30 at the top. The 10, 20 and 30 are clearly larger. Each unit stands for 100 metres. The heads point outwards.",
+   "at": null
+  },
+  {
+   "name": "Ring edge",
+   "text": "Coarse square steel teeth all around, about sixty of them.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "High domed acrylic glass with a steel rim inside the ring.",
+   "at": null
+  },
+  {
+   "name": "Pressure scale",
+   "text": "A cream band around the dial with black numbers from 790 to 560 in steps of ten. They fall as you go clockwise, and heads point outwards. The words mm Hg and a thin blue line stand in the gap near 11.",
+   "at": null
+  },
+  {
+   "name": "Red triangle",
+   "text": "A small red triangle on the scale at 12, just above the hour marker, with its point outwards. It marks normal pressure at 760.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Silver with rays from the middle.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve applied steel bars with a ridge, half light and half dark. Those at 12, 3, 6 and 9 are longer and wider.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "The maker name in black capitals in an arc below 12 with GENEVE under it, and the model name in small thin letters above 6.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A steel bar with a short pointed tip, a luminous strip and a short square tail. It reaches about halfway to the scale.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape and longer. It ends at the outer end of the hour markers.",
+   "at": null
+  },
+  {
+   "name": "Pressure hand",
+   "text": "A long red wedge from the middle, thin at the tip and broad at the tail. The tip reaches the pressure numbers and lies above the other hands.",
+   "at": null
+  },
+  {
+   "name": "Crown",
+   "text": "A narrow ribbed steel crown at 3 with an hourglass emblem in a circle on its end. No buttons and no guards.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Steel bracelet with five rows: three wide brushed links and two narrow polished links between them, in a staggered pattern.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "A flat steel end piece fills the space between the lugs and touches the toothed ring.",
+   "at": null
+  }
+ ],
+ "views": {
+  "back": "A screwed ring with six square notches holds a high, sloping back. The flat centre shows a round engraving of a mountain hut or peak under clouds, with the number 53203 beside it. The maker name with GENEVE stands on the slope at the top and BIVOUAC at the bottom. Two steel end pieces of the bracelet show between the lugs.",
+  "side": "The coarse teeth of the ring stand on a flat polished wall that runs straight into the lugs. Below it the back drops in several steps, like a shallow bowl, to make room for the pressure capsule. That makes the watch rather thick. The crown sits high, close to the ring.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "other-scale",
+  "markers": "bars",
+  "hands": "pencil",
+  "small_dials": 0,
+  "features": [
+   "turning-ring"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "hand-wound",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 40,
+   "src": 2,
+   "note": "Auctions list 38 and 39 mm for the same reference."
+  },
+  "movement": {
+   "v": "Hand-wound calibre 10032",
+   "src": 1,
+   "note": "WatchPool names a Peseux 320 and Uhren-Muser a calibre F320 for the same reference."
+  },
+  "reference": {
+   "v": "53203",
+   "src": 1
+  },
+  "made": {
+   "v": "Introduced in 1962. The drawn type dates from about 1964",
+   "src": 4,
+   "note": "The date of about 1964 comes from Antiquorum."
+  },
+  "glass": {
+   "v": "Acrylic",
+   "src": 2
+  }
+ },
+ "story": "Air pressure falls as you climb, so a barometer can work as an altimeter. In 1962 Favre-Leuba put one inside a hand-wound wristwatch and named it after a night spent out on a mountain. Two later sources call it the first mechanical wristwatch with a barometer and an altimeter. You set the ring at a known height and then read your altitude at the red hand, up to 3,000 metres. If the hand moves while you stay where you are, the weather is changing. Walter Bonatti and Michel Vaucher wore Bivouacs in 1964 on the north face of the Pointe Whymper in the Mont Blanc range. Junko Tabei is said to have worn one on Everest in 1975. In 2017 the name came back on a larger watch that measures up to 9,000 metres.",
+ "lookalikes": [
+  {
+   "id": 141,
+   "differs": "The Big Crown Pointer Date also has an extra hand that points to an outer scale, but that shows the date. It has numerals and a finely ribbed ring without numbers."
+  },
+  {
+   "id": 145,
+   "differs": "The Captain Cook has a ring marked 15, 30 and 45, a large arrow hand and a date. The Bivouac has a pressure scale and a red hand with a broad tail."
+  },
+  {
+   "id": 16,
+   "differs": "The Navitimer also carries scales for pilots, but it has three small dials, buttons and a slide rule under a beaded ring."
+  }
+ ],
+ "also_similar": [
+  "Favre-Leuba Bathy",
+  "Favre-Leuba Raider Bivouac 9000",
+  "Tissot T-Touch"
+ ],
+ "price": {
+  "range": "about €1,000 to €5,000",
+  "covers": "Reference 53203. A German auction got €1,000 for one and Antiquorum 2,500 Swiss francs for another. The estimate for the drawn one was 3,000 to 5,000 Swiss francs in 2025. A shop asked 6,500 US dollars for a blue dial.",
+  "link": "https://catalog.antiquorum.swiss/en/lots/favre-leuba-ref-53203-bivouac-lot-381-52",
+  "date": "2026-12",
+  "estimate": true
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Antiquorum Geneva 2025, lot 52: Favre-Leuba reference 53203 Bivouac, about 1964, with a straight front photo",
+   "url": "https://catalog.antiquorum.swiss/en/lots/favre-leuba-ref-53203-bivouac-lot-381-52"
+  },
+  {
+   "title": "WatchPool: Favre-Leuba Bivouac 53203 in mint condition, with photos of dial, back and crown side",
+   "url": "https://www.watchpool24.com/en/30735883/favre-leuba-bivouac-53203-mint-condition"
+  },
+  {
+   "title": "Antiquorum, lot 457: Favre-Leuba reference 53203 Bivouac, about 1964",
+   "url": "https://catalog.antiquorum.swiss/en/lots/favre-leuba-ref-53203-bivouac-lot-321-457"
+  },
+  {
+   "title": "Europa Star: archives and heritage, the Bivouac of 1962",
+   "url": "https://www.europastar.com/1004091489.html"
+  },
+  {
+   "title": "Watchonista: To the Alps with vintage and modern Favre-Leuba Bivouacs",
+   "url": "https://www.watchonista.com/editorial/in-depth/to-the-alps-with-vintage-and-modern-favre-leuba-bivouacs/"
+  },
+  {
+   "title": "Uhren-Muser, 93rd auction: Favre-Leuba Bivouac",
+   "url": "https://www.uhren-muser.de/en/archives/93/42371"
+  },
+  {
+   "title": "Craft and Tailored: Favre-Leuba Bivouac reference 53203 with blue dial",
+   "url": "https://www.craftandtailored.com/products/1960s-favre-leuba-bivouac-ref-53203-blue-dial"
+  }
+ ],
+ "review": {
+  "front": "Placeholder. The drawing is still to come.",
+  "views": "Back and crown side after WatchPool's photos of a silver reference 53203. The side photo is taken from slightly below.",
+  "facts": "Reference, date and calibre from Antiquorum. Size and glass from WatchPool. Year, use and climbs from Europa Star and Watchonista.",
+  "by": "facts gathered, no second reader yet",
+  "date": "2026-12-27",
+  "open": [
+   "Sources disagree on the width: 38, 39 or 40 mm. The ring may be wider than the case.",
+   "Sources name two different calibres.",
+   "WatchPool says that the ring reads feet. The numbers fit metres, as Europa Star describes, and WatchPool mentions a second ring.",
+   "That it was the first of its kind comes from two watch magazines, not from an independent study.",
+   "Thickness was not found."
+  ]
+ }
+}

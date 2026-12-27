@@ -185,7 +185,7 @@
    "src": 1
   }
  },
- "story": "Designer Marc Newson and Swiss businessman Oliver Ike founded Ikepod in 1994. The name joins Ike and Pod, the title of a watch Newson made in 1986. Their first model was the Seaslug. The Hemipode followed in 1997, thicker and 44 mm wide, which was a lot at that time. It has no lugs and no loose back: the case is one shell, and the movement goes in from the front. The big, soft shape did not look like any Swiss chronograph of the day. The firm failed in 2003, came back a few years later with Newson's simpler Horizon, and lost its designer in 2012. Newson went on to work at Apple. New owners restarted the brand in 2018. At the end of 2025 they brought back the chronograph as the Hemipod, in titanium.",
+ "story": "Designer Marc Newson and Swiss businessman Oliver Ike founded Ikepod in 1994. The name joins Ike and Pod, the title of a watch Newson made in 1986. Their first model was the Seaslug. The Hemipode followed in 1997, thicker and 44 mm wide. It has no lugs and no loose back. The case is one shell that opens from above, which makes a repair a hard job. Because the lugs are missing, it feels smaller on the wrist than its size suggests. The firm went bankrupt in 2003 and came back some years later with simpler watches. Newson left in 2012 and also worked on the Apple Watch. New owners restarted the brand in 2018. At the end of 2025 they brought back the chronograph as the Hemipod, in titanium.",
  "lookalikes": [
   {
    "id": 66,
@@ -198,10 +198,6 @@
   {
    "id": 2,
    "differs": "The Speedmaster has a black speed ring, three small dials and long twisted lugs."
-  },
-  {
-   "id": 200,
-   "differs": "The Porsche Design Chronograph 1 is also a plain design object, but it is all black, with a bracelet and a scale on the ring."
   }
  ],
  "also_similar": [

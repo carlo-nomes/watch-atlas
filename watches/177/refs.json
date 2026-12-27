@@ -1,0 +1,81 @@
+{
+ "version": "Aquastar Deepstar, 1960s, steel, dark plum-brown dial, black Tropic strap (Antiquorum lot 381-62, case no. 512060)",
+ "front": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/aquastar-deepstar-lot-381-62",
+   "image": "https://images-catalog.antiquorum.swiss/images/381/lots/62/62.jpg",
+   "note": "straight, 2048 px, the drawn watch"
+  },
+  {
+   "page": "https://www.watchnet.co.jp/en/item/view/5230",
+   "image": "https://www.watchnet.co.jp/media/5/7/6/0/2/57602_1576x1126.jpg",
+   "note": "another example, rotated about 60 degrees and slightly tilted, sharp view of dial and ring"
+  },
+  {
+   "page": "https://aquastar.ch/heritage/original-models/",
+   "image": "https://aquastar.ch/wp-content/uploads/2026/08/original-models/vintage-deepstar-chronograph.jpg",
+   "note": "rotated, greyer dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.watchnet.co.jp/en/item/view/5230",
+   "image": "https://www.watchnet.co.jp/media/5/7/5/9/9/57599_1594x1139.jpg",
+   "note": "tilted, all words readable"
+  },
+  {
+   "page": "https://aquastar.ch/heritage/original-models/",
+   "image": "https://aquastar.ch/wp-content/uploads/2026/08/original-models/vintage-deepstar-caseback.jpg",
+   "note": "rotated, nearly straight, dark"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.watchnet.co.jp/en/item/view/5230",
+   "image": "https://www.watchnet.co.jp/media/5/7/6/0/0/57600_1457x1041.jpg",
+   "note": "side at 9, tilted"
+  },
+  {
+   "page": "https://www.watchnet.co.jp/en/item/view/5230",
+   "image": "https://www.watchnet.co.jp/media/5/7/6/0/4/57604_1329x949.jpg",
+   "note": "crown side seen from the back, tilted"
+  },
+  {
+   "page": "https://www.watchnet.co.jp/en/item/view/5230",
+   "image": "https://www.watchnet.co.jp/media/5/7/6/6/0/57660_1000x999.jpg",
+   "note": "low view over the dial"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.watchnet.co.jp/en/item/view/5230",
+   "image": "https://www.watchnet.co.jp/media/5/7/5/9/8/57598_1594x1139.jpg",
+   "note": "movement and inside of the back"
+  }
+ ],
+ "colours": {
+  "case": "#c9cbcc",
+  "ring": "#d3d5d5",
+  "ring_figures": "#1b1a1a",
+  "dial": "#2f2428",
+  "small_dial": "#f0e0cc",
+  "glow": "#e6a550",
+  "hands_glow": "#dcc98e",
+  "white": "#f2f0ec",
+  "band": "#1d1e20"
+ },
+ "measures": {
+  "width_mm": "37 to 38 without crown",
+  "lug_width_mm": "19 (Watchnet) or 20 (Gear Patrol)",
+  "small_dial": "about a third of the dial wide",
+  "dots": 6,
+  "large_markers": 3
+ },
+ "watch_out": [
+  "Do not draw a circle around the seconds hand at 9: there is none.",
+  "On the drawn watch the glow paint of some dots has crumbled at the edge: draw clean dots.",
+  "The marker at 9 is wider and shorter than those at 12 and 6.",
+  "The re-edition of 2020 looks nearly the same but is larger. Do not use its photos.",
+  "The ring turns: in the photo its dot stands at 12."
+ ]
+}

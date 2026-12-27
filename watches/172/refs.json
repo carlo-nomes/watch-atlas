@@ -1,0 +1,76 @@
+{
+ "version": "Reference 1308, early type, steel, black dial with three silver small dials, on a steel beads-of-rice bracelet",
+ "front": [
+  {
+   "page": "https://www.sothebys.com/en/buy/auction/2025/fine-watches-6/reference-1308-sherpa-graph-a-stainless-steel",
+   "image": "https://sothebys-md.brightspotcdn.com/dims4/default/6bd7169/2147483647/strip/true/crop/2000x2000+0+0/resize/1024x1024!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fwebnative%2Fimages%2Fc3%2F2a%2Fdbe8293c4cb792312cbfef6c4e17%2Fn11810-d97m8-t2-rx01.jpg",
+   "note": "Straight front, the exact watch"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/enicar-ref-1308-sherpa-graph-lot-370-60",
+   "image": "https://images-catalog.antiquorum.swiss/images/370/lots/60/60.jpg",
+   "note": "Straight front, ref. 1308 of 1961 with a grey dial. Same case, hands and markers."
+  },
+  {
+   "page": "https://fratellowatches.com/tbt-enicar-sherpa-graph-jim-clark",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/P5116417.jpg",
+   "note": "Turned, black dial, other hands"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/enicar-ref-1308-sherpa-graph-lot-370-60",
+   "image": "https://images-catalog.antiquorum.swiss/images/370/lots/60/60_3.jpg",
+   "note": "Tilted, ref. 1308, engraved back with many flat sides. The red line is protective film."
+  }
+ ],
+ "side": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/enicar-ref-1308-sherpa-graph-lot-370-60",
+   "image": "https://images-catalog.antiquorum.swiss/images/370/lots/60/60_4.jpg",
+   "note": "Angled, crown side and lugs"
+  },
+  {
+   "page": "https://fratellowatches.com/tbt-enicar-sherpa-graph-jim-clark",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/P5116440.jpg",
+   "note": "Low angle on the crown side, shows wall, notch and faceted lugs. The crown there is another type."
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/enicar-ref-1308-sherpa-graph-lot-370-60",
+   "image": "https://images-catalog.antiquorum.swiss/images/370/lots/60/60_2.jpg",
+   "note": "Angled, crown, buttons and lug facets"
+  },
+  {
+   "page": "https://fratellowatches.com/tbt-enicar-sherpa-graph-jim-clark",
+   "image": "https://www.fratellowatches.com/wp-content/uploads/P5116389.jpg",
+   "note": "Speed scale with the words TACHYMETRE BASE 1000 in full"
+  }
+ ],
+ "colours": {
+  "case": "#c4c5c6",
+  "dial": "#17171c",
+  "small_dials": "#cfc9bc",
+  "speed_scale": "#d5d6d8",
+  "stopwatch_hand": "#b5202a",
+  "hands": "#d9c7ae",
+  "lume": "#c9b487",
+  "band": "#c9c8c5"
+ },
+ "measures": {
+  "width_mm": 40,
+  "lug_to_lug": "about 1.19 times the case width in the straight photo",
+  "lug_width_mm": "20, read from the strap in the back photo",
+  "small_dial_diameter": "about a quarter of the case width",
+  "dial_with_scale": "about 0.85 of the case width"
+ },
+ "watch_out": [
+  "The speed scale is a silver ring under the glass, not a ring on the case. The steel rim is bare.",
+  "The silver scale covers the outer edge. The black dial inside it is much smaller than the glass.",
+  "The square of luminous paint sits at the inner end of the bars, except at 12.",
+  "At 3, 6 and 9 there is only a short luminous block, because the small dials take the space.",
+  "Each small dial has a lighter outer ring and a sunken middle.",
+  "Later versions have paddle-shaped or white hands, a larger crown and other dial colours. The Mark IV is reference 072-02-01."
+ ]
+}

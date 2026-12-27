@@ -1,0 +1,66 @@
+{
+ "version": "Reference 53203, steel, silver dial with red pressure hand, black ring numbered 2 to 30, steel bracelet",
+ "front": [
+  {
+   "page": "https://www.watchpool24.com/en/30735883/favre-leuba-bivouac-53203-mint-condition",
+   "image": "https://asset.watchpool24.com/94/30/36/87_favre-leuba-bivouac-53203.webp",
+   "note": "Straight and very sharp, ref. 53203. Lugs and crown are cropped."
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/favre-leuba-ref-53203-bivouac-lot-381-52",
+   "image": "https://images-catalog.antiquorum.swiss/images/381/lots/52/52.jpg",
+   "note": "Straight front, whole watch, ref. 53203 with a worn ring"
+  },
+  {
+   "page": "https://www.watchpool24.com/en/30735883/favre-leuba-bivouac-53203-mint-condition",
+   "image": "https://asset.watchpool24.com/94/30/36/83_favre-leuba-bivouac-53203.webp",
+   "note": "Slightly turned, whole watch in mint state"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.watchpool24.com/en/30735883/favre-leuba-bivouac-53203-mint-condition",
+   "image": "https://asset.watchpool24.com/94/30/36/95_favre-leuba-bivouac-53203.webp",
+   "note": "Tilted, ref. 53203, all engravings readable"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.watchpool24.com/en/30735883/favre-leuba-bivouac-53203-mint-condition",
+   "image": "https://asset.watchpool24.com/94/30/36/57_favre-leuba-bivouac-53203.webp",
+   "note": "Crown side from slightly below, ref. 53203: teeth, wall and high stepped back"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.craftandtailored.com/products/1960s-favre-leuba-bivouac-ref-53203-blue-dial",
+   "image": "https://www.craftandtailored.com/cdn/shop/files/PTP_2200.jpg?v=1783545903",
+   "note": "Another dial: black and light blue with small seconds and a scale of 100 on the ring. Not the drawn version."
+  }
+ ],
+ "colours": {
+  "case": "#c6c5c3",
+  "ring": "#141414",
+  "ring_print": "#b9b7b0",
+  "dial": "#d8cbbf",
+  "dial_edge": "#ddd2b8",
+  "pressure_hand": "#c22a22",
+  "markers": "#a49c90",
+  "band": "#a9abac"
+ },
+ "measures": {
+  "width_mm": "38 to 40",
+  "ring_numbers": "15 even numbers, 2 to 30, with 10, 20 and 30 larger",
+  "pressure_scale": "560 to 790 mm Hg, one stroke per 5",
+  "dial_opening": "about 0.76 of the ring diameter",
+  "length_with_lugs": "about 1.13 times the ring diameter"
+ },
+ "watch_out": [
+  "The red hand is not a seconds hand. It shows the air pressure and has a broad tail.",
+  "This version has no seconds hand at all.",
+  "The pressure numbers fall as you go clockwise: 750 follows the red triangle at 12, 560 stands near 10. A thin blue line and the words mm Hg fill the gap between 560 and 790.",
+  "All numbers on scale and ring have their heads outwards, so the bottom ones are upside down.",
+  "The small red triangle at 12 is printed on the scale, above the hour marker.",
+  "Other dials are blue or black with a small seconds dial. A ring for feet has other numbers."
+ ]
+}

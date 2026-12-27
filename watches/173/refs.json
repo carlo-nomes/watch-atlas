@@ -1,0 +1,61 @@
+{
+ "version": "1960s broad arrow type, steel, black dial with two black small dials, red sector, black turning ring, brown suede strap (papers of March 1966)",
+ "front": [
+  {
+   "page": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-chronomaster-aviator-sea-diver-chronograph-as05731",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS05731_40990374_NivadaGrenchenChronomasterAviatorSeaDiverChronograph_1581M8222-1.jpg?v=1699392640&width=1500",
+   "note": "Straight front, the exact watch"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-chronomaster-aviator-sea-diver-chronograph-as05731",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS05731_40990374_NivadaGrenchenChronomasterAviatorSeaDiverChronograph_1581M8222-5.jpg?v=1699392640&width=1500",
+   "note": "Straight back, the same watch. The engraving is turned a quarter."
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-chronomaster-aviator-sea-diver-chronograph-as05731",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS05731_40990374_NivadaGrenchenChronomasterAviatorSeaDiverChronograph_1581M8222-4.jpg?v=1699392640&width=1500",
+   "note": "Straight view from the 6 end: heights of glass, ring, wall and back"
+  },
+  {
+   "page": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-chronomaster-aviator-sea-diver-chronograph-as05731",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS05731_40990374_NivadaGrenchenChronomasterAviatorSeaDiverChronograph_1581M8222-2.jpg?v=1699392640&width=1500",
+   "note": "Angled, crown side"
+  },
+  {
+   "page": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-chronomaster-aviator-sea-diver-chronograph-as05731",
+   "image": "https://www.analogshift.com/cdn/shop/files/AS05731_40990374_NivadaGrenchenChronomasterAviatorSeaDiverChronograph_1581M8222-3.jpg?v=1699392640&width=1500",
+   "note": "Angled, left side"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#c8c8c6",
+  "ring": "#17181a",
+  "dial": "#1c1d1f",
+  "lume": "#d9a876",
+  "hands": "#6a645c",
+  "red_sector": "#c8161d",
+  "print": "#d8dadb",
+  "band": "#8a2c10"
+ },
+ "measures": {
+  "width_mm": 38,
+  "lug_width_mm": 20,
+  "ring_diameter": "sticks out a little beyond the wall of the case",
+  "total_length": "about 1.16 times the ring diameter",
+  "dial_opening": "about 0.65 of the ring diameter",
+  "back_notches": 6
+ },
+ "watch_out": [
+  "The ring has two sets of numbers: minutes 5 to 55 on the outside and hours 1 to 11, smaller, on the inside. Their heads point outwards, so 30 and 6 are upside down at the bottom.",
+  "The red sector lies in the small dial at 3, not at 9, and counts 5, 4, 3, 2, 1, 0.",
+  "The marker at 12 is one short bar between two dots.",
+  "The hour hand is a large arrowhead on a short stem. The minute hand is a plain long wedge.",
+  "Later types have plain bar hands, other small dials or an orange stopwatch hand.",
+  "Watches for the United States can carry the name Croton."
+ ]
+}

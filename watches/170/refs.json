@@ -1,0 +1,81 @@
+{
+ "version": "Reference 44009, 14 carat yellow gold, silver dial with applied gold numerals",
+ "front": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/movado-ref-44009-lot-290-227",
+   "image": "https://images-catalog.antiquorum.swiss/images/290/lots/227/227.jpg",
+   "note": "Straight front, the exact watch, ref. 44009 in yellow gold. Large and sharp."
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/movado-ref-4009-polyplan-lot-360-122",
+   "image": "https://images-catalog.antiquorum.swiss/images/360/lots/122/122.jpg",
+   "note": "Straight front, ref. 4009 in white gold with the same numerals. Dial has turned amber."
+  },
+  {
+   "page": "https://www.sothebys.com/en/auctions/ecatalogue/2017/important-watches-n09696/lot.349.html",
+   "image": "",
+   "note": "Straight front of a white gold ref. 4009 with the same numerals and CHRONOMETER on the dial. The page crops the photo."
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-237",
+   "image": "https://cdn2.monacolegendauctions.com/lot_images/88217-237-01_v403.jpg",
+   "note": "Almost straight, white gold ref. 4009. Hinge at the 6 end. The engraved owner's name must be left out."
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-237",
+   "image": "https://cdn2.monacolegendauctions.com/lot_images/88215-237-05_v562.jpg",
+   "note": "Right side from above, shows the full curve"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-237",
+   "image": "https://cdn2.monacolegendauctions.com/lot_images/88216-237-06_v9b7.jpg",
+   "note": "Left side from above, crown end on the left"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-237",
+   "image": "https://cdn2.monacolegendauctions.com/lot_images/88218-237-02_v684.jpg",
+   "note": "Close, side wall and curve of the back"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/movado-ref-4009-polyplan-lot-360-122",
+   "image": "https://images-catalog.antiquorum.swiss/images/360/lots/122/122_2.jpg",
+   "note": "Angled, shows the lugs and the crown between them"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-237",
+   "image": "https://cdn2.monacolegendauctions.com/lot_main_images/88214-0237-00_v04a.jpg",
+   "note": "Angled, other dial with outlined numerals"
+  }
+ ],
+ "colours": {
+  "case": "#c9a253",
+  "dial": "#e6e2dc",
+  "numerals": "#c08a35",
+  "hands": "#d09a35",
+  "track": "#22242a",
+  "seconds_hand": "#2b2a55",
+  "band": "#4a1a12"
+ },
+ "measures": {
+  "width_mm": 22,
+  "length_mm": 55,
+  "thickness_mm": 9,
+  "length_to_width_in_photo": "about 2.5 to 1",
+  "dial_opening": "about 0.73 of the width and 0.61 of the length",
+  "small_seconds": "rectangle, a little taller than wide, about a quarter of the dial width"
+ },
+ "watch_out": [
+  "The crown is at 12, between the upper lugs, not at 3.",
+  "The hands turn in the middle of the dial, so 2, 3, 4 and 8, 9, 10 lie close around that height.",
+  "Numerals 12, 11, 1, 5, 6 and 7 are larger than 2, 3, 4, 8, 9 and 10, which stand close together.",
+  "The seconds dial is a rectangle, not a circle.",
+  "Other Polyplans have outlined numerals, painted luminous numerals or CHRONOMETER on the dial.",
+  "Do not confuse it with the later Movado Curviplan, which is a different watch."
+ ]
+}

@@ -68,17 +68,17 @@ id,batch,maker,model,year,type,why,status
 167,3,Baume & Mercier,Riviera,1973,luxury-sport,Twelve-sided,page
 168,3,Montblanc,1858 Geosphere,2018,pilot-field,Two turning globes,page
 169,3,Minerva,Pythagore,1943,dress,Golden ratio bridges,page
-170,3,Movado,Polyplan,1912,dress,Curved three-level movement,queued
-171,3,Eterna,KonTiki,1958,dive,Named after the raft,queued
-172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,queued
-173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,queued
-174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,queued
-175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,queued
-176,4,Squale,1521,1970,dive,500 m with crown at 4,queued
-177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,queued
-178,4,Glycine,Airman,1953,pilot-field,24-hour dial for pilots,queued
-179,4,Certina,DS,1959,everyday,Double security suspension,queued
-180,4,Mido,Multifort,1934,everyday,Early waterproof automatic,queued
+170,3,Movado,Polyplan,1912,dress,Curved three-level movement,page
+171,3,Eterna,KonTiki,1958,dive,Named after the raft,page
+172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,page
+173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,page
+174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,page
+175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,page
+176,4,Squale,1521,1970,dive,500 m with crown at 4,page
+177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,page
+178,4,Glycine,Airman,1953,pilot-field,24-hour dial for pilots,page
+179,4,Certina,DS,1959,everyday,Double security suspension,page
+180,4,Mido,Multifort,1934,everyday,Early waterproof automatic,page
 181,4,Zodiac,Super Sea Wolf,1970,dive,Cushion,queued
 182,4,Doxa,SUB 200 T.Graph,1969,chronograph,Dive chronograph,queued
 183,4,Alpina,Alpiner 4,1938,everyday,Four sport properties,queued

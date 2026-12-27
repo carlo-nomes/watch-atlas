@@ -1,0 +1,229 @@
+{
+ "id": 170,
+ "status": "page",
+ "slug": "movado-polyplan",
+ "brand": "Movado",
+ "model": "Polyplan",
+ "year": "1912",
+ "type": "dress",
+ "tagline": "A long gold curve with the crown on top",
+ "family": "",
+ "collections": [],
+ "version": "Reference 44009 in 14 carat yellow gold, 22 by 55 mm: silver dial with applied gold numerals, small rectangular seconds dial, crown at 12, brown leather strap.",
+ "drawn": {
+  "what": "ref. 44009, yellow gold",
+  "when": ""
+ },
+ "summary": "A very long, narrow gold rectangle that bends along the wrist. The crown is not at the side but at the top, between the two upper lugs. A tall silver dial carries curly applied gold numerals, squeezed close together at the sides, and a black track like a railway line. Two short gold hands turn above a small rectangular seconds dial. Wide plain gold bars close the case above and below the dial.",
+ "identify": [
+  "The crown stands at 12, between the upper lugs. Both long sides are bare.",
+  "A case two and a half times as long as it is wide, bent like a bow from end to end.",
+  "Curly gold numerals that are large at the top and bottom of the dial and small and close together at the sides."
+ ],
+ "facts": {
+  "ring": "None. The case itself forms wide plain bars above and below the dial",
+  "markers": "Twelve applied gold Arabic numerals with curls, of two sizes",
+  "hands": "Two short slim gold bars with pointed ends, and a tiny dark blue seconds hand",
+  "small_dials": "One: rectangular, for the seconds, just above 6",
+  "date": "None",
+  "crown_buttons": "Flat ribbed gold crown at 12, between the lugs. No buttons"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Long rectangle of polished yellow gold, 22 mm wide and 55 mm long with the lugs. It curves from top to bottom.",
+   "at": null
+  },
+  {
+   "name": "Long sides",
+   "text": "Two rounded gold bars run the full length without a break and end as the lugs. Seen from the front they are widest in the middle and bend inwards at the tips.",
+   "at": null
+  },
+  {
+   "name": "Cross bars",
+   "text": "A plain flat gold bar above the dial and one below it, each about as high as a tenth of the case.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "Four short lugs with rounded outer corners, the ends of the long sides. Between them is an open gap.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Rectangular and curved along with the case. It stands slightly above the gold.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Tall silver rectangle, about twice as high as wide, with a plain matt surface.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "A double black line that follows the edge of the dial, divided by thin strokes like a railway line. Thicker black strokes mark each five minutes. In the corners the strokes lean.",
+   "at": null
+  },
+  {
+   "name": "Numerals",
+   "text": "Twelve applied gold numerals in a curly style, all upright. 12, 1, 11, 5, 6 and 7 are large. 2, 3, 4, 8, 9 and 10 are smaller and close to the sides.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "The maker name in black capitals across the upper part, just above 10 and 2.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "Short gold bar with a pointed tip, about a quarter of the dial width long.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "A gold bar of the same shape, nearly twice as long. It reaches the inner edge of the track at the side.",
+   "at": null
+  },
+  {
+   "name": "Seconds dial",
+   "text": "A small rectangle between the middle and 6 with a double black outline, divided by twelve strokes. It has no numerals.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "A very short dark blue needle on a round blue hub.",
+   "at": null
+  },
+  {
+   "name": "Crown",
+   "text": "A flat gold crown with fine ribs at 12, in the gap between the upper lugs. From the front only its upper half shows.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Dark red-brown crocodile leather with large scales and stitching along both edges.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap fits exactly between the lugs on a straight bar. At the top there is room for the crown between case and strap.",
+   "at": null
+  }
+ ],
+ "views": {
+  "back": "The back of the white gold version is one long, plain, curved lid. A hinge runs across its lower end, near 6, and a small notch for the crown stem lies at the upper end. The long sides of the case show as rounded borders. The lid carries no maker text on the outside; owners often had a name engraved there.",
+  "side": "The whole watch forms one smooth bow. The rounded side wall is thickest in the middle, about 9 mm with the glass, and gets thinner towards the tips of the lugs, which point down. The dial, the glass and the back follow the same curve. A thin line at the bottom marks the edge of the lid.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "rectangle",
+  "case_colour": "yellow-gold",
+  "material": "yellow-gold",
+  "dial_colour": "silver",
+  "display": "analog",
+  "ring": "none",
+  "markers": "arabic",
+  "hands": "pencil",
+  "small_dials": 1,
+  "features": [
+   "small-seconds",
+   "crown-at-12"
+  ],
+  "band": "leather",
+  "band_colour": "brown",
+  "movement": "hand-wound",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 22,
+   "src": 1
+  },
+  "thickness_mm": {
+   "v": 9,
+   "src": 1
+  },
+  "lug_to_lug_mm": {
+   "v": 55,
+   "src": 1,
+   "note": "Full length of the case. Other sales give 54 to 56.5 mm for the white gold version."
+  },
+  "movement": {
+   "v": "Hand-wound calibre 400, 15 jewels, bent at both ends",
+   "src": 1
+  },
+  "reference": {
+   "v": "44009",
+   "src": 1
+  },
+  "made": {
+   "v": "Introduced in 1912. Auction houses date other examples from about 1920 to the 1930s",
+   "src": 2,
+   "note": "The auction page gives no date for the drawn watch."
+  }
+ },
+ "story": "A straight movement does not fit well in a curved case. Movado solved this by bending the movement itself. The middle plate lies flat and both ends slope down, so the parts follow the wrist. A Swiss patent for it is dated 7 June 1912. The slope left no good place for a crown at the side, so the stem comes out at the end and the crown sits at 12. The balance could be large, because it has its own sloping end under the dial. Sotheby's believes that only about 1,500 were made, in 18 and 14 carat gold and in steel. Dials vary a great deal, from curly gold numerals to outlined ones. One white gold Polyplan belonged to the artist Arman and was later sold by Monaco Legend.",
+ "lookalikes": [
+  {
+   "id": 3,
+   "differs": "The Tank has straight side bars, Roman numerals and its crown at 3. The Polyplan is much longer, is bent and has its crown at 12."
+  },
+  {
+   "id": 105,
+   "differs": "The Tank Louis Cartier is shorter and has black Roman numerals and blue hands without a seconds dial. Here the numerals are applied gold and the crown is on top."
+  },
+  {
+   "id": 12,
+   "differs": "The Reverso has grooves above and below the dial and a crown at 3, and its case turns over. The Polyplan has plain bars and one bent case."
+  }
+ ],
+ "also_similar": [
+  "Movado Curviplan",
+  "Gruen Curvex"
+ ],
+ "price": {
+  "range": "about €6,000 to €9,000",
+  "covers": "Auction prices for gold watches. The drawn one sold for 8,750 US dollars in 2015 and a white gold one for 8,125 Swiss francs in 2023. The Arman watch reached €17,500. Converted roughly.",
+  "link": "https://catalog.antiquorum.swiss/en/lots/movado-ref-4009-polyplan-lot-360-122",
+  "date": "2026-12",
+  "estimate": true
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Antiquorum New York 2015, lot 227: Movado reference 44009 in yellow gold, with a straight front photo",
+   "url": "https://catalog.antiquorum.swiss/en/lots/movado-ref-44009-lot-290-227"
+  },
+  {
+   "title": "Sotheby's 2017, lot 349: Movado Polyplan reference 4009 in white gold, with notes on the model",
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2017/important-watches-n09696/lot.349.html"
+  },
+  {
+   "title": "Monaco Legend, lot 237: Polyplan reference 4009, with photos of back and sides",
+   "url": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-237"
+  },
+  {
+   "title": "Bonhams 2004, lot 161: Polyplan reference 4009, with the patent date",
+   "url": "https://www.bonhams.com/auction/10769/lot/161/movado-a-fine-and-rare-18ct-gold-large-curved-rectangular-wristwatchpolyplan-chronometer-ref4009-production-of-this-reference-started-in-1912"
+  },
+  {
+   "title": "Antiquorum Geneva 2023, lot 122: Polyplan reference 4009 in white gold",
+   "url": "https://catalog.antiquorum.swiss/en/lots/movado-ref-4009-polyplan-lot-360-122"
+  }
+ ],
+ "review": {
+  "front": "Placeholder. The drawing is still to come.",
+  "views": "Back and sides after Monaco Legend's photos of a white gold reference 4009 with the same type of case. No back or side photo of the yellow gold watch was found.",
+  "facts": "Size, thickness, movement and reference from Antiquorum. History and number made from Sotheby's. Patent date from Bonhams.",
+  "by": "facts gathered, no second reader yet",
+  "date": "2026-12-27",
+  "open": [
+   "Antiquorum notes that the dial of the drawn watch was reprinted. The numerals match two white gold watches with older dials.",
+   "The number of about 1,500 made is an estimate by Sotheby's.",
+   "Dates given for these watches run from 1912 to about 1940, and the sources rarely say why."
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "version": "Certina DS, first type, 1960s, steel, automatic with date, silver dial with 12, 6 and 9, five-row bracelet (Temppus)",
+ "front": [
+  {
+   "page": "https://temppus.com/en/product/certina-ds-tortuga-1st-generation-automatic/",
+   "image": "https://temppus.com/wp-content/uploads/2025/02/F4073919-8AB8-4E8E-954D-C212917769B5-scaled-e1740829765576.jpeg",
+   "note": "almost straight, seen from slightly below, the drawn watch"
+  },
+  {
+   "page": "https://temppus.com/en/product/certina-ds-tortuga-1st-series-automatic-vintage-year-1959/",
+   "image": "https://temppus.com/wp-content/uploads/2025/01/A52F3666-3BB6-484D-BB4E-AF0C6BC18309.jpeg",
+   "note": "another early DS with the same case, bars all around, leather strap"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.watchpool24.com/en/30735075/certina-ds-5601-113-no-date",
+   "image": "https://asset.watchpool24.com/94268999/certina-ds-5601-113.jpg",
+   "note": "outside of the turtle back, rotated and slightly tilted, on the dive version 5601-113"
+  },
+  {
+   "page": "https://temppus.com/en/product/certina-ds-tortuga-1st-generation-automatic/",
+   "image": "https://temppus.com/wp-content/uploads/2025/02/41C352B6-C42E-4993-B34A-E0710F88ED4A-scaled.jpeg",
+   "note": "open back and movement of the drawn watch"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://temppus.com/en/product/certina-ds-tortuga-1st-generation-automatic/",
+   "image": "https://temppus.com/wp-content/uploads/2025/02/CB0F59C0-6761-4144-9750-BAEF2DBE104B-scaled.jpeg",
+   "note": "crown side at an angle, drawn watch"
+  },
+  {
+   "page": "https://www.watchpool24.com/en/30735075/certina-ds-5601-113-no-date",
+   "image": "https://asset.watchpool24.com/94268993/certina-ds-5601-113.jpg",
+   "note": "crown and depth of the back, dive version"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.watchpool24.com/en/30735075/certina-ds-5601-113-no-date",
+   "image": "https://asset.watchpool24.com/94269007/certina-ds-5601-113.jpg",
+   "note": "the yellow elastic ring around the movement"
+  }
+ ],
+ "colours": {
+  "case": "#c7c4c1",
+  "dial": "#d3cdc8",
+  "markers": "#e4dfd8",
+  "lettering": "#2b2725",
+  "hands_line": "#1e1c1b",
+  "date_window": "#ddd6bd",
+  "band": "#c4bfba"
+ },
+ "measures": {
+  "width_mm": 36,
+  "width_with_crown_mm": 38,
+  "thickness_mm": 11,
+  "lug_to_lug_mm": 45,
+  "lug_width_mm": 18,
+  "back_slots": 6,
+  "back_waves": 12
+ },
+ "watch_out": [
+  "The photo is warm and taken from slightly below: the lower lugs look narrower than they are.",
+  "The dive versions 5601-113 and 5801-113 have a wide black turning ring and are 39 mm: use them for the back only.",
+  "Very early ones have triangular hands and a flat back without a turtle.",
+  "The minute hand in the photo covers the bar at 2."
+ ]
+}

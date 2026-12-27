@@ -1,0 +1,58 @@
+{
+ "version": "1521 Ocean, reference 1521OCN.SQ20B, 42 mm, polished steel, blue dial and ring, brushed steel bracelet (current model)",
+ "front": [
+  {
+   "page": "https://teddybaldassarre.com/products/1521-ocean-42mm-blue-on-bracelet-brushed",
+   "image": "https://teddybaldassarre.com/cdn/shop/files/1_1f7eec0b-783e-4d65-81c6-4258926c0953_1000x.png?v=1783439043",
+   "note": "Straight front, the exact watch, product image"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://teddybaldassarre.com/products/1521-ocean-42mm-blue-on-bracelet-brushed",
+   "image": "https://teddybaldassarre.com/cdn/shop/files/2_20b2b323-3d84-45df-bc63-7839b75bfbbb_1000x.png?v=1783439043",
+   "note": "Straight back, the exact watch"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://teddybaldassarre.com/products/1521-ocean-42mm-blue-on-bracelet-brushed",
+   "image": "https://teddybaldassarre.com/cdn/shop/files/4_f47a12d5-f72e-4e73-a4f7-864811eb952a_1000x.png?v=1783439043",
+   "note": "Angled, crown side: shows the flat cut in the case beside the crown"
+  },
+  {
+   "page": "https://teddybaldassarre.com/products/1521-ocean-42mm-blue-on-bracelet-brushed",
+   "image": "https://teddybaldassarre.com/cdn/shop/files/3_c68ccb97-96dc-42ce-b95f-a7db944b8155_1000x.png?v=1783439044",
+   "note": "Lying on its side, shows crown, lugs and bracelet"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#bfc1c3",
+  "ring": "#3f8fd3",
+  "dial_middle": "#1a8fd8",
+  "dial_edge": "#0c3f8c",
+  "lume": "#d5e6a8",
+  "minute_hand": "#f58220",
+  "hour_hand": "#ecebe6",
+  "band": "#aeadaa"
+ },
+ "measures": {
+  "width_mm": 42,
+  "lug_to_lug_mm": 48,
+  "thickness_mm": 12.5,
+  "lug_width_mm": 20,
+  "ring_diameter": "wider than the case body, about 0.89 of the total length",
+  "dial_opening": "about 0.71 of the ring diameter",
+  "back_notches": 6
+ },
+ "watch_out": [
+  "Only the minute hand is orange. The hour hand is white with a steel edge and the seconds hand is white with a small box.",
+  "The crown is at 4 and partly hidden under the ring. There are no crown guards.",
+  "The left and right side of the case differ: the right one has a straight cut above the crown.",
+  "The ring has numbers 10 to 50, a broad line at the fives between them, dots for the other minutes and a small arrow at each number.",
+  "The marker at 12 is a triangle that points inwards. At 9 and 6 there are bars, elsewhere dots. The date takes the place of 3.",
+  "Pale green reflections of the markers on the inner wall are not extra markers.",
+  "Matt, black, green and older versions have other hands and rings."
+ ]
+}

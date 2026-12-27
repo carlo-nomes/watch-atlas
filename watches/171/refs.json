@@ -1,0 +1,70 @@
+{
+ "version": "First KonTiki of 1958, type of reference 130 T, steel, black dial with four large triangles, steel bracelet",
+ "front": [
+  {
+   "page": "https://revolutionwatch.com/eterna-and-the-kon-tiki-voyage-across-the-south-pacific/",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2019/06/05-Eterna-and-the-Kon-Tiki-Voyage-1024x1024.jpg",
+   "note": "Straight front, the drawn version, on a steel bracelet. The best photo by far."
+  },
+  {
+   "page": "https://www.watchpool24.com/en/30734920/eterna-kontiki-130-t-first-series",
+   "image": "https://asset.watchpool24.com/94262449/eterna-kontiki-130-t.jpg",
+   "note": "Close and tilted, ref. 130 T with gold-coloured markers and a dial turned brown"
+  },
+  {
+   "page": "https://www.watchpool24.com/en/30734920/eterna-kontiki-130-t-first-series",
+   "image": "https://asset.watchpool24.com/94262445/eterna-kontiki-130-t.jpg",
+   "note": "Turned, the same watch on leather"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.watchpool24.com/en/30734920/eterna-kontiki-130-t-first-series",
+   "image": "https://asset.watchpool24.com/94262483/eterna-kontiki-130-t.jpg",
+   "note": "Slightly tilted, ref. 130 T, plain back with six notches"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.watchpool24.com/en/30734920/eterna-kontiki-130-t-first-series",
+   "image": "https://asset.watchpool24.com/94262477/eterna-kontiki-130-t.jpg",
+   "note": "Crown side from below, ref. 130 T"
+  },
+  {
+   "page": "https://www.watchpool24.com/en/30734920/eterna-kontiki-130-t-first-series",
+   "image": "https://asset.watchpool24.com/94262501/eterna-kontiki-130-t.jpg",
+   "note": "Low angle in the box, left side"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.craftandtailored.com/products/1959-eterna-matic-kontiki-ref-130t-silver-dial",
+   "image": "https://www.craftandtailored.com/cdn/shop/files/ACE_6050_d83eabfa-a03b-4c60-9791-2f3ee85ed2d2.jpg?v=1762567167",
+   "note": "Ref. 130 T with another, silver dial. Useful for case, crown and bracelet only."
+  }
+ ],
+ "colours": {
+  "case": "#c9ccd0",
+  "dial": "#1d1c17",
+  "lume": "#c9d62f",
+  "lume_aged": "#d8b98c",
+  "markers": "#d9d9d6",
+  "band": "#c3c6ca"
+ },
+ "measures": {
+  "width_mm": "36 to 37",
+  "lug_to_lug_mm": 43.9,
+  "big_triangles": 4,
+  "small_arrow_markers": 8,
+  "dots": "an inner ring of small dots, one per minute",
+  "dial_diameter": "about 0.78 of the case width",
+  "dot_ring": "about 0.6 of the dial width"
+ },
+ "watch_out": [
+  "The four large triangles point inwards. The small arrowheads at the other hours point outwards.",
+  "All four numerals stand upright inside their triangles.",
+  "The straight photo shows no model name on the lower dial, while the other black watch says KonTiki there.",
+  "The Super-KonTiki has a turning ring and other markers. It is a different watch.",
+  "Many later KonTikis have a date and a raft on the back. The 130 T that was photographed has a plain back."
+ ]
+}
