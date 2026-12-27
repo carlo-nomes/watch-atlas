@@ -175,6 +175,14 @@
   {
    "id": 30,
    "differs": "The Marie-Antoinette is a large pocket watch with a clear dial and many gold wheels. It has no arrow-shaped bridges and no tourbillon at 6."
+  },
+  {
+   "id": 151,
+   "differs": "The Greubel Forsey has a white dial with its hands in the middle and one steel arm over a tilted double tourbillon. It has no gold bridges."
+  },
+  {
+   "id": 165,
+   "differs": "The Golden Bridge has one narrow gold bar standing upright in a glass rectangle. It has no tourbillon and no numerals."
   }
  ],
  "also_similar": [
@@ -222,19 +230,28 @@
   {
    "title": "SJX Watches: Up close with the Tourbillon with Three Gold Bridges",
    "url": "https://watchesbysjx.com/2011/09/up-close-with-the-iconic-girard-perregaux-tourbillon-with-three-gold-bridges.html"
+  },
+  {
+   "title": "Monochrome: La Esmeralda Tourbillon, with the history of the three bridges",
+   "url": "https://monochrome-watches.com/review-girard-perregaux-la-esmeralda-tourbillon-three-gold-bridges-price"
+  },
+  {
+   "title": "WorldTempus: Girard-Perregaux Tourbillon with Three Gold Bridges, history of the bridges",
+   "url": "https://en.worldtempus.com/article/girard-perregaux-tourbillon-with-three-gold-bridges-7277.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and crown side described from Phillips' photos of number 15, a yellow gold watch of about 1992 with the same case.",
-  "facts": "Size, date and front from Sotheby's. Calibre from Phillips and Christie's. History from Sotheby's, Phillips and Watchonista.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, date and front from Sotheby's. Calibre from Phillips and Christie's. History from Sotheby's, Phillips, Watchonista, Monochrome and WorldTempus.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Auction houses name three different calibres for what looks like the same watch: GP9000, GP9910 and 9600S. The page follows Phillips and Christie's.",
    "The reference number is uncertain. 99000 and GP9910 are both used for this version.",
    "The twenty new pocket watches are dated to the late 1970s, the early 1980s or 1982, depending on the source.",
-   "No straight side photo and no thickness were found."
+   "No straight side photo and no thickness were found.",
+   "The first pocket watch with three bridges is dated to 1867 by Phillips and Watchonista, and to 1860 by WorldTempus."
   ]
  }
 }

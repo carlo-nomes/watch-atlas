@@ -21,11 +21,11 @@
   "Giant stretched Roman numerals that fan out from the centre, partly covered by a small seconds dial at 9."
  ],
  "facts": {
-  "ring": "Wide, polished, with about 24 short notches cut from the outer edge",
+  "ring": "Wide, polished, with 24 short notches cut from the outer edge",
   "markers": "Large stretched black Roman numerals, with a small dark square at each hour on the outer track",
   "hands": "Two wide dark faceted hands with a sharp point, and a thin dark needle on the small dial",
   "small_dials": "One: small seconds at 9",
-  "date": "At 6: black figure on white, in a silver frame that cuts through the VI",
+  "date": "At 6: black figure on white, in a pale frame that cuts through the VI",
   "crown_buttons": "Notched steel crown at 3, no pushers and no guards"
  },
  "parts": [
@@ -36,7 +36,7 @@
   },
   {
    "name": "Ring",
-   "text": "Wide, slightly sloping polished steel band. About 24 short V-shaped notches run in from the outer edge, evenly spaced, like bites taken out of it.",
+   "text": "Wide, slightly sloping polished steel band. Twenty-four short V-shaped notches run in from the outer edge, evenly spaced, like bites taken out of it.",
    "at": null
   },
   {
@@ -96,7 +96,7 @@
   },
   {
    "name": "Date",
-   "text": "Upright window at 6 with a silver frame, wider at the bottom. It sits in the middle of the VI, so only the upper and lower ends of that numeral show.",
+   "text": "Upright window at 6 with a pale sloped frame, wider at the bottom. It sits in the middle of the VI, so only the upper and lower ends of that numeral show.",
    "at": null
   },
   {
@@ -116,7 +116,7 @@
   }
  ],
  "views": {
-  "back": "A brushed steel frame with four screws around a round window. The maker name is engraved on one side of the frame and HORLOGER GENEVOIS on the other. The movement has straight slanting stripes. A small dark off-centre winding weight with the maker name lies to one side, and the open balance wheel sits next to it.",
+  "back": "A brushed steel frame with four screws around a round window. The maker name is engraved on one side of the frame and HORLOGER GENEVOIS on the other. The movement has straight slanting stripes. A small silver-coloured off-centre winding weight with the maker name in dark letters lies to one side, and the open balance wheel sits next to it.",
   "side": "A flat brushed wall of even height. The notched ring sits on it like a lid, and the notches show clearly from the side. The lugs grow out of the wall, curve down and end in a short rounded hook. The crown stands free in the middle.",
   "basis": {
    "back": "photo",
@@ -240,15 +240,14 @@
  ],
  "review": {
   "views": "Back after a sharp, slightly tilted photo of the sister model on a bracelet, checked against two blurred photos of the drawn watch. Sides after two angled photos of the drawn watch.",
-  "facts": "Size, thickness, year and water resistance from European Watch Company. The 2005 start from the brand's own history page. The 42 mm family from Worldtempus and WatchProSite.",
+  "facts": "Size, thickness, year and water resistance from European Watch Company. The 2005 start from the brand's own history page. The 42 mm family from Worldtempus and WatchProSite. The movement family RD640 and its 52 hours also stand on the Excalibur 42 page of the dealer Chronext. The notches were counted again: one every 15 degrees.",
   "open": [
    "The Excalibur has been made in many forms. This page shows the closed dial with Roman numerals, not the open-worked models with a star.",
    "The version of 2012 in Worldtempus has the small seconds but no date. The drawn one has a date at 6.",
-   "The number of notches was counted from the front photo and may be off by one or two.",
    "The calibre was read from the back of the sister model with the same dial layout."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

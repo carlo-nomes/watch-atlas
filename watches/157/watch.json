@@ -22,8 +22,8 @@
  ],
  "facts": {
   "ring": "Two steps: a platinum band with fine ridges outside, a smooth polished band inside",
-  "markers": "Twelve very short applied steel bars at the edge of the dial",
-  "hands": "Two slim steel hands, open near the centre and solid towards a sharp tip. No seconds hand",
+  "markers": "Twelve very short applied silver-coloured bars at the edge of the dial, made of gold",
+  "hands": "Two slim silver-coloured gold hands, open near the centre and solid towards a sharp tip. No seconds hand",
   "small_dials": "None",
   "date": "At 6: white figure on the dark dial colour, in a small upright window",
   "crown_buttons": "Small ridged steel crown at 3, no pushers"
@@ -61,27 +61,27 @@
   },
   {
    "name": "Hour markers",
-   "text": "Twelve very short, thick steel bars, twice as long as they are wide. They sit half on the pattern and half on the smooth track. The one at 6 is cut short by the date window.",
+   "text": "Twelve very short, thick silver-coloured bars of solid gold, twice as long as they are wide. They sit half on the pattern and half on the smooth track. The one at 6 is cut short by the date window.",
    "at": null
   },
   {
    "name": "Emblem",
-   "text": "A small upright steel oval below 12 with the letters P and F inside.",
+   "text": "A small upright silver-coloured oval of solid gold below 12 with the letters P and F inside.",
    "at": null
   },
   {
    "name": "Hour hand",
-   "text": "Slim steel hand with an open, needle-eye middle and a solid sharp tip. It reaches about two thirds of the way to the markers.",
+   "text": "Slim silver-coloured hand with an open, needle-eye middle and a solid sharp tip. It reaches about four fifths of the way to the markers.",
    "at": null
   },
   {
    "name": "Minute hand",
-   "text": "The same shape, longer and thinner. The tip almost touches the inner ends of the markers.",
+   "text": "The same shape, longer and thinner. The tip just reaches the inner ends of the markers.",
    "at": null
   },
   {
    "name": "Centre",
-   "text": "A round steel cap with a smaller pin in the middle holds both hands. There is no seconds hand.",
+   "text": "A round silver-coloured cap with a smaller pin in the middle holds both hands. There is no seconds hand.",
    "at": null
   },
   {
@@ -151,9 +151,9 @@
    "src": 1
   },
   "movement": {
-   "v": "Automatic, calibre PF703 with a small platinum winding weight, 48 hours",
+   "v": "Automatic, calibre PF703 with a small platinum winding weight, 29 jewels, 48 hours",
    "src": 2,
-   "note": "The movement is about 3 mm thick."
+   "note": "The movement is about 3 mm thick. The 29 jewels are read from the photo of the back."
   },
   "reference": {
    "v": "PFC914-1020001-100182",
@@ -185,6 +185,10 @@
   {
    "id": 8,
    "differs": "The Datejust also has a ridged ring, but with far coarser ridges, a magnifier over the date at 3 and a bracelet that is not part of the case."
+  },
+  {
+   "id": 31,
+   "differs": "The 222 also has a round ring with many small cuts and only two hands, but it is yellow gold. Its notches are far fewer and coarser, its case is barrel-shaped and its date is at 3."
   }
  ],
  "also_similar": [
@@ -220,18 +224,22 @@
   {
    "title": "Maier: Tonda PF Micro-Rotor Steel, price in euros",
    "url": "https://en.maier.fr/watchmaking-jewelry-brands/parmigiani-fleurier/watches/tonda/tonda-pf-micro-rotor-steel_pfc914-1020001-100182"
+  },
+  {
+   "title": "SJX, 30 August 2021: Parmigiani introduces the Tonda PF collection",
+   "url": "https://watchesbysjx.com/2021/08/parmigiani-tonda-pf-collection.html"
   }
  ],
  "review": {
   "views": "Back after the straight maker photo on the GPHG page. Sides after two angled photos of the same reference at European Watch Company.",
-  "facts": "Size, thickness, water resistance and reference from GPHG. Movement from European Watch Company. The launch and the platinum ring from WatchTime. Price from Maier.",
+  "facts": "Size, thickness, water resistance and reference from GPHG. Movement from European Watch Company. The launch and the platinum ring from WatchTime. Price from Maier. Size, launch, the platinum ring, the gold hands and markers, the price of 2021 and the past of Guido Terreni checked against SJX.",
   "open": [
    "The dial is called warm grey, but the maker photos show it almost black and dealer photos show it dark blue-grey.",
    "No straight side photo was found, only angled ones.",
    "The number of ridges in the ring was not found in a source."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

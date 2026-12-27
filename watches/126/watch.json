@@ -41,7 +41,7 @@
   },
   {
    "name": "Lugs",
-   "text": "Four short straight lugs, two at the top and two at the bottom. From the front they are plain narrow blocks with square ends and parallel sides. They stand just inside the full width of the case.",
+   "text": "Four short straight lugs, two at the top and two at the bottom. From the front they are plain narrow blocks with square ends and parallel sides. They stand close to the strap, so the round case sticks out well past them on both sides.",
    "at": null
   },
   {
@@ -166,7 +166,7 @@
    "note": "The Hour Glass lists an anti-reflective treatment."
   }
  },
- "story": "In 1957 Piaget made a hand-wound movement only 2 mm thick, the calibre 9P. An automatic one, the 12P, followed in 1960. The thin round dress watches built around them had no name of their own yet. The name Altiplano came in 1998, when Piaget put its flat watches together in one line. Piaget itself still counts from 1957. The watch shown here keeps to that first idea: two hands, thin lines and a movement that is wound by hand. Its calibre 430P is 2.1 mm thick. Other Altiplanos went much further. In 2018 Piaget showed the Altiplano Ultimate as a study, and in 2020 it went on sale. The plain 38 mm model stayed the quiet one of the family. It also came in pink gold, with a grey dial, and for the anniversary in blue and pink.",
+ "story": "In 1957 Piaget made a hand-wound movement only 2 mm thick, the calibre 9P. An automatic one, the 12P, followed in 1960. The thin round dress watches built around them had no name of their own yet. The name Altiplano came in 1998, when Piaget put its flat watches together in one line. Piaget itself still counts from 1957. The watch shown here keeps to that first idea: two hands, thin lines and a movement that is wound by hand. Its calibre 430P is 2.1 mm thick. Other Altiplanos went much further. In 2018 Piaget showed the Altiplano Ultimate Concept, a whole watch only 2 mm thick, as a study. In 2020 it went on sale. The plain 38 mm model stayed the quiet one of the family. It also came in pink gold, with a grey dial, and for the anniversary in blue and pink.",
  "lookalikes": [
   {
    "id": 9,
@@ -187,6 +187,10 @@
   {
    "id": 102,
    "differs": "The 3919 has a ring with a pattern of tiny pyramids, Roman numerals and small seconds."
+  },
+  {
+   "id": 146,
+   "differs": "The Orion also has a white dial with thin lines and no numerals, but its lines are gold and single, its hands are blue and it has a small seconds dial above 6."
   }
  ],
  "also_similar": [
@@ -227,13 +231,17 @@
   {
    "title": "Analog:Shift: Piaget Altiplano G0A29113 with grey dial, with a short history",
    "url": "https://analogshift.com/products/piaget-altiplano-as10020"
+  },
+  {
+   "title": "Time and Watches: Piaget Altiplano 60th anniversary, with the dates of the 9P and 12P",
+   "url": "https://www.timeandwatches.com/2016/12/piaget-altiplano-60th-anniversary.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after a tilted photo of this reference (Monochrome). Side after a tilted photo of the crown side of the same watch.",
-  "facts": "Sizes and movement from Monochrome. Reference and strap also from The Hour Glass. The name from WorldTempus, the 9P from WatchProSite, the 12P and Altiplano Ultimate from Analog:Shift.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes and movement from Monochrome, checked with WatchCharts. The name from WorldTempus. The 9P and 12P from Time and Watches and Analog:Shift, the Altiplano Ultimate Concept from Analog:Shift.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The start of the line can be counted in two ways: 1957, when the 9P movement came, or 1998, when the name Altiplano was first used. This page uses 1998.",

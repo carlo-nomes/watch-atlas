@@ -9,7 +9,7 @@
  "tagline": "A perpetual calendar that hides its calendar",
  "family": "",
  "collections": [],
- "version": "Rose gold version with a silver-coloured dial, 40.8 mm, calibre HMC 341, on a tan leather strap. The model was first called Perpetual 1 and later Endeavour Perpetual Calendar.",
+ "version": "Rose gold version with a silver-coloured dial, 40.8 mm, calibre HMC 341, on a tan leather strap. The model was first called Perpetual 1 and got the name Endeavour Perpetual Calendar around 2012.",
  "drawn": {
   "what": "rose gold, silver-coloured dial, tan strap",
   "when": "about 2018"
@@ -106,7 +106,7 @@
   },
   {
    "name": "Join",
-   "text": "The strap end is curved to follow the case, so there is almost no gap.",
+   "text": "The strap end is curved to follow the case, with only a narrow gap.",
    "at": null
   }
  ],
@@ -163,14 +163,14 @@
   "made": {
    "v": "The drawn watch dates from about 2018. The model was launched in 2005",
    "src": 1,
-   "note": "aBlogtoWatch gives 2006 as the first year."
+   "note": "Phillips, Revolution and WatchProSite give 2005. aBlogtoWatch gives 2006."
   },
   "glass": {
    "v": "Domed sapphire",
    "src": 2
   }
  },
- "story": "H. Moser & Cie is an old name that came back in 2005. This was among its first watches, and it was called Perpetual 1. It won the prize for complicated watches in Geneva in 2006. Most perpetual calendars crowd the dial with small circles for day, month and leap year. This one leaves nearly all of that out. The twelve hour markers also serve as the twelve months, so one short arrow is enough. The date jumps at midnight in one go, also at the end of a short month. It can be set forwards and backwards with the crown. The leap year sits on the back, where it does not disturb the dial. Later versions have smoky dials that darken towards the edge, called fumé.",
+ "story": "H. Moser & Cie is an old name that was brought back in this century. This watch was presented at the end of 2005, 200 years after the founder was born, and it was called Perpetual 1. The movement was developed with the watchmaker Andreas Strehler. It won the prize for complicated watches in Geneva in 2006. Most perpetual calendars crowd the dial with small circles for day, month and leap year. This one leaves nearly all of that out. The twelve hour markers also serve as the twelve months, so one short arrow is enough. The date jumps at midnight in one go, also at the end of a short month. It can be set forwards and backwards with the crown. The leap year sits on the back, where it does not disturb the dial. Later versions have smoky dials that darken towards the edge, called fumé.",
  "lookalikes": [
   {
    "id": 29,
@@ -192,7 +192,7 @@
  ],
  "price": {
   "range": "about €14,000 to €23,000",
-  "covers": "Estimate for the drawn watch at Phillips in 2020. It sold for CHF 23,940. New, Mr Porter listed a rose gold one at €56,650.",
+  "covers": "Estimate for the drawn watch at Phillips in 2020. It sold for CHF 23,940. New, Mr Porter listed a rose gold one with a blue dial at €56,650.",
   "estimate": true,
   "date": "2026-12",
   "link": "https://phillips.com/detail/h-moser-cie/CH080320/283"
@@ -218,18 +218,25 @@
   {
    "title": "Watchfinder: how the Moser perpetual calendar works",
    "url": "https://www.watchfinder.co.uk/articles/h-moser-perpetual-calendar"
+  },
+  {
+   "title": "Revolution: the H. Moser & Cie Perpetual 1 as a pioneering watch",
+   "url": "https://revolutionwatch.com/the-revolutionary-list-30-pioneering-watches-the-h-moser-cie-perpetual-1"
+  },
+  {
+   "title": "WatchProSite: overview of the Moser perpetual calendars",
+   "url": "https://www.watchprosite.com/digest/moser-cie-perpetual-calendar-overview/"
   }
  ],
  "review": {
   "views": "Back after a tilted Phillips photo of the drawn watch. Sides after two angled photos of the same watch. No straight side photo was found.",
-  "facts": "Size, date, movement and history from Phillips. Thickness from aBlogtoWatch. The working of the calendar from Watchfinder, aBlogtoWatch and Phillips.",
+  "facts": "Size, date, movement and history from Phillips. Thickness from aBlogtoWatch. The working of the calendar from Watchfinder, aBlogtoWatch and Phillips. Launch in 2005, the prize of 2006, the size and the part of Andreas Strehler checked against Revolution and WatchProSite.",
   "open": [
    "Phillips does not give a reference. The description fits 1341-0103, rose gold with a silver-coloured dial, in the list of aBlogtoWatch.",
-   "The first year is 2005 at Phillips and 2006 at aBlogtoWatch.",
    "The strap of the drawn watch may not be the one it was sold with."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

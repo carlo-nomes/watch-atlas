@@ -56,7 +56,7 @@
   },
   {
    "name": "Stepped line",
-   "text": "One thin line that follows a circle at about three quarters of the dial. Around each numeral it breaks out in square steps, so that the numeral stands in a small open frame. It ends at the seconds dial on both sides.",
+   "text": "One thin line that follows a circle at about three quarters of the dial. At each numeral it makes a square step, so that the numeral stands in a small frame with one open side. At II and X the line steps outwards, at XII, IIII and VIII it steps inwards. It ends at the seconds dial on both sides.",
    "at": null
   },
   {
@@ -112,7 +112,7 @@
  ],
  "views": {
   "back": "A rounded pink gold ring with a small oval notch at the top and the bottom, without screws. The large glass shows a nearly symmetrical movement. Striped steel-coloured bridges fill the upper half, with the word AKRIVIA and the number in gold. A thin polished steel bar runs across the middle with a red jewel in its centre. Three gold-coloured wheels and the balance lie below it. The crown is on the left.",
-  "side": "Slim. The sloping ring overhangs a rounded, hollowed wall, and the back is rounded too. The lugs start high at the wall, curve down like a claw and end below the case. The ribbed crown sits in the middle.",
+  "side": "Fairly slim. The sloping ring overhangs a rounded, hollowed wall, and the back is rounded too. The lugs start high at the wall, curve down like a claw and end below the case. The ribbed crown sits in the middle.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -143,9 +143,9 @@
    "src": 1
   },
   "thickness_mm": {
-   "v": 8,
-   "src": 2,
-   "note": "From the entry for the Geneva watch prize in 2018. aBlogtoWatch gives 9.5 mm."
+   "v": 9.5,
+   "src": 4,
+   "note": "Deployant and WatchProSite also give 9.5 mm. The entry for the Geneva watch prize in 2018 says 8 mm."
   },
   "water_resistance_m": {
    "v": 30,
@@ -168,7 +168,7 @@
    "src": 4
   }
  },
- "story": "Rexhep Rexhepi began as an apprentice at Patek Philippe when he was 14, and later worked at F.P. Journe. In his twenties he opened his own workshop in Geneva and called it Akrivia, from the Greek word for precision. This watch of 2018 was his first round one, and the first with his own name on the dial. It won the Men's Watch Prize in Geneva that same year. The enamel is made in the old way, fired at great heat. When you pull the crown, the seconds hand stops and jumps back to zero, so the watch can be set to the second. New, it cost just under 60,000 Swiss francs. At auction in 2023 and 2024 buyers paid more than ten times as much.",
+ "story": "Rexhep Rexhepi began as an apprentice at Patek Philippe when he was 14, and later worked at F.P. Journe. In his twenties he opened his own workshop in Geneva and called it Akrivia, from the Greek word for precision. According to Phillips, this watch of 2018 was his first round one, and the first with his own name on the dial. It won the Men's Watch Prize in Geneva that same year. The enamel is made in the old way, fired at great heat. When you pull the crown, the seconds hand stops and jumps back to zero, so the watch can be set to the second. New, it cost just under 60,000 Swiss francs. At auction in 2023 and 2024 buyers paid more than ten times as much.",
  "lookalikes": [
   {
    "id": 71,
@@ -220,18 +220,22 @@
   {
    "title": "Rexhep Rexhepi: winner of the Men's Watch Prize 2018",
    "url": "https://www.rexheprexhepi.com/news/winner-of-the-mens-watch-prize-2018"
+  },
+  {
+   "title": "Deployant: the Chronomètre Contemporain, with size and history",
+   "url": "https://deployant.com/?p=38142"
   }
  ],
  "review": {
   "views": "Back after two Phillips photos of the drawn watch, one of them straight. Sides after two Phillips photos of the same watch, slightly from above.",
-  "facts": "Size, movement, number made and prices from Phillips. Thickness and price when new from the Geneva watch prize. The prize itself from the maker.",
+  "facts": "Size, movement, number made and prices from Phillips. Price when new from the Geneva watch prize. Thickness from aBlogtoWatch. The prize itself from the maker. Thickness, dial and the years as an apprentice checked against Deployant.",
   "open": [
-   "Thickness: 8 mm in the prize entry, 9.5 mm at aBlogtoWatch.",
+   "The prize entry of 2018 gives a thickness of 8 mm. Three later sources give 9.5 mm.",
    "The dial says Rexhep Rexhepi. The movement, the strap and the papers say Akrivia, so both names are used for this watch.",
    "The front photo of the drawn watch is turned very slightly to the right."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

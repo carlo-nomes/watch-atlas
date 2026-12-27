@@ -14,9 +14,9 @@
   "what": "pink gold, number 8",
   "when": "1996"
  },
- "summary": "A small, plain round watch of 34 mm in pink gold. The silver-coloured dial has four applied numerals, 12, 3, 6 and 9, and slim wedges between them. A thin black railway track makes a circle well inside the hour markers. The seconds dial is not in the usual place: it sits at 8, at the lower left, and cuts through that circle. Dagger-shaped hands in pink gold show the time. The real surprise is on the back, where two balance wheels swing side by side.",
+ "summary": "A small, plain round watch of 34 mm in pink gold. The silver-coloured dial has four applied numerals, 12, 3, 6 and 9, and slim wedges between them. A thin black railway track makes a circle well inside the hour markers. The seconds dial is not in the usual place: it sits at the lower left, halfway between 7 and 8, and cuts through that circle. Dagger-shaped hands in pink gold show the time. The real surprise is on the back, where two balance wheels swing side by side.",
  "identify": [
-  "A small seconds dial at 8, not at 6.",
+  "A small seconds dial at the lower left, between 7 and 8, not at 6.",
   "A black railway circle well inside the hour markers, cut through by the seconds dial.",
   "Two balance wheels next to each other at the back."
  ],
@@ -24,7 +24,7 @@
   "ring": "Plain, polished and rounded pink gold",
   "markers": "Applied pink gold: numerals 12, 3, 6 and 9, with wedges at 1, 2, 4, 5, 10 and 11",
   "hands": "Dagger-shaped pink gold hands with a short pointed tail",
-  "small_dials": "One, seconds at 8",
+  "small_dials": "One, seconds at the lower left between 7 and 8",
   "date": "None",
   "crown_buttons": "Ribbed pink gold crown with a domed end at 3, no pushers"
  },
@@ -81,7 +81,7 @@
   },
   {
    "name": "Seconds dial",
-   "text": "A slightly sunken circle at 8, about a third as wide as the dial. Fine rings are cut into it, and short black strokes run around it, longer every five seconds. No numbers.",
+   "text": "A slightly sunken circle at the lower left, with its centre halfway between 7 and 8, about a third as wide as the dial. Fine rings are cut into it, and short black strokes run around it, longer every five seconds. No numbers.",
    "at": null
   },
   {
@@ -147,7 +147,7 @@
    "src": 3
   }
  },
- "story": "Philippe Dufour was born in the Vallée de Joux and went to its watchmaking school. An old school watch gave him the idea for the Duality. One train of wheels drove two balances through a differential, a small set of gears that shares out the force. When one balance runs a little fast and the other a little slow, the hands show the average. Dufour made the differential tiny, so that everything fits in a watch of 34 mm. Phillips calls it the first wristwatch with a double escapement. He planned 25 pieces but stopped after nine, because his next watch, the Simplicity, took all his time. In 2024 an unknown tenth came to light. It had been delivered in 2014, in brushed platinum with a grey dial.",
+ "story": "Philippe Dufour works in the Vallée de Joux and went to its watchmaking school. An old school watch gave him the idea for the Duality. One train of wheels drove two balances through a differential, a small set of gears that shares out the force. When one balance runs a little fast and the other a little slow, the hands show the average. Dufour made the differential tiny, so that everything fits in a watch of 34 mm. Phillips and Quill & Pad call it the first wristwatch with two linked escapements. He planned 25 pieces but stopped after nine. Phillips says his next watch, the Simplicity, took his time. Quill & Pad says few people asked for the Duality. In 2024 an unknown tenth came to light. It had been delivered in 2014, in brushed platinum with a grey dial.",
  "lookalikes": [
   {
    "id": 71,
@@ -198,19 +198,24 @@
   {
    "title": "A Collected Man: Duality in platinum, 34 mm, with a photo from the front",
    "url": "https://www.acollectedman.com/products/duality-platinum"
+  },
+  {
+   "title": "Quill & Pad: behind the lens, the Philippe Dufour Duality",
+   "url": "https://quillandpad.com/2018/06/03/behind-the-lens-philippe-dufour-duality-archive/"
   }
  ],
  "review": {
   "views": "Back after three sharp Phillips photos of number 8, all tilted or close up. Side after angled photos of the same watch. No straight side photo was found.",
-  "facts": "Size, movement, number made and history from Phillips. Dial and first auction from Christie's.",
+  "facts": "Size, movement, number made and history from Phillips. Dial and first auction from Christie's. Size, year, number made and the claim to be first checked against Quill & Pad. The place of the seconds dial was measured on two photos.",
   "open": [
    "No perfectly straight front photo of the pink gold watch was found. The best ones are turned a few degrees. A platinum one was seen almost straight.",
    "No source gives the thickness.",
    "Sources disagree on the width of number 00: 34 or 35.5 mm.",
-   "The words first wristwatch with a double escapement come from Phillips, which sold the watch. They were not checked further."
+   "Phillips places the seconds dial at 8. On the photos its centre lies halfway between 7 and 8.",
+   "Sources differ on why the series stopped at nine: no time or little demand."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

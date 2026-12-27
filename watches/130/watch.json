@@ -81,7 +81,7 @@
   },
   {
    "name": "Remontoir opening",
-   "text": "A small round opening just left of 6 with a gold-coloured wheel. A short steel arm runs from its middle to the right and ends in the same triangular foot.",
+   "text": "A small round opening just above 6 with a gold-coloured wheel. A short steel arm runs from its middle to the right and ends in the same triangular foot.",
    "at": null
   },
   {
@@ -165,9 +165,14 @@
    "v": "Sapphire in the back",
    "src": 1,
    "note": "The front glass is not named in the sources."
+  },
+  "thickness_mm": {
+   "v": 9.9,
+   "src": 6,
+   "note": "Given by Revolution for the model in general. It says the height stayed the same when the 2004 type came."
   }
  },
- "story": "François-Paul Journe made his first tourbillon wristwatch for himself in 1991. Breguet turned the design down. In 1999 he started his own brand with a series version, and used an old trick to pay for it. Twenty buyers paid in advance, and their watches got the numbers 1 to 20 on the dial. The regular watches followed. A tourbillon turns the balance to even out the pull of gravity. The second device, the remontoir d'égalité, winds a small spring again and again, so that the balance always gets the same push. You can see its wheel near 6. The movements were of brass until 2003, and SJX puts the total between about 280 and 400 watches. In 2004 a new model with jumping seconds took over. That one stayed in the catalogue until 2015.",
+ "story": "Breguet turned down a tourbillon by François-Paul Journe, so he built his own. His first tourbillon wristwatch was ready in 1991, and he wore it himself. In 1999 he started his own brand with a series version, and used an old trick to pay for it. Twenty buyers paid in advance, and their watches got the numbers 1 to 20 on the dial. The regular watches followed. A tourbillon turns the balance to even out the pull of gravity. The second device, the remontoir d'égalité, winds a small spring again and again, so that the balance always gets the same push. You can see its wheel near 6. The movements were of brass until 2003, and SJX puts the total between about 280 and 400 watches. In 2004 a new model with jumping seconds took over. That one was made until 2018.",
  "lookalikes": [
   {
    "id": 69,
@@ -180,10 +185,18 @@
   {
    "id": 41,
    "differs": "The RM 001 shows a tourbillon too, but in a barrel-shaped case with screws in the ring and hands in the middle."
+  },
+  {
+   "id": 159,
+   "differs": "The Daniel Roth C187 has the time above and the tourbillon below, in a yellow gold case with straight sides and short slanted corners."
+  },
+  {
+   "id": 151,
+   "differs": "The Greubel Forsey has its hands in the middle of a white dial and a tilted double tourbillon at the bottom."
   }
  ],
  "also_similar": [
-  "F.P. Journe Tourbillon Souverain with deadbeat seconds, 2004 to 2015",
+  "F.P. Journe Tourbillon Souverain with deadbeat seconds, 2004 to 2018",
   "F.P. Journe Tourbillon Souverain Vertical",
   "F.P. Journe Tourbillon Souscription, 20 pieces",
   "F.P. Journe Ruthenium Tourbillon, 40 mm"
@@ -224,20 +237,29 @@
   {
    "title": "Phillips New York 2024, lot 80: Tourbillon Souverain no. 319-TN with jumping seconds, about 2007",
    "url": "https://www.phillips.com/detail/fp-journe/202355"
+  },
+  {
+   "title": "Sotheby's: How to collect F.P. Journe watches",
+   "url": "https://www.sothebys.com/en/articles/how-to-collect-f-p-journe-watches"
+  },
+  {
+   "title": "SJX Watches: A guide to the F.P. Journe Tourbillon Nouveau, made until 2018",
+   "url": "https://watchesbysjx.com/2022/03/guide-fp-journe-tn-tourbillon-nouveau.html"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after tilted photos of two sister watches, no. 038/99T and no. 251-03T (Phillips). Side after a tilted photo of the crown side of no. 038/99T.",
-  "facts": "The drawn watch from Sotheby's. Numbers, years and types from SJX and Phillips. The calibre from Sotheby's, Phillips and Revolution.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "The drawn watch from Sotheby's. Numbers, years and types from SJX, Sotheby's and Phillips. The calibre from Sotheby's and Phillips, the thickness from Revolution.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "No photo of the back or the side of no. 53/99T itself was found. Sotheby's says it has a see-through back with six screws.",
    "Yellow gold-coloured dials are the most common. Pink ones are rarer and change colour with age, so each one looks different.",
-   "The thickness of the first type was not found. Revolution gives 9.9 mm for the Tourbillon Souverain without saying which type, and Phillips gives it for the later one.",
+   "The thickness of 9.9 mm comes from one source only. The auction pages for the first type do not give it.",
    "How many were made is an estimate by collectors, not a number from the maker.",
-   "Early screws in the back have a slot according to SJX. Those in the photos have three small holes or notches."
+   "Early screws in the back have a slot according to SJX. Those in the photos have three small holes or notches.",
+   "The calibre number: Sotheby's and Phillips say 1498, Revolution says 1463."
   ]
  }
 }

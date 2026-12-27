@@ -91,7 +91,7 @@
   },
   {
    "name": "Crown",
-   "text": "A flat gear wheel with coarse teeth, lying level with the case. Only a small slice sticks out, at 3. It moves up and down instead of being pulled.",
+   "text": "A flat gear wheel with coarse teeth, lying level with the case. Only a small slice sticks out, at 3. It has one position for winding and three for setting.",
    "at": null
   },
   {
@@ -227,20 +227,23 @@
   {
    "title": "Phillips: interview with Vianney Halter about the Opus 3",
    "url": "https://www.phillips.com/article/opus-3-vianney-halter-interview-harry-winston"
+  },
+  {
+   "title": "Revolution: the Harry Winston Opus 3 as a pioneering watch",
+   "url": "https://revolutionwatch.com/the-revolutionary-list-30-pioneering-watches-the-harry-winston-opus-3"
   }
  ],
  "review": {
   "views": "Back after a tilted Phillips photo of number 16/25. Sides after angled photos at Phillips and Quill & Pad. No straight side photo was found.",
-  "facts": "Size, date and price from Phillips. Technical facts from the press text of 2003. Use of each window from Sotheby's and Christie's.",
+  "facts": "Size, date and price from Phillips. Technical facts from the press text of 2003. Use of each window from Sotheby's and Christie's. Ten discs, 55 pieces and first deliveries in 2010 checked against Revolution and Quill & Pad.",
   "open": [
    "Sources disagree on the window with the countdown. The press text says the upper date window, Sotheby's and Phillips the upper left one.",
-   "First deliveries: 2010 according to Sotheby's and Quill & Pad, late 2011 according to SJX.",
+   "First deliveries: 2010 according to Sotheby's, Revolution and Quill & Pad, late 2011 according to SJX.",
    "SJX says that the final watch is larger and probably thicker than the one shown in 2003, so 13.7 mm may be too little.",
-   "Phillips speaks of seven discs, the press text of ten.",
    "Harry Winston is an American house. The watch is marked Swiss made, so Switzerland is given as the country."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

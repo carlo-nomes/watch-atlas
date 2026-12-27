@@ -59,7 +59,7 @@
  },
  "measures": {
   "width_mm": 38,
-  "thickness_mm": 8,
+  "thickness_mm": 9.5,
   "pixels_in_960_view": "in 181473_001: case 165 to 792 = 38 mm; dial centre 471,493; outer track radius about 256; seconds dial centre 472,627 radius 111; crown 790 to 836 by 447 to 545",
   "counts": "19 jewels, 5 numerals"
  },
@@ -68,6 +68,7 @@
   "There is no VI: the seconds dial takes its place.",
   "The line is not a closed ring. It stops at the seconds dial.",
   "The platinum version has blue print and grey hands.",
-  "The numerals fan out, so VIII and IIII stand with their feet to the centre."
+  "The numerals fan out, so VIII and IIII stand with their feet to the centre.",
+  "The stepped line does not jump the same way everywhere: outwards at II and X, inwards at XII, IIII and VIII."
  ]
 }

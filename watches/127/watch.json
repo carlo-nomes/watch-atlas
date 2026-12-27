@@ -66,7 +66,7 @@
   },
   {
    "name": "Numerals",
-   "text": "A tall narrow gold 12 and 6, both upright, drawn as thin outlines like tall type.",
+   "text": "A tall narrow gold 12 and 6, both upright, drawn in thin solid strokes with small feet, like tall type.",
    "at": null
   },
   {
@@ -178,7 +178,7 @@
    "src": 1
   }
  },
- "story": "In 1975 Bulgari made a hundred digital watches as a gift for its best clients. They were called Bulgari Roma and had the maker name on the ring. People kept asking for one, so in 1977 a regular watch followed, with the name on the ring twice and hands on the dial. The idea came from Roman coins, where the name of the emperor runs around the edge. The first models were 33 mm wide. Smaller sizes came later, and so did steel, two metals together, metal bracelets, a chronograph and even a tourbillon. The early dials had only lines. The tall 12 and 6 came a little later and appear on many later Bulgari watches. The line was redrawn in 2006 and in 2013. Several sellers name Gérald Genta as the designer, but Bulgari's own page about the watch does not mention him.",
+ "story": "In 1975 Bulgari made a hundred digital watches as a gift for its best clients. They were called Bulgari Roma and had the maker name on the ring. People kept asking for one, so in 1977 a regular watch followed, with the name on the ring twice and hands on the dial. The idea came from Roman coins, where the name of the emperor runs around the edge. The first models were 33 mm wide. Smaller sizes came later, and so did steel, two metals together, metal bracelets, a chronograph and even a tourbillon. The early dials had only lines. The tall 12 and 6 came a little later and appear on many later Bulgari watches. The line was redrawn in 2006 and in 2013. Gianni Bulgari thought up the Roma. Several watch magazines say that Gérald Genta reworked it into the watch of 1977, but Bulgari's own pages about the model do not name him.",
  "lookalikes": [
   {
    "id": 136,
@@ -243,20 +243,33 @@
   {
    "title": "Loupe This: Bulgari Bulgari BB.33.GL quartz, about the 1990s",
    "url": "https://loupethis.com/auctions/bulgari-bulgari-bb-33-gl-18k-yg-quartz"
+  },
+  {
+   "title": "Monochrome: 50 years of the Bulgari Bulgari, with the roles of Gianni Bulgari and Gérald Genta",
+   "url": "https://monochrome-watches.com/bulgari-bulgari-50th-anniversary-marble-dials-38mm-automatic-gold-review-price/"
+  },
+  {
+   "title": "SJX Watches: The minimalist 1970s Bulgari Bulgari makes a comeback",
+   "url": "https://watchesbysjx.com/2024/01/bulgari-bulgari-38mm-yellow-rose-gold.html"
+  },
+  {
+   "title": "Bulgari: the 1970s in the history of the house",
+   "url": "https://www.bulgari.com/en-gb/bvlgari-history/1970"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back after a tilted photo and both sides after low-angle photos of the drawn watch itself (58 Facettes).",
-  "facts": "Sizes, glass and movement from 58 Facettes, thickness and water resistance from Bezel. History from Fratello, Watchonista and Bulgari's media kit.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size, glass and movement from 58 Facettes, thickness and water resistance from Bezel. History from Fratello, Watchonista, Monochrome, SJX and Bulgari's media kit.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
-   "58 Facettes and a photo caption at Watchonista credit Gérald Genta with the design. Bulgari's media kit and Fratello do not name him.",
+   "Monochrome, SJX, WorldTempus and a caption at Watchonista credit Gérald Genta with the watch of 1977. Bulgari's media kit, its history page and Fratello do not name him.",
    "The year of the drawn watch is not known. Sellers place such watches in the 1990s.",
    "The reference BB 33 GL covers a quartz watch without a seconds hand and an automatic one with a seconds hand, a word on the dial and a framed date.",
    "Loupe This gives 30 mm for a watch with this reference; four other sellers give 33 mm.",
-   "The strap and its buckle in the photos are not from Bulgari."
+   "The strap and its buckle in the photos are not from Bulgari.",
+   "Watchonista says the first dials had only lines and the 12 and 6 came later. SJX says the original already had them."
   ]
  }
 }

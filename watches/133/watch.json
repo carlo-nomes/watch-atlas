@@ -153,9 +153,9 @@
    "src": 1
   },
   "lug_to_lug_mm": {
-   "v": 44,
-   "src": "est",
-   "note": "Worked out from the front photo and the listed 36 mm."
+   "v": 43,
+   "src": 9,
+   "note": "Measured on another steel watch of the same type."
   },
   "movement": {
    "v": "Automatic with a bumper weight, calibre 28.5N-21T, 17 jewels",
@@ -174,6 +174,11 @@
   "glass": {
    "v": "Acrylic",
    "src": 2
+  },
+  "thickness_mm": {
+   "v": 11,
+   "src": 9,
+   "note": "Measured on another steel watch of the same type."
   }
  },
  "story": "Tissot turned 100 in 1953, at a time when more and more people travelled by air. The company marked the year with a watch for travellers. Its trick is simple. A disc with 24 place names turns once a day inside a fixed 24-hour ring, so every name points at its own local time. The hands are read on the outer steel ring. To set the watch, the owner turns the disc until home stands at the right hour. A press on the button at 2 then holds the disc still while the hands are moved. The movement was made by Tissot and has a weight that swings between two small springs. Later versions of the 1960s lost the button. Tissot brought the design back for its 160th birthday in 2013, in a much larger case.",
@@ -189,6 +194,10 @@
   {
    "id": 81,
    "differs": "The Lindbergh Hour Angle also has two scales and a turning disc in the middle, but it is much larger and has Roman numerals, degree numbers and no cities."
+  },
+  {
+   "id": 178,
+   "differs": "The Glycine Airman also has 24 hours on the dial, but its hour hand goes round once a day. It has a date at 3, a second crown at 4 and no city names."
   }
  ],
  "also_similar": [
@@ -198,7 +207,7 @@
  ],
  "price": {
   "range": "about €2,000 to €4,000",
-  "covers": "Pre-owned steel watches. A collector's page of 2024 gives about 2,000 to 6,000 US dollars for the old models, with gold at the top. A steel one sold for 1,500 US dollars at Heritage in 2014. Taken as roughly the same in euros.",
+  "covers": "Pre-owned steel watches. A collector's page of 2024 gives about 2,000 to 6,000 US dollars for the old models, with gold at the top. A steel one sold for 1,500 US dollars at Heritage in 2014. A British dealer asked 2,495 pounds for a steel one. Dollars are taken as roughly the same in euros.",
   "link": "https://newvintage-watch.blogspot.com/2024/07/tissot-navigator-4002-50.html",
   "estimate": true,
   "date": "2026-12"
@@ -236,13 +245,17 @@
   {
    "title": "Watchpool24: Navigator 4002-50 in 18 carat gold, listed as 1952",
    "url": "https://www.watchpool24.com/en/30736013/tissot-navigator-worldtimer-4002-50-nos"
+  },
+  {
+   "title": "Kibble Watches: Navigator 4002-1 in steel, about 1953, with sizes and how to set it",
+   "url": "https://kibblewatches.co.uk/products/1953-tissot-navitgator-worldtimer-bumper-automatic-36mm-4002-1"
   }
  ],
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back, both sides and the view from 12 described from Analog:Shift's photos of the same watch as the front.",
-  "facts": "Size, movement and use from Analog:Shift. Jewels, glass and disc from Heritage. The link with the 100th birthday from Worn and Wound and WatchTime.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Size and movement from Analog:Shift, thickness and length from Kibble Watches. Setting from Analog:Shift and Kibble Watches. Jewels, glass and disc from Heritage. The link with the 100th birthday from Worn and Wound and WatchTime.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "Analog:Shift gives no reference for the watch in the photos. It looks the same as steel watches sold as 4002.",

@@ -157,15 +157,11 @@
    "src": 1
   }
  },
- "story": "Roger W. Smith was the only apprentice of George Daniels, the English watchmaker who invented the co-axial escapement. He works on the Isle of Man. His first series, in 2001, was rectangular. The round Series 2 followed in 2006, and Phillips calls it the first watch made completely in his own workshop. The dial is not printed. It is put together from separate silver parts, the patterns are cut on hand-turned machines and the numerals are engraved by hand. Smith once planned 90 watches in three Editions, one for each colour of gold. He stopped after one of Edition 1 and five each of Editions 2 and 3, so the drawn watch is rare even among his own. According to a review in 2015, the workshop finished no more than ten watches a year.",
+ "story": "Roger W. Smith was the only apprentice of George Daniels, the English watchmaker who invented the co-axial escapement. He works on the Isle of Man. His first series, begun in 2001, was rectangular and used a Swiss base movement. The round Series 2 followed in 2006, with a movement made in his own workshop. Springs, jewels and glass still came from outside. The dial is not printed. It is put together from separate silver parts, the patterns are cut on hand-turned machines and the numerals are engraved by hand. He planned 90 watches in three Editions, one for each colour of gold. He stopped after one of Edition 1 and five each of Editions 2 and 3, so the drawn watch is rare even among his own. According to a review in 2015, the workshop finished at most ten watches a year. The maker now speaks of about twenty.",
  "lookalikes": [
   {
    "id": 76,
    "differs": "The Space Traveller by his teacher George Daniels is a pocket watch with two time dials and two seconds dials. The Series 2 has one time dial with the hands in the middle."
-  },
-  {
-   "id": 71,
-   "differs": "The Simplicity has only three numerals and slim gold wedges, and no power gauge."
   },
   {
    "id": 102,
@@ -174,6 +170,14 @@
   {
    "id": 156,
    "differs": "The Chronomètre Contemporain has a smooth enamel dial with only five numerals in a stepped line, and no power gauge."
+  },
+  {
+   "id": 147,
+   "differs": "The Anniversary, by his teacher George Daniels, has two equal small dials at the lower left and right, one of them for the date, and a half-round gauge right under 12. The Series 2 has one seconds dial at 6, no date and its gauge at the upper left."
+  },
+  {
+   "id": 148,
+   "differs": "The Vingt-8 has hands with a large open ring, lugs shaped like drops and raised numerals. It has no power gauge."
   }
  ],
  "also_similar": [
@@ -213,18 +217,27 @@
   {
    "title": "A Collected Man: Series 2 Nr 1 in white gold, with a straight front photo",
    "url": "https://www.acollectedman.com/products/roger-smith-series-2-nr-1"
+  },
+  {
+   "title": "Roger W. Smith: timeline of the workshop",
+   "url": "https://www.rwsmithwatches.com/timeline/"
+  },
+  {
+   "title": "SJX: hands-on with the Series 2 Edition 2, 2019",
+   "url": "https://watchesbysjx.com/2019/09/roger-smith-series-2-edition-2.html"
   }
  ],
  "review": {
   "views": "Back after a tilted Phillips photo of the drawn watch. Sides after two Phillips photos of the same watch, taken from the crown side and the other side, slightly from above.",
-  "facts": "Size, movement, number made and history from Phillips. The making of the dial and the yearly number from Deployant.",
+  "facts": "Size, movement, number made and history from Phillips. The making of the dial and the yearly number from Deployant. Series 1, the own movement and the yearly number now checked against the maker's timeline, the size and the Editions against SJX.",
   "open": [
    "The front photo of the drawn watch is turned a few degrees. The straight one shows another white gold Series 2, Nr 1, on a black strap. The dials look the same.",
    "No thickness was found for the 38 mm case. Deployant lists 13 mm for a 40 mm version in steel.",
-   "The number of watches made differs a little: Phillips says one of Edition 1 and five each of Editions 2 and 3 in one catalogue, and five of each in another."
+   "The number of watches made differs: one Phillips catalogue says one of Edition 1 and five each of Editions 2 and 3. Another catalogue and SJX say five of each.",
+   "The first year differs: 2005 in the timeline of the maker, 2006 at Phillips and SJX. SJX says the first ones were delivered in late 2007."
   ],
   "front": "Placeholder. The drawing is still to come.",
-  "by": "facts gathered, no second reader yet",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27"
  }
 }

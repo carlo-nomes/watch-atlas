@@ -76,7 +76,7 @@
   },
   {
    "name": "Small dial at 9",
-   "text": "The running seconds: the same size, with 60 at the top, 20 and 40 below. A plain white needle.",
+   "text": "The running seconds: a little smaller, with 60 at the top, 20 and 40 below. A plain white needle.",
    "at": null
   },
   {
@@ -201,7 +201,7 @@
    "note": "Without the strap."
   }
  },
- "story": "Helmut Sinn was a pilot and flying instructor who started selling watches in Frankfurt in 1961. He sold only straight to the customer, not through shops. The 103 appeared in the late 1960s, at first with parts and whole watches bought from others. Its looks follow the stopwatches that French military pilots wore, made to a standard called Type 20. It was not itself a watch issued by an army. Numerals came in the 1970s. In the 1980s the 103 grew into a full family, first wound by hand and later automatic, with day and date. In 1994 Lothar Schmidt bought the company. Later came versions in titanium, with sapphire glass and with a dry gas inside against fog. The plain 103 St with its plastic dome has stayed in the catalogue since at least the 1980s.",
+ "story": "Helmut Sinn was a pilot and flying instructor who started selling watches in Frankfurt in 1961. He sold only straight to the customer, not through shops. The 103 appeared in the late 1960s, at first with parts and whole watches bought from others. Its looks follow the stopwatches that French military pilots wore, made to a standard called Type 20. Numerals came in the 1970s. In the 1980s the 103 grew into a full family, first wound by hand and later automatic. The first automatic ones showed only the date; the weekday came later. In 1994 Lothar Schmidt bought the company. Later came versions in titanium, with sapphire glass and with a dry gas inside against fog. The plain 103 St with its plastic dome has stayed in the catalogue since at least the 1980s.",
  "lookalikes": [
   {
    "id": 55,
@@ -216,12 +216,16 @@
    "differs": "The Navitimer has a dense slide-rule scale around the dial, small dials at 3, 6 and 9 and a beaded ring."
   },
   {
-   "id": 78,
-   "differs": "The Seiko 6139 has a yellow dial with one small dial at 6 and its turning ring under the glass."
-  },
-  {
    "id": 98,
    "differs": "The Sturmanskie has its small dials in other places, a date window that stands on its corner and a crown on the left."
+  },
+  {
+   "id": 192,
+   "differs": "The Tutima 798 has its small dials and its day and date in the same places, but orange stopwatch hands from the centre, long flat buttons and no turning ring."
+  },
+  {
+   "id": 200,
+   "differs": "The Porsche Design has the same places for the small dials and the day and date, but it is black all over, with a red stopwatch hand, no hour numerals and a speed scale instead of a turning ring."
   }
  ],
  "also_similar": [
@@ -233,7 +237,7 @@
  ],
  "price": {
   "range": "€2,150",
-  "covers": "New on a leather strap, from Sinn's own data sheet of June 2024. With a steel bracelet €2,450. The price today may be higher. Pre-owned ones trade at about 1,850 US dollars according to WatchCharts.",
+  "covers": "New on a leather strap, from Sinn's own data sheet of June 2024. With a steel bracelet €2,450. The price today may be higher. The American dealer WatchBuys asks 3,150 US dollars. Pre-owned ones trade at about 1,850 US dollars according to WatchCharts.",
   "estimate": false,
   "date": "2026-12",
   "link": "https://sinn.de/out/media/productpdf/SINN_103-ST_EN_P.pdf"
@@ -284,8 +288,8 @@
  "review": {
   "front": "Placeholder. The drawing is still to come.",
   "views": "Back and crown side after straight photos of a 103 St from 2016 with a matte steel case (Bernard Watch), and the side also after an older 103.B.AUTO (Chronos Japan). The drawn watch is polished.",
-  "facts": "Sizes, movement and price from Sinn's data sheet. Reference from WatchCharts. History from Chronos Japan and Worn and Wound.",
-  "by": "facts gathered, no second reader yet",
+  "facts": "Sizes, movement and price from Sinn's data sheet. The turning ring from WatchBuys and Worn and Wound. Reference from WatchCharts. History from Chronos Japan and Worn and Wound.",
+  "by": "facts checked by a second reader",
   "date": "2026-12-27",
   "open": [
    "The exact first year is not known. Chronos Japan says the late 1960s.",
