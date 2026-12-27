@@ -1,0 +1,35 @@
+{
+ "slug": "grand-seiko",
+ "name": "Grand Seiko",
+ "founded": "1960",
+ "founded_note": "",
+ "founder": "Seiko, through its factory Suwa Seikosha",
+ "place": "Suwa, Japan",
+ "now": "A separate brand since 2017, still part of the Seiko group in Japan.",
+ "story": "In 1960 Seiko put a new name on the best watch it could make: Grand Seiko. The aim was to match the most exact Swiss watches. In 1967 the model 44GS set the look: flat mirror surfaces, sharp edges, and broad hands and markers that catch the light. Quartz watches pushed the line aside, and it stopped in the mid-1970s. It returned in 1988 with a quartz model, and mechanical watches followed in 1998. In this century Grand Seiko added Spring Drive, a movement driven by a spring but controlled by a quartz crystal. Its seconds hand glides without ticking. In 2017 Grand Seiko became a brand of its own. The mechanical watches are made in Shizukuishi, the others in Shiojiri.",
+ "known": [
+  "Broad, sharp hands and raised hour bars with many flat faces, which flash from silver to black as the light changes",
+  "A double-width bar at 12 on most models without numerals",
+  "Flat mirror-polished surfaces that meet brushed ones in a sharp line, and on many recent models a dial with a texture like snow or birch bark"
+ ],
+ "sources": [
+  {
+   "title": "Grand Seiko, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grand_Seiko"
+  },
+  {
+   "title": "Grand Seiko, Monochrome",
+   "url": "https://monochrome-watches.com/brands/grand-seiko/"
+  },
+  {
+   "title": "Grand Seiko history in nine references, The Watchology",
+   "url": "https://thewatchology.com/articles/grand-seiko/grand-seiko-history-in-9-references/"
+  },
+  {
+   "title": "Seiko history, Seiko Museum Ginza",
+   "url": "https://museum.seiko.co.jp/en/seiko_history/company/company/004/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

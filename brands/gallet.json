@@ -1,0 +1,37 @@
+{
+ "slug": "gallet",
+ "name": "Gallet",
+ "founded": "1826",
+ "founded_note": "The family traces its roots to a clockmaker in Geneva in 1466, but no proof of that is known.",
+ "founder": "Julien Gallet",
+ "place": "La Chaux-de-Fonds, Switzerland",
+ "now": "Owned by Breitling and relaunched in September 2026.",
+ "story": "Julien Gallet started his firm in La Chaux-de-Fonds in 1826. The United States became its main market, and an office opened in New York in 1890. From the 1920s the firm concentrated on stopwatches and timers, for the pocket and later for the wrist. In the late 1930s it sold a small waterproof stopwatch whose case closes like a clam. The Flying Officer followed in 1939: a pilot's watch with city names around the edge, to work out the time elsewhere. Harry Truman owned an early one while he was a senator. The family sold the brand in 1994. Breitling bought it and brought it back for its 200th birthday in 2026.",
+ "known": [
+  "World cities printed around the edge of the dial, inside a turning ring with the numbers 1 to 12, on the Flying Officer",
+  "Four slotted screws on the back, one at the root of each lug, on the MultiChron Clamshell",
+  "Two or three small dials and two round pump-shaped buttons, on the many MultiChron stopwatches"
+ ],
+ "sources": [
+  {
+   "title": "Gallet & Company, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gallet_%26_Company"
+  },
+  {
+   "title": "Gallet 2026 watch releases, Luxury Bazaar",
+   "url": "https://www.luxurybazaar.com/grey-market/gallet-2026-watches/"
+  },
+  {
+   "title": "Gallet returns for its 200th anniversary, Fratello",
+   "url": "https://www.fratellowatches.com/gallet-returns-for-its-200th-anniversary-with-four-new-watch-collections/"
+  },
+  {
+   "title": "Gallet history, Analog Shift",
+   "url": "https://www.analogshift.com/blogs/transmissions/gallet-watches-history"
+  }
+ ],
+ "uncertain": [
+  "The waterproof Clamshell case is dated to 1936 by some sources and to 1938 or 1939 by others."
+ ],
+ "checked": true
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "hermes",
+ "name": "Hermès",
+ "founded": "1837",
+ "founded_note": "The company dates from 1837. Its own watch firm, La Montre Hermès, dates from 1978.",
+ "founder": "Thierry Hermès",
+ "place": "Paris, France",
+ "now": "Based in Paris and controlled by the Hermès family. Its watch company is in Brügg, near Biel/Bienne in Switzerland.",
+ "story": "Thierry Hermès opened a workshop for horse harness in Paris in 1837. Saddles, bags and clothes followed. From the 1920s the shop also sold watches made by other firms, such as Jaeger-LeCoultre. In 1978 the head of the family business, Jean-Louis Dumas, set up a watch company in Biel, Switzerland. Its first model was the Arceau, with a loop like a stirrup. The square Cape Cod came in 1991, and a sports watch called H08 in 2021. To make more of its own parts, Hermès bought a quarter of the movement maker Vaucher in 2006, and later a dial maker and a case maker. In 2011 a watch that can hide the time won the prize for men's watches in Geneva.",
+ "known": [
+  "A loop like a stirrup above the case and hidden lugs below, on the Arceau",
+  "A square dial between two bars like halves of a chain link, on the Cape Cod",
+  "A case in the shape of a capital H, on the Heure H"
+ ],
+ "sources": [
+  {
+   "title": "Hermès, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Herm%C3%A8s"
+  },
+  {
+   "title": "Hermès watches, Europa Star, 2025",
+   "url": "https://www.europastar.com/1004115193.html"
+  },
+  {
+   "title": "The Hermès watch manufacture, Swisswatches",
+   "url": "https://swisswatches-magazine.com/hermes-watch-manufacture/"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

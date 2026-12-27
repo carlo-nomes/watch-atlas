@@ -50,6 +50,7 @@ def main():
     for b in sorted(brands,key=plain):
         L=brands[b];Y=sorted(int(re.search(r'\d{4}',str(w['year'])).group()) for w in L);C=[c for c,_ in collections.Counter(w['traits'].get('country') for w in L if w['traits'].get('country')).most_common()]
         bs=re.sub(r'[^a-z0-9]+','-',plain(b)).strip('-');bf=f'{R}/brands/{bs}.json';info=json.load(open(bf)) if os.path.exists(bf) else {}
+        if info:info['known']=[t.rstrip('.') for t in info['known']]
         if info:os.makedirs(f'{OUT}/data/b',exist_ok=True);json.dump({k:info.get(k) for k in('founded','founded_note','founder','place','now','story','known','sources','uncertain')},open(f'{OUT}/data/b/{bs}.json','w'),ensure_ascii=False)
         G.append(dict(slug='maker-'+re.sub(r'[^a-z0-9]+','-',plain(b)).strip('-'),kind='brand',section='Brands',**({'info':1,'founded':info.get('founded','')} if info else {}),name={'Heuer':'Heuer and TAG Heuer'}.get(b,b),text='',country=' and '.join(C),years=[Y[0],Y[-1]],letter=plain(b)[0].upper(),ids=[w['id'] for w in sorted(L,key=lambda w:(rank.get(w['id'],999),w['id']))]))
     dec=lambda y:'Before 1930' if y<1930 else 'Since 2010' if y>=2010 else f'{y//10*10}s'

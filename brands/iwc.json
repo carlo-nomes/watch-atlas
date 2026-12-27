@@ -1,0 +1,31 @@
+{
+ "slug": "iwc",
+ "name": "IWC",
+ "founded": "1868",
+ "founded_note": "The company gives 1868. The Historical Dictionary of Switzerland gives 1869.",
+ "founder": "Florentine Ariosto Jones",
+ "place": "Schaffhausen, Switzerland",
+ "now": "Based in Schaffhausen and part of the Richemont group.",
+ "story": "The American engineer Florentine Ariosto Jones founded the International Watch Company in Schaffhausen, in the north of Switzerland. It went bankrupt twice, and the local manufacturer Johannes Rauschenbach took over in 1880. His family and heirs kept it until 1978. In the Second World War IWC made large navigation watches for the German air force and also wrist watches for the British army. After the war it supplied the Royal Air Force with the Mark 11. The Portugieser, first delivered in 1939, and the Ingenieur, redrawn by Gérald Genta in the 1970s, are its other well-known lines. Two German companies owned IWC after 1978. Richemont bought it in 2000.",
+ "known": [
+  "A triangle with two dots at 12 and a large cone-shaped crown, on the Big Pilot's Watch",
+  "A very thin rim, slim upright numerals and leaf-shaped hands on a wide plain dial, on the Portugieser",
+  "Five small round recesses in a wide smooth ring, on the Ingenieur SL drawn by Genta"
+ ],
+ "sources": [
+  {
+   "title": "IWC, Historical Dictionary of Switzerland",
+   "url": "https://hls-dhs-dss.ch/fr/articles/041781/2007-01-24/"
+  },
+  {
+   "title": "International Watch Company, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/International_Watch_Company"
+  },
+  {
+   "title": "History, IWC",
+   "url": "https://www.iwc.com/ch-en/company/history"
+  }
+ ],
+ "uncertain": [],
+ "checked": true
+}

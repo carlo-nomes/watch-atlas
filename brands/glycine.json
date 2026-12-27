@@ -1,0 +1,33 @@
+{
+ "slug": "glycine",
+ "name": "Glycine",
+ "founded": "1914",
+ "founded_note": "",
+ "founder": "Charles Perret, Georges Flury and Fernand Engel",
+ "place": "Biel/Bienne, Switzerland",
+ "now": "A Swiss brand from Biel/Bienne, bought by the American Invicta Watch Group in 2016.",
+ "story": "Glycine began in Biel in 1914 as La Glycine, a watch factory. Around 1930 it sold an early self-winding watch, with a device linked to the watchmaker Eugène Meylan. In 1942 the firm lost its own movement production in a reshuffle of the Swiss industry. Its great success came in 1953 with the Airman, a watch for pilots with a dial of 24 hours. American airmen bought it at military shops, and pilots wore it in Vietnam. The astronaut Pete Conrad had one on the Gemini 5 flight in 1965. In the quartz years of the 1970s the firm also made electronic watches. Later it changed owners several times, and the Invicta group bought it in 2016.",
+ "known": [
+  "A dial with the numbers 1 to 24, so that the hour hand goes around once a day, on the classic Airman",
+  "A turning ring with a second set of 24 hours around the glass, on the Airman",
+  "A second crown on the right side, at 4, that locks this ring, on the Airman"
+ ],
+ "sources": [
+  {
+   "title": "Glycine history, Glycintennial",
+   "url": "https://glycintennial.com/glycine-history"
+  },
+  {
+   "title": "Glycine Watch, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Glycine_Watch"
+  },
+  {
+   "title": "History, Glycine",
+   "url": "https://www.glycinewatches.com/pages/history"
+  }
+ ],
+ "uncertain": [
+  "Many sources name the watchmaker Eugène Meylan as the founder. The brand itself and a detailed history by collectors name Perret, Flury and Engel."
+ ],
+ "checked": true
+}
