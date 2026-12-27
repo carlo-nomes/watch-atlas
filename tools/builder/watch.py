@@ -6,7 +6,10 @@ from body import *
 from parts import SpecError,Node,outline
 from backparts import drawing
 def make(file,spec=None):
-    folder=os.path.dirname(os.path.abspath(file));n=os.path.basename(folder);S=load(spec or folder+'/spec.yaml');O=build(S);out=svg([g for k in O for g in O[k]]);open(folder+'/front.svg','w').write(out);return solids(kit.Front(folder+'/front.svg'),dict(build.solid),S)
+    folder=os.path.dirname(os.path.abspath(file));n=os.path.basename(folder);S=load(spec or folder+'/spec.yaml')
+    try:O=build(S)
+    except SpecError as e:sys.exit(f'{n}/spec.yaml: {e}')
+    out=svg([g for k in O for g in O[k]]);open(folder+'/front.svg','w').write(out);return solids(kit.Front(folder+'/front.svg'),dict(build.solid),S)
 def solids(F,B,S):
     ids=lambda *k:[i for i,e in enumerate(F.kids) if any((e.get('data-part') or '')==p or (e.get('data-part') or '').startswith(p+'-') for p in k)]
     C,H=B['case'],B['heights'];P=C.finish(F)+B['knobs'];H.raw('from')
@@ -14,18 +17,24 @@ def solids(F,B,S):
         q=H.sub('ring')
         if q.has('low'):P+=angular(q,S)                                  # a ring with corners: its outline comes from the ring layers
         else:t=q.raw('teeth');P.append(body(outline(q),pairs(q,'profile'),q.colour('fill'),knurl=0 if t=='none' else int(t),cap=q.colour('cap'),layer=1))
-        z=q.num('face')
+        on_ring=ids('ring')+[i for i,e in enumerate(F.kids) if e.get('data-z')=='ring'];hollow=isinstance(q.raw('face'),list)
         slope=[i for i,e in enumerate(F.kids) if e.get('data-z')=='slope']
         if slope:                                                       # artwork that lies on the sloping ring
-            r=q.num('r');pr=sorted((r+a,b) for a,b in pairs(q,'profile'));P.append(lay(F,slope,lambda x,y:plinr(pr,hypot(x,y)),(0,0,20),layer=1,bias=250))
-        q.done();P.append(fl(F,[i for i in ids('ring') if i not in slope],z,0))
-    z=H.num('dial');faces=[i for i,e in enumerate(F.kids) if e.get('data-z')!='slope' and e.get('data-part')!='magnifier' and i not in ids('band','case','lug','crown','guard','ring')]
+            r=q.num('r');pr=sorted((r+a,b) for a,b in pairs(q,'profile'));P.append(lay(F,slope,lambda x,y:plinr(pr,hypot(x,y)),(0,0,20),layer=1,bias=350))
+        on_ring=sorted(i for i in on_ring if i not in slope)
+        if hollow:fz=sorted((float(a),float(b)) for a,b in q.raw('face'));P.append(lay(F,on_ring,lambda x,y:plinr(fz,hypot(x,y)),(0,0,0),layer=2,bias=300))      # a ring that sinks (or rises) towards the glass: [distance, height]
+        else:P.append(fl(F,on_ring,q.num('face'),0))
+        q.done()
+    z=H.num('dial');faces=[i for i,e in enumerate(F.kids) if e.get('data-z') not in('slope','ring','band','case') and e.get('data-part')!='magnifier' and i not in ids('band','case','lug','crown','guard','ring')]
     P.append(fl(F,faces,z,1))
     lens=ids('magnifier')
     if lens:P.append(fl(F,lens,H.num('magnifier'),2))
     if H.raw('glass')!='none':
-        q=H.sub('glass');o,p=outline(q),pairs(q,'profile');r=q.num('r') if q.has('r') else 0;q.done();P.append(body(o,p,GL,s=1.2,layer=1,views=SIDES,bias=5))
-        if r and p[-1][1]-p[0][1]>4:P.append(clear(r-.2,p[:-1]))             # a high glass also shows in the turned views
+        q=H.sub('glass');o,p=outline(q),pairs(q,'profile');r=q.num('r') if q.has('r') else 0;q.done();full=p
+        top=max([float(b) for _,b in S['heights']['ring']['face']]) if isinstance(S['heights']['ring'],dict) and isinstance(S['heights']['ring'].get('face'),list) else None
+        if top and p[0][1]<top<p[-1][1]:g=lin([(b,a) for a,b in p]);p=[(g(top),top)]+[x for x in p if x[1]>top]      # in a hollow ring the foot of the glass is hidden behind the rim
+        P.append(body(o,p,GL,s=1.2,layer=1,views=SIDES,bias=5))
+        if r and full[-1][1]-full[0][1]>4:P.append(clear(r-.2,full[:-1]))             # a high glass also shows in the turned views
     H.done();return P+B['band'].parts(F)
 def angular(q,S):
     L=[l for l in S['ring']['layers'] if 'corners' in l]
@@ -61,15 +70,19 @@ def finish(file,parts,back=None):
     """back.svg and sheet. The back comes from `back` in the spec, or from an own drawing around 0,0"""
     n=int(os.path.basename(os.path.dirname(os.path.abspath(file))));F=kit.Front(f'{n:03d}/front.svg');S=load(os.path.dirname(os.path.abspath(file))+'/spec.yaml');strap=''
     if back is None:strap,back=back_art(S)
-    write_back(n,mirrored(F,bool(strap)),back,F,before=strap);kit.sheet(n,parts)
-def mirrored(F,strap):
+    if isinstance(S['band'].get('inside'),dict):                         # links that look different on the inside
+        build(S);strap=F.xml([i for i,e in enumerate(F.kids) if e.get('data-part') in('band','band-joints')])+'<g transform="translate(-100 -140)">'+build.solid['band'].inside+'</g>'
+    write_back(n,mirrored(F,bool(strap),S['band'].get('inside')=='plain'),back,F,before=strap);kit.sheet(n,parts)
+def mirrored(F,strap,plain=False):
+    """front elements that also show from behind. plain: a bracelet whose links are flat inside"""
     wires=strap and (F.kids[0].get('data-part')=='lug')                      # wire loops stand first and are drawn with the strap
-    return [i for i,e in enumerate(F.kids) if (e.get('data-part') or '').split('-')[0] in(('case','lug','crown','guard') if strap else ('band','case','lug','crown','guard')) and e.get('data-part') not in('case-facet','case-ends','case-studs') and not (wires and e.get('data-part')=='lug')]
+    return [i for i,e in enumerate(F.kids) if (e.get('data-part') or '').split('-')[0] in(('case','lug','crown','guard') if strap else ('band','case','lug','crown','guard')) and e.get('data-part') not in('case-facet','case-ends','case-studs') and not(plain and (e.get('data-part') or '').startswith('band-') and e.get('data-part')!='band-joints') and not (wires and e.get('data-part')=='lug')]
 def back_art(S):
     from build import Ctx
     c=Ctx(float(S['mm']),S['colours']);c.watch=S['watch'];n=Node(S['back'],'back',c);n.raw('from');b=drawing(n.subs('items'));strap=''
-    if S['band']['kind']!='links':                                       # underside of the strap, folded round the pin
+    if S['band']['kind'] not in('links','chain') and n.raw('strap')!='none':                                       # underside of the strap, folded round the pin
         q=n.sub('strap');B=S['band'];h=(lin if B.get('curved') else plin)([(float(a),float(b_)) for a,b_ in B['half']]);col=lambda k:c.colour(B['fill'][k] if B['fill'][k]!='none' else B['fill']['face'],'band.fill');strap=strap_back(float(B['start']),h,col('lining'),col('face'),fold=q.num('fold'),stitch=None if q.raw('stitching')=='none' else q.colour('stitching'));q.done()
         if S['case']['kind']=='wires':                                    # the leather is folded round the wire
             build(S);C=build.solid['case'];strap='<g transform="translate(-100 -140)">'+''.join(x for _,x in C.under)+'</g>'+strap
+    if S['band']['kind']=='chain':build(S);strap=build.solid['band'].back()      # a chain is no mirror image of its front
     n.done();return strap,f'<g transform="translate(-100 -140)">{b}</g>'

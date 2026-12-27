@@ -26,7 +26,7 @@ id,batch,maker,model,year,type,why,status
 125,1,Panerai,Radiomir 3646,1940,dive,Original cushion with wire lugs,live
 126,2,Piaget,Altiplano,1957,dress,Ultra-thin 9P,queued
 127,2,Bulgari,Bulgari Bulgari,1977,dress,Name engraved round the ring,queued
-128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,queued
+128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,live
 129,2,Timex,Marlin,1960,dress,Hand-wound reissue hero,queued
 130,2,F.P. Journe,Tourbillon Souverain,1999,high-watchmaking,First wristwatch with remontoir tourbillon,queued
 131,2,Sinn,103,1960,chronograph,Pilot chronograph,queued
@@ -34,16 +34,16 @@ id,batch,maker,model,year,type,why,status
 133,2,Tissot,Navigator,1953,everyday,World time for the centenary,queued
 134,2,Ulysse Nardin,Marine Chronometer 1846,1996,luxury-sport,Deck chronometer look,queued
 135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,queued
-136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,queued
+136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,live
 137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",queued
 138,2,MB&F,HM1,2007,high-watchmaking,Figure-eight case,queued
 139,2,Richard Mille,RM 011 Felipe Massa,2007,chronograph,Flyback with big date,queued
 140,2,Universal Genève,Compax Nina Rindt,1964,chronograph,Panda worn in the paddock,queued
 141,2,Oris,Big Crown Pointer Date,1938,pilot-field,Date pointer and large crown,queued
-142,2,Chanel,Première,1987,dress,Octagon like the bottle stopper,queued
-143,2,Orient,Bambino,2012,dress,Domed affordable dress watch,queued
+142,2,Chanel,Première,1987,dress,Octagon like the bottle stopper,live
+143,2,Orient,Bambino,2012,dress,Domed affordable dress watch,live
 144,2,Urwerk,UR-103,2003,high-watchmaking,Wandering hour satellites,queued
-145,2,Rado,Captain Cook,1962,dive,"Turning anchor, inward-sloped ring",queued
+145,2,Rado,Captain Cook,1962,dive,"Turning anchor, inward-sloped ring",live
 146,2,Nomos,Orion,1992,dress,Domed,queued
 147,2,George Daniels,Anniversary,2010,high-watchmaking,Co-axial anniversary wristwatch,queued
 148,2,Kari Voutilainen,Vingt-8,2011,dress,Hand-finished with teardrop lugs,queued

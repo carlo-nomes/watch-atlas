@@ -3,7 +3,7 @@ import os,re,csv,json
 from parts import *
 from parts import poly as pg
 from parts import INK
-import parts as _p
+from html import escape
 HERE=os.path.dirname(os.path.abspath(__file__))
 def rounded(w,h,r,steps=10):
     """rounded rectangle around 0,0 as (across, up) points"""
@@ -21,14 +21,14 @@ def advance(t,style,bold):
     """width of each letter, as a share of the font size (Arial and Times have the same widths as Liberation)"""
     from PIL import ImageFont
     k=(style,bold)
-    if k not in _F:_F[k]=ImageFont.truetype('/usr/share/fonts/truetype/liberation/Liberation%s-%s.ttf'%('Serif' if style=='serif' else 'Sans','Bold' if bold else 'Regular'),1000)
+    if k not in _F:_F[k]=ImageFont.truetype('/usr/share/fonts/truetype/liberation/Liberation%s-%s.ttf'%('Sans' if style=='sans' else 'Serif',('BoldItalic' if bold else 'Italic') if style=='italic' else 'Bold' if bold else 'Regular'),1000)
     return [_F[k].getlength(c)/1000 for c in t]
-FAM={'sans':'Arial, Helvetica, sans-serif','serif':'Times New Roman, Liberation Serif, serif'}
-CAPS={'sans':.716,'serif':.662}
+FAM={'italic':'Times New Roman, Liberation Serif, serif" font-style="italic','sans':'Arial, Helvetica, sans-serif','serif':'Times New Roman, Liberation Serif, serif'}
+CAPS={'sans':.716,'serif':.662,'italic':.662}
 def words(t,x,y,h,w,style,bold,fill,turn=0,stroke=0,more=''):
     """one line of text with its middle at x,y (from the centre of the watch). h = height of the capitals, w = width"""
-    X,Y=place([(0,-h/2)],x,y,turn)[0]
-    return f'<text x="{f(X)}" y="{f(Y)}" font-family="{FAM[style]}" font-size="{f(h/CAPS[style])}" font-weight="{"bold" if bold else "normal"}" text-anchor="middle" textLength="{f(w)}" lengthAdjust="spacingAndGlyphs" fill="{fill}"'+(f' stroke="{fill}" stroke-width="{f(stroke)}"' if stroke else '')+(f' transform="rotate({f(turn)} {f(X)} {f(Y)})"' if turn%360 else '')+more+f'>{t}</text>'
+    figure_width(t,w,h,'text');X,Y=place([(0,-h/2)],x,y,turn)[0]
+    return f'<text x="{f(X)}" y="{f(Y)}" font-family="{FAM[style]}" font-size="{f(h/CAPS[style])}" font-weight="{"bold" if bold else "normal"}" text-anchor="middle" textLength="{f(w)}" lengthAdjust="spacingAndGlyphs" fill="{fill}"'+(f' stroke="{fill}" stroke-width="{f(stroke)}"' if stroke else '')+(f' transform="rotate({f(turn)} {f(X)} {f(Y)})"' if turn%360 else '')+more+f'>{escape(t)}</text>'
 def names():
     """names that may not be spelled out: makers of all watches on the site and in the backlog"""
     W=os.path.join(HERE,'..','..');s=set()
@@ -58,14 +58,14 @@ def lettering(n):
         if k=='bar':
             w,h=q.num('width'),q.num('height');o.append(('text',pg(place(rounded(w,h,h/2),q.num('x'),q.num('y'),q.num('turn') if q.has('turn') else 0),fill)))
         elif k=='text':
-            o.append(('text',words(t,q.num('x'),q.num('y'),q.num('height'),q.num('width'),q.pick('style','sans','serif'),q.pick('weight','normal','bold')=='bold',fill,q.num('turn') if q.has('turn') else 0,q.num('stroke') if q.has('stroke') else 0)))
+            o.append(('text',words(t,q.num('x'),q.num('y'),q.num('height'),q.num('width'),q.pick('style','sans','serif','italic'),q.pick('weight','normal','bold')=='bold',fill,q.num('turn') if q.has('turn') else 0,q.num('stroke') if q.has('stroke') else 0)))
         else:
             r,a0,a1=q.num('r'),q.num('a0'),q.num('a1')                # angles as you read it, from the first letter to the last
             c=tuple(q.nums('centre')) if q.has('centre') else (0,0)
             if not q.has('text'):
                 h=q.num('height');p0,p1=P(r,a0,c),P(r,a1,c);o.append(('text',f'<path d="M{f(p0[0])} {f(p0[1])}A{f(r)} {f(r)} 0 {int(abs(a1-a0)>180)} {int(a1>a0)} {f(p1[0])} {f(p1[1])}" fill="none" stroke="{fill}" stroke-width="{f(h)}" stroke-linecap="round"/>'))
             else:
-                h=q.num('height');st=q.pick('style','sans','serif');b=q.pick('weight','normal','bold')=='bold';face=q.pick('facing','out','in');A=advance(t,st,b);tot=sum(A);x=0;s=''
+                h=q.num('height');st=q.pick('style','sans','serif','italic');b=q.pick('weight','normal','bold')=='bold';face=q.pick('facing','out','in');A=advance(t,st,b);tot=sum(A);x=0;s=''
                 if (a1>a0)!=(face=='out'):raise SpecError(f'{q.where}: with facing {face} the angles must run {"up" if face=="out" else "down"} from the first letter to the last')
                 for ch,w in zip(t,A):
                     a=a0+(a1-a0)*(x+w/2)/tot;x+=w
@@ -132,7 +132,7 @@ def windows(n):
         if q.raw('text')!='none':
             for z in q.subs('text'):
                 t=str(z.raw('value'));dx,dy=z.nums('at') if z.has('at') else (0,0);X,Y=place([(dx,-dy)],x,y,turn)[0]
-                s+=words(t,X-100,Y-140,z.num('height'),z.num('width'),z.pick('style','sans','serif'),z.pick('weight','normal','bold')=='bold',z.colour('fill'),turn+(z.num('turn') if z.has('turn') else 0));z.done()
+                s+=words(t,X-100,Y-140,z.num('height'),z.num('width'),z.pick('style','sans','serif','italic'),z.pick('weight','normal','bold')=='bold',z.colour('fill'),turn+(z.num('turn') if z.has('turn') else 0));z.done()
         o.append(('window',f'<g>{s}</g>'));q.done()
     n.done();return o
 def magnifier(n):

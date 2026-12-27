@@ -1,0 +1,74 @@
+# Not a real watch: options added after the trial of five watches. Look at it with test_options.py
+watch: 0
+mm: 3.6
+colours: {steel: '#b9bdc0', light: '#dcdfe1', dark: '#8f9498', rubber: '#26282b', dial: '#efe9d8', white: '#f4f3ec', red: '#c4392f', plate: '#d3ad60'}
+case:
+  from: sample
+  kind: prism
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 2]
+  points: [[40, -68], [66, -44], [66, 44], [40, 68], [-40, 68], [-66, 44], [-66, -44], [-40, -68]]
+  corner_side: dark
+  low: 3
+  high: 26
+  back: {r: 50, profile: [[-6, -3], [0, 0], [0, 3]], fill: light}
+  facets: none
+  studs: none
+guards: none
+crowns:
+- {from: sample, angle: 90, z: 14, shape: round, profile: [[66, 6], [70, 6], [70, 9], [78, 9], [79, 8]], ridges: {count: 22, inner: 70, outer: 78, width: .8}, cap_ring: .7, fill: light, cap: light}
+band:
+  from: sample
+  kind: leather
+  joins: case-end
+  start: 66
+  gap: none
+  fill: {face: rubber, edge: rubber, lining: rubber}
+  line: [ink, 1.6]
+  thickness: 6
+  curve: [[60, 20], [70, 18], [80, 14], [90, 8], [100, 1], [112, -9], [124, -21], [146, -50]]
+  half: [[60, 34], [146, 32]]
+  grain: {kind: crocodile, middle: 36, scale: 11, small: 6, seed: 2, colour: dark, width: .8}
+  rows: [{x0: -6, x1: 6, mirror: false, links: [[90, 98], [100, 108], [110, 118], [120, 128]], corner: 4, fill: red, line: [ink, .9]}]
+  sections: [{d0: 66, d1: 78, fill: plate, edge: plate, depth: [[0, 2], [4, 6]], line: [ink, 1.2]}]
+  studs: {at: [73], x: 26, width: 5, height: 5, corner: 2.5, slots: [10, 60, 120, 170], fill: light, line: [ink, .8]}
+  stitching: {inset: 4, start: 84, colour: white, width: 1, dash: 3 2, across: true}
+ring:
+  from: sample
+  layers:
+  - {r: 60, fill: steel, line: [ink, 1.6]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: sample
+  layers:
+  - {r: 48, fill: dial, line: [ink, 1.2]}
+  patterns: none
+track:
+  from: sample
+  circles: none
+  marks: [{count: 60, first: 0, shape: bar, ends: square, from: 43, to: 46, width: .6, fill: ink, line: none}]
+markers:
+  from: sample
+  each: {shape: numeral, style: roman, facing: out, four: IIII, at: 35, height: 9, thick: 1.5, thin: .5, serif: 0, stretch: .7, fill: ink}
+  except: none
+lettering:
+  from: sample
+  lines:
+  - {kind: text, text: 'Day & Night', x: 0, y: 16, width: 24, height: 3.4, style: italic, weight: normal, fill: ink}
+hands: {from: sample, time: '10:09', seconds: none, order: [hour, minute], hour: {shape: baton, ends: square, length: 22, width: 3, tail: 5, fill: ink, line: [ink, .6]}, minute: {shape: baton, ends: square, length: 38, width: 2.4, tail: 5, fill: ink, line: [ink, .6]}, hub: [{r: 2.6, fill: ink, line: none}]}
+heights:
+  from: sample
+  ring: {r: 60, profile: [[-1, 24], [0, 26], [0, 33], [-1, 34]], teeth: none, fill: light, cap: light, face: [[48, 30], [60, 34]]}
+  dial: 29
+  glass: {r: 48, profile: [[0, 30], [-3, 36], [-10, 37]]}
+custom:
+- {after: ring, z: ring, from: sample, svg: '<circle cx="100" cy="140" r="54" fill="none" stroke="#c4392f" stroke-width="2"/>'}
+- {after: band, z: band, from: sample, svg: '<path d="M78 30H122" stroke="#d3ad60" stroke-width="2"/>'}
+- {after: case, z: case, from: sample, svg: '<circle cx="46" cy="100" r="3" fill="#c4392f"/>'}
+back:
+  from: sample
+  strap: none
+  items:
+  - {kind: shape, r: 50, fill: light, line: [ink, 1.5]}

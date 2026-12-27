@@ -14,6 +14,10 @@ Start a new watch with `python3 tools/builder/new_spec.py 126 <example>`, using 
 | `125full` | cushion case, wire loops |
 | `103win` `113win` `115win` `121win` | date under a magnifier, in a sloping frame, in two panes, turned |
 | `109win` | digital screen |
+| `142` | sharp-cornered case (`prism`), chain with leather (`chain`) |
+| `136` | rubber strap with a metal plate (`sections`), slotted screws |
+| `145` | bracelet of beads (`rows` with `links`), ring that sinks towards the glass |
+| `options3` | rows, sections and screws on leather; italic text; Roman numerals without feet; own drawing on ring, band and case |
 | `options` `options2` | guards, square buttons, rubber, fabric, moon, power reserve, day, second time zone, fade |
 
 ```
@@ -43,8 +47,9 @@ python3 tools/builder/specimen.py out.png
 
 - **case:** `kind: flanks` (sides run into the lugs), `lugs` (round case, separate lugs) or `ends` (no lugs). `sides` = half width at each distance from the centre, `top` and `below` = height at each distance, so the lugs bend down in the side view.
 - **crowns:** one entry for the crown and for every button: `angle`, height `z`, `profile` from the case outwards; `round`, `six-sided` or `block`. `start` moves it off the line through the centre.
-- **guards:** fixed pieces beside the crown, with their own outline.
-- **band:** `links` (steps, rows, joints, rivets, studs), `leather`, `rubber`, `fabric`. `joins` says how it is fixed. The builder refuses a band that is wider than the space between the lugs, and a space between band and case that is not given as a measured `gap`. Leather has a grain and no sheen.
+- **guards:** fixed pieces beside the crown, with their own outline. They lie under the case in the front view.
+- **case, seen from 12 and 6:** `middle` must be nearly as wide as the case, or the builder refuses.
+- **band:** `links` (steps, joints, rivets), `chain`, `leather`, `rubber`, `fabric`. On every kind but `chain`: `rows` (straight rows with `joints`, or separate rounded links with `links: [[from, to], …]` and `corner`), `sections` (another material from `d0` to `d1`, with `depth` for its side) and `studs` (with `slots`, one angle for each screw, in reading order). `inside: plain` for a bracelet without a pattern on the inside. `joins` says how it is fixed. The builder refuses a band that is wider than the space between the lugs, and a space between band and case that is not given as a measured `gap`. Leather has a grain and no sheen.
 - **heights:** ring, dial and glass in the side views.
 - **Outlines** (case, ring, dial, glass, plates): `r`, or `width, height, corner`, or `corners` with `bulge` (and `soft`), or `points` (with `curved`).
 - **dial:** `layers`, with `fade` for another colour at the edge, and `patterns`: squares, stripes, waves, rings, rays. `leave_out` keeps small dials free.
@@ -55,7 +60,7 @@ python3 tools/builder/specimen.py out.png
 - **lettering:** `text`, `around` (along a circle) and `bar`. Names of makers and of the model itself are refused: draw a bar.
 - **order:** if the dial parts lie in another order than usual.
 - **back:** `items`: shape, teeth, notches, screws, text, around, bar, pattern, rotor, wheel, balance, jewels, line. Seen from the back.
-- **custom:** the same items, or own SVG, after any part, for what makes a watch special.
+- **custom:** `z` says what it lies on: `dial`, `ring`, `slope`, `band` or `case`. The same items, or own SVG, after any part, for what makes a watch special.
 
 ## Photo overlay
 
@@ -76,6 +81,20 @@ In the picture: green within 0.5 unit, yellow within 1, red more, grey no edge f
 - It refuses when it cannot find the watch, and when the photo is full of lines (an engraved dial). `WEAK FIT` means: far off, another watch, or placed wrongly.
 - It does not judge colour, lettering, dial patterns or the sides and back.
 - Do not put other people's photos in the repo.
+
+## Small things that cost time
+- The page shows `turn.svg`, not `front.svg`. After every change run `python3 tools/turn.py NNN`; `check.py` refuses an old one.
+- Look at the page in a browser too: `sheet.png` does not show stretched text.
+- A text with a comma inside `{ }` needs quotes, also in `from`.
+- `none` is fine for an empty list. `fill: none` draws only the outline.
+- `heights.ring.face` is one height, or `[[distance, height], …]` for a ring that sinks or rises.
+- `width` of a hour number or scale number is the width of two figures; `width` of a date or a line of text is the width of the whole text.
+- `case.side_lines: [d, …]` gives upright edges on the case sides, `case.side_slots` dark openings in the crown side for buttons. Both for `flanks`.
+- `band.inside`: `plain`, or `{from, rows, studs}` when the links look different from behind.
+- Scale numbers: `labels: [[angle, text, distance], …]` when they do not all stand at the same distance.
+- Roman numerals: `serif: 0` for none, `stretch` for narrow or wide ones.
+- `from watch import *` brings its own `H`, `body` and `S`. Use other names in `model.py`.
+- Sheet over 200 KB: look for fine patterns first.
 
 ## Known limits
 

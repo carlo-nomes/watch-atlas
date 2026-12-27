@@ -160,6 +160,7 @@ def main():
     if tex-skip:print('left out as pattern:',', '.join(name(i) for i in sorted(tex-skip)))
     skip|=tex;V=visible(root,skip);full=visible(root,set(range(len(kids)))-hand) if hand else {}
     still={i:sample(v) for i,v in V.items() if i not in hand};anchor=ids(a.anchor)
+    if not still:sys.exit('the drawing is empty: run model.py first')
     start=np.concatenate(list(still.values()))
     if a.circle:u,px=map(float,a.circle.split('='));px/=u;centre=tuple(map(float,a.centre.split(','))) if a.centre else None
     else:centre,px=find(a.photo,start)

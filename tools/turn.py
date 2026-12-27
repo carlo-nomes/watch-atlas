@@ -8,6 +8,10 @@ def uniq(s,pre):
     for i in set(re.findall(r'\bid="([^"]+)"',s)):
         s=s.replace(f'id="{i}"',f'id="{pre}{i}"').replace(f'url(#{i})',f'url(#{pre}{i})').replace(f'href="#{i}"',f'href="#{pre}{i}"')
     return s
+def stamp(d):
+    """says from which files a turn.svg was made. check.py uses it to find a turn.svg that is out of date"""
+    import hashlib
+    return hashlib.md5(b''.join(open(f'{d}/{f}','rb').read() for f in('model.py','spec.yaml','front.svg','back.svg') if os.path.exists(f'{d}/{f}'))).hexdigest()[:12]
 def one(n):
     d=f'{n:03d}';sys.path[:0]=[f'{R}/{d}',R];os.chdir(R);import kit
     cap={}
@@ -26,7 +30,7 @@ def one(n):
     for k in('left','right','top','bottom'):o.append((k,uniq(kit.render(P,kit.VIEWS[k]),k[0]+'_')))
     o.append(('back',cut(uniq(kit.inner_svg(f'{d}/back.svg'),'bk_'))))
     defs=f'<g id="front">{kit.inner_svg(f"{d}/front.svg")}</g>'+''.join(f'<g id="{k}">{v}</g>' for k,v in kit.DEFS.items())
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -{E} 200 {2*E}"><defs>{defs}<clipPath id="cut"><rect x="-100" y="-{E}" width="200" height="{2*E}"/></clipPath></defs>'+''.join(f'<g data-v="{k}" class="v">{b}</g>' for k,b in o)+'</svg>'
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -{E} 200 {2*E}" data-src="{stamp(f"{R}/{d}")}"><defs>{defs}<clipPath id="cut"><rect x="-100" y="-{E}" width="200" height="{2*E}"/></clipPath></defs>'+''.join(f'<g data-v="{k}" class="v">{b}</g>' for k,b in o)+'</svg>'
     open(f'{R}/{d}/turn.svg','w').write(svg);print(d,len(svg)//1024,'KB')
 if __name__=='__main__':
     ns=[int(a) for a in sys.argv[1:]] or [int(x) for x in sorted(os.listdir(R)) if x.isdigit()]

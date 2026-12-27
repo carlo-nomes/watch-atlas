@@ -7,7 +7,7 @@ from common import *                       # flank, plank2, bridge, body, turned
 from shapely.geometry import Polygon as Poly,box as Box
 from shapely.ops import unary_union as union
 from parts import SpecError,Node,f as fm,disc,P as at_angle
-from parts import poly as pg,outline,area
+from parts import poly as pg,outline,area,rounded_box
 FRONT=kit.View('front',lambda x,y,z:(x,y),(0,0,1))
 def pairs(n,k):return [(n.ctx.num(a,n.where),n.ctx.num(b,n.where)) for a,b in n.raw(k)]
 def curve_or_line(n,k,curved):
@@ -21,18 +21,35 @@ def M(*p):return 'M'+'L'.join(f'{fm(100+x)} {fm(140+y)}' for x,y in p)
 def four(pts):return [[(h*x,v*d) for d,x in pts] for h in(-1,1) for v in(-1,1)]
 def studs(n,out,z_of=None):
     """raised blocks on links or case ends: at (distances), x, width, height, corner"""
-    a,x,w,h,r=n.nums('at'),n.num('x'),n.num('width'),n.num('height'),n.num('corner');c=n.colour('fill');L=n.line();n.done()
-    return ''.join(f'<rect x="{fm(100+s*x-w/2)}" y="{fm(140+v*d-h/2)}" width="{fm(w)}" height="{fm(h)}" rx="{fm(r)}" fill="{c}"'+(f' stroke="{L[0]}" stroke-width="{fm(L[1])}"' if L[0] else '')+'/>' for v in(-1,1) for d in a for s in(-1,1))
+    a,x,w,h,r=n.nums('at'),n.num('x'),n.num('width'),n.num('height'),n.num('corner');c=n.colour('fill');L=n.line();sl=''
+    if n.has('slots'):                                                 # screws: one angle for each, as you read them (left, right, next row)
+        A=n.nums('slots');P_=[(s*x,v*d) for v in(-1,1) for d in(a if v>0 else a[::-1]) for s in(-1,1)];k=w*.36
+        if len(A)!=len(P_):raise SpecError(f'{n.where}.slots: {len(P_)} angles needed')
+        sl=stroke(''.join(M((X-k*sin(D(t)),Y+k*cos(D(t))),(X+k*sin(D(t)),Y-k*cos(D(t)))) for (X,Y),t in zip(P_,A)),INK,max(.7,w*.2))
+    n.done()
+    return ''.join(f'<rect x="{fm(100+s*x-w/2)}" y="{fm(140+v*d-h/2)}" width="{fm(w)}" height="{fm(h)}" rx="{fm(r)}" fill="{c}"'+(f' stroke="{L[0]}" stroke-width="{fm(L[1])}"' if L[0] else '')+'/>' for v in(-1,1) for d in a for s in(-1,1))+sl
 
 # ---------------- case ----------------
+def side_marks(n,case):
+    """side_lines: upright edges on the case sides at these distances from the middle. side_slots: dark openings in the crown side, for buttons"""
+    P=[];out,zt,zb=case.out,case.zt,case.zb
+    if n.has('side_lines') and n.raw('side_lines')!='none':
+        for d in n.nums('side_lines'):
+            for h in(-1,1):P.append(free(lambda V,h=h,d=d:''.join(path(pd([V.pr(h*out(d),v*d,zb(d)),V.pr(h*out(d),v*d,zt(d))],False),s=1.2) for v in(-1,1)) if h*V.v[0]>.01 else '',(h*66,0,18),('left','right')+TURN,bias=2))
+    if n.has('side_slots') and n.raw('side_slots')!='none':
+        for q in n.subs('side_slots'):
+            a,b,lo,hi,c=q.num('d0'),q.num('d1'),q.num('low'),q.num('high'),q.colour('fill');q.done();s_=-1 if b<0 else 1;r=min(1.4,(hi-lo)/3)
+            Y=[a,a+.8*s_*(1 if abs(b)>abs(a) else -1)]+[a+(b-a)*i/10 for i in range(1,10)]+[b];w=lambda y:r if y in(a,b) else 0
+            P.append(free(lambda V,Y=Y,lo=lo,hi=hi,c=c,w=w:'' if V.v[0]<=.01 else path(pd([V.pr(out(abs(y)),y,hi-w(y)) for y in Y]+[V.pr(out(abs(y)),y,lo+w(y)) for y in Y[::-1]]),c,.5),(66,(a+b)/2,(lo+hi)/2),('right',)+TURN,bias=-6))
+    return P
 class Case:
     """kind flanks: case sides that run into the lugs. kind lugs: a round case with separate lugs. kind ends: no lugs, the case runs on to the first link"""
     def __init__(s,n):
-        n.raw('from');s.kind=n.pick('kind','flanks','lugs','ends','bars','wires');s.front=[];s.parts=[];s.under=[];s.closed=[(0,0),(1,0),(0,1)];q=n.sub('fill');top,side,under=q.colour('top'),q.colour('side'),q.colour('under');q.done();line=n.line()
+        n.raw('from');s.kind=n.pick('kind','flanks','lugs','ends','bars','wires','prism');s.front=[];s.parts=[];s.under=[];s.closed=[(0,0),(1,0),(0,1)];q=n.sub('fill');top,side,under=q.colour('top'),q.colour('side'),q.colour('under');q.done();line=n.line()
         if s.kind in('flanks','ends','bars'):
-            out,p=curve_or_line(n,'sides',n.raw('curved'));s.L=p[-1][0];s.end=n.num('tip_width')/2 if s.kind=='flanks' else p[-1][1]
+            out,p=curve_or_line(n,'sides',n.raw('curved'));s.L=p[-1][0];s.end=p[-1][1];n.seen.add('tip_width')
             zt,_=curve_or_line(n,'top',n.raw('curved') if s.kind=='bars' else s.kind=='flanks');zb,_=curve_or_line(n,'below',n.raw('curved') if s.kind=='bars' else s.kind=='flanks')
-            s.zt=zt
+            s.zt=zt;s.out,s.zb=out,zb
             ds=sorted({0,s.L,*[a for a,_ in p],*[s.L*i/60 for i in range(61)]});right=[(out(d),-d) for d in ds[::-1]]+[(out(d),d) for d in ds[1:]]
         if s.kind=='flanks':
             s.inside=n.num('lug_gap')/2
@@ -41,8 +58,11 @@ class Case:
             root=n.num('lug_root')       # where the space between the lugs begins, hidden under the ring
             pts=[(s.inside,-root)]+ring+[(s.inside,root)];pts+=[(-x,y) for x,y in pts[::-1]]
             s.outline=Poly(pts).buffer(0);s.front.append(('case',shape(pts,top,*line)))
-            s.parts+=[flank(h,s.L,s.inside,(lambda y:max(out(y),s.inside+.2)),zt,zb,top,side,under,None) for h in(1,-1)]
-            q=n.sub('middle');s.closed=outline(q);s.parts.append(body(s.closed,[(0,q.num('low')),(0,q.num('high'))],under,bias=-20));q.done()
+            w_=lambda y:max(out(y),s.inside+.2);D_=sorted({*[round(s.L*i/40,3) for i in range(41)],*[a for a,_ in p]});s.parts+=plank2([(d,zt(d)) for d in D_],[(d,zb(d)) for d in D_],s.inside,w_,w_,top,side,under,q=3)
+            s.parts+=side_marks(n,s)
+            q=n.sub('middle');s.closed=outline(q)
+            if max(x for x,_ in s.closed)<out(0)-7:raise SpecError(f'{q.where}: it ends {out(0)-max(x for x,_ in s.closed):.0f} units inside the case sides, so the case would be open from 12 and 6. Make it nearly as wide as the case')
+            s.parts.append(body(s.closed,[(0,q.num('low')),(0,q.num('high'))],under,bias=-20));q.done()
         if s.kind=='bars':                                               # two separate side bars with the closed middle of the case between them, as on a Tank
             s.inside=n.num('lug_gap')/2;q=n.sub('middle');s.closed=outline(q);lo,hi=q.num('low'),q.num('high');ml=q.line();q.done()
             s.front.append(('case-middle',shape(s.closed,top,*ml)));s.parts.append(solid([(s.closed,lo),(s.closed,hi)],side,top,1.6,bias=-6))
@@ -50,6 +70,11 @@ class Case:
                 b=[(h*s.inside,-s.L)]+[(h*x,y) for x,y in right]+[(h*s.inside,s.L)];s.front.append(('case',shape(b,top,*line)));s.outline=Poly(b).buffer(0) if h>0 else s.outline.union(Poly(b).buffer(0))
                 s.parts.append(flank(h,s.L,s.inside,(lambda y:max(out(y),s.inside+.2)),zt,zb,top,side,under,None))
             s.outline=s.outline.union(Poly(s.closed).buffer(0))
+        if s.kind=='prism':                                              # straight walls and sharp corners, no lugs
+            o=outline(n,dense=False);lo,hi=n.num('low'),n.num('high');cs=n.colour('corner_side') if n.has('corner_side') else side;s.closed=outline(n);s.outline=Poly(o).buffer(0);s.L=max(y for _,y in o);s.inside=min(max(x for x,y in o if abs(y-s.L)<.6),max(x for x,_ in o));s.front.append(('case',shape(o,top,*line)));G=[]
+            for p_,q_ in zip(o,o[1:]+o[:1]):
+                f_=[(*p_,lo),(*q_,lo),(*q_,hi),(*p_,hi)];f_=f_ if dot(normal(f_),(p_[0]+q_[0],p_[1]+q_[1],0))>0 else f_[::-1];slant=abs(p_[0]-q_[0])>.5 and abs(p_[1]-q_[1])>.5;G.append(([f_],cs if slant else side,1.6))
+            t_=[(*p_,hi) for p_ in o];G.append(([t_ if normal(t_)[2]>0 else t_[::-1]],top,1.6));s.parts.append(Part(G,(0,0,(lo+hi)/2)))
         if s.kind=='wires':                                              # closed body with wire loops
             q=n.sub('body');o=outline(q);prof=pairs(q,'profile');q.done();s.outline=Poly(o).buffer(0);s.closed=o;s.front.append(('case',shape(o,top,*line)));s.parts.append(body(o,prof,side,cap=top,s=1.6,bias=-3))
             q=n.sub('wire');x,s.L,c,w,z,root=q.num('x'),q.num('reach'),q.num('corner'),q.num('thickness'),q.num('z'),q.num('root');wc=q.colour('fill');q.done();s.inside=x-w/2
@@ -88,6 +113,7 @@ class Case:
         """parts that need the finished front drawing"""
         if s.kind!='ends':
             ids=[i for i,k in enumerate(F.kids) if k.get('data-part') in('case-facet','case-studs')]
+            ids+=[i for i,k in enumerate(F.kids) if k.get('data-z')=='case']
             if ids and s.kind in('flanks','bars'):s.parts.append(lay(F,ids,lambda x,y:s.zt(y),(0,0,s.zt(0)),bias=60 if s.kind=='bars' else 0))
             return s.parts
         L,out,zt,zb,top,side=s.bridge;ids=[i for i,k in enumerate(F.kids) if k.get('data-part') in('case-ends','case-studs','case-facet')]
@@ -150,16 +176,27 @@ class Strap:
             rv=''.join(disc(r,c,*l,at=(100+h*(half(d)+o),140+v*d)) for v in(-1,1) for d in s.rivets for h in(-1,1))
         else:s.rivets=[]
         s.front.append(('band',f'<g>{rv}{g}</g>'))
-        if s.kind=='links':
-            J=n.nums('joints') if n.raw('joints')!='none' else [];s.joints+=J
-            if J:q=n.line();s.front.append(('band-joints',stroke(''.join(M((-half(j),v*j),(half(j),v*j)) for j in J for v in(-1,1)),q[0],1.2)))
+        def rows(n):
+            out=[]
             for q in n.subs('rows'):                                    # rows of links: from x to x, first and last distance, joints
-                x0,x1,a,b=q.num('x0'),q.num('x1'),q.num('d0'),q.num('d1');J=q.nums('joints') if q.raw('joints')!='none' else [];c=q.colour('fill');l=q.line();mirror=q.raw('mirror');q.done();t=''
+                x0,x1=q.num('x0'),q.num('x1');c=q.colour('fill');l=q.line();mirror=q.raw('mirror');t=''
+                if q.has('links'):                                       # separate links or beads: [from, to] each, with round corners
+                    r=q.num('corner');g=[]
+                    for a,b in q.raw('links'):
+                        a,b=q.ctx.num(a,q.where),q.ctx.num(b,q.where);g+=[[(h*((x0+x1)/2+X),v*((a+b)/2+Y)) for X,Y in rounded_box(abs(x1-x0),b-a,r,3)] for v in(-1,1) for h in((1,-1) if mirror else (1,))]
+                    q.done();out.append(('band-row','<path d="'+''.join(M(*k)+'Z' for k in g)+f'" fill="{c}"'+(f' stroke="{l[0]}" stroke-width="{fm(l[1])}" stroke-linejoin="round"' if l[0] else '')+'/>'));continue
+                a,b=q.num('d0'),q.num('d1');J=q.nums('joints') if q.raw('joints')!='none' else [];q.done()
                 for v in(-1,1):
                     for h in((1,-1) if mirror else (1,)):t+=shape([(h*x0,v*a),(h*x1,v*a),(h*x1,v*b),(h*x0,v*b)],c,*l)+(stroke(''.join(M((h*x0,v*j),(h*x1,v*j)) for j in J),*l) if J and l[0] else '')
-                s.front.append(('band-row',f'<g>{t}</g>'))
-            if n.raw('studs')!='none':s.front.append(('band-studs',studs(n.sub('studs'),E)))
-        else:
+                out.append(('band-row',f'<g>{t}</g>'))
+            return out
+        links_=s.kind=='links'
+        if links_ or n.has('rows'):
+            J=n.nums('joints') if n.has('joints') and n.raw('joints')!='none' else [];s.joints+=J
+            if J:q=n.line();s.front.append(('band-joints',stroke(''.join(M((-half(j),v*j),(half(j),v*j)) for j in J for v in(-1,1)),q[0],1.2)))
+            s.front+=rows(n)
+            if links_:n.raw('studs')
+        if not links_:
             if n.raw('grain')!='none':
                 q=n.sub('grain');how_=q.pick('kind','crocodile','lines');c=q.colour('colour');w=q.num('width');d=''
                 if how_=='crocodile':                                   # large scales between two borders, small ones along the sides
@@ -168,7 +205,7 @@ class Strap:
                         d+=''.join(M((h*m,v*(s.start+2)),(h*(m-1.5),v*E)) for h in(-1,1));y=a;i=0
                         while y<E:
                             j=rnd.uniform(-.6,.6);x=rnd.uniform(-7,7);d+=f'M{fm(100-m)} {fm(140+v*y)}Q{fm(100+x-12)} {fm(140+v*(y+1.6+j))} {fm(100+x)} {fm(140+v*(y-.4))}T{fm(100+m)} {fm(140+v*(y+.6))}'
-                            x2=rnd.uniform(-9,9);d+=M((x2,v*(y-step*.97)),(x2,v*(y-.6)));y+=step*(1+j*.1)
+                            x2=rnd.uniform(-9,9);d+=M((x2,v*max(s.start+.8,y-step*.97)),(x2,v*(y-.6)));y+=step*(1+j*.1)
                         y=s.start+4
                         while y<E:d+=''.join(M((h*(half(y)-1),v*y),(h*m,v*(y+1))) for h in(-1,1));y+=sm
                 else:
@@ -180,9 +217,22 @@ class Strap:
                 s.front.append(('band-edge',''.join(shape(h,'none',*line) for h in both(area_(s.start,E)))))
             if n.raw('stitching')!='none':
                 q=n.sub('stitching');i=q.num('inset');a=q.num('start');c=q.colour('colour');w=q.num('width');dash=q.raw('dash');cross=q.raw('across');q.done()
-                d='' if cross=='only' else ''.join(M((h*(half(a)-i),v*a),(h*(half(E)-i),v*E)) for h in(-1,1) for v in(-1,1))
-                if cross:d+=''.join(M((-(half(a)-i),v*a),(half(a)-i,v*a)) for v in(-1,1))
-                s.front.append(('band-stitching',stroke(d,c,w,dash)))
+                p_=[float(t) for t in str(dash).split()] if dash!='none' else [];on_,off_=(p_+p_)[:2] if p_ else (E,1);d=''
+                if cross!='only':                                          # each stitch is its own line, so they also show as stitches in the other views
+                    y=a
+                    while y<E:e_=min(E,y+on_);d+=''.join(M((h*(half(y)-i),v*y),(h*(half(e_)-i),v*e_)) for h in(-1,1) for v in(-1,1));y+=on_+off_
+                if cross:
+                    x=-(half(a)-i)
+                    while x<half(a)-i:e_=min(half(a)-i,x+on_);d+=''.join(M((x,v*a),(e_,v*a)) for v in(-1,1));x+=on_+off_
+                s.front.append(('band-stitching',stroke(d,c,w)))
+        s.sections=[]
+        if n.has('sections'):                                            # a stretch in another material, such as a metal end piece on a rubber strap
+            for q in n.subs('sections'):
+                a,b=q.num('d0'),q.num('d1');c,e=q.colour('fill'),q.colour('edge');l=q.line();dp=[(q.ctx.num(u,q.where),q.ctx.num(v,q.where)) for u,v in q.raw('depth')] if q.has('depth') else [(0,s.k['thick'])];q.done();s.sections.append((a,b,e,dp));s.front.append(('band-section',''.join(shape(g,c,*l) for g in both(area_(a,b)))))
+        if n.has('studs') and n.raw('studs')!='none':s.front.append(('band-studs',studs(n.sub('studs'),E)))
+        n.seen.add('inside');s.inside=''
+        if isinstance(n.d.get('inside'),dict):
+            q=n.sub('inside');q.raw('from');s.inside=''.join(x for _,x in rows(q))+(studs(q.sub('studs'),E) if q.raw('studs')!='none' else '');q.done()
         gap=n.raw('gap');n.seen|={'stripes','grain','stitching','rows','studs','rivets','joints'};n.done();s.check(case,how,gap,n)
     def check(s,case,how,gap,n):
         """the band must reach the case. A visible space needs a measured `gap`"""
@@ -193,7 +243,17 @@ class Strap:
         if gap!='none' and abs(n.ctx.num(gap,n.where)-seen)>1:raise SpecError(f'{n.where}.gap is {gap}, but the drawing has {seen:.1f}')
         if how in('end-link','pins','moulded') and s.half(s.start+3)>case.inside+.6:raise SpecError(f'{n.where}: the band is wider ({s.half(s.start+3)*2:.1f}) than the space between the lugs ({case.inside*2:.1f})')
     def parts(s,F):
-        ids=[i for i,k in enumerate(F.kids) if (k.get('data-part') or '').startswith('band')];B=Bracelet(s.curve,s.half,front=F,pattern=ids,joints=sorted(set(s.joints)),**s.k);o=B.parts()
+        ids=[i for i,k in enumerate(F.kids) if (k.get('data-part') or '').startswith('band') or k.get('data-z')=='band'];B=Bracelet(s.curve,s.half,front=F,pattern=ids,joints=sorted(set(s.joints)),**s.k);o=B.parts()
+        for a,b,e,dp in s.sections:                                       # its side, at these depths below the face
+            def sd(V,a=a,b=b,e=e,dp=dp):
+                h=1 if V.v[0]>.01 else -1 if V.v[0]<-.01 else 0;o_=''
+                if not h:return ''
+                D_=[a+(b-a)*i/8 for i in range(9)]
+                def at(d,t):k=B.z(d+.5)-B.z(d-.5);l=hypot(1,k);return d+k/l*t,B.z(d)-t/l
+                for v in(-1,1):
+                    for u,w in dp:Q=[at(d,u) for d in D_]+[at(d,w) for d in D_[::-1]];o_+=path(pd([V.pr(h*s.half(max(a,min(b,y))),v*y,z) for y,z in Q]),e,1)
+                return o_
+            o.append(free(sd,(0,0,300),('left','right')+TURN,bias=300))
         if s.rivets:
             r,c=s.rv
             def rv(V):

@@ -27,6 +27,7 @@ def build(spec):
     """{part: [(name, svg)]} in drawing order. Case, crowns and band also leave their 3D parts in build.solid"""
     top={'watch','mm','colours','like','heights','custom','order','back',*ORDER};x=set(spec)-top
     if x:raise SpecError('unknown part '+', '.join(sorted(x)))
+    spec={**spec,**{k:[] for k in('guards','custom','crowns') if spec.get(k)=='none'}}
     for k in('watch','mm','colours'):
         if k not in spec:raise SpecError(k+' is missing')
     c=Ctx(float(spec['mm']),spec['colours']);c.watch=spec['watch'];O={k:PARTS[k](Node(spec[k],k,c)) for k in PARTS if k in spec};build.solid={}
@@ -36,15 +37,15 @@ def build(spec):
         if n.has('patterns'):O['dial']+=[('dial-pattern',pattern(q)) for q in n.subs('patterns')]
         n.done()
     if 'case' in spec:
-        import body
+        import body,chain
         for k in('band','crowns','heights'):
             if k not in spec:raise SpecError(k+' is missing (a case needs it for the side views)')
         C=body.Case(Node(spec['case'],'case',c));H=Node(spec['heights'],'heights',c);C.cover=(outline(H.sub('ring')) if not H.sub('ring').has('low') else circle_(70)) if H.raw('ring')!='none' else C.closed
-        B=body.Strap(Node(spec['band'],'band',c),C);O['case']=C.front;O['band']=C.under+B.front;K=[body.knob(Node(q,f'crowns[{i}]',c)) for i,q in enumerate(spec['crowns'])];O['crowns']=[('crown',s) for _,s in K]
+        B=(chain.Chain if spec['band'].get('kind')=='chain' else body.Strap)(Node(spec['band'],'band',c),C);O['case']=C.front;O['band']=C.under+B.front;K=[body.knob(Node(q,f'crowns[{i}]',c)) for i,q in enumerate(spec['crowns'])];O['crowns']=[('crown',s) for _,s in K]
         G=[body.guards(Node(q,f'guards[{i}]',c)) for i,q in enumerate(spec.get('guards') or [])];O['guards']=[('guard',s) for _,s,_ in G]
         build.solid=dict(case=C,band=B,knobs=[p for q,_ in K for p in q]+[p for p,_,_ in G],heights=H)
     for i,q in enumerate(spec.get('custom') or []):
-        n=Node(q,f'custom[{i}]',c);after=n.pick('after',*ORDER);z=n.pick('z','dial','ring','slope');n.raw('from');O.setdefault(after,[]).append(('custom" data-z="'+z,n.raw('svg') if n.has('svg') else drawing(n.subs('items'))));n.done()
+        n=Node(q,f'custom[{i}]',c);after=n.pick('after',*ORDER);z=n.pick('z','dial','ring','slope','band','case');n.raw('from');O.setdefault(after,[]).append(('custom" data-z="'+z,n.raw('svg') if n.has('svg') else drawing(n.subs('items'))));n.done()
     seq=ORDER
     if 'order' in spec:                                                  # dial parts in another order, for example markers under the small dials
         q=spec['order'];d=[k for k in ORDER if k in q]

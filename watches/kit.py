@@ -220,7 +220,7 @@ class Front:
                     if isinstance(g,E.Move):
                         if g.end is not None:pts.append((g.end.x,g.end.y))
                         continue
-                    L=max(2,min(24,int(ceil(g.length(error=1e-2)/3.5))+1)) if not isinstance(g,(E.Line,E.Close)) else max(2,int(ceil(abs((g.end or g.start)-g.start)/4))+1)
+                    L=max(5,min(24,int(ceil(g.length(error=1e-2)/3.5))+1)) if not isinstance(g,(E.Line,E.Close)) else max(2,int(ceil(abs((g.end or g.start)-g.start)/4))+1)
                     for k in range(1,L):q=g.point(k/(L-1));pts.append((q.x,q.y))
                 cl=any(isinstance(g,E.Close) for g in sp) or isinstance(e,(E.Rect,E.Circle,E.Ellipse,E.Polygon))
                 hx=lambda c:None if c is None or c.value is None else c.hex[:7]
@@ -282,8 +282,11 @@ def flat(front,which,z,views=('turned30','turned50')):
 def free(fn,at,views=None,bias=0):
     """anything else: fn(V) returns svg; use V.pr(x,y,z)"""
     return Part([],at,views,fn,bias)
+def one_path(m):
+    d=re.findall(r' d="([^"]*)"',m[0]);return re.sub(r' d="[^"]*"',lambda _:f' d="{"".join(d)}"',re.match(r'<path [^>]*/>',m[0])[0],count=1)
 def render(parts,V):
-    return '<g stroke-linejoin="round" stroke-linecap="round">'+''.join(p.svg(V) for p in sorted([p for p in parts if not p.views or V.name in p.views],key=lambda p:p.key(V)))+'</g>'
+    o='<g stroke-linejoin="round" stroke-linecap="round">'+''.join(p.svg(V) for p in sorted([p for p in parts if not p.views or V.name in p.views],key=lambda p:p.key(V)))+'</g>'
+    return re.sub(r'<path d="[^"]*" (fill="none"[^>]*)/>(?:<path d="[^"]*" \1/>)+',one_path,o)      # neighbouring lines with the same look become one path: same picture, smaller file
 # ---------------- sheet ----------------
 def inner_svg(file):
     r=ET.parse(os.path.join(HERE,file)).getroot();a=' '.join(f'{k}="{v}"' for k,v in r.attrib.items() if k!='viewBox' and not k.startswith('{') and k not in('width','height'))
@@ -302,7 +305,7 @@ def sheet(n,parts,label='Bottom'):
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"><defs><g id="front{d}">{inner_svg(f'{d}/front.svg')}</g>{"".join(f'<g id="{k}">{v}</g>' for k,v in DEFS.items())}</defs>{clip}<rect width="{W}" height="{H}" fill="#fff"/>{o}</svg>'
     open(f'{HERE}/{d}/sheet.svg','w').write(svg)
     import cairosvg;cairosvg.svg2png(bytestring=svg.encode(),write_to=f'{HERE}/{d}/sheet.png',output_width=1500)
-    b=len(svg.encode());print(f'{n}: sheet.svg {b//1024} KB'+('  TOO BIG, keep under 200' if b>200*1024 else ''))
+    b=len(svg.encode());print(f'{n}: sheet.svg {b//1024} KB'+('  TOO BIG, keep under 200: look for fine patterns, dense scales or many small links' if b>200*1024 else ''))
 if __name__=='__main__':
     if sys.argv[1]=='back':
         # python3 kit.py back 29 0-4 6   writes a first back.svg with these front elements mirrored

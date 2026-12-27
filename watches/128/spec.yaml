@@ -1,0 +1,184 @@
+# Bulova Lunar Pilot 96B258, steel, black dial with date, steel bracelet. Case 45 mm = 148 units.
+# Front measured on the maker's straight photo (4.49 pixels per unit), back and side on the maker's straight photos.
+watch: 128
+mm: 3.289
+colours: {steel: '#b9bdc0', light: '#d8dbdc', bright: '#eceeee', dark: '#84898d', deep: '#5a5f63', black: '#17181a', ring: '#1b1c1e', slope: '#232528', groove: '#34373a', edge: '#303336', white: '#f2f2ee', print: '#e4e4e0', grey: '#8f9396', bar: '#c9cbca', plate: '#c7cacb', engraving: '#6e7376', text: '#26282b'}
+case:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker); heights from longislandwatch.com photo 96B258-05 (side of the maker) and total height 13.5 mm
+  kind: flanks
+  fill: {top: steel, side: steel, under: dark}
+  line: [ink, 2]
+  curved: true
+  sides: [[0, 74], [15, 73], [24, 70.4], [32.8, 67.2], [41.7, 63.2], [50.6, 58.7], [59.5, 54.1], [68.4, 49], [74, 46], [78, 43.7], [82, 40.9], [84.6, 38.2], [86.2, 34.6]]
+  lug_gap: 66
+  lug_root: 58
+  tip_width: 66
+  top: [[0, 34], [56, 34], [64, 32.6], [72, 29], [79, 22.6], [84, 13.6], [86.2, 8]]
+  below: [[0, 9.4], [58, 9.4], [66, 7.6], [76, 4.8], [86.2, 3.8]]
+  middle: {points: [[0.0, -66.0], [19.0, -63.8], [36.7, -57.2], [51.9, -46.7], [63.6, -33.0], [70.9, -17.1], [73.4, -0.0], [70.9, 17.1], [63.6, 33.0], [51.9, 46.7], [36.7, 57.2], [19.0, 63.8], [0.0, 66.0], [-19.0, 63.8], [-36.7, 57.2], [-51.9, 46.7], [-63.6, 33.0], [-70.9, 17.1], [-73.4, 0.0], [-70.9, -17.1], [-63.6, -33.0], [-51.9, -46.7], [-36.7, -57.2], [-19.0, -63.8]], curved: true, low: 9.4, high: 34}
+  back: {r: 62.5, profile: [[-2, 0], [-.6, 1], [0, 5.4], [0, 9.6]], fill: light}
+  facets: none
+  side_slots:            # the two long buttons rise from these (longislandwatch.com photo 96B258-05)
+  - {d0: -57.9, d1: -15.8, low: 15.1, high: 23.9, fill: black}
+  - {d0: 15.8, d1: 57.9, low: 15.1, high: 23.9, fill: black}
+  studs: none
+# the two buttons themselves: polished steel keys that rise out of a slot in the case side (ablogtowatch.com photos 06 and 07, thewatchpreserve.com). The slots are under case
+guards:
+- &key {points: [[52, -56], [58.5, -56.8], [62, -56.2], [64.6, -54.5], [67.6, -49.6], [73.9, -20], [73, -16.6], [66, -15]], low: 16.2, high: 22.8, fill: bright, line: [ink, 1.6]}
+- {<<: *key, points: [[52, 56], [58.5, 56.8], [62, 56.2], [64.6, 54.5], [67.6, 49.6], [73.9, 20], [73, 16.6], [66, 15]]}
+crowns:
+- {from: "watchonista.com photo 96b258.jpg (straight front photo of the maker); height from longislandwatch.com photo 96B258-05 (side of the maker) and total height 13.5 mm", angle: 90, z: 20.4, shape: round, profile: [[69, 9], [70.6, 12.8], [79.6, 12.8], [81.4, 11], [83.2, 6.6], [83.9, 0]], ridges: {count: 40, inner: 70.6, outer: 79.6, width: .9}, cap_ring: none, fill: light, cap: light}
+band:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker); curve estimated from longislandwatch.com photo 96B258-05 (side of the maker) and total height 13.5 mm
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: steel, edge: steel, lining: none}
+  line: [ink, 1.6]
+  thickness: 10.5
+  curve: [[60, 26], [70, 24.6], [80, 20], [90, 13], [100, 4.6], [112, -7], [124, -21], [140, -44]]
+  half: [[60, 32.8], [86, 32.8], [86.01, 32.3], [97, 31.8], [107, 31.2], [117, 30.4], [126, 29.2], [146, 26.4]]
+  rows:
+  - {x0: -15.3, x1: 15.3, d0: 60, d1: 150, joints: [81.1, 94.3, 104.6, 114.2, 122.6, 130, 136.6, 142.4], mirror: false, fill: light, line: [ink, 1.3]}
+  joints: [86, 97, 107.2, 116.6, 124.6, 131.8, 138.2, 143.8]
+  studs: none
+  rivets: none
+ring:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  layers:
+  - {r: 69.2, fill: light, line: [ink, 1.4]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  layers:
+  - {r: 65.4, fill: deep, line: [ink, .8]}
+  - {r: 64.1, fill: ring, line: [ink, .6]}
+  - {r: 53.8, fill: slope, line: [ink, .7]}
+  - {r: 48.7, fill: black, line: [ink, .7]}
+track:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  circles: none
+  marks:
+  - {speeds: [500, 400, 350, 300, 275, 250, 240, 220, 200, 190, 180, 170, 160, 150, 140, 130, 120, 110, 100, 90, 85, 80, 75, 70, 65, 60], shape: dot, at: 56.2, size: .7, fill: white, line: none}
+  - {speeds: [61, 62, 63, 64, 66, 67, 68, 69, 71, 72, 73, 74, 76, 77, 78, 79, 81, 82, 83, 84, 86, 87, 88, 89, 91, 92, 93, 94, 96, 97, 98, 99, 95], shape: bar, ends: square, from: 54.8, to: 57.4, width: .75, fill: white, line: none}
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 51.2, to: 53, width: .28, fill: print, line: none}
+  - {count: 60, first: 0, shape: bar, ends: square, from: 49.4, to: 53, width: .55, fill: print, line: none}
+markers:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  each: {shape: bar, ends: square, from: 36.8, to: 47.5, width: 3.2, fill: grey, line: [bar, .35], strip: {side: .8, end: .9, fill: white}}
+  except:
+    12: {from: 36.6, to: 47.4, width: 7.4, strip: {side: 1.3, end: 1.3, fill: white}}
+    3: &short {from: 43.7, to: 47.8, width: 6.4, strip: {side: .95, end: 1.05, fill: white}}
+    6: *short
+    9: *short
+small_dials:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  list:
+  - centre: [-28.4, 0]
+    shows: stopwatch minutes, up to 60
+    layers: [{r: 13.4, fill: black, line: [edge, .7]}, {r: 11, fill: black, line: [groove, .3]}, {r: 9, fill: black, line: [groove, .3]}, {r: 7, fill: black, line: [groove, .3]}, {r: 5, fill: black, line: [groove, .3]}]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 11.9, to: 13.1, width: .35, fill: print, line: none}
+    - {count: 12, first: 0, shape: bar, ends: square, from: 9.5, to: 13.1, width: .7, fill: print, line: none}
+    - {labels: [[0, 60]], shape: numeral, style: sans, at: 16.1, height: 3.1, width: 4.6, weight: normal, stroke: 0, facing: upright, fill: print}
+    - {labels: [[119, 20], [240, 40]], shape: numeral, style: sans, at: 17.2, height: 3.1, width: 4.6, weight: normal, stroke: 0, facing: upright, fill: print}
+    hands: [&sh {angle: 0, shape: baton, ends: square, length: 13.2, width: 1.3, tail: 0, fill: white, line: [ink, .3]}]
+    hub: &hub [{r: 2.2, fill: bar, line: [ink, .4]}, {r: .75, fill: ink, line: none}]
+  - centre: [28.2, 0]
+    shows: stopwatch fractions of a second, in twentieths
+    layers: [{r: 13.4, fill: black, line: [edge, .7]}, {r: 11, fill: black, line: [groove, .3]}, {r: 9, fill: black, line: [groove, .3]}, {r: 7, fill: black, line: [groove, .3]}, {r: 5, fill: black, line: [groove, .3]}]
+    marks:
+    - {count: 20, first: 0, skip_every: 2, shape: bar, ends: square, from: 11.8, to: 13.1, width: .5, fill: print, line: none}
+    - {count: 10, first: 0, shape: bar, ends: square, from: 9.5, to: 13.1, width: .7, fill: print, line: none}
+    - {labels: [[0, ".0"], [70, ".2"], [145, ".4"], [218, ".6"], [289, ".8"]], shape: numeral, style: sans, at: 16.2, height: 3.1, width: 3.6, weight: normal, stroke: 0, facing: upright, fill: print}
+    hands: [*sh]
+    hub: *hub
+  - centre: [.2, 27.8]
+    shows: running seconds
+    layers: [{r: 14, fill: black, line: [edge, .7]}, {r: 11, fill: black, line: [groove, .3]}, {r: 9, fill: black, line: [groove, .3]}, {r: 7, fill: black, line: [groove, .3]}, {r: 5, fill: black, line: [groove, .3]}]
+    marks:
+    - {count: 12, first: 0, skip: [0, 90, 120, 180, 240, 270], shape: bar, ends: square, from: 10.6, to: 13.7, width: .7, fill: print, line: none}
+    - {labels: [[120, ""], [240, ""]], shape: bar, ends: square, from: 12, to: 13.7, width: .7, fill: print, line: none}
+    - {labels: [[0, 60], [90, 15], [180, 30], [270, 45]], shape: numeral, style: sans, at: 12, height: 3.1, width: 4.4, weight: normal, stroke: 0, facing: upright, fill: print}
+    hands: [{<<: *sh, angle: 48}]
+    hub: *hub
+windows:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  list:
+  - {shows: date, centre: [27.9, 27.6], turn: 44, shape: rectangle, width: 8, height: 7.5, corner: .2, fill: ink, line: [groove, .6], frame: none, text: [{value: 18, height: 5, width: 6.4, style: sans, weight: normal, fill: white}]}
+lettering:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker)
+  lines:
+  - {kind: bar, x: 0, y: -23.6, width: 24, height: 2.8, fill: bar}
+  - {kind: around, text: TACHYMETER, r: 58.8, a0: 5.2, a1: 36.4, height: 3.2, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: text, text: 500, x: 39.6, y: -43.7, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 400, x: 46.3, y: -35.9, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 350, x: 50.5, y: -29.6, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 300, x: 55.0, y: -20.6, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 275, x: 56.9, y: -14.2, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 250, x: 58.5, y: -6.5, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 240, x: 58.9, y: 3.5, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 220, x: 57.7, y: 11.4, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 200, x: 55.2, y: 20.1, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 190, x: 53.3, y: 25.8, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 180, x: 50.1, y: 31.4, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 170, x: 46.1, y: 37.2, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 160, x: 40.6, y: 43.1, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 150, x: 33.7, y: 48.9, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 140, x: 25.4, y: 54.2, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 130, x: 14.0, y: 58.5, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 120, x: -0.2, y: 60.9, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 110, x: -15.3, y: 58.1, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 100, x: -33.2, y: 49.3, height: 3.3, width: 7, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 90, x: -51.9, y: 30.0, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 85, x: -57.7, y: 16.6, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 80, x: -59.8, y: 0.3, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 75, x: -57.0, y: -18.3, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 70, x: -46.8, y: -37.2, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 65, x: -28.1, y: -53.3, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: 60, x: -0.2, y: -60.6, height: 3.3, width: 4.6, style: sans, weight: bold, fill: white}
+hands:
+  from: watchonista.com photo 96b258.jpg (straight front photo of the maker); the stopwatch hands are drawn at rest
+  time: 10:09:20
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 1.6], [4.6, .9], [6.2, 1.95], [32.4, 1.95], [35, 0]], fill: bar, line: [ink, .4], strip: {points: [[5.8, .9], [6.8, 1.4], [32, 1.4], [33.9, 0]], fill: white}}
+  minute: {shape: points, curved: false, points: [[0, 1.4], [5, .8], [7, 1.6], [46.4, 1.6], [49.3, 0]], fill: bar, line: [ink, .4], strip: {points: [[6.6, .7], [7.6, 1.1], [46, 1.1], [48.2, 0]], fill: white}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-15.6, .7], [-14.4, 1.4], [-3.4, .8], [28.6, .65], [30.6, 2.3], [32, 2.3], [40.5, .6], [49.6, .5]], fill: white, line: [ink, .4]}
+  hub:
+  - {r: 4.1, fill: bar, line: [ink, .5]}
+  - {r: 2.6, fill: light, line: [grey, .5]}
+  - {r: .55, fill: ink, line: none}
+heights:
+  from: longislandwatch.com photo 96B258-05 (side of the maker) and total height 13.5 mm
+  ring: {r: 69.2, profile: [[0, 33.6], [0, 41.1], [-1, 41.9]], teeth: none, fill: light, cap: light, face: 41.9}
+  dial: 40.6
+  glass: {r: 65.4, profile: [[0, 41.9], [0, 43.7], [-.8, 44.4]]}
+custom:
+- {after: small_dials, z: dial, from: watchonista.com photo 96b258.jpg (straight front photo of the maker), svg: '<text x="100" y="174.8" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-weight="bold" font-size="4" textLength="19.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle" fill="#e4e4e0">262 kHz</text>'}
+back:
+  from: longislandwatch.com photo 96B258-07 (straight back photo of the maker)
+  items:
+  - {kind: screws, size: 2.4, fill: light, slot: ink, at: [[-64, -23.7, 25], [-66.8, -17.4, 25], [-66.8, 18.4, 25], [-64, 24.7, 25]]}
+  - {kind: shape, r: 63.4, fill: dark, line: [ink, 1.4]}
+  - {kind: shape, r: 60.6, fill: plate, line: [ink, 1]}
+  - {kind: notches, count: 6, first: 0, at: 58, width: 7.4, height: 5.8, fill: dark, line: [ink, .9]}
+  - {kind: around, text: ULTRA HIGH FREQUENCY, r: 49, a0: -11, a1: 60, height: 3.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SAPPHIRE GLASS, r: 49, a0: 65, a1: 114, height: 3.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: ST.STEEL, r: 49, a0: 126, a1: 154, height: 3.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 50.4, a0: 161, a1: 180, height: 2.4, fill: engraving}
+  - {kind: around, text: WATER RESISTANT 50m, r: 49, a0: 187, a1: 254, height: 3.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 50.4, a0: 262, a1: 288, height: 2.4, fill: engraving}
+  - {kind: around, r: 50.4, a0: 295, a1: 321, height: 2.4, fill: engraving}
+  - {kind: shape, r: 44.9, fill: bright, line: [engraving, 1]}
+  - {kind: shape, r: 42.8, fill: light, line: [engraving, .8]}
+  - {kind: shape, centre: [0, -20], width: 13, height: 28, corner: 6.5, fill: plate, line: [engraving, .9]}
+  - {kind: text, text: APOLLO 15, x: 0, y: 2.4, height: 3.1, width: 23.4, style: sans, weight: normal, fill: text}
+  - {kind: text, text: "JULY 26, 1971 TO AUGUST 7, 1971", x: 0, y: 7.3, height: 3.1, width: 68, style: sans, weight: normal, fill: text}
+  - {kind: text, text: "EVA - 3", x: 0, y: 13.8, height: 3.1, width: 14.4, style: sans, weight: normal, fill: text}
+  - {kind: text, text: "AUGUST 2, 1971", x: 0, y: 18.6, height: 3.1, width: 33, style: sans, weight: normal, fill: text}
+  - {kind: text, text: "HADLEY RILLE / APENNINES", x: 0, y: 25.1, height: 3.1, width: 58, style: sans, weight: normal, fill: text}
+  - {kind: text, text: "26.13N  3.63E", x: 0, y: 29.9, height: 3.1, width: 27, style: sans, weight: normal, fill: text}

@@ -10,6 +10,10 @@ def check(n):
     except Exception as e:return [f'watch.json does not parse: {e}']
     for f in('front.svg','back.svg','model.py'):
         if not os.path.exists(f'{d}/{f}'):E.append(f'missing {f}')
+    if os.path.exists(f'{d}/turn.svg'):                                # the page shows turn.svg, so it must be made from the files as they are now
+        from turn import stamp
+        m=re.search(r'data-src="(\w+)"',open(f'{d}/turn.svg').read(3000))
+        if m and m[1]!=stamp(d):E.append(f'turn.svg is out of date: run python3 tools/turn.py {n}')
     if w.get('type') not in V['type']:E.append('type not in vocab')
     t=w.get('traits') or {}
     for k in ONE:

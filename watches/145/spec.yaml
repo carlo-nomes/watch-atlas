@@ -1,0 +1,136 @@
+# Rado Captain Cook Automatic 42 mm, R32505203, blue, steel bracelet. Case 42 mm = 146 units.
+# Front measured on the maker's straight photo (1600 pixels, 5.49 pixels per unit).
+watch: 145
+mm: 3.476
+colours: {gap: '#4b5054', steel: '#c3c7ca', light: '#dfe2e3', dark: '#8d9296', deep: '#4b5054', insert: '#1f4263', lume: '#a5a39c', flange: '#bfc2c3', tick: '#3c3f42', dial: '#254764', dial_edge: '#06223c', white: '#eef0f0', edge: '#8a8f92', black: '#0c0f13', date: '#dcdcda', red: '#a3313c', ruby: '#74476c', ruby_line: '#a07a98', bar: '#dfe2e3', plate: '#a9aeb1', relief: '#d6d9da', engraving: '#6d7276'}
+case:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker); heights from ablogtowatch.com photo 15 (left side) and goldsmiths.co.uk photo 17680703_5 (seen from 6)
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 2]
+  curved: false
+  sides: [[0, 69.6], [8, 69.2], [16, 68], [24, 66.1], [32, 63.4], [40, 60.4], [48, 57.3], [55.5, 54.2], [72, 48.8], [80, 45.9], [82, 44.7], [83.6, 38]]
+  lug_gap: 73
+  lug_root: 46
+  tip_width: 74
+  top: [[0, 26.6], [43, 26.6], [52, 25.2], [62, 21.8], [72, 16.8], [80, 11.4], [83.6, 7.4]]
+  below: [[0, 10.8], [43, 10.8], [62, 7], [74, 4.2], [83.6, 1.8]]
+  middle: {r: 69.2, low: 10.4, high: 26.6}
+  back: {r: 65, profile: [[-9, 0], [-4, 3.4], [0, 8.6], [0, 11]], fill: light}
+  facets: none
+  side_lines: [41]
+  studs: none
+crowns:
+- from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker); height from ablogtowatch.com photo 15 (left side) and goldsmiths.co.uk photo 17680703_5 (seen from 6)
+  angle: 90
+  z: 18.6
+  shape: round
+  profile: [[67, 6], [72.4, 6], [72.4, 9.3], [80, 9.3], [81.8, 6.6], [82.4, 3.4]]
+  ridges: {count: 11, inner: 72.4, outer: 80, width: 1}
+  cap_ring: .72
+  fill: light
+  cap: light
+band:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker); link shape checked on ablogtowatch.com photos 1 and 17; curve estimated from ablogtowatch.com photo 15
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: steel, edge: steel, lining: none}
+  line: [ink, 1.6]
+  thickness: 10
+  curve: [[60, 20.5], [70, 18.6], [80, 14.4], [90, 8.4], [100, 1.2], [112, -9], [124, -21.5], [140, -42]]
+  half: [[60, 36.4], [83.5, 36.4], [83.51, 36], [102, 34.7], [118, 32.7], [130, 30.6], [146, 28.4]]
+  rows:                  # five columns of beads on a dark ground, neighbours half a link apart
+  - {x0: -19.8, x1: 19.8, d0: 60, d1: 146, joints: none, mirror: false, fill: gap, line: [ink, 1.2]}
+  - {x0: -3.6, x1: 3.6, mirror: false, links: &outer [[60, 75.8], [76.6, 93.6], [94.8, 110.2], [111.2, 122.6], [123.4, 133], [133.6, 141]], corner: 3.4, fill: light, line: [ink, .9]}
+  - {x0: 11.9, x1: 19.1, mirror: true, links: *outer, corner: 3.4, fill: light, line: [ink, .9]}
+  - {x0: 4.2, x1: 11.4, mirror: true, links: [[60, 84.4], [85.6, 102.6], [103.6, 116.8], [117.6, 128], [128.8, 137.4], [138, 146]], corner: 3.4, fill: light, line: [ink, .9]}
+  joints: [83.5, 102, 117.6, 129.8, 139]
+  studs: none
+  rivets: none
+  inside:                # from behind the middle columns are flat brushed links with straight ends
+    from: maker's photo 3 at watchmaxx.com
+    rows:
+    - {x0: -19.8, x1: -11.7, d0: 83.5, d1: 146, joints: [94.3, 110.8, 123, 133.4, 141], mirror: false, fill: steel, line: [ink, 1.1]}
+    - {x0: -11.7, x1: -3.9, d0: 83.5, d1: 146, joints: [103.1, 117.3, 128.4, 137.8], mirror: false, fill: steel, line: [ink, 1.1]}
+    - {x0: -3.9, x1: 3.9, d0: 83.5, d1: 146, joints: [94.3, 110.8, 123, 133.4, 141], mirror: false, fill: steel, line: [ink, 1.1]}
+    - {x0: 3.9, x1: 11.7, d0: 83.5, d1: 146, joints: [103.1, 117.3, 128.4, 137.8], mirror: false, fill: steel, line: [ink, 1.1]}
+    - {x0: 11.7, x1: 19.8, d0: 83.5, d1: 146, joints: [94.3, 110.8, 123, 133.4, 141], mirror: false, fill: steel, line: [ink, 1.1]}
+    studs: {at: [79.6], x: 31, width: 3.4, height: 3.4, corner: 1.7, fill: light, line: [ink, .9]}
+dial:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker)
+  layers:
+  - {r: 59.2, fill: steel, line: [ink, 1]}
+  - {r: 55.2, fill: flange, line: [dark, .6]}
+  - {r: 48.4, fill: dial, fade: dial_edge, line: [ink, .9]}
+track:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker)
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 49, to: 54.2, width: .5, fill: tick, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 49, to: 54.4, width: .95, fill: tick, line: none}
+markers:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker)
+  each: {shape: bar, ends: square, from: 35.4, to: 47, width: 5.2, fill: white, line: [edge, .4]}
+  except:
+    12: &wedge {shape: points, points: [[-4.7, 47.3], [4.7, 47.3], [1.7, 35.5], [-1.7, 35.5]], fill: white, line: [edge, .4]}
+    6: *wedge
+    9: *wedge
+    3: {shape: points, points: [[-4.7, 47.3], [4.7, 47.3], [3.2, 42.2], [-3.2, 42.2]], fill: white, line: [edge, .4]}
+windows:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker) and checked on ablogtowatch.com photo 12
+  list:
+  - {shows: date, centre: [35.5, 0], turn: 0, shape: rectangle, width: 8.7, height: 6.8, corner: .8, fill: date, line: none, frame: [{grow: 1, fill: black, line: none}], text: [{value: 19, height: 4.7, width: 5, style: sans, weight: normal, fill: red}]}
+lettering:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker)
+  lines:
+  - {kind: bar, x: 0, y: -14.8, width: 18, height: 3, fill: bar}
+  - {kind: bar, x: 0, y: 18.4, width: 22, height: 1.8, fill: bar}
+  - {kind: around, text: SWISS, r: 45.4, a0: 197.5, a1: 188, height: 1.5, style: sans, weight: normal, facing: in, fill: bar}
+  - {kind: around, text: MADE, r: 45.4, a0: 172, a1: 162.5, height: 1.5, style: sans, weight: normal, facing: in, fill: bar}
+hands:
+  from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker) and shapes checked on ablogtowatch.com photo 12
+  time: 10:11:45
+  seconds: 37
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-7.6, .5], [0, 3.8], [18, 1.9], [18.1, 9], [33.4, 0]], fill: light, line: [ink, .6], strip: {points: [[19.8, 6.4], [30.4, 0]], fill: white}}
+  minute: {shape: pencil, length: 45.6, shoulder: 35.6, width: 4.2, base_width: 2.8, tail: 6, tail_width: 1.6, fill: light, line: [ink, .6], strip: {points: [[9, .9], [35.2, 1.3], [42.6, 0]], fill: white}}
+  second: {shape: points, curved: false, points: [[-14, 1.6], [-5, 1.1], [0, .5], [31.4, .4], [32, 1.1], [35, 2.3], [47.2, 0]], fill: light, line: [ink, .4], strip: {points: [[32.8, .7], [35.1, 1.5], [42, .4]], fill: white}}
+  hub:
+  - {r: 3.2, fill: light, line: [ink, .6]}
+  - {r: .8, fill: deep, line: none}
+heights:
+  from: ablogtowatch.com photo 15 (left side) and goldsmiths.co.uk photo 17680703_5 (seen from 6); total 12.1 mm as published
+  ring: {r: 73, profile: [[-3, 26.6], [-3, 30.6], [0, 30.8], [0, 37.2], [-1, 37.8]], teeth: 120, fill: light, cap: light, face: [[59.2, 34.6], [70.7, 37.8]]}      # the ring sinks towards the glass
+  dial: 34.4
+  glass: {r: 59.2, profile: [[0, 34.4], [-1.6, 38.8], [-5, 40.8], [-14, 41.8], [-34, 42]]}
+custom:
+- {after: ring, z: ring, from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker), svg: '<circle cx="100" cy="140" r="73" fill="#dfe2e3" stroke="#15171c" stroke-width="1.4"/><path d="M100 69.1L100 66.6M103.71 69.2L103.84 66.7M107.41 69.49L107.67 67M111.09 69.97L111.48 67.5M114.74 70.65L115.26 68.2M118.35 71.52L119 69.1M121.91 72.57L122.68 70.19M125.41 73.81L126.3 71.48M128.84 75.23L129.85 72.95M132.19 76.83L133.32 74.6M135.45 78.6L136.7 76.43M138.61 80.54L139.98 78.44M141.67 82.64L143.14 80.62M144.62 84.9L146.19 82.96M147.44 87.31L149.11 85.45M150.13 89.87L151.9 88.1M152.69 92.56L154.55 90.89M155.1 95.38L157.04 93.81M157.36 98.33L159.38 96.86M159.46 101.39L161.56 100.02M161.4 104.55L163.57 103.3M163.17 107.81L165.4 106.68M164.77 111.16L167.05 110.15M166.19 114.59L168.52 113.7M167.43 118.09L169.81 117.32M168.48 121.65L170.9 121M169.35 125.26L171.8 124.74M170.03 128.91L172.5 128.52M170.51 132.59L173 132.33M170.8 136.29L173.3 136.16M170.9 140L173.4 140M170.8 143.71L173.3 143.84M170.51 147.41L173 147.67M170.03 151.09L172.5 151.48M169.35 154.74L171.8 155.26M168.48 158.35L170.9 159M167.43 161.91L169.81 162.68M166.19 165.41L168.52 166.3M164.77 168.84L167.05 169.85M163.17 172.19L165.4 173.32M161.4 175.45L163.57 176.7M159.46 178.61L161.56 179.98M157.36 181.67L159.38 183.14M155.1 184.62L157.04 186.19M152.69 187.44L154.55 189.11M150.13 190.13L151.9 191.9M147.44 192.69L149.11 194.55M144.62 195.1L146.19 197.04M141.67 197.36L143.14 199.38M138.61 199.46L139.98 201.56M135.45 201.4L136.7 203.57M132.19 203.17L133.32 205.4M128.84 204.77L129.85 207.05M125.41 206.19L126.3 208.52M121.91 207.43L122.68 209.81M118.35 208.48L119 210.9M114.74 209.35L115.26 211.8M111.09 210.03L111.48 212.5M107.41 210.51L107.67 213M103.71 210.8L103.84 213.3M100 210.9L100 213.4M96.29 210.8L96.16 213.3M92.59 210.51L92.33 213M88.91 210.03L88.52 212.5M85.26 209.35L84.74 211.8M81.65 208.48L81 210.9M78.09 207.43L77.32 209.81M74.59 206.19L73.7 208.52M71.16 204.77L70.15 207.05M67.81 203.17L66.68 205.4M64.55 201.4L63.3 203.57M61.39 199.46L60.02 201.56M58.33 197.36L56.86 199.38M55.38 195.1L53.81 197.04M52.56 192.69L50.89 194.55M49.87 190.13L48.1 191.9M47.31 187.44L45.45 189.11M44.9 184.62L42.96 186.19M42.64 181.67L40.62 183.14M40.54 178.61L38.44 179.98M38.6 175.45L36.43 176.7M36.83 172.19L34.6 173.32M35.23 168.84L32.95 169.85M33.81 165.41L31.48 166.3M32.57 161.91L30.19 162.68M31.52 158.35L29.1 159M30.65 154.74L28.2 155.26M29.97 151.09L27.5 151.48M29.49 147.41L27 147.67M29.2 143.71L26.7 143.84M29.1 140L26.6 140M29.2 136.29L26.7 136.16M29.49 132.59L27 132.33M29.97 128.91L27.5 128.52M30.65 125.26L28.2 124.74M31.52 121.65L29.1 121M32.57 118.09L30.19 117.32M33.81 114.59L31.48 113.7M35.23 111.16L32.95 110.15M36.83 107.81L34.6 106.68M38.6 104.55L36.43 103.3M40.54 101.39L38.44 100.02M42.64 98.33L40.62 96.86M44.9 95.38L42.96 93.81M47.31 92.56L45.45 90.89M49.87 89.87L48.1 88.1M52.56 87.31L50.89 85.45M55.38 84.9L53.81 82.96M58.33 82.64L56.86 80.62M61.39 80.54L60.02 78.44M64.55 78.6L63.3 76.43M67.81 76.83L66.68 74.6M71.16 75.23L70.15 72.95M74.59 73.81L73.7 71.48M78.09 72.57L77.32 70.19M81.65 71.52L81 69.1M85.26 70.65L84.74 68.2M88.91 69.97L88.52 67.5M92.59 69.49L92.33 67M96.29 69.2L96.16 66.7" stroke="#8a8f92" stroke-width="1" fill="none"/><path d="M170.7 140A70.7 70.7 0 1 1 29.3 140A70.7 70.7 0 1 1 170.7 140ZM159.2 140A59.2 59.2 0 1 0 40.8 140A59.2 59.2 0 1 0 159.2 140Z" fill="#1f4263" stroke="#15171c" stroke-width=".7"/><circle cx="100" cy="140" r="69.8" fill="none" stroke="#4f7598" stroke-width=".9"/><circle cx="100" cy="140" r="60" fill="none" stroke="#0b1c2d" stroke-width="1.2"/><path d="M130.4 87.35L134.5 80.24M152.65 109.6L159.76 105.5M152.65 170.4L159.76 174.5M130.4 192.65L134.5 199.76M69.6 192.65L65.5 199.76M47.35 170.4L40.24 174.5M47.35 109.6L40.24 105.5M69.6 87.35L65.5 80.24" stroke="#a5a39c" stroke-width="2.1" fill="none"/><path d="M95.2 70.8H104.8L100 79.2Z" fill="#a5a39c"/><g fill="none" stroke="#a5a39c" stroke-width="1.9"><g transform="rotate(90 100 140)"><path transform="translate(95.9 75.2)" d="M0 -3.9V3.9"/><path transform="translate(101.7 75.2)" d="M2.3 -2.95H-2.2V-.5H1.3Q2.25 -.5 2.25 .4V2Q2.25 2.95 1.3 2.95H-2.3"/></g><g transform="rotate(180 100 140)"><path transform="translate(96.5 75.2)" d="M-2.05 -2.95H1.2Q2.05 -2.95 2.05 -2.1V2.1Q2.05 2.95 1.2 2.95H-2.05M-1.1 0H2.05"/><path transform="translate(103.5 75.2)" d="M-1.2 -2.95H1.2Q2.05 -2.95 2.05 -2.1V2.1Q2.05 2.95 1.2 2.95H-1.2Q-2.05 2.95 -2.05 2.1V-2.1Q-2.05 -2.95 -1.2 -2.95Z"/></g><g transform="rotate(270 100 140)"><path transform="translate(96.1 75.2)" d="M.5 -3.9L-2.2 1.2H2.7M1.2 -.8V3.9"/><path transform="translate(103.9 75.2)" d="M2.3 -2.95H-2.2V-.5H1.3Q2.25 -.5 2.25 .4V2Q2.25 2.95 1.3 2.95H-2.3"/></g></g>'}
+- {after: lettering, z: dial, from: goldsmiths.co.uk photo 17680703_1 (straight front photo of the maker), svg: '<circle cx="100" cy="116" r="5.6" fill="#74476c" stroke="#0c0f13" stroke-width=".6"/><circle cx="100" cy="116" r="3.6" fill="none" stroke="#a07a98" stroke-width=".7"/>'}
+back:
+  from: goldsmiths.co.uk photo 17680703_4 and ablogtowatch.com photo 14 (back)
+  items:
+  - {kind: shape, r: 68, fill: steel, line: [ink, 1.6]}
+  - {kind: shape, r: 65, fill: light, line: [ink, 1.1]}
+  - {kind: notches, count: 4, first: 0, at: 52.4, width: 7, height: 13.6, fill: dark, line: [ink, 1]}
+  - {kind: around, r: 55, a0: 302, a1: 335, height: 6, fill: engraving}
+  - {kind: around, text: "WATER-RESISTANT 20bar (200m)", r: 53.6, a0: 9, a1: 80, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SWISS MADE, r: 53.6, a0: 97, a1: 130, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 54.6, a0: 141, a1: 164, height: 2, fill: engraving}
+  - {kind: around, text: "STAINLESS STEEL", r: 53.6, a0: 185, a1: 219, height: 2.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: text, text: "&", x: -35.16, y: 40.45, turn: 221, height: 2.6, width: 2.1, style: sans, weight: normal, fill: engraving}
+  - {kind: around, text: "HIGH-TECH CERAMIC", r: 53.6, a0: 223, a1: 263, height: 2.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: shape, r: 42.3, fill: plate, line: [ink, 1.2]}
+  - {kind: shape, points: [[6.4, -29.6], [8.23, -24.71], [13.44, -24.49], [9.36, -21.24], [10.75, -16.21], [6.4, -19.09], [2.05, -16.21], [3.44, -21.24], [-0.64, -24.49], [4.57, -24.71]], fill: relief, line: [engraving, .8]}
+  - {kind: shape, points: [[-18.07, 1.25], [-18.02, 6.46], [-13.2, 8.46], [-18.15, 10.11], [-18.56, 15.31], [-21.66, 11.12], [-26.73, 12.34], [-23.71, 8.09], [-26.43, 3.64], [-21.46, 5.21]], fill: relief, line: [engraving, .8]}
+  - {kind: shape, points: [[15.61, 10.62], [18.56, 14.92], [23.68, 13.88], [20.5, 18.02], [23.07, 22.56], [18.15, 20.82], [14.63, 24.66], [14.76, 19.45], [10.02, 17.28], [15.02, 15.8]], fill: relief, line: [engraving, .8]}
+  - {kind: shape, points: [[-24.34, -11.48], [-25.33, -21.38], [-26.73, -25.12], [-23.5, -25.39], [-20.82, -27.26], [-16.09, -28.98], [-14.96, -26.3], [-13.44, -25.98], [-12.91, -22.99], [-11.26, -20.32], [-11.13, -17.37], [-10.18, -14.97], [-10.5, -13.36], [-8.9, -11.49], [-7.32, -11.12], [-7.19, -8.28], [-5.06, -5.88], [-3.78, -2.14], [-5.39, 1.88], [-9.36, 3.86], [-12.1, 2.79], [-13.1, -0.26], [-11.75, -3.09], [-9.21, -3.9], [-7.16, -3.52], [-8.89, -5.34], [-11.51, -6.57], [-15.32, -7.21], [-18.22, -9.08], [-19.31, -13.89], [-18.76, -18.17], [-18.23, -21.38], [-19.81, -18.06], [-21.72, -16.56], [-21.1, -12.02]], fill: relief, line: [engraving, .8]}
+  - {kind: line, through: [[-7.16, -3.52], [-6.26, -1.6], [-7.12, 0.27], [-9.13, 1.24], [-10.76, 0.44], [-10.85, -1.06], [-9.66, -1.97], [-8.56, -1.38]], colour: engraving, width: .8}
+  - {kind: shape, r: .75, centre: [-22.14, -19.51], fill: engraving, line: none}
+  - {kind: shape, points: [[22.11, -15.34], [31.18, -11.25], [35.12, -10.59], [33.73, -7.65], [34.02, -4.4], [33.14, 0.56], [30.26, 0.19], [29.22, 1.35], [26.36, 0.31], [23.22, 0.41], [20.61, -0.96], [18.05, -1.33], [16.82, -2.42], [14.4, -1.96], [13.29, -0.78], [10.77, -2.09], [7.62, -1.45], [3.74, -2.21], [1.07, -5.6], [1.34, -10.03], [3.63, -11.87], [6.77, -11.22], [8.56, -8.63], [7.98, -6.03], [6.63, -4.44], [9.07, -5.03], [11.45, -6.69], [13.9, -9.66], [16.97, -11.24], [21.68, -9.77], [25.11, -7.16], [27.63, -5.09], [25.55, -8.13], [25.21, -10.53], [20.96, -12.27]], fill: relief, line: [engraving, .8]}
+  - {kind: line, through: [[6.63, -4.44], [4.51, -4.62], [3.32, -6.3], [3.49, -8.53], [5.0, -9.54], [6.34, -8.87], [6.54, -7.38], [5.48, -6.72]], colour: engraving, width: .8}
+  - {kind: shape, r: .75, centre: [27.96, -9.42], fill: engraving, line: none}
+  - {kind: shape, points: [[2.23, 26.82], [-5.85, 32.63], [-8.39, 35.71], [-10.24, 33.04], [-13.2, 31.66], [-17.05, 28.42], [-15.3, 26.11], [-15.78, 24.63], [-13.45, 22.67], [-11.97, 19.91], [-9.48, 18.33], [-7.87, 16.3], [-6.32, 15.78], [-5.5, 13.45], [-5.97, 11.9], [-3.58, 10.37], [-2.56, 7.33], [0.04, 4.34], [4.32, 3.73], [8.02, 6.17], [8.47, 9.08], [6.33, 11.47], [3.2, 11.73], [1.23, 9.93], [0.53, 7.97], [-0.18, 10.37], [0.07, 13.25], [1.42, 16.87], [1.25, 20.32], [-2.38, 23.66], [-6.36, 25.33], [-9.4, 26.47], [-5.74, 26.19], [-3.48, 27.09], [0.14, 24.28]], fill: relief, line: [engraving, .8]}
+  - {kind: line, through: [[0.53, 7.97], [1.75, 6.22], [3.8, 6.03], [5.64, 7.29], [5.76, 9.1], [4.51, 9.93], [3.12, 9.35], [3.08, 8.1]], colour: engraving, width: .8}
+  - {kind: shape, r: .75, centre: [-5.82, 28.92], fill: engraving, line: none}

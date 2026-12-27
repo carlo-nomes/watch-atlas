@@ -4,6 +4,7 @@ Input is a dict from a spec file (see README.md), output is a list of named SVG 
 Units are drawing units; "14.2mm" is converted with the spec's `mm`. Angles are degrees from 12, clockwise. Centre is 100,140.
 Nothing has a silent default: a missing or unknown key stops the build and says where."""
 import re
+from html import escape
 from math import sin,cos,pi,radians as D
 INK='#15171c'
 class SpecError(Exception):pass
@@ -41,6 +42,7 @@ class Node:
     def sub(s,k):return Node(s.raw(k),f'{s.where}.{k}',s.ctx)
     def subs(s,k):
         v=s.raw(k)
+        if v=='none':return []
         if not isinstance(v,list):raise SpecError(f'{s.where}.{k}: expected a list')
         return [Node(x,f'{s.where}.{k}[{i}]',s.ctx) for i,x in enumerate(v)]
     def line(s):
@@ -52,7 +54,7 @@ class Node:
         return s.ctx.colour(v[0],s.where+'.line'),s.ctx.num(v[1],s.where+'.line')
     def done(s):
         extra=set(s.d)-s.seen
-        if extra:raise SpecError(f'{s.where}: unknown key {", ".join(sorted(map(str,extra)))}')
+        if extra:raise SpecError(f'{s.where}: unknown key {", ".join(sorted(map(str,extra)))}'+(' (a text with a comma inside {} needs quotes)' if any(s.d[k] is None for k in extra) else ''))
 class Ctx:
     def __init__(s,mm,colours):s.mm,s.colours=mm,colours
     def num(s,v,where):
@@ -73,9 +75,9 @@ def bar(r0,r1,w,ends,off=0):
     h=w/2
     if ends=='square':return [(off-h,r0),(off-h,r1),(off+h,r1),(off+h,r0)]
     n=range(0,181,30);return [(off-h*cos(D(t)),r1-h+h*sin(D(t))) for t in n]+[(off+h*cos(D(t)),r0+h-h*sin(D(t))) for t in n]
-def roman(s,h,thick,thin,serif):
+def roman(s,h,thick,thin,serif,stretch=1):
     """strokes of one numeral, centred, as lists of (across, up)"""
-    k=h/7.8;adv={'I':3.1*k,'V':5.1*k,'X':5.3*k};x=-sum(adv[c] for c in s)/2;out=[]
+    k=h/7.8;hk=k;k=k*stretch;adv={'I':3.1*k,'V':5.1*k,'X':5.3*k};x=-sum(adv[c] for c in s)/2;out=[]
     H=h/2;t,u=thick/2,thin/2
     def st(x0,y0,x1,y1,w):out.append([(x0-w,y0),(x0+w,y0),(x1+w,y1),(x1-w,y1)])
     for c in s:
@@ -83,7 +85,7 @@ def roman(s,h,thick,thin,serif):
         if c=='I':st(m,H,m,-H,t);ends=[(m,H),(m,-H)]
         if c=='V':st(m-1.5*k,H,m+.02*k,-H,t);st(m+1.8*k,H,m+.05*k,-H,u);ends=[(m-1.5*k,H),(m+1.8*k,H)]
         if c=='X':st(m-1.5*k,H,m+1.5*k,-H,t);st(m+1.65*k,H,m-1.65*k,-H,u);ends=[(m-1.5*k,H),(m+1.65*k,H),(m-1.65*k,-H),(m+1.5*k,-H)]
-        for ex,ey in ends:out.append([(ex-serif/2,ey-.22*k),(ex+serif/2,ey-.22*k),(ex+serif/2,ey+.22*k),(ex-serif/2,ey+.22*k)])
+        for ex,ey in ends if serif else ():out.append([(ex-serif/2,ey-.22*hk),(ex+serif/2,ey-.22*hk),(ex+serif/2,ey+.22*hk),(ex-serif/2,ey+.22*hk)])
     return out
 def facing(how,a):
     """turn of a figure at angle a. out: tops outwards. in: tops inwards. upright: as you read it. readable: out, but turned round in the lower half"""
@@ -113,19 +115,20 @@ def mark(n,a,c=(0,0),label=None):
                 if t=='IV':t=n.pick('four','IV','IIII')
             n.seen.add('four')
             d=''
-            for q in roman(t,h,n.num('thick'),n.num('thin'),n.num('serif')):
+            for q in roman(t,h,n.num('thick'),n.num('thin'),n.num('serif'),n.num('stretch') if n.has('stretch') else 1):
                 d+='M'+'L'.join(f'{f(x+px*cos(D(turn))+py*sin(D(turn)))} {f(y+px*sin(D(turn))-py*cos(D(turn)))}' for px,py in q)+'Z'
             o=f'<path d="{d}" fill="{fill}"/>'
         else:
             size=h/CAP[style];fam='Times New Roman, Liberation Serif, serif' if style=='serif' else 'Arial, Helvetica, sans-serif'
             w=n.num('width')*(len(t)/2 if len(t)!=2 else 1)          # width of two figures
             bold=n.pick('weight','normal','bold');st=n.num('stroke')
-            o=f'<text x="{f(x)}" y="{f(y+h/2)}" font-family="{fam}" font-weight="{bold}" font-size="{f(size)}" text-anchor="middle" textLength="{f(w)}" lengthAdjust="spacingAndGlyphs" fill="{fill}"'+(f' stroke="{fill}" stroke-width="{f(st)}"' if st else '')+f' transform="rotate({f(turn)} {f(x)} {f(y)})">{t}</text>'
+            o=f'<text x="{f(x)}" y="{f(y+h/2)}" font-family="{fam}" font-weight="{bold}" font-size="{f(size)}" text-anchor="middle" textLength="{f(w)}" lengthAdjust="spacingAndGlyphs" fill="{fill}"'+(f' stroke="{fill}" stroke-width="{f(st)}"' if st else '')+f' transform="rotate({f(turn)} {f(x)} {f(y)})">{escape(t)}</text>'
     n.done();return o
 def marks(n,c=(0,0)):
+    own={}
     """a group of equal marks. count and first (first in degrees), or minutes: a list"""
     if n.has('minutes'):A=[(m*6,m) for m in n.nums('minutes')]
-    elif n.has('labels'):A=[(n.ctx.num(a,n.where),str(t)) for a,t in n.raw('labels')]            # [angle, text]
+    elif n.has('labels'):A=[(n.ctx.num(q[0],n.where),str(q[1])) for q in n.raw('labels')];own={i:n.ctx.num(q[2],n.where) for i,q in enumerate(n.raw('labels')) if len(q)>2}            # [angle, text] or [angle, text, distance]
     elif n.has('speeds'):A=[((21600/v)%360,f'{v:g}') for v in n.nums('speeds')]                  # tachymeter: 60 stands at 12
     else:
         k,a0=int(n.num('count')),n.num('first');skip=[round(x,3) for x in n.nums('skip')] if n.has('skip') else []
@@ -136,7 +139,7 @@ def marks(n,c=(0,0)):
         q=Node(rest,n.where,n.ctx);q.raw('shape'),q.raw('ends');q.line();r0,r1,w,fill=q.num('from'),q.num('to'),q.num('width'),q.colour('fill');q.done()
         d=''.join(f'M{f(P(r0,a,c)[0])} {f(P(r0,a,c)[1])}L{f(P(r1,a,c)[0])} {f(P(r1,a,c)[1])}' for a,_ in A)
         return f'<path d="{d}" fill="none" stroke="{fill}" stroke-width="{f(w)}" stroke-linecap="butt"/>'
-    for a,i in A:out+=mark(Node(rest,n.where,n.ctx),a,c,label=f'{i:g}' if n.has('minutes') else i if isinstance(i,str) else i or 12)
+    for j,(a,i) in enumerate(A):out+=mark(Node({**rest,'at':own[j]} if j in own else rest,n.where,n.ctx),a,c,label=f'{i:g}' if n.has('minutes') else i if isinstance(i,str) else i or 12)
     return out
 
 # ---------------- outlines ----------------
@@ -146,7 +149,15 @@ def rounded_box(w,h,r,m=10):
     r=min(r,w/2,h/2);o=[]
     for x,y,a in((w/2-r,-h/2+r,0),(w/2-r,h/2-r,90),(-w/2+r,h/2-r,180),(-w/2+r,-h/2+r,270)):o+=[(x+r*sin(D(a+90*i/m)),y-r*cos(D(a+90*i/m))) for i in range(m+1)]
     return o
-def outline(n,m=96):
+def figure_width(t,w,h,where):
+    """browsers stretch figures to the given width: a width meant for two figures makes one figure twice too wide"""
+    if str(t).isdigit() and w and h and not .4<w/len(str(t))/h<1.15:raise SpecError(f'{where}: {t} is {w} wide and {h} high, so each figure would be stretched. A normal figure is about {h*.78:.1f} wide here')
+def fine(P,step=2.):
+    """extra points on long straight sides, so that corners stay where they are when an outline is spread evenly"""
+    o=[]
+    for (a,b),(c,d) in zip(P,P[1:]+P[:1]):k=max(1,int(((c-a)**2+(d-b)**2)**.5/step));o+=[(a+(c-a)*i/k,b+(d-b)*i/k) for i in range(k)]
+    return o
+def outline(n,m=96,dense=True):
     """r (round) | width, height, corner | corners with bulge (one reach for all sides, or one for each) and soft | points"""
     if n.has('r'):r=n.num('r');return [(r*sin(2*pi*i/m),-r*cos(2*pi*i/m)) for i in range(m)]
     if n.has('width'):return rounded_box(n.num('width'),n.num('height'),n.num('corner'))
@@ -158,18 +169,18 @@ def outline(n,m=96):
         if n.has('soft'):
             from shapely.geometry import Polygon
             s=n.num('soft');o=list(Polygon(o).buffer(-s,quad_segs=8).buffer(s,quad_segs=8).exterior.coords)[:-1]
-        return o
+        return fine(o) if dense and None in B else o
     if n.has('points'):
         o=[(n.ctx.num(a,n.where),n.ctx.num(b,n.where)) for a,b in n.raw('points')]
-        return smooth(o+o[:1])[:-1] if n.has('curved') else o
+        return smooth(o+o[:1])[:-1] if n.has('curved') else fine(o) if dense else o
     raise SpecError(f'{n.where}: give the outline: r, or width, height and corner, or corners and bulge, or points')
 def area(n,fill=None,line=None):
     """the outline as a filled shape. fade: another colour at the edge"""
-    L=n.line() if line is None else line;c=n.colour('fill') if fill is None else fill;pre=''
+    L=n.line() if line is None else line;c=('none' if n.raw('fill')=='none' else n.colour('fill')) if fill is None else fill;pre=''
     if n.has('fade'):
         i=f'f{n.ctx.watch}-'+re.sub(r'\W+','-',n.where);pre=f'<defs><radialGradient id="{i}" gradientUnits="userSpaceOnUse" cx="100" cy="140" r="{f(max((x*x+y*y)**.5 for x,y in outline(n)))}"><stop offset=".35" stop-color="{c}"/><stop offset="1" stop-color="{n.colour("fade")}"/></radialGradient></defs>';c=f'url(#{i})'
     if n.has('r'):return pre+disc(n.num('r'),c,*L)
-    return pre+poly([(100+x,140+y) for x,y in outline(n)],c,*L)
+    return pre+poly([(100+x,140+y) for x,y in outline(n,dense=False)],c,*L)
 def pattern(n):
     """lines within an outline: squares, stripes, waves, rings, rays. Cut off exactly at the edge"""
     from shapely.geometry import LineString,Polygon,MultiLineString
