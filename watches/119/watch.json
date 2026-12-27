@@ -32,13 +32,13 @@
    "name": "Case",
    "text": "Round steel case, 39 mm wide and 11.9 mm thick. The tops are brushed and the upright sides are polished, with a sharp polished facet along the edge of each lug.",
    "at": [
-    39.5,
-    186
+    45,
+    196
    ]
   },
   {
    "name": "Lugs",
-   "text": "Four straight lugs that narrow towards the tip and bend down towards the wrist. They stand 20 mm apart and measure 47.75 mm from tip to tip.",
+   "text": "Four straight lugs that narrow towards the tip, with rounded corners, and bend down towards the wrist. They stand 20 mm apart. Published measurements give 47.5 to 47.75 mm from tip to tip.",
    "at": [
     57,
     60
@@ -316,7 +316,8 @@
    "The exact place of each word on the back is read from an angled photo.",
    "No source states that reference 79030N has ended.",
    "The euro price is a rough figure from the 2018 list price in Swiss francs.",
-   "Corrections made after the second reading were not checked by a third person."
+   "Corrections made after the second reading were not checked by a third person.",
+   "Length over the lugs: two straight photos give about 46.6 mm, two published measurements 47.5 and 47.75 mm. The drawing uses 47.1 mm, in between."
   ]
  }
 }

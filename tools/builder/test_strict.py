@@ -2,7 +2,7 @@
 import os,sys,copy;H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 from build import load,build
 from parts import SpecError
-S=load(H+'/tests/119.yaml');S7=load(H+'/tests/107.yaml')
+FULL=load(H+'/../../watches/119/spec.yaml');S={k:v for k,v in FULL.items() if k in('watch','mm','colours','ring','track','markers','hands')};S7=load(H+'/tests/107.yaml')
 def drop(p):
     def g(s):
         for k in p[:-1]:s=s[k]
@@ -15,7 +15,9 @@ def put(p,v):
     return g
 CASES=[(S,drop(['hands','minute','length']),'hands.minute.length'),(S,drop(['hands','from']),'hands.from'),(S,drop(['hands','minute','tail']),'hands.minute.tail'),(S,drop(['ring','edge']),'ring.edge'),(S,drop(['ring','screws']),'ring.screws'),
  (S,drop(['markers','each','line']),'markers.1.line'),(S,put(['hands','minute','shape'],'feather'),'New shape'),(S,put(['hands','minute','widht'],3),'unknown key widht'),(S,put(['hands','minute','fill'],'gold'),"colour 'gold'"),
- (S,put(['hands','order'],['hour','minute']),'leaves out second'),(S7,put(['ring','screws','slot'],[1,2]),'one angle for each screw'),(S,put(['crown'],{}),'unknown part crown')]
+ (S,put(['hands','order'],['hour','minute']),'leaves out second'),(S7,put(['ring','screws','slot'],[1,2]),'one angle for each screw'),(S,put(['crown'],{}),'unknown part crown'),
+ (FULL,put(['band','start'],89),'space of about'),(FULL,put(['band','half'],[[56,41],[150,31]]),'wider'),(FULL,put(['band','sheen'],1),'unknown key sheen'),(FULL,drop(['band','curve']),'band.curve'),(FULL,drop(['crowns',0,'z']),'crowns[0].z'),
+ (FULL,drop(['heights']),'heights is missing'),(FULL,put(['case','sides'],[[0,73],[30,68],[20,71]]),'run outwards'),(FULL,put(['band','gap'],6),'but the drawing has')]
 bad=0
 for s,g,want in CASES:
     s=copy.deepcopy(s);g(s)

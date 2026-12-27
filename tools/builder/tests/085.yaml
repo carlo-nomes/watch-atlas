@@ -1,6 +1,0 @@
-# The gold Black Bay 58 is the same watch in other colours: only colours and the source differ.
-like: 119
-watch: 85
-colours: {steel: '#d2ac5c', insert: '#2f4a3a', print: '#c9cbb8', lume: '#f4eed8', pip: '#ecd6bd', pearl: '#f6f1e2', pearl_rim: ink, rim: '#d2ac5c', hub: '#e6c985', hub_line: '#b08a3f', ring_print: '#ecd6bd', hours: '#d2ac5c'}
-hands:
-  second: {fill: hub}

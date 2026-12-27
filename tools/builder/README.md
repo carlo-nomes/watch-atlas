@@ -1,9 +1,12 @@
 # Watch builder
 
-Draws shared parts from a file with measurements. So far: **ring, track, markers, hands**. Case, lugs, crown, band, dial base, small dials, windows, text and back still come from `draw.py` and `model.py`.
+Draws shared parts from a file with measurements. One file, `watches/NNN/spec.yaml`, gives the front AND the side, top, bottom and turned views. Done: **ring, track, markers, hands, dial discs, case, lugs, crown, buttons, band**. Small dials, date windows, lettering and dial patterns go in `custom` for now; the back is drawn in `model.py`.
+
+Examples: `watches/119` (steel, full spec), `watches/085` (the same watch in gold: only what differs), `tests/102full.yaml` (round case, separate lugs, leather), `tests/107full.yaml` (no lugs, angular ring, six-sided crown).
 
 ```
-python3 tools/builder/build.py tools/builder/tests/119.yaml out.svg
+python3 watches/119/model.py           # front, back and sheet of a watch with a spec
+python3 tools/builder/build.py watches/119/spec.yaml out.svg   # the front only
 python3 tools/builder/test.py          # four watches against their checked drawings, limit 1 unit
 python3 tools/builder/test_strict.py   # incomplete input must be refused
 python3 tools/builder/specimen.py out.png
@@ -25,6 +28,13 @@ python3 tools/builder/specimen.py out.png
 - **markers:** `each` for the ordinary hour, `except` for the others. `double` gives two bars, `none` leaves the hour empty.
 - **hands:** `time` sets the angles, so hour and minute hand always agree. Shapes: baton, pencil, dauphine, sword, leaf, points. `extras` adds a lozenge or disc, `neck` a thin start, `strip` the glowing part.
 - **mark shapes** (scale, track, markers): bar, dot, triangle, numeral, points. Numerals: sans, serif or roman; `facing` out, in, upright or readable.
+
+- **case:** `kind: flanks` (sides run into the lugs), `lugs` (round case, separate lugs) or `ends` (no lugs). `sides` = half width at each distance from the centre, `top` and `below` = height at each distance, so the lugs bend down in the side view.
+- **crowns:** one entry for the crown and for every button: `angle`, height `z`, `profile` from the case outwards; `round`, `six-sided` or `block`. `start` moves it off the line through the centre.
+- **guards:** fixed pieces beside the crown, with their own outline.
+- **band:** `links` (steps, rows, joints, rivets, studs), `leather`, `rubber`, `fabric`. `joins` says how it is fixed. The builder refuses a band that is wider than the space between the lugs, and a space between band and case that is not given as a measured `gap`. Leather has a grain and no sheen.
+- **heights:** ring, dial and glass in the side views.
+- **custom:** own SVG after a part, lying on the `dial`, the `ring` or the `slope` of the ring. For everything that makes a watch special and is not a part yet.
 
 ## Photo overlay
 

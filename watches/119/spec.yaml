@@ -1,0 +1,112 @@
+# Tudor Black Bay 58, steel. Numbers measured on the maker's straight press photo of 2018 (watches/119).
+# Read by model.py through tools/builder. Change numbers here, never in front.svg.
+watch: 119
+mm: 3.74
+colours: {steel: '#d6d9db', insert: '#1c1d20', print: '#cfa869', ring_print: '#cfa869', hours: '#cfa869', print_dark: '#a9843f', lume: '#f1e9cc', pip: '#b3262b', pearl: '#f3efe2', pearl_rim: '#cfa869', rim: '#cfa869', hub: '#cfa869', hub_line: '#a9843f', metal: '#b7bbbe', metal_side: '#d6d9db', metal_dark: '#8e9396', groove: '#666b70', glass: '#63676b', dial: '#17181a'}
+ring:
+  from: maker's press photo 2018
+  layers:
+  - {r: 73.7, fill: steel, line: [ink, 1.3]}
+  - {r: 71.4, fill: insert, line: [ink, .5]}
+  edge: {count: 150, from: 71.6, to: 73.4, width: .5, fill: ink}
+  scale:
+  - {minutes: [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14], shape: bar, ends: square, from: 60.9, to: 65.5, width: 1, fill: ring_print, line: none}
+  - {minutes: [5, 15, 25, 35, 45, 55], shape: bar, ends: square, from: 60.9, to: 71.1, width: 2.8, fill: ring_print, line: none}
+  - {minutes: [10, 20, 30, 40, 50], shape: numeral, style: sans, at: 66, height: 9.8, width: 13.2, weight: normal, stroke: .35, facing: out, fill: ring_print}
+  - {minutes: [0], shape: triangle, base: 70.8, tip: 61.2, width: 13.4, fill: pip, line: none}
+  - {minutes: [0], shape: dot, at: 67.6, size: 3, fill: pearl, line: [pearl_rim, 1]}
+  screws: none
+track:
+  from: maker's press photo 2018
+  circles:
+  - {r: 50.6, line: [print, .5]}
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 46.6, to: 50.6, width: .55, fill: print, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 46.6, to: 50.6, width: 1.7, fill: hours, line: none}
+markers:
+  from: maker's press photo 2018
+  each: {shape: dot, at: 39.9, size: 3.9, fill: lume, line: [rim, .8]}
+  except:
+    12: {shape: triangle, base: 43.6, tip: 26.2, width: 10.4, fill: lume, line: [rim, .8]}
+    3: &bar {shape: bar, ends: square, from: 30.2, to: 44.1, width: 4.4, fill: lume, line: [rim, .8]}
+    6: *bar
+    9: *bar
+hands:
+  from: maker's press photo 2018
+  time: 10:09
+  seconds: 37
+  order: [second, hour, minute]
+  second:
+    shape: points
+    curved: false
+    points: [[-16.4, .75], [0, .6], [30, .45], [49, .25]]
+    fill: print
+    line: none
+    extras:
+    - {shape: lozenge, from: 30, to: 36.4, width: 5.8, fill: lume, line: [rim, .8]}
+  hour: {shape: points, curved: false, points: [[0, 2.1], [17.8, 2.1], [23.3, 8.4], [29.4, 2.2], [32.3, 2.2], [33.5, 0]], fill: lume, line: [rim, 1.1]}
+  minute: {shape: pencil, length: 49.9, shoulder: 45.6, width: 3.3, base_width: 4.2, tail: 0, fill: lume, line: [rim, 1.1]}
+  hub:
+  - {r: 4.8, fill: hub, line: [ink, .7]}
+  - {r: 2.9, fill: hub, line: [hub_line, .6]}
+  - {r: .8, fill: ink, line: none}
+dial:
+  from: maker's press photo 2018
+  layers:
+  - {r: 59.4, fill: glass, line: [ink, 1]}
+  - {r: 55, fill: dial, line: [ink, .9]}
+case:
+  from: outline on two straight photos (press photo 2018, Tudor's photo of the gold version); length between those photos and two published measurements
+  kind: flanks
+  fill: {top: metal, side: metal_side, under: metal_dark}
+  line: [ink, 2]
+  curved: true
+  sides: [[0, 73.7], [10, 73.2], [20, 71.2], [28.3, 68.3], [40.4, 63.4], [50.6, 59.8], [58.7, 56.9], [65.8, 54.1], [75, 50.5], [79.5, 48.4], [82.5, 47.1], [84.8, 45.4], [86.6, 43], [87.7, 40]]
+  lug_gap: 75
+  lug_root: 50
+  tip_width: 75
+  top: [[0, 25.5], [35, 25.5], [56, 23.6], [74, 17.6], [87.7, 9]]
+  below: [[0, 6], [30, 6], [50, 4.4], [70, .6], [87.7, -3.6]]
+  middle: {r: 71, low: 6, high: 25.5}
+  back: {r: 62, profile: [[-9, 0], [-3, 1.2], [0, 3.4], [0, 7]], fill: metal_side}
+  facets:
+  - {points: [[84, 43.6], [62, 53], [40.5, 60.6]], line: [metal_side, 1.5]}
+  studs: none
+crowns:
+- from: press photo 2018 and a dealer photo of the side
+  angle: 90
+  z: 16
+  shape: round
+  profile: [[70, 6.3], [74.4, 6.3], [74.4, 12.7], [85.9, 12.7], [86.9, 11.7]]
+  ridges: {count: 26, inner: 74.4, outer: 85.9, width: .8}
+  cap_ring: .74
+  fill: metal_side
+  cap: metal_side
+band:
+  from: press photo 2018
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: metal, edge: metal_dark, lining: none}
+  line: [ink, 1.6]
+  thickness: 9.5
+  curve: [[57, 21.5], [66, 19], [76, 15], [86, 10], [96, 4], [106, -3.5], [116, -13], [128, -27]]
+  half: [[56, 37.5], [86.5, 37.5], [86.51, 35.6], [112.5, 35.6], [112.51, 33.3], [138.5, 33.3], [138.51, 31.4], [150, 31.4]]
+  steps: [[138.5, 164.5, 31.4], [112.5, 138.5, 33.3], [86.5, 112.5, 35.6]]
+  rows:
+  - {x0: -37.5, x1: 37.5, d0: 60, d1: 86.5, joints: none, mirror: false, fill: metal, line: [ink, 1.6]}
+  - {x0: -16.8, x1: 16.8, d0: 60, d1: 150, joints: [83, 102, 128], mirror: false, fill: metal_side, line: [ink, 1.3]}
+  joints: none
+  studs: none
+  rivets: {at: [91.8, 107.2, 117.8, 133.2, 143.8], r: 1.7, out: .5, fill: metal_side, line: [ink, .9]}
+heights:
+  from: dealer photos of both sides, two angled press photos
+  ring: {r: 73.6, profile: [[-1.4, 25], [0, 26.4], [0, 33], [-1.8, 35]], teeth: 120, fill: metal_side, cap: insert, face: 35}
+  dial: 34.6
+  glass: {r: 59.4, profile: [[0, 35], [-.3, 39], [-2, 42], [-8, 44], [-20, 44.5]]}
+custom:
+- after: markers
+  z: dial
+  from: press photo 2018
+  svg: '<rect x="97.7" y="117.6" width="4.6" height="2.6" rx="1.2" fill="#a9843f" /><rect x="89.9" y="124.3" width="20.2" height="2.6" rx="1.3" fill="#a9843f" /><text x="100" y="130.6" font-size="3.1" font-weight="bold" textLength="13.6" lengthAdjust="spacingAndGlyphs" fill="#cfa869">GENEVE</text><text x="100" y="157.8" font-size="3.4" font-weight="bold" textLength="20.6" lengthAdjust="spacingAndGlyphs" fill="#cfa869">200m : 660ft</text><text x="100" y="161.7" font-size="3.1" font-weight="bold" textLength="28.6" lengthAdjust="spacingAndGlyphs" fill="#cfa869">CHRONOMETER</text><text x="100" y="165.5" font-size="3.1" font-weight="bold" textLength="40.2" lengthAdjust="spacingAndGlyphs" fill="#cfa869">OFFICIALLY CERTIFIED</text><path d="M92.2 192.22A52.8 52.8 0 0 0 98.16 192.77" fill="none" stroke="#a9843f" stroke-width="1" stroke-linecap="round" /><path d="M101.84 192.77A52.8 52.8 0 0 0 107.8 192.22" fill="none" stroke="#a9843f" stroke-width="1" stroke-linecap="round" />'

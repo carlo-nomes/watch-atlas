@@ -57,7 +57,8 @@ class Ctx:
         if isinstance(v,bool):raise SpecError(f'{where}: {v!r} is not a number')
         if isinstance(v,(int,float)):return float(v)
         if isinstance(v,str) and v.endswith('mm'):return float(v[:-2])*s.mm
-        raise SpecError(f'{where}: {v!r} is not a number')
+        try:return float(v)                       # -.3 reads as text in yaml
+        except (TypeError,ValueError):raise SpecError(f'{where}: {v!r} is not a number') from None
     def colour(s,v,where):
         if isinstance(v,str) and v.startswith('#'):return v
         if v=='ink':return INK

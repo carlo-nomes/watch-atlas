@@ -46,3 +46,7 @@ If the title names a reference, `year` is the start of that reference.
 ## Overlay before the second reader
 
 Before a front goes to the second reader, lay it over at least one straight photo with `tools/builder/overlay.py` (see `tools/builder/README.md`). Correct what is really wrong, and write what stays different, and why, in `review.open`.
+
+## Drawing with the builder
+
+New watches start from `spec.yaml` (copy the nearest example named in `tools/builder/README.md`), with a short `model.py` like the one in `watches/119`. Every part names the photo its numbers come from. Use `like:` only when a photo shows that the parts really are the same: the gold Black Bay shares its case with the steel one, but not its bracelet.

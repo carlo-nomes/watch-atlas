@@ -1,0 +1,60 @@
+"""A whole watch from its spec: front.svg, back.svg (own drawing for the back), sheet and turn parts.
+In watches/NNN/model.py:   from watch import *; parts=make(__file__)   and under __main__: finish(__file__,parts,back='...svg around 0,0...')"""
+import os,sys;H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
+from build import load,build,svg
+from body import *
+from parts import SpecError
+def make(file,spec=None):
+    folder=os.path.dirname(os.path.abspath(file));n=os.path.basename(folder);S=load(spec or folder+'/spec.yaml');O=build(S);out=svg([g for k in O for g in O[k]]);open(folder+'/front.svg','w').write(out);return solids(kit.Front(folder+'/front.svg'),dict(build.solid),S)
+def solids(F,B,S):
+    ids=lambda *k:[i for i,e in enumerate(F.kids) if any((e.get('data-part') or '')==p or (e.get('data-part') or '').startswith(p+'-') for p in k)]
+    C,H=B['case'],B['heights'];P=C.finish(F)+B['knobs'];H.raw('from')
+    if H.raw('ring')!='none':
+        q=H.sub('ring')
+        if q.has('low'):P+=angular(q,S)                                  # a ring with corners: its outline comes from the ring layers
+        else:t=q.raw('teeth');P.append(body(circle(q.num('r')),pairs(q,'profile'),q.colour('fill'),knurl=0 if t=='none' else int(t),cap=q.colour('cap'),layer=1))
+        z=q.num('face')
+        slope=[i for i,e in enumerate(F.kids) if e.get('data-z')=='slope']
+        if slope:                                                       # artwork that lies on the sloping ring
+            r=q.num('r');pr=sorted((r+a,b) for a,b in pairs(q,'profile'));P.append(lay(F,slope,lambda x,y:plinr(pr,hypot(x,y)),(0,0,20),layer=1,bias=250))
+        q.done();P.append(fl(F,[i for i in ids('ring') if i not in slope],z,0))
+    z=H.num('dial');faces=[i for i,e in enumerate(F.kids) if e.get('data-z')!='slope' and i not in ids('band','case','lug','crown','guard','ring')]
+    P.append(fl(F,faces,z,1))
+    if H.raw('glass')!='none':
+        q=H.sub('glass');r,p=q.num('r'),pairs(q,'profile');q.done();P.append(body(circle(r),p,GL,s=1.2,layer=1,views=SIDES,bias=5))
+        if p[-1][1]-p[0][1]>4:P.append(clear(r-.2,p[:-1]))             # a high glass also shows in the turned views
+    H.done();return P+B['band'].parts(F)
+def angular(q,S):
+    L=[l for l in S['ring']['layers'] if 'corners' in l]
+    if len(L)<2:raise SpecError('heights.ring.low needs two ring layers with corners: the outer edge and the flat top')
+    def out(l,m=8):
+        C=[tuple(map(float,p)) for p in l['corners']];o=[]
+        for a,b in zip(C,C[1:]+C[:1]):
+            c=((a[0]+b[0])/2,(a[1]+b[1])/2);r=hypot(*c);k=1 if l['bulge']=='none' else (2*l['bulge']-r)/r;c=(c[0]*k,c[1]*k)
+            o+=[tuple((1-t)**2*a[j]+2*t*(1-t)*c[j]+t*t*b[j] for j in(0,1)) for t in(i/m for i in range(m))]
+        return C,o
+    (Ca,A),(Cb,B)=out(L[0]),out(L[1]);lo,sh,hi=q.num('low'),q.num('shoulder'),q.num('face');side,edge=q.colour('fill'),q.colour('edge')
+    def ex(V):                                                          # the corner lines
+        o=''
+        for (x,y),(u,v) in zip(Ca,Cb):
+            r=hypot(x,y);d=(x/r,y/r,0);e=(x/r,y/r,.9 if V.v[2]>.01 else 0)
+            o+=lines([((x,y,lo),(x,y,sh),d),((x,y,sh),(u,v,hi),e)],V,1)
+        return o
+    seam=[(x*.97,y*.97) for x,y in A]
+    return [solid([(seam,lo-2.5),(seam,lo)],'#26282c',None,1.2,layer=1,at=(0,0,0)),solid([(A,lo),(A,sh),(B,hi)],edge,side,1.7,layer=1,at=(0,0,10),extra=ex)]
+def plinr(p,r):
+    if r<=p[0][0]:return p[0][1]
+    for (a,u),(b,v) in zip(p,p[1:]):
+        if a<=r<=b and b>a:return u+(v-u)*(r-a)/(b-a)
+    return p[-1][1]
+def fl(F,ids,z,o=0):p=flat(F,ids,z);p.bias=300+100*o;return p
+def clear(R,prof,fill='#d9e6ec'):
+    def fn(V):
+        Q=[Polygon([V.pr(x,y,z) for x,y in circle(R+d,72)]) for d,z in prof];U=Q[0]
+        for a,b in zip(Q,Q[1:]):U=unary_union([U,a.union(b).convex_hull])
+        return geom(U,fill,1.1)
+    p=free(fn,(0,0,prof[-1][1]),TURN,120);p.layer=1;return p
+def finish(file,parts,back,before=''):
+    n=int(os.path.basename(os.path.dirname(os.path.abspath(file))));F=kit.Front(f'{n:03d}/front.svg')
+    m=[i for i,e in enumerate(F.kids) if (e.get('data-part') or '').split('-')[0] in(('case','lug','crown','guard') if before else ('band','case','lug','crown','guard')) and e.get('data-part') not in('case-facet','case-ends')]
+    write_back(n,m,back,F,before=before);kit.sheet(n,parts)

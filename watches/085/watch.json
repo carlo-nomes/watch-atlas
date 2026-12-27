@@ -29,10 +29,10 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, matt yellow gold, with long lugs that slope inwards. No guards beside the crown.",
+   "text": "Round, matt yellow gold, with long lugs that slope inwards and have rounded corners. No guards beside the crown.",
    "at": [
-    150,
-    210
+    147,
+    208
    ]
   },
   {
@@ -135,7 +135,7 @@
   },
   {
    "name": "Band",
-   "text": "Gold bracelet with three rows. The middle row is about twice as wide as the side rows.",
+   "text": "Gold bracelet with three rows that narrows evenly towards the clasp. The middle row is clearly wider than the side rows. There are no rivet heads.",
    "at": [
     100,
     25
@@ -270,13 +270,15 @@
   }
  ],
  "review": {
-  "front": "Checked against photos, no change.",
+  "front": "Drawn again on 27 December 2026 with the sizes of the steel version and laid over the maker’s straight photo: ring, dial, hands, case outline and bracelet.",
   "views": "Checked against the earlier photos, no change. The see-through back is confirmed by two sources.",
   "facts": "Size, thickness, water resistance, calibre and glass checked on the 1916 Company page. Gold, finish, screw-down crown and open back checked on Professional Watches. History checked on Wikipedia. Photo licence checked on Commons. Bracelet version, its reference, thickness and price checked on the Tudor page. Its 2024 launch checked on SJX.",
   "by": "care pass",
   "date": "2026-12-26",
   "open": [
-   "In December 2026 the ring print, minute track, markers and hands were redrawn with the sizes measured on the steel version, which has the same dial, and laid over the maker’s photo of this watch. The lettering was only scaled along and not measured."
+   "Length over the lugs: two straight photos give about 46.6 mm, two published measurements 47.5 and 47.75 mm. The drawing uses 47.1 mm, in between.",
+   "In December 2026 this watch was drawn again with the sizes of the steel version, which has the same case and dial, and laid over the maker’s straight photo. Bracelet measured on that photo. Lettering only scaled along, not measured.",
+   "Layer heights come from angled photos and the listed 12.6 mm."
   ],
   "notes": [
    "Settled by the owner on 26 December 2026: Family left empty. A candidate is the Tudor Submariner (39), which the Black Bay reinterprets.",
