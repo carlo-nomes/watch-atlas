@@ -1,0 +1,77 @@
+{
+ "version": "Series 2 Edition 3 number 4, white gold, 38 mm, brown crocodile strap",
+ "front": [
+  {
+   "page": "https://www.acollectedman.com/products/roger-smith-series-2-nr-1",
+   "image": "https://www.acollectedman.com/cdn/shop/products/Roger_W_Smith_Series_2_watch_A_Collected_Man26.jpg?v=1684232099",
+   "note": "Straight, large, white ground: white gold Series 2 Nr 1 on a black strap, dial looks the same. Use for proportions"
+  },
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/209931",
+   "image": "https://dist.phillips.com/auction-assets/HK080624/209931_001.jpg",
+   "note": "The exact watch, turned slightly so the crown side shows"
+  },
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/HK080222/845?utm_id=HK080222",
+   "image": "https://dist.phillips.com/auction-assets/HK080222/175573_001.jpg",
+   "note": "Pink gold, 40 mm, almost straight, very sharp: good for the pattern and the dots"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/209931",
+   "image": "https://dist.phillips.com/auction-assets/HK080624/209931_003.jpg",
+   "note": "The exact watch, tilted"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/209931",
+   "image": "https://dist.phillips.com/auction-assets/HK080624/209931_004.jpg",
+   "note": "The exact watch, crown side, slightly from above"
+  },
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/209931",
+   "image": "https://dist.phillips.com/auction-assets/HK080624/209931_005.jpg",
+   "note": "The exact watch, 9 o'clock side, slightly from above"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/189632",
+   "image": "https://dist.phillips.com/auction-assets/CH080223/189632_001.jpg",
+   "note": "Pink gold Edition 2, close view of the woven pattern"
+  },
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/189632",
+   "image": "https://dist.phillips.com/auction-assets/CH080223/189632_002.jpg",
+   "note": "Pink gold Edition 2, angled"
+  },
+  {
+   "page": "https://www.phillips.com/detail/roger-smith/209931",
+   "image": "https://dist.phillips.com/auction-assets/HK080624/209931_002.jpg",
+   "note": "The printed specification and the watch, small"
+  }
+ ],
+ "colours": {
+  "case": "#c4bbb4",
+  "dial_centre": "#e4e2da",
+  "hour_ring": "#d5d3cc",
+  "numerals": "#1c1b1d",
+  "hands": "#252a5a",
+  "strap": "#5c2a20",
+  "plate_back": "#d3a044"
+ },
+ "measures": {
+  "width_mm": 38,
+  "pixels_in_960_view": "in the A Collected Man photo: case 218 to 727 = 38 mm if that watch is also 38; dial centre 474,474; seconds dial centre 475,597 radius 93; gauge pin 452,400; scale from 328,430 to 398,518",
+  "counts": "28 jewels, 6 back screws, 11 numerals, 60 minute dots"
+ },
+ "watch_out": [
+  "The numerals fan out with their feet to the centre, so V looks like an upside-down V.",
+  "Gold versions have hands in the colour of the case. The white gold one has blue hands.",
+  "The Open Dial version has loose blue numerals and no silver plate.",
+  "The gauge starts at a pin above the centre, not at the centre.",
+  "A dot marks each minute. There are no strokes."
+ ]
+}

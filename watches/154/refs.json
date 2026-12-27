@@ -1,0 +1,81 @@
+{
+ "version": "Pink gold, movement number 8, tan nubuck strap",
+ "front": [
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_022.jpg",
+   "note": "The exact watch, held in the hand: dial almost flat to the camera, whole watch turned about 10 degrees clockwise"
+  },
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_001.jpg",
+   "note": "The exact watch, large, upright, turned slightly so the crown side shows"
+  },
+  {
+   "page": "https://www.acollectedman.com/products/duality-platinum",
+   "image": "https://www.acollectedman.com/cdn/shop/products/Philippe_Dufour_Duality_watch_A_Collected_Man3.jpg?v=1690968928",
+   "note": "Platinum, on a wrist, almost straight: good for proportions"
+  },
+  {
+   "page": "https://phillips.com/detail/philippe-dufour/NY080117/47",
+   "image": "https://dist.phillips.com/auction-assets/NY080117/47_001.jpg",
+   "note": "Platinum number 00, turned about 10 degrees"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_004.jpg",
+   "note": "The exact watch, tilted, sharp"
+  },
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_005.jpg",
+   "note": "Close-up of the movement, straight"
+  },
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_021.jpg",
+   "note": "Whole back on the strap, tilted"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_002.jpg",
+   "note": "Angled, crown side with the layers of the case"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_020.jpg",
+   "note": "Angled from above"
+  },
+  {
+   "page": "https://www.phillips.com/detail/philippe-dufour/154407",
+   "image": "https://dist.phillips.com/auction-assets/CH080221/190_003.jpg",
+   "note": "Small, with the certificate"
+  }
+ ],
+ "colours": {
+  "case": "#d9a882",
+  "dial": "#d2d3d3",
+  "markers": "#c98d64",
+  "hands": "#d09a74",
+  "track": "#22252a",
+  "strap": "#a85a1c"
+ },
+ "measures": {
+  "width_mm": 34,
+  "pixels_in_960_view": "in 190_001: dial centre 450,493; railway circle about 140 wide each way by 154 high; seconds dial centre 352,606, radius about 68",
+  "counts": "40 jewels, 4 numerals, 6 wedges"
+ },
+ "watch_out": [
+  "The seconds dial is at 8, not 6 or 7:30. Its centre lies on the lower left.",
+  "The 6 is a full numeral, unlike on the Simplicity.",
+  "The wedges point inwards.",
+  "Number 10 has a brushed platinum case and a grey dial: a different look.",
+  "The seconds dial covers part of the railway circle."
+ ]
+}

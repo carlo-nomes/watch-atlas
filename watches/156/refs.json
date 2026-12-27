@@ -1,0 +1,73 @@
+{
+ "version": "RRCC01, pink gold, black enamel dial, number 20, brown leather strap",
+ "front": [
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/181473",
+   "image": "https://dist.phillips.com/auction-assets/HK080123/181473_001.jpg",
+   "note": "The exact watch, almost straight, very sharp. Use this one"
+  },
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/200128",
+   "image": "https://dist.phillips.com/auction-assets/CH080224/200128_001.jpg",
+   "note": "Platinum with a white dial, turned slightly: the blue print shows the line and the tracks very clearly"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/181473",
+   "image": "https://dist.phillips.com/auction-assets/HK080123/181473_004.jpg",
+   "note": "The exact watch, upright and nearly straight"
+  },
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/181473",
+   "image": "https://dist.phillips.com/auction-assets/HK080123/181473_003.jpg",
+   "note": "The exact watch, tilted"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/181473",
+   "image": "https://dist.phillips.com/auction-assets/HK080123/181473_005.jpg",
+   "note": "The exact watch, crown side, slightly from above"
+  },
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/181473",
+   "image": "https://dist.phillips.com/auction-assets/HK080123/181473_006.jpg",
+   "note": "The exact watch, 9 o'clock side, slightly from above"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/200128",
+   "image": "https://dist.phillips.com/auction-assets/CH080224/200128_002.jpg",
+   "note": "Platinum, angled, lugs and crown"
+  },
+  {
+   "page": "https://www.phillips.com/detail/rexhep-rexhepi/181473",
+   "image": "https://dist.phillips.com/auction-assets/HK080123/181473_002.jpg",
+   "note": "Small, with the certificate"
+  }
+ ],
+ "colours": {
+  "case": "#dcaa88",
+  "dial": "#0a0a0b",
+  "print": "#c8935f",
+  "hands": "#b98d78",
+  "strap": "#4a2a24",
+  "lining": "#a51f3a",
+  "bridges_back": "#c9cacb"
+ },
+ "measures": {
+  "width_mm": 38,
+  "thickness_mm": 8,
+  "pixels_in_960_view": "in 181473_001: case 165 to 792 = 38 mm; dial centre 471,493; outer track radius about 256; seconds dial centre 472,627 radius 111; crown 790 to 836 by 447 to 545",
+  "counts": "19 jewels, 5 numerals"
+ },
+ "watch_out": [
+  "The second model (Contemporain II) has a different dial and movement. Do not use its photos.",
+  "There is no VI: the seconds dial takes its place.",
+  "The line is not a closed ring. It stops at the seconds dial.",
+  "The platinum version has blue print and grey hands.",
+  "The numerals fan out, so VIII and IIII stand with their feet to the centre."
+ ]
+}

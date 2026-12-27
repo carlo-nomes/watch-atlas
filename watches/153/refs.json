@@ -1,0 +1,58 @@
+{
+ "version": "Rose gold, silver-coloured dial, tan strap (no. 200 at Phillips)",
+ "front": [
+  {
+   "page": "https://phillips.com/detail/h-moser-cie/CH080320/283",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/146924_001.jpg",
+   "note": "Straight, seen very slightly from the left; the exact watch. Use this one"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://phillips.com/detail/h-moser-cie/CH080320/283",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/146924_002.jpg",
+   "note": "The exact watch, tilted, very sharp"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://phillips.com/detail/h-moser-cie/CH080320/283",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/146924_004.jpg",
+   "note": "Angled, crown side and lower lugs"
+  },
+  {
+   "page": "https://phillips.com/detail/h-moser-cie/CH080320/283",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/146924_005.jpg",
+   "note": "Angled, 9 o'clock side with the round emblem"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://phillips.com/detail/h-moser-cie/CH080320/283",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/146924_003.jpg",
+   "note": "In the box, small"
+  }
+ ],
+ "colours": {
+  "case": "#d2a27a",
+  "dial": "#d3cdc6",
+  "seconds_centre": "#ddd3ce",
+  "markers": "#8a6a4c",
+  "date_ground": "#cfd2d6",
+  "print": "#2a2523",
+  "strap": "#a2561f"
+ },
+ "measures": {
+  "width_mm": 40.8,
+  "thickness_mm": 11.1,
+  "pixels_in_960_view": "case 330 wide = 40.8 mm; dial centre 490,453; dial radius about 137; seconds dial centre 490,530 radius 52; date frame 577 to 621 by 436 to 471; gauge pin 412,454",
+  "counts": "6 back screws, 28 jewels"
+ },
+ "watch_out": [
+  "The month hand is tiny. Do not leave it out: it is the main point of the watch.",
+  "The gauge at 9 has no circle around it.",
+  "Many versions have fumé dials that darken at the edge. This one is even.",
+  "There is no hour bar at 3, 6 or 9.",
+  "The older Perpetual 1 may differ in small print. It was not checked."
+ ]
+}

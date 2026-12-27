@@ -1,0 +1,53 @@
+{
+ "version": "Pink gold, number 16/25, black leather strap",
+ "front": [
+  {
+   "page": "https://www.phillips.com/detail/harry-winston-and-vianney-halter/191226",
+   "image": "https://dist.phillips.com/auction-assets/CH080223/191226_001.jpg",
+   "note": "Straight, sharp, the exact watch. Use this one"
+  },
+  {
+   "page": "https://quillandpad.com/?p=77833",
+   "image": "https://quillandpad.com/wp-content/uploads/2015/05/Harry-Winston_Opus-3_c.jpg",
+   "note": "Pink gold, angled, on a black crocodile strap; shows rims, ribs and crown wheel well"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/harry-winston-and-vianney-halter/191226",
+   "image": "https://dist.phillips.com/auction-assets/CH080223/191226_003.jpg",
+   "note": "The exact watch, tilted, sharp"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/harry-winston-and-vianney-halter/191226",
+   "image": "https://dist.phillips.com/auction-assets/CH080223/191226_002.jpg",
+   "note": "The exact watch, angled, crown side partly visible"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#d9a878",
+  "ribs": "#ecc9a0",
+  "panel": "#b98a6a",
+  "hours": "#1f4f86",
+  "date": "#c0202c",
+  "minutes": "#17202c",
+  "discs": "#dfe2e2",
+  "strap": "#15161a"
+ },
+ "measures": {
+  "width_mm": 37.5,
+  "lug_to_lug_mm": 52.5,
+  "thickness_mm": 13.7,
+  "pixels_in_960_view": "front 595 wide (x 203 to 798) and 592 high (y 200 to 792); window centres x 341, 500, 660 and y 400, 593; rim radius about 67; corner steps at y 345 and 650, about 34 deep",
+  "counts": "6 windows, 3 ribs above and 3 below, 4 lugs, 4 back screws"
+ },
+ "watch_out": [
+  "The prototype of 2003 looks different: more raised windows and a smaller case.",
+  "Hours blue, date red, minutes black. Do not swap the rows.",
+  "The crown is a flat gear wheel that sticks out only a little, not a normal round crown.",
+  "The ribs reach past the edge of the case and cover the start of the strap."
+ ]
+}
