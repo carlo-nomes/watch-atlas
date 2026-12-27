@@ -1,0 +1,125 @@
+# Nomos Orion 38, reference 384: steel, white dial, gold hour lines, blue hands. Case 38 mm = 146 units.
+# Front and back measured on the maker's straight photos, heights worked out from a tilted photo.
+watch: 146
+mm: 3.842
+colours: {steel: '#c9cbce', light: '#e3e5e7', bright: '#f1f2f3', dark: '#94979b', deep: '#5d6064', rehaut: '#cdd0d2', dial: '#efeeec', sub: '#e6e5e3', groove: '#cfcecb', gold: '#d6ae58', gold_dark: '#8f6d2c', black: '#2b2b2b', soft: '#4a4a4b', blue: '#1b5c84', blue_dark: '#0f3b57', leather: '#2b2b2d', leather_edge: '#1e1e20', lining: '#5b5d57', stitch: '#0b0b0c', plate: '#dcdddd', stripe: '#cfd1d1', recess: '#8f9294', brass: '#d0a04a', screw_blue: '#1f4f96', ruby: '#b8408c'}
+case:
+  from: "nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit); heights from ablogtowatch.com photo 15 (tilted, older 384, same case) and total height 8.9 mm"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-9, 5], [-4, 8.4], [-1.2, 13], [0, 18], [-.5, 22.6], [-1.8, 26]]}
+  lug_gap: 75.4
+  lug_wall: 47            # the lugs start here on the case side
+  lug_inside: [[0, 41], [60, 41], [76, 38.5], [83, 37.7], [91, 37.7]]      # nomos-glashuette.com photo 0387_0384: the space between the lugs is 82 wide at the case and 75.4 at the tips
+  lug_root: 44
+  lug_outside: [[44, 54.8], [51, 53.2], [55.6, 51.8], [61.5, 50], [66.8, 48.4], [70.6, 47.1], [75.9, 45.6], [79.6, 44.4], [83.3, 42.9], [86.3, 41.9], [88.6, 41], [90.3, 40]]
+  corner: 1.2
+  top: [[0, 25], [46, 25], [51, 24.2], [56, 22.8], [63, 20.1], [71, 16.8], [78, 13.6], [84, 10.4], [90.3, 6]]
+  below: [[0, 13.6], [43, 13.6], [48, 12.5], [54, 10.2], [65, 5.8], [76, 1.4], [84, -1.4], [90.3, -3.6]]
+  back: {r: 63.6, profile: [[-3.4, 0], [-1, .8], [0, 2.6], [0, 7]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit); height from ablogtowatch.com photo 15 (tilted, older 384, same case) and total height 8.9 mm"
+  angle: 90
+  z: 16.6
+  shape: round
+  profile: [[70, 5.6], [74.4, 5.6], [75.4, 9], [76.4, 9.8], [80.4, 9.8], [81.7, 8.4]]
+  ridges: {count: 20, inner: 75.6, outer: 80.6, width: 1.1}
+  cap_ring: .78
+  fill: steel
+  cap: light
+band:
+  from: "nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit); the strap bends away in the photo, so its taper and curve are estimates"
+  kind: leather
+  joins: pins
+  start: 74.4
+  gap: 5.4
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 6.4
+  curve: [[74.4, 5.4], [76.4, 8.4], [80.4, 9.4], [88, 6], [98, -1.4], [110, -12.4], [123, -26], [142, -49]]
+  half: [[74.4, 37.2], [90, 36.2], [110, 34], [146, 31.4]]
+  grain: none
+  stitching: {inset: 6.6, start: 89.2, colour: stitch, width: 1.5, dash: 3.4 1.3, across: false}
+ring:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  layers:
+  - {r: 71.1, fill: bright, line: [ink, 1]}
+  - {r: 68.5, fill: rehaut, line: [dark, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  layers:
+  - {r: 66.2, fill: dial, line: [deep, .7]}
+  patterns: none
+track:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  circles: none
+  marks:
+  - {count: 60, first: 0, shape: dot, at: 67.3, size: .3, fill: deep, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 57, to: 62.4, width: .5, fill: black, line: none}
+markers:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  each: {shape: bar, ends: square, from: 41.8, to: 59, width: 1.25, fill: gold, line: [gold_dark, .3]}
+  except: {6: {shape: dot, at: 59.6, size: .75, fill: black, line: none}}
+small_dials:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  list:
+  - centre: [0, 25]
+    shows: running seconds
+    layers: [{r: 17.7, fill: sub, line: [rehaut, .6]}, {r: 15.4, fill: sub, line: [groove, .4]}, {r: 13.2, fill: sub, line: [groove, .4]}, {r: 11, fill: sub, line: [groove, .4]}, {r: 8.8, fill: sub, line: [groove, .4]}, {r: 6.6, fill: sub, line: [groove, .4]}, {r: 4.4, fill: sub, line: [groove, .4]}]
+    marks:
+    - {count: 12, first: 0, shape: bar, ends: square, from: 13.2, to: 16.6, width: .5, fill: black, line: none}
+    hands: [{angle: 0, shape: points, curved: false, points: [[-6.2, .45], [15, .45], [16.3, .1]], fill: blue, line: [blue_dark, .2]}]
+    hub: [{r: 2.1, fill: blue, line: [blue_dark, .3]}, {r: 1, fill: bright, line: none}, {r: .4, fill: ink, line: none}]
+lettering:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  lines:
+  - {kind: bar, x: 0, y: -25.1, width: 31, height: 2.5, fill: soft}
+  - {kind: text, text: G L A S H Ü T T E, x: 0, y: -20, width: 23.2, height: 2.3, style: sans, weight: normal, fill: black}
+  - {kind: around, text: M A D E  I N  G E R M A N Y, r: 64.4, a0: 195.4, a1: 164.8, height: 1.7, style: sans, weight: normal, facing: in, fill: black}
+hands:
+  from: nomos-glashuette.com photo 0387_0384 (straight front photo of the maker, 5.46 pixels per unit)
+  time: 10:12
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[2, .72], [36.6, .72], [37.6, .75], [40.2, .1]], fill: blue, line: [blue_dark, .3]}
+  minute: {shape: points, curved: false, points: [[2, .66], [58.4, .66], [59.6, .68], [62, .1]], fill: blue, line: [blue_dark, .3]}
+  hub:
+  - {r: 4.2, fill: blue, line: [blue_dark, .5]}
+  - {r: 3.1, fill: blue, line: [blue_dark, .5]}
+  - {r: 1.7, fill: light, line: [blue_dark, .4]}
+heights:
+  from: ablogtowatch.com photo 15 (tilted, older 384, same case) and total height 8.9 mm
+  ring: {r: 71.4, profile: [[0, 26], [0, 27], [-1.4, 28.8], [-2.9, 29.4]], teeth: none, fill: light, cap: light, face: 29.4}
+  dial: 27.6
+  glass: {r: 68.5, profile: [[0, 29.4], [-2.6, 31], [-10, 32.6], [-26, 33.8], [-40, 34.2]]}
+back:
+  from: nomos-glashuette.com photo 0384_Orion_38_GB_DUW (straight back photo of the maker)
+  strap: {fold: 28.7, stitching: stitch}
+  items:
+  - {kind: shape, r: 63.6, fill: light, line: [ink, 1.3]}
+  - {kind: around, r: 54.6, a0: 201, a1: 159, height: 2.6, fill: recess}
+  - {kind: shape, r: 48.8, fill: deep, line: [ink, 1.1]}
+  - {kind: shape, r: 46.6, fill: plate, line: [ink, .7]}
+  - {kind: pattern, pattern: stripes, r: 44.4, step: 8.2, turn: -30, offset: 2, colour: stripe, line_width: 3.8}
+  - {kind: shape, centre: [24.2, 3], r: 19.4, fill: recess, line: [deep, .8]}
+  - {kind: balance, centre: [24.2, 3], r: 17.2, width: 1.5, fill: brass, turn: 78}
+  - {kind: shape, points: [[14.6, -20.6], [24, -29.5], [35.6, -27.4], [41.6, -15.6], [33.4, -14], [30.4, -8], [29.6, 0], [17.6, 0], [16.8, -9]], fill: plate, line: [deep, .8]}
+  - {kind: shape, centre: [24.2, 3], r: 7.8, fill: steel, line: [ink, .8]}
+  - {kind: shape, centre: [24.2, 3], r: 4.6, fill: light, line: [deep, .7]}
+  - {kind: wheel, centre: [-9.4, -22.9], r: 16.2, fill: steel, line: [ink, .9], teeth: 60, hub: 9.9}
+  - {kind: wheel, centre: [-24.5, -.2], r: 12.4, fill: steel, line: [ink, .9], teeth: 46, hub: 8}
+  - {kind: screws, size: 4.4, fill: light, slot: ink, at: [[-9.4, -22.9, 150], [-8.7, 41.4, 5]]}
+  - {kind: screws, size: 2, fill: light, slot: ink, at: [[-24.5, -4.6, 110], [-24.5, 3.6, 70], [25.6, -32.2, 10], [-33.6, -24.1, 140], [-40.6, 5.3, 80], [-33.6, 25.9, 130]]}
+  - {kind: screws, size: 3, fill: screw_blue, slot: bright, at: [[14.6, -33.3, 85], [28.2, -22.1, 75], [-35.5, -13.4, 50], [-33.5, 14.5, 90], [26.2, 27.1, 80]]}
+  - {kind: jewels, r: 1.5, fill: ruby, rim: light, at: [[24.2, 3], [-.9, -.6], [-7.6, 13.5], [-.9, 25], [11.4, 25.2]]}
+  - {kind: around, text: 17 RUBINE, r: 42.6, a0: 293, a1: 270, height: 2.9, style: sans, weight: normal, facing: in, fill: gold_dark}
+  - {kind: bar, x: -16.1, y: 20.4, width: 16.5, height: 1.9, fill: brass}
+  - {kind: bar, x: -17.1, y: 24.4, width: 14.5, height: 1.9, fill: brass}
+  - {kind: bar, x: -7.1, y: 30.6, width: 34.6, height: 1.9, fill: brass}
+  - {kind: bar, x: -1.8, y: 34.8, width: 45, height: 1.9, fill: brass}

@@ -1,6 +1,5 @@
 {
  "id": 141,
- "status": "page",
  "slug": "oris-big-crown-pointer-date",
  "brand": "Oris",
  "model": "Big Crown Pointer Date",
@@ -34,87 +33,138 @@
   {
    "name": "Case",
    "text": "Round steel case, 40 mm wide, with brushed sides and top faces.",
-   "at": null
+   "at": [
+    166,
+    167
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long steel lugs with flat brushed tops. The outer edge runs down in one gentle curve from the case and the ends are cut off straight.",
-   "at": null
+   "at": [
+    57,
+    64
+   ]
   },
   {
    "name": "Ring",
    "text": "A fixed polished steel ring with fine ridges all around, like the edge of a coin.",
-   "at": null
+   "at": [
+    151,
+    90.5
+   ]
   },
   {
    "name": "Inner rim",
    "text": "A smooth polished steel slope between the ridges and the glass.",
-   "at": null
+   "at": [
+    52,
+    185.5
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear sapphire with a clear dome. It bends the edge of the dial when seen from the side.",
-   "at": null
+   "at": [
+    39,
+    118
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt blue with a grey tone, the same colour all over.",
-   "at": null
+   "at": [
+    124,
+    152
+   ]
   },
   {
    "name": "Date numbers",
    "text": "Small thin white numbers 1 to 31 at the outer edge. The 1 stands at the top, straight above the 12. The numbers follow the circle: 24 to 31 and 1 to 8 have their feet to the centre, 9 to 23 have their heads to the centre, so none is upside down.",
-   "at": null
+   "at": [
+    78.5,
+    89
+   ]
   },
   {
    "name": "Minute track",
    "text": "Two thin white circles joined by short lines, like a railway, just inside the date numbers.",
-   "at": null
+   "at": [
+    70.5,
+    99.5
+   ]
   },
   {
    "name": "Glowing marks",
    "text": "Small pale yellow-green triangles on the minute track at each hour, pointing to the centre. At 12 there are two blocks side by side.",
-   "at": null
+   "at": [
+    125,
+    96.5
+   ]
   },
   {
    "name": "Hour numerals",
    "text": "Large rounded white numerals 1 to 12, all standing upright.",
-   "at": null
+   "at": [
+    140.5,
+    140.5
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A white bar below 12 stands for the maker name. Above 6 stand BIG CROWN and AUTOMATIC in small white capitals. SWISS MADE is split on either side of the 6.",
-   "at": null
+   "text": "A white bar below 12 stands for the maker name. Above 6 a thinner bar stands for the name of the model line, with AUTOMATIC in small white capitals below it. SWISS MADE is split on either side of the 6.",
+   "at": [
+    100,
+    116.8
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A steel hand that swells into an onion shape near the end and then runs to a point. Thin steel lines divide its pale filling like a church window. It stops short of the numerals.",
-   "at": null
+   "at": [
+    83,
+    128.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A slim steel hand with pale filling and one cross line. It gets a little wider, then ends in a long point that touches the minute track.",
-   "at": null
+   "at": [
+    124,
+    124.3
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin steel needle with a small drop-shaped tail.",
-   "at": null
+   "at": [
+    73,
+    170
+   ]
   },
   {
    "name": "Date hand",
    "text": "A thin steel needle as long as the seconds hand. At its end sits a red crescent. It looks like a small arrowhead that points to the centre, with a hollow outer side that cups the date.",
-   "at": null
+   "at": [
+    66,
+    148.8
+   ]
   },
   {
    "name": "Crown",
    "text": "A large round steel crown at 3 with coarse ribs. It is almost a fifth as tall as the case. Its flat end carries the maker name, which is not drawn.",
-   "at": null
+   "at": [
+    180,
+    140
+   ]
   },
   {
    "name": "Band",
    "text": "Light brown, suede-like leather, 20 mm wide, with a line of brown stitching along both edges. It fits straight between the lugs.",
-   "at": null
+   "at": [
+    100,
+    38
+   ]
   }
  ],
  "views": {
@@ -122,7 +172,7 @@
   "side": "A tall domed glass sits above the ridged ring. The wall below is smooth and brushed, and it runs into the lugs in one long curve. The lugs bend down past the back. The big crown stands clear of the wall and is almost as tall as it.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -274,15 +324,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back from a photo of the current reference 7785 at Gundersons. Side from an angled photo of the same watch and from a low photo of the red 7741 at Monochrome.",
+  "front": "Drawn on 27 December 2026 from the straight photo of the exact reference at Bob’s Watches (139121) and laid over it. The end of the crown from the smaller photo there, which shows it whole. Corrected by the second reader: larger date numbers, more glowing paint in the hour and minute hands, and a slightly shorter minute hand.",
+  "views": "Back from the photo of the current 7785 at Gundersons, taken from straight above and turned upright. Side worked out from an angled photo of the 7785 at Gundersons, a low photo of the red 7741 at Monochrome and the listed 11.2 mm. The second reader compared the heights of ring and crown with the two angled photos and left them as they were.",
   "facts": "Reference from Bob’s Watches, data from Oris, measured sizes from Watch Clicker, launch from Time+Tide. History from Oris, Webchronos and Monochrome. Oris itself says that the watch of 1938 already had the date hand.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "No photo of the back or side of the drawn reference itself was found. The current version, with a slightly changed case, was used for the back.",
    "Sources also differ on whether it was made without a break since 1938. The modern form dates from 1984.",
-   "The screw-down crown is confirmed for the older case only, by Time+Tide, Monochrome and Watch Clicker."
+   "The screw-down crown is confirmed for the older case only, by Time+Tide, Monochrome and Watch Clicker.",
+   "The heights in the side view are estimates: no straight photo of the side was found.",
+   "The back screws on, so its notches and words can stand at another angle on every watch. The winding rotor swings freely and is drawn hanging down.",
+   "The curve of the strap in the side views and the colour of its lining are estimates.",
+   "The strap has no exact colour: the photos run from light to dark brown."
   ]
  }
 }

@@ -90,6 +90,7 @@ In the picture: green within 0.5 unit, yellow within 1, red more, grey no edge f
 - `heights.ring.face` is one height, or `[[distance, height], …]` for a ring that sinks or rises.
 - `width` of a hour number or scale number is the width of two figures; `width` of a date or a line of text is the width of the whole text.
 - `case.side_lines: [d, …]` gives upright edges on the case sides, `case.side_slots` dark openings in the crown side for buttons. Both for `flanks`.
+- `kind: lugs`: give `lug_wall` when the lugs start as separate pieces on the case side; without it they run as one strip from tip to tip. `lug_inside: [[distance, half width], …]` when the space between them is not the same everywhere.
 - `band.inside`: `plain`, or `{from, rows, studs}` when the links look different from behind.
 - Scale numbers: `labels: [[angle, text, distance], …]` when they do not all stand at the same distance.
 - Roman numerals: `serif: 0` for none, `stretch` for narrow or wide ones.

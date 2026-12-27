@@ -1,6 +1,5 @@
 {
  "id": 127,
- "status": "page",
  "slug": "bulgari-bulgari-bulgari",
  "brand": "Bulgari",
  "model": "Bulgari Bulgari",
@@ -25,7 +24,7 @@
  "facts": {
   "ring": "Wide, flat and polished, with the maker name engraved twice in capitals and a dot at 3 and 9",
   "markers": "Tall narrow numerals at 12 and 6, thin gold lines at the other hours, and the date in place of 3",
-  "hands": "Two slim gold hands that widen a little and end in a point, no seconds hand",
+  "hands": "Two slim gold hands of even width that end in a short point, no seconds hand",
   "small_dials": "None",
   "date": "At 3: dark gold figures on black, without a frame",
   "crown_buttons": "Small smooth gold crown at 3, no pushers"
@@ -34,67 +33,106 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat yellow gold, 33 mm wide, thin, with a plain polished upright wall.",
-   "at": null
+   "at": [
+    162,
+    176.3
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide flat polished gold ring. On each side it takes up about a tenth of the width of the watch.",
-   "at": null
+   "at": [
+    32.9,
+    130
+   ]
   },
   {
    "name": "Ring lettering",
-   "text": "The maker name in deep capitals with small feet, twice. It reads clockwise with the tops of the letters outwards. The first name starts just after 9, has its G at 12 and ends just before 3. The second starts just after 3 and has its G at 6, so it is upside down from the front.",
-   "at": null
+   "text": "The maker name in deep capitals with small feet, twice. It reads clockwise with the tops of the letters outwards. The first name starts just after 9, has its G at 12 and ends just before 3. The second starts just after 3 and has its G at 6, so it is upside down from the front. In the drawing two plain arcs in a thin engraved outline, of the same height and length, take their place.",
+   "at": [
+    146.5,
+    93.5
+   ]
   },
   {
    "name": "Ring dots",
    "text": "One small engraved dot at 3 and one at 9, between the two names.",
-   "at": null
+   "at": [
+    165.9,
+    140
+   ]
   },
   {
    "name": "Lugs",
-   "text": "Four thin straight lugs like flat bars, polished, with square ends. They stand upright against the case without a curve on the front.",
-   "at": null
+   "text": "Four thin straight lugs like flat bars, polished, with square ends. From the front they are plain bars. From the side they slope down a little towards the tips.",
+   "at": [
+    56,
+    69
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat sapphire, level with the ring.",
-   "at": null
+   "at": [
+    59.1,
+    181
+   ]
   },
   {
    "name": "Dial",
    "text": "Plain glossy black, without a pattern or a minute track. The maker name is not on it.",
-   "at": null
+   "at": [
+    81,
+    152
+   ]
   },
   {
    "name": "Numerals",
    "text": "A tall narrow gold 12 and 6, both upright, drawn in thin solid strokes with small feet, like tall type.",
-   "at": null
+   "at": [
+    101,
+    98.5
+   ]
   },
   {
    "name": "Hour lines",
    "text": "Thin gold lines at 1, 2, 4, 5, 7, 8, 9, 10 and 11. They start near the ring and all have about the same length.",
-   "at": null
+   "at": [
+    63.5,
+    161.1
+   ]
   },
   {
    "name": "Hour hand",
-   "text": "A slim gold hand. It gets a little wider towards the end and closes in a point. It is about two thirds as long as the minute hand.",
-   "at": null
+   "text": "A slim gold bar of even width that closes in a short point. It is about two thirds as long as the minute hand.",
+   "at": [
+    84,
+    129.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. It reaches into the hour lines.",
-   "at": null
+   "at": [
+    124.4,
+    122.4
+   ]
   },
   {
    "name": "Date",
    "text": "At 3 a small black window, level with the dial and hard to see, with dark gold figures. It takes the place of the line.",
-   "at": null
+   "at": [
+    140,
+    140
+   ]
   },
   {
    "name": "Small lettering",
    "text": "SWISS MADE in tiny gold letters along the edge at the bottom, below the 6.",
-   "at": null
+   "at": [
+    100,
+    193.6
+   ]
   },
   {
    "name": "Seconds hand and small dials",
@@ -104,22 +142,31 @@
   {
    "name": "Crown",
    "text": "A small smooth gold cylinder at 3 with a slightly rounded end. No pushers.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Strap",
    "text": "Black leather with a glossy scale pattern and black stitching. It gets a little narrower towards the buckle.",
-   "at": null
+   "at": [
+    100,
+    36
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight between the lugs, with a narrow gap to the round case. The strap in the photos is a new one by another maker.",
-   "at": null
+   "at": [
+    66,
+    74
+   ]
   }
  ],
  "views": {
   "back": "A flat closed gold back with fine circular brushing and a polished rim. The maker name is at the top with a small letter D in a circle below it. BB 33 GL stands lower down, and FABRIQUE EN SUISSE follows the bottom edge. From behind, the crown is on the left.",
-  "side": "Flat and plain: an upright polished wall with the ring on top as one even layer and the glass level with it. The lugs start at the upper part of the wall, run out straight and end in a small step down, like a hook. The crown is about half as high as the wall.",
+  "side": "Flat and plain: an upright polished wall with the ring on top as one even layer and the glass level with it. The four lugs start at the upper part of the wall, slope down in a straight line and end in a small step down, like a hook. The crown is almost as high as the wall.",
   "basis": {
    "back": "photo",
    "side": "photo"
@@ -260,10 +307,10 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a tilted photo and both sides after low-angle photos of the drawn watch itself (58 Facettes).",
+  "front": "Drawn on 27 December 2026 from the straight photo of the exact version at 58 Facettes and laid over it. The taper of the strap from the photo of the automatic sister at Antiquorum. Corrected by the second reader: the two arcs in the ring now have the gold of the ring and only a thin outline, the hands have an even width, and the lugs are a little longer.",
+  "views": "Back from the photo of the whole back and both sides from two low-angle photos, all of the drawn watch itself (58 Facettes). Corrected by the second reader with sizes worked out from both low-angle photos: the lugs slope down, are thinner and start at the wall instead of crossing it. The strap follows them.",
   "facts": "Size, glass and movement from 58 Facettes, thickness and water resistance from Bezel. History from Fratello, Watchonista, Monochrome, SJX and Bulgari's media kit.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Monochrome, SJX, WorldTempus and a caption at Watchonista credit Gérald Genta with the watch of 1977. Bulgari's media kit, its history page and Fratello do not name him.",
@@ -271,7 +318,11 @@
    "The reference BB 33 GL covers a quartz watch without a seconds hand and an automatic one with a seconds hand, a word on the dial and a framed date.",
    "Loupe This gives 30 mm for a watch with this reference; four other sellers give 33 mm.",
    "The strap and its buckle in the photos are not from Bulgari.",
-   "Watchonista says the first dials had only lines and the 12 and 6 came later. SJX says the original already had them."
+   "Watchonista says the first dials had only lines and the 12 and 6 came later. SJX says the original already had them.",
+   "The heights in the side view are worked out from two low-angle photos and the listed 6 mm, so they are good to about half a millimetre.",
+   "The two outlined arcs in the ring stand for the engraved names and take their height and length.",
+   "The date is drawn a little lighter than it is, so that it can be read. On the watch it almost disappears.",
+   "The curve of the strap in the side views is an estimate."
   ]
  }
 }

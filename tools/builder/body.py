@@ -42,6 +42,19 @@ def side_marks(n,case):
             Y=[a,a+.8*s_*(1 if abs(b)>abs(a) else -1)]+[a+(b-a)*i/10 for i in range(1,10)]+[b];w=lambda y:r if y in(a,b) else 0
             P.append(free(lambda V,Y=Y,lo=lo,hi=hi,c=c,w=w:'' if V.v[0]<=.01 else path(pd([V.pr(out(abs(y)),y,hi-w(y)) for y in Y]+[V.pr(out(abs(y)),y,lo+w(y)) for y in Y[::-1]]),c,.5),(66,(a+b)/2,(lo+hi)/2),('right',)+TURN,bias=-6))
     return P
+def lugs4(p,p2,inner,out,wall,top,side,under):
+    """four separate lugs that start at the case wall, `wall` units from the middle. plank2 draws one strip from tip to tip, right across the case side"""
+    t,l=plin(p),plin(p2);L=p[-1][0];Y=[wall+(L-wall)*i/24 for i in range(25)];o=[]
+    for h in(-1,1):
+        for v in(-1,1):
+            a_=lambda y:(h*inner(y),v*y);b_=lambda y:(h*out(y),v*y);g=lambda Q:Q if h*v>0 else Q[::-1];T,U,O,N=[],[],[],[]
+            for a,b in zip(Y,Y[1:]):
+                ta,tb,la,lb=t(a),t(b),l(a),l(b);ia,ib,oa,ob=a_(a),a_(b),b_(a),b_(b)
+                T.append(g([(*ia,ta),(*oa,ta),(*ob,tb),(*ib,tb)]));U.append(g([(*ib,lb),(*ob,lb),(*oa,la),(*ia,la)]))
+                O.append(g([(*oa,la),(*ob,lb),(*ob,tb),(*oa,ta)]));N.append(g([(*ib,lb),(*ia,la),(*ia,ta),(*ib,tb)]))
+            E=g([(*a_(L),t(L)),(*b_(L),t(L)),(*b_(L),l(L)),(*a_(L),l(L))])
+            o.append(Part([(U,side,1.6),(N,under,1.6),(O,side,1.6),([E],side,1.6),(T,top,1.6)],(h*55,v*30,14),None,None,0))
+    return o
 class Case:
     """kind flanks: case sides that run into the lugs. kind lugs: a round case with separate lugs. kind ends: no lugs, the case runs on to the first link"""
     def __init__(s,n):
@@ -93,12 +106,13 @@ class Case:
             s.top_fn=zt;s.bridge=(s.L,out,zt,zb,top,side)
         if s.kind=='lugs':
             q=n.sub('body');bo=outline(q);prof=pairs(q,'profile');s.closed=bo;s.outline=Poly(bo).buffer(0);s.parts.append(body(bo,prof,side,s=1.5,bias=-3));rr=q.num('r') if q.has('r') else None;q.done()
-            zt,p=curve_or_line(n,'top',False);zb,p2=curve_or_line(n,'below',False);s.L=p[-1][0];s.inside=n.num('lug_gap')/2;wo,wp=curve_or_line(n,'lug_outside',False);root=n.num('lug_root');c=n.num('corner')
+            zt,p=curve_or_line(n,'top',False);zb,p2=curve_or_line(n,'below',False);s.L=p[-1][0];s.inside=n.num('lug_gap')/2;wo,wp=curve_or_line(n,'lug_outside',False);root=n.num('lug_root');c=n.num('corner');wall=n.num('lug_wall') if n.has('lug_wall') else None
+            li=pairs(n,'lug_inside') if n.has('lug_inside') else None;inn=plin(li) if li else (lambda y:s.inside)      # the inner edge, when the lugs come closer together towards their tips
             for h in(-1,1):
                 for v in(-1,1):
-                    o=[(h*s.inside,v*root)]+[(h*s.inside,v*(s.L-c)),(h*(s.inside+c*.3),v*(s.L-c*.3)),(h*(s.inside+c),v*s.L),(h*(wo(s.L)-c),v*s.L),(h*(wo(s.L)-c*.3),v*(s.L-c*.3)),(h*wo(s.L-c),v*(s.L-c))]+[(h*x,v*d) for d,x in wp[::-1] if root<d<s.L-c]+[(h*wo(root),v*root)]
+                    o=([(h*inn(root),v*root)]+[(h*i_,v*d) for d,i_ in li or [] if root<d<s.L-c])+[(h*inn(s.L-c),v*(s.L-c)),(h*(s.inside+c*.3),v*(s.L-c*.3)),(h*(s.inside+c),v*s.L),(h*(wo(s.L)-c),v*s.L),(h*(wo(s.L)-c*.3),v*(s.L-c*.3)),(h*wo(s.L-c),v*(s.L-c))]+[(h*x,v*d) for d,x in wp[::-1] if root<d<s.L-c]+[(h*wo(root),v*root)]
                     s.front.append(('lug',shape(o,top,*line)));s.outline=s.outline.union(Poly(o).buffer(0))
-            s.front.append(('case',disc(rr,side,*line) if rr else shape(bo,top,*line)));s.parts+=plank2(p,p2,s.inside,wo,wo,top,side,under)
+            s.front.append(('case',disc(rr,side,*line) if rr else shape(bo,top,*line)));s.parts+=plank2(p,p2,s.inside,wo,wo,top,side,under) if wall is None else lugs4(p,p2,inn,wo,wall,top,side,under)
         if n.raw('facets')!='none':
             d=''
             for q in n.subs('facets'):
