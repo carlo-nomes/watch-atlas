@@ -1,0 +1,76 @@
+{
+ "version": "Ref. AR4.810 in steel, large automatic model of 41 mm, white dial, blue hands, brown leather strap (Collector Square 421035, about 2010)",
+ "front": [
+  {
+   "page": "https://www.collectorsquare.com/en/watches/hermes/arceau/arceau/hermes-arceau-in-stainless-steel-ref-hermes-ar4-810-circa-2010-421035.html",
+   "image": "https://medias.collectorsquare.com/images/products/421035/00pp-g-hermes-arceau-in-stainless-steel-ref-hermes-ar4-810-circa-2010.jpg",
+   "note": "Straight, 1500 x 1500, but the strap is cut off. The drawn watch. Best photo for the dial."
+  },
+  {
+   "page": "https://en.watch-spare.com/hermes-arceau-41mm-automatic-ref-ar4-810.html",
+   "image": "https://en.watch-spare.com/media/catalog/product/cache/87bed38dc02717d041161add1f41901f/h/e/herm_s_arceau_har4.810_1_1.jpg",
+   "note": "Straight, 700 x 700. Same reference and colours, and the loop above the case shows better here."
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.1stdibs.com/jewelry/watches/wrist-watches/hermes-stainless-steel-arceau-wristwatch-ref-ar4810/id-j_1685473/",
+   "image": "https://a.1stdibscdn.com/archivesE/upload/j_734/1466454732163/DSC_0503_master.JPG",
+   "note": "Tilted, on a blue strap. White dial AR4.810 of 2005 to 2010"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.1stdibs.com/jewelry/watches/wrist-watches/hermes-stainless-steel-arceau-wristwatch-ref-ar4810/id-j_1685473/",
+   "image": "https://a.1stdibscdn.com/archivesE/upload/j_734/1466454731252/DSC_0499_master.JPG",
+   "note": "Tilted, crown side"
+  },
+  {
+   "page": "https://www.1stdibs.com/jewelry/watches/wrist-watches/hermes-stainless-steel-arceau-wristwatch-ref-ar4810/id-j_1685473/",
+   "image": "https://a.1stdibscdn.com/archivesE/upload/j_734/1466454731800/DSC_0501_master.JPG",
+   "note": "Tilted, left side"
+  },
+  {
+   "page": "https://www.1stdibs.com/jewelry/watches/wrist-watches/hermes-stainless-steel-arceau-wristwatch-ref-ar4810/id-j_1685473/",
+   "image": "https://a.1stdibscdn.com/archivesE/upload/j_734/1466454731989/DSC_0502_master.JPG",
+   "note": "Lying flat with the crown up: shows the loop and that there are no lugs at the bottom"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://en.watch-spare.com/hermes-arceau-41mm-automatic-ref-ar4-810.html",
+   "image": "https://en.watch-spare.com/media/catalog/product/cache/87bed38dc02717d041161add1f41901f/h/e/herm_s_arceau_har4.810_7_1.jpg",
+   "note": "Close and turned: numerals, dotted circle, hands and date frame"
+  },
+  {
+   "page": "https://en.watch-spare.com/hermes-arceau-41mm-automatic-ref-ar4-810.html",
+   "image": "https://en.watch-spare.com/media/catalog/product/cache/87bed38dc02717d041161add1f41901f/h/e/herm_s_arceau_har4.810_6_1.jpg",
+   "note": "On the wrist"
+  }
+ ],
+ "colours": {
+  "case": "#D6D5D2",
+  "dial": "#F6F7F8",
+  "numerals": "#17181A",
+  "hands": "#1F4576",
+  "date": "#F4F4F2",
+  "strap": "#7A4526",
+  "stitching": "#E6D6BC"
+ },
+ "measures": {
+  "case_width_mm": 41,
+  "loop width, outside, read from the photo": "about 0.79 times the case width",
+  "loop height above the case": "about 0.07 times the case width",
+  "band width at the case": "about 0.47 times the case width",
+  "dotted circle width": "about 0.61 times the case width",
+  "dots": "60, with a larger one at each hour"
+ },
+ "watch_out": [
+  "Only the top has a loop. At the bottom the strap comes straight out from under the case.",
+  "The numerals lean to the right and their feet point to the centre, so 6 is upside down.",
+  "The date stands at 6, inside the dotted circle, and reads upright.",
+  "Ref. AR7.710 is almost the same watch, but the maker name is curved and the loop is thicker and rounder.",
+  "The strap in the best photo has pale stitching, the one in the second photo has brown stitching.",
+  "The Arceau 78 has a grey dial and a blasted case. It is a later version."
+ ]
+}

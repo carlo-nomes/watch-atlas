@@ -1,0 +1,86 @@
+{
+ "version": "Ref. 263-22 in steel, 38 mm, white dial with black Roman numerals and red DOWN and UP, black leather strap, closed engraved back (Heritage 2026, lot 13025, no. 4479)",
+ "front": [
+  {
+   "page": "https://jewelry.ha.com/itm/timepieces/wristwatch/ulysse-nardin-marine-chronometer-white-dial-ref-263-22/a/21192-13025.s",
+   "image": "https://dyn1.heritagestatic.com/ha?p=3-4-5-8-8-34588114&it=product",
+   "note": "Straight, 1734 x 2811, white background. The drawn watch. Best photo."
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/ulysse-nardin-263-22-marine-chronometer-1846-silver-dial-ss-38550",
+   "image": "https://images.europeanwatch.com/images/38/38550-1.jpg",
+   "note": "Straight, on a steel bracelet. A later dial with blue numerals and blue DOWN and UP. Good for the shape of the hands."
+  }
+ ],
+ "back": [
+  {
+   "page": "https://jewelry.ha.com/itm/timepieces/wristwatch/ulysse-nardin-marine-chronometer-white-dial-ref-263-22/a/21192-13025.s",
+   "image": "",
+   "note": "Straight, fourth photo on the lot page. The drawn watch, all words can be read."
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/ulysse-nardin-263-22-marine-chronometer-1846-silver-dial-ss-38550",
+   "image": "https://images.europeanwatch.com/images/38/38550-7.jpg",
+   "note": "Tilted. Later see-through back, NOT the drawn one"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://jewelry.ha.com/itm/timepieces/wristwatch/ulysse-nardin-marine-chronometer-white-dial-ref-263-22/a/21192-13025.s",
+   "image": "",
+   "note": "Second photo on the lot page: crown side, seen a little from above"
+  },
+  {
+   "page": "https://jewelry.ha.com/itm/timepieces/wristwatch/ulysse-nardin-marine-chronometer-white-dial-ref-263-22/a/21192-13025.s",
+   "image": "",
+   "note": "Third photo on the lot page: left side with the number plate"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/ulysse-nardin-263-22-marine-chronometer-1846-silver-dial-ss-38550",
+   "image": "https://images.europeanwatch.com/images/38/38550-3.jpg",
+   "note": "Left side, tilted, on a bracelet"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/ulysse-nardin-263-22-marine-chronometer-1846-silver-dial-ss-38550",
+   "image": "https://images.europeanwatch.com/images/38/38550-4.jpg",
+   "note": "Crown side, tilted"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.europeanwatch.com/watch/ulysse-nardin-263-22-marine-chronometer-1846-silver-dial-ss-38550",
+   "image": "https://images.europeanwatch.com/images/38/38550-2.jpg",
+   "note": "Close and turned: the two small dials and the hands of the later dial"
+  }
+ ],
+ "colours": {
+  "case": "#C4C4C2",
+  "dial": "#F7F7F5",
+  "numerals": "#111111",
+  "1846, DOWN and UP": "#B3202C",
+  "hands": "#141B33",
+  "glow paint": "#DDE07A",
+  "date disc": "#6E7175",
+  "strap": "#1C1B1B"
+ },
+ "measures": {
+  "case_width_mm": 38,
+  "thickness_mm": 11,
+  "lug tip to lug tip, read from the photo": "about 1.19 times the case width",
+  "dial width": "about 0.79 times the case width",
+  "power gauge width": "about 0.22 times the case width",
+  "seconds dial width": "about 0.37 times the case width",
+  "band width at the case": "about 0.55 times the case width",
+  "back screws": 6,
+  "plate screws": 2,
+  "back, centre": "18 GOLD MEDALS, LONDON 1862, NEUCHATEL 1868, PARIS 1889 1900 1937, CHICAGO 1893, MILANO 1906, BERLIN 1907, BUENOS AIRES 1910, BERN 1914, GENOVA 1914, LIEGE 1920, TOKYO 1922, BRUXELLES 1938, BARCELONA 1938, NEW YORK 1939, ZURICH 1939, LAUSANNE 1964"
+ },
+ "watch_out": [
+  "There is no VI. The seconds dial takes its place and also cuts into V and VII.",
+  "The power gauge cuts into the foot of XII.",
+  "DOWN is on the left and UP on the right.",
+  "Reference 263-22 was also sold with Arabic numerals, blue numerals, a cream dial and a see-through back.",
+  "The gold watch shown for 1996 has no date and no glow paint, so it is another version.",
+  "The date window is a dark grey round hole inside the seconds dial, not a square."
+ ]
+}

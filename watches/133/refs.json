@@ -1,0 +1,72 @@
+{
+ "version": "Early steel Navigator of the 1950s with a pusher at 2, ref. 4002 group, 36 mm, cream and white dial, brown leather strap (Analog:Shift AS01703)",
+ "front": [
+  {
+   "page": "https://analogshift.com/products/tissot-navigator-world-time-as01703",
+   "image": "https://www.analogshift.com/cdn/shop/products/Tissot_Worldtimer_AS01703_A.jpg?v=1483578661&width=1500",
+   "note": "Straight, 1500 x 1000, black background. The drawn watch. Best photo."
+  },
+  {
+   "page": "https://analogshift.com/products/tissot-navigator-world-time-as01703",
+   "image": "https://www.analogshift.com/cdn/shop/products/Tissot_Worldtimer_AS01703_1.jpg?v=1483578661&width=1500",
+   "note": "Lying on a map, turned. Good for the true colour of the steel and the dial."
+  }
+ ],
+ "back": [
+  {
+   "page": "https://analogshift.com/products/tissot-navigator-world-time-as01703",
+   "image": "https://www.analogshift.com/cdn/shop/products/Tissot_Worldtimer_AS01703_E.jpg?v=1483578661&width=1500",
+   "note": "Straight but turned about 45 degrees: steel screw back with six notches"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://analogshift.com/products/tissot-navigator-world-time-as01703",
+   "image": "https://www.analogshift.com/cdn/shop/products/Tissot_Worldtimer_AS01703_B.jpg?v=1483578661&width=1500",
+   "note": "Crown side, slightly tilted"
+  },
+  {
+   "page": "https://analogshift.com/products/tissot-navigator-world-time-as01703",
+   "image": "https://www.analogshift.com/cdn/shop/products/Tissot_Worldtimer_AS01703_C.jpg?v=1483578661&width=1500",
+   "note": "Left side, slightly tilted"
+  },
+  {
+   "page": "https://analogshift.com/products/tissot-navigator-world-time-as01703",
+   "image": "https://www.analogshift.com/cdn/shop/products/Tissot_Worldtimer_AS01703_D.jpg?v=1483578661&width=1500",
+   "note": "Seen from 12: height of the ring, the glass and the lugs"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#C9CBCE",
+  "24-hour ring": "#EDEADB",
+  "city disc": "#EEEFF0",
+  "city names": "#3A4E86",
+  "date line sign": "#C0313A",
+  "numerals": "#6E4F2A",
+  "darts": "#C9A25C",
+  "hour and minute hand": "#3A2518",
+  "seconds hand": "#A97F35",
+  "strap": "#5A4137"
+ },
+ "measures": {
+  "case_width_mm": 36,
+  "lug tip to lug tip, read from the photo": "about 1.21 times the ring width",
+  "dial width inside the glass": "about 0.86 times the ring width",
+  "city disc width": "about 0.57 times the ring width",
+  "band width between the lugs_mm": 18,
+  "cities": 24,
+  "numerals on the 24-hour ring": "11 (24, 2, 4, 6, 8, 10, 14, 16, 18, 20, 22)",
+  "darts": 12,
+  "back notches": 6,
+  "cities clockwise from the top in the photo": "Rio Janeiro, Azores, Dakar, London, Geneva, Cairo, Baghdad, Mauritius, Bombay, Calcutta, Bangkok, Shanghai, Tokyo, Sydney, Noumea, Auckland, Midway Is., Honolulu, Juneau, S. Francisco, Denver, Mexico, New York, Buenos Aires"
+ },
+ "watch_out": [
+  "Two scales: 1 to 12 is engraved on the steel ring for the hands, 24 hours stand on the dial for the cities. The hour hand goes round in 12 hours.",
+  "The 24-hour ring has no 12. The maker name stands there.",
+  "The 24 has two small square dots above it. One square stands at 6, at 18 and at the bottom.",
+  "The pusher at 2 is small, with a thin stem and a collar. It is not a second crown.",
+  "The pointed ends of the triangles on the ring face the centre.",
+  "The gold version has a flat ring with black filled numerals. The later version of the 1960s has no pusher."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "version": "First series wristwatch, round yellow gold case of 39 mm, pink gold bridges, black crocodile strap (Sotheby's 2017, lot 134, no. 26, about 1995)",
+ "front": [
+  {
+   "page": "https://www.sothebys.com/en/auctions/ecatalogue/2017/important-watches-ge1701/lot.134.html",
+   "image": "",
+   "note": "Best front. Almost straight, a little more of the lower case side shows than of the upper one. No. 26, the drawn watch. Open the page and enlarge the picture."
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/girard-perregaux-ref-99000-tourbillon-sous-trois-ponts-d-or-lot-332-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/332/lots/75/75_2.jpg",
+   "note": "Straight, 1175 x 2048. The same watch, no. 25, on a tan strap. Good check for proportions and for the lugs."
+  },
+  {
+   "page": "https://www.phillips.com/detail/girard-perregaux/226589",
+   "image": "",
+   "note": "Straight from above, seen small on the page. Gold watch no. 27 of 1998 on a brown strap."
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/girard-perregaux/208247",
+   "image": "https://dist.phillips.com/auction-assets/CH080524/208247_002.jpg",
+   "note": "Turned and slightly tilted. No. 15 in yellow gold, about 1992: gold back with six screws"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/girard-perregaux/208247",
+   "image": "https://dist.phillips.com/auction-assets/CH080524/208247_001.jpg",
+   "note": "Tilted view of the crown side: case wall, stepped crown and screws in the lug sides. No straight side photo found."
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.phillips.com/detail/girard-perregaux/208247",
+   "image": "https://dist.phillips.com/auction-assets/CH080524/208247_003.jpg",
+   "note": "Close view of the middle and lower bridge, the hour hand, the tourbillon and the numeral ring"
+  }
+ ],
+ "colours": {
+  "case": "#CDAF5F",
+  "numeral ring": "#CBB062",
+  "bridges": "#D3A064",
+  "plate": "#BDBBB4",
+  "barrel wheel": "#D9D8D3",
+  "balance ring": "#C99A33",
+  "hands": "#22394F",
+  "jewels": "#8E2F52",
+  "strap": "#26262A"
+ },
+ "measures": {
+  "case_width_mm": 39,
+  "lug tip to lug tip, read from the Sotheby's photo": "about 1.19 times the case width",
+  "band width at the case, read from the photo": "about 0.54 times the case width",
+  "opening inside the numeral ring": "about 0.70 times the case width",
+  "bridges": "3, the middle one the longest",
+  "back screws": 6,
+  "numerals": 12,
+  "minute marks between two numerals": 4
+ },
+ "watch_out": [
+  "Every bridge has an arrow point at BOTH ends. The middle bridge is longer than the other two and carries the hands.",
+  "The bridges are pink gold, the case is yellow gold.",
+  "The numerals stand with their feet to the centre, so VI is upside down.",
+  "The later automatic versions (ref. 9906 and others) have an open-worked movement without the pale engraved plate.",
+  "The barrel wheel at the top carries the maker name and the number of the watch in gold. Use bars.",
+  "The hour hand has a round swelling a little past the middle of its length. The minute hand has none."
+ ]
+}
