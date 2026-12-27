@@ -1,0 +1,75 @@
+{
+ "version": "Piaget Altiplano 38 mm, G0A29112, white gold, white dial, black alligator strap",
+ "front": [
+  {
+   "page": "https://thehourglass.com/product/piaget/altiplano/g0a29112",
+   "image": "https://img.thehourglass.com/tachyon/2024/01/GOA-29112.png",
+   "note": "straight, 660 x 880, this reference, maker's picture"
+  },
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2260.jpg",
+   "note": "nearly straight, on the wrist, this reference"
+  },
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2246.jpg",
+   "note": "nearly straight, small in the frame, 2100 x 1400"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2254.jpg",
+   "note": "tilted, whole back, 2100 x 1400, this reference"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2255.jpg",
+   "note": "crown side, tilted slightly from behind, shows the lug shape"
+  },
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2257.jpg",
+   "note": "lower left side on the wrist"
+  },
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2253.jpg",
+   "note": "low angle, shows ring and crown"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2256.jpg",
+   "note": "buckle"
+  },
+  {
+   "page": "https://monochrome-watches.com/reviewing-piaget-altiplano-perfect-hand-wound-dress-watch/",
+   "image": "https://monochrome-watches.com/app/uploads/2017/08/Piaget-Altiplano-2251.jpg",
+   "note": "lying on its side, strap and lugs"
+  }
+ ],
+ "colours": {
+  "case": "#c9c9c9",
+  "dial": "#ffffff",
+  "markers": "#1a1a1a",
+  "hands": "#111111",
+  "strap": "#0c0c0e"
+ },
+ "measures": {
+  "width_mm": 38,
+  "thickness_mm": 6,
+  "front photo (Hour Glass, in the screenshot)": "case about 352 px wide, dial opening about 290 px, lug to lug about 394 px, crown sticks out about 18 px, strap about 172 px at the case",
+  "lines": "6 single and 6 double, about 52 px long on a dial of 290 px"
+ },
+ "watch_out": [
+  "Even hours are double lines, odd hours single. 12 and 6 are double, 3 and 9 single.",
+  "The 43 mm automatic has small seconds; other 38 mm versions have a grey, blue or pink dial.",
+  "The maker's picture shows the crown more from the front than the photos do.",
+  "The hands are thinner than the hub: do not draw them as wide batons."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "version": "Oris 01 754 7741 4065-07 5 20 63, steel, blue dial, light brown strap",
+ "front": [
+  {
+   "page": "https://bobswatches.com/oris/oris-big-crown-pointer-date-blue-dial.html",
+   "image": "https://www.bobswatches.com/oris/images/zOris-Big-Crown-139121.jpg",
+   "note": "straight, the exact reference, 800 x 1224; the crown is cut off at the right edge"
+  },
+  {
+   "page": "https://bobswatches.com/oris/oris-big-crown-pointer-date-blue-dial.html",
+   "image": "https://www.bobswatches.com/cdn-cgi/image/width=768,quality=85,sharpen=0.5/oris/images/zOris-Big-Crown-139121s-Edit.jpg",
+   "note": "straight, smaller, the whole crown shows"
+  },
+  {
+   "page": "https://timeandtidewatches.com/?p=3390",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2018/03/Oris-Big-Crown-Pointer-Date-blue.jpg",
+   "note": "turned, the same version, sharp; shows all four lugs"
+  },
+  {
+   "page": "https://gundersons.com/products/oris-big-crown-pointer-date-40mm-blue-dial",
+   "image": "https://gundersons.com/cdn/shop/files/0175477854065-0782002-BigCrownPointerDate-sps.png?v=1786547875&width=2045",
+   "note": "slightly turned, current reference 7785 on a bracelet"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://gundersons.com/products/oris-big-crown-pointer-date-40mm-blue-dial",
+   "image": "https://gundersons.com/cdn/shop/files/HGSrHTJ9rCPNsDk5a9Ek-v1.webp?v=1786547874&width=2026",
+   "note": "turned about 40 degrees but seen from straight above, current reference 7785"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://gundersons.com/products/oris-big-crown-pointer-date-40mm-blue-dial",
+   "image": "https://gundersons.com/cdn/shop/files/cPqRcQywJFbMJZprJcBA-v1.avif?v=1786547874&width=1798",
+   "note": "angled, crown side, current reference 7785"
+  },
+  {
+   "page": "https://monochrome-watches.com/oris-big-crown-pointer-date-40mm-oxblood-red-dial-review-price/",
+   "image": "https://monochrome-watches.com/wp-content/uploads/2019/06/Oris-Big-Crown-Pointer-Date-40mm-Oxblood-Red-Dial-5.jpg",
+   "note": "low angled view of the older 7741 case, red dial"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.exquisitetimepieces.com/collections/oris-big-crown/products/oris-01-754-7785-4065-07-8-20-02-big-crown-pointer-date",
+   "image": "https://www.exquisitetimepieces.com/cdn/shop/files/5160191896.jpg?width=900",
+   "note": "red crescent, date numbers, track and ring ridges"
+  },
+  {
+   "page": "https://www.exquisitetimepieces.com/collections/oris-big-crown/products/oris-01-754-7785-4065-07-8-20-02-big-crown-pointer-date",
+   "image": "https://www.exquisitetimepieces.com/cdn/shop/files/5160190866.jpg?width=900",
+   "note": "hands and dial close up"
+  }
+ ],
+ "colours": {
+  "case": "#B9B6B0",
+  "dial": "#55667A",
+  "numerals": "#F1EFE8",
+  "glow": "#E9F0C0",
+  "date_tip": "#E0222F",
+  "strap": "#A98566",
+  "stitching": "#6E4A34"
+ },
+ "measures": {
+  "width_mm": 40,
+  "thickness_mm": 11.2,
+  "lug_to_lug_mm": 48,
+  "strap_mm": 20,
+  "back_notches": 6,
+  "seen_on_photo": "ridged ring about 5 percent of the width on each side; glass about 80 percent; crown about 18 percent of the width in height"
+ },
+ "watch_out": [
+  "7741 is the older case and 7785 the current one. The dial is the same, but the date on Bob’s photo is the 23rd.",
+  "The date hand and the seconds hand lie almost on top of each other in the front photo.",
+  "The dial looks light blue or dark slate, depending on the light.",
+  "There is no date window.",
+  "The date numbers turn with the circle, the hour numerals stand upright.",
+  "The 36 and 38 mm versions have other proportions."
+ ]
+}

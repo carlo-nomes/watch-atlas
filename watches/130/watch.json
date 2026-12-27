@@ -1,0 +1,243 @@
+{
+ "id": 130,
+ "status": "page",
+ "slug": "f-p-journe-tourbillon-souverain",
+ "brand": "F.P. Journe",
+ "model": "Tourbillon Souverain",
+ "year": "1999",
+ "type": "high-watchmaking",
+ "tagline": "A tourbillon beside a small clock",
+ "family": "",
+ "collections": [],
+ "version": "The first type, with brass movement, watch number 53/99T: platinum, 38 mm, pink gold-coloured dial, black alligator strap. It has the words Remontoir d'Egalité at the top and no jumping seconds.",
+ "drawn": {
+  "what": "first type, no. 53/99T, platinum, 38 mm",
+  "when": "about 1999"
+ },
+ "summary": "A round platinum watch of 38 mm with a warm salmon-coloured dial and no hands in the middle. The time is on a small silver dial on the right, held by three screws. On the left a round opening shows the tourbillon, a turning cage that carries the balance. A third, smaller opening near 6 shows the wheel of the constant-force device. A blue hand at the top left points at a curved row of numbers from 0 to 42, the power gauge. Old-fashioned black lettering follows the edge.",
+ "identify": [
+  "The time sits on a small silver dial at 3, held by three little ears with screws. The middle of the watch has no hands.",
+  "A large round opening at 9 with the turning tourbillon behind one long steel bridge, and a small second opening near 6.",
+  "The words Remontoir d'Egalité along the top edge and Invenit et Fecit along the bottom."
+ ],
+ "facts": {
+  "ring": "Smooth, polished and rounded",
+  "markers": "Black Arabic numerals 1 to 12 on the small time dial, with 5 to 60 for the minutes around them",
+  "hands": "Two short blue steel hands, wide and round at the centre and thin at the tip, and a longer blue drop-shaped hand for the power gauge",
+  "small_dials": "One, for the time, at 3. The two other rounds are openings",
+  "date": "None",
+  "crown_buttons": "Flat crown at 3 with a rope pattern, in a pale pink gold colour, no pushers"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Round polished platinum case, 38 mm wide, with a smooth curved wall.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A narrow, smooth, rounded polished ring.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "Four polished lugs that flow out of the case in a curve and end square. They get narrower towards the tips and bend down.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Salmon to pink gold in colour with a fine grainy surface. Three flat steel screws hold it: one at the left above the tourbillon, one at the upper right and one at the bottom near 5:30.",
+   "at": null
+  },
+  {
+   "name": "Time dial",
+   "text": "A round silver dial on the right half, a little under half as wide as the main dial. A steel frame with three round ears holds it, each ear with a slotted screw: at the top, at the lower left and at the lower right.",
+   "at": null
+  },
+  {
+   "name": "Time numerals",
+   "text": "Black Arabic numerals 1 to 12 in an old style, with their tops outwards, so the 6 is upside down. A ring like a railway track follows, then the minutes 5 to 60 in small figures, also with the tops outwards. The middle has a pattern of tiny pyramids.",
+   "at": null
+  },
+  {
+   "name": "Time hands",
+   "text": "Two blue steel hands. Each starts wide at the round centre and narrows in a curve to a thin tip. The minute hand reaches the track, the hour hand the numerals.",
+   "at": null
+  },
+  {
+   "name": "Tourbillon opening",
+   "text": "A large round opening on the left half, about as wide as the time dial. A flat silver ring with a circle of black dots lies around it.",
+   "at": null
+  },
+  {
+   "name": "Tourbillon",
+   "text": "In the opening: a steel cage with three curved arms and a gold-coloured balance wheel, with a ruby in the middle.",
+   "at": null
+  },
+  {
+   "name": "Tourbillon bridge",
+   "text": "One straight polished steel arm from the middle of the tourbillon down to about 7, on the outside of the opening. It ends in a foot shaped like a blunt triangle with one large screw and two pins.",
+   "at": null
+  },
+  {
+   "name": "Remontoir opening",
+   "text": "A small round opening just left of 6 with a gold-coloured wheel. A short steel arm runs from its middle to the right and ends in the same triangular foot.",
+   "at": null
+  },
+  {
+   "name": "Power gauge",
+   "text": "A blue drop-shaped hand turns on a point at the upper left. It points to the right at the numbers 0, 10, 20, 30 and 42, which run down in a curve from the top near 12.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "Black letters with small feet along the edge: Remontoir at the upper left, d'Egalité at the upper right, Invenit et Fecit at the lower left. The maker name at the lower right is not drawn as text.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand and date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown",
+   "text": "A flat round crown at 3 with a slanting rope pattern. Its colour is a pale pink gold, warmer than the case.",
+   "at": null
+  },
+  {
+   "name": "Strap",
+   "text": "Black alligator leather with large scales and dark stitching, with a platinum pin buckle.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap ends straight between the lugs, with a small gap to the round case.",
+   "at": null
+  }
+ ],
+ "views": {
+  "back": "A platinum rim with six screws around a flat sapphire window. Shallow engraved words and the number of the watch run around the rim. Behind the glass lies one large silver-coloured plate with straight stripes, two toothed steel wheels at the top, a narrow slot, and gold-coloured lettering in curved lines. From behind, the crown is on the left.",
+  "side": "The ring is rounded and the wall curves inwards to the back. The lugs swing out of the wall and bend down in one line. The flat crown has a slanting rope pattern around it and three tiny dots on its end.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "platinum",
+  "dial_colour": "salmon",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "arabic",
+  "hands": "other",
+  "small_dials": 1,
+  "features": [
+   "tourbillon",
+   "power-gauge",
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "hand-wound",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 38,
+   "src": 1
+  },
+  "movement": {
+   "v": "Hand-wound, calibre 1498 of brass, 25 jewels, with tourbillon and constant-force device. The gauge runs to 42 hours",
+   "src": 1
+  },
+  "reference": {
+   "v": "Reference T, watch number 53/99T",
+   "src": 1,
+   "note": "The letter T for the first type comes from Phillips."
+  },
+  "made": {
+   "v": "About 1999. The first type was made from 1999 to 2003",
+   "src": 4
+  },
+  "glass": {
+   "v": "Sapphire in the back",
+   "src": 1,
+   "note": "The front glass is not named in the sources."
+  }
+ },
+ "story": "François-Paul Journe made his first tourbillon wristwatch for himself in 1991. Hardly anyone could make a living from such a watch then. In 1999 he started his own brand with a series version, and used an old trick to pay for it. Twenty buyers paid in advance, and their watches got the numbers 1 to 20 on the dial. The regular watches followed. A tourbillon turns the balance to even out the pull of gravity. The second device, the remontoir d'égalité, winds a small spring again and again, so that the balance always gets the same push. You can see its wheel near 6. The movements were of brass until 2003, and SJX puts the total between about 280 and 400 watches. In 2004 a new model with jumping seconds took over. It ended in 2015, and Journe now makes a tourbillon with an upright cage.",
+ "lookalikes": [
+  {
+   "id": 69,
+   "differs": "The Résonance by the same maker has two equal time dials side by side and its crown at 12. The Tourbillon Souverain has one time dial, a turning cage on the left and its crown at 3."
+  },
+  {
+   "id": 29,
+   "differs": "The Lange 1 also puts the time off centre, but on the left, with a large two-digit date and no opening in the dial."
+  },
+  {
+   "id": 41,
+   "differs": "The RM 001 shows a tourbillon too, but in a barrel-shaped case with screws in the ring and hands in the middle."
+  }
+ ],
+ "also_similar": [
+  "F.P. Journe Tourbillon Souverain with deadbeat seconds, 2004 to 2015",
+  "F.P. Journe Tourbillon Souverain Vertical",
+  "F.P. Journe Tourbillon Souscription, 20 pieces",
+  "F.P. Journe Ruthenium Tourbillon, 40 mm"
+ ],
+ "price": {
+  "range": "about €450,000 to €1,200,000",
+  "covers": "Auction results at Phillips in 2022 for this first type: 441,000 Swiss francs for a white gold dial from 2003, and 1,240,000 US dollars for a pink gold dial from about 1999. Rounded and not converted at an exact rate. Later models with jumping seconds cost less.",
+  "estimate": true,
+  "date": "2026-12",
+  "link": "https://www.phillips.com/detail/fp-journe/175679"
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Sotheby's 2022, lot 75: Tourbillon Souverain à Remontoir d'Egalité, platinum with pink dial, no. 53/99T, with a straight front photo",
+   "url": "https://www.sothebys.com/en/buy/auction/2022/important-watches/tourbillon-souverain-a-remontoir-degalite-a"
+  },
+  {
+   "title": "Phillips New York 2022, lot 48: Tourbillon Souverain no. 038/99T, platinum with pink gold dial, with photos of the back and crown side",
+   "url": "https://www.phillips.com/detail/fp-journe/175679"
+  },
+  {
+   "title": "Phillips Geneva 2022, lot 231: Tourbillon Souverain no. 251-03T, with a photo of the back",
+   "url": "https://www.phillips.com/detail/fp-journe/CH080322/231"
+  },
+  {
+   "title": "SJX Watches: A guide to the original F.P. Journe Tourbillon Remontoir d'Egalité",
+   "url": "https://watchesbysjx.com/2016/06/a-collectors-guide-to-the-original-f-p-journe-tourbillon.html"
+  },
+  {
+   "title": "Phillips: The history of the F.P. Journe tourbillon",
+   "url": "https://phillips.com/article/150048361/fp-journe-tourbillon-history-phillips-reloaded"
+  },
+  {
+   "title": "Revolution: A guide to F.P. Journe, Tourbillon Souverain",
+   "url": "https://revolutionwatch.com/f-p-journe-tourbillon-souverain-guide"
+  },
+  {
+   "title": "Phillips New York 2024, lot 80: Tourbillon Souverain no. 319-TN with jumping seconds, about 2007",
+   "url": "https://www.phillips.com/detail/fp-journe/202355"
+  }
+ ],
+ "review": {
+  "front": "Placeholder. The drawing is still to come.",
+  "views": "Back after tilted photos of two sister watches, no. 038/99T and no. 251-03T (Phillips). Side after a tilted photo of the crown side of no. 038/99T.",
+  "facts": "The drawn watch from Sotheby's. Numbers, years and types from SJX and Phillips. The calibre from Sotheby's, Phillips and Revolution.",
+  "by": "facts gathered, no second reader yet",
+  "date": "2026-12-27",
+  "open": [
+   "No photo of the back or the side of no. 53/99T itself was found. Sotheby's says it has a see-through back with six screws.",
+   "Yellow gold-coloured dials are the most common. Pink ones are rarer and change colour with age, so each one looks different.",
+   "The thickness of the first type was not found. Revolution gives 9.9 mm for the Tourbillon Souverain without saying which type, and Phillips gives it for the later one.",
+   "How many were made is an estimate by collectors, not a number from the maker.",
+   "Early screws in the back have a slot according to SJX. Those in the photos have three small holes or notches."
+  ]
+ }
+}

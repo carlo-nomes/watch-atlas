@@ -1,0 +1,85 @@
+{
+ "version": "F.P. Journe Tourbillon Souverain, first type (reference T, brass movement), no. 53/99T, platinum, pink dial, black alligator strap",
+ "front": [
+  {
+   "page": "https://www.sothebys.com/en/buy/auction/2022/important-watches/tourbillon-souverain-a-remontoir-degalite-a",
+   "image": "https://sothebys-md.brightspotcdn.com/dims4/default/37d6c4b/2147483647/strip/true/crop/2000x2000+0+0/resize/1024x1024!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fe5%2F5e%2F3e3066044a23a8cad2041b2c58b1%2F061n11058-c5t3f-01.jpg",
+   "note": "straight, 1024 x 1024, the exact watch; the same picture exists at 2000 px on Sotheby's page"
+  },
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_001.jpg",
+   "note": "turned slightly, 1500 x 1724, sister watch 038/99T, other strap"
+  },
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/CH080322/231",
+   "image": "https://dist.phillips.com/auction-assets/CH080322/175633_001.jpg",
+   "note": "turned slightly, no. 251-03T with silver-coloured dial"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_005.jpg",
+   "note": "tilted, whole back of 038/99T"
+  },
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/CH080322/231",
+   "image": "https://dist.phillips.com/auction-assets/CH080322/175633_004.jpg",
+   "note": "tilted, whole back of 251-03T, the engraving is deeper and later"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_003.jpg",
+   "note": "crown side, tilted, 038/99T: lugs, crown, rounded ring"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_004.jpg",
+   "note": "close: tourbillon, remontoir, time dial"
+  },
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_006.jpg",
+   "note": "close: back rim, screws, crown pattern"
+  },
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_007.jpg",
+   "note": "front on hand, soft light, true dial colour"
+  },
+  {
+   "page": "https://www.phillips.com/detail/fp-journe/175679",
+   "image": "https://dist.phillips.com/auction-assets/NY080322/175679_008.jpg",
+   "note": "front on hand, tilted"
+  }
+ ],
+ "colours": {
+  "case": "#d4d1cd",
+  "dial": "#f0b97c",
+  "time dial": "#eeedea",
+  "hands": "#2f6f9f",
+  "lettering": "#2a2420",
+  "balance": "#d9a637",
+  "crown": "#cdb09a",
+  "strap": "#15151a"
+ },
+ "measures": {
+  "width_mm": 38,
+  "front photo (close-up in the screenshot, 930 px)": "case about 820 px wide, dial about 705 px, time dial frame about 318 px across centred at 63% / 49%, tourbillon ring about 335 px centred at 27% / 49%, remontoir opening about 125 px centred at 45% / 75%",
+  "dial screws": 3,
+  "back screws": 6,
+  "power gauge": "0 10 20 30 42"
+ },
+ "watch_out": [
+  "Later models (from 2004) have a small seconds dial at 6 instead of the remontoir opening and other words on the dial.",
+  "Do not add hands or a hub in the centre of the main dial.",
+  "The hour numerals and the minutes have their tops outwards.",
+  "The crown is warmer in colour than the case on both 1999 watches.",
+  "The maker name at the lower right has to become a bar."
+ ]
+}

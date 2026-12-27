@@ -1,0 +1,83 @@
+{
+ "version": "Sinn 103 St, ref. 103.031, polished steel, acrylic glass, day and date, black leather strap",
+ "front": [
+  {
+   "page": "https://ocarat.com/en/pilot-chronograph-103-st-sinn-15789.html",
+   "image": "https://images.ocarat.com/487274-thickbox_default/pilot-chronograph-103-st-sinn.jpg",
+   "note": "straight, 800 x 800, the exact version on leather strap"
+  },
+  {
+   "page": "https://classic-watch.de/Sinn-103-St_1",
+   "image": "https://www.classic-watch.de/media/image/product/732/lg/sinn-103-st_1.jpg",
+   "note": "straight, 615 x 800, the same watch on the bracelet, larger and sharper: best for dial, ring and hands"
+  },
+  {
+   "page": "https://www.watchbuys.com/store/pc/Sinn-103-St-Acrylic-on-Strap-184p290.htm",
+   "image": "https://www.watchbuys.com/store/pc/catalog/detail/SI-001.jpg",
+   "note": "tilted, 768 x 576, on leather strap"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://bernardwatch.com/watch/SIN161",
+   "image": "https://www.bernardwatch.com/image/sin161mvmt.jpg",
+   "note": "straight on, turned about 60 degrees, 1200 x 903, matte version of 2016"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://bernardwatch.com/watch/SIN161",
+   "image": "https://www.bernardwatch.com/image/sin161s2.jpg",
+   "note": "crown side, straight, 1200 x 415, matte version of 2016"
+  },
+  {
+   "page": "https://en.webchronos.net/iconic/49018/",
+   "image": "https://www.webchronos.net/wp-content/uploads/2020/07/SIN13.jpg",
+   "note": "crown side, straight, 880 x 307, older polished 103.B.AUTO"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://bernardwatch.com/watch/SIN161",
+   "image": "https://www.bernardwatch.com/image/sin161f.jpg",
+   "note": "lying on its side: strap, buckle, dome, lug facets"
+  },
+  {
+   "page": "https://en.webchronos.net/features/130523/",
+   "image": "https://www.webchronos.net/wp-content/uploads/2025/01/no98_1tokusinn_2.webp",
+   "note": "tilted, on the right, next to a 103 Klassik 12"
+  },
+  {
+   "page": "https://en.webchronos.net/iconic/49018/",
+   "image": "https://www.webchronos.net/wp-content/uploads/2020/07/SIN08.jpg",
+   "note": "straight front of the older 103.B.AUTO: date only, no day, SWISS MADE"
+  }
+ ],
+ "colours": {
+  "case": "#c8c9cb",
+  "ring": "#1b1b1c",
+  "ring numbers": "#c9c6bf",
+  "dial": "#0e0f10",
+  "numerals and hands": "#e9ead4",
+  "blocks": "#ffffff",
+  "strap": "#1a1a1a",
+  "stitching": "#d8cfb8"
+ },
+ "measures": {
+  "width_mm": 41,
+  "thickness_mm": 15.9,
+  "lug_to_lug_mm": 47.5,
+  "lug_width_mm": 20,
+  "front photo (Classic-Watch, close-up in the screenshot at 2x)": "ring about 770 px wide, dial opening about 585 px, small dials about 185 px, their centres about 155 px from the middle",
+  "ring numbers": 11,
+  "hour blocks": 12,
+  "numerals": 8
+ },
+ "watch_out": [
+  "Older automatic versions have only a date, and the 103 St Sa has sapphire glass and a see-through back.",
+  "The numbers on the turning ring have their tops outwards; the dial numerals are upright.",
+  "The teeth on the ring come in groups with short gaps.",
+  "The small dials sit at 6, 9 and 12, not at 3.",
+  "The photos at Worn and Wound could not be opened in the browser, and neither could Sinn's own site."
+ ]
+}

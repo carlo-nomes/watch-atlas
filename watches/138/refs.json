@@ -1,0 +1,64 @@
+{
+ "version": "HM1 rose gold, number 34, tan alligator strap (Phillips, March 2024)",
+ "front": [
+  {
+   "page": "https://phillips.com/detail/mbf/191372",
+   "image": "https://dist.phillips.com/auction-assets/CH080124/191372_001.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "straight, the exact watch; light falls from the side"
+  },
+  {
+   "page": "https://phillips.com/detail/mbf/191372",
+   "image": "https://dist.phillips.com/auction-assets/CH080124/191372_004.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "on the wrist, turned a little; same watch"
+  },
+  {
+   "page": "https://masterhorologer.com/2009/04/12/mbf-horological-machine-hm1/",
+   "image": "https://masterhorologer.com/wp-content/uploads/2009/04/MBF-Horological-Machine-No.1-HM1-1.jpg",
+   "note": "maker picture, strongly angled, rose gold on a black strap, front and back together"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://phillips.com/detail/mbf/191372",
+   "image": "https://dist.phillips.com/auction-assets/CH080124/191372_002.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "almost straight, the exact watch, number 34"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://masterhorologer.com/2009/04/12/mbf-horological-machine-hm1/",
+   "image": "https://i0.wp.com/masterhorologer.com/wp-content/uploads/2009/04/MBF-Horological-Machine-No.1-HM1-3.jpg",
+   "note": "close, angled view of the left end: wall, lug and side screw; rose gold"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://masterhorologer.com/2009/04/12/mbf-horological-machine-hm1/",
+   "image": "https://i0.wp.com/masterhorologer.com/wp-content/uploads/2009/04/MBF-Horological-Machine-No.1-HM1-3.jpg",
+   "note": "hour hand, clear bridge, tourbillon and lug eye"
+  }
+ ],
+ "colours": {
+  "case": "#C58C63",
+  "case_light": "#E3B58F",
+  "plate": "#BFC0C2",
+  "dial": "#4A4B50",
+  "numerals": "#E9E4D6",
+  "hands": "#D3A07C",
+  "strap": "#A5541A",
+  "stitching": "#B9AE97"
+ },
+ "measures": {
+  "width_mm": 64,
+  "height_mm": 41,
+  "thickness_mm": 14,
+  "seen_on_photo": "outline about 1.57 times as wide as tall; frame about 6 percent of the width; dials about 30 percent of the width each; tourbillon about 19 percent; strap at the case about 49 percent"
+ },
+ "watch_out": [
+  "White gold version has light dials with dark centres, the opposite of rose gold.",
+  "The 3 and the 45 are hidden by the tourbillon. The 2, 4, 40 and 50 are partly covered.",
+  "The lugs sit near the middle, not at the ends of the case.",
+  "The crown hardly shows from the front.",
+  "Maker letters on the hour dial: leave them out or use bars."
+ ]
+}

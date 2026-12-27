@@ -102,6 +102,7 @@
   "breguet": "Ring near the tip",
   "cathedral": "Cathedral (segmented, like a window)",
   "syringe": "Syringe (bar with a needle tip)",
+  "tapered": "Tapered bars",
   "other": "Another shape",
   "none": "No hands"
  },
@@ -115,6 +116,7 @@
  "features": {
   "date": "Date window",
   "day": "Day of the week",
+  "pointer-date": "Date shown by a hand",
   "date-magnifier": "Magnifier over the date",
   "big-date": "Large two-digit date",
   "moon-phase": "Moon phase",
@@ -127,6 +129,7 @@
   "calendar": "Month or full calendar",
   "perpetual-calendar": "Perpetual calendar",
   "chime": "Chimes the time",
+  "wandering-hours": "Hours on moving discs",
   "small-seconds": "Small seconds dial",
   "turning-ring": "Ring that turns",
   "inner-ring": "Turning ring under the glass",

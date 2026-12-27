@@ -1,0 +1,63 @@
+{
+ "version": "Timex Marlin 1965 Reissue, TW2R47900, steel, silver sunburst dial, black lizard-pattern strap",
+ "front": [
+  {
+   "page": "https://timex.com/products/marlin-1965-reissue-hand-wound-34mm-leather-strap-watch-tw2r47900",
+   "image": "https://timex.com/cdn/shop/files/TW2R47900.png?v=1788227030",
+   "note": "straight, 1000 x 1200, the exact version, whole watch"
+  },
+  {
+   "page": "https://timex.com/products/marlin-1965-reissue-hand-wound-34mm-leather-strap-watch-tw2r47900",
+   "image": "https://timex.com/cdn/shop/files/TW2R47900_X_3c8f4280-01d9-417f-85b1-89d7570057a8.png?v=1788227030",
+   "note": "the same picture, cropped larger, 574 x 1200"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://theslenderwrist.com/?p=2962",
+   "image": "https://theslenderwrist.com/wp-content/uploads/Timex-Marlin-34-case-back-scaled.jpg",
+   "note": "tilted, 2560 x 1920, black-dial version TW2T18200"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://theslenderwrist.com/?p=2962",
+   "image": "https://theslenderwrist.com/wp-content/uploads/Timex-Marlin-34-crown-1920x1440.jpg",
+   "note": "crown side, low angle, black-dial version, same case"
+  },
+  {
+   "page": "https://timex.com/products/marlin-1965-reissue-hand-wound-34mm-leather-strap-watch-tw2r47900",
+   "image": "https://timex.com/cdn/shop/files/TW2R47900_B.png?v=1788227030",
+   "note": "crown side, tilted, the exact version"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://theslenderwrist.com/?p=2962",
+   "image": "https://theslenderwrist.com/wp-content/uploads/Timex-Marlin-34-on-side-scaled.jpg",
+   "note": "lying on its side, black-dial version, shows lugs and strap ends"
+  }
+ ],
+ "colours": {
+  "case": "#d2d3d4",
+  "dial": "#c3beb7",
+  "dial edge": "#e6e1d6",
+  "numerals and hands": "#1b1816",
+  "strap": "#141416"
+ },
+ "measures": {
+  "width_mm": 34,
+  "thickness_mm": 10,
+  "lug_to_lug_mm": 41,
+  "lug_width_mm": 18,
+  "front photo (in the screenshot)": "case about 328 px wide, dial opening about 255 px, lug to lug about 397 px, crown sticks out about 16 px",
+  "numerals": 6,
+  "bars": 6
+ },
+ "watch_out": [
+  "The small hand between the hour and minute hand in the photo is the tail of the seconds hand, not a fourth hand.",
+  "Other 34 mm Marlins have boxed numerals, a gold-coloured case or a California dial.",
+  "Numerals stand upright and are not turned to the centre.",
+  "The case has flat cut corners at the root of each lug."
+ ]
+}

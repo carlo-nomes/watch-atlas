@@ -1,0 +1,79 @@
+{
+ "version": "Urwerk UR-103.01, white gold with fine grooves, 2003, number 12/25 (Phillips CH080320/230)",
+ "front": [
+  {
+   "page": "https://phillips.com/detail/urwerk/CH080320/230",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/145219_001.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "nearly straight from above, the exact watch"
+  },
+  {
+   "page": "https://phillips.com/detail/urwerk/CH080320/230",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/145219_004.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "angled, the exact watch, shows the window clearly"
+  },
+  {
+   "page": "https://phillips.com/detail/urwerk/CH080320/230",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/145219_011.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "on the wrist, the exact watch"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://phillips.com/detail/urwerk/CH080320/230",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/145219_002.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "turned about 30 degrees, the exact watch, very clear"
+  },
+  {
+   "page": "https://revolutionwatch.com/the-revolutionary-list-30-pioneering-watches-the-urwerk-ur-103",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2025/12/06-URWERK-UR-103-03.jpg",
+   "note": "later 103.03 in red gold, other texts and dials"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://phillips.com/detail/urwerk/CH080320/230",
+   "image": "https://dist.phillips.com/auction-assets/CH080320/145219_003.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "angled from the left: side panel, arch and lower strap screw"
+  },
+  {
+   "page": "https://www.acollectedman.com/collections/modern/products/urwerk-103-01-ew-white-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/products/Urwerk_103_01_EW_Rose_Gold_A_Collected_Man_London_WWG_U1462_05.jpg?v=1668593965&width=900",
+   "note": "on the wrist, angled, same version in white gold"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://revolutionwatch.com/the-revolutionary-list-30-pioneering-watches-the-urwerk-ur-103",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2025/12/03-URWERK-UR-103-01.jpg",
+   "note": "yellow or rose gold 103.01 with a smooth front, shows the scale and the lettering"
+  }
+ ],
+ "colours": {
+  "case": "#A89C90",
+  "case_polished": "#D9D3C9",
+  "scale": "#5E6A85",
+  "scale_text": "#D5DAE4",
+  "hour_disc": "#D8D8D8",
+  "hour_number": "#26282E",
+  "back_plate": "#7E7970",
+  "back_dials": "#34385A",
+  "strap": "#3A2224",
+  "stitching": "#7A4420"
+ },
+ "measures": {
+  "length_mm": 50,
+  "width_mm": 36,
+  "thickness_mm": 13.5,
+  "strap_cutout": "about 55 percent of the width",
+  "back_plate_screws": 4,
+  "seen_on_photo": "window points about 63 percent down the case; window almost 85 percent as wide as the case"
+ },
+ "watch_out": [
+  "The UR-103.03 and later have a large U-shaped window. The drawn first version has only the crescent.",
+  "The minute scale runs from right to left: 0 is at the right.",
+  "There is also a first version with a smooth front.",
+  "White gold looks warm grey in these photos.",
+  "The blue tone of the scale may partly come from the coating on the glass.",
+  "Leave out the maker name in the window and on the back."
+ ]
+}

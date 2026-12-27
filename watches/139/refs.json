@@ -1,0 +1,69 @@
+{
+ "version": "RM 011 Felipe Massa, titanium, black rubber strap, about 2014 (Sotheby’s lot 2192)",
+ "front": [
+  {
+   "page": "https://www.sothebys.com/en/buy/auction/2023/important-watches-i-2/felipe-massa-reference-rm011-a-titanium-semi",
+   "image": "https://sothebys-md.brightspotcdn.com/dims4/default/b183c8f/2147483647/strip/true/crop/2000x2000+0+0/resize/4096x4096!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fwebnative%2Fimages%2Fef%2F6c%2Ff54f98e04db78d00d66aff2689e6%2Fhk1354-cr72t-025-01-t1-01.jpg",
+   "note": "straight, the exact watch, very sharp"
+  },
+  {
+   "page": "https://wristaficionado.com/products/richard-mille-rm-011-felipe-massa-flyback-chronograph-titanium-2014.oembed",
+   "image": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/richard-mille-rm-011-felipe-massa-flyback-chronograph-titanium-richard-mille-1240696814.jpg?v=1779917533",
+   "note": "straight, same model of 2014, light grey strap"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.phillips.com/detail/richard-mille/135517",
+   "image": "https://dist.phillips.com/auction-assets/HK080220/964_003.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "tilted and cropped, titanium Le Mans version RM011 AH Ti"
+  },
+  {
+   "page": "https://phillips.com/detail/richard-mille/CH080322/188",
+   "image": "https://dist.phillips.com/auction-assets/CH080322/167025_002.jpg?fit=bounds&optimize=medium&width=960&height=960",
+   "note": "tilted, almost the whole back, black titanium"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://origin-www.richardmille.com/historical-models/rm-011-automatic-chronograph-felipe-massa",
+   "image": "https://media.richardmille.com/wp-content/uploads/2020/02/19114210/richard-mille-rm-011-automatic-chronograph-felipe-massa-45325.jpg",
+   "note": "crown side seen from slightly above, blue ceramic version; same shapes"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.sothebys.com/en/buy/auction/2023/important-watches-i-2/felipe-massa-reference-rm011-a-titanium-semi",
+   "image": "https://sothebys-md.brightspotcdn.com/dims4/default/b183c8f/2147483647/strip/true/crop/2000x2000+0+0/resize/4096x4096!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fwebnative%2Fimages%2Fef%2F6c%2Ff54f98e04db78d00d66aff2689e6%2Fhk1354-cr72t-025-01-t1-01.jpg",
+   "note": "4096 pixels wide: dial, date frame and buttons can be read"
+  }
+ ],
+ "colours": {
+  "case": "#B9B3AE",
+  "screws": "#6B6864",
+  "rim": "#141414",
+  "dial": "#3B3B3D",
+  "wheels": "#C9C4BA",
+  "numerals": "#F2F2F2",
+  "red": "#C8203A",
+  "yellow": "#F2D91E",
+  "strap": "#1F2023"
+ },
+ "measures": {
+  "height_mm": 50,
+  "width_mm": 40,
+  "thickness_mm": 16,
+  "front_screws": 12,
+  "back_screws": 8,
+  "edge_dots": 12,
+  "seen_on_photo": "front plate about 1.21 times as tall as wide; dial opening about 68 percent of the plate width and height"
+ },
+ "watch_out": [
+  "Twelve screws on the front plate, eight on the back.",
+  "The countdown dial at 9 has its numbers running backwards.",
+  "The dial at 6 has two hands on one centre.",
+  "The Le Mans versions have two grooves in the ring at 12 and 6. The drawn watch has none.",
+  "The later RM 11-03 has a different dial and buttons.",
+  "Leave out the maker name at the top of the rim."
+ ]
+}

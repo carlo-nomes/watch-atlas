@@ -1,0 +1,69 @@
+{
+ "version": "Bulgari Bulgari BB 33 GL, yellow gold, black dial, quartz with date, black leather strap",
+ "front": [
+  {
+   "page": "https://58facettes.com/products/695178-bulgari-bulgari-bb33gl-18k-yellow-gold-gerald-genta-design-roman-coin-monete-bulgari",
+   "image": "https://58facettes.com/cdn/shop/files/mp_28019_0_31f5bd4b-ca7b-4972-b84a-aaa9e46ac622_1200x1200.jpg?v=1780489740",
+   "note": "straight, 1024 x 1024, the exact version; the lug ends are visible, the strap is cut off"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/bulgari-ref-bb33gl-bulgari-lot-362-129",
+   "image": "https://images-catalog.antiquorum.swiss/images/362/lots/129/129.jpg",
+   "note": "straight, 2048 x 2048, but the AUTOMATIC version with seconds hand and framed date; use for ring, lugs and whole strap"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://58facettes.com/products/695178-bulgari-bulgari-bb33gl-18k-yellow-gold-gerald-genta-design-roman-coin-monete-bulgari",
+   "image": "https://58facettes.com/cdn/shop/files/mp_28019_6_5c2bd2bd-340f-4b28-86e5-9d3ec85efe31_1000x1000.jpg?v=1780489749",
+   "note": "whole back, turned about 60 degrees, serial number blurred"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://58facettes.com/products/695178-bulgari-bulgari-bb33gl-18k-yellow-gold-gerald-genta-design-roman-coin-monete-bulgari",
+   "image": "https://58facettes.com/cdn/shop/files/mp_28019_5_913db961-ba8d-4093-939f-85bbe9034b81_1000x1000.jpg?v=1780489733",
+   "note": "crown side, low angle"
+  },
+  {
+   "page": "https://58facettes.com/products/695178-bulgari-bulgari-bb33gl-18k-yellow-gold-gerald-genta-design-roman-coin-monete-bulgari",
+   "image": "https://58facettes.com/cdn/shop/files/mp_28019_4_b8b68887-281b-4d94-b797-4634aa363477_1000x1000.jpg?v=1780489721",
+   "note": "left side, low angle, shows the hooked lug ends"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://58facettes.com/products/695178-bulgari-bulgari-bb33gl-18k-yellow-gold-gerald-genta-design-roman-coin-monete-bulgari",
+   "image": "https://58facettes.com/cdn/shop/files/mp_28019_7_abfa9aa5-514c-43d9-a0c1-511952a13dae_1000x1000.jpg?v=1780489737",
+   "note": "close: ring letters, crown, 12, hidden date"
+  },
+  {
+   "page": "https://58facettes.com/products/695178-bulgari-bulgari-bb33gl-18k-yellow-gold-gerald-genta-design-roman-coin-monete-bulgari",
+   "image": "https://58facettes.com/cdn/shop/files/mp_28019_2_1332c1a2-bd52-4ab4-a3b0-c43d51082199_1000x1000.jpg?v=1780489754",
+   "note": "tilted, whole watch with strap"
+  }
+ ],
+ "colours": {
+  "case": "#e8b75e",
+  "letters": "#c98f2e",
+  "dial": "#121314",
+  "numerals and lines": "#d9c98a",
+  "hands": "#cf9440",
+  "date figures": "#6f6a4a",
+  "strap": "#111118"
+ },
+ "measures": {
+  "width_mm": 33,
+  "lug_to_lug_mm": 39,
+  "thickness_mm": 6,
+  "front photo (in the screenshot)": "case about 468 px wide, dial opening about 368 px, distance between the outer sides of the lugs about 315 px, crown sticks out about 32 px",
+  "letters": "7 + 7 with 2 dots"
+ },
+ "watch_out": [
+  "The letters read clockwise with their tops outwards on both halves, so the lower name is upside down.",
+  "The site draws no maker names: use bars or neutral marks for the ring letters.",
+  "The date is almost invisible: dark figures on black, no frame.",
+  "There is no line at 3.",
+  "Do not copy the seconds hand, inner circle and word AUTOMATIC from the Antiquorum photo."
+ ]
+}
