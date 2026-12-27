@@ -1,0 +1,76 @@
+{
+ "version": "AT100.40.AC.SD.A, rose gold, dark blue floor, black strap",
+ "front": [
+  {
+   "page": "https://watchesbysjx.com/2015/11/hands-on-with-the-jacob-co-astronomia-tourbillon.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2016/migrate/Jacob-Co.-Astronomia-Tourbillon-6.jpg",
+   "note": "Best view from above, slightly turned and tilted. Same case and movement, blue strap"
+  },
+  {
+   "page": "https://www.thewatchpages.com/watches/jacob-co-astronomia-tourbillon-at10040acsda/",
+   "image": "https://cdn.thewatchpages.com/app/uploads/2020/03/13214504/jacob-co-astronomia-tourbillon-at10040acsda.jpg",
+   "note": "Maker picture seen from low in front, black strap. Good for colours, lugs and spokes, not for outline"
+  },
+  {
+   "page": "https://www.watchonista.com/watches/jacob-co-astronomia-tourbillon-rose-gold/",
+   "image": "https://r2.watchonista.com/app/uploads/legacy/watchographer/1/watches/424453/pictures/jacobandcocom_922875969.jpg",
+   "note": "Maker picture from low in front, name in the window at 6"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://watchesbysjx.com/2015/11/hands-on-with-the-jacob-co-astronomia-tourbillon.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2016/migrate/Jacob-Co.-Astronomia-Tourbillon-5.jpg",
+   "note": "Almost straight, both keys folded, piece 7 of 18"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://watchesbysjx.com/2015/11/hands-on-with-the-jacob-co-astronomia-tourbillon.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2016/migrate/Jacob-Co.-Astronomia-Tourbillon-7.jpg",
+   "note": "Almost straight side, crisp outline of dome and lugs"
+  },
+  {
+   "page": "https://watchesbysjx.com/2015/11/hands-on-with-the-jacob-co-astronomia-tourbillon.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2016/migrate/Jacob-Co.-Astronomia-Tourbillon-8.jpg",
+   "note": "The same side, a little higher"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://watchesbysjx.com/2015/11/hands-on-with-the-jacob-co-astronomia-tourbillon.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2016/migrate/Jacob-Co.-Astronomia-Tourbillon-2.jpg",
+   "note": "Arms, diamond and globe"
+  },
+  {
+   "page": "https://watchesbysjx.com/2015/11/hands-on-with-the-jacob-co-astronomia-tourbillon.html",
+   "image": "https://watchesbysjx.com/wp-content/uploads/2016/migrate/Jacob-Co.-Astronomia-Tourbillon-4.jpg",
+   "note": "Tourbillon close up"
+  }
+ ],
+ "colours": {
+  "case": "#C98A5E",
+  "dial": "#14182E",
+  "spokes": "#B98A55",
+  "hands": "#1E5FA8",
+  "globe": "#2B6FC2",
+  "metal": "#B9B7B2",
+  "strap": "#1A1818"
+ },
+ "measures": {
+  "width": "50 mm",
+  "height": "25 mm with dome",
+  "small dial": "about 36 percent of the case width on the SJX front photo",
+  "globe": "about 17 percent of the case width",
+  "diamond": "about 10 percent of the case width",
+  "spokes": "about 12",
+  "back pins": "6"
+ },
+ "watch_out": [
+  "The four arms turn, so every photo shows another position. Pick one: dial on the right, tourbillon on the left, globe below and diamond above, as in the maker pictures.",
+  "Dial faces tourbillon, globe faces diamond.",
+  "The small dial must stay upright with XII at the top, whatever the angle of the arm.",
+  "No crown on the side.",
+  "Later Astronomia models are 47 mm, have other arms or a different floor."
+ ]
+}

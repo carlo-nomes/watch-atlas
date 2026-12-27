@@ -1,0 +1,72 @@
+{
+ "version": "Hemipode chronograph, steel, dark blue dial with four tone-on-tone small dials, black rubber strap, no. 0730/9999",
+ "front": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/ikepod-by-marc-newson-hemipode-lot-366-94",
+   "image": "https://images-catalog.antiquorum.swiss/images/366/lots/94/94.jpg",
+   "note": "straight, exact version, 2048 px"
+  },
+  {
+   "page": "https://www.artcurial.com/en/sales/IT3913/lots/11-a",
+   "image": "https://www.artcurial.com/item-images/FR/251/10631251_Vue.jpg",
+   "note": "straight, same case and layout but pale small dials and other lettering, 2446 x 3543"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/ikepod-by-marc-newson-hemipode-lot-366-94",
+   "image": "https://images-catalog.antiquorum.swiss/images/366/lots/94/94_2.jpg",
+   "note": "turned, exact version"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/ikepod-by-marc-newson-hemipode-lot-366-94",
+   "image": "https://images-catalog.antiquorum.swiss/images/366/lots/94/94_3.jpg",
+   "note": "straight, turned about 30 degrees, exact version"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-247",
+   "image": "https://cdn2.monacolegendauctions.com/lot_images/88307-247-03_va6e.jpg",
+   "note": "crown side from above, rose gold"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-33/lot-247",
+   "image": "https://cdn2.monacolegendauctions.com/lot_images/88308-247-04_v8da.jpg",
+   "note": "left side from above, button at 8, rose gold"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/ikepod-by-marc-newson-hemipode-lot-366-94",
+   "image": "https://images-catalog.antiquorum.swiss/images/366/lots/94/94_4.jpg",
+   "note": "strap end with steel stud, exact version"
+  }
+ ],
+ "colours": {
+  "case": "#b7b8b8",
+  "dial": "#0f1c45",
+  "dial_dark": "#0a0f1e",
+  "print": "#d3d6da",
+  "hands": "#e4e0d0",
+  "stopwatch_hand": "#e8542f",
+  "button_ends": "#e0702f",
+  "strap": "#1d1c1d"
+ },
+ "measures": {
+  "width_mm": 44,
+  "read from the straight photo, mm at 44 mm width": {
+   "visible dial": 34,
+   "small dials": 11.3,
+   "strap at the case": 24.7,
+   "strap at the lower end": 21
+  }
+ },
+ "watch_out": [
+  "Many dial layouts share this case: pale small dials (Artcurial), large date at 12, split seconds with an extra button. Draw the four tone-on-tone rings.",
+  "On the Artcurial watch the emblem says POD and the words sit inside the small dials. On the drawn one a small oval emblem and two lines of text stand between 3 and 6.",
+  "The button at 8 is shorter and has no orange end.",
+  "The Horizon (Phillips 145758) is another, simpler Ikepod and not a Hemipode.",
+  "The orange hand lies over the hour hand hub with its thick round end."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "version": "PFC914-1020001-100182, steel, platinum ring, warm grey dial, date at 6",
+ "front": [
+  {
+   "page": "https://gphg.org/en/watches/tonda-pf-micro-rotor-steel",
+   "image": "https://cms.gphg.org/uploads/gphg2022_Tonda_micro_rotor_steel_002_4edd58b847.jpg",
+   "note": "straight, whole watch with bracelet, exact reference, 4753 px"
+  },
+  {
+   "page": "https://gphg.org/en/watches/tonda-pf-micro-rotor-steel",
+   "image": "https://cms.gphg.org/uploads/gphg2022_Tonda_micro_rotor_steel_001_f8e3d55806.jpg",
+   "note": "straight, close on the case, exact reference, 3365 px"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://gphg.org/en/watches/tonda-pf-micro-rotor-steel",
+   "image": "https://cms.gphg.org/uploads/gphg2022_Tonda_micro_rotor_steel_003_24a6e58dc2.jpg",
+   "note": "straight, exact reference"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.europeanwatch.com/watch/parmigiani-pfc914-1020001-100182-pfc914-tonda-pf-micro-rotor-ss-g-67550",
+   "image": "https://images.europeanwatch.com/images/67/67550-4.jpg",
+   "note": "crown side, turned about 60 degrees"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/parmigiani-pfc914-1020001-100182-pfc914-tonda-pf-micro-rotor-ss-g-67550",
+   "image": "https://images.europeanwatch.com/images/67/67550-3.jpg",
+   "note": "left side, turned about 60 degrees"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#c9cbcc",
+  "ring": "#b9bbbb",
+  "dial": "#2f2f30",
+  "dial_real_name": "warm grey, #4a4846 is a fair middle",
+  "markers": "#e4e5e5",
+  "date_figure": "#f2f2f2"
+ },
+ "measures": {
+  "width_mm": 40,
+  "thickness_mm": 7.8,
+  "read from the straight photo, mm at 40 mm width": {
+   "visible dial": 33,
+   "ridged ring band": 2.5,
+   "crown out of case x height": "2.7 x 4.3",
+   "minute hand from centre": 14.2,
+   "hour hand from centre": 10.8
+  }
+ },
+ "watch_out": [
+  "The Micro-Rotor No Date has no window at 6. The drawn one has it.",
+  "The maker photo shows the date 2 and the time about 7:08.",
+  "The marker at 6 is shorter, because the date window sits above it.",
+  "The hands are open near the centre and solid near the tip, not open over the whole length.",
+  "The full maker name is on the back only."
+ ]
+}

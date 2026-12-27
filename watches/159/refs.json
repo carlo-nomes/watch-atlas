@@ -1,0 +1,97 @@
+{
+ "version": "C187 / ref. 187 Double Face, yellow gold, early hobnail dial, date and power gauge on the back",
+ "front": [
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "",
+   "note": "straight, first picture of the gallery, exact watch without strap; the file name starts with Daniel_Roth_Double_Face_Tourbillon_ref_187_yellow_gold_A_Collected_Man_London_Blurred_Thumbnail_00"
+  },
+  {
+   "page": "https://www.sothebys.com/en/buy/auction/2026/important-watches-4/regulateur-tourbillon-reference-2187-a-yellow-gold",
+   "image": "https://sothebys-md.brightspotcdn.com/dims4/default/8167d30/2147483647/strip/true/crop/2000x2000+0+0/resize/1024x1024!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fwebnative%2Fimages%2F77%2F71%2F98e6dff34687934c27925a9423c0%2Fhk1709-dk7dm-058-06-t3-01.jpg",
+   "note": "straight, with strap, later striped dial"
+  },
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/files/Daniel_Roth_Double-Face_Tourbillon_ref._187_yellowgold_A_Collected_Man_London_Blurred_08.jpg?v=1764238157",
+   "note": "exact watch on a black strap, turned a little"
+  },
+  {
+   "page": "https://www.phillips.com/detail/daniel-roth/234197",
+   "image": "https://dist.phillips.com/auction-assets/CH080426/234197_001.jpg",
+   "note": "seen from the right, hobnail dial, very sharp, 3486 x 4000"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/files/Daniel_Roth_Double_Face_Tourbillon_ref_187_yellow_gold_A_Collected_Man_London_01_80424765-762f-4b35-9ae4-4e759481a62d.jpg?v=1764238157",
+   "note": "straight, exact watch"
+  },
+  {
+   "page": "https://hairspring.com/blogs/finds/early-production-c187-daniel-roth-tourbillon-double-face",
+   "image": "https://cdn.shopify.com/s/files/1/0617/0830/4465/files/Daniel-Roth-Tourbillon-Double-Face-10.jpg?v=1747939932",
+   "note": "tilted, back dial the right way up"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/files/Daniel_Roth_Double-Face_Tourbillon_ref._187_yellowgold_A_Collected_Man_London_Blurred_03.jpg?v=1764238157",
+   "note": "from the lower left, shows the lip, the corrector and the lugs"
+  },
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/files/Daniel_Roth_Double-Face_Tourbillon_ref._187_yellowgold_A_Collected_Man_London_Blurred_06.jpg?v=1764238157",
+   "note": "turned, crown side and strap"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/files/Daniel_Roth_Double-Face_Tourbillon_ref._187_yellowgold_A_Collected_Man_London_04.jpg?v=1764238157",
+   "note": "hour circle, seconds fan and bridge"
+  },
+  {
+   "page": "https://www.acollectedman.com/products/double-face-tourbillon-ref-187-yellow-gold",
+   "image": "https://www.acollectedman.com/cdn/shop/files/Daniel_Roth_Double-Face_Tourbillon_ref._187_yellowgold_A_Collected_Man_London_05.jpg?v=1764238157",
+   "note": "back dial, power gauge"
+  },
+  {
+   "page": "https://hairspring.com/blogs/finds/early-production-c187-daniel-roth-tourbillon-double-face",
+   "image": "https://cdn.shopify.com/s/files/1/0617/0830/4465/files/Daniel-Roth-Tourbillon-Double-Face-6.jpg?v=1747939933",
+   "note": "front, close, with yellow gold name bands"
+  }
+ ],
+ "colours": {
+  "case": "#d9b066",
+  "dial": "#c3beb7",
+  "rings": "#eceae6",
+  "hands": "#1f4f86",
+  "plate": "#bdb9b5",
+  "tourbillon_gold": "#b98a2e",
+  "bridge": "#a9aaab",
+  "strap": "#1d1f1e"
+ },
+ "measures": {
+  "height_mm": 38,
+  "width_mm": 35,
+  "thickness_mm": 11,
+  "lug_to_lug_mm": 41,
+  "lug_width_mm": "20, 19 at the curved bar",
+  "read from the straight photo, mm": {
+   "hour circle width": 17,
+   "hour circle centre above the middle of the case": 5.8,
+   "tourbillon centre below the middle": 7.9,
+   "tourbillon outer ring width": 13.5
+  }
+ },
+ "watch_out": [
+  "Two dial types: hobnail (early, drawn) and upright stripes (later, Sotheby's).",
+  "One early Hairspring watch has yellow gold name bands. The drawn one has silver ones.",
+  "The 6 o'clock side of the rim has a small notch inside, so the longest seconds arm can pass.",
+  "Some C187 have a plain closed back.",
+  "Only nine numerals. Do not add V, VI and VII.",
+  "The gap in the edge at 9 is the date corrector, not damage."
+ ]
+}

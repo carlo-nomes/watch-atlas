@@ -1,0 +1,64 @@
+{
+ "version": "Ref. 13150, yellow gold, about 1980, black lizard strap",
+ "front": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/346/lots/75/75_4.jpg",
+   "note": "Best: nearly straight, seen slightly from above, on its box. Large file, zoom in"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/346/lots/75/75.jpg",
+   "note": "Turned about 3 degrees and slightly tilted"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/346/lots/75/75_5.jpg",
+   "note": "Same angle, dark background behind the glass"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/346/lots/75/75_3.jpg",
+   "note": "Angled, very sharp: crown, four screws, clips"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/346/lots/75/75_2.jpg",
+   "note": "Angled view of the long side"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+   "image": "https://images-catalog.antiquorum.swiss/images/346/lots/75/75_6.jpg",
+   "note": "Angled, on a stand, from the left"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#D9A441",
+  "bridge": "#D8B08C",
+  "hands": "#C9A067",
+  "jewels": "#6A3F73",
+  "barrel": "#A9A9A4",
+  "background": "#C9CED6",
+  "strap": "#1B1C22"
+ },
+ "measures": {
+  "case": "20 x 33 mm, 8 mm thick",
+  "bridge": "about 0.12 of the glass width",
+  "balance": "about 0.35 of the glass width",
+  "barrel": "about 0.45 of the glass width",
+  "hands centre": "about halfway up the glass",
+  "back screws": "4"
+ },
+ "watch_out": [
+  "Modern versions (113.xxx) are 32 to 34 mm wide with a crown at 6. Do not mix them up.",
+  "The front photos look down from above, so the lower cap looks taller than the upper one. Draw them equal.",
+  "The dark stains on the inner gold strips are wear, not design.",
+  "White gold and diamond versions with a gold bracelet share the movement, not the case details.",
+  "The balance is at the top, the barrel at the bottom."
+ ]
+}

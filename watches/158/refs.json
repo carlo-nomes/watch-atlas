@@ -1,0 +1,84 @@
+{
+ "version": "RDDBEX0354, steel, silver dial, small seconds at 9, date at 6, black alligator strap",
+ "front": [
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0354-excalibur-42-micro-rotor-automatic-ss-61645",
+   "image": "https://images.europeanwatch.com/images/61/61645-1.jpg",
+   "note": "straight, exact reference, 1080 x 864"
+  },
+  {
+   "page": "https://genevawatchco.com/products/roger-dubuis-excalibur-42-ref-rddbex0354",
+   "image": "https://genevawatchco.com/cdn/shop/files/download-image_1_1e6f081c-162b-45f7-a2c2-32eb67613fc3.jpg?v=1764742676&width=1512",
+   "note": "turned a little and tilted, sharp close view of numerals and notches, exact reference"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0354-excalibur-42-micro-rotor-automatic-ss-61645",
+   "image": "https://images.europeanwatch.com/images/61/61645-2.jpg",
+   "note": "same view as above, other crop"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0385-excalibur-42-micro-rotor-automatic-ss-ss-47819",
+   "image": "https://images.europeanwatch.com/images/47/47819-7.jpg",
+   "note": "tilted, sharp, sister model on bracelet with calibre RD640"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0354-excalibur-42-micro-rotor-automatic-ss-61645",
+   "image": "https://images.europeanwatch.com/images/61/61645-6.jpg",
+   "note": "exact reference, strongly tilted, back out of focus, clasp sharp"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0354-excalibur-42-micro-rotor-automatic-ss-61645",
+   "image": "https://images.europeanwatch.com/images/61/61645-4.jpg",
+   "note": "crown side, turned about 65 degrees"
+  },
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0354-excalibur-42-micro-rotor-automatic-ss-61645",
+   "image": "https://images.europeanwatch.com/images/61/61645-3.jpg",
+   "note": "left side, turned about 65 degrees"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.europeanwatch.com/watch/roger-dubuis-rddbex0354-excalibur-42-micro-rotor-automatic-ss-61645",
+   "image": "https://images.europeanwatch.com/images/61/61645-5.jpg",
+   "note": "clasp and strap"
+  },
+  {
+   "page": "https://en.worldtempus.com/article/watches/trends-and-style/roger-dubuis-excalibur-42-13099.html",
+   "image": "https://en.worldtempus.com/sites/default/files/media/wysiwyg/12_0904_RD_ExcaAutomatique_6.jpg",
+   "note": "rose gold version without date, three-quarter view, shows the three lugs"
+  }
+ ],
+ "colours": {
+  "case": "#d5d7d8",
+  "dial": "#b9b9b6",
+  "minute_track": "#eceae2",
+  "small_dial": "#f2efe6",
+  "numerals": "#0e0f12",
+  "hands": "#15161a",
+  "strap": "#23262b"
+ },
+ "measures": {
+  "width_mm": 42,
+  "thickness_mm": 10.4,
+  "read from the straight photo, mm at 42 mm width": {
+   "visible dial with minute track": 37,
+   "small dial width": 13.3,
+   "small dial centre left of the middle": 6.8,
+   "lug tip to lug tip": 47.5,
+   "crown out of case x height": "3.2 x 6.2"
+  },
+  "notches": "about 24"
+ },
+ "watch_out": [
+  "Hands and numerals look black, but catch a blue shine in tilted photos.",
+  "Do not draw crown guards. The 45 mm model has them, the 42 mm does not.",
+  "RDDBEX0385 has a grey dial and a steel bracelet. The 2012 press photo has no date.",
+  "The numerals are not evenly sized: XII is shorter, and VIII, IX and X are mostly hidden.",
+  "The middle lug lies in front of the strap, between two leather halves."
+ ]
+}

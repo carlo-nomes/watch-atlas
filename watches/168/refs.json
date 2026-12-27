@@ -1,0 +1,58 @@
+{
+ "version": "Ref. 117837, steel, black dial, black woven strap",
+ "front": [
+  {
+   "page": "https://www.manfredijewels.com/products/montblanc-117838",
+   "image": "https://www.manfredijewels.com/cdn/shop/files/montblanc-1858-geosphere-117837-watches-manfredi-jewels-850.png",
+   "note": "Straight, sharp, 1080 px, exact reference. The crown is cut off at the right edge"
+  },
+  {
+   "page": "https://watchbase.com/montblanc/1858/117837",
+   "image": "https://cdn.watchbase.com/watch/lg/montblanc/1858/117837-df.jpg",
+   "note": "The same picture, small, with the whole crown"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.watchtime.com/featured/mountain-guide-reviewing-the-montblanc-1858-geosphere/",
+   "image": "https://cdn.watchtime.com/watchtime_en-us/2019/01/Montblanc_1858_Geosphere_caseback_1000_640.webp",
+   "note": "Angled, bronze version 119347"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://deployant.com/?p=46188",
+   "image": "https://deployant.com/wp-content/uploads/2019/07/montblanc-geosphere-green-oblique-right.jpg",
+   "note": "Angled from the crown side, bronze and green version"
+  },
+  {
+   "page": "https://deployant.com/?p=46188",
+   "image": "https://deployant.com/wp-content/uploads/2019/07/montblanc-geosphere-green-oblique-left.jpg",
+   "note": "Angled from the 9 side, bronze and green version"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#C9CACB",
+  "ring": "#1C1C1E",
+  "dial": "#141415",
+  "beige": "#E8C99A",
+  "dots": "#D43A2A",
+  "day ring": "#C8C8C6",
+  "strap": "#1E1E1E"
+ },
+ "measures": {
+  "case": "42 mm with ring, 12.8 mm high",
+  "dial": "about 0.78 of the ring width, including the white track",
+  "globes": "each about 0.33 of the dial width with its ring",
+  "second time zone dial": "about 0.22 of the ring width",
+  "strap": "about 0.53 of the ring width"
+ },
+ "watch_out": [
+  "The hands on the photo cover part of the north globe and the 2.",
+  "The bar and small figure at 9 are partly hidden by the small dial. Look at 45 on the photo.",
+  "Globes are domed, so shade them.",
+  "The leather strap version is another reference, 119286.",
+  "Bronze versions have rose gold hands and tracks. Take only shapes from them."
+ ]
+}

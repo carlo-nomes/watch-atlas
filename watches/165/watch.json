@@ -1,0 +1,244 @@
+{
+ "id": 165,
+ "status": "page",
+ "slug": "corum-golden-bridge",
+ "brand": "Corum",
+ "model": "Golden Bridge",
+ "year": "1980",
+ "type": "high-watchmaking",
+ "tagline": "A movement in one straight line",
+ "family": "",
+ "collections": [],
+ "version": "The first type, reference 13150, about 1980: 18 carat yellow gold, 20 by 33 mm, clear on both sides, engraved movement, crown on the back, black lizard strap. Newer Golden Bridge models are larger and have the crown at 6.",
+ "drawn": {
+  "what": "ref. 13150, yellow gold",
+  "when": "about 1980"
+ },
+ "summary": "A small upright rectangle of glass between two gold end caps. In the middle stands the whole movement: one narrow engraved gold bar with the wheels lined up behind it from top to bottom. The rest is empty, and you can see right through. Two thin gold hands turn on the bar. There are no numerals, no markers and no crown on the side. The black strap hangs on one narrow gold clip at each end.",
+ "identify": [
+  "A slim engraved gold bar from top to bottom with all the wheels in one line behind it.",
+  "A clear glass box that you can look through, with gold only at the top and bottom.",
+  "No crown in sight, and a strap held by a single narrow gold clip at each end."
+ ],
+ "facts": {
+  "ring": "None. The glass goes from side to side between two gold caps",
+  "markers": "None",
+  "hands": "Two thin gold bars with a dark line down the middle",
+  "small_dials": "None",
+  "date": "None",
+  "crown_buttons": "A flat round gold crown on the back, near 6. Nothing on the sides"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "An upright rectangle of 18 carat yellow gold and sapphire, 20 mm wide, 33 mm tall and 8 mm thick.",
+   "at": null
+  },
+  {
+   "name": "End caps",
+   "text": "A polished gold cap closes the top and the bottom. Each has a sloping face and a thin step, and its outer edge bows out slightly.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Clear sapphire in front and behind. The left and right edges are cut at a slope, so they show bright vertical stripes. There are no gold walls at the sides of the front.",
+   "at": null
+  },
+  {
+   "name": "Inner sides",
+   "text": "Two narrow gold strips stand inside at the left and right edge. On the drawn watch they have dark stains from age.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "None. The space beside the movement is empty and you see the background through it.",
+   "at": null
+  },
+  {
+   "name": "Bridge",
+   "text": "A flat gold bar from the top cap to the bottom cap, about one eighth as wide as the glass. It is engraved with scrolls. The movement number stands at the top and the maker name at the bottom.",
+   "at": null
+  },
+  {
+   "name": "Jewels and screw",
+   "text": "A row of purple-red jewels and a small steel screw sit along the bridge.",
+   "at": null
+  },
+  {
+   "name": "Balance wheel",
+   "text": "A gold-coloured wheel with small screws around its rim, behind the bridge near the top. It is about 35 percent as wide as the glass and sticks out left and right of the bar.",
+   "at": null
+  },
+  {
+   "name": "Wheels",
+   "text": "Small gold-coloured and steel wheels in one line behind the middle of the bar. Only their edges show.",
+   "at": null
+  },
+  {
+   "name": "Barrel",
+   "text": "The largest wheel, silver-grey with fine teeth, behind the bridge at the bottom. It is about 45 percent as wide as the glass.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A short straight gold bar with a dark line, on a gold cap in the middle of the bridge.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, about half as long again. It ends well inside the glass.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown on the sides. A flat round gold crown lies on the back near the bottom.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Black lizard leather with a fine grain of small rows. It is almost as wide as the case and gets narrower.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "A narrow gold clip with an engraved scroll comes out of the middle of each cap and grips the strap through a slot. The strap ends straight, just clear of the case.",
+   "at": null
+  }
+ ],
+ "views": {
+  "back": "The back is clear as well. A gold frame runs across the top and the bottom, with a slotted screw in each corner, four in all. The engraved bridge shows from behind, with a serial number at the top. A flat round gold crown with two notches in its rim covers the barrel near the bottom. It folds up for winding. A smooth gold clip holds the strap at each end.",
+  "side": "About 8 mm thick, which is a lot for such a small watch. The gold runs along the lower part of the side in thin steps, and the clear glass rises above it with sloping edges. The movement stands in the middle like a thin beam. The crown lies under the back near the bottom and stands out a little.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "rectangle",
+  "case_colour": "yellow-gold",
+  "material": "yellow-gold",
+  "dial_colour": "open",
+  "display": "analog",
+  "ring": "none",
+  "markers": "none",
+  "hands": "baton",
+  "small_dials": 0,
+  "features": [
+   "open-dial",
+   "see-through-back"
+  ],
+  "band": "leather",
+  "band_colour": "black",
+  "movement": "hand-wound",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 20,
+   "src": 1,
+   "note": "An owner's listing gives 21 mm."
+  },
+  "thickness_mm": {
+   "v": 8,
+   "src": 2
+  },
+  "lug_to_lug_mm": {
+   "v": 33,
+   "src": 1,
+   "note": "The full height of the case. There are no lugs. Other listings give 32 and 34 mm."
+  },
+  "movement": {
+   "v": "Hand-wound, all wheels in one line, 18 jewels",
+   "src": 1
+  },
+  "reference": {
+   "v": "13150",
+   "src": 1
+  },
+  "made": {
+   "v": "The drawn watch dates from about 1980, the year the model came out",
+   "src": 1
+  },
+  "glass": {
+   "v": "Sapphire, front and back",
+   "src": 4
+  }
+ },
+ "story": "Vincent Calabrese taught himself watchmaking. In the 1970s a client brought him an old pocket watch and wanted only the case repaired, not the movement. That gave him an idea: a movement so good to look at that nobody could leave it out. He lined up all the wheels in one narrow bar, and in 1977 his design won a prize at the inventors' fair in Geneva. René Bannwart, the founder of Corum, bought the patent. The Golden Bridge appeared at the Basel fair of 1980 and became the best known watch of the brand. The first type was delicate and not very reliable. Years later Laurent Besse and his workshop designed a stronger movement. An automatic version followed in 2011, wound by a weight that slides up and down.",
+ "lookalikes": [
+  {
+   "id": 142,
+   "differs": "The Première is also a small upright gold watch, but it has eight sides, a closed black dial and a chain bracelet."
+  },
+  {
+   "id": 3,
+   "differs": "The Tank has a closed cream dial with Roman numerals and gold bars along both sides."
+  },
+  {
+   "id": 32,
+   "differs": "The Spaceview shows its movement too, but it is electric, with copper coils and green plates that fill a wide steel case."
+  }
+ ],
+ "also_similar": [
+  "Corum Golden Bridge 113.750, the larger modern version",
+  "Corum Golden Bridge Automatic",
+  "Corum Ti-Bridge"
+ ],
+ "price": {
+  "range": "about €3,000 to €5,000",
+  "covers": "Pre-owned. The drawn watch sold for 4,000 Swiss francs at Antiquorum in January 2022, and its estimate was €2,700 to €3,700. Taken as euros roughly.",
+  "estimate": true,
+  "link": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",
+  "date": "2026-12"
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Antiquorum 2022, lot 75: Corum Golden Bridge ref. 13150, about 1980, with photos of the front, back and side",
+   "url": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75"
+  },
+  {
+   "title": "Antiquorum 2014, lot 18: Corum Golden Bridge ref. 13150, 8 mm thick",
+   "url": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-lot-286-18?page=1"
+  },
+  {
+   "title": "Phillips 2024, lot 34: Corum Golden Bridge in white gold, with the history of the model",
+   "url": "https://www.phillips.com/detail/corum/CH080524/34"
+  },
+  {
+   "title": "WatchProSite: Corum Golden Bridge, original model, listing with sizes and the crown on the back",
+   "url": "https://www.watchprosite.com/page-c.collection.detail/corum-original-model/ti-479236/"
+  },
+  {
+   "title": "SJX Watches: Explaining Corum's Golden Bridge wristwatch",
+   "url": "https://watchesbysjx.com/2011/09/explaining-corums-golden-bridge-wristwatch.html"
+  },
+  {
+   "title": "Phillips 2026, lot 981: Corum Golden Bridge Black Baton, a modern version with the crown at 6",
+   "url": "https://www.phillips.com/detail/corum/232670"
+  }
+ ],
+ "review": {
+  "front": "Placeholder. The drawing is still to come.",
+  "views": "Back and side after Antiquorum's angled photos of the drawn watch. All photos are taken from slightly above or at an angle.",
+  "facts": "Sizes, year and jewels from Antiquorum. History from Phillips and SJX. The folding crown from a listing on WatchProSite.",
+  "by": "facts gathered, no second reader yet",
+  "date": "2026-12-27",
+  "open": [
+   "No perfectly straight front photo of this reference was found. The best ones look down a little from above.",
+   "Listings differ by 1 to 2 mm on the size.",
+   "SJX says Calabrese thought of the watch in 1980. Phillips puts the idea in the 1970s and a prize in 1977, and that is used here.",
+   "The strap on the drawn watch may not be the first one."
+  ]
+ }
+}

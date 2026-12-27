@@ -1,0 +1,99 @@
+{
+ "version": "Gefica Safari, bronze, quartz, dark speckled dial, steel back, black strap with compass clasp",
+ "front": [
+  {
+   "page": "https://www.pandolfini.it/it/asta-1052/gerald-genta-gefica-safari-n-274xx-12021005044",
+   "image": "https://images.pandolfini.it/@img/_w4000/597f505ceeda4c255cf2182b2139e78dc3b851de.webp",
+   "note": "straight, whole watch, 4000 px, exact version; dial edge is damaged at 1 to 4"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/gerald-genta-ref-g-2796-7-gefica-safari-lot-341-84",
+   "image": "https://images-catalog.antiquorum.swiss/images/341/lots/84/84.jpg",
+   "note": "straight, G 2796.7, English days, white print, dial spotted"
+  },
+  {
+   "page": "https://www.cambiaste.com/uk/auction-1158/gerald-genta-gefica-safari-ref-g-2796-4-in-bronze-with-vendome-lugs-si-366109",
+   "image": "https://imageapi.cambiaste.com/api/lotto/immagine/366109.jpg",
+   "note": "straight, silver dial version, best view of case, beads and strap"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.monacolegendauctions.com/private/gefica-safari-p396",
+   "image": "https://cdn2.monacolegendauctions.com/private_extra/97303-9I9A7083_vbd9.jpg",
+   "note": "tilted a little, dark version, sharp"
+  },
+  {
+   "page": "https://www.cambiaste.com/uk/auction-1158/gerald-genta-gefica-safari-ref-g-2796-4-in-bronze-with-vendome-lugs-si-366109",
+   "image": "https://imageapi.cambiaste.com/api/lotto/immagine/366109/13.jpg",
+   "note": "tilted, silver-dial version, same back"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.cambiaste.com/uk/auction-1158/gerald-genta-gefica-safari-ref-g-2796-4-in-bronze-with-vendome-lugs-si-366109",
+   "image": "https://imageapi.cambiaste.com/api/lotto/immagine/366109/11.jpg",
+   "note": "crown side from above, shows both rows of beads"
+  },
+  {
+   "page": "https://www.cambiaste.com/uk/auction-1158/gerald-genta-gefica-safari-ref-g-2796-4-in-bronze-with-vendome-lugs-si-366109",
+   "image": "https://imageapi.cambiaste.com/api/lotto/immagine/366109/12.jpg",
+   "note": "left side from above"
+  },
+  {
+   "page": "https://catalog.antiquorum.swiss/en/lots/gerald-genta-ref-g-2796-7-gefica-safari-lot-341-84",
+   "image": "https://images-catalog.antiquorum.swiss/images/341/lots/84/84_2.jpg",
+   "note": "crown side, dark version"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.monacolegendauctions.com/private/gefica-safari-p396",
+   "image": "https://cdn2.monacolegendauctions.com/private_extra/97304-9I9A7079_v6ec.jpg",
+   "note": "compass clasp"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/private/gefica-safari-p396",
+   "image": "https://cdn2.monacolegendauctions.com/private_main/97301-9I9A7072_vdd7.jpg",
+   "note": "dial at an angle, dark version"
+  },
+  {
+   "page": "https://www.monacolegendauctions.com/private/gefica-safari-p396",
+   "image": "https://cdn2.monacolegendauctions.com/private_extra/97302-9I9A7087_v9c9.jpg",
+   "note": "dial at an angle"
+  }
+ ],
+ "colours": {
+  "case": "#9a7a45",
+  "beads": "#8b6c3c",
+  "black_ring": "#14110f",
+  "dial": "#3a3d3e",
+  "dial_strokes": "#8b8f90",
+  "moon_disc": "#20208a",
+  "moon": "#c79a52",
+  "print": "#a87d33",
+  "hands": "#e6cf8d",
+  "thin_hand": "#d9502e",
+  "crown": "#c9c8c4",
+  "strap": "#35322f"
+ },
+ "measures": {
+  "width_mm": "36 (Pandolfini, Crott), 34, 33.6, 33 and 32 elsewhere",
+  "read from the straight photo, mm at 36 mm width over the beads": {
+   "visible dial": 28.5,
+   "moon window with frame": 9.5,
+   "small dials": 9.6,
+   "hour hand from centre": 10,
+   "minute hand from centre": 13.4
+  },
+  "hour dots": "2 at 12, 1 at each of 1 to 11"
+ },
+ "watch_out": [
+  "The straight Pandolfini photo shows a pale torn edge on the dial between 1 and 4. That is damage, not design.",
+  "Luxury Bazaar shows a bright watch and calls it bronze, but its back is gold-coloured and carries a small stamp that looks like a hallmark. It may be the yellow gold version, so do not use it for colours.",
+  "Some dials have only eight dots, without 12, 3, 6 and 9. The drawn one has them at all hours, with two at 12.",
+  "The days are in Italian on the drawn watch, in English on the Antiquorum one.",
+  "The strap is held by one loop in the middle. There are no normal lugs.",
+  "Later Bulgari Gefica models have jumping hours and no central strap loop like this one was checked."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "version": "Type 1 Slim Night Blue (Type 1N), titanium, 42 x 11 mm, blue leather strap",
+ "front": [
+  {
+   "page": "https://ressencewatches.com/collections/type-1-slim/products/type-1-slim-night-blue",
+   "image": "https://ressencewatches.com/cdn/shop/files/RessenceTYPE1SlimNightBlueWatch-Front_1800x1800.jpg?v=1744872708",
+   "note": "straight, exact version, 1200 px"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://ressencewatches.com/collections/type-1-slim/products/type-1-slim-night-blue",
+   "image": "https://ressencewatches.com/cdn/shop/files/RessenceTYPE1SlimNightBlueWatch-Caseback_1800x1800.jpg?v=1744872707",
+   "note": "tilted, strap closed, exact version"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://ressencewatches.com/collections/type-1-slim/products/type-1-slim-night-blue",
+   "image": "https://ressencewatches.com/cdn/shop/files/RessenceTYPE1SlimNightBlueWatch-Flat_1800x1800.jpg?v=1744872708",
+   "note": "low view from the 6 o'clock end, exact version"
+  },
+  {
+   "page": "https://europeanwatch.com/watch/ressence-type-1s-type-1-slim-night-blue-full-set-43352",
+   "image": "https://images.europeanwatch.com/images/43/43352-3.jpg",
+   "note": "crownless right side at an angle, same dial but case with wire lugs, see watch_out"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://europeanwatch.com/watch/ressence-type-1s-type-1-slim-night-blue-full-set-43352",
+   "image": "https://images.europeanwatch.com/images/43/43352-1.jpg",
+   "note": "straight, very sharp view of the discs and numbers, case with wire lugs"
+  },
+  {
+   "page": "https://europeanwatch.com/watch/ressence-type-1s-type-1-slim-night-blue-full-set-43352",
+   "image": "https://images.europeanwatch.com/images/43/43352-5.jpg",
+   "note": "close view of the discs"
+  }
+ ],
+ "colours": {
+  "case": "#c4c4cc",
+  "dial": "#1f3b57",
+  "hour_ring": "#1a3049",
+  "print": "#f4f6f7",
+  "orange": "#e79a2c",
+  "strap": "#141d2b",
+  "stitches": "#27336b"
+ },
+ "measures": {
+  "width_mm": 42,
+  "thickness_mm": 11,
+  "strap_mm": 20,
+  "read from the straight photo, mm at 42 mm width": {
+   "case height": 45.3,
+   "dial with minute ring": 38,
+   "hour ring width": 17.9,
+   "day ring width": 9.5,
+   "seconds ring width": 10,
+   "disc centres from the middle of the dial": {
+    "hours": "5.5 left, 3.6 down",
+    "seconds": "1.1 left, 10.7 up",
+    "day": "9.4 right, 5 down"
+   }
+  }
+ },
+ "watch_out": [
+  "European Watch Company sells its watch as a Type 1 Slim, but it has thin wire lugs. The maker's Slim has none. Use those photos for the dial only.",
+  "The pointers lie in the discs. No hub, no shadow under a hand.",
+  "The numbers on the hour ring are upright at every position.",
+  "The seconds and day discs are easily mixed up: twelve bars for seconds, seven arcs for the day.",
+  "The time on the maker photo is about 10:10.",
+  "The older Type 1 is 13 mm thick and has wire lugs."
+ ]
+}

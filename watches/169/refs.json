@@ -1,0 +1,61 @@
+{
+ "version": "Ref. A481, steel, silver Anniversary dial with rose gold numerals",
+ "front": [
+  {
+   "page": "https://europeanwatch.com/watch/minerva-a481-pythagore-ss-anniversary-dial-23814",
+   "image": "https://images.europeanwatch.com/images/23/23814-1.jpg",
+   "note": "Nearly straight, close by, small distortion. The drawn watch"
+  },
+  {
+   "page": "https://europeanwatch.com/watch/minerva-a481-pythagore-ss-anniversary-dial-23814",
+   "image": "https://images.europeanwatch.com/images/23/23814-5.jpg",
+   "note": "Slightly tilted, dial very sharp"
+  },
+  {
+   "page": "https://europeanwatch.com/watch/minerva-a481-pythagore-ss-anniversary-dial-23814",
+   "image": "https://images.europeanwatch.com/images/23/23814-4.jpg",
+   "note": "Slightly tilted from the left"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://europeanwatch.com/watch/minerva-a481-pythagore-ss-anniversary-dial-23814",
+   "image": "https://images.europeanwatch.com/images/23/23814-6.jpg",
+   "note": "Straight and sharp, turned a quarter, movement in view"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://europeanwatch.com/watch/minerva-a481-pythagore-ss-anniversary-dial-23814",
+   "image": "https://images.europeanwatch.com/images/23/23814-2.jpg",
+   "note": "Angled from the crown side"
+  },
+  {
+   "page": "https://europeanwatch.com/watch/minerva-a481-pythagore-ss-anniversary-dial-23814",
+   "image": "https://images.europeanwatch.com/images/23/23814-3.jpg",
+   "note": "Angled from the 9 side"
+  }
+ ],
+ "detail": [],
+ "colours": {
+  "case": "#DADCDD",
+  "dial": "#EDE8E4",
+  "numerals": "#B4714A",
+  "hands": "#C48A2C",
+  "minute strokes": "#222222",
+  "strap": "#B8732E"
+ },
+ "measures": {
+  "case": "34 mm, 41.5 mm lug to lug, about 8.5 mm thick",
+  "lug width": "18 mm",
+  "dial": "about 0.84 of the case width on the front photo",
+  "small seconds": "about 0.33 of the dial width, centre at about 0.47 of the dial radius below the middle",
+  "back notches": "6"
+ },
+ "watch_out": [
+  "The numerals change from rose to brown with the light. They are rose gold, the hands are yellower.",
+  "There is no 6, and the small dial does not touch the minute strokes.",
+  "The A481 with Roman numerals and two-tone dial is another version.",
+  "Later Pythagore watches are 38 to 40 mm with other proportions."
+ ]
+}

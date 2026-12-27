@@ -1,0 +1,61 @@
+{
+ "version": "5850 SC, white gold, white dial, black alligator strap",
+ "front": [
+  {
+   "page": "https://www.fashionphile.com/products/franck-muller-18k-white-gold-alligator-32mm-cintree-curvex-automatic-watch-5850sc-1671346",
+   "image": "https://www.fashionphile.com/cdn/shop/files/f0f6bbe55ee1c5aded817472ef8aff20.jpg",
+   "note": "Straight, sharp, the drawn watch"
+  },
+  {
+   "page": "https://www.fashionphile.com/products/franck-muller-18k-white-gold-alligator-32mm-cintree-curvex-automatic-watch-5850sc-1671346",
+   "image": "https://www.fashionphile.com/cdn/shop/files/45922f493e9aae853e187990127c34a9.jpg",
+   "note": "Turned a quarter and slightly tilted, good for numerals and engraving"
+  }
+ ],
+ "back": [
+  {
+   "page": "https://www.fashionphile.com/products/franck-muller-18k-white-gold-alligator-32mm-cintree-curvex-automatic-watch-5850sc-1671346",
+   "image": "https://www.fashionphile.com/cdn/shop/files/b102d22bb2ebf95e968eeac6b21cc5b0.jpg",
+   "note": "Almost straight, turned a quarter"
+  },
+  {
+   "page": "https://www.fashionphile.com/products/franck-muller-18k-white-gold-alligator-32mm-cintree-curvex-automatic-watch-5850sc-1671346",
+   "image": "https://www.fashionphile.com/cdn/shop/files/d609a5f301ebef80cb3956d4a1e1b142.jpg",
+   "note": "Buckle, back half hidden"
+  }
+ ],
+ "side": [
+  {
+   "page": "https://www.europeanwatch.com/watch/franck-muller-5850-curvex-chronometer-18k-white-gold-silver-dial-16928",
+   "image": "https://images.europeanwatch.com/images/16/16928-3.jpg",
+   "note": "Tilted from the crown side. Chronometro version: same case, other dial"
+  }
+ ],
+ "detail": [
+  {
+   "page": "https://www.europeanwatch.com/watch/franck-muller-5850-curvex-chronometer-18k-white-gold-silver-dial-16928",
+   "image": "https://images.europeanwatch.com/images/16/16928-1.jpg",
+   "note": "Chronometro version, slightly turned"
+  }
+ ],
+ "colours": {
+  "case": "#C9C5C0",
+  "dial": "#F6F6F5",
+  "numerals": "#1B1B1B",
+  "hands": "#1F4C74",
+  "strap": "#1C1C1C"
+ },
+ "measures": {
+  "case": "32 x 45 mm",
+  "thickness": "9.35 mm",
+  "dial": "width about 0.72 of the case, height about 0.77 of the full height on the straight photo",
+  "strap": "about 17 mm wide",
+  "back screws": "4"
+ },
+ "watch_out": [
+  "The European Watch photos show another dial: salmon with a small oval ring of numerals and a rose gold crown. Use them for the case only.",
+  "Numerals 4 to 9 have their tops towards the centre.",
+  "The numerals are not one size. Trace each one.",
+  "Other sizes, such as 7851 and 8880, have other proportions and often a date."
+ ]
+}
