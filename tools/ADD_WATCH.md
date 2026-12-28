@@ -11,7 +11,7 @@ Read `tools/RULES.md` (drawing rules) and `vocab.json` first. Look at a finished
 5. **Model and views.** Write `model.py` with `watches/kit.py` (see `python3 watches/kit.py list N`) and draw `back.svg`. `cd watches && python3 NNN/model.py` writes `sheet.png`: look at every view. Then `python3 tools/turn.py N` writes the turn views.
 6. **Describe.** Fill `watch.json`: `type`, `tagline`, `version`, `drawn`, `summary`, three `identify` points, `facts`, `parts` with positions (`python3 tools/hotspots.py N` shows them), `traits` from `vocab.json`, `specs` with source numbers, an 80 to 150 word `story`, 1 to 5 `lookalikes` (and add the new watch to its closest relative as well), `price` with date.
 7. **Review.** `python3 tools/check.py N` must print ok. Then someone who did not draw the watch compares every view with the photos, checks each fact against its source, and fills `review`. Faults go back to step 4, 5 or 6. A watch with an open fault is not published.
-8. **Build and publish.** Add the watch to the lists it joins in `groups/`. `python3 tools/build.py`, look at its page, commit, push.
+8. **Build and publish.** Add the watch to the lists it joins in `groups/`. `python3 tools/build.py`, look at its page, commit, push to `main`. Checked work goes live without asking the owner first.
 
 ### Batches with agents
 

@@ -37,7 +37,7 @@ These came from many rounds of corrections. A watch that breaks one is not done.
 8. **Check.** `python3 tools/check.py N` must print ok.
 9. **Second look.** Start a fresh subagent that has not seen the drawing being made. Give it the folder, the two documents above and the photo links, and have it compare every view with the photos and each fact with its source. It measures the drawing against the photos and corrects what is wrong, then puts its findings in `review`. Look at every view yourself afterwards. If a back or side had to be estimated, say so in `views.basis` and in `review.open`.
 10. **Build.** Add the watch to the lists it joins in `groups/`, then `python3 tools/build.py`.
-11. **Stop and show.** Report the new page (`docs/index.html`, route `#w-<slug>`), the sheet with all views, what is still open, and which photo licence was used. Do not commit or push until the owner says so.
+11. **Publish and report.** Once steps 8 and 9 are done and no fault is open, commit and push to `main` without asking first; the push puts the site live. A watch that is unchecked or has an open fault is not pushed. Then report the live page (`https://watches.nomes.dev/#w-<slug>`), the sheet with all views, what is still uncertain, and which photo licence was used.
 
 ## Several watches at once
 
