@@ -28,7 +28,7 @@ def solids(F,B,S):
         if hollow:fz=sorted((float(a),float(b)) for a,b in q.raw('face'));P.append(lay(F,on_ring,lambda x,y:plinr(fz,hypot(x,y)),(0,0,0),layer=2,bias=300))      # a ring that sinks (or rises) towards the glass: [distance, height]
         else:P.append(fl(F,on_ring,q.num('face'),0))
         q.done()
-    z=H.num('dial');faces=[i for i,e in enumerate(F.kids) if e.get('data-z') not in('slope','ring','band','case') and e.get('data-part')!='magnifier' and i not in ids('band','case','lug','crown','guard','ring')]
+    z=z_dial=H.num('dial');faces=[i for i,e in enumerate(F.kids) if e.get('data-z') not in('slope','ring','band','case') and e.get('data-part')!='magnifier' and i not in ids('band','case','lug','crown','guard','ring')]
     P.append(fl(F,faces,z,1))
     lens=ids('magnifier')
     if lens:P.append(fl(F,lens,H.num('magnifier'),2))
@@ -41,6 +41,21 @@ def solids(F,B,S):
         if top and p[0][1]<top<p[-1][1]:g=lin([(b,a) for a,b in p]);p=[(g(top),top)]+[x for x in p if x[1]>top]      # in a hollow ring the foot of the glass is hidden behind the rim
         P.append(body(o,p,GL,s=1.2,layer=1,views=SIDES,bias=5))
         if r and full[-1][1]-full[0][1]>4:P.append(clear(r-.2,full[:-1]))             # a high glass also shows in the turned views
+    if H.has('floor'):                                                      # closed top of the case under the ring, and the wall from there to the band (turned views)
+        q=H.sub('floor');o=outline(q);z=q.num('at');c=q.colour('fill')
+        P.append(free(lambda V,o=o,z=z,c=c:path(pd([V.pr(x,y,z) for x,y in o]),c,1.7),(0,0,5),TURN,bias=-60))
+        if q.raw('wall')!='none':
+            w=q.sub('wall');hw,y0,y1,z1,wc=w.num('half'),w.num('start'),w.num('end'),w.num('low'),w.colour('fill');w.done()
+            P.append(free(lambda V:''.join(path(pd([V.pr(x,v*y,h) for x,y,h in((-hw,y0,z),(hw,y0,z),(hw,y1,z1),(-hw,y1,z1))]),wc,0) for v in(-1,1)),(0,0,4),TURN,bias=-61))
+        q.done()
+    if H.has('sunk'):                                                       # a dial deep below the ring: the opening of the ring cuts it off, the inner wall shows at the far side (turned views)
+        import zlib
+        q=H.sub('sunk');R,wc=q.num('r'),q.colour('wall');q.done();f=S['heights']['ring']['face'];f=max(b for _,b in f) if isinstance(f,list) else f
+        d=next(p for p in P if p.views==TURN and p.at[2]==z_dial and p.layer==2)
+        def cut(V,draw=d.extra):
+            hole=pd([V.pr(R*sin(2*pi*i/90),-R*cos(2*pi*i/90),f) for i in range(90)]);k='o'+format(zlib.crc32(hole.encode()),'x')
+            return f'<clipPath id="{k}"><path d="{hole}"/></clipPath>'+path(hole,wc,0)+f'<g clip-path="url(#{k})">{draw(V)}</g>'+path(hole,s=1)
+        d.extra=cut
     H.done();return P+B['band'].parts(F)
 def angular(q,S):
     L=[l for l in S['ring']['layers'] if 'corners' in l]

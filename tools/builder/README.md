@@ -59,6 +59,7 @@ python3 tools/builder/specimen.py out.png
 - **magnifier:** the raised lens. The date below it is drawn as large as you see it.
 - **lettering:** `text`, `around` (along a circle) and `bar`. Names of makers and of the model itself are refused: draw a bar.
 - **order:** if the dial parts lie in another order than usual.
+- **heights, extra for the turned views:** `floor`: the closed top of the case under the ring, when background shows between ring and band: `{r: 73, at: 24, fill: ..., wall: {half: 38, start: 60, end: 79, low: 9, fill: ...}}` (`half` is half the band width, `start` and `end` run from the centre towards 12 and 6, `low` is the height at the band; `wall: none` if not needed). `sunk`: a dial deep below the ring, so that it never covers the ring: `{r: opening of the ring, wall: colour of the inner wall}`.
 - **back:** `items`: shape, teeth, notches, screws, text, around, bar, pattern, rotor, wheel, balance, jewels, line. Seen from the back.
 - **custom:** `z` says what it lies on: `dial`, `ring`, `slope`, `band` or `case`. The same items, or own SVG, after any part, for what makes a watch special.
 

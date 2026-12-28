@@ -1,4 +1,4 @@
-# All numbers are in spec.yaml, except three things the builder has no part for: the dial that lies deep inside the ring,
+# All numbers are in spec.yaml, except two things the builder has no part for:
 # the sloping top of the case, from the straight wall up to the collar under the ring, and the groups of fine teeth on the side of the ring.
 import sys,os;H_=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(H_,'..','..','tools','builder'))
 from watch import *
@@ -27,11 +27,4 @@ def teeth_(V):
     return o
 parts.append(free(teeth_,(0,0,300),('left','right','top','bottom'),bias=40))
 t_=free(teeth_,(0,0,51),TURN,bias=200);t_.layer=1;parts.append(t_)      # turned views: over the wall of the ring, under its flat top
-# Turned views: the dial lies 15 units below the top of the ring, so the opening of the ring cuts it off and the inner wall shows at the far side.
-OPEN_=49.7
-dial_=next(p for p in parts if p.views==('turned30','turned50') and p.at[2]==c_h['dial'] and p.layer==2)
-def sunk(V,draw=dial_.extra):
-    hole=pd([V.pr(OPEN_*sin(2*pi*i/90),-OPEN_*cos(2*pi*i/90),c_h['ring']['face']) for i in range(90)]);k='o182'+format(zlib.crc32(hole.encode()),'x')
-    return f'<clipPath id="{k}"><path d="{hole}"/></clipPath>'+path(hole,'#b4532f',0)+f'<g clip-path="url(#{k})">{draw(V)}</g>'+path(hole,s=1)
-dial_.extra=sunk
 if __name__=='__main__':finish(__file__,parts)

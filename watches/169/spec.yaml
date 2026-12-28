@@ -116,6 +116,7 @@ heights:
   from: "europeanwatch.com photos 23814-2 and 23814-3 (tilted) and 8.5 mm in total"
   ring: {r: 72.4, profile: [[0, 21], [0, 28], [-1, 30], [-3, 31]], teeth: none, fill: light, cap: bright, face: 31}
   dial: 29
+  floor: {r: 73, at: 24, fill: '#e6e7e8', wall: {half: 38, start: 60, end: 79, low: 9, fill: '#94979b'}}
   glass: {r: 65.4, profile: [[0, 31], [-2, 32], [-12, 32.8], [-30, 33.2]]}
 back:
   from: "europeanwatch.com photo 23814-6 (back, turned upright, slightly tilted)"

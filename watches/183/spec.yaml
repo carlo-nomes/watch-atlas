@@ -115,6 +115,7 @@ heights:
   from: "chronomaster.co.uk photos Alpina_6 and Alpina_4 (tilted) and the listed 13.15 mm"
   ring: {r: 71.4, profile: [[-1.6, 21], [-1.6, 24.4], [0, 25.4], [0, 30.6], [-2, 31.6], [-2.4, 32.6]], teeth: none, fill: light, cap: ringface, face: 32.6}
   dial: 31.8
+  floor: {r: 70, at: 24, fill: '#cfcfcd', wall: {half: 36.4, start: 60, end: 77, low: 10, fill: '#86888a'}}
   glass: {r: 57.6, profile: [[0, 32.6], [-1.6, 34], [-12, 35.6], [-28, 36.6], [-40, 37]]}
 back:
   from: "watchtime.com photo Alpiner4_Automatic_Caseback (press photo, tilted and partly out of focus)"
