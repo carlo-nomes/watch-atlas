@@ -46,7 +46,7 @@ const OUTLINE = { round: '<circle cx="30" cy="30" r="21"/>', cushion: '<path d="
 const name = (w) => `${w.brand} ${w.model}`;
 const drawn = (w) => (w.drawn ? w.drawn.what + (w.drawn.when ? `, ${w.drawn.when}` : '') : '');
 const tile = (w, rank) => `<a class="tile" href="#w-${w.slug}" style="${colours(w)}">${rank ? `<span class="rk">${rank}</span>` : ''}<span class="pic"><img loading="lazy" src="${front(w)}" alt="">${w.ph ? '<span class="soon">Drawing to come</span>' : ''}</span><span class="nm"><b style="font-stretch:${wide(w.model)}%">${esc(w.model)}</b><small>${esc(w.brand)}, ${esc(w.year)}</small></span></a>`;
-const grid = (list, ranks) => (list.length ? `<div class="grid">${list.map((w, i) => tile(w, ranks ? ranks[i] : w.rank)).join('')}</div>` : '<p class="empty">No watch matches. Remove a word or a filter.</p>');
+const grid = (list, ranks) => (list.length ? `<div class="grid">${list.map((w, i) => tile(w, ranks?.[i])).join('')}</div>` : '<p class="empty">No watch matches. Remove a word or a filter.</p>');
 
 function search(list, q) {
   const words = plain(q).split(/\s+/).filter(Boolean);
@@ -67,10 +67,10 @@ const sorters = { rank: (a, b) => (a.rank || 999) - (b.rank || 999), year: (a, b
 // ---------- browse ----------
 function browse() {
   const types = Object.keys(V.type).filter((t) => W.some((w) => w.type === t)), drawnOnes = W.filter((w) => !w.ph), soon = W.length - drawnOnes.length;
-  app.innerHTML = `<div class="stack"><section class="day bleed" id="day" aria-label="Watch of the day"></section>
+  app.innerHTML = `<div class="stack"><section class="day bleed" id="day" aria-label="Quick quiz"></section>
   <div class="intro"><p class="lead">${W.length} well-known watches, ${soon ? `${drawnOnes.length} of them drawn so far` : 'all drawn'}. Turn them, look at the back and learn to tell them apart by shape.</p><p><a class="btn" href="#identify">Identify a watch in front of you</a></p></div>
-  <div><div class="find bleed"><input id="q" type="search" autocomplete="off" aria-label="Search the watches" placeholder="Search: blue dial, octagon" value="${esc(state.q)}"><select id="sort" aria-label="Sort by"><option value="rank">By rank</option><option value="year">By year</option><option value="maker">By maker</option></select></div>
-  <div class="types bleed" role="group" aria-label="Type of watch">${types.map((t) => `<button data-type="${t}" style="--bg:${TYPE[t]}" aria-pressed="${state.type === t}">${esc(V.type[t])}<small>${W.filter((w) => w.type === t).length}</small></button>`).join('')}</div>
+  <div><div class="find bleed"><input id="q" type="search" autocomplete="off" aria-label="Search the watches" placeholder="Search: blue dial, octagon" value="${esc(state.q)}"><select id="sort" aria-label="Sort by"><option value="rank">Icons first</option><option value="year">By year</option><option value="maker">By maker</option></select></div>
+  <div class="types bleed" role="group" aria-label="Type of watch"><button class="chip" data-type="" aria-pressed="${!state.type}">All <small>${W.length}</small></button>${types.map((t) => `<button class="chip" data-type="${t}" aria-pressed="${state.type === t}"><i style="background:${TYPE[t]}"></i>${esc(V.type[t])} <small>${W.filter((w) => w.type === t).length}</small></button>`).join('')}</div>
   <div id="res" style="gap:0"></div></div><p class="status" role="status" id="st"></p></div>`;
   $('#sort').value = state.sort;
   const draw = () => {
@@ -84,17 +84,19 @@ function browse() {
   $$('[data-type]').forEach((b) => b.addEventListener('click', () => { state.type = state.type === b.dataset.type ? '' : b.dataset.type; $$('[data-type]').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.type === state.type))); draw(); }));
   draw(); day();
 }
-// one watch a day, the same for everyone, to recognise before you do anything else
-function day() {
-  const list = W.filter((w) => w.rank && !w.ph).sort(sorters.rank), now = new Date(), n = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5), w = list[(n * 37) % list.length];
-  if (!w) return;
-  if (state.day?.id !== w.id) { const old = store.get('atlas-day'); state.day = { id: w.id, opts: choices(w, list.map((x) => x.id)), got: old?.n === n ? old.got : null, n }; }
+// a watch to recognise before you do anything else: another one on every visit
+function day(next) {
+  const list = W.filter((w) => !w.ph);
+  if (!list.length) return;
+  if (next || !state.day) { const last = store.get('atlas-day')?.id, w = shuffle(list.filter((x) => x.id !== last))[0] || list[0]; state.day = { id: w.id, opts: choices(w, list.map((x) => x.id)), got: null }; store.set('atlas-day', { id: w.id }); }
+  const w = byId[state.day.id];
   const d = state.day, el = $('#day'), done = d.got !== null;
   el.style.setProperty('--bg', done ? TYPE[w.type] : '');
-  el.innerHTML = `<div class="pic"><img src="${front(w)}" alt="${done ? esc(name(w)) : 'Drawing of the watch of the day'}"></div><div class="ask">${done
-    ? `<h1>${esc(w.model)}</h1><p role="status"><b>${d.got === w.id ? 'Right.' : `It is not the ${esc(byId[d.got] ? name(byId[d.got]) : 'one you picked')}.`}</b> ${esc(w.brand)}, since ${esc(w.year)}. ${esc(w.tagline)}.</p><p style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="color:#fff" href="#w-${w.slug}">Open its page</a></p><p>A new watch tomorrow. <a href="#quiz">Play the quiz</a></p>`
+  el.innerHTML = `<div class="pic"><img src="${front(w)}" alt="${done ? esc(name(w)) : 'Drawing of the watch to recognise'}"></div><div class="ask">${done
+    ? `<h1>${esc(w.model)}</h1><p role="status"><b>${d.got === w.id ? 'Right.' : `It is not the ${esc(byId[d.got] ? name(byId[d.got]) : 'one you picked')}.`}</b> ${esc(w.brand)}, since ${esc(w.year)}. ${esc(w.tagline)}.</p><p style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" style="color:#fff" href="#w-${w.slug}">Open its page</a><button class="btn ghost" id="dnext" style="color:var(--ink);border-color:var(--ink);background:none">Next watch</button></p><p><a href="#quiz">Play the full quiz</a></p>`
     : `<h1>Which watch is this?</h1><div class="opts">${d.opts.map((i) => `<button class="opt" data-id="${i}" style="background:#fff;color:var(--ink);border-color:var(--ink)">${esc(name(byId[i]))}</button>`).join('')}</div>`}</div>`;
-  $$('.opt', el).forEach((b) => b.addEventListener('click', () => { d.got = +b.dataset.id; store.set('atlas-day', { n, got: d.got }); mark(w.id, d.got === w.id); day(); $('#day .btn')?.focus({ preventScroll: true }); }));
+  $$('.opt', el).forEach((b) => b.addEventListener('click', () => { d.got = +b.dataset.id; mark(w.id, d.got === w.id); day(); $('#dnext')?.focus({ preventScroll: true }); }));
+  $('#dnext')?.addEventListener('click', () => { day(true); $('#day .opt')?.focus({ preventScroll: true }); });
 }
 
 // ---------- the turning drawing ----------
