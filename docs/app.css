@@ -79,8 +79,8 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 
 /* the quick quiz at the top */
 .day { --bg: var(--sun); background: var(--bg); color: var(--ink); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); border-bottom: var(--bar) solid var(--ink); margin-top: -34px; }
-.day .pic { position: relative; overflow: hidden; min-height: clamp(330px, 58vh, 640px); }
-.day .pic img { position: absolute; left: 50%; top: 50%; height: 128%; max-width: none; transform: translate(-50%, -50%); }
+.day .pic { position: relative; overflow: hidden; min-height: clamp(330px, min(58vh, 50vw), 640px); }
+.day .pic img { position: absolute; left: 50%; top: 50%; height: 128%; max-width: 98%; object-fit: contain; transform: translate(-50%, -50%); }   /* never wider than its box: crown and buttons stay whole */
 .day .ask { padding: clamp(22px, 4vw, 60px) var(--gut) clamp(22px, 3vw, 44px) 0; display: grid; gap: 20px; align-content: center; }
 .day h1 { font-size: clamp(42px, 8.4vw, 136px); font-stretch: 76%; }
 .day a { color: inherit; font-weight: 700; }
@@ -217,7 +217,7 @@ details.more[open] { padding-bottom: 22px; }
 .qz { margin-inline: calc(var(--gut) * -1); }
 .quiz { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-block: var(--bar) solid var(--line); }
 .quiz .card { background: var(--bg, var(--sun)); overflow: hidden; border-right: var(--bar) solid var(--line); height: clamp(360px, 62vh, 700px); position: relative; }
-.quiz .card img { position: absolute; left: 50%; top: 50%; height: 124%; max-width: none; transform: translate(-50%, -50%); }
+.quiz .card img { position: absolute; left: 50%; top: 50%; height: 124%; max-width: 98%; object-fit: contain; transform: translate(-50%, -50%); }
 .quiz .prose { padding: clamp(18px, 3vw, 44px) var(--gut); align-content: center; }
 .quiz h2 { font-size: clamp(34px, 5vw, 76px); font-stretch: 80%; }
 .opts { display: grid; }
@@ -318,7 +318,15 @@ ol.tl span.n { border: 0; }
 @media (max-width: 999px) {
   .wtop { grid-template-columns: minmax(0, 1fr); } .poster { border-right: 0; } .info { border-top: var(--bar) solid var(--line); }
 }
-@media (max-width: 720px) {
+@media (max-width: 899px) {
+  .day { grid-template-columns: minmax(0, 1fr); }
+  .day .pic { min-height: clamp(210px, 32vh, 380px); border-bottom: var(--bar) solid var(--ink); }
+  .day .ask { padding: 16px var(--gut) 20px; gap: 14px; }
+  .day h1 { font-size: clamp(34px, 10.4vw, 76px); font-stretch: 74%; }
+  .day .opts { max-width: none; grid-template-columns: 1fr 1fr; }
+  .day .opt { font-size: 16px; min-height: 54px; padding: 8px 11px; margin: 0 0 calc(var(--bar) * -1) calc(var(--bar) * -1); }
+}
+@media (max-width: 789px) {
   body { padding-bottom: calc(58px + env(safe-area-inset-bottom)); }
   .top { position: static; }
   .brand { font-size: 31px; padding-block: 14px; }
@@ -327,11 +335,6 @@ ol.tl span.n { border: 0; }
   .top nav a:first-child { border-left: 0; }
   .top nav a[data-nav="about"] { display: none; }
   .find, .idbar { top: 0; } .letters { position: static; } .bsec { scroll-margin-top: 0; } .bsec > h2 { padding-left: 14px; font-size: 44px; } .bp > span:nth-child(n+2) { display: none; } .bn { padding: 12px; }
-  .day { grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); }
-  .day .pic { min-height: 0; } .day .pic img { height: 100%; }
-  .day h1 { font-size: clamp(38px, 11.6vw, 72px); font-stretch: 70%; }
-  .day .ask { padding: 18px 16px 18px 6px; gap: 14px; }
-  .day .opt { font-size: 16px; min-height: 48px; padding: 8px 11px; }
   .types { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-block: 13px 14px; } .types .chip { flex: none; }
   .find select { width: 136px; font-size: 16px; } .find input { font-size: 17px; height: 58px; } .find select { height: 58px; }
   .tile b { font-size: 25px; } .tile .nm { padding: 10px 10px 12px; }
