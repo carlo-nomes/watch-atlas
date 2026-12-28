@@ -1,0 +1,170 @@
+# Parmigiani Fleurier Tonda PF Micro-Rotor PFC914-1020001-100182: steel, 40 mm, finely ridged platinum ring, warm grey dial, built-in bracelet. Case 40 mm = 146 units.
+# Front, bracelet and back measured on the maker's straight photos; heights from two turned photos and 7.8 mm in total.
+watch: 157
+mm: 3.65
+colours: {steel: '#bfc1c2', light: '#d6d8d9', bright: '#edeeee', polished: '#dfe1e2', dark: '#8a8d8f', deep: '#55585a', platinum: '#c3c5c5', slope: '#a9abac', dial: '#353332', track_grey: '#2c2b2a', grain: '#676462', white: '#f2f2f2', marker: '#e4e5e5', window: '#262524', brass: '#d39a45', gold: '#a9762f', ruby: '#a03a78', plate: '#dedfdf', stripe: '#d0d2d2', recess: '#9a9d9f', seam: '#7b7e80', engraving: '#6f7274'}
+case:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit); heights from europeanwatch.com photos 67550-4 and 67550-3 (turned) and the listed 7.8 mm"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 70.8, profile: [[-1, 1.4], [0, 2.4], [0, 15]]}
+  lug_gap: 76
+  lug_wall: 34
+  lug_inside: [[0, 42.4], [60, 42.4], [72, 39.8], [79.5, 38]]
+  lug_root: 34
+  lug_outside: [[34, 67], [40, 64.2], [50, 59.6], [60, 55.1], [70, 50.9], [79.5, 47]]
+  corner: .6
+  top: [[0, 9], [34, 9], [34.6, 11.6], [36, 13.6], [38.4, 15.2], [41.6, 16], [44, 16], [54, 15.2], [66, 12.4], [79.5, 7.4]]
+  below: [[0, 9], [34, 9], [34.6, 6.4], [36, 4.4], [38.4, 2.8], [41.6, 1.6], [46, .8], [60, -2], [79.5, -6]]
+  back: {r: 66.4, profile: [[-1, 0], [0, .8], [0, 4]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit); height from photo 67550-4 (turned)"
+  angle: 90
+  z: 8.8
+  shape: round
+  profile: [[69, 5.4], [72.6, 5.4], [73.3, 7.2], [74, 7.9], [81, 7.9], [82.2, 6.8]]
+  ridges: {count: 20, inner: 73.6, outer: 81.4, width: 1.2}
+  cap_ring: .8
+  fill: steel
+  cap: light
+band:
+  from: "gphg.org photos micro_rotor_steel_002 (front with bracelet) and 003 (back); the bracelet bends away, so its curve is an estimate"
+  kind: links
+  joins: end-link
+  start: 56
+  gap: none
+  fill: {face: polished, edge: steel, lining: none}
+  line: [ink, 1.6]
+  thickness: 9
+  curve: [[56, 14.6], [66, 12.4], [79.5, 7.4], [90, 2.4], [102, -5], [114, -14], [127, -26], [142, -43]]
+  half: [[56, 37.9], [79.5, 37.9], [79.51, 46.8], [102.5, 43.6], [122.5, 40.4], [150, 37]]
+  rows:
+  - {x0: 26.8, x1: 37.6, d0: 56, d1: 150, joints: [80.4, 102.5, 122.5], mirror: true, fill: steel, line: [dark, .8]}
+  - {x0: -26.8, x1: 26.8, d0: 56, d1: 150, joints: [76, 94, 112.4, 131], mirror: false, fill: light, line: [ink, 1.3]}
+  joints: [80.4, 102.5, 122.5]
+  studs: none
+  rivets: none
+ring:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  layers:
+  - {r: 72.9, fill: platinum, line: [ink, 1.3]}
+  - {r: 67, fill: bright, line: [deep, .7]}
+  - {r: 63.8, fill: slope, line: [dark, .7]}
+  edge: {count: 225, from: 67.3, to: 72.4, width: .55, fill: deep}
+  scale: none
+  screws: none
+dial:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  layers:
+  - {r: 59.6, fill: track_grey, line: [ink, 1]}
+  - {r: 53.8, fill: dial, line: none}
+  patterns: none
+custom:
+- {after: band, z: band, from: "gphg.org photos micro_rotor_steel_002 (front with bracelet) and 003 (back)", svg: '<path d="M136 195L142.8 195L142.8 200L140.2 211L138.2 219.6L136 219.6ZM136 85L142.8 85L142.8 80L140.2 69L138.2 60.400000000000006L136 60.400000000000006ZM64 195L57.2 195L57.2 200L59.8 211L61.8 219.6L64 219.6ZM64 85L57.2 85L57.2 80L59.8 69L61.8 60.400000000000006L64 60.400000000000006Z" fill="#bfc1c2"/>'}
+- {after: dial, z: dial, from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)", svg: '<defs><pattern id="g157" width="2" height="4" patternUnits="userSpaceOnUse"><path d="M.5 .1Q1.2 1.6 .5 3.1Q-.2 1.6 .5 .1ZM1.5 2.1Q2.2 3.6 1.5 5.1Q.8 3.6 1.5 2.1ZM1.5 -1.9Q2.2 -.4 1.5 1.1Q.8 -.4 1.5 -1.9Z" fill="#716e6b"/></pattern></defs><circle cx="100" cy="140" r="53.8" fill="url(#g157)"/>'}
+- after: markers
+  z: dial
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  items:
+  - {kind: shape, points: [[0.0, -41.1], [1.1, -40.9], [2.2, -40.4], [3.1, -39.6], [3.9, -38.4], [4.6, -37.0], [5.0, -35.5], [5.3, -33.8], [5.3, -32.2], [5.0, -30.5], [4.6, -29.0], [3.9, -27.6], [3.1, -26.4], [2.2, -25.6], [1.1, -25.1], [0.0, -24.9], [-1.1, -25.1], [-2.2, -25.6], [-3.1, -26.4], [-3.9, -27.6], [-4.6, -28.9], [-5.0, -30.5], [-5.3, -32.2], [-5.3, -33.8], [-5.0, -35.5], [-4.6, -37.0], [-3.9, -38.4], [-3.1, -39.6], [-2.2, -40.4], [-1.1, -40.9]], fill: dial, line: [marker, 1.2]}
+  - {kind: bar, x: 0, y: -33, width: 4.4, height: 1.4, fill: marker}
+track:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  circles: none
+  marks:
+  - {minutes: [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 26, 27, 28, 32, 33, 34, 36, 37, 38, 39, 41, 42, 43, 44, 46, 47, 48, 49, 51, 52, 53, 54, 56, 57, 58, 59], shape: bar, ends: square, from: 55.2, to: 56.8, width: .45, fill: white, line: none}
+markers:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  each: {shape: bar, ends: square, from: 49.4, to: 55.5, width: 2.5, fill: marker, line: [ink, .4]}
+  except:
+    6: {shape: bar, ends: square, from: 51.9, to: 55.8, width: 2.3, fill: marker, line: [ink, .4]}
+windows:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  list:
+  - {shows: date, centre: [0, 44.8], turn: 0, shape: rectangle, width: 9.4, height: 12.2, corner: 0, fill: window, line: [dark, .6], frame: none, text: [{value: 25, height: 7, width: 7.2, style: sans, weight: normal, fill: white}]}
+lettering:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  lines:
+  - {kind: around, text: SWISS, r: 56.6, a0: 189.4, a1: 182.5, height: 1.6, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: MADE, r: 56.6, a0: 177.5, a1: 170.6, height: 1.6, style: sans, weight: normal, facing: in, fill: white}
+hands:
+  from: "gphg.org photo micro_rotor_steel_001 (maker, straight front, 18 pixels per unit)"
+  time: 10:09
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[3, 1.2], [5.2, 1.4], [7, 3], [24, 1.7], [37.6, .9], [38.8, .3]], fill: marker, line: [ink, .4], strip: {points: [[7.8, 1.9], [23.6, .6]], fill: dial}}
+  minute: {shape: points, curved: false, points: [[3, 1.1], [5, 1.2], [6.8, 2.5], [34, 1.5], [50.8, .8], [52, .3]], fill: marker, line: [ink, .4], strip: {points: [[7.6, 1.5], [33.6, .5]], fill: dial}}
+  hub:
+  - {r: 4.3, fill: marker, line: [ink, .5]}
+  - {r: 3, fill: light, line: [dark, .5]}
+  - {r: 1.7, fill: marker, line: [deep, .5]}
+heights:
+  from: "europeanwatch.com photos 67550-4 and 67550-3 (turned about 60 degrees) and the listed 7.8 mm"
+  ring: {r: 72.9, profile: [[-2, 14], [0, 15], [0, 19]], teeth: none, fill: platinum, cap: platinum, face: [[59.6, 22.4], [63.8, 24], [67, 24], [72.9, 19]]}
+  dial: 21
+  glass: {r: 59.6, profile: [[0, 22.4], [0, 25.2], [-1.2, 25.8]]}
+back:
+  from: "gphg.org photo micro_rotor_steel_003 (maker, straight back, 7.3 pixels per unit)"
+  items:
+  - {kind: shape, points: [[37, 55], [42.2, 55], [42.2, 60], [39.6, 71.4], [37, 78.6]], fill: steel, line: none}
+  - {kind: shape, points: [[37, -55], [42.2, -55], [42.2, -60], [39.6, -71.4], [37, -78.6]], fill: steel, line: none}
+  - {kind: shape, points: [[-37, 55], [-42.2, 55], [-42.2, 60], [-39.6, 71.4], [-37, 78.6]], fill: steel, line: none}
+  - {kind: shape, points: [[-37, -55], [-42.2, -55], [-42.2, -60], [-39.6, -71.4], [-37, -78.6]], fill: steel, line: none}
+  - {kind: shape, points: [[-37, 65], [37, 65], [37, 75], [-37, 75]], fill: steel, line: none}
+  - {kind: shape, points: [[-37, 65], [37, 65], [37, 68.6], [-37, 68.6]], fill: dark, line: none}
+  - {kind: shape, points: [[-37, -65], [37, -65], [37, -75], [-37, -75]], fill: steel, line: none}
+  - {kind: shape, points: [[-37, -65], [37, -65], [37, -68.6], [-37, -68.6]], fill: dark, line: none}
+  - {kind: shape, points: [[0.0, -66.4], [6.2, -66.4], [12.3, -66.4], [18.4, -66.4], [24.3, -66.4], [30.0, -64.3], [35.5, -61.5], [40.7, -58.2], [45.6, -54.4], [50.2, -50.2], [54.4, -45.6], [58.2, -40.7], [61.5, -35.5], [64.3, -30.0], [66.7, -24.3], [68.6, -18.4], [69.9, -12.3], [70.7, -6.2], [71.0, -0.0], [70.7, 6.2], [69.9, 12.3], [68.6, 18.4], [66.7, 24.3], [64.3, 30.0], [61.5, 35.5], [58.2, 40.7], [54.4, 45.6], [50.2, 50.2], [45.6, 54.4], [40.7, 58.2], [35.5, 61.5], [30.0, 64.3], [24.3, 66.4], [18.4, 66.4], [12.3, 66.4], [6.2, 66.4], [0.0, 66.4], [-6.2, 66.4], [-12.3, 66.4], [-18.4, 66.4], [-24.3, 66.4], [-30.0, 64.3], [-35.5, 61.5], [-40.7, 58.2], [-45.6, 54.4], [-50.2, 50.2], [-54.4, 45.6], [-58.2, 40.7], [-61.5, 35.5], [-64.3, 30.0], [-66.7, 24.3], [-68.6, 18.4], [-69.9, 12.3], [-70.7, 6.2], [-71.0, 0.0], [-70.7, -6.2], [-69.9, -12.3], [-68.6, -18.4], [-66.7, -24.3], [-64.3, -30.0], [-61.5, -35.5], [-58.2, -40.7], [-54.4, -45.6], [-50.2, -50.2], [-45.6, -54.4], [-40.7, -58.2], [-35.5, -61.5], [-30.0, -64.3], [-24.3, -66.4], [-18.4, -66.4], [-12.3, -66.4], [-6.2, -66.4]], fill: light, line: [ink, 1.2]}
+  - {kind: screws, size: 2.7, fill: light, slot: ink, at: [[-47.5, -48, 20], [47, -49.4, 60], [-49, 45.8, 40], [47, 44.6, 35]]}
+  - {kind: around, r: 65, a0: 244, a1: 298, height: 3.4, fill: engraving}
+  - {kind: around, text: No 81561, r: 62.4, a0: 196, a1: 167, height: 3.6, style: serif, weight: normal, facing: in, fill: engraving}
+  - {kind: shape, r: 58.6, fill: dark, line: [ink, 1]}
+  - {kind: shape, r: 55.6, fill: plate, line: [ink, .7]}
+  - {kind: pattern, pattern: stripes, r: 54.6, step: 5, turn: 90, offset: 0, colour: stripe, line_width: 1}
+  - {kind: shape, points: [[-52, -20], [-47, -31], [-31, -45], [-30, -36], [-34, -27], [-42, -21.6]], fill: recess, line: [deep, .7]}
+  - {kind: shape, centre: [23, -15.4], r: 26.6, fill: recess, line: [deep, .8]}
+  - {kind: shape, points: [[-34, 12], [-28, 7.4], [-18, 6], [-8, 7], [1, 11], [9, 13], [29, 11], [32, 18], [42, 26], [47, 29], [36, 42], [20, 51.6], [-1, 55], [2, 43], [10, 35], [8, 27], [-2, 22.6], [-8, 20], [-12, 14.6], [-24, 15.6]], fill: recess, line: [deep, .8]}
+  - {kind: wheel, centre: [-20, 11], r: 4.6, fill: brass, line: [gold, .5], teeth: 24, hub: 1.6}
+  - {kind: wheel, centre: [-5.6, 14.4], r: 6.4, fill: brass, line: [gold, .5], teeth: 32, hub: 2.4}
+  - {kind: wheel, centre: [5.6, 24], r: 7.6, fill: brass, line: [gold, .5], teeth: 38, hub: 3}
+  - {kind: line, through: [[-16, -47.6], [-8, -44], [-5.6, -39], [-8.6, -31]], curved: true, colour: brass, width: 2.6}
+  - {kind: line, through: [[-8.6, -31], [-4.6, -22], [-3.4, -8], [2, 6], [8, 13]], curved: true, colour: deep, width: .8}
+  - {kind: line, through: [[-49, 24], [-34, 12]], colour: deep, width: 1.2}
+  - {kind: balance, centre: [23, 27], r: 15.4, width: 1.6, fill: brass, turn: 10}
+  - {kind: shape, points: [[15, 19], [27, 17], [31, 24], [29.4, 31.4], [22, 33.4], [15.4, 36], [12.6, 33], [17, 28]], fill: light, line: [deep, .8]}
+  - {kind: shape, centre: [22.6, 27], r: 4.6, fill: light, line: [ink, .7]}
+  - {kind: wheel, centre: [14.4, -30], r: 6.6, fill: steel, line: [ink, .6], teeth: 30, hub: 2.4}
+  - {kind: shape, points: [[38.7, -34.1], [41.7, -31.1], [44.1, -27.6], [45.9, -23.7], [47.0, -19.6], [47.4, -15.4], [47.0, -11.2], [45.9, -7.1], [44.1, -3.2], [41.7, 0.3], [38.7, 3.3], [35.2, 5.7], [31.3, 7.5], [27.2, 8.6], [23.0, 9.0], [18.8, 8.6], [14.7, 7.5], [10.8, 5.7], [7.3, 3.3], [12.0, -6.0], [19.0, -9.0], [24.0, -10.0], [28.0, -15.0], [30.0, -21.0], [35.0, -27.0]], fill: light, line: [ink, .9]}
+  - {kind: line, through: [[32.7, -22.5], [36.1, -23.9], [38.0, -27.1], [41.7, -28.0]], colour: seam, width: .5}
+  - {kind: line, through: [[34.5, -21.5], [37.1, -22.0], [39.5, -24.9], [43.3, -25.3]], colour: seam, width: .5}
+  - {kind: line, through: [[34.3, -19.5], [37.9, -20.0], [40.6, -22.5], [44.5, -22.4]], colour: seam, width: .5}
+  - {kind: line, through: [[35.7, -18.1], [38.4, -17.8], [41.4, -20.0], [45.3, -19.3]], colour: seam, width: .5}
+  - {kind: line, through: [[35.0, -16.2], [38.6, -15.7], [41.9, -17.4], [45.6, -16.2]], colour: seam, width: .5}
+  - {kind: line, through: [[36.0, -14.5], [38.5, -13.5], [42.0, -14.7], [45.5, -13.0]], colour: seam, width: .5}
+  - {kind: line, through: [[34.7, -12.9], [38.1, -11.4], [41.7, -12.1], [44.9, -9.9]], colour: seam, width: .5}
+  - {kind: line, through: [[35.2, -11.0], [37.4, -9.3], [41.1, -9.5], [44.0, -6.9]], colour: seam, width: .5}
+  - {kind: line, through: [[31.6, -7.1], [33.6, -4.0], [37.1, -2.7], [38.7, 0.9]], colour: seam, width: .5}
+  - {kind: line, through: [[31.0, -5.2], [31.9, -2.6], [35.2, -0.8], [36.3, 2.9]], colour: seam, width: .5}
+  - {kind: line, through: [[29.0, -5.0], [30.1, -1.5], [33.1, 0.7], [33.6, 4.6]], colour: seam, width: .5}
+  - {kind: line, through: [[27.9, -3.3], [28.1, -0.6], [30.7, 2.0], [30.7, 5.8]], colour: seam, width: .5}
+  - {kind: line, through: [[25.9, -3.8], [26.0, -0.1], [28.2, 2.9], [27.7, 6.7]], colour: seam, width: .5}
+  - {kind: line, through: [[24.4, -2.5], [23.8, 0.2], [25.6, 3.4], [24.6, 7.1]], colour: seam, width: .5}
+  - {kind: line, through: [[22.6, -3.4], [21.6, 0.1], [23.0, 3.6], [21.4, 7.1]], colour: seam, width: .5}
+  - {kind: line, through: [[20.7, -2.6], [19.5, -0.2], [20.4, 3.4], [18.3, 6.7]], colour: seam, width: .5}
+  - {kind: line, through: [[19.3, -4.0], [17.4, -0.8], [17.8, 2.9], [15.3, 5.8]], colour: seam, width: .5}
+  - {kind: line, through: [[17.3, -3.7], [15.4, -1.8], [15.3, 2.0], [12.4, 4.6]], colour: seam, width: .5}
+  - {kind: shape, points: [[34.4, -9.9], [35.2, -9.8], [35.9, -9.5], [36.6, -9.0], [37.1, -8.3], [37.6, -7.6], [37.9, -6.7], [38.1, -5.7], [38.1, -4.7], [37.9, -3.7], [37.6, -2.9], [37.1, -2.1], [36.6, -1.4], [35.9, -0.9], [35.2, -0.6], [34.4, -0.5], [33.6, -0.6], [32.9, -0.9], [32.2, -1.4], [31.7, -2.1], [31.2, -2.8], [30.9, -3.7], [30.7, -4.7], [30.7, -5.7], [30.9, -6.7], [31.2, -7.6], [31.7, -8.3], [32.2, -9.0], [32.9, -9.5], [33.6, -9.8]], fill: light, line: [deep, .8]}
+  - {kind: shape, centre: [23, -15.4], r: 5, fill: steel, line: [ink, .8]}
+  - {kind: screws, size: 3.2, fill: light, slot: ink, at: [[23, -15.4, 0]]}
+  - {kind: screws, size: 2.2, fill: light, slot: ink, at: [[31, -16, 40], [22.6, -7.8, 80], [-23, -46, 170], [-3, -51, 100], [24, -46, 110], [-48, 16, 70], [-42.6, 27, 30], [-33, 21.6, 10], [-5, 48, 20], [48.4, 2.6, 85], [42, 11, 60], [0.4, 6.2, 5], [-2.4, -30, 30], [29, 35, 20]]}
+  - {kind: screws, size: 3.8, fill: light, slot: ink, at: [[-51, -13, 0], [46, 20, 5]]}
+  - {kind: jewels, r: 2.1, fill: ruby, rim: light, at: [[-11, -40], [.4, -39.6], [6, -45.6], [13.6, -44.6], [-22.6, -23.4], [-22, -1], [-13.6, 18.2], [-1.6, 27.4], [5, 36.6], [22.6, 27]]}
+  - {kind: around, text: TWENTY-NINE (29) JEWELS, r: 40.6, a0: 271, a1: 331, height: 2, facing: out, style: sans, weight: bold, fill: gold}
+  - {kind: around, text: ADJUSTED FIVE POSITIONS, r: 36.8, a0: 271, a1: 331, height: 2, facing: out, style: sans, weight: bold, fill: gold}
+  - {kind: around, r: 33.4, a0: 284, a1: 300, height: 1.6, fill: gold}
+  - {kind: text, text: SWISS, x: -10.4, y: 2.6, turn: 6, width: 9, height: 2, style: sans, weight: bold, fill: gold}
+  - {kind: shape, points: [[-17.6, 26.3], [-16.6, 26.4], [-15.7, 26.9], [-14.8, 27.6], [-14.1, 28.5], [-13.5, 29.6], [-13.1, 30.9], [-12.9, 32.3], [-12.9, 33.7], [-13.1, 35.1], [-13.5, 36.4], [-14.1, 37.5], [-14.8, 38.4], [-15.7, 39.1], [-16.6, 39.6], [-17.6, 39.7], [-18.6, 39.6], [-19.5, 39.1], [-20.4, 38.4], [-21.1, 37.5], [-21.7, 36.4], [-22.1, 35.1], [-22.3, 33.7], [-22.3, 32.3], [-22.1, 30.9], [-21.7, 29.6], [-21.1, 28.5], [-20.4, 27.6], [-19.5, 26.9], [-18.6, 26.4]], fill: none, line: [gold, .9]}
+  - {kind: bar, x: -17.6, y: 33, width: 4, height: 1.2, fill: gold}

@@ -1,6 +1,5 @@
 {
  "id": 171,
- "status": "page",
  "slug": "eterna-kontiki",
  "brand": "Eterna",
  "model": "KonTiki",
@@ -32,82 +31,130 @@
   {
    "name": "Case",
    "text": "Round polished steel case, about 36 mm wide. The sides swell out at 3 and 9 and flow into the lugs.",
-   "at": null
+   "at": [
+    29.5,
+    150
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four fairly long lugs that curve out of the case and get narrower. Their tips are cut off flat.",
-   "at": null
+   "at": [
+    56,
+    69
+   ]
   },
   {
    "name": "Rim",
    "text": "A smooth, slightly sloping steel rim around the glass, without any scale.",
-   "at": null
+   "at": [
+    45,
+    104
+   ]
   },
   {
    "name": "Glass",
    "text": "Domed acrylic glass that bends the edge of the dial at an angle.",
-   "at": null
+   "at": [
+    86,
+    160
+   ]
   },
   {
    "name": "Dial",
    "text": "Black and slightly domed, with a soft shine. On old watches it can turn brown.",
-   "at": null
+   "at": [
+    112,
+    158
+   ]
   },
   {
    "name": "Large triangles",
    "text": "Four applied triangles with a thin metal border, at 12, 3, 6 and 9. The base lies at the edge of the dial and the point reaches the ring of dots. They are filled with yellow-green luminous paint.",
-   "at": null
+   "at": [
+    100,
+    185
+   ]
   },
   {
    "name": "Numerals",
    "text": "12, 3, 6 and 9 in raised metal inside the triangles, all upright.",
-   "at": null
+   "at": [
+    146.8,
+    140
+   ]
   },
   {
    "name": "Small markers",
    "text": "At the eight other hours a polished straight bar. Just outside it sits a small faceted arrowhead that points outwards, with a dot of luminous paint.",
-   "at": null
+   "at": [
+    120.6,
+    175.7
+   ]
   },
   {
    "name": "Ring of dots",
    "text": "Fine silver dots, one for each minute, in a circle that touches the inner ends of the markers.",
-   "at": null
+   "at": [
+    88.8,
+    170.8
+   ]
   },
   {
    "name": "Emblem and lettering",
-   "text": "Five small raised dots in a pentagon below 12, and one line of white capitals under them.",
-   "at": null
+   "text": "Five small raised dots in a pentagon below 12, and one line of white capitals under them. In the drawing they are a plain circle and a bar.",
+   "at": [
+    100,
+    126.8
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A broad blade, widest near the middle of the dial and sharply pointed, with luminous filling. It ends just short of the ring of dots.",
-   "at": null
+   "at": [
+    84,
+    130
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer. It ends near the outer end of the bars.",
-   "at": null
+   "at": [
+    122,
+    124
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin needle that reaches almost to the edge, with a short thicker tail.",
-   "at": null
+   "at": [
+    70,
+    150
+   ]
   },
   {
    "name": "Crown",
    "text": "A ribbed steel crown at 3, set partly into the case. Its end carries the same five dots. No buttons.",
-   "at": null
+   "at": [
+    178.5,
+    140
+   ]
   },
   {
    "name": "Band",
    "text": "Steel bracelet with five rows: flat outer links and rounded, polished inner links in a staggered pattern.",
-   "at": null
+   "at": [
+    115,
+    37
+   ]
   },
   {
    "name": "Join",
    "text": "A shaped steel end piece fills the space between the lugs and follows the curve of the rim.",
-   "at": null
+   "at": [
+    100,
+    62
+   ]
   }
  ],
  "views": {
@@ -115,7 +162,7 @@
   "side": "A fairly slim steel wall with a polished upper part that runs on into the lugs. The lugs bend down past the back. Below the wall the back forms a second, narrower step. The domed glass rises above the smooth rim. The crown sits in a shallow recess and shows five dots on its end.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -230,17 +277,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side after WatchPool's photos of a reference 130 T with the same dial design. The side photo is taken from below.",
+  "front": "Drawn on 28 December 2026 from the straight front photo of the black dial on a steel bracelet and compared with it.",
+  "views": "Back after a tilted photo of a 130 T. Heights and the bend of the lugs estimated from tilted photos of the same watch.",
   "facts": "History and year from Revolution, checked against Coronet and Phillips. The voyage from World History Encyclopedia. Reference, size, calibre and glass from WatchPool. Length from Catawiki.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The straight photo is captioned only with the model and 1958, so the reference 130 T is taken from a second watch with the same dial design.",
    "The two black watches differ: one has silver markers and no model name on the dial, the other has gold-coloured markers and the word KonTiki.",
    "The list called this a dive watch. The first version has no dive scale, so it is filed under everyday.",
    "The first Super-KonTiki is dated 1959 by Revolution and 1962 by Phillips.",
-   "Coronet gives the first reference as 130TT, not 130 T."
+   "Coronet gives the first reference as 130TT, not 130 T.",
+   "No straight side photo was found, so the heights of back, wall, rim and glass are estimates.",
+   "The bracelet bends away in the photo, so its curve and the links farther from the case are estimates. No photo showed its inside.",
+   "The back was photographed on another 130 T, on a leather strap."
   ]
  }
 }

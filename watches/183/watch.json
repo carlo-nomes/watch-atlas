@@ -1,6 +1,5 @@
 {
  "id": 183,
- "status": "page",
  "slug": "alpina-alpiner-4",
  "brand": "Alpina",
  "model": "Alpiner 4",
@@ -32,90 +31,138 @@
   {
    "name": "Case",
    "text": "Round brushed steel case of 44 mm with polished edges. It is widest at the crown.",
-   "at": null
+   "at": [
+    29,
+    152
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four strong lugs with a twist: a brushed top, and a polished bevel that gets wider towards the end. They lean inwards and hug the strap.",
-   "at": null
+   "at": [
+    55,
+    66
+   ]
   },
   {
    "name": "Ring",
    "text": "A flat, fairly wide steel ring with fine circular brushing. Its outer edge is a row of tiny steel beads.",
-   "at": null
+   "at": [
+    45,
+    108
+   ]
   },
   {
    "name": "Ring marks",
    "text": "Black numbers 10, 20, 30, 40 and 50 with their feet to the centre, so 30 is upside down. A black dot stands at 5, 15, 25, 35, 45 and 55. At 12 a dark red triangle points down, with a round white dot in it.",
-   "at": null
+   "at": [
+    100,
+    75
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire, slightly domed.",
-   "at": null
+   "at": [
+    80,
+    164
+   ]
   },
   {
    "name": "Dial",
    "text": "Deep blue with fine rays from the centre. It looks bright blue-green in the light and nearly black in the shade.",
-   "at": null
+   "at": [
+    70,
+    146
+   ]
   },
   {
    "name": "Minute ring",
    "text": "A sloping blue ring around the dial with thin white lines for the minutes and small white blocks at the hours.",
-   "at": null
+   "at": [
+    74,
+    92
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Raised steel bars filled with white, each with a point towards the centre. Two stand side by side at 12. The one at 3 is short and sits outside the date.",
-   "at": null
+   "at": [
+    57.5,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A broad steel hand with a narrow neck, a long white field and a pointed end. It reaches the inner ends of the markers.",
-   "at": null
+   "at": [
+    84.5,
+    129.4
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer. It reaches the minute ring.",
-   "at": null
+   "at": [
+    128,
+    120.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin steel needle that reaches the minute ring. On the other side of the centre it has an open triangle with a red outline.",
-   "at": null
+   "at": [
+    74,
+    155
+   ]
   },
   {
    "name": "Date",
    "text": "A small black window at 3 with a white number and a thin sloping edge.",
-   "at": null
+   "at": [
+    133.6,
+    140.4
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A small raised steel triangle with a hole stands under the 12 markers. A bar stands for the maker name, with 1883 GENEVE below it. Under the centre stand a red 4 in a red circle and three white lines: AUTOMATIC, ANTIMAGNETIC and 100M 330FT.",
-   "at": null
+   "text": "A small raised steel triangle with a hole (plain in the drawing) stands under the 12 markers. A bar stands for the maker name, with 1883 GENEVE below it. Under the centre stand a red 4 in a red circle (a red circle with a tiny bar in the drawing) and three white lines: AUTOMATIC, ANTIMAGNETIC and 100M 330FT.",
+   "at": [
+    100,
+    164.8
+   ]
   },
   {
    "name": "Crown",
    "text": "A large steel crown at 3 with deep square ridges and the emblem on its end. No guards.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Band",
    "text": "Dark brown matt leather with one short row of cream stitches along each edge near the case. The lining is red and shows as a thin line at the sides.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight between the lugs, close to the case.",
-   "at": null
+   "at": [
+    70,
+    66.5
+   ]
   }
  ],
  "views": {
-  "back": "A solid screw-down steel back. In the middle a relief shows a mountain ridge with rays behind it, with the maker name and 1883 GENEVE across it. The polished rim has round notches for a key and carries words: ALPINER AUTOMATIC 4, SWISS MADE, 10 ATM and the word for sapphire glass, with a serial number. From behind, the crown is on the left.",
+  "back": "A solid screw-down steel back. In the middle a relief shows a mountain ridge with rays behind it, with the maker name (a bar in the drawing) and 1883 GENEVE across it. The polished rim has six round notches for a key and carries words: the model name (a bar), AUTOMATIC 4, SWISS MADE, 10 ATM and SAPPHIRE, with a serial number (a bar). From behind, the crown is on the left.",
   "side": "A fairly thick case of about 13 mm. The brushed wall curves down into the lugs in one long line, with a polished bevel along the top. The beaded ring sits on it as a separate layer. The large ridged crown stands well clear of the case.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -235,16 +282,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a tilted press photo at WatchTime of the same model. Side after two angled photos of the crown side at Chronomaster.",
+  "front": "Drawn on 28 December 2026 from the straight press photo and compared with it.",
+  "views": "Back after a tilted press photo that is partly out of focus. Heights worked out from two tilted photos and the listed 13.15 mm.",
   "facts": "Launch, dial colours and norms from WatchTime. Sizes and movement from Gnomon Watches. The year 1938 and the four points from WatchTime, Gnomon and Watchonista. The first models of 2014 from Watchonista.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The list had this as a watch of 1938. The watch of 1938 was called Alpina 4 in most sources, and we found no clear photo of one. The page therefore shows the modern line of 2014.",
    "Chronomaster gives 1933 for the first watch, all other sources 1938. Watchonista names 1933 for an earlier Alpina watch, the Block Uhr, which may explain the mix-up.",
    "Monochrome says the red triangle is at the tip of the seconds hand. All photos show it on the short end.",
-   "No straight side photo was found."
+   "One word on the rim of the back, after SAPPHIRE, and the serial number could not be read on the only photo of the back. They are bars in the drawing.",
+   "The back screws down, so the picture on it can stand at another angle on each watch. It is drawn upright.",
+   "No straight side photo was found, so the heights of back, wall, ring and glass can be off by a few tenths of a millimetre.",
+   "The strap bends away in the photos, so its curve is an estimate."
   ]
  }
 }

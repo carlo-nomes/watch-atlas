@@ -1,0 +1,162 @@
+# Alpina Alpiner 4 Automatic AL-525NS5AQ6: steel, 44 mm, blue dial, turning ring with a beaded edge. Case 44 mm = 146 units.
+# Front measured on the straight press photo; heights worked out from tilted photos and 13.15 mm in total; back from a tilted press photo.
+watch: 183
+mm: 3.318
+colours: {steel: '#b9bab9', light: '#cfcfcd', bright: '#e4e5e4', dark: '#86888a', deep: '#56595c', ringface: '#bcbbb8', dial: '#105269', dial_edge: '#0a2f3d', slope: '#0c4459', white: '#f1f3f4', black: '#17181a', red: '#c22a33', ringred: '#8e1f27', leather: '#3b2015', leather_edge: '#74241f', lining: '#b3202d', stitch: '#cfc3a9', window: '#0b0d10', bevel: '#a9acc4', relief: '#8f9193', plate: '#c3c4c3', engraving: '#6c6f72', hand: '#a9acad'}
+case:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit); heights from photos Alpina_6 and Alpina_4 (tilted) and the listed 13.15 mm"
+  kind: flanks
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  curved: true
+  sides: [[0, 73], [15, 72.4], [30, 69.2], [45, 63.2], [60, 55.8], [74, 49.6], [81, 46.4], [85, 42.8], [86.8, 37.6]]
+  lug_gap: 73
+  lug_root: 58
+  tip_width: 73
+  top: [[0, 24], [48, 24], [58, 22.4], [68, 18.6], [78, 13], [86.8, 6.4]]
+  below: [[0, 2], [40, 2], [56, .4], [72, -3.4], [86.8, -7]]
+  middle: {r: 70, low: 2, high: 24}
+  back: {r: 66, profile: [[-6, 0], [-1, .8], [0, 2.4], [0, 6]], fill: light}
+  facets:
+  - {points: [[86, 37.6], [76, 43.4], [62, 51.4], [48, 60.4]], line: [dark, .9]}
+  studs: none
+crowns:
+- from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit); height from photo Alpina_6 (tilted)"
+  angle: 90
+  z: 12.4
+  shape: round
+  profile: [[69, 7], [72.6, 7], [73, 11.4], [74, 12], [82, 12], [82.8, 10.4], [84.8, 10]]
+  ridges: {count: 18, inner: 73.2, outer: 82.4, width: 1.6}
+  cap_ring: .8
+  fill: steel
+  cap: light
+band:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit); the strap bends away, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 73.4
+  gap: 4.9
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 10
+  curve: [[73.4, 8], [75.4, 13], [80, 15], [88, 11.6], [98, 4], [110, -7], [123, -21], [142, -44]]
+  half: [[73.4, 35.6], [90, 34.8], [110, 33.4], [146, 31.4]]
+  grain: none
+  stitching: {inset: 8, start: 86, colour: stitch, width: 1.6, dash: 4.4 1.6, across: false}
+ring:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  layers:
+  - {r: 71.4, fill: light, line: [ink, 1.2]}
+  - {r: 69, fill: ringface, line: [ink, .7]}
+  edge: {count: 150, from: 69.2, to: 71.2, width: .6, fill: ink}
+  scale:
+  - {minutes: [5, 15, 25, 35, 45, 55], shape: dot, at: 63.8, size: 1.4, fill: black, line: none}
+  - {minutes: [10, 20, 30, 40, 50], shape: numeral, style: sans, at: 62.8, height: 6.9, width: 12.4, weight: normal, stroke: .5, facing: out, fill: black}
+  - {minutes: [0], shape: points, points: [[-5, 67], [5, 67], [0, 59.4]], fill: ringred, line: none}
+  - {minutes: [0], shape: dot, at: 64.4, size: 2.1, fill: white, line: none}
+  screws: none
+dial:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  layers:
+  - {r: 57.6, fill: slope, line: [ink, 1]}
+  - {r: 51.8, fill: dial, fade: dial_edge, line: [ink, .5]}
+  patterns: none
+track:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 52.8, to: 56.2, width: .55, fill: white, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 52.8, to: 56.2, width: 2.2, fill: white, line: none}
+markers:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  each: {shape: points, points: [[-1.7, 50.8], [1.7, 50.8], [1.7, 35.6], [0, 33.2], [-1.7, 35.6]], fill: white, line: [steel, .7]}
+  except:
+    3: {shape: points, points: [[-1.7, 50.8], [1.7, 50.8], [1.7, 42.8], [0, 40.6], [-1.7, 42.8]], fill: white, line: [steel, .7]}
+    12: none
+windows:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  list:
+  - {shows: date, centre: [33.6, .4], turn: 0, shape: rectangle, width: 10, height: 6.8, corner: 0, fill: window, line: [bevel, .5], frame: none, text: [{value: 25, height: 4.4, width: 7, style: sans, weight: normal, fill: white}]}
+custom:
+- after: markers
+  z: dial
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  items:
+  - {kind: shape, points: [[-4.6, -49.6], [-1.1, -49.6], [-1.1, -33.6], [-2.85, -31.2], [-4.6, -33.6]], fill: white, line: [steel, .7]}
+  - {kind: shape, points: [[4.6, -49.6], [1.1, -49.6], [1.1, -33.6], [2.85, -31.2], [4.6, -33.6]], fill: white, line: [steel, .7]}
+  - {kind: shape, points: [[0, -29.8], [3.8, -23.8], [-3.8, -23.8]], fill: steel, line: [bright, .4]}
+  - {kind: shape, centre: [0, 14], r: 2.7, fill: none, line: [red, .5]}
+  - {kind: bar, x: 0, y: 14, width: 2.6, height: .8, fill: red}
+- {after: hands, z: dial, from: "chronomaster.co.uk photo Alpina_1: the open red triangle on the short end of the seconds hand, its point towards the centre", svg: '<path transform="rotate(60 100 140)" d="M100 133L95.9 126.2H104.1Z" fill="none" stroke="#c22a33" stroke-width="1.1"/>'}
+- {after: band, z: band, from: "chronomaster.co.uk photo Alpina_1: the red lining shows as a thin line along both edges", svg: '<path d="M65.7 63.4L67.2 40L68 20M134.3 63.4L132.8 40L132 20M65.7 216.6L67.2 240L68 260M134.3 216.6L132.8 240L132 260" fill="none" stroke="#b3202d" stroke-width="1"/>'}
+lettering:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -19.6, width: 30.6, height: 4, fill: white}
+  - {kind: text, text: 1883 GENEVE, x: 0, y: -14.2, width: 23, height: 1.9, style: sans, weight: normal, fill: white}
+  - {kind: text, text: AUTOMATIC, x: 0, y: 20.7, width: 21, height: 2.4, style: sans, weight: normal, fill: white}
+  - {kind: text, text: ANTIMAGNETIC, x: 0, y: 24.8, width: 27.4, height: 2.4, style: sans, weight: normal, fill: white}
+  - {kind: text, text: 100M 330FT, x: 0, y: 28.9, width: 21, height: 2.4, style: sans, weight: normal, fill: white}
+  - {kind: around, text: SWISS, r: 49.8, a0: 193, a1: 184, height: 1.6, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: MADE, r: 49.8, a0: 175.6, a1: 166.6, height: 1.6, style: sans, weight: normal, facing: in, fill: white}
+hands:
+  from: "chronomaster.co.uk photo Alpina_1 (straight press photo, 6.2 pixels per unit)"
+  time: 10:09
+  seconds: 40
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[2, 1.3], [6, 1.3], [8.2, 2.7], [10, 2.4], [30.6, 2], [33.6, .2]], fill: hand, line: [deep, .35], strip: {points: [[8.6, 1.6], [29.6, 1.3]], fill: white}}
+  minute: {shape: points, curved: false, points: [[2, 1.2], [6, 1.2], [8.2, 2.3], [10, 2.1], [47, 1.6], [50.4, .2]], fill: hand, line: [deep, .35], strip: {points: [[10.5, 1.4], [47, .9]], fill: white}}
+  second: {shape: points, curved: false, points: [[-7, .4], [0, .7], [52.4, .4]], fill: hand, line: [deep, .2]}
+  hub:
+  - {r: 4.6, fill: hand, line: [deep, .5]}
+  - {r: 2.4, fill: hand, line: [deep, .4]}
+  - {r: .8, fill: light, line: [deep, .3]}
+heights:
+  from: "chronomaster.co.uk photos Alpina_6 and Alpina_4 (tilted) and the listed 13.15 mm"
+  ring: {r: 71.4, profile: [[-1.6, 21], [-1.6, 24.4], [0, 25.4], [0, 30.6], [-2, 31.6], [-2.4, 32.6]], teeth: none, fill: light, cap: ringface, face: 32.6}
+  dial: 31.8
+  glass: {r: 57.6, profile: [[0, 32.6], [-1.6, 34], [-12, 35.6], [-28, 36.6], [-40, 37]]}
+back:
+  from: "watchtime.com photo Alpiner4_Automatic_Caseback (press photo, tilted and partly out of focus)"
+  strap: {fold: 30, stitching: none}
+  items:
+  - {kind: shape, r: 66, fill: bright, line: [ink, 1.2]}
+  - {kind: shape, centre: [53.7, -34.9], r: 2.3, fill: deep, line: [ink, .5]}
+  - {kind: shape, centre: [57.0, 29.1], r: 2.3, fill: deep, line: [ink, .5]}
+  - {kind: shape, centre: [3.3, 63.9], r: 2.3, fill: deep, line: [ink, .5]}
+  - {kind: shape, centre: [-53.7, 34.9], r: 2.3, fill: deep, line: [ink, .5]}
+  - {kind: shape, centre: [-57.0, -29.1], r: 2.3, fill: deep, line: [ink, .5]}
+  - {kind: shape, centre: [-3.3, -63.9], r: 2.3, fill: deep, line: [ink, .5]}
+  - {kind: shape, r: 47, fill: plate, line: [deep, 1]}
+  - {kind: line, through: [[0, 0], [-44.3, -14.4]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-42.2, -19.7]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-39.5, -24.7]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-36.2, -29.3]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-32.4, -33.5]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-28.0, -37.2]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-23.3, -40.4]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-18.2, -42.9]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-12.8, -44.8]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-7.3, -46.0]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [-1.6, -46.6]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [4.1, -46.4]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [9.7, -45.6]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [15.2, -44.1]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [20.4, -41.9]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [25.4, -39.1]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [30.0, -35.7]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [34.1, -31.8]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [37.7, -27.4]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [40.8, -22.6]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [43.2, -17.5]], colour: relief, width: .7}
+  - {kind: line, through: [[0, 0], [45.0, -12.1]], colour: relief, width: .7}
+  - {kind: shape, points: [[-45.8, 10.6], [-25.5, -19.6], [-16.4, -9], [-2, -33.5], [15.4, -9.5], [23.7, -21.1], [46.4, 7.6], [44.2, 16.1], [40.7, 23.5], [36.0, 30.2], [30.2, 36.0], [23.5, 40.7], [16.1, 44.2], [8.2, 46.3], [0.0, 47.0], [-8.2, 46.3], [-16.1, 44.2], [-23.5, 40.7], [-30.2, 36.0], [-36.0, 30.2], [-40.7, 23.5], [-44.2, 16.1]], fill: light, line: [deep, 1]}
+  - {kind: bar, x: 1, y: 11, width: 66, height: 9, fill: relief}
+  - {kind: text, text: 1883 GENEVE, x: 1, y: 27, width: 52, height: 5.4, style: sans, weight: normal, fill: engraving}
+  - {kind: around, r: 55.4, a0: 341, a1: 374, height: 3.4, fill: engraving}
+  - {kind: around, text: AUTOMATIC 4, r: 55.4, a0: 21, a1: 70, height: 5, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SWISS MADE, r: 55.4, a0: 82, a1: 127, height: 5, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 55.4, a0: 143, a1: 176, height: 3.4, fill: engraving}
+  - {kind: around, text: 10 ATM, r: 55.4, a0: 192, a1: 216, height: 5, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SAPPHIRE, r: 55.4, a0: 231, a1: 266, height: 5, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 55.4, a0: 286, a1: 325, height: 3.4, fill: engraving}

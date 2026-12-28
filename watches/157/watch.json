@@ -1,6 +1,5 @@
 {
  "id": 157,
- "status": "page",
  "slug": "parmigiani-fleurier-tonda-pf",
  "brand": "Parmigiani Fleurier",
  "model": "Tonda PF",
@@ -32,90 +31,138 @@
   {
    "name": "Case",
    "text": "Round steel case, 40 mm wide and 7.8 mm thick. The side is brushed.",
-   "at": null
+   "at": [
+    170.6,
+    152
+   ]
   },
   {
    "name": "Ridged ring",
    "text": "The outer part of the ring, in platinum. Narrow, slightly sloping, cut with a very large number of fine ridges that point to the centre. It reaches the full width of the watch.",
-   "at": null
+   "at": [
+    30,
+    140
+   ]
   },
   {
    "name": "Polished ring",
    "text": "A smooth shiny band inside the ridged one, about as wide as it. It slopes down to the glass.",
-   "at": null
+   "at": [
+    34.8,
+    146
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four teardrop-shaped lugs, two at the top and two at the bottom. Seen from the front each is a polished wedge that starts wide beside the ring, just above and below 3 and 9, and runs inwards to the bracelet. A sharp step shows where the lug begins.",
-   "at": null
+   "at": [
+    51,
+    73
+   ]
   },
   {
    "name": "Dial",
    "text": "Dark warm grey, close to black in many photos. The middle is covered with a fine pattern of small upright barley grains.",
-   "at": null
+   "at": [
+    78,
+    160
+   ]
   },
   {
    "name": "Edge of the dial",
    "text": "A smooth darker track around the pattern, with a tiny white line for every minute between the hours.",
-   "at": null
+   "at": [
+    72,
+    91.6
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Twelve very short, thick silver-coloured bars of solid gold, twice as long as they are wide. They sit half on the pattern and half on the smooth track. The one at 6 is cut short by the date window.",
-   "at": null
+   "at": [
+    152.4,
+    140
+   ]
   },
   {
    "name": "Emblem",
-   "text": "A small upright silver-coloured oval of solid gold below 12 with the letters P and F inside.",
-   "at": null
+   "text": "A small upright silver-coloured oval of solid gold below 12 with the letters P and F inside. In the drawing the letters are a small bar.",
+   "at": [
+    100,
+    107
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Slim silver-coloured hand with an open, needle-eye middle and a solid sharp tip. It reaches about four fifths of the way to the markers.",
-   "at": null
+   "at": [
+    79.6,
+    128.4
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and thinner. The tip just reaches the inner ends of the markers.",
-   "at": null
+   "at": [
+    128,
+    120
+   ]
   },
   {
    "name": "Centre",
    "text": "A round silver-coloured cap with a smaller pin in the middle holds both hands. There is no seconds hand.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Date",
    "text": "A small upright window just above the marker at 6. The figure is white and the disc has the dark colour of the dial. A bevelled edge frames it.",
-   "at": null
+   "at": [
+    100,
+    184.8
+   ]
   },
   {
    "name": "Lettering",
    "text": "Only SWISS MADE in tiny white capitals along the bottom edge, on both sides of 6.",
-   "at": null
+   "at": [
+    93.2,
+    196.2
+   ]
   },
   {
    "name": "Crown",
    "text": "Small steel crown at 3 with deep ridges and the oval emblem on its end. No guards and no pushers.",
-   "at": null
+   "at": [
+    177.6,
+    140
+   ]
   },
   {
    "name": "Bracelet",
    "text": "Steel bracelet that gets clearly narrower. Each row has one wide brushed link in the middle and a narrow link on each side with a polished sloping edge.",
-   "at": null
+   "at": [
+    100,
+    34
+   ]
   },
   {
    "name": "Join",
    "text": "The first middle link fills the gap between the lugs and follows the curve of the ring. The narrow side links continue the line of the lugs, so there is no visible gap.",
-   "at": null
+   "at": [
+    100,
+    65.6
+   ]
   }
  ],
  "views": {
-  "back": "A wide flat brushed steel frame, held by four slotted screws near the corners, around a large round window. The maker name is engraved on the left part of the frame and the number of the watch at the bottom. The bridges have fine straight stripes, with gold-coloured words. The small off-centre winding weight of platinum is at the upper right and carries the same grain pattern as the dial. From behind, the crown is on the left.",
+  "back": "A wide flat brushed steel frame, held by four slotted screws near the corners, around a large round window. The maker name, a bar in the drawing, is engraved on the left part of the frame and the number of the watch at the bottom. The bridges have fine straight stripes, with gold-coloured words. The small off-centre winding weight of platinum is at the upper right and carries the same grain pattern as the dial. From behind, the crown is on the left.",
   "side": "A thin case. The ridged ring sits on top of a straight brushed wall. The lugs are separate rounded wedges laid against the wall, with a brushed outer face shaped like a drop. The crown stands in the middle of the wall and is a little thinner than it. The bracelet starts directly at the lugs and drops down.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -231,15 +278,19 @@
   }
  ],
  "review": {
-  "views": "Back after the straight maker photo on the GPHG page. Sides after two angled photos of the same reference at European Watch Company.",
+  "views": "Back after the maker's straight photo. Heights worked out from two photos turned about 60 degrees and the listed 7.8 mm.",
   "facts": "Size, thickness, water resistance and reference from GPHG. Movement from European Watch Company. The launch and the platinum ring from WatchTime. Price from Maier. Size, launch, the platinum ring, the gold hands and markers, the price of 2021 and the past of Guido Terreni checked against SJX.",
   "open": [
    "The dial is called warm grey, but the maker photos show it almost black and dealer photos show it dark blue-grey.",
-   "No straight side photo was found, only angled ones.",
-   "The number of ridges in the ring was not found in a source."
+   "The number of ridges in the ring was not found in a source.",
+   "No straight side photo was found, so how the 7.8 mm divides over back, wall and ring can be off by a few tenths of a millimetre.",
+   "The bracelet bends away in the photos, so its curve and the length of the links farther from the case are estimates.",
+   "The movement is simplified: a few wheels, springs and the shaped edges of the bridges are left out.",
+   "The number on the back belongs to the photographed watch. Every watch has its own.",
+   "The grain pattern on the dial is coarser in the drawing than on the watch."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Drawn on 28 December 2026 from the maker's straight front photos of this reference and compared with them.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27"
  }
 }

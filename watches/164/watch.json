@@ -1,6 +1,5 @@
 {
  "id": 164,
- "status": "page",
  "slug": "franck-muller-cintree-curvex",
  "brand": "Franck Muller",
  "model": "Cintrée Curvex",
@@ -32,62 +31,98 @@
   {
    "name": "Case",
    "text": "Polished 18 carat white gold, 32 mm wide and 45 mm tall. The sides bulge out in one long curve. The top and bottom are short and almost straight.",
-   "at": null
+   "at": [
+    31,
+    140
+   ]
   },
   {
    "name": "Curve",
    "text": "The case is bent from top to bottom, and the glass and dial bend with it.",
-   "at": null
+   "at": [
+    33,
+    115
+   ]
   },
   {
    "name": "Horns",
    "text": "The long sides run on past the top and bottom and end in four short, blunt horns. The strap sits between them.",
-   "at": null
+   "at": [
+    55.4,
+    43.6
+   ]
   },
   {
    "name": "Frame",
    "text": "A smooth polished gold edge around the glass, wider at the top and bottom than at the sides. There is no separate ring.",
-   "at": null
+   "at": [
+    100,
+    55.5
+   ]
   },
   {
    "name": "Glass",
    "text": "Curved sapphire in the shape of the dial, almost level with the frame.",
-   "at": null
+   "at": [
+    118,
+    152
+   ]
   },
   {
    "name": "Dial",
    "text": "White, barrel-shaped, with straight top and bottom edges. Very fine wavy lines spread from the centre and show most near the edge.",
-   "at": null
+   "at": [
+    84,
+    158
+   ]
   },
   {
    "name": "Numerals",
    "text": "Twelve large black Arabic numerals in a slim, curly style. 12, 11, 1, 5 and 7 are the tallest, and 3 and 9 are the smallest. They follow the edge.",
-   "at": null
+   "at": [
+    143,
+    140
+   ]
   },
   {
    "name": "Direction of numerals",
    "text": "From 10 through 12 to 3 the numerals stand with their feet to the centre. From 4 to 9 their tops point to the centre, so 6 is upright when you read the watch.",
-   "at": null
+   "at": [
+    100,
+    198
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in a curve above the centre with GENEVE under it. PLATINUM ROTOR in a curve below the centre. SWISS and MADE stand left and right under the 6.",
-   "at": null
+   "at": [
+    100,
+    110.4
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Blue, short. Slim at the start, with a round drop near the end and a long fine point. It ends at the inner edge of the numerals.",
-   "at": null
+   "at": [
+    81,
+    127.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Blue, slim and leaf-shaped, about one and a half times as long. It reaches over the 2.",
-   "at": null
+   "at": [
+    126,
+    122
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A very thin blue needle that starts in the middle. Its short tail widens into a small arrow shape.",
-   "at": null
+   "at": [
+    88,
+    161
+   ]
   },
   {
    "name": "Date",
@@ -102,25 +137,34 @@
   {
    "name": "Crown and buttons",
    "text": "A fairly large white gold crown at 3 with deep ribs and the emblem on its end. No pushers.",
-   "at": null
+   "at": [
+    180,
+    140
+   ]
   },
   {
    "name": "Band",
    "text": "Black alligator leather with large scales and black stitching along the edges, about 17 mm wide.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight and fills the whole gap between the horns. No bar can be seen from the front.",
-   "at": null
+   "at": [
+    100,
+    50.2
+   ]
   }
  ],
  "views": {
-  "back": "A closed white gold back in the same barrel shape, with straight brushed lines across it. Four small slotted screws hold it, one in each corner. Engraved are the maker name in a curve and GENEVE at the top, Master of Complications in script in the middle, and below that the number, 750 and 5850 SC. From behind, the crown is on the left.",
+  "back": "A closed white gold back in the same barrel shape, with straight brushed lines across it. Four small slotted screws hold it, one in each corner. Engraved are the maker name in a curve (a bar in the drawing) and GENEVE at the top, Master of Complications in script in the middle, and below that the number, 750 and 5850 SC. From behind, the crown is on the left.",
   "side": "One smooth arc from top to bottom, 9.35 mm thick. The polished side has no steps. The curved glass follows the same arc and hardly rises above it. The crown stands in the middle of the right side. The ends slope down to the strap.",
   "basis": {
    "back": "photo",
-   "side": "research"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -238,17 +282,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Fashionphile's photo of the drawn watch. No straight side photo was found: the side is described from tilted photos of this watch and of a 5850 Chronometro with the same case.",
+  "front": "Drawn on 28 December 2026 from a dealer's straight front photo of the 5850 SC and compared with it. The numerals were traced.",
+  "views": "Back after the dealer's photo of the same watch, which cuts off the lower end. The bend from 12 to 6 is an estimate within the listed thickness.",
   "facts": "Material and dial from Fashionphile. Height, thickness, water resistance and movement from PrestigeTime, for the steel version. Year from the maker, the story of the shape from Revolution.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
-   "No straight side photo was found, so the exact arc of the case is not certain.",
    "Thickness is listed for a steel watch of the same reference.",
    "European Watch Company gives 34.5 by 38 mm for a 5850. Two other dealers give 32 by 45 mm, which fits the photo when the horns are counted.",
    "The year of the drawn watch is unknown.",
-   "The year 1992 comes from the maker. Webchronos places the idea of the shape in the 1980s, which may be the single watch made before the brand."
+   "The year 1992 comes from the maker. Webchronos places the idea of the shape in the 1980s, which may be the single watch made before the brand.",
+   "No straight side photo was found, so how far the case bends from 12 to 6, about 4 mm in the drawing, is an estimate.",
+   "The minute hand crosses the 2 in the photo, so a small part of that numeral is filled in.",
+   "The fine waves on the dial are drawn as a few lines along the edge. On the watch there are many more.",
+   "The number on the back belongs to the photographed watch. Every watch has its own.",
+   "The lower end of the back is cut off in the photo and was drawn like the upper end."
   ]
  }
 }
