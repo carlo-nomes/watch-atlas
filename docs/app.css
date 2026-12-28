@@ -90,6 +90,9 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 .find input, .find select { font: 700 19px/1.2 var(--face); color: var(--text); background: var(--paper); border: 0; border-radius: 0; height: 62px; padding: 0 var(--gut); min-width: 0; width: 100%; }
 .find select { border-left: var(--bar) solid var(--line); padding: 0 16px; width: auto; }
 .find input::placeholder { color: var(--muted); opacity: 1; font-weight: 500; }
+.qnote { color: var(--muted); margin: 0 0 12px; font-size: 16px; }
+.nearh { margin-top: 40px; }
+#res > .qnote { margin: 4px 0 14px; }
 /* a white bar of small buttons, so that it never looks like a row of watches */
 .types { display: flex; flex-wrap: wrap; gap: 8px; padding: 18px var(--gut) 20px; border-bottom: var(--bar) solid var(--line); background: var(--paper); }
 .types i { width: 17px; height: 17px; border: var(--bar) solid var(--ink); flex: none; }

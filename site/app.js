@@ -45,7 +45,7 @@ const SWATCH = { black: '#1b1d20', white: '#ffffff', silver: '#d9dddf', cream: '
 const OUTLINE = { round: '<circle cx="30" cy="30" r="21"/>', cushion: '<path d="M14 15Q30 8 46 15Q53 30 46 45Q30 52 14 45Q7 30 14 15Z"/>', tonneau: '<path d="M18 8H42Q52 30 42 52H18Q8 30 18 8Z"/>', square: '<path d="M11 11H49V49H11Z"/>', rectangle: '<path d="M16 7H44V53H16Z"/>', octagon: '<path d="M21 9H39L51 21V39L39 51H21L9 39V21Z"/>', oval: '<ellipse cx="30" cy="30" rx="25" ry="17"/>', asymmetric: '<path d="M10 14L44 8L52 34L30 52L8 42Z"/>', other: '<path d="M8 22Q8 10 20 10Q28 10 30 18Q32 10 42 10Q52 10 52 24Q52 50 30 50Q8 50 8 22Z"/>' };
 const name = (w) => `${w.brand} ${w.model}`;
 const drawn = (w) => (w.drawn ? w.drawn.what + (w.drawn.when ? `, ${w.drawn.when}` : '') : '');
-const tile = (w, rank) => `<a class="tile" href="#w-${w.slug}" style="${colours(w)}">${rank ? `<span class="rk">${rank}</span>` : ''}<span class="pic"><img loading="lazy" src="${front(w)}" alt="">${w.ph ? '<span class="soon">Drawing to come</span>' : ''}</span><span class="nm"><b style="font-stretch:${wide(w.model)}%">${esc(w.model)}</b><small>${esc(w.brand)}, ${esc(w.year)}</small></span></a>`;
+const tile = (w, rank, off) => `<a class="tile" href="#w-${w.slug}" style="${colours(w)}">${rank ? `<span class="rk">${rank}</span>` : ''}<span class="pic"><img loading="lazy" src="${front(w)}" alt="">${off ? `<span class="soon">Other ${esc(off.toLowerCase())}</span>` : w.ph ? '<span class="soon">Drawing to come</span>' : ''}</span><span class="nm"><b style="font-stretch:${wide(w.model)}%">${esc(w.model)}</b><small>${esc(w.brand)}, ${esc(w.year)}</small></span></a>`;
 const grid = (list, ranks) => (list.length ? `<div class="grid">${list.map((w, i) => tile(w, ranks?.[i])).join('')}</div>` : '<p class="empty">No watch matches. Remove a word or a filter.</p>');
 
 function search(list, q) {
@@ -191,25 +191,63 @@ async function watch(slug) {
 }
 
 // ---------- identify ----------
+// Questions in the order that helps most: first what everyone can see from a distance and what every example of the watch shares,
+// then what narrows the list best. Colour comes last of these, because one watch is sold in many colours. Hands and band need a closer look.
+const CLOCK = {
+  baton: '<path d="M27 8H33V52H27Z"/>', pencil: '<path d="M27 16L30 7L33 16V52H27Z"/>', sword: '<path d="M28 52L25 18L30 7L35 18L32 52Z"/>', dauphine: '<path d="M30 6L37 45L30 53L23 45Z"/>', leaf: '<path d="M30 6Q40 30 31 53H29Q20 30 30 6Z"/>',
+  arrow: '<path d="M28.500 52V24H20L30 7L40 24H31.500V52Z"/>', breguet: '<path fill-rule="evenodd" d="M29 53V27A7 7 0 0 1 28.500 13.200L30 6L31.500 13.200A7 7 0 0 1 31 27V53ZM30 16.500A3.700 3.700 0 1 0 30 23.900A3.700 3.700 0 1 0 30 16.500Z"/>',
+  mercedes: '<path fill-rule="evenodd" d="M28 53V30A9 9 0 0 1 27.500 12.500L30 5L32.500 12.500A9 9 0 0 1 32 30V53ZM29 14.800A6.200 6.200 0 0 0 24 23.500L29 20.600ZM31 14.800V20.600L36 23.500A6.200 6.200 0 0 0 31 14.800ZM30 22.300L25 25.200A6.200 6.200 0 0 0 35 25.200Z"/>',
+  syringe: '<path d="M26.500 53V20H29V6H31V20H33.500V53Z"/>', alpha: '<path d="M30 6L36 40L31.500 47V53H28.500V47L24 40Z"/>', tapered: '<path d="M28.700 7H31.300L34 52H26Z"/>', snowflake: '<path d="M27.500 53V30L20 21L30 11L40 21L32.500 30V53Z"/><path d="M28.500 6H31.500V14H28.500Z"/>',
+  cathedral: '<path fill-rule="evenodd" d="M28 53L22 27L30 6L38 27L32 53ZM29 14L25.500 24H29ZM31 14V24H34.500ZM25.300 27L26.800 34H29V27ZM31 27V34H33.200L34.700 27Z"/>', other: '<path d="M22 24Q22 14 30 14Q38 14 38 21Q38 27 30 31V38H26V29Q34 25 34 21.500Q34 18 30 18Q26 18 26 24Z"/><path d="M26 43H31V48H26Z"/>' };
+const ASK = [
+  { k: 'case_shape', n: 'What shape is the case?', look: 'shapes' },
+  { k: 'dials', n: 'What is on the dial?', opts: { 0: 'No small dials', 1: 'One small dial', 2: 'Two small dials', 3: 'Three small dials', 4: 'Four or more', screen: 'A digital screen' }, of: (t) => (t.display === 'digital' ? 'screen' : String(t.small_dials)) },
+  { k: 'markers', n: 'What marks the hours?', opts: { arabic: 'Numbers', roman: 'Roman numerals', bars: 'Bars', dots: 'Dots', mixed: 'A mix', none: 'Nothing' } },
+  { k: 'date', n: 'Does it show the date?', opts: { none: 'No date', date: 'Date', day: 'Day and date', more: 'Month or moon too' }, of: (t) => { const f = t.features || [], has = (...x) => x.some((y) => f.includes(y)); return has('calendar', 'perpetual-calendar', 'moon-phase') ? 'more' : has('day') ? 'day' : has('date', 'big-date', 'pointer-date') ? 'date' : 'none'; } },
+  { k: 'ring', n: 'What is the ring around the glass like?', opts: { plain: 'Plain, or no ring', 'dive-scale': 'Minutes, for diving', screws: 'Visible screws', 'speed-scale': 'Speed scale', '24-hour-scale': '24 hours', 'other-scale': 'Another scale', fluted: 'Fine ridges', notched: 'Notches or grooves', stones: 'Set with stones' }, of: (t) => (t.ring === 'none' ? 'plain' : t.ring) },
+  { k: 'dial_colour', n: 'What colour is the dial?', look: 'swatches', note: 'Most watches come in several colours. The atlas knows the colour that is drawn.' },
+  { k: 'case_colour', n: 'What colour is the case?', look: 'swatches', more: 1 },
+  { k: 'hands', n: 'What does the hour hand look like?', look: 'shapes', more: 1, opts: { baton: 'Straight bar', dauphine: 'Long triangle', pencil: 'Pencil', sword: 'Sword', leaf: 'Leaf', arrow: 'Arrow tip', breguet: 'Ring near the tip', mercedes: 'Three-part circle', syringe: 'Needle tip', alpha: 'Slim base, wide middle', tapered: 'Narrower at the tip', snowflake: 'Square near the tip', cathedral: 'Window panes', other: 'Another shape' } },
+  { k: 'crown', n: 'Anything on the side?', more: 1, feats: ['pushers', 'crown-guards', 'crown-at-4', 'crown-left', 'crown-at-12'], note: 'Pick all that you see.' },
+  { k: 'extra', n: 'Anything unusual?', more: 1, feats: ['see-through-back', 'power-gauge', 'open-dial', 'second-time-zone', 'alarm', 'date-magnifier', 'moon-phase', 'tourbillon', 'pointer-date', 'big-date', 'world-time', 'inner-ring', 'hinged-cover', 'reversible', 'wandering-hours', 'calculator'], note: 'Pick all that you see.' },
+  { k: 'band', n: 'What is the band made of?', more: 1, note: 'Bands are easy to swap, so be careful with this one.' },
+];
 function identify() {
-  const match = (w, picks, feats) => Object.entries(picks).every(([k, v]) => String(w.traits?.[k]) === v) && [...feats].every((f) => (w.traits?.features || []).includes(f));
-  app.innerHTML = `<div class="stack"><div><h1>What do you see?</h1><p class="lead">Pick what you can tell from the watch in front of you. The list narrows with every answer. Skip what you cannot see.</p></div>
+  const value = (w, q) => (q.of ? q.of(w.traits || {}) : String(w.traits?.[q.k])), asks = ASK.filter((q) => !q.feats), QK = Object.fromEntries(ASK.map((q) => [q.k, q]));
+  // answers that do not fit: a question can have several answers, one of them is enough; every picked feature has to be there
+  const off = (w, picks, feats) => [...asks.filter((q) => picks[q.k]?.length && !picks[q.k].includes(value(w, q))).map((q) => q.k), ...[...feats].filter((f) => !(w.traits?.features || []).includes(f))];
+  const fits = (picks, feats) => W.filter((w) => !off(w, picks, feats).length);
+  const text = (q, v) => q.opts?.[v] || label(q.k, v), OFF = { case_shape: 'shape', dials: 'small dials', markers: 'hour markers', date: 'date', ring: 'ring', dial_colour: 'dial colour', case_colour: 'case colour', hands: 'hour hand', band: 'band' };
+  app.innerHTML = `<div class="stack"><div><h1>What do you see?</h1><p class="lead">Answer what you can and skip the rest. In doubt between two answers? Pick both.</p></div>
   <div class="idbar bleed"><p class="status" role="status" id="st"></p><a class="btn" href="#browse" id="jump">Show them</a><button class="btn ghost" id="reset">Start again</button></div><div class="idgrid"><div class="traits" id="tr"></div><div id="res" tabindex="-1"></div></div></div>`;
   $('#jump').addEventListener('click', (e) => { e.preventDefault(); $('#res').scrollIntoView({ block: 'start' }); $('#res').focus({ preventScroll: true }); });
   const draw = () => {
-    const list = W.filter((w) => match(w, state.picks, state.feats)).sort(sorters.rank);
-    const count = (k, v) => W.filter((w) => match(w, { ...state.picks, [k]: v }, state.feats)).length;
-    const fcount = (f) => W.filter((w) => match(w, state.picks, new Set([...state.feats, f]))).length;
-    const used = (k) => Object.keys(V[k]).filter((v) => W.some((w) => String(w.traits?.[k]) === v));
-    const feats = Object.keys(V.features).filter((f) => W.some((w) => (w.traits?.features || []).includes(f)));
-    const sets = TRAITS.map(([k, n]) => `<fieldset><legend>${n}</legend><div class="chips${k === 'case_shape' ? ' shapes' : /colour/.test(k) ? ' swatches' : ''}">${used(k).map((v) => { const on = state.picks[k] === v, c = on ? list.length : count(k, v); return `<button class="chip" data-k="${k}" data-v="${v}" aria-pressed="${on}" ${!on && !c ? 'disabled' : ''}>${k === 'case_shape' ? `<svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" aria-hidden="true">${OUTLINE[v] || ''}</svg><span>${esc(label(k, v))} <small>${c}</small></span>` : /colour/.test(k) ? `<i style="background:${SWATCH[v] || '#8b9196'}"></i><span>${esc(label(k, v))} <small>${c}</small></span>` : `${esc(label(k, v))} <small>${c}</small>`}</button>`; }).join('')}</div></fieldset>`);
-    const extra = Object.keys(state.picks).filter((k) => !['case_shape', 'dial_colour', 'ring'].includes(k)).length + state.feats.size;
-    const idx3 = [0, 2, 4], main = sets.filter((_, i) => idx3.includes(i)), rest = sets.filter((_, i) => !idx3.includes(i));
-    $('#tr').innerHTML = main.join('') + `<details class="more" ${state.more ? 'open' : ''}><summary>More details${extra ? ` (${extra} picked)` : ''}</summary><div class="traits">${rest.join('')}<fieldset><legend>Features (pick any)</legend><div class="chips">${feats.map((f) => { const on = state.feats.has(f), c = on ? list.length : fcount(f); return `<button class="chip" data-f="${f}" aria-pressed="${on}" ${!on && !c ? 'disabled' : ''}>${esc(label('features', f))} <small>${c}</small></button>`; }).join('')}</div></fieldset></div></details>`;
+    const { picks, feats } = state, list = fits(picks, feats).sort(sorters.rank);
+    const chip = (attr, on, c, body) => `<button class="chip" ${attr} aria-pressed="${on}" ${!on && !c ? 'disabled' : ''}>${body} <small>${c}</small>`;
+    const ask = (q) => {
+      let body;
+      if (q.feats) body = q.feats.filter((f) => W.some((w) => (w.traits?.features || []).includes(f))).map((f) => chip(`data-f="${f}"`, feats.has(f), fits(picks, new Set([...feats, f])).length, esc(label('features', f))) + '</button>');
+      else {
+        const all = Object.keys(q.opts || V[q.k]).filter((v) => W.some((w) => value(w, q) === v)), order = q.k === 'dials' ? ['0', '1', '2', '3', '4', 'screen'] : all;
+        body = order.map((v) => { const c = fits({ ...picks, [q.k]: [v] }, feats).length, on = !!picks[q.k]?.includes(v), art = q.k === 'case_shape' ? OUTLINE[v] : CLOCK[v];
+          return q.look === 'shapes' ? chip(`data-k="${q.k}" data-v="${v}"`, on, c, `<svg viewBox="0 0 60 60" ${q.k === 'case_shape' ? 'fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"' : 'fill="currentColor"'} aria-hidden="true">${art || ''}</svg><span>${esc(text(q, v))}`) + '</span></button>'
+            : q.look === 'swatches' ? chip(`data-k="${q.k}" data-v="${v}"`, on, c, `<i style="background:${SWATCH[v] || '#8b9196'}"></i><span>${esc(text(q, v))}`) + '</span></button>'
+            : chip(`data-k="${q.k}" data-v="${v}"`, on, c, esc(text(q, v))) + '</button>'; });
+      }
+      return `<fieldset><legend>${q.n}</legend>${q.note ? `<p class="qnote">${q.note}</p>` : ''}<div class="chips ${q.look || ''}">${body.join('')}</div></fieldset>`;
+    };
+    const answered = Object.values(picks).filter((p) => p.length).length + feats.size, extra = Object.entries(picks).filter(([k, p]) => p.length && QK[k].more).length + feats.size;
+    $('#tr').innerHTML = ASK.filter((q) => !q.more).map(ask).join('') + `<details class="more" ${state.more ? 'open' : ''}><summary>Look closer${extra ? ` (${extra} answered)` : ''}</summary><div class="traits">${ASK.filter((q) => q.more).map(ask).join('')}</div></details>`;
     $('#tr details').addEventListener('toggle', (e) => { state.more = e.target.open; });
     $('#st').textContent = `${list.length} ${list.length === 1 ? 'fits' : 'fit'}`;
-    $('#res').innerHTML = `<h2>${list.length === 1 ? 'This is probably it' : 'Candidates'}</h2>` + grid(list);
-    $$('#tr .chip').forEach((b) => b.addEventListener('click', () => { const { k, v, f } = b.dataset; if (f) { state.feats.has(f) ? state.feats.delete(f) : state.feats.add(f); } else if (state.picks[k] === v) delete state.picks[k]; else state.picks[k] = v; const key = f ? `[data-f="${f}"]` : `[data-k="${k}"][data-v="${v}"]`; draw(); $(`#tr .chip${key}`)?.focus(); }));
+    // one wrong guess or another colour must not hide the right watch
+    const near = answered >= 2 && list.length <= 12 ? W.map((w) => [w, off(w, picks, feats)]).filter(([, o]) => o.length === 1).sort((a, b) => sorters.rank(a[0], b[0])).slice(0, 12) : [];
+    $('#res').innerHTML = `<h2>${list.length === 1 ? 'One watch fits' : 'These fit'}</h2>` + grid(list) + (near.length ? `<h2 class="nearh">One answer off</h2><p class="qnote">The black label says which answer does not fit.</p><div class="grid">${near.map(([w, [o]]) => tile(w, 0, OFF[o] || label('features', o))).join('')}</div>` : '');
+    $$('#tr .chip').forEach((b) => b.addEventListener('click', () => {
+      const { k, v, f } = b.dataset;
+      if (f) { feats.has(f) ? feats.delete(f) : feats.add(f); } else { const p = picks[k] || []; picks[k] = p.includes(v) ? p.filter((x) => x !== v) : [...p, v]; if (!picks[k].length) delete picks[k]; }
+      const key = f ? `[data-f="${f}"]` : `[data-k="${k}"][data-v="${v}"]`; draw(); $(`#tr .chip${key}`)?.focus({ preventScroll: true });
+    }));
   };
   $('#reset').addEventListener('click', () => { state.picks = {}; state.feats = new Set(); draw(); });
   draw();
