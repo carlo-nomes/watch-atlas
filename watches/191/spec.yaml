@@ -1,0 +1,114 @@
+# GUB Glashuette Spezimatic with date, gold-plated, blue dial with dark edge, late 1960s to early 1970s. Case 33 mm = 146 units.
+# Front and back measured on photos of one watch (Dumarko, back number 739966); heights estimated from an angled photo.
+watch: 191
+mm: 4.424
+colours: {gold: '#d2a94e', light: '#e6c67c', bright: '#f0d899', dark: '#a27c2c', groove: '#7d5e20', blue: '#1b5a92', edge: '#2a2d34', white: '#e8e6df', mark: '#c9a03e', mark_dark: '#6f5718', hand: '#c39c38', hand_edge: '#6a5216', black: '#121214', leather: '#17171a', leather_edge: '#0f0f11', scale: '#3a3b41', lining: '#3a3632', steel: '#c9c9c9', flat: '#d6d5d8', slope: '#b5b5b9', engraving: '#5b5c62'}
+case:
+  from: "dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit); heights estimated from dumarko.com photo 5H9A4422 (angled)"
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.6]
+  body: {r: 73, profile: [[-3, 9.6], [-1, 11], [0, 13], [0, 20.4], [-.8, 21.4]]}
+  lug_gap: 78.4
+  lug_wall: 47
+  lug_root: 44
+  lug_outside: [[44, 50], [54, 48.4], [70, 46.2], [85, 44.2]]
+  corner: .8
+  top: [[0, 20.6], [47, 20.6], [54, 19.4], [62, 16.6], [70, 12.8], [78, 8.2], [85, 3.6]]
+  below: [[0, 12], [47, 12], [54, 11.2], [62, 8.6], [70, 5], [78, .6], [85, -3.6]]
+  back: {r: 69, profile: [[-13.4, 0], [-12, .6], [-4, 5], [0, 8], [0, 12]], fill: steel}
+  facets: none
+  studs: none
+crowns:
+- from: "dumarko.com photos 5039247 (front) and 5H9A4422 (angled)"
+  angle: 90
+  z: 15.4
+  shape: round
+  profile: [[70, 5.4], [73.6, 5.4], [74, 8.8], [75, 9.7], [81.4, 9.7], [82.8, 8.6]]
+  ridges: {count: 22, inner: 74.6, outer: 81.8, width: .8}
+  cap_ring: .8
+  fill: gold
+  cap: light
+band:
+  from: "dumarko.com photo 5039247 (from above, turned upright); the strap bends away, so its taper and curve are estimates"
+  kind: leather
+  joins: pins
+  start: 75
+  gap: 5.4
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 6
+  curve: [[75, 2.4], [76.4, 6.4], [79.6, 7.6], [87, 5], [98, -2.6], [110, -13.6], [123, -27.4], [142, -50]]
+  half: [[75, 38.8], [90, 38.2], [146, 34.6]]
+  grain: {kind: lines, at: [-31, -22.2, -13.3, -4.4, 4.4, 13.3, 22.2, 31], colour: scale, width: .8}
+  stitching: none
+ring:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  layers:
+  - {r: 72, fill: light, line: [groove, .8]}
+  - {r: 70.4, fill: bright, line: [dark, .5]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  layers:
+  - {r: 67, fill: edge, line: [ink, .9]}
+  patterns: none
+track:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 59.6, to: 63.8, width: .5, fill: white, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 58.6, to: 63.8, width: .6, fill: white, line: none}
+markers:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  each: {shape: bar, ends: square, from: 45, to: 55, width: 5, fill: mark, line: [mark_dark, .4]}
+  except:
+    12: {shape: bar, ends: square, from: 45, to: 55, width: 9.2, fill: white, line: [mark_dark, .3], strip: {side: 3, end: 0, fill: mark}}
+    3: none
+    6: {shape: bar, ends: square, from: 45, to: 55, width: 5, fill: white, line: [mark_dark, .3], strip: {side: 1.6, end: 0, fill: mark}}
+    9: {shape: bar, ends: square, from: 45, to: 55, width: 5, fill: white, line: [mark_dark, .3], strip: {side: 1.6, end: 0, fill: mark}}
+windows:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  list:
+  - {shows: date, centre: [44.5, 0], turn: 0, shape: rectangle, width: 10.6, height: 8.8, corner: 0, fill: white, line: [ink, .4], frame: none, text: [{value: 1, height: 5.8, width: 3.4, style: sans, weight: normal, fill: ink}]}
+custom:
+- {after: dial, z: dial, from: "dumarko.com photo 5039247: blue to two thirds of the radius, then dark grey", svg: '<defs><radialGradient id="f191-dial" gradientUnits="userSpaceOnUse" cx="100" cy="140" r="66"><stop offset=".45" stop-color="#1b5a92"/><stop offset=".7" stop-color="#234766"/><stop offset=".92" stop-color="#2a2d34"/></radialGradient></defs><circle cx="100" cy="140" r="66" fill="url(#f191-dial)"/>'}
+- {after: markers, z: dial, from: dumarko.com photo 5039247, svg: '<rect x="136.2" y="132.6" width="16.6" height="14.8" fill="none" stroke="#e8e6df" stroke-width=".8"/>'}
+- {after: band, z: band, from: "dumarko.com photo 5039247: fine rows of scales", svg: '<path d="M61.8 62.0H138.2M62.0 58.5H138.0M62.1 55.0H137.8M62.3 51.5H137.7M62.5 48.0H137.5M62.7 44.5H137.3M62.9 41.0H137.1M63.1 37.5H136.9M63.3 34.0H136.7M63.5 30.5H136.5M63.7 27.0H136.3M63.9 23.5H136.1M64.1 20.0H135.9M64.3 16.5H135.7M64.5 13.0H135.5M64.7 9.5H135.3M64.8 6.0H135.2M65.0 2.5H135.0M65.2 -1.0H134.8M61.8 218.0H138.2M62.0 221.5H138.0M62.1 225.0H137.8M62.3 228.5H137.7M62.5 232.0H137.5M62.7 235.5H137.3M62.9 239.0H137.1M63.1 242.5H136.9M63.3 246.0H136.7M63.5 249.5H136.5M63.7 253.0H136.3M63.9 256.5H136.1M64.1 260.0H135.9M64.3 263.5H135.7M64.5 267.0H135.5M64.7 270.5H135.3M64.8 274.0H135.2M65.0 277.5H135.0M65.2 281.0H134.8" fill="none" stroke="#3a3b41" stroke-width=".55"/>'}
+lettering:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  lines:
+  - {kind: bar, x: 0, y: -32.4, width: 40, height: 5, fill: white}
+  - {kind: bar, x: 0, y: -23.4, width: 30.4, height: 2, fill: white}
+  - {kind: text, text: 26 RUBIS, x: 0, y: 33.8, width: 23.4, height: 2.4, style: sans, weight: bold, fill: white}
+hands:
+  from: dumarko.com photo 5039247 (from above, turned upright, 5.45 pixels per unit)
+  time: 10:09
+  seconds: 36
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-11.6, 2.4], [40, 2.4]], fill: hand, line: [hand_edge, .5]}
+  minute: {shape: points, curved: false, points: [[-9.6, 2.3], [53.2, 2.3]], fill: hand, line: [hand_edge, .5]}
+  second: {shape: points, curved: false, points: [[-17, 1.4], [0, 1.2], [55, .3]], fill: bright, line: [hand_edge, .3]}
+  hub:
+  - {r: 3.3, fill: hand, line: [hand_edge, .5]}
+  - {r: 1.1, fill: light, line: [hand_edge, .3]}
+heights:
+  from: "estimated from dumarko.com photo 5H9A4422 (angled)"
+  ring: {r: 72.4, profile: [[0, 21.4], [0, 23], [-1.8, 25.4], [-4.6, 26.4]], teeth: none, fill: light, cap: light, face: 26.4}
+  dial: 25
+  glass: {r: 67.8, profile: [[0, 26.4], [-1.4, 30], [-6, 34.6], [-14, 38.6], [-27, 41.8], [-44, 43.4]]}
+back:
+  from: dumarko.com photo 6240594 (straight back of the same watch, turned upright)
+  strap: {fold: 24, stitching: none}
+  items:
+  - {kind: shape, r: 69, fill: slope, line: [ink, 1.2]}
+  - {kind: shape, r: 55.6, fill: flat, line: [engraving, .8]}
+  - {kind: bar, x: -1, y: -29.6, width: 14, height: 4.4, fill: engraving}
+  - {kind: text, text: EDELSTAHLBODEN, x: 0, y: -18.4, width: 66, height: 5, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: STOSSGESICHERT, x: 0, y: -11, width: 56, height: 5, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: PLAQUE 14 KARAT, x: 0, y: -3.6, width: 61.4, height: 5, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: WASSERGESCHÜTZT, x: 0, y: 3.9, width: 62, height: 5, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: MADE IN GERMANY, x: 0, y: 11.3, width: 62, height: 5, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: 7 3 9 9 6 6, x: 1, y: 24.6, width: 38, height: 4, style: sans, weight: normal, fill: engraving}

@@ -1,0 +1,114 @@
+# Mido Multifort Super-Automatic, case mark 220, late 1930s: steel, cream dial, copper-brown minute ring. Case 28 mm = 146 units.
+# Front and back measured on photos of one watch (Second Hand Horology WA-4392); heights estimated from tilted photos and the listed 12.7 mm.
+watch: 180
+mm: 5.214
+colours: {steel: '#c3c6c8', light: '#dfe1e2', bright: '#eff0f0', dark: '#8b8f93', deep: '#5d6064', rehaut: '#a9a394', cream: '#d8cfb8', copper: '#9a5237', tick: '#2b1a14', num: '#6b6853', num_edge: '#2f2e26', print: '#2a2824', black: '#25262a', glow: '#5e5440', leather: '#b0531f', leather_edge: '#833a13', lining: '#9a6236', stitch: '#dc8b48', engraving: '#43484d', plate: '#d3d7d9'}
+case:
+  from: "secondhandhorology.com photo DSC02516 (straight front, 4.6 pixels per unit); heights estimated from photo DSC02541 (tilted) and the listed 12.7 mm"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-2, 14], [0, 17], [0, 27], [-.8, 30]]}
+  lug_gap: 83.2
+  lug_wall: 38
+  lug_root: 34
+  lug_outside: [[34, 64.8], [41, 62], [48, 59.2], [55, 56.6], [62, 54.4], [69, 52.6], [77, 51.1], [85, 50.4], [91, 50.8]]
+  corner: 1.2
+  top: [[0, 28], [44, 28], [52, 26.8], [60, 24.2], [68, 20.4], [76, 16], [84, 11.8], [91, 9]]
+  below: [[0, 17], [42, 17], [52, 16], [60, 13], [68, 9.2], [76, 5], [84, .8], [91, -2]]
+  back: {r: 70.4, profile: [[-13.4, 0], [-12.4, 1.2], [-2, 8.6], [0, 11], [0, 16]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "secondhandhorology.com photos DSC02516 (straight front) and DSC02541 (crown side, tilted)"
+  angle: 90
+  z: 21
+  shape: round
+  profile: [[70, 9], [73.2, 9], [73.8, 15.2], [75, 16], [81, 16], [82.2, 14.4], [84.6, 9.6], [86.2, 4], [86.6, .1]]
+  ridges: {count: 30, inner: 74.4, outer: 81.4, width: 1.1}
+  cap_ring: .86
+  fill: steel
+  cap: light
+band:
+  from: "secondhandhorology.com photo DSC02516 (straight front); the strap bends away, so its taper and curve are estimates"
+  kind: leather
+  joins: pins
+  start: 76
+  gap: 6.9
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 8
+  curve: [[76, 6], [77.6, 11], [81, 12.6], [88, 10.4], [98, 3], [110, -8.6], [123, -23], [142, -46]]
+  half: [[76, 41.2], [90, 41], [110, 39.4], [146, 36.4]]
+  grain: none
+  stitching: {inset: 9, start: 102, colour: stitch, width: 1.6, dash: 5 1.8, across: false}
+ring:
+  from: secondhandhorology.com photo DSC02516 (straight front, 4.6 pixels per unit)
+  layers:
+  - {r: 71.6, fill: light, line: [ink, 1]}
+  - {r: 69.4, fill: bright, line: [dark, .6]}
+  - {r: 63.6, fill: steel, line: [ink, .9]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: secondhandhorology.com photo DSC02516 (straight front, 4.6 pixels per unit)
+  layers:
+  - {r: 61.4, fill: cream, line: [ink, .7]}
+  - {r: 57, fill: copper, line: [tick, .4]}
+  - {r: 51.2, fill: cream, line: [tick, .3]}
+  patterns: none
+track:
+  from: secondhandhorology.com photo DSC02516 (straight front, 4.6 pixels per unit)
+  circles: none
+  marks:
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 55, to: 56.9, width: .32, fill: tick, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 52.6, to: 56.9, width: .42, fill: tick, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 51.2, to: 56.9, width: .8, fill: tick, line: none}
+  - {labels: [[60, 2], [90, 3], [120, 4], [150, 5], [180, 6], [210, 7], [240, 8], [270, 9], [300.5, 0, 41.2], [2.6, 2, 44.6]], shape: numeral, style: sans, weight: bold, facing: upright, at: 44.4, height: 9.1, width: 19.6, stroke: 1, fill: num_edge}
+  - {labels: [[300.5, 0, 41.2], [2.6, 2, 44.6]], shape: numeral, style: sans, weight: bold, facing: upright, at: 44.4, height: 9.1, width: 19.6, stroke: 0, fill: num}
+markers:
+  from: secondhandhorology.com photo DSC02516 (straight front, 4.6 pixels per unit)
+  each: {shape: numeral, style: sans, weight: bold, facing: upright, at: 44.4, height: 9.1, width: 19.6, stroke: 0, fill: num}
+  except: {1: none, 10: none, 11: none, 12: none}
+custom:
+- {after: markers, z: dial, from: "secondhandhorology.com photo DSC02516: the 1 is a plain bar without a flag", svg: '<path d="M121.7 97.7h2.4v9.2h-2.4zM93.6 90.8h2.4v9.2h-2.4zM73.6 97.7h2.4v9.2h-2.4zM79.8 97.7h2.4v9.2h-2.4zM56.2 114.5h2.4v9.2h-2.4z" fill="#6b6853" stroke="#2f2e26" stroke-width=".5"/>'}
+lettering:
+  from: secondhandhorology.com photo DSC02516 (straight front, 4.6 pixels per unit)
+  lines:
+  - {kind: bar, x: 0, y: -25.6, width: 25, height: 3.2, fill: print}
+  - {kind: bar, x: 0, y: -19.3, width: 29.6, height: 2.2, fill: print}
+  - {kind: around, text: SUPER-AUTOMATIC, r: 25.4, a0: 229, a1: 131, height: 2.4, style: sans, weight: bold, facing: in, fill: print}
+  - {kind: around, text: SWITZERLAND, r: 59.2, a0: 190, a1: 170, height: 1.7, style: sans, weight: normal, facing: in, fill: print}
+hands:
+  from: secondhandhorology.com photos DSC02516 (straight front) and DSC02541 (shape of the hands)
+  time: 10:09
+  seconds: 33
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[2, 1.5], [6, 1.6], [8, 2.2], [30, 2.7], [39.4, .1]], fill: black, line: [ink, .3], strip: {points: [[9, 1.1], [29.6, 1.5], [33, .5]], fill: glow}}
+  minute: {shape: points, curved: false, points: [[2, 1.5], [6, 1.6], [8, 2], [39, 2.3], [52, .1]], fill: black, line: [ink, .3], strip: {points: [[9, .9], [38.6, 1.2], [43, .4]], fill: glow}}
+  second: {shape: points, curved: false, points: [[-20, .1], [-15.4, 2.4], [-13.8, 1.7], [-12.6, .45], [0, .45], [56.8, .3]], fill: black, line: none}
+  hub:
+  - {r: 6.2, fill: black, line: [ink, .5]}
+  - {r: 3.4, fill: black, line: [dark, .4]}
+  - {r: 1, fill: dark, line: none}
+heights:
+  from: "estimated from secondhandhorology.com photo DSC02541 (tilted) and the listed 12.7 mm"
+  ring: {r: 72.2, profile: [[0, 30], [-.6, 33.4], [-3, 37], [-6.4, 39.4], [-8.6, 40]], teeth: none, fill: light, cap: light, face: 40}
+  dial: 38.6
+  glass: {r: 63.6, profile: [[0, 40], [-1.6, 44.4], [-6, 50], [-14, 55.6], [-27, 61.6], [-42, 65], [-54, 66.2]]}
+back:
+  from: secondhandhorology.com photo DSC02561 (almost straight back, turned upright)
+  strap: {fold: 26, stitching: stitch}
+  items:
+  - {kind: shape, r: 70.4, fill: steel, line: [ink, 1.3]}
+  - {kind: shape, points: [[27.0, -63.7], [59.3, -35.6], [68.9, 6.0], [52.2, 45.4], [15.6, 67.4], [-27.0, 63.7], [-59.3, 35.6], [-68.9, -6.0], [-52.2, -45.4], [-15.6, -67.4]], fill: steel, line: [deep, .7]}
+  - {kind: shape, r: 57, fill: light, line: [deep, .8]}
+  - {kind: shape, r: 54, fill: plate, line: [ink, .7]}
+  - {kind: around, r: 48.2, a0: 265, a1: 298, height: 4, fill: engraving}
+  - {kind: around, r: 48.2, a0: 307, a1: 377, height: 4, fill: engraving}
+  - {kind: around, text: SUPERAUTOMATIC, r: 48.2, a0: 27, a1: 111, height: 5.2, style: sans, weight: bold, facing: out, fill: engraving}
+  - {kind: around, text: SWITZERLAND, r: 48.2, a0: 118, a1: 176, height: 5.2, style: sans, weight: bold, facing: out, fill: engraving}
+  - {kind: around, text: RUSTLESS, r: 48.2, a0: 188, a1: 228, height: 5.2, style: sans, weight: bold, facing: out, fill: engraving}
+  - {kind: around, text: STEEL, r: 48.2, a0: 236, a1: 260, height: 5.2, style: sans, weight: bold, facing: out, fill: engraving}
+  - {kind: around, text: "220", r: 39.4, a0: 271, a1: 291, height: 3.9, style: sans, weight: normal, facing: out, fill: engraving}

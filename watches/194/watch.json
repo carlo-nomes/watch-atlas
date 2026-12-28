@@ -1,6 +1,5 @@
 {
  "id": 194,
- "status": "page",
  "slug": "laco-b-uhr-type-b",
  "brand": "Laco",
  "model": "B-Uhr (Type B dial)",
@@ -35,87 +34,138 @@
   {
    "name": "Case",
    "text": "Round steel case, about 55 mm wide and 21 mm thick, with a dull dark grey surface.",
-   "at": null
+   "at": [
+    27.8,
+    150
+   ]
   },
   {
    "name": "Ring",
    "text": "A narrow, smooth, sloping grey rim without print.",
-   "at": null
+   "at": [
+    163.5,
+    108.5
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear and slightly raised, with no magnifier.",
-   "at": null
+   "at": [
+    66,
+    82
+   ]
   },
   {
    "name": "Dial",
    "text": "Flat matt black without any name.",
-   "at": null
+   "at": [
+    122,
+    150
+   ]
   },
   {
    "name": "Minute track",
    "text": "Sixty pale bars at the edge, all pointing to the middle. Bars at the five-minute points are longer. Those at 15, 30, 45 and 60 are also thicker.",
-   "at": null
+   "at": [
+    50.7,
+    175
+   ]
   },
   {
    "name": "Minute numerals",
    "text": "Large upright pale numerals inside the track: 5, 10, 15 and on to 55. There is no 60.",
-   "at": null
+   "at": [
+    62,
+    162
+   ]
   },
   {
    "name": "Arrow",
    "text": "A pale triangle on a short stem at 12. It points up to the thick bar and its stem ends just above the inner circle.",
-   "at": null
+   "at": [
+    100,
+    98
+   ]
   },
   {
    "name": "Hour circle",
    "text": "A thin pale circle about half as wide as the dial opening.",
-   "at": null
+   "at": [
+    121,
+    161
+   ]
   },
   {
    "name": "Hour numerals",
    "text": "Small upright pale numerals 1 to 12, just inside the circle.",
-   "at": null
+   "at": [
+    100,
+    164.2
+   ]
   },
   {
    "name": "Hour hand",
-   "text": "Short and wide, shaped like a diamond, with cream glowing fill. It ends at the hour circle.",
-   "at": null
+   "text": "Short and wide, shaped like a diamond, with cream glowing fill. It ends just inside the hour circle.",
+   "at": [
+    88,
+    132
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A long slim blade with cream fill, widest a third of the way out, ending in a needle that touches the track.",
-   "at": null
+   "at": [
+    119,
+    122.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A long thin pale needle from the centre to the track, with a short dark tail that has a wider end.",
-   "at": null
+   "at": [
+    66,
+    147.2
+   ]
   },
   {
    "name": "Crown",
    "text": "A large crown at 3, almost a ball, with deep ribs and a flat round end. No guards and no buttons.",
-   "at": null
+   "at": [
+    180,
+    140
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long, straight-sided lugs of plain grey steel with square ends.",
-   "at": null
+   "at": [
+    60,
+    66
+   ]
   },
   {
    "name": "Band",
    "text": "Thick dark brown leather with rust-brown stitching near the edges.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Rivets",
    "text": "Two large domed grey metal rivets side by side in each strap end, a little away from the case.",
-   "at": null
+   "at": [
+    81.6,
+    45.4
+   ]
   },
   {
    "name": "Join",
    "text": "The strap folds around a pin between the lugs. A narrow gap stays open between case and leather.",
-   "at": null
+   "at": [
+    70,
+    70.5
+   ]
   }
  ],
  "views": {
@@ -123,7 +173,7 @@
   "side": "A deep, smooth case wall with a sloping rim above and a domed back below. The large crown stands well clear of the wall. The marking FL23883 is engraved in the left wall, opposite the crown.",
   "basis": {
    "back": "photo",
-   "side": "research"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -233,16 +283,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Phillips' photo of the drawn watch and Antiquorum's photo of number H2214. No straight side photo was found. The side is worked out from the angled front photos.",
+  "front": "Drawn on 28 December 2026 from the auction photo of the drawn watch (Phillips, number 3162). That photo is turned about 23 degrees, so it was first stretched until the dial was round. Then compared with it.",
+  "views": "Back after the straight Phillips photo of the drawn watch; the lugs and the holes behind the rivets after a straight photo of another one (Antiquorum, number H2214). The side is estimated from a tilted photo and the listed thickness of 21 mm.",
   "facts": "Number, size, jewels and sale from Phillips. Thickness, movement name and number made from Quill & Pad. The five makers and the two dials also in Worn & Wound. Thickness and place of the engraving agree with Laco's own copy.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The list asked for an original Laco with the Type A dial. Every original found (Phillips, Antiquorum, BADA, Monochrome) has the Type B dial, so that one is described. Laco now sells a copy with a Type A dial, but no wartime one was found.",
    "Phillips dates the watch to about 1940, but Type B dials are said to start in 1941, so it is probably a little later.",
    "The number made, about 6,500, rests on one source.",
-   "No straight front photo was found. The best one is turned a little to the left."
+   "No straight front photo was found. The best one is turned a little to the left.",
+   "No side photo was found. Only the total thickness of 21 mm is known, so how it divides over back, wall, rim and glass is an estimate.",
+   "The marking FL23883 in the left wall is known from descriptions. No photo shows it, so it is left out of the drawing.",
+   "The only sharp front photo is turned to one side. After straightening, widths can still be off by about one percent.",
+   "The photo of the drawn watch cuts off the lug tips at the back, so their length comes from another watch of the same type.",
+   "The strap bends away in the photo, so its curve is an estimate."
   ]
  }
 }

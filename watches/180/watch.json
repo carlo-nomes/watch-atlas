@@ -1,6 +1,5 @@
 {
  "id": 180,
- "status": "page",
  "slug": "mido-multifort",
  "brand": "Mido",
  "model": "Multifort",
@@ -32,85 +31,130 @@
   {
    "name": "Case",
    "text": "Round polished steel case of 28 mm. It is high for its width, almost 13 mm.",
-   "at": null
+   "at": [
+    28.5,
+    151
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long, slim steel lugs. They leave the case in a soft inward curve, stand almost parallel and bend down towards a blunt end that is slightly wider.",
-   "at": null
+   "at": [
+    53.5,
+    66
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, rounded, polished steel ring that slopes up to the glass.",
-   "at": null
+   "at": [
+    163,
+    115
+   ]
   },
   {
    "name": "Glass",
    "text": "A high domed plastic glass that bends the edge of the dial.",
-   "at": null
+   "at": [
+    42.5,
+    118
+   ]
   },
   {
    "name": "Dial",
    "text": "Cream, slightly darkened by age, with a fine grain.",
-   "at": null
+   "at": [
+    122,
+    156
+   ]
   },
   {
    "name": "Minute ring",
    "text": "A band in copper-brown around the cream centre. Thin black lines mark each minute and its fifths, with a longer line at every five minutes.",
-   "at": null
+   "at": [
+    62.5,
+    179
+   ]
   },
   {
    "name": "Numerals",
    "text": "Black numerals 1 to 12 just inside the ring, all upright. The figures are broad and drawn as outlines, filled with glow paint that has turned grey-brown.",
-   "at": null
+   "at": [
+    62,
+    161.8
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A bar stands for the maker name in script under 12, with MULTIFORT in small capitals below it. SUPER-AUTOMATIC curves above 6. A tiny SWITZERLAND stands under the minute ring at the bottom.",
-   "at": null
+   "text": "A bar stands for the maker name in script under 12, with a thinner bar for the model name below it. SUPER-AUTOMATIC curves above 6. A tiny SWITZERLAND stands under the minute ring at the bottom.",
+   "at": [
+    100,
+    114.4
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A dark pencil hand, narrow at the centre and wider in the middle, with a sharp point. A brown-grey strip of old glow paint runs along it. It reaches the inner edge of the numerals.",
-   "at": null
+   "at": [
+    83,
+    128.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer. Its tip reaches the copper-brown ring.",
-   "at": null
+   "at": [
+    125,
+    122
+   ]
   },
   {
    "name": "Centre",
    "text": "A large round dark hub covers the middle of the hands.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin black needle to the outer edge of the minute ring. Its short tail ends in a small solid arrowhead.",
-   "at": null
+   "at": [
+    93.5,
+    160
+   ]
   },
   {
    "name": "Crown",
    "text": "A large steel crown at 3 with fine ribs and a domed smooth end. It stands clear of the case and has no guards.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Band",
    "text": "Smooth orange-brown leather with lighter stitching along both edges, 16 mm wide. It is a modern strap.",
-   "at": null
+   "at": [
+    100,
+    32
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight between the lugs, so a clear gap stays between leather and case.",
-   "at": null
+   "at": [
+    62,
+    68
+   ]
   }
  ],
  "views": {
-  "back": "A smooth screw-down steel back. A line of capitals follows the edge of the flat middle: the maker name, MULTIFORT, SUPERAUTOMATIC, SWITZERLAND and RUSTLESS STEEL, with a small 220 inside the ring of words. Around it the rim slopes down and has many flat sides for a key. From behind, the crown is on the left.",
+  "back": "A smooth screw-down steel back. A line of capitals follows the edge of the flat middle: the names of maker and model (bars in the drawing), SUPERAUTOMATIC, SWITZERLAND and RUSTLESS STEEL, with a small 220 inside the ring of words. Around it the rim slopes down and has many flat sides for a key. From behind, the crown is on the left.",
   "side": "Tall for its size: 12.7 mm on a width of 28 mm. A thin steel middle carries a rounded ring and a high dome of plastic above, and a deep back below. The lugs are thin seen from the front but bend clearly downwards. The large crown sits halfway up.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -212,16 +256,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a sharp, almost straight photo of the drawn watch, turned about 25 degrees. Side after a photo of the watch lying on its side and one at an angle. No true side view was found.",
+  "front": "Drawn on 28 December 2026 from a straight photo of the drawn watch (Second Hand Horology WA-4392) and compared with it. The dark spot at 4 and the scratch above the centre are damage and are left out.",
+  "views": "Back after one almost straight photo of the same watch. Heights estimated from a tilted photo of the crown side and the listed 12.7 mm.",
   "facts": "Sizes and movement from the dealer. The start of the line and the cork seal from Mido. The year of the first automatic and the maker of the case from Time+Tide, the year also from The Coronet.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Mido links the 1934 launch to an automatic movement. The Coronet and Time+Tide say the automatic came in 1935.",
    "The dealer's date, late 1930s, is not backed by a second source. Similar dials were made into the 1940s.",
    "The strap is modern.",
-   "Multiforts exist in many case shapes, sizes and dials. This is only one of them."
+   "Multiforts exist in many case shapes, sizes and dials. This is only one of them.",
+   "No straight side photo was found. The total height is the listed 12.7 mm, but how it divides over back, case, ring and glass is an estimate.",
+   "The high glass bends the edge of the dial in every photo, so the minute ring may be a little narrower or wider than drawn.",
+   "The strap bends away in the photo, so its taper and curve are estimates."
   ]
  }
 }

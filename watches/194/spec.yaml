@@ -1,0 +1,104 @@
+# Laco observer's watch no. 3162 of the 1940s, Type B dial: grey steel, brown riveted strap. Case 55 mm = 146 units.
+# Front measured on a photo turned about 23 degrees, stretched back until the dial was round; back and lugs on straight photos; heights estimated.
+watch: 194
+mm: 2.655
+colours: {steel: '#5b6068', light: '#7e848c', bright: '#949aa1', dark: '#43474e', deep: '#2b2e33', dial: '#17181b', black: '#101113', pale: '#dde0cc', cream: '#efe2b4', hand_edge: '#4d525a', leather: '#3f2722', leather_edge: '#2a1916', lining: '#4c322a', stitch: '#8a4a34', rivet: '#8b8781', rivet_dark: '#4a4743', flat: '#6b7078', engraving: '#202327'}
+case:
+  from: "phillips.com photo 210_001 (front, straightened) and antiquorum.swiss photo 73_2 (straight back, whole lugs); heights estimated from antiquorum.swiss photo 73 (tilted) and the listed 21 mm"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-2, 10.6], [-.4, 13], [0, 15], [0, 37]]}
+  lug_gap: 71
+  lug_wall: 47
+  lug_root: 44
+  lug_outside: [[44, 56.6], [50, 52.8], [56, 49.8], [62, 47.6], [70, 45.7], [78, 44.7], [86.3, 44.2]]
+  corner: .8
+  top: [[0, 32], [48, 32], [56, 29.6], [64, 25.6], [74, 19], [86.3, 11]]
+  below: [[0, 14], [48, 14], [58, 12], [68, 7.8], [78, 2.6], [86.3, -2]]
+  back: {r: 71.4, profile: [[-14, 0], [-8, 1.6], [-3.6, 4.6], [-1, 8.4], [0, 12]], fill: steel}
+  facets: none
+  studs: none
+crowns:
+- from: "phillips.com photos 210_002 (straight back) and 210_001 (front); height estimated"
+  angle: 90
+  z: 24
+  shape: round
+  profile: [[71, 7], [74, 7], [75, 9.4], [77.4, 11.8], [80.6, 12.6], [84, 12], [86.8, 9.8], [88, 7.4]]
+  ridges: {count: 28, inner: 75.4, outer: 87, width: 1}
+  cap_ring: .5
+  fill: steel
+  cap: bright
+band:
+  from: "phillips.com photo 210_001 (front, straightened) and antiquorum.swiss photo 73_2 (straight back); the strap bends away, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 75.4
+  gap: 5
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 8.4
+  curve: [[75.4, 5], [77, 9.6], [80.4, 11.2], [88, 9], [98, 1.4], [110, -10], [123, -24.4], [142, -47]]
+  half: [[75.4, 34.8], [146, 34.4]]
+  grain: none
+  stitching: {inset: 7.2, start: 77.4, colour: stitch, width: 1.3, dash: 3.6 1.6, across: false}
+  studs: {at: [94.6], x: 18.4, width: 13, height: 13, corner: 6.5, fill: rivet, line: [ink, 1]}
+ring:
+  from: phillips.com photo 210_001 (front, straightened, 8.8 pixels per unit)
+  layers:
+  - {r: 72.6, fill: light, line: [ink, .8]}
+  - {r: 68.4, fill: black, line: [ink, .8]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: phillips.com photo 210_001 (front, straightened, 8.8 pixels per unit)
+  layers:
+  - {r: 65, fill: dial, line: [pale, .3]}
+  patterns: none
+track:
+  from: phillips.com photo 210_001 (front, straightened, 8.8 pixels per unit)
+  circles: [{r: 29.6, line: [pale, .8]}]
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 58.2, to: 64.4, width: 1.3, fill: pale, line: none}
+  - {count: 12, first: 0, skip: [0, 90, 180, 270], shape: bar, ends: square, from: 52, to: 64.4, width: 1.4, fill: pale, line: none}
+  - {count: 4, first: 0, shape: bar, ends: square, from: 51.4, to: 64.4, width: 2.5, fill: pale, line: none}
+  - {labels: [[30, 5], [60, 10], [90, 15], [120, 20], [150, 25], [180, 30], [210, 35], [240, 40], [270, 45], [300, 50], [330, 55]], shape: numeral, style: sans, weight: normal, facing: upright, at: 44, height: 7.9, width: 12.9, stroke: .25, fill: pale}
+  - {labels: [[3.8, 2, 24.3], [302.3, 0, 22.9]], shape: numeral, style: sans, weight: normal, facing: upright, at: 24.2, height: 5.6, width: 9.2, stroke: .15, fill: pale}
+markers:
+  from: phillips.com photo 210_001 (front, straightened, 8.8 pixels per unit)
+  each: {shape: numeral, style: sans, weight: normal, facing: upright, at: 24.2, height: 5.6, width: 9.2, stroke: .15, fill: pale}
+  except: {1: none, 10: none, 11: none, 12: none}
+custom:
+- {after: markers, z: dial, from: "phillips.com photo 210_001: the small 1 is a plain bar; the arrow stands above the circle", svg: '<path d="M111.6 115.7h1v5.8h-1zM96.3 112.9h1v5.8h-1zM85.9 116.3h1v5.8h-1zM89.1 116.3h1v5.8h-1zM76.3 125.0h1v5.8h-1zM100 92.4L105.8 102.5H100.7V107.8H99.3V102.5H94.2z" fill="#dde0cc"/>'}
+hands:
+  from: phillips.com photo 210_001 (front, straightened, 8.8 pixels per unit)
+  time: 10:08
+  seconds: 43
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[2, 1], [4, 1.2], [14.5, 5.3], [25.4, 0]], fill: black, line: [hand_edge, .3], strip: {points: [[4.4, .5], [14.5, 4.5], [23.8, 0]], fill: cream}}
+  minute: {shape: points, curved: false, points: [[2, 1], [6, 1.1], [21.6, 3.2], [64.4, .1]], fill: black, line: [hand_edge, .3], strip: {points: [[7.4, .4], [21.6, 2.2], [59, .1]], fill: cream}}
+  second: {shape: points, curved: false, points: [[-24, 1.8], [-23, 2.1], [-13.6, 2], [-12, .7], [0, .7], [61, .35]], fill: black, line: [hand_edge, .3], strip: {points: [[4.6, .55], [61, .35]], fill: cream}}
+  hub:
+  - {r: 3.6, fill: black, line: [hand_edge, .4]}
+  - {r: .7, fill: rivet, line: none}
+heights:
+  from: "estimated from antiquorum.swiss photo 73 (tilted) and the listed 21 mm"
+  ring: {r: 73, profile: [[0, 37], [0, 42], [-1.4, 45.6], [-4.6, 48.4]], teeth: none, fill: light, cap: light, face: 48.4}
+  dial: 45
+  glass: {r: 68.4, profile: [[0, 48.4], [-1.4, 50.6], [-7, 53], [-20, 54.8], [-40, 55.6]]}
+back:
+  from: "phillips.com photo 210_002 (straight back of the drawn watch) and antiquorum.swiss photo 73_2 (holes behind the rivets)"
+  strap: {fold: 40, stitching: stitch}
+  items:
+  - {kind: shape, r: 71.4, fill: steel, line: [ink, 1.3]}
+  - {kind: shape, r: 62, fill: flat, line: [dark, .7]}
+  - {kind: text, text: H 3 1 6 2, x: -7, y: 2.4, turn: 270, width: 31, height: 7, style: sans, weight: normal, fill: engraving}
+  - {kind: shape, centre: [-18.4, -94.6], r: 6, fill: rivet, line: [ink, 1]}
+  - {kind: shape, centre: [-18.4, -94.6], r: 3.4, fill: deep, line: [ink, .7]}
+  - {kind: shape, centre: [-18.4, 94.6], r: 6, fill: rivet, line: [ink, 1]}
+  - {kind: shape, centre: [-18.4, 94.6], r: 3.4, fill: deep, line: [ink, .7]}
+  - {kind: shape, centre: [18.4, -94.6], r: 6, fill: rivet, line: [ink, 1]}
+  - {kind: shape, centre: [18.4, -94.6], r: 3.4, fill: deep, line: [ink, .7]}
+  - {kind: shape, centre: [18.4, 94.6], r: 6, fill: rivet, line: [ink, 1]}
+  - {kind: shape, centre: [18.4, 94.6], r: 3.4, fill: deep, line: [ink, .7]}

@@ -1,6 +1,5 @@
 {
  "id": 191,
- "status": "page",
  "slug": "gub-glashutte-spezimatic",
  "brand": "GUB Glashütte",
  "model": "Spezimatic",
@@ -32,80 +31,122 @@
   {
    "name": "Case",
    "text": "Round gold-plated case of 33 mm, simple and smooth.",
-   "at": null
+   "at": [
+    27.8,
+    151
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four thin straight lugs that get narrower and stand slightly outwards. They are cut off straight at the tip. A hole for the strap pin goes through each.",
-   "at": null
+   "at": [
+    53.2,
+    68
+   ]
   },
   {
    "name": "Ring",
    "text": "A narrow polished gold ring that slopes gently to the outside.",
-   "at": null
+   "at": [
+    161.5,
+    106
+   ]
   },
   {
    "name": "Glass",
    "text": "High domed plastic that bends the view at the edge of the dial.",
-   "at": null
+   "at": [
+    36.5,
+    120
+   ]
   },
   {
    "name": "Dial",
    "text": "Fine-grained blue in the middle, fading to dark grey and almost black at the edge.",
-   "at": null
+   "at": [
+    122,
+    154
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Raised gold blocks, short and flat. The one at 12 is wide, with a white strip on each long side. The slimmer ones at 6 and 9 have white strips too. There is none at 3.",
-   "at": null
+   "at": [
+    100,
+    90
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine white lines at the edge of the dial, a little longer at the hours.",
-   "at": null
+   "at": [
+    48.3,
+    173.6
+   ]
   },
   {
    "name": "Lettering",
-   "text": "The name of the town in flowing white script under 12, drawn as a wavy line, with SPEZIMATIC in small capitals below. 26 RUBIS stands above 6.",
-   "at": null
+   "text": "The name of the town stands under 12 in flowing white script, with the model name in small capitals below it. Both are drawn as plain bars. 26 RUBIS stands above 6.",
+   "at": [
+    100,
+    173.8
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A flat straight gold bar with a square end and a short square tail. It stops well before the blocks.",
-   "at": null
+   "at": [
+    80,
+    126.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. It reaches the hour blocks.",
-   "at": null
+   "at": [
+    124,
+    122.5
+   ]
   },
   {
    "name": "Seconds hand",
-   "text": "A thin gold needle from the centre with a short straight tail.",
-   "at": null
+   "text": "A thin gold needle from the centre with a wider straight tail.",
+   "at": [
+    88,
+    156.6
+   ]
   },
   {
    "name": "Date",
    "text": "A small square window at 3 with a black figure on white and a thin pale frame at some distance.",
-   "at": null
+   "at": [
+    144.5,
+    140
+   ]
   },
   {
    "name": "Crown",
    "text": "A small round gold-plated crown at 3 with coarse ribs.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Strap",
    "text": "Black leather with a fine lizard-like grain, 18 mm wide. It starts straight between the lugs, with a gap to the case.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   }
  ],
  "views": {
-  "back": "A plain steel back pressed or screwed into the gold-plated case, with a wide polished slope around a flat brushed middle. The letters GUB stand at the top. Below, in German: EDELSTAHLBODEN, STOSSGESICHERT, PLAQUE 14 KARAT, WASSERGESCHÜTZT, then MADE IN GERMANY and the number 739966. From behind, the crown is on the left.",
+  "back": "A plain steel back pressed or screwed into the gold-plated case, with a wide polished slope around a flat brushed middle. The letters of the maker stand at the top, a bar in the drawing. Below, in German: EDELSTAHLBODEN, STOSSGESICHERT, PLAQUE 14 KARAT, WASSERGESCHÜTZT, then MADE IN GERMANY and the number 739966. From behind, the crown is on the left.",
   "side": "Not seen from the side. By the angled photos: a thin polished ring with a groove below it, a fairly slim gold wall, a steel back that bulges a little and a high domed glass. The lugs slope down from the ring.",
   "basis": {
    "back": "photo",
-   "side": "research"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -224,17 +265,21 @@
   }
  ],
  "review": {
-  "views": "Back after a clear photo of the drawn watch (Dumarko). The side is worked out from angled front photos; no side photo was found.",
+  "views": "Back after one straight photo of the same watch. The side is estimated from an angled photo of the front, because no side photo was found.",
   "facts": "Years and numbers from the watch museum in Glashütte and Oracle Time, size and movement from Dumarko and Poljot24, the diving version from Seveke. The meaning of the name checked with WatchTime and SJX.",
   "open": [
    "No fully straight front photo of the drawn version was found. The best one is taken from above, with the watch turned.",
    "Production is given as about four million watches and movements up to 1980 by the museum, over 3.7 million by Oracle Time and about 3.6 million from 1964 to 1979 by Seveke.",
    "The thickness of the drawn watch is not known.",
    "The seller reads the number on the back as 739066. On the photo it looks like 739966.",
-   "The back says 14 carat plating. The seller adds a thickness of 40 micron, which was not checked."
+   "The back says 14 carat plating. The seller adds a thickness of 40 micron, which was not checked.",
+   "No side photo was found and no thickness is listed, so all heights in the side view are estimates.",
+   "The words on the back are drawn upright. On the photographed watch the back sits turned, with the top of the words close to the crown side.",
+   "The high glass bends the edge of the dial in every photo, so the outer ends of the minute lines may sit slightly closer to the middle or to the ring.",
+   "The strap bends away in the photo, so its taper and curve are estimates."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Drawn on 28 December 2026 from a photo of the drawn watch taken from above and turned upright (Dumarko, back number 739966), and compared with it. The hands and the black strap are those of that photo.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27"
  }
 }

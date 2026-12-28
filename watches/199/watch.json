@@ -1,6 +1,5 @@
 {
  "id": 199,
- "status": "page",
  "slug": "braun-aw-10",
  "brand": "Braun",
  "model": "AW 10",
@@ -34,85 +33,130 @@
   {
    "name": "Case",
    "text": "A flat matt grey steel case. From the front it shows above and below the ring as two blocks with straight sides, narrower than the ring.",
-   "at": null
+   "at": [
+    56.7,
+    72
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, matt, slightly rough black plastic ring, 33 mm across, the widest part of the watch.",
-   "at": null
+   "at": [
+    31,
+    140
+   ]
   },
   {
    "name": "Inner rim",
    "text": "A thin bright steel rim between the black ring and the dial.",
-   "at": null
+   "at": [
+    36.4,
+    140
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat mineral glass.",
-   "at": null
+   "at": [
+    130,
+    104
+   ]
   },
   {
    "name": "Dial",
    "text": "Black and matt.",
-   "at": null
+   "at": [
+    124,
+    158
+   ]
   },
   {
    "name": "Minute lines",
    "text": "Sixty thin white lines at the edge. Those at the hours are about twice as long.",
-   "at": null
+   "at": [
+    100,
+    86
+   ]
   },
   {
    "name": "Hour numerals",
    "text": "Upright thin white numerals 1 to 12 in a plain modern style, just inside the long lines.",
-   "at": null
+   "at": [
+    144.3,
+    140
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker's name under 12 with quartz in small letters below. The name becomes a bar in a drawing. Made in and Germany curve along the lower edge, left and right of the 6.",
-   "at": null
+   "at": [
+    100,
+    118.2
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A straight white bar with a blunt end. It stops short of the numerals.",
-   "at": null
+   "at": [
+    82,
+    127.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same bar, a little thinner and longer, up to the minute lines.",
-   "at": null
+   "at": [
+    126,
+    116.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin yellow needle to the edge. In the middle it has a round yellow disc, and behind it a short, thick tail with a round end.",
-   "at": null
+   "at": [
+    80,
+    158
+   ]
   },
   {
    "name": "Crown",
    "text": "A very small ribbed steel crown at 3, half hidden under the black ring.",
-   "at": null
+   "at": [
+    175.5,
+    140
+   ]
   },
   {
    "name": "Lugs",
    "text": "Each steel block ends in two short prongs, left and right of the strap, with a small pin hole in the side.",
-   "at": null
+   "at": [
+    56.7,
+    55.5
+   ]
   },
   {
    "name": "Band",
    "text": "Plain smooth black leather, 18 mm wide, without visible stitching. It gets slightly narrower.",
-   "at": null
+   "at": [
+    100,
+    28
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fits exactly between the two prongs and starts right against the straight edge of the steel block.",
-   "at": null
+   "at": [
+    100,
+    64
+   ]
   }
  ],
  "views": {
-  "back": "A round steel back that snaps on, with upright brushed lines. It carries the maker's name, AW 10, and along the lower edge ALL STAINLESS STEEL, WATER RESISTANT and 3ATM. The black ring shows as a thin edge left and right, with the small crown on the left.",
+  "back": "A round steel back that snaps on, with upright brushed lines and a shallow notch in its edge to open it. It carries the names of maker and model, bars in the drawing, and along the lower edge ALL STAINLESS STEEL, WATER RESISTANT and 3ATM. The black ring shows as a thin edge left and right, with the small crown on the left.",
   "side": "Very flat, about 7 mm. The black ring forms the upper half with a straight wall. Below it lies the thin steel case, which runs out into two flat arms with rounded ends and a pin hole.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -228,16 +272,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side after the maker's photos of the re-edition.",
+  "front": "Drawn on 28 December 2026 from the maker's straight front photo of the black re-edition and compared with it.",
+  "views": "Back after the maker's straight photo. Heights worked out from the maker's tilted side photo and the listed 7.2 mm.",
   "facts": "Sizes and price from the shop page. Design history from Wallpaper, Classic Driver and Core77. Museum pieces from the two museums, the prize from the prize's own page.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The drawn watch is the re-edition, because straight photos of it exist. Classic Driver calls it a replica of the first one.",
    "Cooper Hewitt, Classic Driver and Braun's shop name Dieter Rams and Dietrich Lubs together. The Rotterdam museum, Wallpaper and Core77 name Lubs alone.",
    "Core77 says the date came with the AW 20 of 1990, but a seller's photo shows an AW 10 with a date at 3 and a red arrow. The year of that watch was not proved.",
-   "No straight photo of a watch from 1989 was found."
+   "No straight photo of a watch from 1989 was found.",
+   "The only side photo is tilted, so how the 7.2 mm divides over back, steel block and black ring can be off by a few tenths of a millimetre.",
+   "The strap bends away in the photo, so its curve is an estimate.",
+   "The large 18 on the inside of the strap is its width in millimetres. It is pressed into the leather and hard to see."
   ]
  }
 }

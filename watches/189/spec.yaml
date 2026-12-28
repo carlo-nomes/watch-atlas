@@ -1,0 +1,121 @@
+# Lip Electronic, calibre R27, December 1958: solid gold, silver dial, no crown on the side. Case about 38 mm = 146 units.
+# Front measured on a photo turned upright and corrected for a slight tilt; back on two photos; heights estimated from an angled photo.
+watch: 189
+mm: 3.842
+colours: {gold: '#d3a659', light: '#e6c583', bright: '#f2dcab', facet: '#b98a42', gold_dark: '#8f6a2c', deep: '#5c4319', rim: '#b9a08c', rim_light: '#d2c3b2', dial: '#dad8cc', dial_edge: '#c4c2b7', mark: '#e0b877', mark_dark: '#a8753a', hand: '#b98a4e', hand_edge: '#5f3f26', print: '#1b1b1b', dot: '#55524b', leather: '#141416', leather_edge: '#0d0d0f', scale: '#33343a', lining: '#6e4526', engraving: '#6f4f1e', steel: '#a9aeb2'}
+case:
+  from: "crazywatches.pl photo lipr27electric1 (front) and electric-watches.co.uk photo LIP-R27-Gold-3 (back, lugs); heights estimated from crazywatches.pl photo lipr27electric2 (angled)"
+  kind: lugs
+  fill: {top: light, side: gold, under: gold_dark}
+  line: [ink, 1.6]
+  body: {points: [[0.00, -78.50], [4.75, -78.33], [9.48, -77.83], [14.16, -76.99], [18.79, -75.83], [23.34, -74.33], [27.78, -72.52], [32.11, -70.40], [36.30, -67.98], [40.33, -65.27], [44.20, -62.28], [47.87, -59.02], [51.34, -55.51], [54.58, -51.76], [57.60, -47.79], [60.36, -43.61], [62.87, -39.25], [65.11, -34.72], [67.07, -30.04], [68.75, -25.23], [70.13, -20.32], [71.21, -15.31], [71.98, -10.25], [72.44, -5.13], [72.60, -0.00], [72.44, 5.13], [71.98, 10.25], [71.21, 15.31], [70.13, 20.32], [68.75, 25.23], [67.07, 30.04], [65.11, 34.72], [62.87, 39.25], [60.36, 43.61], [57.60, 47.79], [54.58, 51.76], [51.34, 55.51], [47.87, 59.02], [44.20, 62.28], [40.33, 65.27], [36.30, 67.98], [32.11, 70.40], [27.78, 72.52], [23.34, 74.33], [18.79, 75.83], [14.16, 76.99], [9.48, 77.83], [4.75, 78.33], [0.00, 78.50], [-4.75, 78.33], [-9.48, 77.83], [-14.16, 76.99], [-18.79, 75.83], [-23.34, 74.33], [-27.78, 72.52], [-32.11, 70.40], [-36.30, 67.98], [-40.33, 65.27], [-44.20, 62.28], [-47.87, 59.02], [-51.34, 55.51], [-54.58, 51.76], [-57.60, 47.79], [-60.36, 43.61], [-62.87, 39.25], [-65.11, 34.72], [-67.07, 30.04], [-68.75, 25.23], [-70.13, 20.32], [-71.21, 15.31], [-71.98, 10.25], [-72.44, 5.13], [-72.60, 0.00], [-72.44, -5.13], [-71.98, -10.25], [-71.21, -15.31], [-70.13, -20.32], [-68.75, -25.23], [-67.07, -30.04], [-65.11, -34.72], [-62.87, -39.25], [-60.36, -43.61], [-57.60, -47.79], [-54.58, -51.76], [-51.34, -55.51], [-47.87, -59.02], [-44.20, -62.28], [-40.33, -65.27], [-36.30, -67.98], [-32.11, -70.40], [-27.78, -72.52], [-23.34, -74.33], [-18.79, -75.83], [-14.16, -76.99], [-9.48, -77.83], [-4.75, -78.33]], profile: [[-14, 8], [-7, 11], [-2.4, 13.6], [-.4, 18], [0, 23], [0, 27], [-1.4, 28]]}
+  lug_gap: 73.8
+  lug_wall: 42
+  lug_root: 38
+  lug_outside: [[38, 62.6], [50, 57.4], [62, 52.8], [76, 48], [92, 43.2]]
+  corner: .8
+  top: [[0, 26.6], [44, 26.6], [54, 24.8], [66, 19.6], [78, 12.6], [92, 3.4]]
+  below: [[0, 13], [44, 13], [54, 11.6], [66, 7.4], [78, 2], [92, -3.2]]
+  back: {points: [[0.00, -77.00], [3.73, -76.84], [7.44, -76.34], [11.12, -75.52], [14.75, -74.38], [18.32, -72.91], [21.81, -71.14], [25.21, -69.06], [28.50, -66.68], [31.67, -64.02], [34.70, -61.09], [37.58, -57.89], [40.31, -54.45], [42.85, -50.77], [45.22, -46.87], [47.39, -42.78], [49.36, -38.50], [51.12, -34.06], [52.66, -29.47], [53.98, -24.75], [55.06, -19.93], [55.90, -15.02], [56.51, -10.05], [56.88, -5.04], [57.00, -0.00], [56.88, 5.04], [56.51, 10.05], [55.90, 15.02], [55.06, 19.93], [53.98, 24.75], [52.66, 29.47], [51.12, 34.06], [49.36, 38.50], [47.39, 42.78], [45.22, 46.87], [42.85, 50.77], [40.31, 54.45], [37.58, 57.89], [34.70, 61.09], [31.67, 64.02], [28.50, 66.68], [25.21, 69.06], [21.81, 71.14], [18.32, 72.91], [14.75, 74.38], [11.12, 75.52], [7.44, 76.34], [3.73, 76.84], [0.00, 77.00], [-3.73, 76.84], [-7.44, 76.34], [-11.12, 75.52], [-14.75, 74.38], [-18.32, 72.91], [-21.81, 71.14], [-25.21, 69.06], [-28.50, 66.68], [-31.67, 64.02], [-34.70, 61.09], [-37.58, 57.89], [-40.31, 54.45], [-42.85, 50.77], [-45.22, 46.87], [-47.39, 42.78], [-49.36, 38.50], [-51.12, 34.06], [-52.66, 29.47], [-53.98, 24.75], [-55.06, 19.93], [-55.90, 15.02], [-56.51, 10.05], [-56.88, 5.04], [-57.00, 0.00], [-56.88, -5.04], [-56.51, -10.05], [-55.90, -15.02], [-55.06, -19.93], [-53.98, -24.75], [-52.66, -29.47], [-51.12, -34.06], [-49.36, -38.50], [-47.39, -42.78], [-45.22, -46.87], [-42.85, -50.77], [-40.31, -54.45], [-37.58, -57.89], [-34.70, -61.09], [-31.67, -64.02], [-28.50, -66.68], [-25.21, -69.06], [-21.81, -71.14], [-18.32, -72.91], [-14.75, -74.38], [-11.12, -75.52], [-7.44, -76.34], [-3.73, -76.84]], profile: [[-3, 0], [-1, 3.4], [0, 8], [0, 13]], fill: gold}
+  facets: none
+  studs: none
+crowns: none
+band:
+  from: "crazywatches.pl photo lipr27electric1 (front); the strap bends away, so its taper and curve are estimates"
+  kind: leather
+  joins: pins
+  start: 80.8
+  gap: 5.6
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 7
+  curve: [[80.8, 4], [82, 8], [84, 8.8], [90, 6.6], [100, -1], [112, -12.6], [125, -27], [142, -48]]
+  half: [[80.8, 36.4], [90, 36], [146, 33]]
+  grain: {kind: crocodile, middle: 48, scale: 13, small: 6.5, seed: 5, colour: scale, width: .8}
+  stitching: none
+ring:
+  from: "crazywatches.pl photo lipr27electric1 (almost straight front, turned upright, 2.7 pixels per unit)"
+  layers:
+  - {r: 72, fill: gold, line: [ink, .9]}
+  - {r: 70.6, fill: light, line: [gold_dark, .6]}
+  - {r: 65.4, fill: rim, line: [ink, .8]}
+  - {r: 61.8, fill: rim_light, line: [rim, .6]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "crazywatches.pl photo lipr27electric1 (almost straight front, turned upright, 2.7 pixels per unit)"
+  layers:
+  - {r: 58.6, fill: dial, line: [ink, .7]}
+  patterns: none
+track:
+  from: "crazywatches.pl photo lipr27electric1 (almost straight front, turned upright, 2.7 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: dot, at: 53, size: .55, fill: dot, line: none}
+  - {count: 12, first: 0, skip: [0, 90, 180, 270], shape: points, points: [[0, 39.4], [1.4, 50], [.5, 54.2], [-.5, 54.2], [-1.4, 50]], fill: mark, line: [mark_dark, .4]}
+  - {count: 4, first: 0, shape: points, points: [[0, 39.4], [2.7, 49.2], [.6, 54.4], [-.6, 54.4], [-2.7, 49.2]], fill: mark, line: [mark_dark, .4]}
+markers:
+  from: "crazywatches.pl photo lipr27electric1 (almost straight front, turned upright, 2.7 pixels per unit)"
+  each: {shape: points, points: [[0, 39.4], [1.4, 50], [.5, 54.2], [0, 54.2]], fill: mark_dark, line: none}
+  except:
+    3: &w {shape: points, points: [[0, 39.4], [2.7, 49.2], [.6, 54.4], [0, 54.4]], fill: mark_dark, line: none}
+    6: *w
+    9: *w
+    12: *w
+custom:
+- {after: case, z: case, from: "crazywatches.pl photos lipr27electric1 and lipr27electric2: each lug has a cut face along the outside", svg: '<path d="M43.1 89.0L47.6 77.0L52.4 63.0L57.0 49.0L59.6 49.0L51.8 80.0L45.8 89.0zM43.1 191.0L47.6 203.0L52.4 217.0L57.0 231.0L59.6 231.0L51.8 200.0L45.8 191.0zM156.9 89.0L152.4 77.0L147.6 63.0L143.0 49.0L140.4 49.0L148.2 80.0L154.2 89.0zM156.9 191.0L152.4 203.0L147.6 217.0L143.0 231.0L140.4 231.0L148.2 200.0L154.2 191.0z" fill="#c1934a" stroke="#8f6a2c" stroke-width=".5" stroke-linejoin="round"/>'}
+- {after: markers, z: dial, from: "crazywatches.pl photo lipr27electric1: raised lightning bolt and frame", svg: '<path d="M86.6 116L99 117.9L98 115.7L106.6 118.2L105.6 115.9L114.8 120.1L108.4 118.9L109.2 121L100.4 118.5L101.2 120.6z" fill="#b98a4e" stroke="#5f3f26" stroke-width=".35" stroke-linejoin="round"/><rect x="89" y="121" width="22" height="3.9" rx=".4" fill="none" stroke="#1b1b1b" stroke-width=".4"/><text x="100" y="124" font-family="Arial,Helvetica,sans-serif" font-size="2.9" font-weight="700" textLength="19.8" lengthAdjust="spacing" fill="#1b1b1b">ELECTRONIC</text>'}
+- {after: hands, z: dial, from: "crazywatches.pl photo lipr27electric1: the tail of the seconds hand is a small lightning bolt", svg: '<path d="M101.85 139.10L112.99 135.71L112.15 137.52L121.71 136.31L110.92 139.42L111.80 137.80L102.06 140.07z" fill="#d3a659" stroke="#5f3f26" stroke-width=".3" stroke-linejoin="round"/>'}
+lettering:
+  from: "crazywatches.pl photo lipr27electric1 (almost straight front, turned upright, 2.7 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -29.1, width: 11.8, height: 4.6, fill: print}
+hands:
+  from: "crazywatches.pl photo lipr27electric1 (almost straight front, turned upright, 2.7 pixels per unit)"
+  time: 10:09
+  seconds: 43
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-9, .1], [4, 4], [37, .1]], fill: hand, line: [hand_edge, .4], strip: {points: [[-7, .1], [4, .2], [34, .1]], fill: hand_edge}}
+  minute: {shape: points, curved: false, points: [[-9, .1], [6, 3.4], [43, .1]], fill: hand, line: [hand_edge, .4], strip: {points: [[-7, .1], [4, .2], [40, .1]], fill: hand_edge}}
+  second: {shape: points, curved: false, points: [[0, .5], [53, .25]], fill: gold, line: [hand_edge, .2]}
+  hub:
+  - {r: 2.1, fill: gold, line: [hand_edge, .4]}
+  - {r: .8, fill: light, line: [hand_edge, .3]}
+heights:
+  from: "estimated from crazywatches.pl photo lipr27electric2 (angled)"
+  ring: {r: 72.6, profile: [[-.6, 28], [-.6, 30], [0, 30.4], [0, 32.4], [-6.6, 36.6]], teeth: none, fill: gold, cap: light, face: 36.6}
+  dial: 35
+  glass: {r: 65.4, profile: [[0, 36.6], [-1, 41], [-4, 44], [-13, 47.6], [-28, 50.2], [-46, 51.4]]}
+back:
+  from: "electric-watches.co.uk photo LIP-R27-Gold-3 (nearly straight, same back) and crazywatches.pl photo lipr27electric5 (words and number of the drawn watch)"
+  strap: {fold: 24, stitching: none}
+  items:
+  - {kind: shape, points: [[0.00, -78.30], [4.74, -78.13], [9.45, -77.63], [14.12, -76.80], [18.74, -75.63], [23.27, -74.14], [27.71, -72.34], [32.02, -70.23], [36.20, -67.81], [40.22, -65.10], [44.07, -62.12], [47.74, -58.87], [51.19, -55.37], [54.43, -51.63], [57.44, -47.67], [60.20, -43.50], [62.70, -39.15], [64.93, -34.63], [66.89, -29.96], [68.56, -25.17], [69.93, -20.27], [71.01, -15.28], [71.78, -10.22], [72.24, -5.12], [72.40, -0.00], [72.24, 5.12], [71.78, 10.22], [71.01, 15.28], [69.93, 20.27], [68.56, 25.17], [66.89, 29.96], [64.93, 34.63], [62.70, 39.15], [60.20, 43.50], [57.44, 47.67], [54.43, 51.63], [51.19, 55.37], [47.74, 58.87], [44.07, 62.12], [40.22, 65.10], [36.20, 67.81], [32.02, 70.23], [27.71, 72.34], [23.27, 74.14], [18.74, 75.63], [14.12, 76.80], [9.45, 77.63], [4.74, 78.13], [0.00, 78.30], [-4.74, 78.13], [-9.45, 77.63], [-14.12, 76.80], [-18.74, 75.63], [-23.27, 74.14], [-27.71, 72.34], [-32.02, 70.23], [-36.20, 67.81], [-40.22, 65.10], [-44.07, 62.12], [-47.74, 58.87], [-51.19, 55.37], [-54.43, 51.63], [-57.44, 47.67], [-60.20, 43.50], [-62.70, 39.15], [-64.93, 34.63], [-66.89, 29.96], [-68.56, 25.17], [-69.93, 20.27], [-71.01, 15.28], [-71.78, 10.22], [-72.24, 5.12], [-72.40, 0.00], [-72.24, -5.12], [-71.78, -10.22], [-71.01, -15.28], [-69.93, -20.27], [-68.56, -25.17], [-66.89, -29.96], [-64.93, -34.63], [-62.70, -39.15], [-60.20, -43.50], [-57.44, -47.67], [-54.43, -51.63], [-51.19, -55.37], [-47.74, -58.87], [-44.07, -62.12], [-40.22, -65.10], [-36.20, -67.81], [-32.02, -70.23], [-27.71, -72.34], [-23.27, -74.14], [-18.74, -75.63], [-14.12, -76.80], [-9.45, -77.63], [-4.74, -78.13]], fill: gold, line: [gold_dark, .5]}
+  - {kind: shape, points: [[-38.9, -25.0], [-58.3, -46.5], [-53.3, -53.0], [-46.5, -60.0], [-39.0, -66.0], [-30.5, -71.0], [-22.3, -74.5], [-18.0, -74.0], [-18.0, -40.0]], fill: gold, line: [gold_dark, .8]}
+  - {kind: shape, points: [[-38.9, -25.0], [-58.3, -46.5], [-61.1, -42.0], [-63.8, -37.0], [-66.1, -32.0]], fill: facet, line: [gold_dark, .6]}
+  - {kind: shape, points: [[-38.5, 25.0], [-58.3, 46.5], [-53.3, 53.0], [-46.5, 60.0], [-39.0, 66.0], [-30.5, 71.0], [-22.3, 74.5], [-18.0, 74.0], [-18.0, 40.0]], fill: gold, line: [gold_dark, .8]}
+  - {kind: shape, points: [[-38.5, 25.0], [-58.3, 46.5], [-61.1, 42.0], [-63.8, 37.0], [-66.1, 32.0]], fill: facet, line: [gold_dark, .6]}
+  - {kind: shape, points: [[36.1, -21.0], [58.3, -46.5], [53.3, -53.0], [46.5, -60.0], [39.0, -66.0], [30.5, -71.0], [22.3, -74.5], [18.0, -74.0], [18.0, -40.0]], fill: gold, line: [gold_dark, .8]}
+  - {kind: shape, points: [[36.1, -21.0], [58.3, -46.5], [61.1, -42.0], [63.8, -37.0], [66.1, -32.0]], fill: facet, line: [gold_dark, .6]}
+  - {kind: shape, points: [[37.0, 23.0], [58.3, 46.5], [53.3, 53.0], [46.5, 60.0], [39.0, 66.0], [30.5, 71.0], [22.3, 74.5], [18.0, 74.0], [18.0, 40.0]], fill: gold, line: [gold_dark, .8]}
+  - {kind: shape, points: [[37.0, 23.0], [58.3, 46.5], [61.1, 42.0], [63.8, 37.0], [66.1, 32.0]], fill: facet, line: [gold_dark, .6]}
+  - {kind: shape, points: [[29.1, 74.1], [17.3, 77.5], [2.5, 79.0], [-13.8, 77.5], [-26.1, 74.6], [-35.6, 63.3], [-40.4, 49.6], [-41.3, 37.8], [-38.5, 25.0], [-43.7, 15.2], [-46.5, 3.4], [-45.7, -9.3], [-42.3, -19.1], [-38.9, -25.0], [-42.3, -36.8], [-42.3, -50.5], [-38.0, -63.3], [-30.4, -73.1], [-13.8, -77.5], [3.4, -78.0], [17.3, -76.0], [28.2, -72.1], [36.1, -60.3], [39.5, -45.7], [38.5, -30.9], [36.1, -21.1], [37.3, -19.6], [42.4, -18.5], [47.0, -16.1], [51.0, -12.7], [54.0, -8.5], [55.8, -3.6], [56.4, 1.4], [55.8, 6.6], [54.0, 11.4], [51.0, 15.7], [47.0, 19.0], [42.4, 21.4], [37.3, 22.5], [37.0, 23.0], [38.1, 37.8], [37.6, 52.5], [35.0, 65.3]], fill: light, line: [ink, 1.1]}
+  - {kind: shape, centre: [4.4, -47.5], r: 30.6, fill: gold, line: [ink, 1.1]}
+  - {kind: shape, centre: [4.4, -47.5], r: 24.6, fill: light, line: [gold_dark, .6]}
+  - {kind: shape, points: [[-6.2, -37.9], [3.9, -45.3], [1.3, -46.6], [8.4, -50.8], [6.1, -51.7], [14.9, -57.1], [6.2, -49.7], [8.5, -48.7], [1.3, -44.4], [3.8, -43.3]], fill: engraving, line: none}
+  - {kind: shape, centre: [-8.0, -58.9], r: 2.2, fill: engraving, line: [ink, .4]}
+  - {kind: shape, centre: [16.7, -36.1], r: 2.2, fill: engraving, line: [ink, .4]}
+  - {kind: shape, centre: [4.4, 50.2], r: 30.6, fill: gold, line: [ink, 1.1]}
+  - {kind: shape, centre: [4.4, 50.2], r: 24.6, fill: light, line: [gold_dark, .6]}
+  - {kind: shape, points: [[-5.0, 39.5], [2.2, 49.6], [3.4, 47.1], [7.6, 54.2], [8.5, 51.9], [13.8, 61.0], [6.6, 52.1], [5.6, 54.4], [1.2, 47.1], [0.2, 49.6]], fill: engraving, line: none}
+  - {kind: shape, centre: [16.7, 35.0], r: 2.2, fill: engraving, line: [ink, .4]}
+  - {kind: shape, centre: [-8.0, 65.4], r: 2.2, fill: engraving, line: [ink, .4]}
+  - {kind: shape, centre: [35.5, 1.0], r: 19, fill: gold_dark, line: [ink, 1]}
+  - {kind: shape, centre: [35.5, 1.0], r: 17.1, fill: light, line: [ink, .7]}
+  - {kind: shape, points: [[45.7, 9.6], [44.1, 11.2], [42.2, 12.5], [40.1, 13.6], [37.8, 14.1], [35.5, 14.3], [33.2, 14.1], [31.0, 13.6], [28.9, 12.5], [27.0, 11.2], [25.4, 9.6], [24.0, 7.7], [23.0, 5.6], [22.4, 3.3], [22.2, 1.0], [22.4, -1.3], [23.0, -3.5], [22.4, -10.0], [24.5, -12.1], [27.0, -13.8], [29.6, -15.0], [32.6, -15.8], [35.5, -16.1], [38.5, -15.8], [41.4, -15.0], [44.1, -13.8], [46.5, -12.1], [48.6, -10.0], [50.3, -7.5], [51.6, -4.9], [52.3, -1.9], [52.6, 1.0], [52.3, 4.0], [51.6, 6.9], [50.3, 9.6], [48.6, 12.0]], fill: gold, line: [ink, .7]}
+  - {kind: screws, size: 4, fill: steel, slot: ink, at: [[35.5, 1, 35]]}
+  - {kind: bar, x: -15, y: -11.4, width: 35, height: 3, fill: engraving}
+  - {kind: text, text: INCABLOC, x: -15, y: -3.2, width: 28, height: 4.4, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: PATENTS PENDING, x: -14.6, y: 5, width: 45, height: 4.4, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: "2 2 8 2 5", x: -15, y: 13.4, width: 21, height: 3.8, style: sans, weight: normal, fill: engraving}

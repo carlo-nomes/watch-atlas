@@ -1,0 +1,115 @@
+# Braun AW 10, re-edition of 2017: black plastic ring on a flat steel block, black dial, black strap. Ring 33 mm = 146 units.
+# Front and back measured on the maker's straight photos; heights worked out from the maker's tilted side photo and the listed 7.2 mm.
+watch: 199
+mm: 4.424
+colours: {steel: '#a3a4a6', light: '#c6c7c9', bright: '#e2e3e4', dark: '#77797c', deep: '#4c4e51', plastic: '#2b2b2c', plastic_side: '#1f1f20', edge: '#5b5b5d', dial: '#171718', white: '#f2f2f2', print: '#e6e6e6', yellow: '#e3a50e', yellow_dark: '#9a6d05', brass: '#7a4a12', leather: '#1c1c1d', leather_edge: '#121213', lining: '#2a2a2c', emboss: '#3d3d40', plate: '#b9babc', stripe: '#aeafb1', engraving: '#55575a'}
+case:
+  from: "us.braun-clocks.com photos f3218a70 (straight front) and 2b4dd32a (straight back); heights from photo 81fae876 (tilted side) and the listed 7.2 mm"
+  kind: flanks
+  fill: {top: light, side: steel, under: steel}
+  line: [ink, 1.7]
+  curved: false
+  sides: [[0, 46.8], [88, 46.8], [89.6, 45.6]]
+  lug_gap: 80
+  lug_root: 76.4
+  tip_width: 80
+  top: [[0, 15], [83, 15], [86, 14.3], [88.4, 12.4], [89.6, 10.4]]
+  below: [[0, 4.4], [83, 4.4], [86, 5.1], [88.4, 7], [89.6, 9]]
+  middle: {width: 93.6, height: 152.8, corner: 0, low: 4.4, high: 15}
+  back: {r: 67, profile: [[-6.4, 0], [-1, .8], [0, 1.6], [0, 15]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "us.braun-clocks.com photos f3218a70 (front) and 2b4dd32a (back); height from photo 81fae876 (tilted side)"
+  angle: 90
+  z: 8.4
+  shape: round
+  profile: [[66, 3], [72, 3], [72.4, 6], [73, 6.7], [77.2, 6.7], [78, 5.8]]
+  ridges: {count: 34, inner: 72.8, outer: 77.4, width: .5}
+  cap_ring: none
+  fill: light
+  cap: light
+band:
+  from: "us.braun-clocks.com photo f3218a70 (straight front); the strap bends away, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 76.4
+  gap: none
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 7
+  curve: [[76.4, 8], [77.6, 13.6], [81, 15.8], [90, 13.8], [100, 7], [112, -4], [125, -18], [142, -40]]
+  half: [[76.4, 39.8], [92, 39.6], [146, 37.2]]
+  grain: none
+  stitching: none
+ring:
+  from: "us.braun-clocks.com photo f3218a70 (straight front, 3.15 pixels per unit)"
+  layers:
+  - {r: 73, fill: plastic, line: [ink, 1.4]}
+  - {r: 71.4, fill: plastic, line: [edge, .5]}
+  - {r: 65, fill: bright, line: [ink, .8]}
+  - {r: 62.8, fill: steel, line: [dark, .5]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "us.braun-clocks.com photo f3218a70 (straight front, 3.15 pixels per unit)"
+  layers:
+  - {r: 60.8, fill: dial, line: [ink, .7]}
+  patterns: none
+track:
+  from: "us.braun-clocks.com photo f3218a70 (straight front, 3.15 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 54.5, to: 58, width: .55, fill: print, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 48.8, to: 58, width: .6, fill: print, line: none}
+markers:
+  from: "us.braun-clocks.com photo f3218a70 (straight front, 3.15 pixels per unit)"
+  each: {shape: numeral, style: sans, weight: normal, facing: upright, at: 44.3, height: 6.8, width: 10.4, stroke: 0, fill: white}
+  except:
+    10: {shape: numeral, style: sans, weight: normal, facing: upright, at: 44.3, height: 6.8, width: 9, stroke: 0, fill: white}
+    11: {shape: numeral, style: sans, weight: normal, facing: upright, at: 44.3, height: 6.8, width: 9, stroke: 0, fill: white}
+    12: {shape: numeral, style: sans, weight: normal, facing: upright, at: 44.3, height: 6.8, width: 9, stroke: 0, fill: white}
+lettering:
+  from: "us.braun-clocks.com photo f3218a70 (straight front, 3.15 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -21.8, width: 18, height: 4.6, fill: print}
+  - {kind: text, text: quartz, x: 0, y: -15.2, width: 13.4, height: 3.3, style: sans, weight: normal, fill: print}
+  - {kind: around, text: Made in, r: 51.2, a0: 204.5, a1: 185.5, height: 2.9, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: Germany, r: 51.2, a0: 174.5, a1: 153.5, height: 2.9, style: sans, weight: normal, facing: in, fill: print}
+hands:
+  from: "us.braun-clocks.com photo f3218a70 (straight front, 3.15 pixels per unit)"
+  time: 10:08
+  seconds: 38
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[0, 1.75], [38, 1.75]], fill: white, line: [deep, .3]}
+  minute: {shape: points, curved: false, points: [[0, 1.4], [56, 1.4]], fill: white, line: [deep, .3]}
+  second: {shape: points, curved: false, points: [[-12.4, .7], [-11.9, 1.6], [-11, 2.2], [-9.8, 2.5], [0, 2.4], [1, .5], [55.6, .35]], fill: yellow, line: [yellow_dark, .25]}
+  hub:
+  - {r: 4.6, fill: yellow, line: [yellow_dark, .4]}
+  - {r: 1, fill: brass, line: none}
+heights:
+  from: "us.braun-clocks.com photo 81fae876 (tilted side) and the listed 7.2 mm"
+  ring: {r: 73, profile: [[0, 15], [0, 29.4], [-1, 30.6]], teeth: none, fill: plastic, cap: plastic, face: 30.6}
+  dial: 28
+  glass: {r: 65, profile: [[0, 30.6], [-.6, 31.8]]}
+back:
+  from: us.braun-clocks.com photo 2b4dd32a (straight back)
+  strap: {fold: 54, stitching: none}
+  items:
+  - {kind: shape, points: [[-46.8, -56.0], [-51.5, -51.7], [-55.8, -47.0], [-59.7, -42.0], [-63.2, -36.6], [-66.1, -30.9], [-68.6, -25.0], [-70.5, -18.9], [-71.9, -12.7], [-72.7, -6.4], [-73.0, 0.0], [-72.7, 6.4], [-71.9, 12.7], [-70.5, 18.9], [-68.6, 25.0], [-66.1, 30.9], [-63.2, 36.6], [-59.7, 42.0], [-55.8, 47.0], [-51.5, 51.7], [-46.8, 56.0]], fill: plastic, line: [ink, 1.3]}
+  - {kind: shape, points: [[46.8, -56.0], [51.5, -51.7], [55.8, -47.0], [59.7, -42.0], [63.2, -36.6], [66.1, -30.9], [68.6, -25.0], [70.5, -18.9], [71.9, -12.7], [72.7, -6.4], [73.0, 0.0], [72.7, 6.4], [71.9, 12.7], [70.5, 18.9], [68.6, 25.0], [66.1, 30.9], [63.2, 36.6], [59.7, 42.0], [55.8, 47.0], [51.5, 51.7], [46.8, 56.0]], fill: plastic, line: [ink, 1.3]}
+  - {kind: shape, points: [[-72.6, -5.6], [-64, -5.6], [-64, 5.6], [-72.6, 5.6]], fill: ink, line: none}
+  - {kind: shape, points: [[-73.4, -3], [-64, -3], [-64, 3], [-73.4, 3]], fill: steel, line: [ink, .6]}
+  - {kind: shape, r: 67, fill: bright, line: [ink, 1]}
+  - {kind: shape, points: [[22.4, -63.3], [25.4, -62.2], [28.3, -61.0], [31.1, -59.6], [33.9, -58.0], [36.5, -56.4], [39.1, -54.6], [41.7, -52.7], [44.1, -50.7], [42.4, -48.8], [40.1, -50.8], [37.7, -52.6], [35.2, -54.3], [32.6, -55.9], [29.9, -57.4], [27.2, -58.7], [24.4, -59.9], [21.6, -61.0]], fill: steel, line: [ink, .6]}
+  - {kind: shape, r: 60.6, fill: plate, line: [deep, .6]}
+  - {kind: pattern, pattern: stripes, r: 60, step: 3, turn: 90, offset: 0, colour: stripe, line_width: .8}
+  - {kind: bar, x: 0, y: -34.6, width: 28, height: 6, fill: engraving}
+  - {kind: bar, x: 0, y: 1, width: 32, height: 4.6, fill: engraving}
+  - {kind: around, text: ALL STAINLESS STEEL, r: 53.4, a0: 274, a1: 199, height: 4.8, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: WATER RESISTANT, r: 53.4, a0: 192, a1: 124, height: 4.8, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: 3ATM, r: 53.4, a0: 117, a1: 99, height: 4.8, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: SF, r: 53.4, a0: 93, a1: 85, height: 4.8, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: text, text: "18", x: 0, y: 109, width: 13.6, height: 11, style: sans, weight: normal, fill: emboss}
+  - {kind: text, text: "18", x: 0, y: -110, turn: 180, width: 13.6, height: 11, style: sans, weight: normal, fill: emboss}
