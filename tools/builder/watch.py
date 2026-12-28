@@ -22,6 +22,9 @@ def solids(F,B,S):
         if slope:                                                       # artwork that lies on the sloping ring
             r=q.num('r');pr=sorted((r+a,b) for a,b in pairs(q,'profile'));P.append(lay(F,slope,lambda x,y:plinr(pr,hypot(x,y)),(0,0,20),layer=1,bias=350))
         on_ring=sorted(i for i in on_ring if i not in slope)
+        if hollow and q.has('r'):                                       # a ring that rises towards the glass: its slope also shows from the side
+            r=q.num('r');e=pairs(q,'profile')[-1];up=[(float(d)-r,float(b)) for d,b in sorted(q.raw('face'),reverse=True) if float(b)>e[1]+.05]
+            if up:P.append(body(outline(q),[e]+up,q.colour('cap'),layer=1,views=SIDES))
         if hollow:fz=sorted((float(a),float(b)) for a,b in q.raw('face'));P.append(lay(F,on_ring,lambda x,y:plinr(fz,hypot(x,y)),(0,0,0),layer=2,bias=300))      # a ring that sinks (or rises) towards the glass: [distance, height]
         else:P.append(fl(F,on_ring,q.num('face'),0))
         q.done()
@@ -32,6 +35,9 @@ def solids(F,B,S):
     if H.raw('glass')!='none':
         q=H.sub('glass');o,p=outline(q),pairs(q,'profile');r=q.num('r') if q.has('r') else 0;q.done();full=p
         top=max([float(b) for _,b in S['heights']['ring']['face']]) if isinstance(S['heights']['ring'],dict) and isinstance(S['heights']['ring'].get('face'),list) else None
+        if isinstance(S['heights']['ring'],dict) and 'profile' in S['heights']['ring']:
+            rim=max([float(b) for _,b in S['heights']['ring']['profile']]+([top] if top else []))
+            if p[0][1]>rim+.05:raise SpecError(f'heights.glass starts at {p[0][1]}, above the ring ({rim}): it would float. Start it at the ring, or lower.')
         if top and p[0][1]<top<p[-1][1]:g=lin([(b,a) for a,b in p]);p=[(g(top),top)]+[x for x in p if x[1]>top]      # in a hollow ring the foot of the glass is hidden behind the rim
         P.append(body(o,p,GL,s=1.2,layer=1,views=SIDES,bias=5))
         if r and full[-1][1]-full[0][1]>4:P.append(clear(r-.2,full[:-1]))             # a high glass also shows in the turned views
