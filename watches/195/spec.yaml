@@ -1,0 +1,150 @@
+# Flieger Klassik 40 without name or date, hand-wound, tan strap with rivets. Case 40 mm = 146 units.
+# Both front photos and the back photo are tilted. They were straightened first: the front on the twelve hour bars, the back on its six screws.
+watch: 195
+mm: 3.65
+colours: {steel: '#b4b1ac', light: '#c9c7c3', bright: '#e2e1de', dark: '#85827e', deep: '#4b4a49', black: '#1f1e1f', wall: '#2b2a2b', lume: '#e4e7de', glow: '#e3e8d6', blue: '#174a78', blue_dark: '#0d2c4a', leather: '#a9682f', leather_edge: '#7c4820', lining: '#9c6331', stitch: '#3b2113', rivet: '#c8c8c8', plate: '#c9c4c4', recess: '#77706f', brass: '#cf9c4c', ruby: '#a8437f', engraved: '#3d3937'}
+case:
+  from: &all "stowa.de FL02-18 Klassik 40 0642 (upper half, very sharp) and fratellowatches.com 1702075255 and 1702075271 (whole watch, tilted), all straightened on the hour bars; heights from the tilt of 1702075255 and the listed 9 mm"
+  kind: lugs
+  fill: {top: steel, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-1.8, 2.5], [-.6, 4], [0, 6], [0, 19.6], [-.8, 20.2]]}
+  lug_gap: 73.4
+  lug_wall: 32
+  lug_inside: [[0, 37.2], [64, 37.2], [89.4, 36.7]]
+  lug_root: 34
+  lug_outside: [[34, 64.4], [40, 61], [46, 58.4], [53, 55.4], [60, 53], [68, 51], [77, 49.4], [85, 48], [89.4, 39.5]]
+  corner: 1
+  top: [[0, 20], [50, 20], [58, 18.4], [68, 14.6], [78, 9.8], [89.4, 3.6]]
+  below: [[0, 6], [50, 5.4], [60, 3], [70, .2], [80, -3], [86, -4.6], [89.4, -3]]
+  back: {r: 71.2, profile: [[-1, 0], [0, .8], [0, 6]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: *all
+  angle: 90
+  z: 14.5
+  shape: round
+  profile: [[70, 3], [75.2, 3], [75.4, 8.4], [76.6, 11], [79, 12.4], [81.4, 12.7], [83.8, 12], [85.8, 10.2], [86.8, 7.6]]
+  ridges: {count: 22, inner: 75.8, outer: 86, width: 1.5}
+  cap_ring: .72
+  fill: steel
+  cap: light
+band:
+  from: *all
+  kind: leather
+  joins: pins
+  start: 76
+  gap: 5.9
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 8
+  curve: [[76, 5], [78, 8.6], [82, 9.6], [90, 7], [100, .6], [112, -9], [125, -22], [142, -44]]
+  half: [[76, 36.3], [100, 36.2], [146, 35.4]]
+  grain: none
+  stitching: {inset: 5.8, start: 78.6, colour: stitch, width: 1.6, dash: 4 1.6, across: false}
+  studs: {at: [114.5], x: 16.8, width: 17.4, height: 17.4, corner: 8.7, fill: rivet, line: [ink, 1.2]}
+ring:
+  from: *all
+  layers:
+  - {r: 71.4, fill: bright, line: [ink, 1]}
+  - {r: 69.6, fill: dark, line: [deep, .6]}
+  - {r: 68, fill: wall, line: [ink, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: *all
+  layers:
+  - {r: 65.6, fill: black, line: [ink, .6]}
+  patterns: none
+track:
+  from: *all
+  circles:
+  - {r: 61.7, line: [lume, .5]}
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 54.8, to: 61.6, width: 1, fill: lume, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 48.4, to: 61.6, width: 2.1, fill: lume, line: none}
+markers:
+  from: *all
+  each: &n {shape: numeral, style: sans, at: 40.6, height: 10.7, width: 17.2, weight: bold, stroke: 0, facing: upright, fill: lume}
+  except:
+    12: {shape: points, points: [[-5.8, 35], [5.8, 35], [0, 45.2]], fill: lume, line: none}
+    1: none
+    3: {<<: *n, at: 42}
+    4: {<<: *n, at: 40.2}
+    8: {<<: *n, at: 41.2}
+    9: {<<: *n, at: 42.2}
+    10: none
+    11: none
+custom:
+- after: markers
+  z: dial
+  from: *all
+  items:
+  - {kind: shape, centre: [-4.7, -43.4], r: 1.45, fill: lume, line: none}
+  - {kind: shape, centre: [4.7, -43.4], r: 1.45, fill: lume, line: none}
+  - {kind: shape, centre: [20.3, -34.6], width: 2.2, height: 10.8, corner: .2, fill: lume, line: none}
+  - {kind: shape, centre: [-22.4, -34.6], width: 2.2, height: 10.8, corner: .2, fill: lume, line: none}
+  - {kind: shape, centre: [-17.3, -34.6], width: 2.2, height: 10.8, corner: .2, fill: lume, line: none}
+  - {kind: shape, centre: [-38.6, -20.2], width: 2.2, height: 10.7, corner: .2, fill: lume, line: none}
+  - {kind: text, text: '0', x: -32.4, y: -20.2, width: 8.2, height: 10.7, style: sans, weight: bold, fill: lume}
+hands:
+  from: *all
+  time: 10:08
+  seconds: 33
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[2, 1.6], [4, 1.6], [14.9, 4.1], [41.7, .1]], fill: blue, line: [blue_dark, .4], strip: {points: [[6.9, .9], [14.3, 2.8], [33, .1]], fill: glow}}
+  minute: {shape: points, curved: false, points: [[2, 1.5], [4, 1.5], [21.4, 3.2], [61.2, .1]], fill: blue, line: [blue_dark, .4], strip: {points: [[6.4, .2], [21.4, 1.9], [46.9, .1]], fill: glow}}
+  second: {shape: points, curved: false, points: [[-30, .1], [-24.8, 2.5], [-19.4, .7], [-3, .7], [3.4, .8]], fill: blue, line: [blue_dark, .3], strip: {points: [[2.6, .8], [60.8, .65]], fill: lume}}
+  hub:
+  - {r: 4.6, fill: blue, line: [blue_dark, .6]}
+  - {r: 3.2, fill: blue, line: [blue_dark, .5]}
+  - {r: 1, fill: bright, line: [ink, .4]}
+heights:
+  from: *all
+  # 1702075255: the ring is a wall of its own, about 10 units high, that stands on the case at the height of the lugs
+  ring: {r: 71.4, profile: [[0, 20.2], [0, 30.6], [-1.2, 32], [-1.8, 32.2]], teeth: none, fill: light, cap: light, face: 32.2}
+  dial: 24
+  glass: {r: 68, profile: [[0, 32.2], [-5, 32.7], [-20, 33.2], [-40, 33.4]]}
+back:
+  from: fratellowatches.com 1702075308 (the drawn watch, straightened on the six screws)
+  strap: {fold: 20, stitching: stitch}
+  items:
+  - {kind: shape, r: 71.2, fill: steel, line: [ink, 1.3]}
+  - {kind: around, r: 53.8, a0: 347.6, a1: 372.4, height: 2.4, fill: engraved}
+  - {kind: around, text: HANDAUFZUG, r: 54, a0: 39, a1: 78.5, height: 4.2, style: sans, weight: normal, facing: out, fill: engraved}
+  - {kind: around, text: 5 ATM, r: 54, a0: 128.4, a1: 111.4, height: 4.2, style: sans, weight: normal, facing: in, fill: engraved}
+  - {kind: around, text: MADE IN GERMANY, r: 54.4, a0: 207.4, a1: 152.6, height: 4.2, style: sans, weight: normal, facing: in, fill: engraved}
+  - {kind: around, text: EDELSTAHL, r: 54.4, a0: 257.2, a1: 225, height: 4.2, style: sans, weight: normal, facing: in, fill: engraved}
+  - {kind: around, text: SAPHIRGLAS, r: 54, a0: 282.6, a1: 319.6, height: 4.2, style: sans, weight: normal, facing: out, fill: engraved}
+  - {kind: screws, size: 3.2, fill: light, slot: ink, at: [[0, -63.9, 92], [55.3, -32, 150], [55.3, 32, 155], [0, 63.9, 90], [-55.3, 32, 130], [-55.3, -32, 20]]}
+  - {kind: shape, r: 48.2, fill: deep, line: [ink, 1]}
+  - {kind: shape, r: 45, fill: recess, line: [ink, .8]}
+  - {kind: shape, points: [[-37, -23], [-24, -34], [-21, -27], [-22, -12], [-13, -6], [-13, 14], [-26, 20], [-34, 26], [-41, 14], [-42, -6]], fill: plate, line: [deep, .8]}
+  - {kind: wheel, centre: [-.5, 0], r: 11.4, fill: brass, line: [ink, .5], teeth: 56, hub: 3}
+  - {kind: balance, centre: [-1, -23], r: 17.6, width: 1.7, fill: brass, turn: 20}
+  - {kind: shape, points: [[8.5, -14], [14, -29], [22, -36], [33, -28], [41, -15], [42.4, 4], [38, 20], [30, 31], [20.6, 38.6], [13, 29], [5, 21], [1.5, 13], [-3.6, 3], [2, -4]], fill: plate, line: [deep, .9]}
+  - {kind: shape, points: [[-29, -20], [-9, -30], [5, -29], [7, -19], [-3, -14.4], [-27, -15.4]], fill: plate, line: [deep, .8]}
+  - {kind: shape, centre: [-1, -23], r: 7.8, fill: light, line: [ink, .8]}
+  - {kind: shape, centre: [-1, -23], r: 4.6, fill: steel, line: [deep, .7]}
+  - {kind: wheel, centre: [-25.6, 3.4], r: 12, fill: light, line: [ink, .8], teeth: 34, hub: 8.6}
+  - {kind: wheel, centre: [-10.6, 22], r: 14, fill: light, line: [ink, .8], teeth: 40, hub: 10.4}
+  - {kind: line, through: [[-32, 29], [-24, 38], [-12, 43], [2, 42.6]], curved: true, colour: light, width: 2}
+  - {kind: screws, size: 3.8, fill: blue, slot: bright, at: [[-25.6, 3.4, 170], [-10.6, 22, 160]]}
+  - {kind: screws, size: 3.2, fill: blue, slot: bright, at: [[38, -18.4, 125], [-37.8, 22.4, 70]]}
+  - {kind: screws, size: 2.5, fill: blue, slot: bright, at: [[-29.4, -22, 95], [-27.6, -14, 95], [8, -23.6, 40], [25.5, -21.2, 105], [29.6, 18, 95], [9.6, 37.6, 160], [-34.4, 13.6, 100]]}
+  - {kind: jewels, r: 1.5, fill: ruby, rim: brass, at: [[-1, -23], [0, 1], [10, 9.6], [15, 22.6], [11, -6.4]]}
+  - {kind: bar, x: 20.2, y: 1.2, width: 27, height: 3.2, fill: brass}
+  - {kind: shape, centre: [-16.8, -114.5], r: 8.7, fill: rivet, line: [ink, 1.1]}
+  - {kind: shape, centre: [-16.8, -114.5], r: 5.6, fill: deep, line: [ink, 0.8]}
+  - {kind: shape, centre: [-16.8, -114.5], r: 3.2, fill: ink, line: [ink, 0.5]}
+  - {kind: shape, centre: [16.8, -114.5], r: 8.7, fill: rivet, line: [ink, 1.1]}
+  - {kind: shape, centre: [16.8, -114.5], r: 5.6, fill: deep, line: [ink, 0.8]}
+  - {kind: shape, centre: [16.8, -114.5], r: 3.2, fill: ink, line: [ink, 0.5]}
+  - {kind: shape, centre: [-16.8, 114.5], r: 8.7, fill: rivet, line: [ink, 1.1]}
+  - {kind: shape, centre: [-16.8, 114.5], r: 5.6, fill: deep, line: [ink, 0.8]}
+  - {kind: shape, centre: [-16.8, 114.5], r: 3.2, fill: ink, line: [ink, 0.5]}
+  - {kind: shape, centre: [16.8, 114.5], r: 8.7, fill: rivet, line: [ink, 1.1]}
+  - {kind: shape, centre: [16.8, 114.5], r: 5.6, fill: deep, line: [ink, 0.8]}
+  - {kind: shape, centre: [16.8, 114.5], r: 3.2, fill: ink, line: [ink, 0.5]}

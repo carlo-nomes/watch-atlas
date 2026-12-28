@@ -1,0 +1,132 @@
+# Certina DS, first type, 1960s: steel, date, five-row bracelet. Case 36 mm = 146 units.
+# Front measured on Temppus' photo (7.3 pixels per unit in the width). It is taken from slightly below, so heights in the picture are averaged between top and bottom.
+watch: 179
+mm: 4.056
+colours: {steel: '#c7c4c1', light: '#dcdad7', bright: '#f3f1ee', dark: '#8e8b88', deep: '#55524f', groove: '#3a3836', rehaut: '#b5b0ac', dial: '#dcd7d2', dial_edge: '#cbc5bf', marker: '#e8e4de', marker_line: '#6d6761', black: '#1e1c1b', print: '#2b2725', cream: '#ddd6bd', band: '#c9c5c1', band_light: '#dad7d3', band_edge: '#a5a19d', back: '#b9b6b4', petal: '#aeabaa', petal_line: '#85817f', medal: '#7f7b7a', relief: '#c9c6c4'}
+case:
+  from: &f "temppus.com photo F4073919 (front photo of the drawn watch, 7.3 pixels per unit); lug tips checked on temppus.com photo A52F3666 (same case)"
+  kind: flanks
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.8]
+  curved: true
+  sides: [[0, 73], [11, 72.3], [20, 70.7], [28, 68.6], [42.3, 63.6], [56.4, 58.1], [68.6, 53.2], [80, 48.9], [86.4, 45.6], [91.2, 39.6]]
+  lug_gap: 73.6
+  lug_root: 50
+  tip_width: 76
+  top: [[0, 26], [50, 26], [66, 24.4], [74, 22.4], [84, 17.8], [91.2, 13]]
+  below: [[0, 8], [38, 8], [56, 6.6], [72, 3], [84, -1.4], [91.2, -4]]
+  middle: {r: 71, low: 8, high: 26}
+  back: {r: 62.4, profile: [[-4, 0], [-1.4, .8], [0, 2.6], [0, 9]], fill: light}
+  facets:
+  - {points: [[88.4, 38], [76, 39.8], [62, 43]], line: [bright, 1.4]}
+  studs: none
+crowns:
+- from: "temppus.com photos F4073919 and A52F3666 (front); height estimated from temppus.com photo CB0F59C0"
+  angle: 90
+  z: 16.4
+  shape: round
+  profile: [[70, 8.6], [74, 8.6], [74.2, 10.8], [82.4, 10.8], [82.8, 10.6]]
+  ridges: {count: 28, inner: 74.2, outer: 81.4, width: .9}
+  cap_ring: .74
+  fill: steel
+  cap: light
+band:
+  from: "temppus.com photo F4073919 (columns and steps); length of the links from temppus.com photos CB0F59C0 and 41C352B6; the bend is an estimate"
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: band, edge: band_edge, lining: none}
+  line: [ink, 1.5]
+  thickness: 9
+  curve: [[58, 22], [68, 21.6], [78, 18.6], [88, 12.6], [98, 5], [110, -6], [124, -20], [142, -41]]
+  half: [[58, 36], [88, 36], [88.01, 34], [98, 34], [98.01, 32.6], [108, 32.6], [108.01, 31.4], [118, 31.4], [118.01, 30.2], [128, 30.2], [128.01, 29.2], [138, 29.2], [138.01, 28.2], [150, 28.2]]
+  steps: [[138, 148, 28.2], [128, 138, 29.2], [118, 128, 30.2], [108, 118, 31.4], [98, 108, 32.6], [88, 98, 34]]
+  rows:
+  - {x0: -15.6, x1: 15.6, d0: 88, d1: 148, joints: none, mirror: false, fill: groove, line: [ink, 1]}
+  - {x0: -5, x1: 5, mirror: false, links: [[88, 97.6], [98, 107.6], [108, 117.6], [118, 127.6], [128, 137.6], [138, 146]], corner: 1.2, fill: band_light, line: [ink, .9]}
+  - {x0: 5.4, x1: 15.4, mirror: true, links: [[89.8, 92.6], [93, 102.6], [103, 112.6], [113, 122.6], [123, 132.6], [133, 142.6], [143, 146]], corner: 1.2, fill: band_light, line: [ink, .9]}
+  - {x0: -36, x1: 36, d0: 60, d1: 88, joints: none, mirror: false, fill: band_light, line: [ink, 1.5]}
+  joints: none
+  studs: none
+  rivets: none
+ring:
+  from: *f
+  layers:
+  - {r: 71.2, fill: light, line: [ink, 1.2]}
+  - {r: 68.4, fill: bright, line: none}
+  - {r: 65.6, fill: steel, line: none}
+  - {r: 63.8, fill: groove, line: none}
+  - {r: 62.8, fill: bright, line: [deep, .4]}
+  - {r: 60.6, fill: rehaut, line: [dark, .5]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: *f
+  layers:
+  - {r: 57.6, fill: dial, fade: dial_edge, line: [deep, .8]}
+  patterns: none
+track: {from: *f, circles: none, marks: none}
+markers:
+  from: *f
+  each: {shape: bar, ends: square, from: 42.8, to: 55.6, width: 4.4, fill: marker, line: [marker_line, .6]}
+  except:
+    3: none
+    12: none        # raised numerals with a dark outline: drawn under custom
+    6: none
+    9: none
+windows:
+  from: *f
+  list:
+  - {shows: date, centre: [46, 0], turn: 0, shape: rectangle, width: 13.6, height: 9.8, corner: .3, fill: cream, line: [ink, .6], frame: none, text: [{value: 25, height: 6.2, width: 9, style: sans, weight: normal, fill: black}]}
+lettering:
+  from: *f
+  lines:
+  - {kind: bar, x: 0, y: -21, width: 25, height: 2.8, fill: print}
+  - {kind: text, text: automatic, x: 0, y: -16.2, width: 22, height: 3.2, style: sans, weight: normal, fill: print}
+  - {kind: bar, x: 0, y: 27.6, width: 13.4, height: 3, fill: print}
+hands:
+  from: *f
+  time: 10:08
+  seconds: 37
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-11, 2.05], [33.4, 2.05]], fill: marker, line: [ink, .6], strip: {points: [[15, .85], [32.6, .85]], fill: black}}
+  minute: {shape: points, curved: false, points: [[-11, 1.5], [48.6, 1.5]], fill: marker, line: [ink, .6], strip: {points: [[23, .65], [47.8, .65]], fill: black}}
+  second: {shape: points, curved: false, points: [[-16, .8], [-4, .7], [0, .5], [47.6, .35]], fill: light, line: [deep, .35]}
+  hub:
+  - {r: 3.8, fill: light, line: [ink, .6]}
+  - {r: 1.7, fill: marker, line: [deep, .5]}
+  - {r: .5, fill: ink, line: none}
+heights:
+  from: temppus.com photo CB0F59C0 (tilted, drawn watch) and 11 mm in all
+  ring: {r: 71.2, profile: [[0, 22], [0, 27.4], [-2.6, 31], [-7.4, 34]], teeth: none, fill: light, cap: light, face: 34}
+  dial: 32.6
+  glass: {r: 63.8, profile: [[0, 34], [-.6, 37.4], [-3, 40.6], [-10, 43], [-24, 44.4], [-40, 44.8]]}
+custom:
+- {after: band, z: band, from: "temppus.com photo F4073919 (four lines pressed into each end piece)", svg: '<path d="M84.4 78V52M84.4 202V228M94.8 78V52M94.8 202V228M105.2 78V52M105.2 202V228M115.6 78V52M115.6 202V228" fill="none" stroke="#6d6863" stroke-width="1"/>'}
+- {after: markers, z: dial, from: *f, svg: '<path d="M122.30 101.38L126.90 93.41M138.62 117.70L146.59 113.10M138.62 162.30L146.59 166.90M122.30 178.62L126.90 186.59M77.70 178.62L73.10 186.59M61.38 162.30L53.41 166.90M61.38 117.70L53.41 113.10M77.70 101.38L73.10 93.41" fill="none" stroke="#fbfaf8" stroke-width="1.7"/><circle cx="100" cy="107.6" r="4.3" fill="#e8e4de" stroke="#6d6761" stroke-width=".8"/><path d="M95.6 85V96.4 M98.6 88.2C98.7 83.8 105.2 83.8 105.2 88C105.2 90.6 101 93.6 98.7 96.3H105.4 M103.6 184.4C98.6 183.6 96.2 188 96.2 192.2M96.2 192.2A3.7 3.6 0 1 0 103.6 192.2A3.7 3.6 0 1 0 96.2 192.2Z M46.6 145.7C51.6 146.5 54 142 54 137.9M54 137.9A3.7 3.6 0 1 0 46.6 137.9A3.7 3.6 0 1 0 54 137.9Z" fill="none" stroke="#6d6761" stroke-width="2.5" stroke-linejoin="round"/><path d="M95.6 85V96.4 M98.6 88.2C98.7 83.8 105.2 83.8 105.2 88C105.2 90.6 101 93.6 98.7 96.3H105.4 M103.6 184.4C98.6 183.6 96.2 188 96.2 192.2M96.2 192.2A3.7 3.6 0 1 0 103.6 192.2A3.7 3.6 0 1 0 96.2 192.2Z M46.6 145.7C51.6 146.5 54 142 54 137.9M54 137.9A3.7 3.6 0 1 0 46.6 137.9A3.7 3.6 0 1 0 54 137.9Z" fill="none" stroke="#f0ede8" stroke-width="1.4" stroke-linejoin="round"/><path d="M136 131.7H156V148.3H136Z" fill="#e8e4de" stroke="#6d6761" stroke-width=".8"/><path d="M136 131.7L139.2 135.1M156 131.7L152.8 135.1M156 148.3L152.8 144.9M136 148.3L139.2 144.9" stroke="#6d6761" stroke-width=".6"/>'}
+back:
+  from: watchpool24.com photo 94268999 (tilted, the same turtle back on the dive version 5601-113); size of the back from temppus.com photo 41C352B6
+  items:
+  - {kind: shape, points: [[-36.4, -60.5], [-34.2, -61.7], [-32.1, -62.9], [-29.8, -64.0], [-27.6, -65.0], [-25.3, -65.9], [-23.0, -66.8], [-20.6, -67.5], [-18.3, -68.2], [-15.9, -68.8], [-13.5, -69.3], [-11.0, -69.7], [-8.6, -70.1], [-6.2, -70.3], [-3.7, -70.5], [-1.2, -70.6], [1.2, -70.6], [3.7, -70.5], [6.2, -70.3], [8.6, -70.1], [11.0, -69.7], [13.5, -69.3], [15.9, -68.8], [18.3, -68.2], [20.6, -67.5], [23.0, -66.8], [25.3, -65.9], [27.6, -65.0], [29.8, -64.0], [32.1, -62.9], [34.2, -61.7], [36.4, -60.5], [36.4, -48.0], [-36.4, -48.0]], fill: steel, line: [ink, 1.2]}
+  - {kind: shape, points: [[-36.4, 60.5], [-34.2, 61.7], [-32.1, 62.9], [-29.8, 64.0], [-27.6, 65.0], [-25.3, 65.9], [-23.0, 66.8], [-20.6, 67.5], [-18.3, 68.2], [-15.9, 68.8], [-13.5, 69.3], [-11.0, 69.7], [-8.6, 70.1], [-6.2, 70.3], [-3.7, 70.5], [-1.2, 70.6], [1.2, 70.6], [3.7, 70.5], [6.2, 70.3], [8.6, 70.1], [11.0, 69.7], [13.5, 69.3], [15.9, 68.8], [18.3, 68.2], [20.6, 67.5], [23.0, 66.8], [25.3, 65.9], [27.6, 65.0], [29.8, 64.0], [32.1, 62.9], [34.2, 61.7], [36.4, 60.5], [36.4, 48.0], [-36.4, 48.0]], fill: steel, line: [ink, 1.2]}
+  - {kind: shape, r: 62.4, fill: light, line: [ink, 1.5]}
+  - {kind: notches, count: 6, first: 0, at: 56.6, width: 7.6, height: 9, fill: deep, line: [ink, .9]}
+  - {kind: shape, r: 50.4, fill: back, line: [ink, 1]}
+  - {kind: shape, points: [[0.5, -27.0], [0.6, -44.0], [2.2, -47.6], [6.9, -48.8], [12.8, -47.9], [18.5, -45.7], [21.9, -42.3], [21.5, -38.4], [13.1, -23.6]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[13.9, -23.1], [22.5, -37.8], [25.6, -40.1], [30.4, -38.8], [35.1, -35.1], [38.8, -30.4], [40.1, -25.6], [37.8, -22.5], [23.1, -13.9]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[23.6, -13.1], [38.4, -21.5], [42.3, -21.9], [45.7, -18.5], [47.9, -12.8], [48.8, -6.9], [47.6, -2.2], [44.0, -0.6], [27.0, -0.5]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[27.0, 0.5], [44.0, 0.6], [47.6, 2.2], [48.8, 6.9], [47.9, 12.8], [45.7, 18.5], [42.3, 21.9], [38.4, 21.5], [23.6, 13.1]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[23.1, 13.9], [37.8, 22.5], [40.1, 25.6], [38.8, 30.4], [35.1, 35.1], [30.4, 38.8], [25.6, 40.1], [22.5, 37.8], [13.9, 23.1]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[13.1, 23.6], [21.5, 38.4], [21.9, 42.3], [18.5, 45.7], [12.8, 47.9], [6.9, 48.8], [2.2, 47.6], [0.6, 44.0], [0.5, 27.0]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[-0.5, 27.0], [-0.6, 44.0], [-2.2, 47.6], [-6.9, 48.8], [-12.8, 47.9], [-18.5, 45.7], [-21.9, 42.3], [-21.5, 38.4], [-13.1, 23.6]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[-13.9, 23.1], [-22.5, 37.8], [-25.6, 40.1], [-30.4, 38.8], [-35.1, 35.1], [-38.8, 30.4], [-40.1, 25.6], [-37.8, 22.5], [-23.1, 13.9]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[-23.6, 13.1], [-38.4, 21.5], [-42.3, 21.9], [-45.7, 18.5], [-47.9, 12.8], [-48.8, 6.9], [-47.6, 2.2], [-44.0, 0.6], [-27.0, 0.5]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[-27.0, -0.5], [-44.0, -0.6], [-47.6, -2.2], [-48.8, -6.9], [-47.9, -12.8], [-45.7, -18.5], [-42.3, -21.9], [-38.4, -21.5], [-23.6, -13.1]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[-23.1, -13.9], [-37.8, -22.5], [-40.1, -25.6], [-38.8, -30.4], [-35.1, -35.1], [-30.4, -38.8], [-25.6, -40.1], [-22.5, -37.8], [-13.9, -23.1]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, points: [[-13.1, -23.6], [-21.5, -38.4], [-21.9, -42.3], [-18.5, -45.7], [-12.8, -47.9], [-6.9, -48.8], [-2.2, -47.6], [-0.6, -44.0], [-0.5, -27.0]], fill: petal, line: [petal_line, .7]}
+  - {kind: shape, r: 26.6, fill: relief, line: [ink, 1]}
+  - {kind: shape, r: 24.2, fill: medal, line: [petal_line, .5]}
+  # the emblem is left out on purpose: only the round medal and one bar where the name stands
+  - {kind: bar, x: 0, y: 4, width: 36, height: 5.4, fill: relief}

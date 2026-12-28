@@ -1,6 +1,5 @@
 {
  "id": 195,
- "status": "page",
  "slug": "stowa-flieger-klassik",
  "brand": "Stowa",
  "model": "Flieger Klassik",
@@ -34,85 +33,130 @@
   {
    "name": "Case",
    "text": "Round brushed steel case, 40 mm wide.",
-   "at": null
+   "at": [
+    44,
+    96
+   ]
   },
   {
    "name": "Ring",
    "text": "A narrow, smooth, sloping steel rim without print.",
-   "at": null
+   "at": [
+    150.2,
+    190.2
+   ]
   },
   {
    "name": "Glass",
    "text": "Slightly domed sapphire.",
-   "at": null
+   "at": [
+    53.6,
+    186.4
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt black, without a name or any other text that shows at arm's length.",
-   "at": null
+   "at": [
+    122,
+    152
+   ]
   },
   {
    "name": "Minute track",
    "text": "Sixty white bars that hang inward from a thin white circle at the edge. Those at the hours are longer and thicker.",
-   "at": null
+   "at": [
+    146.3,
+    176
+   ]
   },
   {
    "name": "Hour numerals",
    "text": "Upright white numerals 1 to 11, plain and rounded. The 1 is a bare stroke and the 11 two strokes.",
-   "at": null
+   "at": [
+    142,
+    140
+   ]
   },
   {
    "name": "Triangle",
    "text": "A white triangle under the bar at 12, pointing up. A round dot sits left and right of its tip.",
-   "at": null
+   "at": [
+    100,
+    101
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Blue steel, narrow at the centre, widest a third of the way out, then a long point that touches the 10. Pale green-white fill.",
-   "at": null
+   "at": [
+    86,
+    130.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer. Its blue tip reaches the track.",
-   "at": null
+   "at": [
+    124,
+    120.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The long side is a thin white needle that reaches the track. The short tail is blue and ends in a small diamond.",
-   "at": null
+   "at": [
+    87,
+    180
+   ]
   },
   {
    "name": "Crown",
    "text": "A round crown at 3 with deep ribs, like a small onion, with a dull surface. No guards.",
-   "at": null
+   "at": [
+    181,
+    140
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long lugs with a broad brushed top. They grow out of the case in a wide curve and end square.",
-   "at": null
+   "at": [
+    142,
+    217
+   ]
   },
   {
    "name": "Band",
    "text": "Tan leather with dark brown stitching along the edges and one stitched line across, behind the rivets.",
-   "at": null
+   "at": [
+    100,
+    242
+   ]
   },
   {
    "name": "Rivets",
    "text": "Two round polished steel rivets side by side at each strap end.",
-   "at": null
+   "at": [
+    116.8,
+    254.5
+   ]
   },
   {
    "name": "Join",
    "text": "The strap folds around a pin between the lugs. A small dark gap stays between case and leather.",
-   "at": null
+   "at": [
+    100,
+    214.8
+   ]
   }
  ],
  "views": {
   "back": "A wide flat steel ring with six slotted screws and the words FLIEGER, HANDAUFZUG, 5 ATM, MADE IN GERMANY, EDELSTAHL and SAPHIRGLAS. A round window in the middle shows the hand-wound movement with blue screws. The rivets show as steel rings with a hole.",
-  "side": "A plain brushed wall with a thin sloping rim and long lugs that bend down. The round crown is set close to the wall. The maker can engrave Fl 23883 on the side opposite the crown.",
+  "side": "A low brushed wall with a smooth, slightly narrower ring standing on it, and long lugs that bend down. The round crown is set close to the wall. The maker can engrave Fl 23883 on the side opposite the crown.",
   "basis": {
    "back": "photo",
-   "side": "research"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -230,15 +274,18 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Fratello's photo of the drawn watch. The side is worked out from angled front photos and the listed thickness, as no side photo was found.",
+  "front": "Drawn on 28 December 2026 from the maker's sharp photo of the upper dial and two tilted photos of the whole watch at Fratello. All three were first straightened on the hour bars.",
+  "views": "Back from Fratello's photo of the drawn watch, straightened on its six screws. No side photo was found: the heights are worked out from the tilt of the front photo and the listed 9 mm.",
   "facts": "History from Stowa's own page, ownership also on Wikipedia. Movement, 42 hours and price in 2017 from Fratello. Sizes from Kibble Watches and Worn & Wound. Current price from Stowa's product page.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Stowa says the first watch of 1997 had a hand-wound Unitas movement and that 70 were made. Fratello says it was automatic. The maker is followed here.",
    "The name is now also written Flieger Classic.",
-   "The front photos are tilted. The closest is seen from the lower edge."
+   "No side photo of this watch was found. The heights in the side view, the bend of the lugs and the curve of the strap are estimates.",
+   "All front photos are tilted, so the length of the lugs follows the listed 49 mm and the place of the rivets is an average of the photos.",
+   "The stitched line across the strap lies just beyond the part of the strap that is drawn.",
+   "The word FLIEGER on the back is also the name of the model, so it is drawn as a bar, like the maker's name on the movement."
   ]
  }
 }

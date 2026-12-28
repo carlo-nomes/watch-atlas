@@ -1,6 +1,5 @@
 {
  "id": 137,
- "status": "page",
  "slug": "hermes-arceau",
  "brand": "Hermès",
  "model": "Arceau",
@@ -32,57 +31,90 @@
   {
    "name": "Case",
    "text": "Round steel case, 41 mm wide and fairly flat.",
-   "at": null
+   "at": [
+    48,
+    189
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth rounded steel ring, polished. Its inner edge drops in a thin step to the dial.",
-   "at": null
+   "at": [
+    165,
+    115
+   ]
   },
   {
    "name": "Loop",
    "text": "A rounded steel bar rises near 10 and near 2, bends inwards and disappears into the fold of the strap. It looks like the top of a stirrup and stands only a little above the case.",
-   "at": null
+   "at": [
+    52,
+    77
+   ]
   },
   {
    "name": "Lower side",
    "text": "There are no lugs at 6. The strap leaves from under the edge of the case.",
-   "at": null
+   "at": [
+    67,
+    205
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat clear sapphire.",
-   "at": null
+   "at": [
+    41,
+    117
+   ]
   },
   {
    "name": "Dial",
    "text": "Smooth and white, with a slight gloss.",
-   "at": null
+   "at": [
+    122,
+    157
+   ]
   },
   {
    "name": "Numerals",
    "text": "Twelve black Arabic numerals in a slanting script with thick and thin strokes. They follow the circle with their feet to the centre, so 5 and 7 stand almost upside down. Only the 6 stands upright.",
-   "at": null
+   "at": [
+    53,
+    117
+   ]
   },
   {
    "name": "Dotted circle",
    "text": "Sixty small black dots just inside the numerals. The dot at each hour is larger.",
-   "at": null
+   "at": [
+    59.5,
+    155.5
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name stands in capitals in the upper half, in a straight line, with PARIS below it. AUTOMATIC stands in thin script above the date. The name becomes a bar in a drawing. SWISS MADE is tiny at the lower edge.",
-   "at": null
+   "at": [
+    100,
+    112.3
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A slim blue leaf, narrow at both ends and widest in the middle. It ends just before the dotted circle.",
-   "at": null
+   "at": [
+    85,
+    130
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. Its tip reaches the numerals.",
-   "at": null
+   "at": [
+    124,
+    118
+   ]
   },
   {
    "name": "Seconds hand",
@@ -92,35 +124,50 @@
   {
    "name": "Hub",
    "text": "A round blue disc with a small pale centre where the hands meet.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Date",
    "text": "A small upright window at 6, inside the dotted circle. It has a thin black frame and a slanting black figure on white.",
-   "at": null
+   "at": [
+    100,
+    176
+   ]
   },
   {
    "name": "Crown",
    "text": "A small steel crown at 3 with fine ridges and a smooth domed end. No pushers.",
-   "at": null
+   "at": [
+    176,
+    140
+   ]
   },
   {
    "name": "Band",
    "text": "Smooth brown leather with pale stitching along both edges. It is about half as wide as the case.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Upper join",
    "text": "The upper part of the strap is folded over the steel bar, so a straight leather edge shows just above the case, between the two arms of the loop.",
-   "at": null
+   "at": [
+    100,
+    64
+   ]
   }
  ],
  "views": {
-  "back": "A flat brushed steel back held by five small slotted screws near its edge. A raised crest with an H in an oval sits in a round field in the middle, and AR4.810 and a number are engraved around it. The lower edge is cut straight where the strap starts. At the other end the steel loop holds the folded strap. From behind, the crown is on the left.",
+  "back": "A flat brushed steel back held by five small slotted screws near its edge. In the middle is a round field with a finely ribbed rim. On the real watch it holds the raised emblem of the maker, a crest with a carriage and an H in an oval. The drawing leaves the emblem out and shows a plain shield outline with a bar. AR4.810 and a number are engraved around the field. The lower edge is cut straight where the strap starts. At the other end the steel loop holds the folded strap. From behind, the crown is on the left.",
   "side": "A fairly thin case with a smooth, rounded polished wall. The ring runs into it without a step. At the top the loop starts low on the wall and curves away from the case. At the bottom the strap leaves from under the back. The crown is small, with a dome.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -241,16 +288,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and sides described from tilted 1stDibs photos of another AR4.810 with a white dial, on a blue strap.",
+  "front": "Drawn on 28 December 2026 from a straight photo of the same reference (Collector Square 421035) and compared with it. The steel loop after a second straight photo (watch-spare.com), where it shows better.",
+  "views": "Back after one tilted photo of a white AR4.810 at 1stDibs, with a plain shield outline in place of the crest. Heights worked out from four tilted photos.",
   "facts": "Size, date and dial from Collector Square. Movement from WatchSpare and Lepage. History from WorldTempus, SJX and Watchonista. Prices from WatchSpare and Royal Jewelers.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The drawn version is a later one. The first Arceau of 1978 was gold-plated with a steel loop.",
    "Sellers disagree on the size: 38, 40, 41, 41.5 or 43 mm for the same reference.",
    "No thickness and no straight back or side photo were found.",
-   "The strap may have been replaced."
+   "The strap may have been replaced.",
+   "No straight side photo was found, and no published thickness was used. The heights in the side view are estimates.",
+   "A number under the round field on the back is partly hidden in the photo, so it is drawn as a bar.",
+   "The hands are drawn at 10:08, so that the 2 stays free. In the photo the minute hand lies over it."
   ]
  }
 }

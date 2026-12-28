@@ -1,0 +1,141 @@
+# Damasko DA36 in plain blasted steel, black dial, day and date, black strap with white stitching. Case 40 mm = 146 units.
+# Front and back measured on straight photos, heights worked out from the photo of the crown side at about 45 degrees and the listed 12.2 mm.
+watch: 197
+mm: 3.65
+colours: {steel: '#a6a6a4', light: '#bfbfbd', wall: '#949492', bright: '#d3d3d1', dark: '#7f7f7d', deep: '#4d4d4c', black: '#1a1a1c', rehaut: '#3a3b3d', white: '#f4f4f4', lume: '#eef0ea', yellow: '#d6eb28', hub: '#2c2c2e', window: '#101012', leather: '#1f1f20', leather_edge: '#151516', lining: '#2c2b2a', stitch: '#ededed', engraved: '#4a4b4d'}
+case:
+  from: &all "longislandwatch.com photo apiti7b3n (straight front, 2.6 pixels per unit); heights from seriouswatches.com PRE1731-3 (crown side at about 45 degrees) and the listed 12.2 mm"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-3, 5.6], [-.8, 7.4], [0, 9.6], [0, 29.4], [-.6, 30]]}
+  lug_gap: 73.8
+  lug_wall: 38
+  lug_inside: [[0, 36.9], [87.5, 36.9]]
+  lug_root: 34
+  lug_outside: [[34, 64.2], [40, 61.2], [47, 58], [58, 52.8], [68, 48.8], [77, 45.7], [84.6, 43.4], [87.5, 38.4]]
+  corner: .8
+  top: [[0, 29], [46, 29], [54, 27], [64, 22.6], [76, 16], [87.5, 8.6]]
+  below: [[0, 8], [44, 7.4], [56, 4], [68, .4], [80, -2.4], [87.5, -3]]
+  back: {r: 69.3, profile: [[-7, 0], [-1.4, 1.2], [0, 3], [0, 7]], fill: light}
+  facets: none
+  studs: none
+guards:
+- &g {points: [[60, -38], [69.4, -25.8], [74, -21.8], [81.3, -17], [81.3, -11.2], [80, -9.9], [70, -9.9]], low: 8.4, high: 26.6, fill: steel, line: [ink, 1.7]}
+- {<<: *g, points: [[60, 38], [69.4, 25.8], [74, 21.8], [81.3, 17], [81.3, 11.2], [80, 9.9], [70, 9.9]]}
+crowns:
+- from: *all
+  angle: 90
+  z: 17.6
+  shape: round
+  profile: [[70, 9.4], [81.8, 9.4], [82, 11.2], [90, 11.4], [91.4, 9.8]]
+  ridges: {count: 20, inner: 74.8, outer: 90.4, width: 1.5}
+  cap_ring: .8
+  fill: steel
+  cap: light
+band:
+  from: *all
+  kind: leather
+  joins: pins
+  start: 72.4
+  gap: 2.5
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 8
+  curve: [[72.4, 6], [74.4, 9.6], [79, 11.6], [88, 9.6], [98, 4], [112, -7], [125, -21], [142, -43]]
+  half: [[72.4, 36.4], [87.8, 36.4], [88.4, 42.3], [110, 39.8], [146, 37]]
+  grain: none
+  stitching: {inset: 14.2, start: 95, colour: stitch, width: 1.4, dash: 4.8 2.6, across: false}
+  studs: none
+ring:
+  from: *all
+  layers:
+  - {r: 72.4, fill: steel, line: [ink, 1]}
+  - {r: 68, fill: light, line: [dark, .8]}
+  - {r: 62.6, fill: rehaut, line: [ink, 1.1]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: *all
+  layers:
+  - {r: 59.4, fill: black, line: [ink, .6]}
+  patterns: none
+track:
+  from: *all
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 53.6, to: 57.8, width: 1, fill: white, line: none}
+markers:
+  from: *all
+  each: {shape: bar, ends: square, from: 54.2, to: 58.2, width: 3.9, fill: lume, line: none}
+  except:
+    12: {shape: points, points: [[-7.4, 44], [7.4, 44], [0, 58.4]], fill: lume, line: none}
+lettering:
+  from: *all
+  lines:
+  - {kind: text, text: '1', x: 24.6, y: -39.4, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '2', x: 41.6, y: -21.8, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '3', x: 48.2, y: 0.2, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '4', x: 40.2, y: 23, width: 9.8, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '5', x: 24.6, y: 39.5, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '6', x: 0, y: 46.6, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '7', x: -23.2, y: 39.6, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '8', x: -39.7, y: 23.2, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '9', x: -47.7, y: 0.2, width: 9.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '10', x: -38.6, y: -22, width: 16.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: text, text: '11', x: -24.2, y: -39.4, width: 15.4, height: 12.6, style: sans, weight: bold, fill: white}
+  - {kind: bar, x: 26.4, y: -6, width: 23, height: 3, fill: white}
+  - {kind: around, text: Made in, r: 51.6, a0: 198, a1: 187, height: 2, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: Germany, r: 51.6, a0: 173, a1: 157, height: 2, style: sans, weight: normal, facing: in, fill: white}
+windows:
+  from: "longislandwatch.com photo apiti7b3n, width of two date figures from seriouswatches.com PRE1731-4"
+  list:
+  - {shows: day, centre: [20.4, 8.2], turn: 0, shape: rectangle, width: 19, height: 7, corner: 0, fill: window, line: none, frame: none, text: [{value: MON, height: 4.6, width: 17, style: sans, weight: bold, fill: white}]}
+  - {shows: date, centre: [36.6, 8.2], turn: 0, shape: rectangle, width: 10.4, height: 7, corner: 0, fill: window, line: none, frame: none, text: [{value: 25, height: 4.6, width: 7.4, style: sans, weight: bold, fill: white}]}
+custom:
+- after: lettering
+  z: dial
+  from: *all
+  items:
+  - {kind: line, through: [[0, -36.8], [0, -8]], colour: white, width: .9}
+  - {kind: line, through: [[0, 8], [0, 36.4]], colour: white, width: .9}
+  - {kind: line, through: [[-36.8, 0], [-8, 0]], colour: white, width: .9}
+  - {kind: line, through: [[8, 0], [36.8, 0]], colour: white, width: .9}
+  - {kind: shape, centre: [26.4, -11.8], width: 6, height: 6, corner: 1.4, fill: none, line: [white, .7]}
+hands:
+  from: *all
+  time: 10:08
+  seconds: 33
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[2, 1.2], [5, 1.4], [5.2, 1.8], [22.7, 4], [37.2, .1]], fill: hub, line: [ink, .4], strip: {points: [[5.2, 1.8], [22.7, 3.9], [37, .1]], fill: lume}}
+  minute: {shape: points, curved: false, points: [[2, 1.2], [5, 1.3], [5.2, 1.5], [35.2, 3.95], [56.2, .1]], fill: hub, line: [ink, .4], strip: {points: [[5.2, 1.5], [35.2, 3.85], [56, .1]], fill: lume}}
+  second: {shape: points, curved: false, points: [[-14.8, 1.3], [-3, 1], [3, 1.2]], fill: hub, line: [ink, .3], strip: {points: [[2.8, 1.3], [57.4, .6]], fill: yellow}}
+  hub:
+  - {r: 3.7, fill: hub, line: [ink, .5]}
+  - {r: 1, fill: deep, line: none}
+heights:
+  from: *all
+  ring: {r: 73, profile: [[-.6, 29.8], [0, 30.2], [0, 36.4], [-5, 43.6]], teeth: none, fill: light, cap: light, face: 43.6}
+  dial: 38
+  glass: {r: 62.6, profile: [[0, 43.6], [-1.4, 44.4]]}
+back:
+  from: seriouswatches.com PRE1731-2 (straight back photo, 4.86 pixels per unit)
+  strap: {fold: 15.4, stitching: none}
+  items:
+  - {kind: shape, points: [[-42.3, -88.3], [42.3, -88.3], [39.8, -110], [37.3, -142], [-37.3, -142], [-39.8, -110]], fill: lining, line: [ink, 1.8]}
+  - {kind: shape, points: [[-42.3, 88.3], [42.3, 88.3], [39.8, 110], [37.3, 142], [-37.3, 142], [-39.8, 110]], fill: lining, line: [ink, 1.8]}
+  - {kind: shape, r: 69.3, fill: light, line: [ink, 1.3]}
+  - {kind: shape, points: [[12.42, -67.57], [11.48, -63.68], [11.43, -62.24], [11.93, -60.88], [12.91, -59.82], [14.22, -59.22], [15.66, -59.16], [17.01, -59.66], [18.07, -60.64], [18.68, -61.95], [19.61, -65.84]], fill: dark, line: [ink, .8]}
+  - {kind: shape, points: [[64.72, -23.03], [60.89, -21.90], [59.61, -21.22], [58.69, -20.11], [58.26, -18.73], [58.39, -17.30], [59.06, -16.02], [60.17, -15.10], [61.55, -14.67], [62.99, -14.80], [66.83, -15.94]], fill: dark, line: [ink, .8]}
+  - {kind: shape, points: [[52.31, 44.54], [49.41, 41.78], [48.19, 41.01], [46.76, 40.77], [45.35, 41.09], [44.18, 41.92], [43.40, 43.14], [43.16, 44.56], [43.48, 45.97], [44.31, 47.15], [47.21, 49.91]], fill: dark, line: [ink, .8]}
+  - {kind: shape, points: [[-12.42, 67.57], [-11.48, 63.68], [-11.43, 62.24], [-11.93, 60.88], [-12.91, 59.82], [-14.22, 59.22], [-15.66, 59.16], [-17.01, 59.66], [-18.07, 60.64], [-18.68, 61.95], [-19.61, 65.84]], fill: dark, line: [ink, .8]}
+  - {kind: shape, points: [[-64.72, 23.03], [-60.89, 21.90], [-59.61, 21.22], [-58.69, 20.11], [-58.26, 18.73], [-58.39, 17.30], [-59.06, 16.02], [-60.17, 15.10], [-61.55, 14.67], [-62.99, 14.80], [-66.83, 15.94]], fill: dark, line: [ink, .8]}
+  - {kind: shape, points: [[-52.31, -44.54], [-49.41, -41.78], [-48.19, -41.01], [-46.76, -40.77], [-45.35, -41.09], [-44.18, -41.92], [-43.40, -43.14], [-43.16, -44.56], [-43.48, -45.97], [-44.31, -47.15], [-47.21, -49.91]], fill: dark, line: [ink, .8]}
+  - {kind: around, text: 'EDELSTAHL 60 HRC•NICKELFREI•STOSS-SICHER•(m) 100 mT•WD 10 BAR/100M', r: 53.4, a0: 345.6, a1: 649.6, height: 5, style: sans, weight: normal, facing: out, fill: engraved}
+  - {kind: around, text: SCHMIERSTOFFZELLE•SAPHIRGLAS, r: 45, a0: 50, a1: 220, height: 5, style: sans, weight: normal, facing: out, fill: engraved}
+  - {kind: around, text: MADE IN GERMANY, r: 37.4, a0: 81, a1: 188.4, height: 5, style: sans, weight: normal, facing: out, fill: engraved}
+  - {kind: around, r: 51.6, a0: 338.6, a1: 321.4, height: 2.6, fill: engraved}
+  - {kind: around, text: '1544', r: 51.6, a0: 316.4, a1: 298.4, height: 4.8, style: sans, weight: normal, facing: in, fill: engraved}
+  - {kind: shape, points: [[-31, -29.6], [-27, -33.6], [-17, -33.6], [-13, -29.6], [-13, -19.6], [-17, -15.600000000000001], [-27, -15.600000000000001], [-31, -19.6]], fill: none, line: [engraved, 1]}
+  - {kind: shape, points: [[-29.7, -28.8], [-26.2, -32.300000000000004], [-17.8, -32.300000000000004], [-14.3, -28.8], [-14.3, -20.400000000000002], [-17.8, -16.900000000000002], [-26.2, -16.900000000000002], [-29.7, -20.400000000000002]], fill: none, line: [engraved, .6]}

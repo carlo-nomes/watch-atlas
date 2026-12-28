@@ -1,6 +1,5 @@
 {
  "id": 197,
- "status": "page",
  "slug": "damasko-da36",
  "brand": "Damasko",
  "model": "DA36",
@@ -34,92 +33,146 @@
   {
    "name": "Case",
    "text": "Round case of hardened steel with an even, dull grey blasted surface, 40 mm wide.",
-   "at": null
+   "at": [
+    43.4,
+    96
+   ]
   },
   {
    "name": "Shoulders",
    "text": "On the right the case grows out into two sloping shoulders, one above and one below the crown.",
-   "at": null
+   "at": [
+    177.5,
+    122.5
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth steel rim that slopes outward. No print.",
-   "at": null
+   "at": [
+    149.7,
+    189.7
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat sapphire with a coating against reflections.",
-   "at": null
+   "at": [
+    56.9,
+    183.1
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt black.",
-   "at": null
+   "at": [
+    120,
+    160
+   ]
   },
   {
    "name": "Cross",
    "text": "Four thin white lines from near the centre towards 12, 3, 6 and 9. They stop before the numerals. The one to 3 runs between the name and the day.",
-   "at": null
+   "at": [
+    73,
+    140
+   ]
   },
   {
    "name": "Hour numerals",
    "text": "Bold upright white numerals 1 to 11. There is no 12.",
-   "at": null
+   "at": [
+    139.7,
+    163
+   ]
   },
   {
    "name": "Triangle",
    "text": "A plain white triangle at 12, pointing up, without dots.",
-   "at": null
+   "at": [
+    100,
+    91.5
+   ]
   },
   {
    "name": "Edge track",
-   "text": "Sixty white lines, with a square glowing block at each hour. The blocks sit outside the numerals.",
-   "at": null
+   "text": "Sixty white lines, with a square glowing block at each hour except 12, where the triangle stands. The blocks sit outside the numerals.",
+   "at": [
+    156.2,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "White, narrow at the centre, widest past the middle, then a point. It stops just inside the numerals. A short black stem joins it to the centre.",
-   "at": null
+   "at": [
+    81.2,
+    127.4
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. Its tip reaches the track.",
-   "at": null
+   "at": [
+    125,
+    116.4
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A straight, bright yellow needle up to the track, with a short black tail and a black hub.",
-   "at": null
+   "at": [
+    88,
+    177
+   ]
   },
   {
    "name": "Day and date",
    "text": "A row on the right just below the middle: three white letters for the day, then the date, both on black in the style of the dial.",
-   "at": null
+   "at": [
+    120.4,
+    148.2
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small white emblem and the maker's name above the right line, drawn as bars. Made in and Germany stand small beside the 6.",
-   "at": null
+   "at": [
+    126.4,
+    134
+   ]
   },
   {
    "name": "Crown",
    "text": "A steel crown with coarse ribs at 3, partly between the shoulders.",
-   "at": null
+   "at": [
+    187,
+    140
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four lugs that flow out of the case and bend down, each with a small drilled hole in its outer side.",
-   "at": null
+   "at": [
+    143.5,
+    211
+   ]
   },
   {
    "name": "Band",
    "text": "Black leather with white stitching that starts a little away from the case. The middle is padded.",
-   "at": null
+   "at": [
+    100,
+    240
+   ]
   },
   {
    "name": "Join",
    "text": "The strap sits on a pin between the lugs, with a small gap at the case.",
-   "at": null
+   "at": [
+    128,
+    210.5
+   ]
   }
  ],
  "views": {
@@ -127,7 +180,7 @@
   "side": "A thick, dull wall with the sloping rim as a separate step on top. The shoulders rise beside the ribbed crown, which has the emblem on its flat end. The lugs curve down and show a drilled hole near the tip.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -245,16 +298,18 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and crown side after photos of a used watch from 2014 at Serious Watches.",
+  "front": "Drawn on 28 December 2026 from the straight front photo at Long Island Watch. Made in Germany beside the 6 is placed after the turned photo there.",
+  "views": "Back from the straight photo of a used watch from 2014 at Serious Watches. The heights are worked out from their photo of the crown side at about 45 degrees and the listed 12.2 mm.",
   "facts": "Sizes and materials from Worn & Wound, checked against Long Island Watch. The history from two Worn & Wound articles and Wikipedia.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "No source with the first year was found. The list said 2004. A forum thread shows it was known in May 2006.",
    "The firm's start is given as 1989 by Worn & Wound and as 1994 by Wikipedia, so the story names no year.",
    "Several shops list it as sold out, so it may no longer be made.",
-   "No fully straight side photo was found."
+   "No fully straight side photo was found, so the heights in the side view and the bend of the lugs are estimates.",
+   "The back carries the words of the watch sold by Serious Watches, with its own number 1544. The model name in front of the number is drawn as a bar, and the emblem only as its eight-sided outline.",
+   "The padding in the middle of the strap and the second, black line of stitching are not drawn."
   ]
  }
 }

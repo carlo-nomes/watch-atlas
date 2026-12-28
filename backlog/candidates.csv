@@ -27,7 +27,7 @@ id,batch,maker,model,year,type,why,status
 126,2,Piaget,Altiplano,1957,dress,Ultra-thin 9P,live
 127,2,Bulgari,Bulgari Bulgari,1977,dress,Name engraved round the ring,live
 128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,live
-129,2,Timex,Marlin,1960,dress,Hand-wound reissue hero,page
+129,2,Timex,Marlin,1960,dress,Hand-wound reissue hero,live
 130,2,F.P. Journe,Tourbillon Souverain,1999,high-watchmaking,First wristwatch with remontoir tourbillon,page
 131,2,Sinn,103,1960,chronograph,Pilot chronograph,live
 132,2,Girard-Perregaux,Tourbillon with Three Gold Bridges,1991,high-watchmaking,Arrow bridges on the dial side,page
@@ -35,7 +35,7 @@ id,batch,maker,model,year,type,why,status
 134,2,Ulysse Nardin,Marine Chronometer 1846,1996,luxury-sport,Deck chronometer look,page
 135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,page
 136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,live
-137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",page
+137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",live
 138,2,MB&F,HM1,2007,high-watchmaking,Figure-eight case,page
 139,2,Richard Mille,RM 011 Felipe Massa,2007,chronograph,Flyback with big date,page
 140,2,Universal Genève,Compax Nina Rindt,1964,chronograph,Panda worn in the paddock,live
@@ -77,7 +77,7 @@ id,batch,maker,model,year,type,why,status
 176,4,Squale,1521,1970,dive,500 m with crown at 4,page
 177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,page
 178,4,Glycine,Airman,1953,pilot-field,24-hour dial for pilots,live
-179,4,Certina,DS,1959,everyday,Double security suspension,page
+179,4,Certina,DS,1959,everyday,Double security suspension,live
 180,4,Mido,Multifort,1934,everyday,Early waterproof automatic,page
 181,4,Zodiac,Super Sea Wolf,1970,dive,Cushion,page
 182,4,Doxa,SUB 200 T.Graph,1969,chronograph,Dive chronograph,live
@@ -93,9 +93,9 @@ id,batch,maker,model,year,type,why,status
 192,4,Tutima,Military Chronograph 798,1985,chronograph,NATO issue,page
 193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",page
 194,4,Laco,B-Uhr Type A,1940,pilot-field,55 mm observer,page
-195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,page
+195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,live
 196,4,Junghans,Meister,1936,dress,Domed classic,live
-197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,page
+197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,live
 198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,page
 199,4,Braun,AW 10,1989,everyday,Dietrich Lubs design,page
 200,4,Porsche Design,Chronograph 1 1972,2022,chronograph,All black reissue,page

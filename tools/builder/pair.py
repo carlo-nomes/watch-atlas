@@ -3,7 +3,7 @@
 python3 tools/builder/pair.py NNN pairs.json out.jpg
 pairs.json, written by whoever drew the watch (sizes in photo pixels; `width` is the case without crown, `units` the same width in the drawing):
 {"units": 146, "front": {"photo": "/path.jpg", "x": 512, "y": 498, "width": 640, "turn": 0},
- "back": {... x and y are the middle of the case ...}, "side": ["/path.jpg", ...]}"""
+ "back": {... x and y are the middle of the case ...}, "side": ["/path.jpg", ...], "turned": "/path of an angled photo that shows the crown side.jpg"}"""
 import base64,json,os,sys
 from io import BytesIO
 from PIL import Image,ImageDraw
@@ -30,6 +30,9 @@ with sync_playwright() as p:
         for f in P['side'][:1]:
             im=Image.open(f if isinstance(f,str) else f['photo']).convert('RGB');im.thumbnail((S,S));L.append(im)
         rows.append(L+[draw('sheet.svg',0,0,420,400,S)])
+    if P.get('turned'):                       # angled photo next to both turned views (they are turned to show the crown side)
+        t=P['turned'];im=Image.open(t if isinstance(t,str) else t['photo']).convert('RGB');im.thumbnail((S,S))
+        rows.append([im,draw('sheet.svg',30,560,290,290,S),draw('sheet.svg',340,560,290,290,S)])
     b.close()
 # two rows of pairs: front and dial above, back and sides below
 W=S*4;H=[max(i.height for r in rows[k:k+2] for i in r) for k in range(0,len(rows),2)];o=Image.new('RGB',(W,sum(H)+8*len(H)),'#ff00ff');y=0

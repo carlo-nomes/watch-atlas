@@ -1,6 +1,5 @@
 {
  "id": 179,
- "status": "page",
  "slug": "certina-ds",
  "brand": "Certina",
  "model": "DS",
@@ -32,85 +31,130 @@
   {
    "name": "Case",
    "text": "Round steel case of 36 mm, 11 mm thick, with polished sides. It is widest in the middle, where the crown sits, and runs in a smooth curve into the lugs.",
-   "at": null
+   "at": [
+    28.6,
+    150
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four wide steel lugs with a flat bevelled top and a sharp edge along the inside. They lean inwards and end in a slanted cut. Small holes for the pins show in their sides.",
-   "at": null
+   "at": [
+    52,
+    68
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth polished steel ring, fairly wide, that slopes gently up to the glass.",
-   "at": null
+   "at": [
+    165,
+    115
+   ]
   },
   {
    "name": "Glass",
    "text": "A domed plastic glass with a polished inner edge that shows as a bright line.",
-   "at": null
+   "at": [
+    38.6,
+    127
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver-coloured with a soft shine, slightly bowl-shaped towards the edge. It has no printed minute scale.",
-   "at": null
+   "at": [
+    121,
+    160
+   ]
   },
   {
    "name": "Numerals",
    "text": "Raised steel 12, 6 and 9 in a plain upright style.",
-   "at": null
+   "at": [
+    50.3,
+    139
+   ]
   },
   {
    "name": "Bars",
    "text": "Eight thick raised steel bars at 1, 2, 4, 5, 7, 8, 10 and 11. Each has sloping sides that catch the light.",
-   "at": null
+   "at": [
+    56.8,
+    115
+   ]
   },
   {
    "name": "Emblem and lettering",
-   "text": "A small raised round emblem stands under 12. A bar stands for the maker name, with automatic in small letters under it. DS is printed in thin black lines halfway between the centre and 6.",
-   "at": null
+   "text": "A small raised round emblem stands under 12. A bar stands for the maker name, with automatic in small letters under it. DS is printed in thin black lines halfway between the centre and 6. In the drawing a second bar stands for those letters.",
+   "at": [
+    100,
+    119
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A straight steel bar with a square end and a black strip along its outer half. It reaches about halfway to the edge and has a short square tail.",
-   "at": null
+   "at": [
+    82.5,
+    127.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, thinner and longer. It reaches the middle of the bars.",
-   "at": null
+   "at": [
+    127,
+    115.4
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin straight steel needle with a short, slightly thicker tail.",
-   "at": null
+   "at": [
+    77,
+    165.5
+   ]
   },
   {
    "name": "Date",
    "text": "A cream window at 3 with a black number. A wide raised steel frame with sloping sides surrounds it.",
-   "at": null
+   "at": [
+    146,
+    140
+   ]
   },
   {
    "name": "Crown",
    "text": "A medium-sized ridged steel crown at 3 with the round emblem on its end. It has no guards.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Bracelet",
    "text": "Steel with five rows of small links: two wider outer rows and three narrow inner rows, set in steps like bricks.",
-   "at": null
+   "at": [
+    100,
+    27
+   ]
   },
   {
    "name": "Join",
-   "text": "Solid-looking curved end pieces fill the space between the lugs. Three upright lines are pressed into each of them.",
-   "at": null
+   "text": "Solid-looking curved end pieces fill the space between the lugs. Four upright lines are pressed into each of them.",
+   "at": [
+    121,
+    62
+   ]
   }
  ],
  "views": {
-  "back": "A round screw-down steel back. In the middle sits a small round medal with a raised turtle and the words CERTINA DS across its shell. Twelve soft, wide waves spread from it like the petals of a flower. A smooth polished rim follows, with six rectangular slots for the key. From behind, the crown is on the left.",
+  "back": "A round screw-down steel back. In the middle sits a small round medal. On the real watch it carries the raised emblem of the maker, a turtle with the words CERTINA DS across its shell. The drawing leaves the turtle out and shows only the round outline of the medal, with a bar where the words stand. Twelve soft, wide waves spread from it like the petals of a flower. A smooth polished rim follows, with six rectangular slots for the key. From behind, the crown is on the left.",
   "side": "Thick for its width: 11 mm on 36 mm. The polished wall is widest at the crown and gets narrower towards the lugs, which bend down. The back is deep and hangs below the wall as a second layer. The domed glass stands a little above the ring.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -227,16 +271,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a photo of a DS 5601-113 from 1964, which has the same turtle medal and waves; of the drawn watch only the open back was shown, with the waves on the inside. Side after an angled photo of the drawn watch.",
+  "front": "Drawn on 28 December 2026 from the front photo of the drawn watch (Temppus) and compared with it. The photo is taken from slightly below, so lengths up and down are averaged between the upper and lower half.",
+  "views": "Back after one tilted photo of the same turtle back on the dive version (Watchpool24). Side worked out from a tilted photo of the drawn watch (Temppus) and the listed 11 mm.",
   "facts": "Sizes and movement from the dealer. The floating movement, the water resistance and the dates of the backs from Chronopedia and Fratello. The Dhaulagiri expedition from Fratello, The Coronet and Europa Star, which also confirms the six metres and the 200 metres.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The real reference of the drawn watch is not known. The dealer's serial number 346.825 is the number of the Swiss patent.",
    "We do not know whether the bracelet is the original one.",
    "The outside of the back was seen on another DS, not on the drawn one.",
-   "The front photo was taken from slightly below."
+   "The front photo was taken from slightly below.",
+   "No outside photo of the back of the drawn watch was found. The turtle back comes from the dive version, and its size is scaled to this case.",
+   "No straight side photo was found, so the heights in the side view and the bend of the lugs and bracelet are estimates.",
+   "The back is screwed on, so on a real watch the medal and the slots can stand at any angle.",
+   "The hands are drawn at 10:08:37, so that all bars and the 9 stay free."
   ]
  }
 }
