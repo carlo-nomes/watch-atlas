@@ -5,7 +5,7 @@ from more import *
 sys.path.insert(0,V+"/091");from e031 import C_,arcbar,poly,write_back,bar
 I=json.load(open(V+'/111/idx.json'));F=Front('111/front.svg')
 HALF=[(0,74),(10,73.6),(20,71.8),(31,68.2),(40,65.4),(56,59.2),(74.5,51.3),(88,41.7)]
-out=plin(HALF);top=plin([(0,25),(45,25),(74.5,20),(88,12.5)]);bot=plin([(0,4),(45,4),(66,1.6),(88,-2.5)])
+out=plin(HALF);top=plin([(0,25),(73.5,25),(88,12.5)]);bot=plin([(0,4),(45,4),(66,1.6),(88,-2.5)])
 def side(V):
     o=''
     for h in(-1,1):
