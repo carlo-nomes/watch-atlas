@@ -1,4 +1,4 @@
-"""python3 tools/check_brands.py [slug ...]   checks the brand texts in brands/"""
+"""python3 tools/check_brands.py [slug ...]   checks the brand texts in brands/. Exit code 1 when one fails"""
 import json,os,re,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');n=bad=0
 for f in sorted(os.listdir(f'{R}/brands')):
@@ -18,3 +18,4 @@ for f in sorted(os.listdir(f'{R}/brands')):
     if re.search(r'second reader|this atlas|watch atlas|drawing|placeholder|iconic|legendary|prestigious',' '.join([b.get('story',''),b.get('now',''),*b.get('known',[]),*(b.get('uncertain') or [])]),re.I):E.append('work note or sales word')
     if E:bad+=1;print(f[:-5],*E,sep='\n    ')
 print(f'{n-bad} of {n} brands ok')
+sys.exit(1 if bad else 0)

@@ -12,8 +12,8 @@ Turn each watch, see its back and sides, tap its parts, narrow down by what you 
 | `groups/` | Lists and collections, one small file each |
 | `vocab.json` | The fixed words for traits, features and collections |
 | `site/` | Page, style and script sources, plus the anatomy drawings and `anatomy.json` (the part names and where they sit on each drawing) |
-| `tools/` | `build.py`, `check.py`, `turn.py`, `hotspots.py`, `new_watch.py`, the drawing rules and the briefs |
-| `docs/` | The built site. GitHub Pages serves this folder |
+| `tools/` | `build.py`, `check.py`, `turn.py`, `hotspots.py`, `new_watch.py`, `publish_gate.py`, the drawing rules and the briefs |
+| `docs/` | The built site. This folder goes live |
 
 The number in `watches/NNN` is fixed for life and is not the rank. Ranks live in `groups/top-100.json`.
 
@@ -33,10 +33,11 @@ Only the drawing tools need Python packages. The site itself is plain HTML, CSS 
 
 1. Create a public repository on GitHub and push this folder to its `main` branch.
 2. In the repository, open **Settings**, then **Pages** in the sidebar.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Choose branch **main** and folder **/docs**, then press **Save**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 
-After that, publishing a change is: build, commit, push.
+After that, publishing a change is: build, commit, push to `main`. `.github/workflows/publish.yml` runs `tools/publish_gate.py` and puts `docs/` live only when it passes. If it fails, the site stays as it was.
+
+To have the same test stop a faulty push on your own computer, run `git config core.hooksPath .githooks` once. Claude Code does this by itself.
 
 To add a watch with Claude Code, open the repository and type `/add-watch Maker Model`. The steps it follows are in `.claude/skills/add-watch/SKILL.md`.
 
