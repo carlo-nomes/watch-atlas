@@ -19,6 +19,6 @@ _Avoid_: Feature (on its own)
 **Part**:
 A physical piece of the watch or its dial, such as a lug, a hand or the crown.
 
-**Lookalike**:
-Another watch in the atlas that people mistake for this one, often from a different maker.
-_Avoid_: Similar watch, related watch
+**Similar watch**:
+Another watch in the atlas that people mistake for this one, often from a different maker. The detail page lists them under "Similar".
+_Avoid_: Lookalike, related watch
