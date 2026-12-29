@@ -28,8 +28,12 @@ def check(n):
     if not isinstance(t.get('features'),list) or any(x not in V['features'] for x in t.get('features',[])):E.append('traits.features: list of words from vocab.json')
     if not t.get('country'):E.append('traits.country missing')
     if any(c not in V['collections'] for c in w.get('collections',[])):E.append('collections: only words from vocab.json')
-    P=w.get('parts',[]);at=[p for p in P if p.get('at')]
-    if page and len(P)<10:E.append(f'only {len(P)} parts, need 10')
+    P=w.get('parts',[]);rows=[r for _,g in V['parts'] for r in g]          # the same basic rows in the same order on every page; a special part follows the row it belongs to
+    if [p.get('name') for p in P if 'of' not in p]!=rows:E.append('parts: every basic row of vocab.json once, in that order ("None." where the watch has none)')
+    if any(p.get('of',p.get('name')) not in rows for p in P) or [rows.index(p.get('of',p['name'])) for p in P if p.get('of',p['name']) in rows]!=sorted(rows.index(p.get('of',p['name'])) for p in P if p.get('of',p['name']) in rows):E.append('parts: a special part names its basic row in "of" and stands right after it')
+    if len({p.get('name') for p in P})!=len(P):E.append('parts: two parts share a name')
+    if P and any(P[i].get('of') and P[i]['of'] not in(P[i-1].get('of'),P[i-1]['name']) for i in range(len(P))):E.append('parts: a special part comes after its basic row, not before')
+    at=[p for p in P if p.get('at')]
     if len(at)<8 and not page:E.append(f'only {len(at)} parts have a position (at), need 8')
     for p in at:
         if not(isinstance(p['at'],list) and len(p['at'])==2 and 0<=p['at'][0]<=200 and 0<=p['at'][1]<=280):E.append(f'part {p["name"]}: at must be [x,y] inside 200 x 280')
@@ -43,6 +47,13 @@ def check(n):
     if 'width_mm' not in sp:E.append('specs.width_mm missing')
     words=len(re.findall(r"[\w’'-]+",w.get('story','')))
     if not 80<=words<=150:E.append(f'story has {words} words, need 80 to 150')
+    if not re.match(r'The drawing shows .+\.$',w.get('note','')) or len(w['note'])>420:E.append('note: one to three sentences on the version, starting with "The drawing shows"')
+    real=w.get('real') or {}
+    if not real.get('label') or len(real['label'])>34 or not(isinstance(real.get('source'),int) and 1<=real['source']<=ns):E.append('real: {"label": reference in at most 34 signs, "source": number of the source that shows the real watch}')
+    p=w.get('price',{});lo,hi=p.get('low'),p.get('high')
+    if p.get('state') not in('new','used','both','auction','none'):E.append('price.state: new, used, both, auction or none')
+    elif p['state']!='none' and not(isinstance(lo,int) and lo>0 and (hi is None or isinstance(hi,int) and hi>=lo)):E.append('price: low and high are whole euros (no high when the price is open-ended)')
+    if not p.get('covers') or not re.fullmatch(r'\d{4}-\d\d',str(p.get('date'))):E.append('price: covers and date (YYYY-MM) are needed')
     txt=json.dumps(w,ensure_ascii=False)
     if '—' in txt:E.append('no em dashes in text')
     if len(w.get('identify',[]))!=3:E.append('identify needs exactly 3 points')

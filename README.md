@@ -1,7 +1,7 @@
 # Watch Atlas
 
 A static website for recognising well-known watches from simplified drawings without logos.
-Turn each watch, see its back and sides, tap its parts, narrow down by what you see, compare lookalikes, and quiz yourself.
+Turn each watch, see its back and sides, tap its parts, narrow down by what you see, and quiz yourself.
 
 ## Folders
 

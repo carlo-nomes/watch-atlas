@@ -1,5 +1,5 @@
 // Watch Atlas. Plain modules, no framework. Routes are plain hash names:
-//   #browse  #identify  #quiz  #groups  #anatomy  #about  #w-<slug>  #g-<group>  #compare-<id>-<id>
+//   #browse  #identify  #quiz  #groups  #anatomy  #about  #w-<slug>  #g-<group>
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -11,8 +11,6 @@ const TYPE = { dive: '#4a92ff', chronograph: '#ff5b3d', dress: '#ffabc4', 'pilot
 const ORDER = ['left', 'm75', 'm60', 'm45', 'm30', 'm15', 'front', 'p15', 'p30', 'p45', 'p60', 'p75', 'right'];
 const VIEW_NAME = { left: 'Left side', right: 'Right side', front: 'Front', back: 'Back', top: 'From the top', bottom: 'From the bottom' };
 const viewName = (k) => VIEW_NAME[k] || `Turned ${k.slice(1)}° to the ${k[0] === 'm' ? 'left' : 'right'}`;
-const TRAITS = [['case_shape', 'Case shape'], ['case_colour', 'Case colour'], ['dial_colour', 'Dial colour'], ['display', 'Shows the time with'], ['ring', 'Ring around the glass'], ['markers', 'Hour markers'], ['small_dials', 'Small dials'], ['band', 'Band']];
-const DIFF = [...TRAITS, ['hands', 'Hour hand'], ['band_colour', 'Band colour'], ['movement', 'Movement type'], ['material', 'Case material']];
 
 let W = [], G = [], V = {}, ANAT = { chapters: [], terms: {} }, byId = {}, bySlug = {}, gBySlug = {};
 // Normal build: every drawing is its own file under img/. Packed build (tools/build.py --pack): one file per watch under b/.
@@ -21,30 +19,26 @@ const bundle = (w) => (bundles[w.id] ||= fetch(`b/${w.id}.json`).then((r) => r.j
 const front = (w) => (BUNDLE ? fronts[w.id] : `img/${w.slug}/front.svg`);
 const detail = (w) => (BUNDLE ? bundle(w).then((b) => b.w) : fetch(`data/w/${w.slug}.json`).then((r) => r.json()));
 const photo = (w) => (BUNDLE ? bundles[w.id].then((b) => b.photo) : Promise.resolve(`img/${w.slug}/photo.jpg`));
-const state = { seq: null, more: matchMedia('(min-width: 1000px)').matches, q: '', type: '', sort: 'rank', picks: {}, feats: new Set(), quiz: null, quizScope: 'top-100', quizMode: 'choice' };
+const state = { seq: null, folds: new Set(), quiet: null, more: matchMedia('(min-width: 1000px)').matches, q: '', type: '', sort: 'rank', picks: {}, feats: new Set(), quiz: null, quizScope: 'top-100', quizMode: 'choice' };
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage may be off */ } } };
 
 const label = (key, v) => (v === undefined || v === null || v === '' ? '' : (V[key]?.[String(v)] || String(v)).split(' (')[0]);
 const colours = (w) => `--bg:${TYPE[w.type]}`;
 // Names: the width of the letters follows the length of the name. Short names are set wide, long ones narrow.
 const wide = (t, room = 6.1) => { const words = t.split(/[\s-]+/), len = Math.max(...words.map((x) => x.length), t.length > 15 ? Math.ceil(t.length / 2) : t.length); return Math.round(Math.max(62, Math.min(125, 62 + ((room / len - 0.43) / 0.36) * 63))); };
-// the poster is often taller than the window: then it sticks by its lower edge, so the slider stays in view
-const stick = () => { const p = $('.poster'); if (p) p.style.setProperty('--stick', `${Math.min(63, innerHeight - p.offsetHeight)}px`); };
+// a long name on the watch page gets narrower letters first, then smaller ones, and only then a second line
 function fit(el) {
   if (!el) return;
-  const max = parseFloat(getComputedStyle(el).getPropertyValue('--maxpx')) || (el.style.fontSize = '', parseFloat(getComputedStyle(el).fontSize)), room = el.clientWidth;
-  const set = (s, st, nw) => { el.style.fontSize = `${s}px`; el.style.fontStretch = `${st}%`; el.style.whiteSpace = nw ? 'nowrap' : ''; };
-  const need = (st) => { set(max, st, true); const g = document.createRange(); g.selectNodeContents(el); return g.getBoundingClientRect().width; };
-  const w = need(125), n = need(62);
-  if (w <= room) set(max, 125, true);
-  else if (n <= room) set(max, Math.floor(62 + 63 * (room - n) / (w - n)) - 3, true);
-  else if (n * 0.74 <= room) set(Math.floor((max * room) / n), 62, true);
-  else for (let s = max; s > 30; s -= 4) { set(s, 66, false); if (el.scrollWidth <= room && el.offsetHeight <= s * 0.84 * 2 + 6) break; if (s < max * 0.6 && el.scrollWidth <= room && el.offsetHeight <= s * 0.84 * 3 + 6) break; }
+  el.style.cssText = 'white-space:nowrap';
+  const max = parseFloat(getComputedStyle(el).fontSize), over = () => el.scrollWidth > el.clientWidth;
+  for (let st = 92; over() && st > 62;) el.style.fontStretch = `${(st -= 3)}%`;
+  for (let px = max; over() && px > max * 0.62;) el.style.fontSize = `${(px -= 2)}px`;
+  if (over()) el.style.whiteSpace = '';
 }
 const SWATCH = { black: '#1b1d20', white: '#ffffff', silver: '#d9dddf', cream: '#efe3c2', grey: '#8b9196', blue: '#24497a', green: '#2f5a41', brown: '#6a4329', red: '#b3322a', orange: '#e57f2a', yellow: '#efc92f', gold: '#d8b05c', salmon: '#e7a68a', multicolour: 'linear-gradient(90deg,#b3322a 25%,#efc92f 25% 50%,#2f5a41 50% 75%,#24497a 75%)', open: 'repeating-linear-gradient(45deg,#8b9196 0 7px,#d8b05c 7px 14px)', screen: '#aab69a', steel: '#c3c8cb', 'yellow-gold': '#dcb155', 'rose-gold': '#dda084', 'two-tone': 'linear-gradient(90deg,#c3c8cb 34%,#dcb155 34% 66%,#c3c8cb 66%)', bronze: '#a5763a', coloured: 'linear-gradient(90deg,#4a92ff 50%,#ff5b3d 50%)' };
 const OUTLINE = { round: '<circle cx="30" cy="30" r="21"/>', cushion: '<path d="M14 15Q30 8 46 15Q53 30 46 45Q30 52 14 45Q7 30 14 15Z"/>', tonneau: '<path d="M18 8H42Q52 30 42 52H18Q8 30 18 8Z"/>', square: '<path d="M11 11H49V49H11Z"/>', rectangle: '<path d="M16 7H44V53H16Z"/>', octagon: '<path d="M21 9H39L51 21V39L39 51H21L9 39V21Z"/>', oval: '<ellipse cx="30" cy="30" rx="25" ry="17"/>', asymmetric: '<path d="M10 14L44 8L52 34L30 52L8 42Z"/>', other: '<path d="M8 22Q8 10 20 10Q28 10 30 18Q32 10 42 10Q52 10 52 24Q52 50 30 50Q8 50 8 22Z"/>' };
 const name = (w) => `${w.brand} ${w.model}`;
-const drawn = (w) => (w.drawn ? w.drawn.what + (w.drawn.when ? `, ${w.drawn.when}` : '') : '');
+const short = (w) => w.model.replace(/ \(.*\)$/, '');       // without the note in brackets that keeps two versions apart in a list
 const tile = (w, rank, off) => `<a class="tile" href="#w-${w.slug}" style="${colours(w)}">${rank ? `<span class="rk">${rank}</span>` : ''}<span class="pic"><img loading="lazy" src="${front(w)}" alt="">${off ? `<span class="soon">Other ${esc(off.toLowerCase())}</span>` : w.ph ? '<span class="soon">Drawing to come</span>' : ''}</span><span class="nm"><b style="font-stretch:${wide(w.model)}%">${esc(w.model)}</b><small>${esc(w.brand)}, ${esc(w.year)}</small></span></a>`;
 const grid = (list, ranks) => (list.length ? `<div class="grid">${list.map((w, i) => tile(w, ranks?.[i])).join('')}</div>` : '<p class="empty">No watch matches. Remove a word or a filter.</p>');
 
@@ -102,92 +96,94 @@ function day(next) {
 // ---------- the turning drawing ----------
 const svgCache = {};
 const turnSvg = (w) => (w.ph ? Promise.resolve('') : BUNDLE ? bundle(w).then((b) => b.turn) : (svgCache[w.slug] ||= fetch(`img/${w.slug}/turn.svg`).then((r) => (r.ok ? r.text() : '')).catch(() => '')));
-function mountStage(stage, svgText, w) {
-  stage.innerHTML = `<div class="fr">${svgText || `<img src="${front(w)}" alt="">`}</div><span class="tag"></span>` + (svgText ? '<span class="hint" aria-hidden="true">Drag to turn</span>' : '');
-  const svg = $('svg', stage);
-  if (svg) { svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', `Simplified drawing of the ${name(w)}`); }
-  return { show(k) { if (svg) $$('.v', svg).forEach((g) => g.classList.toggle('on', g.dataset.v === k)); $('.tag', stage).textContent = w.ph ? 'Placeholder' : viewName(k); }, can: !!svg };
-}
-// one control set can drive several stages (used by Compare)
-function controls(box, stages, onView) {
-  box.innerHTML = `<input type="range" min="0" max="12" step="1" value="6" aria-label="Turn the watch from its left side to its right side"><div class="scale" aria-hidden="true"><span>Left side</span><span>Front</span><span>Right side</span></div>
-  <div class="chips" role="group" aria-label="View">${['front', 'back', 'top', 'bottom'].map((k) => `<button class="chip" data-view="${k}" aria-pressed="false">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>`;
-  const range = $('input', box); let cur = 'front';
-  const show = (k, user) => { if (user) stages.forEach((s) => $('.hint', s.el)?.remove()); cur = k; stages.forEach((s) => s.api.show(k)); const i = ORDER.indexOf(k); if (i >= 0) range.value = i; range.setAttribute('aria-valuetext', viewName(k)); $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k))); onView?.(k); };
+// the drawing in its stage, with the slider and the four view buttons under it; onView runs on every new view
+function turner(stage, box, svg, title, onView) {
+  const range = $('input', box), hint = $('.hint', stage); let cur = 'front', x0 = null, i0 = 6;
+  const show = (k, user) => {
+    if (user) hint?.remove();
+    cur = k; $$('.v', svg).forEach((g) => g.classList.toggle('on', g.dataset.v === k));
+    const i = ORDER.indexOf(k); if (i >= 0) range.value = i;
+    range.setAttribute('aria-valuetext', viewName(k)); svg.setAttribute('aria-label', `Simplified drawing of the ${title}. ${viewName(k)}`);
+    $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k))); onView?.(k);
+  };
+  svg.setAttribute('role', 'img');
   range.addEventListener('input', () => show(ORDER[+range.value], true));
   $$('[data-view]', box).forEach((b) => b.addEventListener('click', () => show(b.dataset.view, true)));
-  stages.forEach(({ el }) => {
-    let x0 = null, i0 = 6;
-    el.addEventListener('pointerdown', (e) => { if (e.target.closest('.dot')) return; x0 = e.clientX; i0 = ORDER.includes(cur) ? ORDER.indexOf(cur) : 6; el.setPointerCapture(e.pointerId); el.classList.add('drag'); });
-    el.addEventListener('pointermove', (e) => { if (x0 === null) return; const i = Math.max(0, Math.min(12, i0 - Math.round((e.clientX - x0) / 22))); if (ORDER[i] !== cur) show(ORDER[i], true); });
-    const end = () => { x0 = null; el.classList.remove('drag'); };
-    el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
-  });
+  stage.addEventListener('pointerdown', (e) => { x0 = e.clientX; i0 = ORDER.includes(cur) ? ORDER.indexOf(cur) : 6; stage.setPointerCapture(e.pointerId); stage.classList.add('drag'); });
+  stage.addEventListener('pointermove', (e) => { if (x0 === null || Math.abs(e.clientX - x0) < 9) return; const i = Math.max(0, Math.min(12, i0 - Math.round((e.clientX - x0) / 22))); if (ORDER[i] !== cur) show(ORDER[i], true); });
+  const end = () => { x0 = null; stage.classList.remove('drag'); };
+  stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
   show('front');
-  return { show, get cur() { return cur; } };
+  return show;
 }
+const CONTROLS = `<input type="range" min="0" max="12" step="1" value="6" aria-label="Turn the watch from its left side to its right side"><div class="scale" aria-hidden="true"><span>Left side</span><span>Front</span><span>Right side</span></div><div class="views" role="group" aria-label="View">${['front', 'back', 'top', 'bottom'].map((k) => `<button data-view="${k}" aria-pressed="false">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>`;
 
 // ---------- watch page ----------
 const BASIS = { photo: 'drawn from photos', research: 'drawn from a related watch or a description', estimate: 'an estimate' };
-const SPEC = { width_mm: ['Width', ' mm'], thickness_mm: ['Thickness', ' mm'], lug_to_lug_mm: ['Lug to lug', ' mm'], water_resistance_m: ['Water resistance', ' m'], movement: ['Movement', ''], reference: ['Reference', ''], made: ['Made', ''], glass: ['Glass', ''], weight_g: ['Weight', ' g'] };
+const SIZE = { width_mm: ['Width', ' mm'], thickness_mm: ['Thickness', ' mm'], lug_to_lug_mm: ['Lug to lug', ' mm'], weight_g: ['Weight', ' g'], glass: ['Glass', ''], water_resistance_m: ['Water resistance', ' m'] };
+const SOLD = { new: 'New', used: 'Pre-owned only', both: 'Pre-owned and new', auction: 'At auction' };
+const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const out = (url, text, more = '') => `<a href="${esc(url)}" target="_blank" rel="noopener"${more}>${esc(text)}</a>`;
+const sentence = (t) => t[0].toUpperCase() + t.slice(1) + (/[.!?]$/.test(t) ? '' : '.');
+function price(w) {
+  const p = w.price, num = (n) => n.toLocaleString('en-GB'), mil = (n) => String(+(n / 1e6).toFixed(2)), [y, m] = p.date.split('-');
+  const range = p.high === undefined ? num(p.low ?? 0) : p.low >= 1e6 ? `${mil(p.low)}${p.high > p.low ? `–${mil(p.high)}` : ''} million` : num(p.low) + (p.high > p.low ? `–${num(p.high)}` : '');
+  const soft = [p.high === undefined && 'from', p.estimate && 'about'].filter(Boolean).join(' ');
+  return `<div class="price" role="group" aria-label="Price"><p>${p.state === 'none' ? '<b>Not for sale</b>' : `<b>${soft ? `<small>${soft}</small> ` : ''}€${range}</b> <span>${SOLD[p.state]}</span>`}</p>
+  <details><summary>Checked in ${MONTH[m - 1]} ${y}</summary><p>${esc(sentence(p.covers))}${p.estimate ? ' This is an estimate.' : ''} ${p.link ? out(p.link, 'Read more') : p.state === 'none' ? '' : out(`https://www.chrono24.com/search/index.htm?dosearch=true&query=${encodeURIComponent(name(w))}`, 'See live prices')}</p></details></div>`;
+}
 async function watch(slug) {
   const idx = bySlug[slug];
   if (!idx) return missing();
   app.innerHTML = '<p class="load">Loading…</p>';
-  const [w, svg] = await Promise.all([detail(idx), turnSvg(idx)]);
+  const [w, svgText] = await Promise.all([detail(idx), turnSvg(idx)]);
   if (location.hash.slice(1) !== `w-${slug}`) return;
-  const t = w.traits || {}, parts = w.parts.map((p, i) => ({ ...p, n: i + 1 }));
-  const gloss = (p) => { const n = p.name.toLowerCase(); let best = null, len = 0; Object.values(ANAT.terms).forEach((g) => g.match.forEach((m) => { if (n.includes(m) && m.length > len) { best = g; len = m.length; } })); return best; };
-  const looks = (w.lookalikes || []).filter((l) => byId[l.id]);
-  const specs = Object.entries(w.specs || {}).filter(([k, v]) => SPEC[k] && v && v.v !== undefined && v.v !== null);
-  const src = (n) => (typeof n === 'number' && w.sources[n - 1] ? ` <a href="${esc(w.sources[n - 1].url)}" aria-label="Source ${n}">[${n}]</a>` : n === 'est' ? ' (estimate)' : '');
-  const groups = G.filter((g) => g.ids.includes(w.id) && ['Lists', 'Collections', 'Brands', 'Type', 'Families'].includes(g.section));
-  const traitRows = DIFF.map(([k, n]) => [n, label(k, t[k])]).filter((r) => r[1]);
-  const feats = (t.features || []).map((f) => label('features', f)).join(', ');
   // the row of watches you came from (a search, a group, the candidates), else the Top 100 order
   const seq = state.seq && state.seq.includes(w.id) ? state.seq : [...W].sort(sorters.rank).map((x) => x.id);
   const at = seq.indexOf(w.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
-  const pager = (cls) => `<nav class="pager ${cls}" aria-label="Previous and next watch">${prev ? `<a rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(prev.model)}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a rel="next" href="#w-${next.slug}"><span class="pn">${esc(next.model)}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>`;
-  app.innerHTML = `<article class="wpage" style="${colours(w)}"><div class="wtop"><div class="poster">
-  ${pager('first')}
-  <header class="wh"><p class="crumb"><a href="#browse">All watches</a> / <a href="#g-type-${w.type}">${esc(V.type[w.type])}</a>${idx.rank ? ` / No. ${idx.rank} in the Top 100` : ''}</p><h1>${esc(w.model)}</h1><p class="sub">${(() => { const g = G.find((x) => x.kind === 'brand' && x.ids.includes(w.id)); return g ? `<a href="#g-${g.slug}">${esc(w.brand)}</a>` : esc(w.brand); })()}. ${esc(w.tagline)}</p><p class="since"><span><b>Model since</b> ${esc(w.year)}</span>${w.drawn ? `<span><b>${idx.ph ? 'Described here' : 'Drawn here'}</b> ${esc(w.drawn.what)}${w.drawn.when ? `, ${esc(w.drawn.when)}` : ''}</span>` : ''}</p></header>
-    <section class="viewer${idx.ph ? ' ph' : ''}" aria-label="${idx.ph ? 'Placeholder' : 'Drawing you can turn'}">
-      <div class="stage" id="stage"></div>
-      ${idx.ph ? '<p class="note"><b>The drawing is still to come.</b> This rough stand-in only shows the shape of the case and the main colours. The text on this page describes the real watch.</p>' : ''}
-      <div class="vbar" id="ctl"></div>
-      <div class="chips"><button class="chip" id="pt" aria-pressed="false">Show the parts</button></div>
-      <div id="call" aria-live="polite"></div>
-      <p class="note turnnote">Drag the drawing or use the slider to turn it. Swipe anywhere else for the next watch. The back is ${BASIS[w.views.basis.back] || 'drawn'}; the sides are ${BASIS[w.views.basis.side] || 'drawn'}. Depth is read by eye, so treat it as close, not exact.</p>
+  const maker = G.find((g) => g.kind === 'brand' && g.ids.includes(w.id)), real = w.sources[w.real.source - 1];
+  const looks = w.lookalikes.map((l) => byId[l.id]).filter(Boolean), few = looks.length > 5 ? 4 : looks.length;
+  const groups = G.filter((g) => g.ids.includes(w.id) && ['Lists', 'Collections', 'Type', 'Families'].includes(g.section));
+  const src = (n) => (typeof n === 'number' && w.sources[n - 1] ? ` ${out(w.sources[n - 1].url, `[${n}]`, ` aria-label="Source ${n}"`)}` : n === 'est' ? ' (estimate)' : '');
+  const sizes = Object.entries(SIZE).filter(([k]) => w.specs[k]?.v !== undefined && w.specs[k].v !== null).map(([k, [n, unit]]) => `<dt>${n}</dt><dd>${esc(w.specs[k].v)}${unit}${src(w.specs[k].src)}${w.specs[k].note ? ` <span class="note">${esc(w.specs[k].note)}</span>` : ''}</dd>`).join('');
+  const part = (p, i) => `<li>${p.at && !idx.ph ? `<button data-i="${i}" aria-label="Show part ${i + 1}, ${esc(p.name)}, on the drawing">${i + 1}</button>` : `<span class="n" aria-hidden="true">${i + 1}</span>`}<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p></li>`;
+  const parts = w.parts.map((p, i) => ({ ...p, html: part(p, i) }));
+  const fold = (id, title, body) => `<details data-fold="${id}" ${state.folds.has(id) ? 'open' : ''}><summary>${title}</summary><div class="prose">${body}</div></details>`;
+  app.innerHTML = `<article class="wpage" style="${colours(w)}"><div class="poster${idx.ph ? ' ph' : ''}">
+    <nav class="pager" aria-label="Previous and next watch">${prev ? `<a rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(short(prev))}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a rel="next" href="#w-${next.slug}"><span class="pn">${esc(short(next))}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>
+    <header class="wh"><h1>${esc(short(w))}</h1><p>${maker ? `<a href="#g-${maker.slug}">${esc(w.brand)}</a>` : esc(w.brand)}. ${esc(w.tagline)}</p><p>Since ${/s$/.test(w.year) ? 'the ' : ''}${esc(w.year)} · ${w.real.probably ? 'probably ' : ''}${out(real.url, `${w.real.label} ↗`, ` aria-label="${esc(w.real.label)}, see the real watch, opens in a new tab"`)}</p></header>
+    <section class="viewer" aria-label="${idx.ph ? 'Placeholder' : 'Drawing you can turn'}">
+      <div class="stage" id="stage"><div class="fr">${svgText || `<img src="${front(idx)}" alt="">`}</div>${svgText ? '<span class="hint" aria-hidden="true">Drag to turn</span>' : ''}</div>
+      ${svgText ? `<div class="ctl" id="ctl"><div class="say" id="say" aria-live="polite" hidden></div>${CONTROLS}</div>` : '<p class="soon-note"><b>The drawing is still to come.</b> This rough stand-in only shows the shape of the case and the main colours.</p>'}
     </section></div>
-    <div class="info">
-      <section class="prose"><h2>How to recognise it</h2><p>${esc(w.summary)}</p><ul>${w.identify.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${w.version ? `<p class="note">${idx.ph ? 'Described' : 'Drawn'}: ${esc(w.version)}${/[.!?]$/.test(w.version) ? '' : '.'}</p>` : ''}</section>
-      ${looks.length ? `<section class="prose"><h2>Easily confused with</h2><div class="looks">${looks.map((l) => { const o = byId[l.id]; return `<div class="look"><a style="${colours(o)}" href="#w-${o.slug}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="${front(o)}" alt=""></a><div><p class="ln"><a href="#w-${o.slug}"><b>${esc(name(o))}</b></a><a href="#compare-${w.id}-${o.id}">Compare side by side</a></p><p>${esc(l.differs)}</p></div></div>`; }).join('')}</div>${w.also_similar?.length ? `<p class="note">Also similar, not in the atlas yet: ${w.also_similar.map(esc).join(', ')}.</p>` : ''}</section>` : ''}
-      <section class="prose"><h2>At a glance</h2><dl class="kv">${Object.entries({ Ring: w.facts.ring, Markers: w.facts.markers, Hands: w.facts.hands, 'Small dials': w.facts.small_dials, Date: w.facts.date, 'Crown and buttons': w.facts.crown_buttons }).filter(([, v]) => v && v !== 'None').map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>
-    </div>
-  </div>
-  <div class="wrest"><section class="prose"><h2>Every part</h2>${idx.ph ? '' : '<p class="note">Press a number to find that part on the drawing.</p>'}<ol class="parts">${parts.map((p) => `<li data-i="${p.n}">${p.at ? `<button aria-label="Show part ${p.n}, ${esc(p.name)}, on the drawing">${p.n}</button>` : `<span class="n" aria-hidden="true">${p.n}</span>`}<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p></li>`).join('')}</ol></section>
-  <div class="cols">
-    ${w.story ? `<section class="prose"><h2>Why it matters</h2><p>${esc(w.story)}</p></section>` : ''}
-    <section class="prose"><h2>Back and sides</h2><p>${esc(w.views.back)}</p><p>${esc(w.views.side)}</p></section>
-    ${specs.length ? `<section class="prose"><h2>Sizes and facts</h2><dl class="kv">${specs.map(([k, v]) => `<dt>${SPEC[k][0]}</dt><dd>${esc(v.v)}${SPEC[k][1]}${src(v.src)}${v.note ? ` <span class="note">${esc(v.note)}</span>` : ''}</dd>`).join('')}</dl></section>` : ''}
-    ${traitRows.length ? `<section class="prose"><h2>What you see</h2><dl class="kv">${traitRows.map(([n, v]) => `<dt>${n}</dt><dd>${esc(v)}</dd>`).join('')}${feats ? `<dt>Features</dt><dd>${esc(feats)}</dd>` : ''}${t.country ? `<dt>Country</dt><dd>${esc(t.country)}</dd>` : ''}</dl></section>` : ''}
-    <section class="prose"><h2>Price guide</h2><p><b>${esc(w.price.range)}</b> ${esc(w.price.covers)}${w.price.estimate ? ' (estimate)' : ''}. A rough guide from ${esc(w.price.date)}.</p><p><a href="${esc(w.price.link || 'https://www.chrono24.com/search/index.htm?dosearch=true&query=' + encodeURIComponent(name(w)))}">${w.price.link ? 'Read more' : 'See live prices'}</a></p></section>
-    ${w.photo ? `<section class="prose"><h2>Photo</h2><figure class="photo"><img loading="lazy" id="ph" alt="Photo of the ${esc(name(w))}"><figcaption>${w.photo.shows ? `Shows: ${esc(w.photo.shows)}. ` : ''}Photo: <a href="${esc(w.photo.url)}">${esc(w.photo.by)}</a>, ${esc(w.photo.licence)}.</figcaption></figure></section>` : ''}
-    <section class="prose"><h2>Found in</h2><div class="glist">${groups.map((g) => `<a class="chip gl" href="#g-${g.slug}">${esc(g.name)}</a>`).join('')}</div></section>
-    ${w.uncertain?.length ? `<section class="prose"><h2>Still uncertain</h2><ul>${w.uncertain.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
-    <section class="prose"><h2>Sources</h2><ol class="src">${w.sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>
-  </div></div>${pager('end')}</article>`;
-  (fit($('.wh h1')), stick());
-  if (next) detail(next).catch(() => {});
-  if (w.photo) photo(idx).then((u) => { const im = $('#ph'); if (im) im.src = u; const hd = $('.wh'); if (hd) { hd.style.setProperty('--ph', `url("${u}")`); hd.classList.add('hasph'); } });
-  const stage = $('#stage'), api = mountStage(stage, svg, idx);
-  let partsOn = false, sel = 0;
-  const dots = () => { $$('.dot', stage).forEach((d) => d.remove()); if (!partsOn || ctl.cur !== 'front') return; parts.filter((p) => p.at).forEach((p) => { const b = document.createElement('button'); b.className = 'dot'; b.textContent = p.n; b.style.left = `${p.at[0] / 2}%`; b.style.top = `${(p.at[1] - 16) / 2.48}%`; b.setAttribute('aria-label', `Part ${p.n}: ${p.name}`); b.setAttribute('aria-pressed', String(sel === p.n)); b.addEventListener('click', () => pick(p.n)); $('.fr', stage).append(b); }); };
-  const ctl = controls($('#ctl'), [{ el: stage, api }], () => dots());
-  const pick = (n) => { sel = n; const p = parts[n - 1], g = gloss(p); if (!partsOn) { partsOn = true; $('#pt').setAttribute('aria-pressed', 'true'); $('#pt').textContent = 'Hide the parts'; } if (ctl.cur !== 'front') ctl.show('front'); else dots(); $$('ol.parts li').forEach((li) => li.classList.toggle('sel', +li.dataset.i === n)); $('#call').innerHTML = `<div class="callout"><h3>${p.n}. ${esc(p.name)}</h3><p>${esc(p.text)}</p>${g ? `<p class="g">In general: ${esc(g.text)} <a href="#anatomy">See the anatomy page</a></p>` : ''}</div>`; };
-  $('#pt').addEventListener('click', () => { partsOn = !partsOn; $('#pt').setAttribute('aria-pressed', String(partsOn)); $('#pt').textContent = partsOn ? 'Hide the parts' : 'Show the parts'; if (partsOn && ctl.cur !== 'front') ctl.show('front'); else dots(); if (!partsOn) { $('#call').innerHTML = ''; sel = 0; $$('ol.parts li').forEach((li) => li.classList.remove('sel')); } });
-  $$('ol.parts button').forEach((b) => b.addEventListener('click', () => { pick(+b.closest('li').dataset.i); stage.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }));
+  <div class="info">
+    <section class="prose"><h2>What makes it special</h2><p>${esc(w.story)}</p><p class="small">${esc(idx.ph ? w.note.replace(/^The drawing shows/, 'The drawing is still to come. It will show') : w.note)}</p>${price(w)}</section>
+    <section class="prose"><h2>Similar</h2><div class="looks">${looks.map((o, i) => `<a class="look" href="#w-${o.slug}" style="${colours(o)}" ${i < few ? '' : 'hidden'}><img loading="lazy" src="${front(o)}" alt=""><span><b>${esc(short(o))}</b><small>${esc(o.brand)}</small></span></a>`).join('')}</div>${few < looks.length ? `<button class="chip" id="more">Show all ${looks.length}</button>` : ''}</section>
+    <section class="folds">
+    ${fold('parts', 'Every part', `<h3>Look for these first</h3><ul class="first">${w.identify.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><h3>The whole watch</h3><p>${esc(w.summary)}</p><h3>Part by part</h3>${V.parts.map(([title, rows]) => `<h4>${title}</h4><ol class="parts">${parts.filter((p) => rows.includes(p.of || p.name)).map((p) => p.html).join('')}</ol>`).join('')}${sizes ? `<h3>Sizes and materials</h3><dl class="kv">${sizes}</dl>` : ''}`)}
+    ${fold('sides', 'Back and sides', `<p>${esc(w.views.back)}</p><p>${esc(w.views.side)}</p>${idx.ph ? '' : `<p class="small">On the drawing the back is ${BASIS[w.views.basis.back] || 'drawn'} and the sides are ${BASIS[w.views.basis.side] || 'drawn'}.</p>`}`)}
+    ${fold('sources', 'Sources and doubts', `${w.uncertain?.length ? `<h3>Still uncertain</h3><ul class="first">${w.uncertain.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<h3>Sources</h3><ol class="src">${w.sources.map((s) => `<li>${out(s.url, s.title)}</li>`).join('')}</ol>${w.photo ? `<p class="small">Photo behind the name: ${out(w.photo.url, w.photo.by)}, ${esc(w.photo.licence)}.</p>` : ''}`)}
+    </section>
+    <section class="prose"><h2>Found in</h2><div class="glist">${groups.map((g) => `<a class="chip" href="#g-${g.slug}">${esc(g.name)}</a>`).join('')}</div></section>
+  </div></article>`;
   document.title = `${name(w)} · Watch Atlas`;
+  fit($('.wh h1'));
+  if (next) detail(next).catch(() => {});
+  if (w.photo) photo(idx).then((u) => { const hd = $('.wh'); if (hd) { hd.style.setProperty('--ph', `url("${u}")`); hd.classList.add('hasph'); } });
+  $$('[data-fold]').forEach((d) => d.addEventListener('toggle', () => state.folds[d.open ? 'add' : 'delete'](d.dataset.fold)));
+  $('#more')?.addEventListener('click', (e) => { $$('.look').forEach((a) => { a.hidden = false; }); e.target.remove(); $$('.look')[few].focus(); });
+  if (!svgText) return;
+  // a number in the parts list shows itself on the drawing, with its text beside the controls
+  const stage = $('#stage'), say = $('#say'), show = turner(stage, $('#ctl'), $('svg', stage), name(w), () => quiet());
+  function quiet() { say.hidden = true; $('.num', stage)?.remove(); }
+  $$('ol.parts button').forEach((b) => b.addEventListener('click', () => {
+    const p = parts[+b.dataset.i], num = document.createElement('span'), phone = !matchMedia('(min-width: 900px)').matches;
+    show('front');
+    num.className = 'num'; num.textContent = b.textContent; num.style.left = `${p.at[0] / 2}%`; num.style.top = `${(p.at[1] - 16) / 2.48}%`; $('.fr', stage).append(num);
+    say.innerHTML = `<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p>${phone ? '<button>Back to the list</button>' : ''}`; say.hidden = false;
+    if (phone) { $('button', say).addEventListener('click', () => { quiet(); b.scrollIntoView({ block: 'center' }); b.focus({ preventScroll: true }); }); stage.scrollIntoView({ block: 'center' }); }
+  }));
+  state.quiet = quiet;
 }
 
 // ---------- identify ----------
@@ -294,27 +290,6 @@ function quiz() {
   modes(); draw();
 }
 
-// ---------- compare ----------
-async function compare(a, b) {
-  const A = byId[a], B = byId[b];
-  if (!A || !B) return missing();
-  app.innerHTML = '<p class="load">Loading…</p>';
-  const [da, db, sa, sb] = await Promise.all([detail(A), detail(B), turnSvg(A), turnSvg(B)]);
-  if (location.hash.slice(1) !== `compare-${a}-${b}`) return;
-  const tells = [...(da.lookalikes || []).filter((l) => l.id === b), ...(db.lookalikes || []).filter((l) => l.id === a)].map((l) => l.differs);
-  const rows = [['Model since', A.year, B.year], ['Version', drawn(da), drawn(db)], ['Type', V.type[A.type], V.type[B.type]], ...DIFF.map(([k, n]) => [n, label(k, A.traits?.[k]), label(k, B.traits?.[k])]), ['Features', (A.traits?.features || []).map((f) => label('features', f)).join(', '), (B.traits?.features || []).map((f) => label('features', f)).join(', ')], ['Width', da.specs?.width_mm?.v ? da.specs.width_mm.v + ' mm' : '', db.specs?.width_mm?.v ? db.specs.width_mm.v + ' mm' : '']].filter((r) => r[1] || r[2]);
-  const pick = (id, side) => `<label class="field">${side} watch<select data-side="${side}">${[...W].sort(sorters.maker).map((w) => `<option value="${w.id}" ${w.id === id ? 'selected' : ''}>${esc(name(w))}</option>`).join('')}</select></label>`;
-  app.innerHTML = `<div class="stack"><div><h1>Side by side</h1><p class="lead">${A.ph || B.ph ? 'A placeholder does not turn, its drawing is still to come.' : 'Both drawings turn together.'} Rows marked ≠ differ.</p></div>
-  <div class="bar">${pick(a, 'Left')}${pick(b, 'Right')}</div>
-  <div class="cmp"><div class="prose" style="${colours(A)}"><h2><a href="#w-${A.slug}">${esc(name(A))}</a></h2><div class="stage" id="sa"></div></div><div class="prose" style="${colours(B)}"><h2><a href="#w-${B.slug}">${esc(name(B))}</a></h2><div class="stage" id="sb"></div></div></div>
-  <div class="vbar cmpctl" id="ctl"></div>
-  ${tells.length ? `<section class="prose"><h2>How to tell them apart</h2><ul>${tells.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
-  <section class="prose"><h2>Trait by trait</h2><div class="scroll"><table class="diff"><thead><tr><th scope="col">Trait</th><th scope="col">${esc(A.model)}</th><th scope="col">${esc(B.model)}</th></tr></thead><tbody>${rows.map((r) => `<tr class="${r[1] !== r[2] ? 'd' : ''}"><th scope="row">${r[0]}</th><td>${esc(r[1]) || 'not known'}</td><td>${esc(r[2]) || 'not known'}</td></tr>`).join('')}</tbody></table></div></section></div>`;
-  controls($('#ctl'), [{ el: $('#sa'), api: mountStage($('#sa'), sa, A) }, { el: $('#sb'), api: mountStage($('#sb'), sb, B) }]);
-  $$('select[data-side]').forEach((s) => s.addEventListener('change', () => { const l = $('select[data-side="Left"]').value, r = $('select[data-side="Right"]').value; location.hash = `compare-${l}-${r}`; }));
-  document.title = `${A.model} or ${B.model} · Watch Atlas`;
-}
-
 // ---------- groups, parts, about ----------
 function groups() {
   const secs = [...new Set(G.map((g) => g.section))].filter((s) => s !== 'Brands'), big = ['Lists', 'Collections'], open = ['Type', 'Families'];
@@ -382,20 +357,20 @@ function anatomy() {
 function about() {
   const cr = W.filter((w) => w.credit);
   app.innerHTML = `<div class="stack"><div><h1>About this atlas</h1><p class="lead">A reference for learning to recognise watches by their shape, not by the name on the dial.</p></div><div class="cols">
-  <section class="prose"><h2>What you can do here</h2><p>Look a watch up, turn it and see its back. Pick the shapes and colours you see on a wrist and find out which watch it is. Put two lookalikes side by side, or test yourself in the quiz.</p></section>
+  <section class="prose"><h2>What you can do here</h2><p>Look a watch up, turn it and see its back. Pick the shapes and colours you see on a wrist and find out which watch it is. Then test yourself in the quiz.</p></section>
   <section class="prose"><h2>The drawings</h2><p>They are simplified, but shapes, sizes and colours follow the real watch. Brand names and logos are left off, so you learn to see the watch itself. A plain bar shows where a name stands on the real dial.</p><p>Depth is hard to read from photos, so take the side views as close, not exact. A watch in large square blocks is still waiting for its drawing.</p></section>
-  <section class="prose"><h2>The facts</h2><p>Sizes carry the number of their source, listed at the bottom of each page. Prices are rough guides with a date. The Top 100 is a personal ranking, not an official one.</p><p>The texts and drawings were made with the help of AI and checked against the listed sources. Mistakes are still possible.</p></section>
+  <section class="prose"><h2>The facts</h2><p>Sizes carry the number of their source, listed on each page under Sources and doubts. Prices are rough guides with a date. The Top 100 is a personal ranking, not an official one.</p><p>The texts and drawings were made with the help of AI and checked against the listed sources. Mistakes are still possible.</p></section>
   <section class="prose"><h2>Names and rights</h2><p>Watch Atlas is independent and not connected to any watch maker. Maker and model names are used only to say which watch is meant and belong to their owners.</p></section></div>
   <section class="prose"><h2>Photo credits</h2><div class="credits">${cr.map((w) => `<p>${esc(name(w))}: <a href="${esc(w.credit[2])}">${esc(w.credit[0])}</a>, ${esc(w.credit[1])}</p>`).join('')}</div></section></div>`;
 }
 function missing() { app.innerHTML = '<div class="stack"><h1>Not found</h1><p class="lead">That page does not exist. <a href="#browse">See all watches</a>.</p></div>'; }
 
 // ---------- moving between watches: swipe sideways (not on the drawing, which turns), or the arrow keys ----------
-const step = (rel) => { const a = $(`.pager.first a[rel="${rel}"]`); if (a) location.hash = a.getAttribute('href').slice(1); };
+const step = (rel) => { const a = $(`.pager a[rel="${rel}"]`); if (a) location.hash = a.getAttribute('href').slice(1); };
 let sw = null;
 app.addEventListener('touchstart', (e) => { sw = null; if (e.touches.length !== 1 || !$('.pager', app) || e.target.closest('.stage, input, select, .scroll, .dot')) return; sw = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() }; }, { passive: true });
 app.addEventListener('touchend', (e) => { if (!sw) return; const t = e.changedTouches[0], dx = t.clientX - sw.x, dy = t.clientY - sw.y; if (Math.abs(dx) > 70 && Math.abs(dx) > 2.2 * Math.abs(dy) && Date.now() - sw.t < 700) step(dx < 0 ? 'next' : 'prev'); sw = null; }, { passive: true });
-addEventListener('keydown', (e) => { if (e.altKey || e.ctrlKey || e.metaKey || !$('.pager', app) || e.target.closest('input, select, textarea, button, a')) return; if (e.key === 'ArrowRight') step('next'); if (e.key === 'ArrowLeft') step('prev'); });
+addEventListener('keydown', (e) => { if (e.key === 'Escape') state.quiet?.(); if (e.altKey || e.ctrlKey || e.metaKey || !$('.pager', app) || e.target.closest('input, select, textarea, button, a')) return; if (e.key === 'ArrowRight') step('next'); if (e.key === 'ArrowLeft') step('prev'); });
 // a watch opened from a grid remembers that grid, so next and previous follow what you were looking at
 app.addEventListener('click', (e) => { const t = e.target.closest('.grid a.tile'); if (t) state.seq = $$('a.tile', t.parentElement).map((a) => bySlug[a.getAttribute('href').slice(3)]?.id).filter(Boolean); });
 
@@ -403,13 +378,12 @@ app.addEventListener('click', (e) => { const t = e.target.closest('.grid a.tile'
 let first = true;
 function route() {
   const r = location.hash.slice(1) || 'browse';
-  document.title = 'Watch Atlas';
-  const nav = r.startsWith('w-') || r.startsWith('compare-') ? 'browse' : r.startsWith('g-maker-') ? 'brands' : r.startsWith('g-') ? 'groups' : r === 'parts' ? 'anatomy' : r;
+  document.title = 'Watch Atlas'; state.quiet = null;
+  const nav = r.startsWith('w-') ? 'browse' : r.startsWith('g-maker-') ? 'brands' : r.startsWith('g-') ? 'groups' : r === 'parts' ? 'anatomy' : r;
   $$('[data-nav]').forEach((a) => (a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
-  const cmp = r.match(/^compare-(\d+)-(\d+)$/);
   if (r === 'browse') browse(); else if (r === 'identify') identify(); else if (r === 'quiz') quiz(); else if (r === 'groups') groups(); else if (r === 'brands') brands();
   else if (r === 'anatomy' || r === 'parts') anatomy(); else if (r === 'about') about(); else if (r.startsWith('w-')) watch(r.slice(2));
-  else if (r.startsWith('g-')) group(r.slice(2)); else if (cmp) compare(+cmp[1], +cmp[2]); else missing();
+  else if (r.startsWith('g-')) group(r.slice(2)); else missing();
   if (!first) { scrollTo(0, 0); app.focus({ preventScroll: true }); }
   first = false;
 }
@@ -421,7 +395,7 @@ async function boot() {
   W.forEach((w) => { byId[w.id] = w; bySlug[w.slug] = w; w.hay = plain(w.hay); });
   G.forEach((g) => { gBySlug[g.slug] = g; });
   addEventListener('hashchange', route); route();
-  document.fonts?.ready.then(() => (fit($('.wh h1')), stick()));
-  let rs; addEventListener('resize', () => { clearTimeout(rs); rs = setTimeout(() => (fit($('.wh h1')), stick()), 120); });
+  document.fonts?.ready.then(() => fit($('.wh h1')));
+  let rs; addEventListener('resize', () => { clearTimeout(rs); rs = setTimeout(() => fit($('.wh h1')), 120); });
 }
 boot();

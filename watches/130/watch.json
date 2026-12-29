@@ -88,12 +88,6 @@
    "at": null
   },
   {
-   "name": "Power gauge",
-   "of": "Dial",
-   "text": "A blue drop-shaped hand turns on a point at the upper left. It points to the right at the numbers 0, 10, 20, 30 and 42, which run down in a curve from the top near 12.",
-   "at": null
-  },
-  {
    "name": "Lettering",
    "text": "Black letters with small feet along the edge: Remontoir at the upper left, d'Egalité at the upper right, Invenit et Fecit at the lower left. The maker name at the lower right is not drawn as text.",
    "at": null
@@ -137,6 +131,12 @@
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Shows the time. A round silver dial on the right half, a little under half as wide as the main dial. A steel frame with three round ears holds it, each ear with a slotted screw: at the top, at the lower left and at the lower right. The middle has a pattern of tiny pyramids.",
+   "at": null
+  },
+  {
+   "name": "Power gauge",
+   "of": "Small dials",
+   "text": "A blue drop-shaped hand turns on a point at the upper left. It points to the right at the numbers 0, 10, 20, 30 and 42, which run down in a curve from the top near 12.",
    "at": null
   },
   {

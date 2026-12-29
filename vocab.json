@@ -196,5 +196,53 @@
   "aviation": "Made for pilots",
   "record": "Auction record holder",
   "under-500": "Under €500 when new"
- }
+ },
+ "parts": [
+  [
+   "Case and outside",
+   [
+    "Case",
+    "Lugs",
+    "Crown and buttons"
+   ]
+  ],
+  [
+   "Ring and glass",
+   [
+    "Ring",
+    "Glass"
+   ]
+  ],
+  [
+   "Dial and markers",
+   [
+    "Dial",
+    "Lettering",
+    "Minute track",
+    "Hour markers"
+   ]
+  ],
+  [
+   "Hands",
+   [
+    "Hour hand",
+    "Minute hand",
+    "Seconds hand"
+   ]
+  ],
+  [
+   "Windows and small dials",
+   [
+    "Date",
+    "Small dials"
+   ]
+  ],
+  [
+   "Band",
+   [
+    "Band",
+    "Join"
+   ]
+  ]
+ ]
 }

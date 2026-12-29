@@ -70,7 +70,7 @@ def main():
     idx=[]
     for w in W:
         t=w.get('traits') or {}
-        hay=' '.join([w['brand'],w['model'],str(w['year']),V['type'][w['type']],w['tagline'],w['summary'],w.get('version','')]+[str(x) for x in w['facts'].values()]+[p['name']+' '+p['text'] for p in w['parts']]+[lab(k,t.get(k)) for k in('case_shape','dial_colour','ring','markers','hands','band','movement')]+[V['features'].get(x,'') for x in t.get('features',[])]+[t.get('country','')]+w.get('identify',[]))
+        hay=' '.join([w['brand'],w['model'],str(w['year']),V['type'][w['type']],w['tagline'],w['summary'],w['note'],w.get('version','')]+[str(x) for x in w['facts'].values()]+[p['name']+' '+p['text'] for p in w['parts']]+[lab(k,t.get(k)) for k in('case_shape','dial_colour','ring','markers','hands','band','movement')]+[V['features'].get(x,'') for x in t.get('features',[])]+[t.get('country','')]+w.get('identify',[]))
         idx.append(dict(id=w['id'],slug=w['slug'],brand=w['brand'],model=w['model'],year=w['year'],y=yr(w),type=w['type'],tagline=w['tagline'],rank=rank.get(w['id']),**({'ph':1} if w['placeholder'] else {}),traits=t,look=[l['id'] for l in w.get('lookalikes',[])],credit=[w['photo']['by'],w['photo']['licence'],w['photo']['url']] if w.get('photo') else None,hay=hay.lower()))
         json.dump(public(w),open(f'{OUT}/data/w/{w["slug"]}.json','w'),ensure_ascii=False)
     open(f'{OUT}/data/watches.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in idx)+'\n]')
