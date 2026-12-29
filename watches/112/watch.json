@@ -264,7 +264,7 @@
  "price": {
   "low": 14000,
   "high": 26000,
-  "state": "both",
+  "state": "used",
   "covers": "Three prices for first-series watches: 15,000 dollars (Craft & Tailored, listed 2025), 21,000 dollars (Hairspring, listed since 2023) and 27,500 dollars at auction (Phillips, December 2018). Converted at the ECB rate of December 2026",
   "estimate": true,
   "date": "2026-12",
@@ -314,6 +314,7 @@
    "The strap is the dealer’s, not the original one.",
    "The back only snaps on, so its lettering can sit at another angle on some watches.",
    "Corrections made after the second reading were not checked by a third person."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

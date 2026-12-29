@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "the Ironman 8-Lap",
-  "source": 3
+  "source": 1
  },
  "summary": "A sporty digital watch in grey resin with a glossy black front. An orange ring, flat at the bottom, goes around the screen. Two large grey keys sit below it, and an orange button sticks out on the left. The strap is black and ribbed.",
  "identify": [
@@ -151,7 +151,7 @@
   },
   {
    "name": "Band",
-   "text": "Black rubber-like strap with cross ribs. The ribs are simplified, because the photo cuts off the strap.",
+   "text": "Black rubber-like strap with cross ribs. The ribs are drawn in a simplified way.",
    "at": [
     100,
     30
@@ -290,7 +290,8 @@
   "notes": [
    "Settled by the owner on 26 December 2026: The grey case is filed under 'another colour'. It could also be filed as black, after its front.",
    "traits.case_colour set to black."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "under-500"

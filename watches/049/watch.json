@@ -166,7 +166,7 @@
   },
   {
    "name": "Band",
-   "text": "Steel bracelet of wide brushed links, joined by two small polished blocks in each row. The rows beyond the photo are an estimate.",
+   "text": "Steel bracelet of wide brushed links, joined by two small polished blocks in each row. The rows further from the case are an estimate.",
    "at": [
     100,
     25
@@ -245,7 +245,7 @@
   }
  },
  "story": "Audemars Piguet showed the Royal Oak Offshore at the Basel fair in April 1993. The young designer Emmanuel Gueit had been asked for something young men would want to wear. He made the Royal Oak 42 mm wide and about 14 mm thick, added a stopwatch and left the thick rubber seal between ring and case in view. Crown and pushers got a rubber coat too. Gérald Genta, who had drawn the first Royal Oak, told him he had spoilt his watch. The nickname The Beast stuck. The first reference, 25721ST, used a self-winding movement based on a Jaeger-LeCoultre calibre, with a stopwatch module by Dubois Dépraz. According to Monochrome the Offshore helped start the fashion for very large watches in the late 1990s and 2000s. Arnold Schwarzenegger had a say in the black End of Days version of 1999.",
- "note": "The drawing shows the first Offshore in steel on a bracelet, with a white dial with numerals, a model made from 1993 to 2011. It is automatic and runs on calibre 2226/2840. The first watches of 1993 used calibre 2126/2840.",
+ "note": "The drawing shows the first Offshore model, made from 1993 to 2011, in steel on a bracelet. This one has a white dial with numerals. It is automatic and runs on calibre 2226/2840. The first watches of 1993 used calibre 2126/2840.",
  "lookalikes": [
   {
    "id": 4,
@@ -318,7 +318,8 @@
   ],
   "notes": [
    "Family is set to royal-oak, to match watch 4."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [],
  "also_similar": [

@@ -220,7 +220,7 @@
    "src": 3
   }
  },
- "story": "Rolex introduced the Datejust in 1945 to mark the company’s 40th anniversary. It was the first self-winding chronometer wristwatch to show the date in a window on the dial, which is why it counts here as a first of its kind. The five-row Jubilee bracelet was made for it and named after the occasion, and the first version already had a fluted ring. Early watches changed the date slowly before midnight. From 1955 it jumped at once. Rolex introduced the lens over the date in 1953. It enlarges the date 2.5 times. Its calibre 3235 runs for about 70 hours.",
+ "story": "Rolex introduced the Datejust in 1945 to mark the company’s 40th anniversary. It was the first self-winding chronometer wristwatch to show the date in a window on the dial, which is why it counts here as a first of its kind. The five-row Jubilee bracelet was made for it and named after the occasion, and the first version already had a fluted ring. Early watches changed the date slowly before midnight. From 1955 it jumped at once. Rolex introduced the lens over the date in 1953. It enlarges the date 2.5 times. The calibre 3235 in the current model runs for about 70 hours.",
  "note": "The drawing shows the current 36 mm model in steel with a white gold ring and a black dial. It is automatic and runs on calibre 3235.",
  "lookalikes": [
   {
@@ -289,7 +289,8 @@
   "notes": [
    "Settled by the owner on 26 December 2026: The ring is white gold, but the material is tagged as steel because the watch looks all steel.",
    "traits.material set to steel-and-gold."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "first-of-kind"

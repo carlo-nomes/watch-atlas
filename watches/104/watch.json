@@ -268,7 +268,7 @@
  "price": {
   "low": 140000,
   "high": 382000,
-  "state": "both",
+  "state": "used",
   "covers": "Reference 2915-1 with a black dial: one dealer price of 150,000 dollars and one auction result of 408,500 dollars in 2018. Converted at the ECB rate of 24 December 2026, 1.0695 dollars per euro. A brown-dial watch sold for 3,115,500 Swiss francs at Phillips in 2021, far above this.",
   "estimate": true,
   "date": "2026-12",
@@ -330,6 +330,7 @@
    "The number made (300 to 500 of the 2915-1) comes from one dealer.",
    "The glass material is not stated in a source that was opened. It looks like domed plastic on the photos.",
    "Corrections made after the second reading were not checked by a third person."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

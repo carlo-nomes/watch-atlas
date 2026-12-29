@@ -279,7 +279,7 @@
  "price": {
   "low": 50,
   "high": 270,
-  "state": "used",
+  "state": "auction",
   "covers": "Worn examples only, not a serviced or unused one. Four with the case number 02-501 were sold at Yahoo Auctions Japan from October to December 2026 for 8,550, 22,499, 30,000 and 46,200 yen. Three did not run or were untested; only the one for 30,000 yen worked. Two had another bracelet. Converted at the ECB rate of 24 December 2026.",
   "estimate": true,
   "date": "2026-12",
@@ -338,6 +338,7 @@
    "The type of glass, the weight and the water resistance were not found.",
    "The same kind of dial was also sold in other cases with straighter flanks. The drawing follows the case marked 02-501.",
    "Corrections made after the second reading were not checked by a third person."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

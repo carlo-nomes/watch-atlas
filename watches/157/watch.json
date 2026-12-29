@@ -50,7 +50,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "Small steel crown at 3 with deep ridges and the oval emblem on its end. No guards and no pushers.",
+   "text": "Small steel crown at 3 with deep ridges and an oval emblem on its end. No guards and no pushers.",
    "at": [
     177.6,
     140
@@ -250,7 +250,7 @@
   }
  },
  "story": "Michel Parmigiani, a master watchmaker, started his brand in 1996. Twenty-five years later, in September 2021, the firm showed the Tonda PF at Geneva Watch Days. By then Guido Terreni, who came from Bulgari, was in charge. The new line took the older round Tonda and made it calmer and sportier: a bracelet that grows out of the case, a thin profile and a dial with almost no words. The quietest model has only hours, minutes and date. A small winding weight sits inside the movement instead of on top of it, which keeps the watch thin. A stopwatch, a yearly calendar and a split-seconds stopwatch in platinum were shown at the same time. The steel Micro-Rotor competed at the Geneva watch prize of 2022.",
- "note": "The drawing shows the plain steel model of 2021 with a platinum ring and a warm grey dial, 40 mm wide. It is automatic and runs on calibre PF703, for 48 hours.",
+ "note": "The drawing shows the steel model of 2021 with a platinum ring and a warm grey dial, 40 mm wide. It is automatic and runs on calibre PF703, for 48 hours.",
  "lookalikes": [
   {
    "id": 5,
@@ -328,6 +328,7 @@
   ],
   "front": "Drawn on 28 December 2026 from the maker's straight front photos of this reference and compared with them.",
   "by": "facts checked, drawing checked and corrected by a second reader",
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

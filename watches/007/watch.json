@@ -224,7 +224,7 @@
   }
  },
  "story": "Casio engineer Kikuo Ibe had the idea in 1981, after his mechanical watch broke when he bumped into someone in the street. He wanted a watch that would survive a 10 metre fall, resist water to 10 bar and run 10 years on one battery. His small team built nearly 200 prototypes. The answer came from a rubber ball: its centre does not feel the shock of a bounce, so the module floats inside a soft case. The first G-Shock, the DW-5000C, went on sale in April 1983. The drawn DW-5600E keeps the same square shape with a resin bumper, has a backlight and is rated to 200 metres. According to Wikipedia, NASA has qualified this model for space flight. It costs well under 500 euros new.",
- "note": "The drawing shows the DW-5600E in black resin, with the screen light on. It runs on a battery with quartz module 3229. Since 2023 it has an LED light and module 3525.",
+ "note": "The drawing shows the DW-5600E in black resin, with the screen light on. It runs on a battery with quartz module 3229. Watches sold since 2023 have an LED light and module 3525.",
  "lookalikes": [
   {
    "id": 110,
@@ -288,7 +288,8 @@
   "notes": [
    "Source 3 repeats source 1. Removed; Wikipedia is now source 3.",
    "Settled by the owner on 26 December 2026: Case shape is tagged octagon; many people would call it square."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "under-500"

@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "the 1960s to 1970s type",
-  "source": 4
+  "source": 1
  },
  "summary": "A thin round gold watch with a completely black dial. The only mark is one round gold dot at 12, meant to stand for the sun at noon. Two straight gold hands show the time, and a plain black strap keeps the look simple.",
  "identify": [
@@ -263,7 +263,8 @@
   ],
   "notes": [
    "Settled by the owner on 26 December 2026: The markers trait is set to none. The single dot at 12 could also be read as dots."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [],
  "also_similar": [

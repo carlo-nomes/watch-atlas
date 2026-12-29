@@ -13,8 +13,8 @@
   "when": "late 1930s"
  },
  "real": {
-  "label": "the late 1930s type",
-  "source": 1
+  "label": "ref. 4994",
+  "source": 7
  },
  "summary": "A round steel stopwatch watch from the 1930s with a stepped ring and curved lugs. The two-tone silver dial has black numerals, two small dials side by side, and thin blue and red scales around the edge. The hands are blued steel leaves.",
  "identify": [
@@ -230,7 +230,7 @@
   }
  },
  "story": "13ZN is the name of a movement, the stopwatch mechanism that Longines made and sold from 1936 to 1951. Watches that carry it are known by that name. It is famous for the flyback: one press sends the running stopwatch hand back to zero without stopping it first. Longines filed the patent in 1935 and it was registered in 1936. Pilots liked it for timing one leg of a flight after another. Wikipedia dates the first Longines flyback to 1934, so the 13ZN was not the very first, but it is the movement that made the function widely used. It went into many different cases and dials, which is why two 13ZN watches seldom look alike. Collectors count these early Longines stopwatch watches among the most beautiful of their time. Fakes and assembled examples are common.",
- "note": "The drawing shows a typical steel example of the late 1930s with a silver dial. It is wound by hand and runs on calibre 13ZN.",
+ "note": "The drawing shows a typical steel example, ref. 4994, with a silver dial. It is wound by hand and runs on calibre 13ZN.",
  "lookalikes": [
   {
    "id": 28,
@@ -301,13 +301,15 @@
   "date": "2026-12-26",
   "open": [
    "The front follows a Van Ham auction photo that is no longer online, so the rectangular pushers and the dial print could not be checked again.",
-   "Back and side were compared with another 13ZN example, not with the drawn one."
+   "Back and side were compared with another 13ZN example, not with the drawn one.",
+   "Two copies of the auction page date the drawn watch to about 1943 to 1945. Our text says late 1930s, so the year is not certain."
   ],
   "notes": [
    "The Van Ham page no longer opens. A copy of its text, without photos, is on Very Important Lot.",
    "The size of the bar that stands in for the name under 12 is an estimate.",
    "The Analog:Shift page was listed twice in the sources. One entry was removed."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [],
  "also_similar": [

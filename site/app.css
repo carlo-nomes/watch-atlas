@@ -315,8 +315,9 @@ ol.tl span.n { border: 0; }
   .intro { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
 }
 @media (min-width: 900px) {
-  .wpage { grid-template-columns: minmax(0, 11fr) minmax(0, 10fr); }
-  .poster { position: sticky; top: 62px; height: calc(100dvh - 62px); align-self: start; border-right: var(--bar) solid var(--line); border-bottom: 0; }
+  /* the poster stays put for the whole page, the footer too: only the right side scrolls */
+  .wpage { display: block; } .info, main:has(.wpage) + .foot { margin-left: 52.4%; }
+  .poster { position: fixed; left: 0; top: 62px; width: 52.4%; height: calc(100dvh - 62px); border-right: var(--bar) solid var(--line); border-bottom: 0; }
   .wh { padding-block: 14px 12px; gap: 6px; }
   .wh h1 { font-size: clamp(50px, min(7vw, 11vh), 110px); }
   .wh p { font-size: 18px; }

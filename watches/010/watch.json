@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "ref. 1675",
-  "source": 3
+  "source": 1
  },
  "summary": "A round steel watch with a two-colour ring: blue on the top half and red on the bottom half. The black dial has cream dots and a date under a magnifier. A thin red extra hand with a large triangle shows a second time zone.",
  "identify": [
@@ -228,7 +228,7 @@
   }
  },
  "story": "Rolex developed the GMT-Master with the airline Pan Am for its pilots and navigators. Wikipedia dates the launch to 1954, Bob’s Watches to 1955. An extra hand turns once in 24 hours and points to a turning ring with 24 hours, so the wearer can read a second time zone. The ring is red for the day and blue for the night, which earned the watch the nickname Pepsi. Reference 1675 followed in 1959 and was the first GMT-Master with guards beside the crown. It has a 40 mm steel case and a plastic glass with a lens over the date.",
- "note": "The drawing shows the steel GMT-Master made from 1959 to about 1980, with a blue and red ring and a matt dial. It is automatic and runs on calibre 1575. Until about 1966 this version had a glossy dial.",
+ "note": "The drawing shows the steel GMT-Master made from 1959 to about 1980, with a blue and red ring and a matt dial. It is automatic and runs on calibre 1575. Until about 1966 this reference had a glossy dial.",
  "lookalikes": [
   {
    "id": 1,
@@ -300,7 +300,8 @@
   "facts": "Size and thickness checked on the European Watch Company listing. Calibre, glass, guards and dial types checked on Bob’s Watches. History checked on Wikipedia. Photo licence checked on Commons. End of production and water resistance checked on Bob’s Watches, the 24-hour hand on Wind Vintage.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": []
+  "open": [],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "aviation"

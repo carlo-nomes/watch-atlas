@@ -58,7 +58,7 @@
   },
   {
    "name": "Ring",
-   "text": "A flat, fairly wide steel ring with fine circular brushing. Its outer edge is a row of tiny steel beads.",
+   "text": "A flat, fairly wide steel ring with fine circular brushing. It turns both ways. Its outer edge is a row of tiny steel beads.",
    "at": [
     45,
     108
@@ -308,6 +308,7 @@
    "The back screws down, so the picture on it can stand at another angle on each watch. It is drawn upright.",
    "No straight side photo was found, so the heights of back, wall, ring and glass can be off by a few tenths of a millimetre.",
    "The strap bends away in the photos, so its curve is an estimate."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

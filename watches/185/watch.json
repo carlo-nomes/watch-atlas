@@ -83,7 +83,7 @@
   },
   {
    "name": "Lettering",
-   "text": "The maker name above the centre, drawn as a bar, and WATERPROOF in small capitals below it. SWISS stands at the lower edge.",
+   "text": "The maker name above the centre and WATERPROOF in small capitals below it. SWISS stands at the lower edge.",
    "at": null
   },
   {
@@ -203,7 +203,7 @@
    "src": "est"
   }
  },
- "story": "In 1936 Schmitz Freres, a case maker in Grenchen, had a design for a case that keeps water out. Gallet bought the rights and used it for its MultiChron stopwatches. The back is a deep bucket that slides into the front. Four screws in the lugs press both parts together, like a clam closing its shell. That is probably where the nickname comes from. Gallet also sold the watch under other names, and firms such as Mulco and Fortis used similar cases. It was claimed to be the first waterproof wrist chronograph. That claim is hard to prove, because the case was not Gallet's own idea. Production ended in 1951.",
+ "story": "In 1936 Schmitz Freres, a case maker in Grenchen, had a design for a case that keeps water out. Gallet bought the rights and used it for its MultiChron stopwatches. The back is a deep bucket that slides into the front. Four screws in the lugs press both parts together, like a clam closing its shell. That is probably where the nickname comes from. Gallet also sold the watch under other names, and firms such as Mulco and Fortis used similar cases. The Gallet was claimed to be the first waterproof wrist chronograph. That claim is hard to prove, because the case was not Gallet's own idea. Production ended in 1951.",
  "note": "The drawing shows a steel watch of the 1940s with a two-tone silver dial, on a tan leather strap. It is wound by hand and runs on the Venus 150. The dial also came in black.",
  "lookalikes": [
   {
@@ -281,6 +281,7 @@
   ],
   "front": "Placeholder. The drawing is still to come.",
   "by": "facts checked by a second reader",
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "the modern quartz model",
-  "source": 2
+  "source": 3
  },
  "summary": "A gold-coloured watch shaped like a shield lying on its side. The point is on the left and the tall side is on the right. The black dial has gold dots on thin lines and a zigzag across the middle. Stepped metal lugs lead to a strap that is half gold, half black.",
  "identify": [
@@ -147,7 +147,7 @@
   },
   {
    "name": "Join",
-   "text": "The strap comes out from under the stepped lugs, with no gap. The top half is cut off in the photo and is drawn as a mirror image.",
+   "text": "The strap comes out from under the stepped lugs, with no gap. The top half is drawn as a mirror image of the bottom half.",
    "at": [
     115,
     240
@@ -276,7 +276,8 @@
   ],
   "notes": [
    "Settled by the owner on 26 December 2026: Country is given as United States, where Hamilton began. The dial of the modern watch says Swiss made."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "first-of-kind",

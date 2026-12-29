@@ -43,8 +43,8 @@
    "name": "Lugs",
    "text": "Four short steel lugs that narrow towards the tips.",
    "at": [
-    145,
-    70
+    143,
+    68
    ]
   },
   {
@@ -298,7 +298,8 @@
   "notes": [
    "Sources 1 and 2 were the same page. One entry was removed.",
    "Before this redraw the hour numerals and minute numbers were plain font text, larger and narrower than the real ones."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [],
  "also_similar": [

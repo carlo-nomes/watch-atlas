@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "the 2001 anniversary model",
-  "source": 1
+  "source": 2
  },
  "summary": "A round matt steel stopwatch with a black dial and yellow bars. A black inner ring with the hours 1 to 12 is turned by a second crown at 10. Three small dials, bright red hands and a diamond-shaped date window stand out. The strap is black leather.",
  "identify": [
@@ -278,11 +278,14 @@
   "front": "Fixed: the date was black on white; the photo shows white figures on black inside a white double frame.",
   "views": "Back and side compared with an owner's photos of a 2001 piece: screwed back with notches, raised lettering around a small round window with gold wheels and a three-cornered bridge, plain side, olive-beige strap lining. No change. The date change shows in the angled views.",
   "facts": "Size, thickness, movement, 24-hour dial, inner ring and see-through back checked on Poljot24. Gagarin and the air force background checked on Wikipedia and Worn & Wound. Photo licence checked on Commons. One source that was listed twice is removed.",
-  "open": [],
+  "open": [
+   "The width is not certain: a dealer gives 42 mm for the current model, an owner of a 2001 watch gives 39 mm."
+  ],
   "notes": [
    "Settled by the owner on 26 December 2026: Country is given as Soviet Union for the origin of the name; the watch drawn was made in Russia about 2001.",
    "traits.country set to Russia."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "also_similar": [
   "Poljot Okean",

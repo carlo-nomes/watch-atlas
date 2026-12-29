@@ -82,7 +82,7 @@
   },
   {
    "name": "Lettering",
-   "text": "Two short lines under 12: the maker's name and MEISTER below it.",
+   "text": "Two short lines under 12: the maker's name and MEISTER below it. Both are drawn as bars.",
    "at": [
     100,
     115.5
@@ -167,7 +167,7 @@
   },
   {
    "name": "Band",
-   "text": "Not known: the photographed watch has only brass pins between the lugs. The drawing will show a plain brown leather strap.",
+   "text": "A plain brown leather strap with stitching along both edges. It is assumed, because the photographed watch has no strap, only brass pins between the lugs.",
    "at": [
     100,
     32
@@ -175,7 +175,7 @@
   },
   {
    "name": "Join",
-   "text": "A straight pin between the lugs, about as wide as half the case.",
+   "text": "The strap starts straight between the lugs, with a gap to the case. It sits on a straight pin, about as wide as half the case.",
    "at": [
     100,
     214
@@ -309,6 +309,7 @@
    "How long the old Meister line ran without a break was not found.",
    "No thickness was found.",
    "The heights in the side view, the dome of the glass and the bend of the lugs are estimates."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

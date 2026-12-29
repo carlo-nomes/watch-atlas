@@ -345,7 +345,8 @@
   "covers": "New on a leather strap, from Sinn's own data sheet of June 2024. With a steel bracelet €2,450. The price today may be higher. The American dealer WatchBuys asks 3,150 US dollars. Pre-owned ones trade at about 1,850 US dollars according to WatchCharts.",
   "estimate": false,
   "date": "2026-12",
-  "link": "https://sinn.de/out/media/productpdf/SINN_103-ST_EN_P.pdf"
+  "link": "https://sinn.de/out/media/productpdf/SINN_103-ST_EN_P.pdf",
+  "high": 2150
  },
  "photo": null,
  "sources": [
@@ -405,6 +406,7 @@
    "The heights of ring, lugs and case wall come from photos taken slightly from above, so they can be off by about half a millimetre.",
    "The back screws in, so where its text stops differs from watch to watch. It is drawn with the text upright.",
    "The WatchBuys photo shows Made in Germany along the bottom edge of the dial. The other front photos do not, so it is not drawn."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

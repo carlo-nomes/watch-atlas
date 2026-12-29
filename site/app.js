@@ -151,7 +151,7 @@ async function watch(slug) {
   const fold = (id, title, body) => `<details data-fold="${id}" ${state.folds.has(id) ? 'open' : ''}><summary>${title}</summary><div class="prose">${body}</div></details>`;
   app.innerHTML = `<article class="wpage" style="${colours(w)}"><div class="poster${idx.ph ? ' ph' : ''}">
     <nav class="pager" aria-label="Previous and next watch">${prev ? `<a rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(short(prev))}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a rel="next" href="#w-${next.slug}"><span class="pn">${esc(short(next))}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>
-    <header class="wh"><h1>${esc(short(w))}</h1><p>${maker ? `<a href="#g-${maker.slug}">${esc(w.brand)}</a>` : esc(w.brand)}. ${esc(w.tagline)}</p><p>Since ${/s$/.test(w.year) ? 'the ' : ''}${esc(w.year)} · ${w.real.probably ? 'probably ' : ''}${out(real.url, `${w.real.label} ↗`, ` aria-label="${esc(w.real.label)}, see the real watch, opens in a new tab"`)}</p></header>
+    <header class="wh"><h1>${esc(short(w))}</h1><p>${maker ? `<a href="#g-${maker.slug}">${esc(w.brand)}</a>` : esc(w.brand)}${w.brand.endsWith('.') ? '' : '.'} ${esc(w.tagline)}</p><p>Since ${/s$/.test(w.year) ? 'the ' : ''}${esc(w.year)} · ${w.real.probably ? 'probably ' : ''}${out(real.url, `${w.real.label} ↗`, ` aria-label="${esc(w.real.label)}, see the real watch, opens in a new tab"`)}</p></header>
     <section class="viewer" aria-label="${idx.ph ? 'Placeholder' : 'Drawing you can turn'}">
       <div class="stage" id="stage"><div class="fr">${svgText || `<img src="${front(idx)}" alt="">`}</div>${svgText ? '<span class="hint" aria-hidden="true">Drag to turn</span>' : ''}</div>
       ${svgText ? `<div class="ctl" id="ctl"><div class="say" id="say" aria-live="polite" hidden></div>${CONTROLS}</div>` : '<p class="soon-note"><b>The drawing is still to come.</b> This rough stand-in only shows the shape of the case and the main colours.</p>'}
@@ -179,7 +179,7 @@ async function watch(slug) {
   $$('ol.parts button').forEach((b) => b.addEventListener('click', () => {
     const p = parts[+b.dataset.i], num = document.createElement('span'), phone = !matchMedia('(min-width: 900px)').matches;
     show('front');
-    num.className = 'num'; num.textContent = b.textContent; num.style.left = `${p.at[0] / 2}%`; num.style.top = `${(p.at[1] - 16) / 2.48}%`; $('.fr', stage).append(num);
+    $('.hint', stage)?.remove(); num.className = 'num'; num.textContent = b.textContent; num.style.left = `${p.at[0] / 2}%`; num.style.top = `${(p.at[1] - 16) / 2.48}%`; $('.fr', stage).append(num);
     say.innerHTML = `<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p>${phone ? '<button>Back to the list</button>' : ''}`; say.hidden = false;
     if (phone) { $('button', say).addEventListener('click', () => { quiet(); b.scrollIntoView({ block: 'center' }); b.focus({ preventScroll: true }); }); stage.scrollIntoView({ block: 'center' }); }
   }));

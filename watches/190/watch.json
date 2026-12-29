@@ -45,7 +45,7 @@
   },
   {
    "name": "Crown and buttons",
-   "text": "A ribbed white gold crown at 3 with the double G emblem on its end, which is not drawn.",
+   "text": "A ribbed white gold crown at 3 with the double G emblem on its end.",
    "at": null
   },
   {
@@ -71,7 +71,7 @@
   },
   {
    "name": "Lettering",
-   "text": "The maker name in script on the left, in line with the centre, drawn as a bar. CHRONOMETER bends under the power gauge. GLASHUTTE I/SA bends along the lower part of the seconds dial, and MADE IN GERMANY is split left and right of it at the edge.",
+   "text": "The maker name in script on the left, in line with the centre. CHRONOMETER bends under the power gauge. GLASHUTTE I/SA bends along the lower part of the seconds dial, and MADE IN GERMANY is split left and right of it at the edge.",
    "at": null
   },
   {
@@ -277,6 +277,7 @@
   ],
   "front": "Placeholder. The drawing is still to come.",
   "by": "facts checked by a second reader",
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

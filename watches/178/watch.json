@@ -66,7 +66,7 @@
   },
   {
    "name": "Ring",
-   "text": "A wide, flat, brushed steel ring that slopes down a little to the outside. Its edge has fine teeth.",
+   "text": "A wide, flat, brushed steel ring that turns. It slopes down a little to the outside. Its edge has fine teeth.",
    "at": [
     166,
     130
@@ -233,7 +233,7 @@
   }
  },
  "story": "In July 1953 the sales manager of Glycine, Samuel Glur, wrote to the owner of the firm about a talk with a pilot, Captain Ched Brown of Thai Airways. The pilot wanted a waterproof automatic watch with a date, a 24-hour dial and a turning 24-hour ring. Glycine listened and shipped the first Airman before Christmas of the same year. Pilots who cross time zones could now read home time and local time at one glance, without mixing up day and night. In 1955 a neat trick was added. When the crown is pulled out, a tiny pin comes up through the dial at 24 and stops the seconds hand there, so the watch can be set to the second. Later the Airman became closely linked with the war in Vietnam, although it was not standard kit for soldiers there.",
- "note": "The drawing shows the first steel type of about 1955 with a silver-coloured 24-hour dial, on a brown leather strap. It is automatic and runs on the Felsa 692N.",
+ "note": "The drawing shows the first type, in steel and from about 1955, with a silver-coloured 24-hour dial, on a brown leather strap. It is automatic and runs on the Felsa 692N.",
  "lookalikes": [
   {
    "id": 62,
@@ -303,6 +303,7 @@
    "The dealer calls the watch about 1954 to 1955 in the text and 1960s in the table. The tail on the minute hand and the magnifier point to March 1955 or later. The back shows a full patent number, while Glycintennial says that early ones only had a mark for a pending patent. So 1956 is possible too.",
    "No source gave the thickness, so the height of case, ring and glass is an estimate.",
    "The leather strap is not original."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

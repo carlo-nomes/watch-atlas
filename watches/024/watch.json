@@ -91,7 +91,7 @@
   {
    "name": "Digital screen",
    "of": "Dial",
-   "text": "Drawn with a simple time screen: weekday and date on top, large 10:09, small 37 for the seconds. The photo shows a number pad instead.",
+   "text": "Drawn with a simple time screen: weekday and date on top, large 10:09, small 37 for the seconds.",
    "at": [
     100,
     140
@@ -279,7 +279,8 @@
   "facts": "Checked sizes, weight, glass and model number on the Apple page, and dates, prices and sales claims in Wikipedia. Photo licence confirmed.",
   "open": [],
   "by": "care pass",
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "also_similar": [
   "Samsung Galaxy Watch",

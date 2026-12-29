@@ -74,7 +74,7 @@
   },
   {
    "name": "Dial",
-   "text": "Deep blue with a soft sheen, no pattern. Around it lies a darker blue track with white minute lines, and outside that a paler blue ring that slopes up to the glass.",
+   "text": "Deep blue with a soft sheen, no pattern. Around it lies a darker blue track, and outside that a paler blue ring that slopes up to the glass.",
    "at": [
     80,
     160
@@ -90,7 +90,7 @@
   },
   {
    "name": "Minute track",
-   "text": "The sloped ring carries small white numbers at every five minutes, from 5 round to 60, with fine lines between them. The numbers turn with the dial, and those from 20 to 40 are flipped so they can be read from below.",
+   "text": "White lines on the darker blue track, one for every minute. The sloped ring outside it carries small white numbers at every five minutes, from 5 round to 60, with fine lines between them. The numbers turn with the dial, and those from 20 to 40 are flipped so they can be read from below.",
    "at": [
     128,
     91
@@ -294,6 +294,7 @@
    "The two history sources disagree on the 222: one says it marked 222 years of the maker, the other 220.",
    "The price range rests on a 2017 new price and one dealer.",
    "Corrections made after the second reading were not checked by a third person."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

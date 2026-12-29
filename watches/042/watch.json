@@ -38,7 +38,7 @@
   },
   {
    "name": "Lugs",
-   "text": "Long, straight and sharp-edged, with a bright outer face and a darker inner face. The main photo cuts off the tips. Side photos of the same reference show them straight and square-ended, as drawn.",
+   "text": "Long, straight and sharp-edged, with a bright outer face and a darker inner face. The tips are straight and square-ended.",
    "at": [
     58,
     68
@@ -63,7 +63,7 @@
   {
    "name": "Ring marker",
    "of": "Ring",
-   "text": "Orange-tan triangle at the zero point, pointing at the dial. In the photo the ring is turned. It is drawn with zero at 12.",
+   "text": "Orange-tan triangle at the zero point, pointing at the dial. The ring is drawn with zero at 12.",
    "at": [
     100,
     76
@@ -220,7 +220,7 @@
   }
  },
  "story": "Heuer used the name Autavia from 1933 for dashboard timers in cars and aircraft. It joins AUTomobile and AVIAtion. In 1962 the name moved to a wrist chronograph, the first new one under Jack Heuer, who was 29. According to TAG Heuer it was the first Heuer chronograph known by a name and not only by a number. It was also the first Heuer wrist chronograph with a turning ring. The first dials have extra large white small dials and hands fully covered in glowing paint. In 1969 the Autavia got the automatic Calibre 11. The Formula 1 driver Jo Siffert gave his name to one of its colour schemes, which is the racing tie.",
- "note": "The drawing shows an early steel Autavia of 1962 with two small dials and a minute ring. It is wound by hand and runs on the Valjoux 92. There is also a version with three small dials, on the Valjoux 72.",
+ "note": "The drawing shows an early steel Autavia, made from 1962, with two small dials and a minute ring. It is wound by hand and runs on the Valjoux 92. There is also a version with three small dials, on the Valjoux 72.",
  "lookalikes": [
   {
    "id": 55,
@@ -300,7 +300,8 @@
   "facts": "Checked name origin, 1962, Jack Heuer, references and movements against TAG Heuer and OnTheDash. Photo licence confirmed on Wikimedia Commons: public domain, by Jeff stein.",
   "by": "care pass",
   "date": "2026-12-26",
-  "open": []
+  "open": [],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "racing"

@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "ref. 1518",
-  "source": 3
+  "source": 2
  },
  "summary": "A round pink gold watch with a salmon dial that holds a lot of information. Two small windows under 12 show the weekday and month. Below are three small dials, and the largest has a dark blue moon display. Two scales run around the edge.",
  "identify": [
@@ -228,7 +228,7 @@
   }
  },
  "story": "Patek Philippe showed the reference 1518 at the Swiss watch fair in Basel in 1941. According to the auction house Phillips it was the first wristwatch made in series, by any brand, that joined a perpetual calendar with a stopwatch. The dial shows the weekday and month in two windows, the date with a hand, and the moon. Only 281 were made. Sotheby's writes that no other major maker built such a watch with a moon display in series until the 1980s. The look of the 1518 lived on in the watches that followed it at Patek Philippe, first of all the reference 2499: two windows under 12, the moon at 6 and a small dial on each side.",
- "note": "The drawing shows the pink gold version with a salmon dial, from a model made from 1941 to 1954. It is wound by hand and runs on a 13-ligne calibre with 23 jewels. Most others are yellow gold, and four are known in steel.",
+ "note": "The drawing shows the pink gold version with a salmon dial, from a model made from 1941 to 1954. It is wound by hand and runs on a 13-ligne calibre with 23 jewels. About 55 are pink gold, most others are yellow gold, and four are known in steel.",
  "lookalikes": [
   {
    "id": 48,
@@ -295,7 +295,8 @@
   "date": "2026-12-26",
   "notes": [
    "Family is set to patek-perpetual-chronograph, to match ref. 2499 (48) if that watch gets the same word."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "also_similar": [
   "Patek Philippe Ref. 3970",

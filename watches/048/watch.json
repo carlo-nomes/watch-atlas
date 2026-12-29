@@ -177,7 +177,7 @@
   },
   {
    "name": "Join",
-   "text": "Strap on a pin between the lugs, with a narrow gap. The photo is dark there, so this is an estimate.",
+   "text": "Strap on a pin between the lugs, with a narrow gap. The size of the gap is an estimate.",
    "at": [
     100,
     67
@@ -306,7 +306,8 @@
   "notes": [
    "Family is set to patek-perpetual-chronograph, shared with watch 28.",
    "Thickness is an estimate. Phillips, Sotheby's and the Phillips guide give no thickness."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [],
  "also_similar": [

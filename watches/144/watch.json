@@ -136,7 +136,7 @@
   },
   {
    "name": "Small dials",
-   "text": "None.",
+   "text": "None on the front. The back has dials for 15 minutes and for the seconds, and a power gauge.",
    "at": null
   },
   {
@@ -255,7 +255,7 @@
  "price": {
   "low": 38000,
   "high": 57000,
-  "state": "auction",
+  "state": "used",
   "covers": "Pre-owned, first version in white gold. At Phillips the watch shown here sold for 47,880 Swiss francs in 2020 and number 3 for 53,340 in 2024. A Collected Man asked 33,000 and 41,500 pounds for two listings. Rough conversions.",
   "estimate": true,
   "date": "2026-12",
@@ -313,6 +313,7 @@
    "The depth to which it resists water was not found.",
    "Sources disagree on when Urwerk began: 1995 (A Collected Man) or 1997 (Phillips).",
    "The scale looks blue-grey in the Phillips photos. The maker says the plate is coated black, so the blue may come from the glass."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

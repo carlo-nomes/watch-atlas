@@ -17,7 +17,7 @@
  },
  "real": {
   "label": "the first version of 1959",
-  "source": 2
+  "source": 1
  },
  "summary": "A plain round steel watch from 1959 with a silver-white dial and no date. A wide, sloping polished rim holds the domed glass, and four long lugs carry a steel bracelet with three narrow rows of links between two wide ones. The hour markers are raised steel daggers that point to the centre, with a double one at 12. The hands are sharp triangles. Nothing on the front shows what made it new: rubber rings that seal the glass, the back and the crown.",
  "identify": [
@@ -261,6 +261,7 @@
    "Citizen shows a watch with another dial as the original, with the model name at the top. When that dial was made was not found.",
    "The price rests on a single listing in US dollars.",
    "Corrections made after the second reading were not checked by a third person."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

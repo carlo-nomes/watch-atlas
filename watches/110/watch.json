@@ -44,15 +44,6 @@
    ]
   },
   {
-   "name": "Shield",
-   "of": "Case",
-   "text": "A small yellow shield with a point at the bottom and a yellow triangle in it. On the watch it holds two words about shock resistance, drawn here as two bars.",
-   "at": [
-    81,
-    110
-   ]
-  },
-  {
    "name": "Lugs",
    "text": "None that stand out. Wide resin ends lead from the case to the strap.",
    "at": null
@@ -96,6 +87,15 @@
    "at": [
     72,
     153
+   ]
+  },
+  {
+   "name": "Shield",
+   "of": "Dial",
+   "text": "A small yellow shield with a point at the bottom and a yellow triangle in it. On the watch it holds two words about shock resistance, drawn here as two bars.",
+   "at": [
+    81,
+    110
    ]
   },
   {
@@ -317,6 +317,7 @@
    "The brick pattern is drawn coarser than on the watch.",
    "The angle of the six notches on the back differs per watch, because the back is screwed in.",
    "Corrections made after the second reading were not checked by a third person."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  }
 }

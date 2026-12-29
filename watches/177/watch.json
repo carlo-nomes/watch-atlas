@@ -50,7 +50,7 @@
   },
   {
    "name": "Ring",
-   "text": "A flat silver-coloured steel ring that stands slightly over the case. Its edge has fine teeth all around. A thin black circle divides it into two rows.",
+   "text": "A flat, turning, silver-coloured steel ring that stands slightly over the case. Its edge has fine teeth all around. A thin black circle divides it into two rows.",
    "at": null
   },
   {
@@ -77,7 +77,7 @@
   },
   {
    "name": "Lettering",
-   "text": "A bar stands for the maker name in script at the upper left, with GENEVE under it. At the lower left stand a small starfish, DEEPSTAR and 10 ATM. in white.",
+   "text": "The maker name stands in script at the upper left, with GENEVE under it. At the lower left stand a small starfish, DEEPSTAR and 10 ATM. in white.",
    "at": null
   },
   {
@@ -197,11 +197,11 @@
   "made": {
    "v": "About 1965",
    "src": 1,
-   "note": "Sources give different years for the start of the model, see the open points."
+   "note": "Sources give different years for the start of the model."
   }
  },
  "story": "Aquastar grew out of the Geneva firm JeanRichard and was led by Frédéric Robert, who dived himself. The brand made tools for divers, and the Deepstar was its stopwatch. The ring is the clever part. A diver who goes down twice in one day still carries nitrogen from the first dive, so the second one has to be shorter. The ring helps to work that out without a table on paper. According to Aquastar's own site, Marc Jasinski filed the patent for it in May 1964. From 1965 the brand supplied watches to the team of Jacques Cousteau. Inside the Deepstar is the Valjoux 23, a hand-wound stopwatch movement that many other brands used too. The same watch was sold with the names Duward and Lorenz on the dial. Aquastar brought the design back in 2020.",
- "note": "The drawing shows the first steel Deepstar of about 1965 with a dark plum-brown dial, on a black rubber strap. It is wound by hand and runs on the Valjoux 23.",
+ "note": "The drawing shows the first type of Deepstar, of about 1965, in steel with a dark plum-brown dial, on a black rubber strap. It is wound by hand and runs on the Valjoux 23.",
  "lookalikes": [
   {
    "id": 42,
@@ -286,6 +286,7 @@
    "The width is given as 37, 38 and 40 mm.",
    "No straight photo of the back or the side was found.",
    "No source gave the thickness or a reference number."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

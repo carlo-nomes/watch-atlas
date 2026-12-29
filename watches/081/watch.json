@@ -14,7 +14,7 @@
  },
  "real": {
   "label": "ref. L2.678.4.11.0",
-  "source": 3
+  "source": 1
  },
  "summary": "A very large round steel pilot's watch with a cream dial full of scales. The ring is engraved with 1 to 15, and Roman hours, degree numbers and a small turning disc sit inside it. Blued hands with open circles and a big onion crown complete it.",
  "identify": [
@@ -288,7 +288,8 @@
   "notes": [
    "The dealer example and the maker's photo both show blue numbers on the ring and dial. The Commons photo shows dark ones.",
    "Strap and join were an estimate until this pass. They now follow the maker's photo."
-  ]
+  ],
+  "page": "Note, price, reference link, story and parts compared with this watch's facts, sources and drawing, 2026-12-29."
  },
  "collections": [
   "aviation"
