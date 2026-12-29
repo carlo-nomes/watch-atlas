@@ -15,6 +15,10 @@
   "what": "ref. H77605135, 42 mm",
   "when": "2016"
  },
+ "real": {
+  "label": "ref. H77605135",
+  "source": 1
+ },
  "summary": "A broad steel dive watch of 42 mm with a black dial and a black turning ring. What sets it apart sits on the right: a large screw-down cap covers the crown at 3, and a small arm with a plate marked LOCK ties that cap to the case at 2. The dial has a big 12, white triangles at 3, 6 and 9 that point to the centre, and white bars at the other hours. The hour hand ends in a broad arrowhead and the seconds hand has a red tip. A small date window sits between 4 and 5. The steel bracelet has three rows with a wide polished middle row.",
  "identify": [
   "A plate marked LOCK at 2 and an arm that runs down to a large faceted cap over the crown at 3.",
@@ -47,6 +51,23 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "The crown at 3 hides under a large screw-down cap, almost 10 mm across. The cap has broad flat facets round its barrel, a dark neck on the case side and a narrower faceted end with a flat face. To set the watch you unscrew the cap first. No pushers.",
+   "at": [
+    178,
+    142
+   ]
+  },
+  {
+   "name": "Crown guard",
+   "of": "Crown and buttons",
+   "text": "A steel plate marked LOCK lies at 2. It is only a marking: what holds the cap is its thread. Below the plate a short arm turns on a pivot and ends in a grooved ring round the neck of the cap, so the cap stays on the watch when it is unscrewed. A blunt point of the case guards the cap from below.",
+   "at": [
+    173,
+    101
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A black aluminium ring that turns one way only. It carries a white line for every minute, thicker bars at 5, 15, 25, 35, 45 and 55, and the numbers 10, 20, 30, 40 and 50, which stand with their tops outwards.",
    "at": [
@@ -56,6 +77,7 @@
   },
   {
    "name": "Ring edge",
+   "of": "Ring",
    "text": "A narrow steel edge that steps in and out. It stands out a little at 12, 2, 4, 6, 8 and 10 and is cut back at the six hours between them, so the ring is easy to grip. The black ring follows the same line.",
    "at": [
     39.7,
@@ -64,6 +86,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A white triangle at 12 that points to the centre, with a glowing dot in it.",
    "at": [
     100,
@@ -80,7 +103,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black with a soft sunray sheen, drawn here as plain black. A track of short white lines for the minutes runs round the edge.",
+   "text": "Black with a soft sunray sheen, drawn here as plain black.",
    "at": [
     118,
     150
@@ -95,8 +118,16 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "A track of short white lines runs round the edge of the dial.",
+   "at": [
+    55.7,
+    128
+   ]
+  },
+  {
    "name": "Hour markers",
-   "text": "A large 12 with square, open figures at the top. At 3, 6 and 9 are white triangles with the wide end at the edge and the point towards the centre. The other seven hours have white bars in thin steel frames. All of them glow in the dark.",
+   "text": "A large 12 with square, open figures at the top. At 3, 6 and 9 are white triangles with the wide end at the edge and the point towards the centre. The other eight hours have white bars in thin steel frames. All of them glow in the dark.",
    "at": [
     142.5,
     140
@@ -138,22 +169,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "The crown at 3 hides under a large screw-down cap, almost 10 mm across. The cap has broad flat facets round its barrel, a dark neck on the case side and a narrower faceted end with a flat face. To set the watch you unscrew the cap first. No pushers.",
-   "at": [
-    178,
-    142
-   ]
-  },
-  {
-   "name": "Crown guard",
-   "text": "A steel plate marked LOCK lies at 2. It is only a marking: what holds the cap is its thread. Below the plate a short arm turns on a pivot and ends in a grooved ring round the neck of the cap, so the cap stays on the watch when it is unscrewed. A blunt point of the case guards the cap from below.",
-   "at": [
-    173,
-    101
-   ]
   },
   {
    "name": "Band",
@@ -238,6 +253,7 @@
   }
  },
  "story": "Hamilton says the first Frogman was made for the diving teams of the US Navy, the frogmen. In 1951 it appeared in the film The Frogmen, which Time and Watches calls the first time the brand was seen on screen. In 2016 Hamilton brought the name back in two sizes: a 46 mm titanium watch for 1,000 metres with a helium valve, and 42 mm steel watches for 300 metres. All of them keep the device that protected the crown of the old watch, a screw-down cap held to the case by an arm. The back shows a diver. Inside runs the automatic calibre H-10, which keeps going for 80 hours. The 42 mm steel watches cost 995 euros at launch. The version drawn here, with a black dial on a steel bracelet, was also seen in the 2023 film Supercell.",
+ "note": "The drawing shows the 42 mm steel version of 2016 with a black dial and ring, on a steel bracelet. It is automatic and runs on calibre H-10, for 80 hours. There was also a 46 mm version in titanium.",
  "lookalikes": [
   {
    "id": 26,
@@ -258,7 +274,9 @@
   "Hamilton Khaki Navy BeLOWZERO"
  ],
  "price": {
-  "range": "about €1,000–1,300",
+  "low": 1000,
+  "high": 1300,
+  "state": "new",
   "covers": "New. The 42 mm steel models cost 995 euros at launch in 2016. The maker's last US list price for this reference on the bracelet was 1,295 dollars, taken as roughly the same in euros and not converted at an exact rate.",
   "estimate": true,
   "date": "2026-12",

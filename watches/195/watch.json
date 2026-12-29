@@ -15,6 +15,10 @@
   "what": "40 mm, hand-wound, no name, no date",
   "when": "2017"
  },
+ "real": {
+  "label": "the 40 mm hand-wound version",
+  "source": 1
+ },
  "summary": "A brushed steel pilot's watch of 40 mm with an almost empty black dial. There is no name on it and no date. White numerals run from 1 to 11, and a triangle with two dots stands at 12. The hands are blue steel around a pale glowing fill. A round ribbed crown sits at 3, and the lugs are long and flow out of the case in a wide curve. The tan strap has two steel rivets at each end.",
  "identify": [
   "No name anywhere on the black dial.",
@@ -39,6 +43,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four long lugs with a broad brushed top. They grow out of the case in a wide curve and end square.",
+   "at": [
+    142,
+    217
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A round crown at 3 with deep ribs, like a small onion, with a dull surface. No guards.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A narrow, smooth, sloping steel rim without print.",
    "at": [
@@ -56,11 +76,16 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black, without a name or any other text that shows at arm's length.",
+   "text": "Matt black.",
    "at": [
     122,
     152
    ]
+  },
+  {
+   "name": "Lettering",
+   "text": "None that shows at arm's length. There is no name on the dial.",
+   "at": null
   },
   {
    "name": "Minute track",
@@ -71,7 +96,7 @@
    ]
   },
   {
-   "name": "Hour numerals",
+   "name": "Hour markers",
    "text": "Upright white numerals 1 to 11, plain and rounded. The 1 is a bare stroke and the 11 two strokes.",
    "at": [
     142,
@@ -80,6 +105,7 @@
   },
   {
    "name": "Triangle",
+   "of": "Hour markers",
    "text": "A white triangle under the bar at 12, pointing up. A round dot sits left and right of its tip.",
    "at": [
     100,
@@ -111,20 +137,14 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A round crown at 3 with deep ribs, like a small onion, with a dull surface. No guards.",
-   "at": [
-    181,
-    140
-   ]
+   "name": "Date",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four long lugs with a broad brushed top. They grow out of the case in a wide curve and end square.",
-   "at": [
-    142,
-    217
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -136,6 +156,7 @@
   },
   {
    "name": "Rivets",
+   "of": "Band",
    "text": "Two round polished steel rivets side by side at each strap end.",
    "at": [
     116.8,
@@ -211,6 +232,7 @@
   }
  },
  "story": "Walter Storz started Stowa in 1927. In the Second World War it was one of five makers of the huge observer's watches for the German air force. Watchmaker Jörg Schauer took over the brand in 1996. A year later, for its seventieth birthday, a new 40 mm pilot's watch came out in a run of 70. Stowa says the model is still made in almost the same form. The dial follows the first wartime layout, called Type A: hours 1 to 11, a triangle with two dots and no name, since the old ones had none on the dial either. Buyers can choose hand-wound or automatic, 36 or 40 mm, and also the later Type B dial with large minutes. Schauer sold the watches directly for many years. Since 2021 Stowa has belonged to the Tempus Arte group.",
+ "note": "The drawing shows the 40 mm steel version without a name or date, on a tan leather strap, as sold in 2017. It is wound by hand and runs on the ETA 2804-2, for about 42 hours. There are also automatic and 36 mm versions.",
  "lookalikes": [
   {
    "id": 194,
@@ -236,7 +258,9 @@
   "Archimede Pilot 39"
  ],
  "price": {
-  "range": "about €1,350 to €1,560",
+  "low": 1350,
+  "high": 1560,
+  "state": "new",
   "covers": "New from the maker, depending on the movement, in December 2026. The site shows €1,134 to €1,311 without sales tax. The range here adds 19 percent German tax. The hand-wound one cost €950 in 2017.",
   "link": "https://www.stowa.de/flieger-classic-40",
   "date": "2026-12",

@@ -14,6 +14,10 @@
   "what": "ref. RDDBEX0354, steel, silver dial",
   "when": "about 2015"
  },
+ "real": {
+  "label": "ref. RDDBEX0354",
+  "source": 1
+ },
  "summary": "A round steel watch of 42 mm whose ring looks as if someone cut it with a blade: a wide polished band with short notches all around. At the top and at the bottom it has three lugs instead of two, with a narrow one in the middle that splits the strap. The silver dial shines like sun rays. Huge black Roman numerals are pulled out of shape and all point to the centre. A plain pale small seconds dial at 9 covers part of them, and a date sits in the middle of the VI.",
  "identify": [
   "A wide polished ring with short sharp notches cut into its edge, all the way around.",
@@ -35,18 +39,35 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "Wide, slightly sloping polished steel band. Twenty-four short V-shaped notches run in from the outer edge, evenly spaced, like bites taken out of it.",
+   "name": "Lugs",
+   "text": "Three at the top and three at the bottom: a wide one on each side and a narrow one in the middle.",
    "at": null
   },
   {
    "name": "Outer lugs",
+   "of": "Lugs",
    "text": "Four long wide lugs, brushed on the outside. They stand almost upright beside the strap, and their ends are cut off straight.",
    "at": null
   },
   {
    "name": "Middle lugs",
+   "of": "Lugs",
    "text": "One narrow steel bar at 12 and one at 6. Each runs from the ring into the strap and splits its end in two.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Steel crown at 3 with cut notches like those of the ring and the linked R and D on its end.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "Wide, slightly sloping polished steel band. Twenty-four short V-shaped notches run in from the outer edge, evenly spaced, like bites taken out of it.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "A clear round glass inside the ring.",
    "at": null
   },
   {
@@ -55,23 +76,24 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "The maker name in small black capitals follows a curve above XII. POINÇON DE GENEVE follows the curve below VI, and SWISS MADE stands on the outer track.",
+   "at": null
+  },
+  {
    "name": "Minute track",
    "text": "A flat pale ring around the dial with short black lines for the minutes and a small dark square at every hour.",
    "at": null
   },
   {
-   "name": "Numerals",
+   "name": "Hour markers",
    "text": "Twelve black Roman numerals, stretched and widening towards the edge. They all stand with their feet to the centre, so those at the bottom are upside down. The 4 is written IIII. XII is shorter, to leave room for the name.",
    "at": null
   },
   {
    "name": "Covered numerals",
+   "of": "Hour markers",
    "text": "The small seconds dial hides the inner half or more of VIII, IX and X. Only their outer ends show.",
-   "at": null
-  },
-  {
-   "name": "Lettering",
-   "text": "The maker name in small black capitals follows a curve above XII. POINÇON DE GENEVE follows the curve below VI, and SWISS MADE stands on the outer track.",
    "at": null
   },
   {
@@ -85,13 +107,8 @@
    "at": null
   },
   {
-   "name": "Small seconds",
-   "text": "A plain cream-white disc at 9, a little over a third as wide as the dial, with a thin black rim and fine black lines. It has no figures. Its right edge comes close to the centre, so the foot of the hands covers it a little.",
-   "at": null
-  },
-  {
-   "name": "Small seconds hand",
-   "text": "A thin dark needle with a small ring at its axis and a short arrow-shaped tail.",
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at 9.",
    "at": null
   },
   {
@@ -100,18 +117,30 @@
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "Steel crown at 3 with cut notches like those of the ring and the linked R and D on its end.",
+   "name": "Small dials",
+   "text": "One, for the seconds. It is a plain cream-white disc at 9, a little over a third as wide as the dial, with a thin black rim and fine black lines. It has no figures. Its right edge comes close to the centre, so the foot of the hands covers it a little.",
    "at": null
   },
   {
-   "name": "Strap",
-   "text": "Black alligator leather with large scales and black stitching. It is as wide as the space between the outer lugs.",
+   "name": "Small seconds hand",
+   "of": "Small dials",
+   "text": "A thin dark needle with a small ring at its axis and a short arrow-shaped tail.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Black alligator leather with large scales and black stitching.",
    "at": null
   },
   {
    "name": "Clasp",
+   "of": "Band",
    "text": "Steel folding clasp under the wrist. The polished frame on the outside carries the maker name.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap fills the whole space between the outer lugs, on both sides of the middle lug.",
    "at": null
   }
  ],
@@ -177,6 +206,7 @@
   }
  },
  "story": "Watchmaker Roger Dubuis set up his firm in Geneva in 1995. Ten years later the brand brought out the Excalibur, named after the sword of King Arthur. The brand itself tells a story of a customer who gave a medieval sword to Carlos Dias of the firm. The notched ring and the three lugs were there from the start. In 2012 a calmer 42 mm family joined the existing models of 45 and 36 mm. It dropped the guards that the 45 mm model has beside its crown, but kept the lugs, the ring and the stretched Roman numerals. Its automatic movements carry the Geneva Seal, a mark for fine finishing by hand. The same collection also brought the open-worked look with a large star over the movement, which the brand uses to this day. That side of the Excalibur looks very different from the closed dial shown here.",
+ "note": "The drawing shows a steel 42 mm watch of 2015 with a closed silver dial, on a black alligator strap. It is automatic and runs on calibre RD640, for 52 hours. Many other versions are open-worked, with a large star.",
  "lookalikes": [
   {
    "id": 102,
@@ -201,7 +231,9 @@
   "Roger Dubuis Excalibur Spider"
  ],
  "price": {
-  "range": "about €8,000",
+  "low": 8000,
+  "high": 8000,
+  "state": "used",
   "covers": "Pre-owned. One dealer in Geneva asks 7,400 Swiss francs for this reference without box or papers.",
   "estimate": true,
   "date": "2026-12",

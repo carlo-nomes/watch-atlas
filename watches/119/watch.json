@@ -13,6 +13,10 @@
   "what": "ref. M79030N, steel",
   "when": "from 2018"
  },
+ "real": {
+  "label": "ref. M79030N",
+  "source": 4
+ },
  "summary": "A round steel dive watch of 39 mm with a black dial and a black turning ring. Everything printed on it is gold-coloured: the minute circle, the ring numbers and the frames of the hands and markers. The markers are cream dots, with bars at 3, 6 and 9 and a long triangle at 12. The hour hand carries a large angular lozenge and the seconds hand a small one. A red triangle with a pale dot marks the zero of the ring. The large crown has no guards and there is no date. The steel bracelet has small rivet heads on its sides and steps in at every link.",
  "identify": [
   "An hour hand with a large angular lozenge near its tip, large cream dots, no date and a big crown without guards.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One large ridged steel crown at 3 that screws down. It stands on a short steel tube and has no guards beside it. Its end carries the maker's rose emblem, which is not drawn. No pushers.",
+   "at": [
+    181,
+    140.3
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A black aluminium ring that turns one way. The print is gold-coloured: bars at 5, 15, 25, 35, 45 and 55, the numbers 10 to 50 with their tops outwards, and a short line for each of the first 15 minutes.",
    "at": [
@@ -54,6 +66,7 @@
   },
   {
    "name": "Ring edge",
+   "of": "Ring",
    "text": "A narrow steel edge with very fine teeth all the way round.",
    "at": [
     27.2,
@@ -62,6 +75,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A small red triangle at 12 that points to the centre. On it sits a pale glowing dot in a gold-coloured rim.",
    "at": [
     100,
@@ -78,7 +92,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black, and matt on the photos. A thin gold-coloured circle runs near the edge, with a short line for every minute on its inside and heavier lines at the hours.",
+   "text": "Black, and matt on the photos.",
    "at": [
     118,
     150
@@ -90,6 +104,14 @@
    "at": [
     100,
     125.6
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A thin gold-coloured circle runs near the edge of the dial, with a short line for every minute on its inside and heavier lines at the hours.",
+   "at": [
+    148.3,
+    127
    ]
   },
   {
@@ -133,14 +155,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One large ridged steel crown at 3 that screws down. It stands on a short steel tube and has no guards beside it. Its end carries the maker's rose emblem, which is not drawn. No pushers.",
-   "at": [
-    181,
-    140.3
-   ]
   },
   {
    "name": "Band",
@@ -223,6 +237,7 @@
   }
  },
  "story": "Tudor showed the Black Bay Fifty-Eight at the Baselworld fair in March 2018. It is named after 1958, the year of reference 7924, known as the Big Crown, which was Tudor's first dive watch that stayed tight to 200 metres. At 39 mm wide and 11.9 mm thick it was clearly smaller than the 41 mm Black Bay, which stands more than 14 mm high. To make that possible Tudor built a smaller movement, the calibre MT5402. It runs for 70 hours, has a silicon balance spring and is tested as a chronometer. The black dial with gold-coloured print and the red triangle on the ring recall Tudor's dive watches of the 1950s. On the steel bracelet the watch cost 3,400 Swiss francs. In April 2026 Tudor presented a reworked Black Bay 58 that is 11.7 mm thick.",
+ "note": "The drawing shows the steel version of 2018 with a black dial and ring and gold-coloured print. It is automatic and runs on calibre MT5402, for 70 hours.",
  "lookalikes": [
   {
    "id": 85,
@@ -248,7 +263,9 @@
   "Tudor Pelagos 39"
  ],
  "price": {
-  "range": "about €3,500",
+  "low": 3500,
+  "high": 3500,
+  "state": "new",
   "covers": "List price at launch in 2018 on the steel bracelet: 3,400 Swiss francs or 3,575 US dollars. Taken as roughly 3,500 euros, not converted at an exact rate. Pre-owned prices were not checked.",
   "estimate": true,
   "date": "2026-12",

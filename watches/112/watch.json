@@ -15,6 +15,10 @@
   "what": "first series",
   "when": "1954 to 1955"
  },
+ "real": {
+  "label": "the first series, pre-806",
+  "source": 1
+ },
  "summary": "A round steel stopwatch watch of about 40 mm with a glossy black dial full of white scales. Around it sits a cream slide-rule ring, edged with about 125 very small steel beads. The large hour numerals have aged to orange-tan. The three small dials are black too. The dial carries only the wings of a pilots’ club and the model name, not the name of the maker.",
  "identify": [
   "About 125 fine beads around the ring. Watch 16, the later reference 806, has fewer and larger ones.",
@@ -47,6 +51,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A large ridged crown at 3, a sixth as high as the ring is wide. Round pushers with thick necks at 2 and 4.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A steel ring that turns, with about 125 fine round beads for grip, also with gloves on. It moves the cream scale under the glass.",
    "at": [
@@ -56,6 +68,7 @@
   },
   {
    "name": "Outer slide-rule scale",
+   "of": "Ring",
    "text": "Black figures from 10 to 95 on cream. The spacing gets tighter as the numbers rise, as on every slide rule. In the drawing 40 stands at the top, as in the photo.",
    "at": [
     166.5,
@@ -80,6 +93,7 @@
   },
   {
    "name": "Marks for conversion",
+   "of": "Dial",
    "text": "A triangle at MPH stands for 60 minutes. Small triangles at NAUT., STAT. and KM turn sea miles, land miles and kilometres into each other.",
    "at": [
     100,
@@ -95,8 +109,16 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "A fine pale track with fifths of a second runs just outside the hour numerals.",
+   "at": [
+    88.4,
+    96.5
+   ]
+  },
+  {
    "name": "Hour markers",
-   "text": "Large upright numerals. Those at 3, 6 and 9 give way to the small dials. The glowing paint has turned orange-tan with age. A fine track with fifths of a second runs just outside them.",
+   "text": "Large upright numerals. Those at 3, 6 and 9 give way to the small dials. The glowing paint has turned orange-tan with age.",
    "at": [
     131,
     121
@@ -127,24 +149,16 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Three of the same size, sunk a little and just as black as the dial. Running seconds at 9. At 3 a 30-minute counter with longer lines at 3, 6 and 9 minutes. At 6 a counter for 12 hours.",
-   "at": [
-    129.2,
-    146
-   ]
-  },
-  {
    "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A large ridged crown at 3, a sixth as high as the ring is wide. Round pushers with thick necks at 2 and 4.",
+   "name": "Small dials",
+   "text": "Three of the same size, sunk a little and just as black as the dial. Running seconds at 9. At 3 a 30-minute counter with longer lines at 3, 6 and 9 minutes. At 6 a counter for 12 hours.",
    "at": [
-    181,
-    140
+    129.2,
+    146
    ]
   },
   {
@@ -223,6 +237,7 @@
   }
  },
  "story": "Breitling put a slide rule on a wristwatch in the early 1940s with the Chronomat. The Navitimer took the idea into the cockpit: turn the ring, and it works out speed, distance, fuel use and climb. Phillips dates the design to 1952 and the first watches to late 1954. They were meant only for members of AOPA, an American club of aircraft owners and pilots, at 87.50 dollars. That is why the dial shows the wings of the club but no maker name. Inside was the Valjoux 72. After about a year Breitling moved to the Venus 178, put larger beads on the ring and gave the watch the number 806. Fewer than 1,200 of the first series are thought to exist. White small dials only came in 1963.",
+ "note": "The drawing shows the first steel series of 1954 and 1955, on a brown leather strap. It is wound by hand and runs on the Valjoux 72.",
  "lookalikes": [
   {
    "id": 16,
@@ -247,7 +262,9 @@
   "Breitling Navitimer Ref. 806 1959 Re-Edition"
  ],
  "price": {
-  "range": "€14,000–26,000",
+  "low": 14000,
+  "high": 26000,
+  "state": "both",
   "covers": "Three prices for first-series watches: 15,000 dollars (Craft & Tailored, listed 2025), 21,000 dollars (Hairspring, listed since 2023) and 27,500 dollars at auction (Phillips, December 2018). Converted at the ECB rate of December 2026",
   "estimate": true,
   "date": "2026-12",

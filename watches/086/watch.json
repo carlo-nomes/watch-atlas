@@ -12,6 +12,10 @@
   "what": "early hardmetal model",
   "when": ""
  },
+ "real": {
+  "label": "the early hardmetal model",
+  "source": 3
+ },
  "summary": "A smooth dark grey metal case shaped like an oval shield, taller than wide, that covers the start of the bracelet. The round silver dial sits in a pale ring and carries a raised metal circle cut into parts. A small red spot sits under 12.",
  "identify": [
   "Glance: the big smooth oval case without lugs, with a round dial inside.",
@@ -29,10 +33,23 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Tall oval of scratch-resistant hardmetal, polished dark grey, sloping down on all sides. No lugs. The exact height is an estimate.",
+   "text": "Tall oval of scratch-resistant hardmetal, polished dark grey, sloping down on all sides. The exact height is an estimate.",
    "at": [
     40,
     170
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None can be seen.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged steel crown at 3, partly under the case. No pushers.",
+   "at": [
+    178,
+    140
    ]
   },
   {
@@ -50,18 +67,19 @@
   },
   {
    "name": "Dial",
-   "text": "Silver grey with a soft sunburst in the middle and thin minute lines near the edge.",
+   "text": "Silver grey with a soft sunburst in the middle.",
    "at": [
     120,
     152
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "A raised silver ring split at the hours. Double bars cross it at 12, 6 and 9. Small green dots sit outside.",
+   "name": "Moving symbol",
+   "of": "Dial",
+   "text": "Round red spot under 12 with a small turning part. Drawn with a plain bar in place of the brand's anchor.",
    "at": [
-    58,
-    140
+    100,
+    116
    ]
   },
   {
@@ -70,6 +88,22 @@
    "at": [
     100,
     163
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Thin dark lines near the edge of the dial.",
+   "at": [
+    87,
+    188
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "A raised silver ring split at the hours. Double bars cross it at 12, 6 and 9. Small green dots sit outside.",
+   "at": [
+    58,
+    140
    ]
   },
   {
@@ -110,22 +144,6 @@
    "at": null
   },
   {
-   "name": "Moving symbol",
-   "text": "Round red spot under 12 with a small turning part. Drawn with a plain bar in place of the brand's anchor.",
-   "at": [
-    100,
-    116
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged steel crown at 3, partly under the case. No pushers.",
-   "at": [
-    178,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet of short staggered blocks in five columns, with fine cross grooves and dark gaps.",
    "at": [
@@ -135,7 +153,7 @@
   },
   {
    "name": "Join",
-   "text": "The bracelet runs under the case. No lugs and no gap can be seen.",
+   "text": "The bracelet runs under the case. No gap can be seen.",
    "at": [
     100,
     57
@@ -188,6 +206,7 @@
   }
  },
  "story": "Rado presented the DiaStar at the Basel fair in spring 1962, after three years of development. The case is made of hardmetal, a tungsten carbide alloy that Rado patented for watch cases in November 1961, and the glass is sapphire. Rado sold it as the first scratchproof watch in the world, and it was the first company to combine those two materials. That is why it sits in the group of firsts. The oval shape that covers the start of the bracelet was not planned as a style. According to the Swiss watch federation it came from the limits of machining such a hard metal, and the people at Rado liked it. Nearly five million had been sold by its 60th birthday in 2022. Rado still makes it, as the DiaStar Original.",
+ "note": "The drawing shows an early hardmetal model with a silver dial and a date. It is automatic.",
  "lookalikes": [
   {
    "id": 72,
@@ -199,7 +218,9 @@
   }
  ],
  "price": {
-  "range": "€200–2,000",
+  "low": 200,
+  "high": 2000,
+  "state": "both",
   "covers": "vintage DiaStars (low end) to a new DiaStar Original (high end)",
   "estimate": true,
   "date": "2026-12",

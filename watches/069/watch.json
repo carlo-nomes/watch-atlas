@@ -12,6 +12,10 @@
   "what": "black mother-of-pearl dial, 40 mm",
   "when": "2006"
  },
+ "real": {
+  "label": "the black mother-of-pearl edition",
+  "source": 4
+ },
  "summary": "A round red gold watch with two complete clocks side by side on a black dial. Each silver clock has a small seconds dial that overlaps its lower part, like a figure eight. A gold power scale curves between them. The main crown sits at the top, between the lugs.",
  "identify": [
   "Two identical clocks side by side, and a crown at 12.",
@@ -29,10 +33,18 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round polished red gold with a soft, rounded edge. Four slim gold lugs that curve out of the case.",
+   "text": "Round polished red gold with a soft, rounded edge.",
    "at": [
     55,
     65
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four slim gold lugs that curve out of the case.",
+   "at": [
+    147,
+    62
    ]
   },
   {
@@ -45,6 +57,7 @@
   },
   {
    "name": "Second crown",
+   "of": "Crown and buttons",
    "text": "A similar gold crown at about 4, angled away from the centre. Pulling it sets both seconds hands back to zero.",
    "at": [
     171,
@@ -66,26 +79,18 @@
   },
   {
    "name": "Dial",
-   "text": "Black mother-of-pearl. It looks plain black until light falls on it at an angle. Small dark screws hold the parts. Gold bars stand in for the lettering: two straight, two curved along the bottom.",
+   "text": "Black mother-of-pearl. It looks plain black until light falls on it at an angle. Small dark screws hold the parts.",
    "at": [
     100,
     152
    ]
   },
   {
-   "name": "Second time display",
-   "text": "Two equal silver dials, left and right. They can show two time zones; here both show 10:09.",
+   "name": "Lettering",
+   "text": "Gold bars stand in for the lettering: two straight ones at the bottom of the dial and two curved ones along the edge.",
    "at": [
-    131,
-    131
-   ]
-  },
-  {
-   "name": "Hour markers",
-   "text": "Black Arabic numerals from 8 through 12 to 4. The small seconds dial takes the place of 5, 6 and 7.",
-   "at": [
-    53,
-    135
+    100,
+    176.5
    ]
   },
   {
@@ -94,6 +99,14 @@
    "at": [
     47,
     117
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Arabic numerals from 8 through 12 to 4. The small seconds dial takes the place of 5, 6 and 7.",
+   "at": [
+    53,
+    135
    ]
   },
   {
@@ -121,6 +134,11 @@
    ]
   },
   {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
    "name": "Small dials",
    "text": "Four in all: two for hours and minutes with a fine squared centre, and two smaller ones for seconds.",
    "at": [
@@ -129,17 +147,22 @@
    ]
   },
   {
+   "name": "Second time display",
+   "of": "Small dials",
+   "text": "Two equal silver dials, left and right. They can show two time zones; here both show 10:09.",
+   "at": [
+    131,
+    131
+   ]
+  },
+  {
    "name": "Power gauge",
+   "of": "Small dials",
    "text": "Gold numbers 0 to 40 in an arc between the dials, with a dark hand that is hard to see. The numbers are hours of power left.",
    "at": [
     104,
     100
    ]
-  },
-  {
-   "name": "Date",
-   "text": "None.",
-   "at": null
   },
   {
    "name": "Band",
@@ -151,7 +174,7 @@
   },
   {
    "name": "Join",
-   "text": "It follows the case and ends close to the top crown.",
+   "text": "The strap follows the case and ends close to the top crown.",
    "at": [
     100,
     47
@@ -210,6 +233,7 @@
   }
  },
  "story": "François-Paul Journe presented the Chronomètre à Résonance in 2000, when his company was less than a year old. Inside are two sets of works side by side. Their two balance wheels swing in opposite directions and are tuned to the same rhythm. They pass energy to each other and so stay in step. If a knock speeds one up, the other slows down, and both return to the shared rhythm. Christiaan Huygens noticed the effect on pendulum clocks in the 1600s. Antide Janvier and Abraham-Louis Breguet later used it in clocks and a few pocket watches. On the dial this shows as two matching clocks, which can be set to two time zones. The first design, with the crown at 12, was made until 2019. The version of 2020 has its crown at 2.",
+ "note": "The drawing shows the 40 mm version in red gold with a black mother-of-pearl dial, made for the retailer Sincere in 2006. It is wound by hand and runs on calibre 1499.2.",
  "lookalikes": [
   {
    "id": 29,
@@ -233,7 +257,9 @@
   }
  ],
  "price": {
-  "range": "€478,000–3.2 million",
+  "low": 478000,
+  "high": 3200000,
+  "state": "auction",
   "covers": "two auction results at Phillips for this black mother-of-pearl edition of ten watches, in 2022 and 2025. Converted from Swiss francs and dollars (CHF 441,000–$3.69 million) at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

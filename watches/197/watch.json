@@ -15,6 +15,10 @@
   "what": "DA36, uncoated steel, white numerals",
   "when": ""
  },
+ "real": {
+  "label": "the DA36",
+  "source": 2
+ },
  "summary": "A dull grey steel pilot's watch of 40 mm that is made to be read quickly. Bold white numerals stand on a matt black dial, with a plain white triangle at 12. Four thin white lines cross the dial like a gun sight. The hands are broad and white, and only the seconds hand is bright yellow. Day and date sit together just below the line to 3. On the right the case swells into two shoulders around the crown.",
  "identify": [
   "A bright yellow seconds hand on an otherwise black and white dial.",
@@ -39,7 +43,24 @@
    ]
   },
   {
-   "name": "Shoulders",
+   "name": "Lugs",
+   "text": "Four lugs that flow out of the case and bend down, each with a small drilled hole in its outer side.",
+   "at": [
+    143.5,
+    211
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A steel crown with coarse ribs at 3, partly between the shoulders.",
+   "at": [
+    187,
+    140
+   ]
+  },
+  {
+   "name": "Crown guard",
+   "of": "Crown and buttons",
    "text": "On the right the case grows out into two sloping shoulders, one above and one below the crown.",
    "at": [
     177.5,
@@ -72,6 +93,7 @@
   },
   {
    "name": "Cross",
+   "of": "Dial",
    "text": "Four thin white lines from near the centre towards 12, 3, 6 and 9. They stop before the numerals. The one to 3 runs between the name and the day.",
    "at": [
     73,
@@ -79,7 +101,23 @@
    ]
   },
   {
-   "name": "Hour numerals",
+   "name": "Lettering",
+   "text": "A small white emblem and the maker's name above the right line, drawn as bars. Made in and Germany stand small beside the 6.",
+   "at": [
+    126.4,
+    134
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Sixty white lines, with a square glowing block at each hour except 12, where the triangle stands. The blocks sit outside the numerals.",
+   "at": [
+    156.2,
+    140
+   ]
+  },
+  {
+   "name": "Hour markers",
    "text": "Bold upright white numerals 1 to 11. There is no 12.",
    "at": [
     139.7,
@@ -88,18 +126,11 @@
   },
   {
    "name": "Triangle",
+   "of": "Hour markers",
    "text": "A plain white triangle at 12, pointing up, without dots.",
    "at": [
     100,
     91.5
-   ]
-  },
-  {
-   "name": "Edge track",
-   "text": "Sixty white lines, with a square glowing block at each hour except 12, where the triangle stands. The blocks sit outside the numerals.",
-   "at": [
-    156.2,
-    140
    ]
   },
   {
@@ -127,7 +158,7 @@
    ]
   },
   {
-   "name": "Day and date",
+   "name": "Date",
    "text": "A row on the right just below the middle: three white letters for the day, then the date, both on black in the style of the dial.",
    "at": [
     120.4,
@@ -135,28 +166,9 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "A small white emblem and the maker's name above the right line, drawn as bars. Made in and Germany stand small beside the 6.",
-   "at": [
-    126.4,
-    134
-   ]
-  },
-  {
-   "name": "Crown",
-   "text": "A steel crown with coarse ribs at 3, partly between the shoulders.",
-   "at": [
-    187,
-    140
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Four lugs that flow out of the case and bend down, each with a small drilled hole in its outer side.",
-   "at": [
-    143.5,
-    211
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -239,7 +251,8 @@
    "src": 1
   }
  },
- "story": "Konrad Damasko made precision metal parts before he turned to watches, and his firm works in Barbing, near Regensburg in Bavaria. It learned to harden stainless steel all the way through, not only at the surface, and supplied hard cases to the Sinn company until 2002. Its own watches reached the shops in the early 2000s. The DA36 is the plain one: three hands, a day and a date. It was known by May 2006. The crown has its own grease chamber, and an inner shell keeps magnetism away from the movement. The DA36 uses a Swiss ETA movement.",
+ "story": "Konrad Damasko made precision metal parts before he turned to watches, and his firm works in Barbing, near Regensburg in Bavaria. It learned to harden stainless steel all the way through, not only at the surface, and supplied hard cases to the Sinn company until 2002. Its own watches reached the shops in the early 2000s. The DA36 is the plain one: three hands, a day and a date. It was known by May 2006. The crown has its own grease chamber, and an inner shell keeps magnetism away from the movement.",
+ "note": "The drawing shows the plain steel version, 40 mm wide, with white numerals on a black dial. It is automatic and runs on the ETA 2836-2, for about 41 hours. There is also an all-black version.",
  "lookalikes": [
   {
    "id": 195,
@@ -264,7 +277,9 @@
   "Sinn 656"
  ],
  "price": {
-  "range": "about €1,000 to €1,300",
+  "low": 1000,
+  "high": 1300,
+  "state": "used",
   "covers": "Used. A watch from 2014 with box and papers was listed at €1,208.79 by a dealer and is sold. The range around it is an estimate.",
   "link": "https://www.seriouswatches.com/products/damasko-da36-pre-owned-pre1731",
   "date": "2026-12",

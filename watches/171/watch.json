@@ -13,6 +13,10 @@
   "what": "ref. 130 T type, black dial",
   "when": "1958"
  },
+ "real": {
+  "label": "ref. 130 T",
+  "source": 1
+ },
  "summary": "A round steel watch with a black dial and four big luminous triangles at 12, 3, 6 and 9. The triangles point to the middle and have the numeral inside. At the other hours stands a polished bar with a small arrowhead on its outer end. A ring of fine dots runs inside the markers. The hands are broad pointed blades filled with luminous paint. There is no date and no turning ring, and the steel rim is smooth.",
  "identify": [
   "Four large luminous triangles that point inwards, with 12, 3, 6 and 9 written inside them.",
@@ -45,7 +49,15 @@
    ]
   },
   {
-   "name": "Rim",
+   "name": "Crown and buttons",
+   "text": "A ribbed steel crown at 3, set partly into the case. Its end carries the same five dots. No buttons.",
+   "at": [
+    178.5,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
    "text": "A smooth, slightly sloping steel rim around the glass, without any scale.",
    "at": [
     45,
@@ -69,7 +81,32 @@
    ]
   },
   {
+   "name": "Lettering",
+   "text": "Five small raised dots in a pentagon below 12, and one line of white capitals under them. In the drawing they are a plain circle and a bar.",
+   "at": [
+    100,
+    126.8
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine silver dots, one for each minute, in a circle that touches the inner ends of the markers.",
+   "at": [
+    88.8,
+    170.8
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Four large triangles at 12, 3, 6 and 9, and a bar with an arrowhead at each other hour.",
+   "at": [
+    64.3,
+    160.7
+   ]
+  },
+  {
    "name": "Large triangles",
+   "of": "Hour markers",
    "text": "Four applied triangles with a thin metal border, at 12, 3, 6 and 9. The base lies at the edge of the dial and the point reaches the ring of dots. They are filled with yellow-green luminous paint.",
    "at": [
     100,
@@ -77,7 +114,8 @@
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "12, 3, 6 and 9 in raised metal inside the triangles, all upright.",
    "at": [
     146.8,
@@ -86,26 +124,11 @@
   },
   {
    "name": "Small markers",
+   "of": "Hour markers",
    "text": "At the eight other hours a polished straight bar. Just outside it sits a small faceted arrowhead that points outwards, with a dot of luminous paint.",
    "at": [
     120.6,
     175.7
-   ]
-  },
-  {
-   "name": "Ring of dots",
-   "text": "Fine silver dots, one for each minute, in a circle that touches the inner ends of the markers.",
-   "at": [
-    88.8,
-    170.8
-   ]
-  },
-  {
-   "name": "Emblem and lettering",
-   "text": "Five small raised dots in a pentagon below 12, and one line of white capitals under them. In the drawing they are a plain circle and a bar.",
-   "at": [
-    100,
-    126.8
    ]
   },
   {
@@ -133,12 +156,14 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A ribbed steel crown at 3, set partly into the case. Its end carries the same five dots. No buttons.",
-   "at": [
-    178.5,
-    140
-   ]
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -216,6 +241,7 @@
   }
  },
  "story": "In 1947 Thor Heyerdahl and five companions sailed a balsa raft called Kon-Tiki from Peru towards Polynesia. After 101 days it struck the reef of Raroia, and everyone reached land. The crew wore Eterna watches. Eleven years later Eterna used the name for a new sturdy automatic. The first version had a black dial with four oversized triangles, easy to read in the dark. Inside was Eterna's own automatic calibre. Soon the name covered many different watches: silver dials, date windows, slim markers and versions for women. The Super-KonTiki, a true dive watch with a turning ring, came next. Revolution dates it to 1959, Phillips to 1962. The first dial, with a numeral in each triangle, remains the easiest KonTiki to recognise.",
+ "note": "The drawing shows the first type of 1958 in steel with a black dial and no date. It is automatic and runs on calibre 1414UD.",
  "lookalikes": [
   {
    "id": 124,
@@ -239,7 +265,8 @@
   "Eterna Super-KonTiki"
  ],
  "price": {
-  "range": "from about €700",
+  "low": 700,
+  "state": "used",
   "covers": "A 130 T with the plainer silver dial sold for €680 on Catawiki, and a shop asked 1,500 US dollars for another, now sold. No sale price was found for the black dial with triangles, which one dealer calls extremely rare.",
   "link": "https://www.catawiki.com/de/l/102076625-eterna-matic-kontiki-130t-130t-1958",
   "date": "2026-12",

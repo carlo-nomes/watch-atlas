@@ -12,6 +12,10 @@
   "what": "first series",
   "when": "1950 to about 1960"
  },
+ "real": {
+  "label": "ref. 2499, first series",
+  "source": 1
+ },
  "summary": "A round yellow gold watch with a silvery cream dial full of information. Weekday and month show in two windows below 12. There is a small dial on each side, and a moon display with a ring of dates at the bottom. Two scales run around the edge.",
  "identify": [
   "Two windows at 12, two small dials and a moon display with a date ring at 6.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round yellow gold, about 36 mm, with a wide smooth rim in soft steps. The lugs are long, slim and curved like claws, with a groove along the top.",
+   "text": "Round yellow gold, about 36 mm, with a wide smooth rim in soft steps.",
    "at": [
     57,
     72
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long, slim lugs, curved like claws, with a groove along the top.",
+   "at": [
+    143,
+    64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Very large ridged gold crown at 3. Two square gold pushers at 2 and 4.",
+   "at": [
+    181,
+    140
    ]
   },
   {
@@ -50,18 +70,10 @@
   },
   {
    "name": "Dial",
-   "text": "Silvery cream. The outer band is a speed scale. Inside it is a band for the minutes, numbered 5 to 60 and split into boxes.",
+   "text": "Silvery cream.",
    "at": [
     58,
     153
-   ]
-  },
-  {
-   "name": "Speed scale",
-   "text": "The outer band of the dial. It starts at 60 at the top and counts up to 1000, with the word BASE beside it. Only the first two series have it.",
-   "at": [
-    43,
-    122
    ]
   },
   {
@@ -73,43 +85,28 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "A band inside the speed scale, numbered 5 to 60 and split into boxes.",
+   "at": [
+    63,
+    174
+   ]
+  },
+  {
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "The outer band of the dial. It starts at 60 at the top and counts up to 1000, with the word BASE beside it. Only the first two series have it.",
+   "at": [
+    43,
+    122
+   ]
+  },
+  {
    "name": "Hour markers",
    "text": "Raised gold numerals 1, 2, 4, 8, 10, 11 and 12, upright. The other hours make room for the small dials and the moon.",
    "at": [
     80,
     105
-   ]
-  },
-  {
-   "name": "Weekday and month",
-   "text": "Two rectangular windows side by side below 12, drawn as FRI and DEC. In the photo they show LUN and MAG.",
-   "at": [
-    100,
-    118
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "Seconds on the left with a gold hand, 30-minute counter on the right with a black hand. Both have a railway track and numbers.",
-   "at": [
-    131,
-    143
-   ]
-  },
-  {
-   "name": "Moon phase",
-   "text": "Dark blue sky with a gold moon and stars, in a curved window with two humps. It fills the top of the lower dial.",
-   "at": [
-    106,
-    160
-   ]
-  },
-  {
-   "name": "Date",
-   "text": "Odd numbers 1 to 31 with dots between them, in a ring around the moon display. A black hand from its centre points at the date.",
-   "at": [
-    112,
-    187
    ]
   },
   {
@@ -137,11 +134,37 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Very large ridged gold crown at 3. Two square gold pushers at 2 and 4.",
+   "name": "Date",
+   "text": "Odd numbers 1 to 31 with dots between them, in a ring around the moon display. A black hand from its centre points at the date.",
    "at": [
-    181,
-    140
+    112,
+    187
+   ]
+  },
+  {
+   "name": "Weekday and month",
+   "of": "Date",
+   "text": "Two rectangular windows side by side below 12, drawn as FRI and DEC. In the photo they show LUN and MAG.",
+   "at": [
+    100,
+    118
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "Seconds on the left with a gold hand, 30-minute counter on the right with a black hand. Both have a railway track and numbers.",
+   "at": [
+    131,
+    143
+   ]
+  },
+  {
+   "name": "Moon phase",
+   "of": "Small dials",
+   "text": "Dark blue sky with a gold moon and stars, in a curved window with two humps. It fills the top of the lower dial.",
+   "at": [
+    106,
+    160
    ]
   },
   {
@@ -217,6 +240,7 @@
   }
  },
  "story": "The 2499 followed the reference 1518 around 1950 as the Patek Philippe stopwatch with a perpetual calendar. It kept the hand-wound calibre 13-130, built on a Valjoux base, but got a new case. About 349 were made until 1985, roughly ten a year, in four series. The first series drawn here has square pushers, raised Arabic numerals and a speed scale. Its early cases came from Vichet and measure about 36 mm, with a flat back and claw-shaped lugs. Later cases by Wenger are 37.5 mm. Scholars think fewer than 55 first-series watches were made, which makes it the rarest series. Most 2499s are yellow gold, some are pink gold and only two are platinum. One of those belonged to Eric Clapton. A first-series watch sold for 2.1 million Swiss francs at Phillips in 2023.",
+ "note": "The drawing shows a yellow gold watch of the first series, made from 1950 to about 1960, with square pushers. It is wound by hand and runs on calibre 13-130 Q.",
  "lookalikes": [
   {
    "id": 28,
@@ -232,7 +256,9 @@
   }
  ],
  "price": {
-  "range": "€900,000 to about €9 million",
+  "low": 900000,
+  "high": 9000000,
+  "state": "auction",
   "covers": "at auction; the top is a pink gold first-series watch in May 2026",
   "estimate": false,
   "date": "2026-12",

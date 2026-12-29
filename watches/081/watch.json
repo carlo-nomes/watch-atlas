@@ -12,6 +12,10 @@
   "what": "automatic, ref. L2.678.4.11.0",
   "when": "modern version"
  },
+ "real": {
+  "label": "ref. L2.678.4.11.0",
+  "source": 3
+ },
  "summary": "A very large round steel pilot's watch with a cream dial full of scales. The ring is engraved with 1 to 15, and Roman hours, degree numbers and a small turning disc sit inside it. Blued hands with open circles and a big onion crown complete it.",
  "identify": [
   "Glance: ring with 1 to 15, Roman numerals with degrees, and a second scale in the centre.",
@@ -36,6 +40,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four long steel lugs that narrow to rounded tips.",
+   "at": [
+    146,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged onion crown at 3, on a short neck. No pushers. The small bump near 4 is the latch of the hinged back.",
+   "at": [
+    185,
+    138
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Steel ring that turns both ways. Bold blue 1 to 15, with small dark 15 30 45 between them. The lower numbers are flipped so you can read them. Fine notches at the edge.",
    "at": [
@@ -53,30 +73,15 @@
   },
   {
    "name": "Dial",
-   "text": "Cream white, with an outer minute track of small boxes and thicker marks at the hours.",
+   "text": "Cream white.",
    "at": [
     143,
     150
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "Black Roman numerals with IV at 4. They fan out from the centre, and 4 to 8 are turned to read from below.",
-   "at": [
-    100,
-    90
-   ]
-  },
-  {
-   "name": "Degree numbers",
-   "text": "Blue numbers 15 to 180 in steps of 15, upright, just inside the Roman numerals. Each hour stands for 15 degrees.",
-   "at": [
-    60,
-    140
-   ]
-  },
-  {
    "name": "Centre disc",
+   "of": "Dial",
    "text": "Round disc with a 60-step scale, black 10 to 60, and red 1 to 15 inside. It can be turned.",
    "at": [
     100,
@@ -89,6 +94,31 @@
    "at": [
     100,
     105
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A ring of small boxes at the edge of the dial, with thicker marks at the hours.",
+   "at": [
+    89,
+    194.5
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Roman numerals with IV at 4. They fan out from the centre, and 4 to 8 are turned to read from below.",
+   "at": [
+    100,
+    90
+   ]
+  },
+  {
+   "name": "Degree numbers",
+   "of": "Hour markers",
+   "text": "Blue numbers 15 to 180 in steps of 15, upright, just inside the Roman numerals. Each hour stands for 15 degrees.",
+   "at": [
+    60,
+    140
    ]
   },
   {
@@ -126,14 +156,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Large ridged onion crown at 3, on a short neck. No pushers. The small bump near 4 is the latch of the hinged back.",
-   "at": [
-    185,
-    138
-   ]
-  },
-  {
    "name": "Band",
    "text": "Dark brown crocodile-pattern leather, as on the maker's photo.",
    "at": [
@@ -143,7 +165,7 @@
   },
   {
    "name": "Join",
-   "text": "Strap on a pin between long steel lugs, with a visible gap.",
+   "text": "Strap on a pin between the lugs, with a visible gap.",
    "at": [
     100,
     60
@@ -206,6 +228,7 @@
   }
  },
  "story": "Longines made this watch with the pilot Charles Lindbergh and introduced it in 1931. Lindbergh had flown alone from New York to Paris in 1927. According to aBlogtoWatch, he then thought up a watch that would help a pilot find his longitude from the time, the position of the sun and some sums. The ring numbered 1 to 15 and the degree numbers on the dial belong to that system. The turning disc in the centre is shared with the Longines Weems watch, which Longines made with P. V. H. Weems in 1927. The drawn version is the modern automatic one. At 47.5 mm it is as wide as the original, and that is why it sits in the group of watches made for pilots. A hinged steel lid covers the back.",
+ "note": "The drawing shows the modern large version in steel with a Roman dial. It is automatic and runs on calibre L699.",
  "lookalikes": [
   {
    "id": 35,
@@ -217,7 +240,9 @@
   }
  ],
  "price": {
-  "range": "€5,950",
+  "low": 5950,
+  "high": 5950,
+  "state": "new",
   "covers": "new, the drawn steel version, maker's list price in Belgium",
   "estimate": false,
   "date": "2026-12",

@@ -18,6 +18,10 @@
   "what": "417 ES, steel, 17 STEINE dial",
   "when": "1950s"
  },
+ "real": {
+  "label": "the original 417 ES",
+  "source": 1
+ },
  "summary": "A steel stopwatch for pilots, about 39 mm wide. A finely ridged ring that turns goes all around it, plain except for one red mark. The black dial has large numerals in aged orange-yellow, but no 3 and no 9, because two small dials stand there. The hands are white with the same aged fill. Two thick round buttons sit above and below a flat ribbed crown. The black strap lies on a wide leather pad.",
  "identify": [
   "A ridged steel ring with no scale, only one small red mark.",
@@ -39,12 +43,29 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "Four long slim lugs that narrow to a small square end and bend down.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Flat, wide and ribbed, at 3, close to the case. No guards.",
+   "at": null
+  },
+  {
+   "name": "Buttons",
+   "of": "Crown and buttons",
+   "text": "Two thick round polished buttons on thinner stems at about 2 and 4, both pointing slightly outwards. They stand equally far from the crown.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A turning steel ring with fine upright ridges all the way round, on its top and its side. No numerals or lines.",
    "at": null
   },
   {
-   "name": "Red mark",
+   "name": "Ring marker",
+   "of": "Ring",
    "text": "One small red block set into the ring. It stands at 12 here, but it moves with the ring.",
    "at": null
   },
@@ -55,7 +76,12 @@
   },
   {
    "name": "Dial",
-   "text": "Black and slightly glossy, with a script name and small capitals under 12 and two short lines of text above 6. In a drawing these become bars.",
+   "text": "Black and slightly glossy.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "A script name and small capitals under 12 and two short lines of text above 6. In a drawing these become bars.",
    "at": null
   },
   {
@@ -64,7 +90,7 @@
    "at": null
   },
   {
-   "name": "Hour numerals",
+   "name": "Hour markers",
    "text": "Large upright numerals 12, 1, 2, 4, 5, 6, 7, 8, 10 and 11, filled with aged orange-yellow. 3 and 9 are missing.",
    "at": null
   },
@@ -79,33 +105,30 @@
    "at": null
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A thin needle from the centre to the edge, yellowish near the middle and white at the tip, with a short narrow tail.",
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin needle from the centre to the edge, yellowish near the middle and white at the tip, with a short narrow tail.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Two, at 3 and 9.",
    "at": null
   },
   {
    "name": "Small dial at 9",
+   "of": "Small dials",
    "text": "Running seconds. Black with thin lines around the edge and the numerals 60, 10, 20, 30, 40 and 50. White needle with a round hub.",
    "at": null
   },
   {
    "name": "Small dial at 3",
+   "of": "Small dials",
    "text": "Counts 30 minutes, with 30, 5, 10, 15, 20 and 25. White hand with a small arrow tip.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "Flat, wide and ribbed, at 3, close to the case. No guards.",
-   "at": null
-  },
-  {
-   "name": "Buttons",
-   "text": "Two thick round polished buttons on thinner stems at about 2 and 4, both pointing slightly outwards. They stand equally far from the crown.",
-   "at": null
-  },
-  {
-   "name": "Lugs",
-   "text": "Four long slim lugs that narrow to a small square end and bend down.",
    "at": null
   },
   {
@@ -168,7 +191,8 @@
    "note": "Dr. Crott dates its watch to about 1957."
   }
  },
- "story": "Hanhart in the Black Forest built pilots' stopwatches during the war. In 1954 it brought out a new one, which West Germany's armed forces bought for almost ten years. The plain 417 had a brass case with chrome. The 417 ES was steel, and ES stands for Edelstahl, the German word for stainless steel. A push on the lower button sends the running hand back to zero and starts it again at once, so a pilot can time one leg after the other. Few were made: sources speak of about 500 in steel. Hanhart stopped making wristwatches around 1963 and went on with hand-held stopwatches. Steve McQueen wore a 417, also in the film The War Lover, and that keeps old ones in demand. Hanhart has sold a reissue since 2020, first in 42 mm and later also in 39 mm.",
+ "story": "Hanhart in the Black Forest built pilots' stopwatches during the war. In 1954 it brought out a new one, which West Germany's armed forces bought for almost ten years. The plain 417 had a brass case with chrome. The 417 ES was steel, and ES stands for Edelstahl, the German word for stainless steel. A push on the lower button sends the running hand back to zero and starts it again at once, so a pilot can time one leg after the other. Few were made: sources speak of about 500 in steel. Hanhart stopped making wristwatches around 1963 and went on with hand-held stopwatches. Steve McQueen wore a 417, also in the film The War Lover, and that keeps old ones in demand.",
+ "note": "The drawing shows the original steel watch of the 1950s, on a black leather strap. It is wound by hand and runs on calibre 42. The reissue of 2020 comes in 42 mm and 39 mm.",
  "lookalikes": [
   {
    "id": 55,
@@ -195,7 +219,9 @@
   "Junghans J88 Bundeswehr chronograph"
  ],
  "price": {
-  "range": "about €4,000 to €8,500",
+  "low": 4000,
+  "high": 8500,
+  "state": "used",
   "covers": "Originals. One in steel sold for €4,300 at Dr. Crott in 2024. A dealer asked 9,950 US dollars for a plated one, taken as roughly €8,500, not converted at an exact rate.",
   "link": "https://uhren-muser.de/en/archives/110/59002",
   "date": "2026-12",

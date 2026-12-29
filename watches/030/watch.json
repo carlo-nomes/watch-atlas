@@ -12,6 +12,10 @@
   "what": "the original pocket watch",
   "when": "1783 to 1827"
  },
+ "real": {
+  "label": "No. 160",
+  "source": 3
+ },
  "summary": "A round gold pocket watch with a clear dial. You look straight through the numerals at gold wheels and grey steel parts. Cream Roman numerals and dots float above them. A gold ball with a loop sits at the top.",
  "identify": [
   "A clear dial with cream Roman numerals over gold wheels.",
@@ -36,12 +40,14 @@
    ]
   },
   {
-   "name": "Loop and chain",
-   "text": "A gold loop runs through a ball on a short neck, with a flat knob on top. The loop is turned to the front here. No chain is drawn.",
-   "at": [
-    100,
-    22
-   ]
+   "name": "Lugs",
+   "text": "None. It is a pocket watch.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "None. No side crown and no buttons are drawn.",
+   "at": null
   },
   {
    "name": "Ring",
@@ -59,6 +65,15 @@
    "at": null
   },
   {
+   "name": "Open dial",
+   "of": "Dial",
+   "text": "Behind it: large gold wheels at the left, a coiled spring at the lower right, and grey steel bars. Many small parts are left out.",
+   "at": [
+    84,
+    150
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "A small slanted cream bar near 8 stands in for the signature.",
    "at": [
@@ -67,16 +82,16 @@
    ]
   },
   {
-   "name": "Open dial",
-   "text": "Behind it: large gold wheels at the left, a coiled spring at the lower right, and grey steel bars. Many small parts are left out.",
+   "name": "Minute track",
+   "text": "Cream dots outside the numerals mark the minutes, with a larger dot at each hour.",
    "at": [
-    84,
-    150
+    55,
+    185
    ]
   },
   {
    "name": "Hour markers",
-   "text": "Cream Roman numerals that fan out from the centre, with IIII for 4. Cream dots outside them mark the minutes, and a thin ring runs inside.",
+   "text": "Cream Roman numerals that fan out from the centre, with IIII for 4. A thin ring runs inside them.",
    "at": [
     100,
     85
@@ -108,7 +123,7 @@
   },
   {
    "name": "Date",
-   "text": "The real watch shows date, day and month at 2, 6 and 8. They can barely be read in the photo and are left out.",
+   "text": "None drawn. The real watch shows date, day and month at 2, 6 and 8. They can barely be read in the photo and are left out.",
    "at": null
   },
   {
@@ -120,13 +135,8 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "No side crown and no buttons are drawn.",
-   "at": null
-  },
-  {
    "name": "Band",
-   "text": "None. It is a pocket watch.",
+   "text": "None.",
    "at": null
   },
   {
@@ -135,6 +145,15 @@
    "at": [
     100,
     62
+   ]
+  },
+  {
+   "name": "Loop and chain",
+   "of": "Join",
+   "text": "A gold loop runs through a ball on a short neck, with a flat knob on top. The loop is turned to the front here. No chain is drawn.",
+   "at": [
+    100,
+    22
    ]
   }
  ],
@@ -195,6 +214,7 @@
   }
  },
  "story": "In 1783 a watch was ordered from Abraham-Louis Breguet, by tradition for Queen Marie-Antoinette. The order book names no client. Some sources point to the Swedish count Axel von Fersen. According to the maker it was to hold as many complications as possible and use gold wherever it could, with no limit on time or cost. It took 44 years. The watch, number 160, was finished in 1827, 34 years after the queen died and four years after Breguet himself. It winds itself with a swinging weight and chimes the hours, quarters and minutes. It also shows a perpetual calendar, the equation of time, the power left and the temperature. In 1983 it was stolen from a museum in Jerusalem, and it came back only in 2007. In the meantime Breguet built an exact copy, number 1160, which was shown in 2008. The original is on show in Jerusalem again.",
+ "note": "The drawing shows the original gold pocket watch with its clear dial, made from 1783 to 1827. It winds itself.",
  "lookalikes": [
   {
    "id": 74,
@@ -210,7 +230,7 @@
   }
  ],
  "price": {
-  "range": "Not for sale",
+  "state": "none",
   "covers": "museum piece",
   "estimate": false,
   "date": "2026-12",

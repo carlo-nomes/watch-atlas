@@ -12,6 +12,10 @@
   "what": "black dial and ring",
   "when": "1996 to 2019"
  },
+ "real": {
+  "label": "ref. SKX007",
+  "source": 1
+ },
  "summary": "A sturdy steel dive watch with a black dial and a very dark blue-black turning ring. Large pale dots mark the hours, with a big triangle at 12. The crown sits near 4 instead of 3. The strap is black rubber.",
  "identify": [
   "Crown near 4 between two guards, on a steel case with a black dive ring",
@@ -44,7 +48,16 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ribbed screw-down crown just before 4, turned slightly downward. No buttons.",
+   "at": [
+    168,
+    172
+   ]
+  },
+  {
    "name": "Crown guard",
+   "of": "Crown and buttons",
    "text": "Two steel shoulders above and below the crown. The lower one runs on into the lug.",
    "at": [
     172,
@@ -61,6 +74,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A silver triangle that points down at 12, with a round glowing dot in it.",
    "at": [
     100,
@@ -74,7 +88,7 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black. A sloped black ring around it carries the white minute lines.",
+   "text": "Matt black. A sloped black ring runs around it.",
    "at": [
     108,
     150
@@ -86,6 +100,14 @@
    "at": [
     100,
     120
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "White lines on the sloped ring around the dial, thicker at the hours.",
+   "at": [
+    89,
+    189.5
    ]
   },
   {
@@ -121,11 +143,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "None.",
-   "at": null
-  },
-  {
    "name": "Date",
    "text": "Two white windows at 3 in one frame: weekday FRI in blue, then 25 in black.",
    "at": [
@@ -134,12 +151,9 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ribbed screw-down crown just before 4, turned slightly downward. No buttons.",
-   "at": [
-    168,
-    172
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -224,7 +238,8 @@
    "src": 2
   }
  },
- "story": "According to Monochrome, the 7002 of 1988 was replaced in 1996 by a new series with the automatic calibre 7S26, and the SKX007 became its best seller. It meets the ISO 6425 standard for dive watches: 200 m water resistance, a screw-down crown at 4, a ring that turns one way in 120 clicks and glowing markers. The movement is simple. It cannot be wound by hand, and winds itself as you wear it. The glass is Hardlex, Seiko’s own hardened mineral glass. Monochrome calls the SKX007 a very accessible watch and the model of a dependable everyday diver. The SKX009 is the same watch with a blue and red ring. Seiko stopped making both in 2019.",
+ "story": "According to Monochrome, the 7002 of 1988 was replaced in 1996 by a new series with the automatic calibre 7S26, and the SKX007 became its best seller. It meets the ISO 6425 standard for dive watches: 200 m water resistance, a screw-down crown at 4, a ring that turns one way in 120 clicks and glowing markers. The movement is simple. It cannot be wound by hand, and winds itself as you wear it. The glass is Hardlex, Seiko’s own hardened mineral glass. Monochrome calls the SKX007 a very accessible watch and the model of a dependable everyday diver. Seiko stopped making both in 2019.",
+ "note": "The drawing shows the steel model with a black dial and ring, made from 1996 to 2019, on a black rubber strap. It is automatic and runs on calibre 7S26. The SKX009 is the same watch with a blue and red ring.",
  "lookalikes": [
   {
    "id": 45,
@@ -248,7 +263,9 @@
   }
  ],
  "price": {
-  "range": "€220–360",
+  "low": 220,
+  "high": 360,
+  "state": "used",
   "covers": "pre-owned export version in good condition, 2026; converted from dollars",
   "estimate": false,
   "date": "2026-12",

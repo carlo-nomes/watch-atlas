@@ -13,6 +13,10 @@
   "what": "ref. 5157BB, white gold",
   "when": ""
  },
+ "real": {
+  "label": "ref. 5157BB",
+  "source": 1
+ },
  "summary": "A very thin round dress watch in white gold, 38 mm wide and only about 5.5 mm thick. A narrow polished rim surrounds a wide silver dial that is engraved by hand. The middle is covered with a fine hobnail pattern and a brushed ring around it carries slim black Roman numerals. Two slender blue hands each have an open ring near the tip. There is no seconds hand and no date. The lugs are thin straight bars and the case side is finely fluted, which shows from the side. The strap is black alligator.",
  "identify": [
   "Slim blue hands with an open ring near the tip, and no seconds hand.",
@@ -42,6 +46,14 @@
    "at": [
     60.2,
     66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small, flat white gold crown at 3 with fine ridges. It does not screw down. Its end carries the maker's initial, which is not drawn. No pushers.",
+   "at": [
+    172,
+    140
    ]
   },
   {
@@ -78,18 +90,11 @@
   },
   {
    "name": "Individual number",
+   "of": "Lettering",
    "text": "A second curved plate above the 6 carries the number of this single watch. It is drawn as a bar.",
    "at": [
     100,
     180.2
-   ]
-  },
-  {
-   "name": "Hour markers",
-   "text": "Twelve slim black Roman numerals on a brushed ring. They turn with the dial, so their feet always point to the centre and the VI stands upside down. The 4 is written IIII.",
-   "at": [
-    149.5,
-    140
    ]
   },
   {
@@ -98,6 +103,14 @@
    "at": [
     51.2,
     111.8
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve slim black Roman numerals on a brushed ring. They turn with the dial, so their feet always point to the centre and the VI stands upside down. The 4 is written IIII.",
+   "at": [
+    149.5,
+    140
    ]
   },
   {
@@ -130,14 +143,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A small, flat white gold crown at 3 with fine ridges. It does not screw down. Its end carries the maker's initial, which is not drawn. No pushers.",
-   "at": [
-    172,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -220,6 +225,7 @@
   }
  },
  "story": "Abraham-Louis Breguet set the look of his watches more than two hundred years ago. He had dials engraved by hand from 1786, drew slim hands with an open ring near the tip around 1783, and from 1795 hid a tiny signature in the dial against forgers. The Classique 5157 brings all of that to the wrist. It came out in 2005 as the successor to the smaller reference 5130. The gold case is 38 mm wide and only about 5.5 mm thick, with a finely fluted side and thin lugs soldered to it. Screws hold the strap, not spring bars. Inside runs the calibre 502.3, an automatic movement just 2.4 mm thick, with a winding weight of 22 carat gold that sits off-centre. A rose gold version joined the white and yellow gold ones in 2018.",
+ "note": "The drawing shows the 38 mm version in white gold, on a black alligator strap. It is automatic and runs on calibre 502.3, for 45 hours. It also comes in yellow and rose gold.",
  "lookalikes": [
   {
    "id": 30,
@@ -253,7 +259,9 @@
   "Vacheron Constantin Patrimony"
  ],
  "price": {
-  "range": "about €18,300",
+  "low": 18300,
+  "high": 18300,
+  "state": "new",
   "covers": "List price of this white gold version in 2018, on the strap. The rose gold version was listed at 18,400 euros in 2020. The maker's page gives no price today.",
   "estimate": true,
   "date": "2026-12",

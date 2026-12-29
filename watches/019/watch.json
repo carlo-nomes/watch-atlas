@@ -12,6 +12,10 @@
   "what": "A384 Revival",
   "when": "from 2019"
  },
+ "real": {
+  "label": "ref. 03.A384.400",
+  "source": 3
+ },
  "summary": "A steel stopwatch watch with an angular barrel-shaped case. The dial is white with three black small dials and a black speed scale around it. The stopwatch hand is red with a small open box near the tip. The steel bracelet has open spaces in the middle, like a ladder.",
  "identify": [
   "Angular barrel case with a round white dial and three black small dials.",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3. Two round mushroom buttons on necks at 2 and 4, angled away.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "No turning ring. A dark groove and a thin bright edge surround the glass.",
    "at": [
@@ -60,16 +72,8 @@
    ]
   },
   {
-   "name": "Speed scale",
-   "text": "A black ring on the edge of the dial with pale numbers from 60 at the top to 500 near 1, and the word TACHYMETRE between those two. They turn with the dial.",
-   "at": [
-    120,
-    87
-   ]
-  },
-  {
    "name": "Dial",
-   "text": "White, with fine black lines for the seconds.",
+   "text": "White, with a black ring at the edge.",
    "at": [
     90,
     103
@@ -81,6 +85,23 @@
    "at": [
     91,
     117
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine black lines for the seconds, just inside the black ring.",
+   "at": [
+    63,
+    177
+   ]
+  },
+  {
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "A black ring on the edge of the dial with pale numbers from 60 at the top to 500 near 1, and the word TACHYMETRE between those two. They turn with the dial.",
+   "at": [
+    120,
+    87
    ]
   },
   {
@@ -116,14 +137,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Three black circles: seconds at 9, 30 minutes at 3, and a slightly smaller 12-hour counter at 6. White marks and hands.",
-   "at": [
-    71,
-    140
-   ]
-  },
-  {
    "name": "Date",
    "text": "White window between 4 and 5, turned 45 degrees. The figures read outward.",
    "at": [
@@ -132,10 +145,10 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3. Two round mushroom buttons on necks at 2 and 4, angled away.",
+   "name": "Small dials",
+   "text": "Three black circles: seconds at 9, 30 minutes at 3, and a slightly smaller 12-hour counter at 6. White marks and hands.",
    "at": [
-    181,
+    71,
     140
    ]
   },
@@ -221,6 +234,7 @@
   }
  },
  "story": "Zenith presented the El Primero in January 1969. It was one of the very first self-winding stopwatch movements, although Seiko and the Chronomatic group reached the shops sooner. Its balance beats 36,000 times an hour instead of the usual 28,800. The A384, with this angular case, was the first watch to hold it and was already shown in an advertisement in March 1969. In the mid-1970s Zenith turned to quartz. The watchmaker Charles Vermot hid the drawings and tools, and so the movement could be made again about ten years later. From 1988 it also went into the Rolex Daytona. In 2019, fifty years on, Zenith remade the A384 as it looked in 1969, with a ladder bracelet after the original design by Gay Frères.",
+ "note": "The drawing shows the A384 Revival, made since 2019, in steel with a white dial and black small dials. It is automatic and runs on the El Primero 400.",
  "lookalikes": [
   {
    "id": 121,
@@ -244,7 +258,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–11,000",
+  "low": 5000,
+  "high": 11000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

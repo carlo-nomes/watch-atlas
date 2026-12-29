@@ -12,6 +12,10 @@
   "what": "the only one made",
   "when": "delivered 1933"
  },
+ "real": {
+  "label": "the only one made",
+  "source": 3
+ },
  "summary": "A large, heavy gold pocket watch with a loop at the top. This side has a white enamel dial with black Roman numerals and blue hands. Two small dials sit left and right above the middle and a larger one at the bottom. A moon window lies under 12, and small windows at 3 and 9 show month and weekday. The other side has a star chart.",
  "identify": [
   "Very thick gold pocket watch with a dial and a glass on both sides",
@@ -36,11 +40,16 @@
    ]
   },
   {
-   "name": "Loop and chain",
-   "text": "A wide oval gold loop on a thick neck with a round foot. No chain.",
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ribbed crown inside the loop, with a push button in it. Flat slides stick out of the edge, four on the right and one on the left, with a rounded button at the upper left and a small one beside the neck.",
    "at": [
     100,
-    22
+    42
    ]
   },
   {
@@ -62,6 +71,14 @@
    "at": [
     120,
     153
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two grey bars above the centre, a long and a short one, stand in for the lettering.",
+   "at": [
+    100,
+    133
    ]
   },
   {
@@ -89,6 +106,15 @@
    ]
   },
   {
+   "name": "Extra hand",
+   "of": "Hour hand",
+   "text": "A thin gold hand in the centre sets the alarm.",
+   "at": [
+    75,
+    166
+   ]
+  },
+  {
    "name": "Minute hand",
    "text": "Same shape, longer, with a smaller ring.",
    "at": [
@@ -105,11 +131,11 @@
    ]
   },
   {
-   "name": "Extra hand",
-   "text": "A thin gold hand in the centre sets the alarm.",
+   "name": "Date",
+   "text": "A blue hand on the outer ring of the dial at 6, here at 25. Weekday FRI stands in a window just below 9, month DEC just below 3.",
    "at": [
-    75,
-    166
+    84,
+    171
    ]
   },
   {
@@ -121,15 +147,8 @@
    ]
   },
   {
-   "name": "Date",
-   "text": "A blue hand on the outer ring of the dial at 6, here at 25. Weekday FRI stands in a window just below 9, month DEC just below 3.",
-   "at": [
-    84,
-    171
-   ]
-  },
-  {
    "name": "Moon phase",
+   "of": "Small dials",
    "text": "A blue window with a gold moon and stars, directly under XII, with a scale for the age of the moon.",
    "at": [
     100,
@@ -137,17 +156,23 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ribbed crown inside the loop, with a push button in it. Flat slides stick out of the edge, four on the right and one on the left, with a rounded button at the upper left and a small one beside the neck.",
-   "at": [
-    100,
-    42
-   ]
-  },
-  {
-   "name": "Band and join",
+   "name": "Band",
    "text": "None. It is a pocket watch.",
    "at": null
+  },
+  {
+   "name": "Join",
+   "text": "None. A gold loop at the top holds the watch.",
+   "at": null
+  },
+  {
+   "name": "Loop and chain",
+   "of": "Join",
+   "text": "A wide oval gold loop on a thick neck with a round foot. No chain.",
+   "at": [
+    100,
+    22
+   ]
   }
  ],
  "views": {
@@ -214,6 +239,7 @@
   }
  },
  "story": "Henry Graves Jr., a banker from New York, ordered this watch from Patek Philippe in 1925. It took about three years to design and five to build, and he received it in January 1933. With 24 functions beyond plain time it was the most complicated watch in the world until Patek’s own Calibre 89 of 1989. This side shows normal time with a perpetual calendar, the moon, a stopwatch, an alarm and chimes. The other side shows star time, sunrise and sunset, and a chart of the night sky over Graves’s home in New York. The story goes that Graves wanted to beat a watch made for the car maker James Ward Packard, but Wikipedia calls that rivalry unproven and possibly invented later. In 2014 it sold at Sotheby’s in Geneva for 23.2 million Swiss francs, then the highest price paid for a watch at auction.",
+ "note": "The drawing shows the side with normal time of the gold pocket watch delivered in 1933. It is wound by hand.",
  "lookalikes": [
   {
    "id": 30,
@@ -229,7 +255,9 @@
   }
  ],
  "price": {
-  "range": "About €19 million",
+  "low": 19000000,
+  "high": 19000000,
+  "state": "auction",
   "covers": "sold at auction in 2014 for 23.2 million Swiss francs; converted from Swiss francs at the rate of that time",
   "estimate": false,
   "date": "2026-12",

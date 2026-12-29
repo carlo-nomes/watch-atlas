@@ -12,6 +12,10 @@
   "what": "Automatic, ref. 5001 type",
   "when": "from about 2005"
  },
+ "real": {
+  "label": "ref. IW500107",
+  "source": 4
+ },
  "summary": "A large, elegant round steel watch with a very thin rim and a wide pale silver dial. Dark blue upright digits and a railway track run around the edge. Two equal small dials sit left and right, and the date is at 6.",
  "identify": [
   "Two equal small dials left and right, thin rim, and one red arc.",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Rounded, ridged crown at 3. No pushers.",
+   "at": [
+    182,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "None, only the narrow polished rim.",
    "at": null
@@ -55,7 +67,7 @@
   },
   {
    "name": "Dial",
-   "text": "Pale silver white. It looks yellow in the photo because of the light. A railway track with small blue hour blocks runs along the edge.",
+   "text": "Pale silver white. It looks yellow in the photo because of the light.",
    "at": [
     100,
     158
@@ -67,6 +79,14 @@
    "at": [
     100,
     107
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A railway track with small blue hour blocks runs along the edge.",
+   "at": [
+    54,
+    186
    ]
   },
   {
@@ -119,17 +139,10 @@
   },
   {
    "name": "Power gauge",
+   "of": "Small dials",
    "text": "Days 7 down to 1, running clockwise. The last day is marked in red.",
    "at": [
     136,
-    140
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Rounded, ridged crown at 3. No pushers.",
-   "at": [
-    182,
     140
    ]
   },
@@ -211,6 +224,7 @@
   }
  },
  "story": "In the late 1930s two businessmen from Portugal came to IWC in Schaffhausen with a special request for a wristwatch. IWC built it around a pocket watch movement, calibre 74, in a steel case of 41.5 mm, which was very large for the time. The first watches were delivered in 1939. The model had no name then, and according to the IWC archives only 690 were sold up to 1981. In 1993 IWC brought it back for the 125th birthday of the company and gave it the name Portugieser. The Automatic drawn here continues the idea with a movement made by IWC itself. A first version was shown in 2000 in a series of 2,000 pieces. It runs for seven days on one winding, so the dial has a power gauge at 3. The winding system is named after Albert Pellaton, a former technical director of IWC.",
+ "note": "The drawing shows the Automatic, made from about 2005, in steel with a silver dial and blue numerals. It is automatic and runs on calibre 51011, for seven days on one winding.",
  "lookalikes": [
   {
    "id": 106,
@@ -238,7 +252,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–14,000",
+  "low": 5000,
+  "high": 14000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

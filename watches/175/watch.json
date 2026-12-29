@@ -15,6 +15,10 @@
   "what": "14 carat yellow gold, silver dial",
   "when": "1950s"
  },
+ "real": {
+  "label": "the gold Cricket of the 1950s",
+  "source": 1
+ },
  "summary": "A small round gold watch with a loud secret: a mechanical alarm. The silver dial has a darker disc in the middle, gold numerals at 12, 3, 6 and 9 and gold dots between them. Outside the black minute track runs a second track in blue. It divides every hour into tens of minutes, so that you can set the alarm exactly. A black hand with an arrowhead points to it. A small round button at 2 switches the alarm on and off. The back has slots that let the sound out.",
  "identify": [
   "Blue figures 10 to 50, repeated twelve times around the edge of the dial. They are for the alarm.",
@@ -39,19 +43,36 @@
    ]
   },
   {
-   "name": "Rim",
-   "text": "A wide smooth gold rim that slopes down to the outside.",
-   "at": [
-    166,
-    120
-   ]
-  },
-  {
    "name": "Lugs",
    "text": "Four straight, sharply cut lugs that get narrower. They are fairly long for such a small case.",
    "at": [
     56,
     68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A ribbed gold crown at 3. It winds the watch in one direction and the alarm in the other.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
+   "name": "Alarm button",
+   "of": "Crown and buttons",
+   "text": "A small round gold button on a short stem at 2. It stops the alarm and frees the crown to set it.",
+   "at": [
+    172,
+    105.4
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A wide smooth gold rim that slopes down to the outside.",
+   "at": [
+    166,
+    120
    ]
   },
   {
@@ -71,11 +92,11 @@
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "Applied gold numerals 12, 3, 6 and 9, upright and rounded in shape. A small gold dot marks each other hour.",
+   "name": "Lettering",
+   "text": "The maker name in thick black letters below 12, and the word cricket in small thin letters under it.",
    "at": [
-    139.3,
-    140
+    100,
+    119
    ]
   },
   {
@@ -88,6 +109,7 @@
   },
   {
    "name": "Alarm track",
+   "of": "Minute track",
    "text": "A ring of pale silver on the outside with blue print. A long blue stroke marks each hour. Between two hours stand the small figures 10, 20, 30, 40 and 50 with short strokes.",
    "at": [
     100,
@@ -95,11 +117,11 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "The maker name in thick black letters below 12, and the word cricket in small thin letters under it.",
+   "name": "Hour markers",
+   "text": "Applied gold numerals 12, 3, 6 and 9, upright and rounded in shape. A small gold dot marks each other hour.",
    "at": [
-    100,
-    119
+    139.3,
+    140
    ]
   },
   {
@@ -119,14 +141,6 @@
    ]
   },
   {
-   "name": "Alarm hand",
-   "text": "A thin black hand with a small arrowhead that reaches the blue track. It has no visible tail.",
-   "at": [
-    116,
-    164.6
-   ]
-  },
-  {
    "name": "Seconds hand",
    "text": "A very thin dark needle from the middle with a leaf-shaped tail.",
    "at": [
@@ -135,20 +149,23 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A ribbed gold crown at 3. It winds the watch in one direction and the alarm in the other.",
+   "name": "Alarm hand",
+   "of": "Seconds hand",
+   "text": "A thin black hand with a small arrowhead that reaches the blue track. It has no visible tail.",
    "at": [
-    178,
-    140
+    116,
+    164.6
    ]
   },
   {
-   "name": "Alarm button",
-   "text": "A small round gold button on a short stem at 2. It stops the alarm and frees the crown to set it.",
-   "at": [
-    172,
-    105.4
-   ]
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -215,6 +232,7 @@
   }
  },
  "story": "A loud alarm needs power, space and a hollow body. Robert Ditisheim, the head of Vulcain, worked on that problem for about five years with two engineers. A friend pointed him to the cricket, a small insect that makes a great noise. The answer was a thin membrane that the hammer strikes, under a second back with openings. A separate spring drives the alarm for about 25 seconds. The Cricket was ready in 1947. It was not the first alarm wristwatch: Eterna showed one in 1914, but it rang for less than ten seconds. The Swiss National Museum calls the Cricket the first that could be made in series. Harry Truman, Dwight Eisenhower, Richard Nixon and Lyndon Johnson wore one, and so it became known as the watch of presidents.",
+ "note": "The drawing shows a yellow gold watch of the 1950s with a two-tone silver dial, on a brown leather strap. It is wound by hand and runs on calibre 120. It was also made in steel.",
  "lookalikes": [
   {
    "id": 60,
@@ -235,7 +253,9 @@
   "Tudor Advisor"
  ],
  "price": {
-  "range": "about €1,000 to €3,000",
+  "low": 1000,
+  "high": 3000,
+  "state": "auction",
   "covers": "The drawn gold watch sold for €2,755 at Antiquorum in June 2026. A steel one of the 1940s sold for 1,500 Swiss francs in 2023.",
   "link": "https://catalog.antiquorum.swiss/en/lots/vulcain-cricket-lot-388-39",
   "date": "2026-12",

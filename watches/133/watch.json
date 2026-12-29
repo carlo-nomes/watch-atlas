@@ -14,6 +14,10 @@
   "what": "ref. 4002, steel",
   "when": "1950s"
  },
+ "real": {
+  "label": "ref. 4002",
+  "source": 1
+ },
  "summary": "A round steel watch of 36 mm that shows the time in 24 places at once. City names run from the middle of the dial outwards like the spokes of a wheel. Each one has a thin line to a cream ring with gold-coloured 24-hour numerals. The polished steel ring around the glass carries a second scale, from 1 to 12, for the normal hands. These are dark, pointed and faceted, with a thin gold-coloured seconds hand. A small button sits at 2, above the crown.",
  "identify": [
   "City names in fine blue letters that spread out from the centre of the dial like spokes.",
@@ -40,12 +44,18 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A ridged steel crown at 3 with a domed end. Above it, at 2, sits a small round steel pusher on a thin stem.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A wide, smooth, sloping steel ring. It is fixed and polished like a mirror.",
    "at": null
   },
   {
    "name": "Ring numerals",
+   "of": "Ring",
    "text": "Even hours 12, 2, 4, 6, 8 and 10 are engraved in thin outlines. A small engraved triangle stands at each odd hour, with its point to the centre.",
    "at": null
   },
@@ -55,43 +65,59 @@
    "at": null
   },
   {
+   "name": "Dial",
+   "text": "Two zones: a cream ring with 24 hours on the outside and a white disc with city names in the middle.",
+   "at": null
+  },
+  {
    "name": "Twenty four hour ring",
+   "of": "Dial",
    "text": "The outer zone of the dial, cream and slightly shiny. A thin dark circle closes it off from the city disc.",
    "at": null
   },
   {
-   "name": "Hour numerals",
-   "text": "Eleven raised gold-coloured numerals, now brown with age: 24 at the top, then 2, 4, 6, 8, 10, 14, 16, 18, 20 and 22. They follow the circle. The place of 12, at the bottom, is taken by the maker name.",
-   "at": null
-  },
-  {
-   "name": "Darts",
-   "text": "Twelve raised gold-coloured darts, long thin triangles, one at each odd hour of the 24. Their points face the centre.",
-   "at": null
-  },
-  {
-   "name": "Edge marks",
-   "text": "Short grey lines run around the outer edge. Small square dots of glow paint stand there too: two at 24 and one each at 6, 12 and 18.",
-   "at": null
-  },
-  {
    "name": "City disc",
+   "of": "Dial",
    "text": "A white disc in the middle, a little more than half as wide as the case. It turns once in 24 hours.",
    "at": null
   },
   {
    "name": "City names",
+   "of": "Dial",
    "text": "Twenty-four names in fine blue capitals, from RIO JANEIRO to BUENOS AIRES. They stand in rays around an empty centre, and a thin blue line links each name to the hour ring.",
    "at": null
   },
   {
    "name": "Date line",
+   "of": "Dial",
    "text": "A small red sign with a slanted stroke stands beside MIDWAY IS. It marks the date line.",
    "at": null
   },
   {
    "name": "Lettering",
    "text": "The maker name stands in black slanted script at the bottom of the hour ring. It becomes a bar in a drawing. SWISS MADE follows the lower edge.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "Short grey lines run around the outer edge. Small square dots of glow paint stand there too: two at 24 and one each at 6, 12 and 18.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Gold-coloured numerals at the even hours of the 24, and a dart at each odd hour.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
+   "text": "Eleven raised gold-coloured numerals, now brown with age: 24 at the top, then 2, 4, 6, 8, 10, 14, 16, 18, 20 and 22. They follow the circle. The place of 12, at the bottom, is taken by the maker name.",
+   "at": null
+  },
+  {
+   "name": "Darts",
+   "of": "Hour markers",
+   "text": "Twelve raised gold-coloured darts, long thin triangles, one at each odd hour of the 24. Their points face the centre.",
    "at": null
   },
   {
@@ -110,13 +136,23 @@
    "at": null
   },
   {
-   "name": "Crown and pusher",
-   "text": "A ridged steel crown at 3 with a domed end. Above it, at 2, sits a small round steel pusher on a thin stem.",
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
    "name": "Band",
-   "text": "Plain dark brown leather with two pale stitches on each side near the lugs. It goes straight between the lugs. It is not the first strap.",
+   "text": "Plain dark brown leather with two pale stitches on each side near the lugs. It is not the first strap.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap goes straight between the lugs.",
    "at": null
   }
  ],
@@ -181,7 +217,8 @@
    "note": "Measured on another steel watch of the same type."
   }
  },
- "story": "Tissot turned 100 in 1953, at a time when more and more people travelled by air. The company marked the year with a watch for travellers. Its trick is simple. A disc with 24 place names turns once a day inside a fixed 24-hour ring, so every name points at its own local time. The hands are read on the outer steel ring. To set the watch, the owner turns the disc until home stands at the right hour. A press on the button at 2 then holds the disc still while the hands are moved. The movement was made by Tissot and has a weight that swings between two small springs. Later versions of the 1960s lost the button. Tissot brought the design back for its 160th birthday in 2013, in a much larger case.",
+ "story": "Tissot turned 100 in 1953, at a time when more and more people travelled by air. The company marked the year with a watch for travellers. Its trick is simple. A disc with 24 place names turns once a day inside a fixed 24-hour ring, so every name points at its own local time. The hands are read on the outer steel ring. To set the watch, the owner turns the disc until home stands at the right hour. A press on the button at 2 then holds the disc still while the hands are moved. The movement was made by Tissot and has a weight that swings between two small springs. Tissot brought the design back for its 160th birthday in 2013, in a much larger case.",
+ "note": "The drawing shows the early steel version of the 1950s with a pusher at 2, on a brown leather strap. It is automatic and runs on calibre 28.5N-21T. Later versions have no pusher.",
  "lookalikes": [
   {
    "id": 75,
@@ -210,7 +247,9 @@
   "Tissot Navigator reissue of 1990, ref. Z197"
  ],
  "price": {
-  "range": "about €2,000 to €4,000",
+  "low": 2000,
+  "high": 4000,
+  "state": "used",
   "covers": "Pre-owned steel watches. A collector's page of 2024 gives about 2,000 to 6,000 US dollars for the old models, with gold at the top. A steel one sold for 1,500 US dollars at Heritage in 2014. A British dealer asked 2,495 pounds for a steel one. Dollars are taken as roughly the same in euros.",
   "link": "https://newvintage-watch.blogspot.com/2024/07/tissot-navigator-4002-50.html",
   "estimate": true,

@@ -14,6 +14,10 @@
   "what": "Edition 3 number 4, white gold",
   "when": "about 2013"
  },
+ "real": {
+  "label": "Edition 3, number 4",
+  "source": 1
+ },
  "summary": "A round white gold watch of 38 mm with a silver dial that is built up in layers. The centre is covered in a tiny woven pattern, cut on a hand-turned machine. A plain ring with large black Roman numerals lies around it, followed by a beaded line and dots for the minutes. The large seconds dial at 6 covers the VI. A fan-shaped power gauge, marked U and D, sits at the upper left. The strong blue hands end in tips like a spade on a playing card.",
  "identify": [
   "A fan-shaped power gauge near 10, with U and D at its ends for up and down.",
@@ -35,38 +39,55 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A rounded polished ring with a thin step inside. The dial lies deep below it, so a bright inner wall shows.",
-   "at": null
-  },
-  {
    "name": "Lugs",
    "text": "Four sturdy lugs with flat tops. They get wider towards the case and curve down to blunt ends.",
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A wide white gold crown with deep ribs, at 3. It stands clearly away from the case.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A rounded polished ring with a thin step inside. The dial lies deep below it, so a bright inner wall shows.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Sapphire.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "Silver and built up in layers: a patterned centre, a plain hour ring around it and a beaded line outside that.",
+   "at": null
+  },
+  {
    "name": "Dial centre",
+   "of": "Dial",
    "text": "Silver, covered with a small regular basket-like pattern that sparkles in checks.",
    "at": null
   },
   {
    "name": "Hour ring",
+   "of": "Dial",
    "text": "A flat silver ring with fine brushing in the round. It carries the numerals.",
-   "at": null
-  },
-  {
-   "name": "Numerals",
-   "text": "Large black Roman numerals that fan out, with their feet towards the centre. IIII stands at 4. The VI is missing, and the seconds dial cuts into V and VII.",
-   "at": null
-  },
-  {
-   "name": "Minute ring",
-   "text": "A raised beaded line at the edge of the hour ring. Outside it lie small black dots, one for each minute, with a larger dot at every hour.",
    "at": null
   },
   {
    "name": "Lettering",
    "text": "A small curved silver plate below XII with the maker name in black capitals.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "A raised beaded line at the edge of the hour ring. Outside it lie small black dots, one for each minute, with a larger dot at every hour.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Large black Roman numerals that fan out, with their feet towards the centre. IIII stands at 4. The VI is missing, and the seconds dial cuts into V and VII.",
    "at": null
   },
   {
@@ -80,33 +101,40 @@
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "Large, almost half as wide as the dial, at 6. Inside is a pattern of tiny pyramids. The plain rim has black dots, larger ones every five seconds, and no numbers.",
+   "name": "Seconds hand",
+   "text": "None from the centre. A thin blue hand with a small round disc at the end of its tail runs in the dial at 6.",
    "at": null
   },
   {
-   "name": "Seconds hand",
-   "text": "A thin blue hand with a small round disc at the end of its tail.",
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, for the seconds. It stands at 6 and is large, almost half as wide as the dial. Inside is a pattern of tiny pyramids. The plain rim has black dots, larger ones every five seconds, and no numbers.",
    "at": null
   },
   {
    "name": "Power gauge",
+   "of": "Small dials",
    "text": "A fan at the upper left. Its point is a round screw head at 11, close to the maker name. The curved scale lies near 9 and 10, with U at the top, D at the bottom and dots in between.",
    "at": null
   },
   {
    "name": "Gauge hand",
+   "of": "Small dials",
    "text": "A straight blue bar that turns from the point of the fan. Behind it lies another woven pattern with larger squares.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A wide white gold crown with deep ribs, at 3. It stands clearly away from the case.",
+   "name": "Band",
+   "text": "Reddish brown crocodile strap with large scales and brown stitching, quite thick near the case.",
    "at": null
   },
   {
-   "name": "Band",
-   "text": "Reddish brown crocodile strap with large scales and brown stitching, quite thick near the case. It fits between the lugs.",
+   "name": "Join",
+   "text": "The strap fits between the lugs.",
    "at": null
   }
  ],
@@ -158,6 +186,7 @@
   }
  },
  "story": "Roger W. Smith was the only apprentice of George Daniels, the English watchmaker who invented the co-axial escapement. He works on the Isle of Man. His first series, begun in 2001, was rectangular and used a Swiss base movement. The round Series 2 followed in 2006, with a movement made in his own workshop. Springs, jewels and glass still came from outside. The dial is not printed. It is put together from separate silver parts, the patterns are cut on hand-turned machines and the numerals are engraved by hand. He planned 90 watches in three Editions, one for each colour of gold. He stopped after one of Edition 1 and five each of Editions 2 and 3, so the drawn watch is rare. The Series 2 went on without Editions: the maker counts 60 from 2007 to 2019. The workshop now makes about twenty watches a year.",
+ "note": "The drawing shows number 4 of Edition 3, of about 2013, in white gold and 38 mm wide. It is wound by hand and runs on a calibre of its own. Later watches of the series are 40 mm.",
  "lookalikes": [
   {
    "id": 76,
@@ -186,7 +215,9 @@
   "Roger W. Smith Series 1"
  ],
  "price": {
-  "range": "about €400,000 to €530,000",
+  "low": 400000,
+  "high": 530000,
+  "state": "auction",
   "covers": "Results at Phillips: HK$3,429,000 for the drawn watch, CHF 508,000 for a pink gold Edition 2 in 2023 and HK$4,410,000 for a 40 mm pink gold one in 2022. Put into euros at the rates in the catalogues.",
   "estimate": true,
   "date": "2026-12",

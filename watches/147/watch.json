@@ -14,6 +14,10 @@
   "what": "no. 4 of 35, yellow gold",
   "when": "2013"
  },
+ "real": {
+  "label": "number 4 of 35",
+  "source": 1
+ },
  "summary": "A round yellow gold watch of 40 mm with a thick, stepped rim and short square lugs. The silver dial is covered with fine engraved patterns. A gold ring with black Roman numerals shows the time. Two smaller gold-ringed dials overlap it at the lower left and right: the date and the seconds. A half-round power gauge hangs under 12. The crown at 3 is large and ribbed.",
  "identify": [
   "Two equal round dials cut into the lower half of the time ring, so only XII, I, II, III, VI, IX, X and XI remain.",
@@ -35,8 +39,29 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "Four short, straight gold lugs with square ends. They bend down slightly. From the front they are plain bars.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A large, flat gold crown at 3 with straight ribs around it.",
+   "at": null
+  },
+  {
+   "name": "Date button",
+   "of": "Crown and buttons",
+   "text": "A small round sunken button in the case side at 9.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A wide polished gold ring in two rounded steps, the upper one narrower. It has no marks.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Clear. Its material is not known.",
    "at": null
   },
   {
@@ -46,12 +71,23 @@
   },
   {
    "name": "Time ring",
-   "text": "A brushed gold ring set above the middle of the dial. Black Roman numerals stand on it. Outside them run a ring of fine minute lines and then black dots, larger at each five minutes.",
+   "of": "Dial",
+   "text": "A brushed gold ring set above the middle of the dial. It carries the hour numerals and the minute track.",
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "XII, I, II, III, VI, IX, X and XI. All point outward from the centre, so VI is upside down.",
+   "name": "Lettering",
+   "text": "A small curved gold plate below VI with DANIELS in black capitals.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "On the time ring, outside the numerals: a ring of fine minute lines and then black dots, larger at each five minutes.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Roman numerals on the time ring: XII, I, II, III, VI, IX, X and XI. All point outward from the centre, so VI is upside down. The small dials cover 4, 5, 7 and 8.",
    "at": null
   },
   {
@@ -66,57 +102,63 @@
   },
   {
    "name": "Centre",
+   "of": "Minute hand",
    "text": "A raised gold hub with a steel pin.",
    "at": null
   },
   {
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at the lower right.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "A gold hand shows it on the small dial at the lower left.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Three: the power gauge at 12, the date at the lower left and the seconds at the lower right.",
+   "at": null
+  },
+  {
    "name": "Power gauge",
+   "of": "Small dials",
    "text": "A half circle of gold hangs below XII, with its open side up. U stands at the left end and D at the right, with five black dots. A short gold hand turns from the middle of its straight top.",
    "at": null
   },
   {
    "name": "Date dial",
+   "of": "Small dials",
    "text": "At the lower left, a silver disc with a brushed gold ring. Odd numbers from 1 to 31 fan out around it, with a black dot for each even day. 31 and 1 stand side by side at the top. The hand is a short gold needle.",
    "at": null
   },
   {
    "name": "Seconds dial",
+   "of": "Small dials",
    "text": "At the lower right, the same size, with a narrow gold ring and sixty black dots, larger at each five seconds. It has no numbers.",
    "at": null
   },
   {
-   "name": "Seconds hand",
+   "name": "Small seconds hand",
+   "of": "Small dials",
    "text": "A thin gold needle with a longer tail. The tail ends in a small curved cross-bar.",
    "at": null
   },
   {
    "name": "Hidden arcs",
+   "of": "Small dials",
    "text": "A thin gold arc with dots crosses each of the two lower dials. It continues the outer edge of the time ring.",
    "at": null
   },
   {
-   "name": "Name plate",
-   "text": "A small curved gold plate below VI with DANIELS in black capitals.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "A large, flat gold crown at 3 with straight ribs around it.",
-   "at": null
-  },
-  {
-   "name": "Date button",
-   "text": "A small round sunken button in the case side at 9.",
-   "at": null
-  },
-  {
-   "name": "Lugs",
-   "text": "Four short, straight gold lugs with square ends. They bend down slightly. From the front they are plain bars.",
-   "at": null
-  },
-  {
    "name": "Band",
-   "text": "Black alligator with black stitches along the edges. It starts straight between the lugs, with a small gap to the case.",
+   "text": "Black alligator with black stitches along the edges.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap starts straight between the lugs, with a small gap to the case.",
    "at": null
   }
  ],
@@ -175,7 +217,8 @@
    "note": "The sources do not name the material of the front glass."
   }
  },
- "story": "George Daniels worked out the co-axial escapement in the 1970s. It is a part that drives the balance with very little rubbing. Omega began to sell it in 1999. For the 35th anniversary of his invention Daniels planned a series of 35 gold wristwatches with Roger Smith, his former pupil on the Isle of Man. It was announced in 2010 at 142,000 pounds. The dial follows his own pocket watches: overlapping dials, gold rings and engraved silver. Daniels died in 2011, soon after the first prototype was ready. Smith had helped to design the watch and reworked the escapement. He finished the series in his workshop. The first watch was shown in London in 2012, and others followed for years. A few were also made in white gold and platinum. The very first yellow gold one came up at Sotheby's in 2023.",
+ "story": "George Daniels worked out the co-axial escapement in the 1970s. It is a part that drives the balance with very little rubbing. Omega began to sell it in 1999. For the 35th anniversary of his invention Daniels planned a series of 35 gold wristwatches with Roger Smith, his former pupil on the Isle of Man. It was announced in 2010 at 142,000 pounds. The dial follows his own pocket watches: overlapping dials, gold rings and engraved silver. Daniels died in 2011, soon after the first prototype was ready. Smith had helped to design the watch and reworked the escapement. He finished the series in his workshop. The first watch was shown in London in 2012, and others followed for years. The very first yellow gold one came up at Sotheby's in 2023.",
+ "note": "The drawing shows number 4 of 35 in yellow gold, delivered in 2013. It is wound by hand and runs for about 36 hours. A few were also made in white gold, pink gold and platinum.",
  "lookalikes": [
   {
    "id": 76,
@@ -204,7 +247,9 @@
   "George Daniels Anniversary in white gold or platinum"
  ],
  "price": {
-  "range": "about €550,000 to €720,000",
+  "low": 550000,
+  "high": 720000,
+  "state": "auction",
   "covers": "Pre-owned, yellow gold. Number 24 sold for 693,000 Swiss francs in November 2022 and number 16 for 609,600 US dollars in December 2023, both at Phillips. Rough conversions.",
   "estimate": true,
   "date": "2026-12",

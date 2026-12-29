@@ -14,6 +14,10 @@
   "what": "ref. 1187141, steel and gold",
   "when": "1995"
  },
+ "real": {
+  "label": "ref. 1187141",
+  "source": 1
+ },
  "summary": "A flat steel and gold watch with a soft six-sided case. A smooth round gold ring holds the glass, and five slotted gold screws sit around it. The white dial has black Roman numerals, thin gold hands and a date at 3. The case runs straight into a flat steel bracelet of narrow links. Each link is cut in a wave with a fine gold line along its edge, so the band looks like rippling water.",
  "identify": [
   "A bracelet of narrow wavy steel links with a thin gold line between them.",
@@ -40,12 +44,18 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A small six-sided gold crown at 3, set in a notch in the point of the case. No pushers.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A round, smooth, polished yellow gold ring with a sloping outer edge. It is narrow: on each side it takes about 7 percent of its own full width.",
    "at": null
   },
   {
    "name": "Ring screws",
+   "of": "Ring",
    "text": "Five round gold screws with a slot: about 11, 1, 5 and 7, and one at 9. Each sits half in a hollow in the steel and overlaps the ring. The slots point in different directions.",
    "at": null
   },
@@ -60,8 +70,8 @@
    "at": null
   },
   {
-   "name": "Hour markers",
-   "text": "Thin black Roman numerals I to XII, with the date in place of III. All have their feet to the centre, so V, VI and VII are upside down. The four is written IIII.",
+   "name": "Lettering",
+   "text": "A small black emblem and the maker name under XII. The word SWISS stands very small under VI.",
    "at": null
   },
   {
@@ -70,8 +80,8 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "A small black emblem and the maker name under XII. The word SWISS stands very small under VI.",
+   "name": "Hour markers",
+   "text": "Thin black Roman numerals I to XII, with the date in place of III. All have their feet to the centre, so V, VI and VII are upside down. The four is written IIII.",
    "at": null
   },
   {
@@ -100,23 +110,19 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A small six-sided gold crown at 3, set in a notch in the point of the case. No pushers.",
-   "at": null
-  },
-  {
    "name": "Band",
    "text": "A flat satin steel bracelet with many narrow links. Every link is cut in a wave with one hump in the middle. A thin gold line runs along each wave. The first links at the case are taller. The band gets slightly narrower.",
    "at": null
   },
   {
-   "name": "Join",
-   "text": "The first link fits exactly between the wide case ends, so case and band form one surface. Above the case the humps point to 12, below it to 6.",
+   "name": "Clasp",
+   "of": "Band",
+   "text": "Hidden. A wider steel link carries the emblem and the name in gold.",
    "at": null
   },
   {
-   "name": "Clasp",
-   "text": "Hidden. A wider steel link carries the emblem and the name in gold.",
+   "name": "Join",
+   "text": "The first link fits exactly between the wide case ends, so case and band form one surface. Above the case the humps point to 12, below it to 6.",
    "at": null
   }
  ],
@@ -184,6 +190,7 @@
   }
  },
  "story": "Ebel was founded in 1911 by Eugène and Alice Blum. Their grandson Pierre-Alain Blum took over in the 1970s, when the firm also made watches for Cartier. He wanted a modern sports watch of its own and worked on it for years. The Sport Classic came out in 1977: a thin quartz watch with a soft six-sided case, five visible screws and the wave bracelet that everyone remembers. In 1982 a chronograph joined the line, with the El Primero movement from Zenith. From 1986 the brand sponsored the television series Miami Vice. Steel with gold, as here, was the look of those years. The line changed names several times. In 2017 Ebel brought back a version close to the first one.",
+ "note": "The drawing shows a 34 mm watch sold in 1995, in steel with a gold ring and gold wave lines. It runs on a battery with quartz calibre 187.",
  "lookalikes": [
   {
    "id": 167,
@@ -216,7 +223,9 @@
   "Ebel 1911"
  ],
  "price": {
-  "range": "about €800 to €1,200",
+  "low": 800,
+  "high": 1200,
+  "state": "used",
   "covers": "Pre-owned. Three US dealers asked 995, 1,100 and 1,250 dollars for this reference. The 1,100 dollar watch was sold more than two years ago, and the 1,250 dollar one is on a leather strap. Taken as euros roughly, not at an exact rate.",
   "estimate": true,
   "link": "https://www.righttime.com/rt/pre-owned/1187141_a.htm",

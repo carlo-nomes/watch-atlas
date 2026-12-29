@@ -12,6 +12,10 @@
   "what": "ref. 3700",
   "when": "1976 to 1990"
  },
+ "real": {
+  "label": "ref. 3700/1A",
+  "source": 3
+ },
  "summary": "A steel watch with a soft eight-sided ring and a flat ear on each side of the case. The dark blue dial has horizontal grooves and white bar markers. The bracelet is part of the case and has bright rounded links down the middle.",
  "identify": [
   "Soft octagon with two side ears and a dial with horizontal grooves",
@@ -29,7 +33,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Brushed steel, wide and flat, with no separate lugs. It curves inward to the bracelet at the top and bottom.",
+   "text": "Brushed steel, wide and flat. It curves inward to the bracelet at the top and bottom.",
    "at": [
     58,
     70
@@ -37,9 +41,23 @@
   },
   {
    "name": "Side ears",
+   "of": "Case",
    "text": "One flat ear on the left and one on the right, about a third of the case height, with sloped ends.",
    "at": [
     30,
+    140
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. The case curves straight into the bracelet.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged crown at 3 that sticks out only a little from the right ear. No buttons.",
+   "at": [
+    177,
     140
    ]
   },
@@ -126,14 +144,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Small ridged crown at 3 that sticks out only a little from the right ear. No buttons.",
-   "at": [
-    177,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet of wide brushed links with a bright rounded block in the middle of each gap. It narrows evenly.",
    "at": [
@@ -209,6 +219,7 @@
   }
  },
  "story": "Patek Philippe released the Nautilus in 1976, with reference 3700 as the first model. Gérald Genta designed it, a few years after his Royal Oak for Audemars Piguet. At first it was made only in steel. The shape gives it away: a wide, soft eight-sided ring, a flat ear on each side of the case, a dark blue dial with horizontal grooves and a bracelet that is part of the case. The watch is very flat, about 7.5 mm, and the back is a plain steel disc. A dealer lists it as 42 mm wide, which includes the ears. Wikipedia gives 40 mm. Reference 3700 stayed in production until 1990, and the same look continued in later Nautilus models.",
+ "note": "The drawing shows the first Nautilus in steel with a blue dial, made from 1976 to 1990. It is automatic and runs on calibre 28-255 C.",
  "lookalikes": [
   {
    "id": 4,
@@ -228,7 +239,9 @@
   }
  ],
  "price": {
-  "range": "€97,000–158,000",
+  "low": 97000,
+  "high": 158000,
+  "state": "used",
   "covers": "pre-owned steel ref. 3700, a dealer’s estimate; one sold at auction for 100,000 Swiss francs in May 2026. Converted from dollars ($110,000–180,000) at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

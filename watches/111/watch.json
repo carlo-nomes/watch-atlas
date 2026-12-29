@@ -13,6 +13,10 @@
   "what": "ref. 4500V/110A-B128",
   "when": "2016"
  },
+ "real": {
+  "label": "ref. 4500V/110A-B128",
+  "source": 2
+ },
  "summary": "A steel sports watch with a barrel-shaped case that runs straight into its bracelet. A polished round ring sits on top, with six wide notches cut into its outer edge. The dial is deep blue, with a paler blue sloped ring around it that carries the minute numbers from 5 to 60. Slim white bars mark the hours, with wider tapered blocks at 12, 6 and 9 and a white date window at 3. Each bracelet link has a narrower middle that reaches into the next link, with a long polished wedge on both sides of it, like half a cross.",
  "identify": [
   "Round polished ring with six wide notches in its outer edge, at 12, 2, 4, 6, 8 and 10.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One steel screw-down crown at 3 with deep flutes. No guards and no pushers.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A round polished ring with six notches cut into its outer edge, at 12, 2, 4, 6, 8 and 10. Each notch is about as wide as the piece left between two notches. The ring sits on a round brushed base, which shows as a darker step inside each notch. A magazine compares the shape with the cross emblem of the maker.",
    "at": [
@@ -69,19 +81,19 @@
    ]
   },
   {
-   "name": "Minute ring",
-   "text": "The sloped ring carries small white numbers at every five minutes, from 5 round to 60, with fine lines between them. The numbers turn with the dial, and those from 20 to 40 are flipped so they can be read from below.",
-   "at": [
-    128,
-    91
-   ]
-  },
-  {
    "name": "Lettering",
    "text": "Under 12 sits a short bar for the emblem, then one long bar for the maker name, and the word GENEVE below it. The words SWISS MADE at the bottom edge are too small to draw.",
    "at": [
     100,
     121
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "The sloped ring carries small white numbers at every five minutes, from 5 round to 60, with fine lines between them. The numbers turn with the dial, and those from 20 to 40 are flipped so they can be read from below.",
+   "at": [
+    128,
+    91
    ]
   },
   {
@@ -128,14 +140,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One steel screw-down crown at 3 with deep flutes. No guards and no pushers.",
-   "at": [
-    178,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -213,7 +217,8 @@
    "src": 1
   }
  },
- "story": "The Overseas line goes back to the 222 of 1977, a flat steel sports watch with a notched ring. The first watch named Overseas came in 1996, and a second version with a larger case followed in 2004. In 2016 the maker showed a third version, and the 4500V is its plain model with three hands and a date. The ring now has six notches instead of eight. Inside is calibre 5100, the first movement in a basic Overseas that the maker built itself. It runs for 60 hours, and its gold swinging weight with a wind rose shows through the glass back. The bracelet comes off without tools, and a rubber and a leather strap come in the box. Steel versions came with a blue, silver or brown dial.",
+ "story": "The Overseas line goes back to the 222 of 1977, a flat steel sports watch with a notched ring. The first watch named Overseas came in 1996, and a second version with a larger case followed in 2004. In 2016 the maker showed a third version, and the 4500V is its plain model with three hands and a date. The ring now has six notches instead of eight. Inside is calibre 5100, the first movement in a basic Overseas that the maker built itself. It runs for 60 hours, and its gold swinging weight with a wind rose shows through the glass back. The bracelet comes off without tools, and a rubber and a leather strap come in the box.",
+ "note": "The drawing shows the steel version of 2016 with a blue dial, on a steel bracelet. It is automatic and runs on calibre 5100, for 60 hours. It also came with a silver or brown dial.",
  "lookalikes": [
   {
    "id": 57,
@@ -246,7 +251,9 @@
   "Chopard Alpine Eagle"
  ],
  "price": {
-  "range": "€21,500–26,500",
+  "low": 21500,
+  "high": 26500,
+  "state": "both",
   "covers": "New price of 21,500 euros in a 2017 review, and 26,500 euros asked by a Dutch dealer for a used 2023 watch with box and papers",
   "estimate": true,
   "date": "2026-12",

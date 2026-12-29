@@ -14,6 +14,10 @@
   "what": "ref. 58-01-01-04-04, white gold",
   "when": "about 2009"
  },
+ "real": {
+  "label": "ref. 58-01-01-04-04",
+  "source": 1
+ },
  "summary": "A round white gold watch of 42 mm with the calm face of an old ship's clock. The silver dial has a fine grain and slim black Roman numerals. Two small dials lie on the centre line: a power gauge under 12 and a larger seconds dial at 6. The hour hand has a pear-shaped swelling, and all hands are blue. A large two-digit date stands at 3. Pull the crown and the seconds hand jumps to zero. The glass back shows a silvery movement with stripes and gold lettering.",
  "identify": [
   "Two sunken small dials in line, a small power gauge at 12 and a large seconds dial at 6.",
@@ -40,6 +44,17 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A ribbed white gold crown at 3 with the double G emblem on its end, which is not drawn.",
+   "at": null
+  },
+  {
+   "name": "Corrector",
+   "of": "Crown and buttons",
+   "text": "A tiny round sunken button in the wall of the case, a little below the crown. Press it with a thin stick to move the date.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A broad smooth ring in two steps, with a thin line between the ring and the wall.",
    "at": null
@@ -55,13 +70,18 @@
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Slim black Roman numerals with their feet towards the centre: I, II, IIII, V, VII, VIII, IX, X, XI and XII. The I is a single stroke. V and VII are cut off by the seconds dial.",
+   "name": "Lettering",
+   "text": "The maker name in script on the left, in line with the centre, drawn as a bar. CHRONOMETER bends under the power gauge. GLASHUTTE I/SA bends along the lower part of the seconds dial, and MADE IN GERMANY is split left and right of it at the edge.",
    "at": null
   },
   {
    "name": "Minute track",
    "text": "A thin black railway track at the edge, with a thicker line at each hour.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Slim black Roman numerals with their feet towards the centre: I, II, IIII, V, VII, VIII, IX, X, XI and XII. The I is a single stroke. V and VII are cut off by the seconds dial.",
    "at": null
   },
   {
@@ -75,18 +95,8 @@
    "at": null
   },
   {
-   "name": "Power gauge",
-   "text": "A small sunken dial under 12. Its scale runs from AUF on the right through 9, 18, 27 and 36 to AB on the left. The foot of the XII stands in the open top. A small blue hand shows what is left.",
-   "at": null
-  },
-  {
-   "name": "Day and night",
-   "text": "A tiny round hole at the bottom of the power gauge: white from 6 in the morning to 6 in the evening, black otherwise.",
-   "at": null
-  },
-  {
-   "name": "Seconds dial",
-   "text": "A larger sunken dial at 6 with a railway track and the upright figures 60, 10, 20, 40 and 50, turned along the circle. A thin blue hand with a pear-shaped tail.",
+   "name": "Seconds hand",
+   "text": "None from the centre. A small blue one runs in the dial at 6.",
    "at": null
   },
   {
@@ -95,23 +105,36 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The maker name in script on the left, in line with the centre, drawn as a bar. CHRONOMETER bends under the power gauge. GLASHUTTE I/SA bends along the lower part of the seconds dial, and MADE IN GERMANY is split left and right of it at the edge.",
+   "name": "Small dials",
+   "text": "Two, in line with the centre: a small one under 12 and a larger one at 6.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A ribbed white gold crown at 3 with the double G emblem on its end, which is not drawn.",
+   "name": "Power gauge",
+   "of": "Small dials",
+   "text": "A small sunken dial under 12. Its scale runs from AUF on the right through 9, 18, 27 and 36 to AB on the left. The foot of the XII stands in the open top. A small blue hand shows what is left.",
    "at": null
   },
   {
-   "name": "Corrector",
-   "text": "A tiny round sunken button in the wall of the case, a little below the crown. Press it with a thin stick to move the date.",
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "Shows the seconds. A sunken dial with a railway track and the upright figures 60, 10, 20, 40 and 50, turned along the circle. A thin blue hand with a pear-shaped tail.",
    "at": null
   },
   {
-   "name": "Strap",
-   "text": "Black alligator with large scales and black stitching. It is shaped to follow the round case, so there is no gap.",
+   "name": "Day and night",
+   "of": "Small dials",
+   "text": "A tiny round hole at the bottom of the power gauge: white from 6 in the morning to 6 in the evening, black otherwise.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Black alligator with large scales and black stitching.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap is shaped to follow the round case, so there is no gap.",
    "at": null
   }
  ],
@@ -176,7 +199,8 @@
    "src": 4
   }
  },
- "story": "Ships once carried very exact clocks to find their position at sea. In April 2009 Glashütte Original borrowed that look for the Senator Chronometer. It was the first watch of the brand with an official chronometer certificate. The German test is done with the movement in its own case, and the watch must be easy to set to the second. That explains its best trick. Pull the crown and the seconds hand flies back to zero, while the minute hand moves to the next full minute. Start it again on a time signal and it is exact. A small round window under 12 shows whether the date will change at noon or at midnight, a common mistake when setting a watch. The first versions came in rose gold and white gold. A blue dial followed later.",
+ "story": "Ships once carried very exact clocks to find their position at sea. In April 2009 Glashütte Original borrowed that look for the Senator Chronometer. It was the first watch of the brand with an official chronometer certificate. The German test is done with the movement in its own case, and the watch must be easy to set to the second. That explains its best trick. Pull the crown and the seconds hand flies back to zero, while the minute hand moves to the next full minute. Start it again on a time signal and it is exact. A small round window under 12 shows whether the date will change at noon or at midnight, a common mistake when setting a watch. A blue dial followed later.",
+ "note": "The drawing shows a white gold watch of about 2009 with a silver grained dial, on a black alligator strap. It is wound by hand and runs on calibre 58-01, for 45 hours. It also came in rose gold.",
  "lookalikes": [
   {
    "id": 134,
@@ -206,7 +230,9 @@
   "A. Lange & Söhne 1815 Up/Down"
  ],
  "price": {
-  "range": "about €9,000 to €10,000",
+  "low": 9000,
+  "high": 10000,
+  "state": "auction",
   "covers": "Pre-owned in white gold. Phillips sold the drawn watch for 82,550 Hong Kong dollars in September 2026, about €9,200 at the rate used in its own estimate. Monochrome gave about €25,000 for a new one in 2015.",
   "estimate": true,
   "date": "2026-12",

@@ -13,6 +13,10 @@
   "what": "ref. 5850 SC, white gold",
   "when": ""
  },
+ "real": {
+  "label": "ref. 5850 SC",
+  "source": 1
+ },
  "summary": "A tall white gold watch shaped like a barrel, narrow at the top and bottom and wide in the middle. The case is also bent along its length, so it follows the wrist. The white dial has the same barrel shape. Large, playful black numerals fill it and change size and slant to fit the curve. Two slim blue hands and a thin blue seconds hand turn in the middle. The strap fits straight into the ends of the case.",
  "identify": [
   "A tall barrel-shaped case that is curved both across and along the wrist.",
@@ -38,6 +42,7 @@
   },
   {
    "name": "Curve",
+   "of": "Case",
    "text": "The case is bent from top to bottom, and the glass and dial bend with it.",
    "at": [
     33,
@@ -45,7 +50,7 @@
    ]
   },
   {
-   "name": "Horns",
+   "name": "Lugs",
    "text": "The long sides run on past the top and bottom and end in four short, blunt horns. The strap sits between them.",
    "at": [
     55.4,
@@ -53,8 +58,16 @@
    ]
   },
   {
-   "name": "Frame",
-   "text": "A smooth polished gold edge around the glass, wider at the top and bottom than at the sides. There is no separate ring.",
+   "name": "Crown and buttons",
+   "text": "A fairly large white gold crown at 3 with deep ribs and the emblem on its end. No pushers.",
+   "at": [
+    180,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Not a separate part. A smooth polished gold edge lies around the glass, wider at the top and bottom than at the sides.",
    "at": [
     100,
     55.5
@@ -77,7 +90,20 @@
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Lettering",
+   "text": "The maker name in a curve above the centre with GENEVE under it. PLATINUM ROTOR in a curve below the centre. SWISS and MADE stand left and right under the 6.",
+   "at": [
+    100,
+    110.4
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
    "text": "Twelve large black Arabic numerals in a slim, curly style. 12, 11, 1, 5 and 7 are the tallest, and 3 and 9 are the smallest. They follow the edge.",
    "at": [
     143,
@@ -86,18 +112,11 @@
   },
   {
    "name": "Direction of numerals",
+   "of": "Hour markers",
    "text": "From 10 through 12 to 3 the numerals stand with their feet to the centre. From 4 to 9 their tops point to the centre, so 6 is upright when you read the watch.",
    "at": [
     100,
     198
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "The maker name in a curve above the centre with GENEVE under it. PLATINUM ROTOR in a curve below the centre. SWISS and MADE stand left and right under the 6.",
-   "at": [
-    100,
-    110.4
    ]
   },
   {
@@ -133,14 +152,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A fairly large white gold crown at 3 with deep ribs and the emblem on its end. No pushers.",
-   "at": [
-    180,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -220,6 +231,7 @@
   }
  },
  "story": "The watchmaker Franck Muller made his name with complicated movements. He asked for cases from Vartan Sirmakes, who ran a case workshop near Geneva that also worked for other famous names. Muller had already made one barrel-shaped watch for a rich Italian client. Both men saw that this shape could set a new brand apart. The case bends in three directions and is called Cintrée Curvex. The maker dates it to 1992. Such a case is hard to make, because the dial and the glass must bend with the gold. The numerals were stretched and tilted to fill the corners, and they became as well known as the case. Many later models use the same form, from chronographs to the Crazy Hours, which puts the numerals in the wrong order. The 5850 SC is the simple version: three hands, no date.",
+ "note": "The drawing shows a white gold watch with a white dial, 32 by 45 mm, on a black alligator strap. It is automatic and runs on calibre 2800, for about 42 hours. The same shape exists in many sizes, metals and dials.",
  "lookalikes": [
   {
    "id": 67,
@@ -244,7 +256,9 @@
   "Franck Muller Vanguard"
  ],
  "price": {
-  "range": "about €4,200 to €5,000",
+  "low": 4200,
+  "high": 5000,
+  "state": "used",
   "covers": "Pre-owned. Two dealer prices, both watches now sold: the drawn one at 5,605 US dollars and a steel one at 4,750 US dollars. Taken as euros roughly, not at an exact rate.",
   "estimate": true,
   "link": "https://www.fashionphile.com/products/franck-muller-18k-white-gold-alligator-32mm-cintree-curvex-automatic-watch-5850sc-1671346",

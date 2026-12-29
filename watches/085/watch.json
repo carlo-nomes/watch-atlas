@@ -12,6 +12,10 @@
   "what": "Black Bay 58, yellow gold on bracelet",
   "when": "from 2024"
  },
+ "real": {
+  "label": "ref. M79018V-0006",
+  "source": 5
+ },
  "summary": "A round dive watch in yellow gold with a dark green dial and a green ring. The large cream markers are dots, bars and a triangle. The hour hand has a big angular square near its tip, and the seconds hand carries a small one.",
  "identify": [
   "Glance: the square hour hand, large dots, no date and no crown guards.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, matt yellow gold, with long lugs that slope inwards and have rounded corners. No guards beside the crown.",
+   "text": "Round, matt yellow gold. No guards beside the crown.",
    "at": [
     147,
     208
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Long gold lugs that slope inwards and have rounded corners.",
+   "at": [
+    147,
+    64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged gold crown at 3, on a short collar. No pushers.",
+   "at": [
+    180,
+    140
    ]
   },
   {
@@ -45,6 +65,7 @@
   },
   {
    "name": "Ring edge",
+   "of": "Ring",
    "text": "Fine gold teeth all around.",
    "at": [
     152,
@@ -53,6 +74,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Triangle at 12 pointing down, with a round pale dot in it.",
    "at": [
     100,
@@ -69,18 +91,10 @@
   },
   {
    "name": "Dial",
-   "text": "Matt olive green, darker than the ring, with a thin gold-coloured minute track and small gold hour marks.",
+   "text": "Matt olive green, darker than the ring.",
    "at": [
     122,
     150
-   ]
-  },
-  {
-   "name": "Hour markers",
-   "text": "Cream with gold edges. Dots at most hours, bars at 3, 6 and 9, a long triangle at 12 pointing down.",
-   "at": [
-    80,
-    104
    ]
   },
   {
@@ -89,6 +103,22 @@
    "at": [
     100,
     160
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A thin gold-coloured circle with fine lines and small gold marks at the hours.",
+   "at": [
+    87,
+    187.5
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Cream with gold edges. Dots at most hours, bars at 3, 6 and 9, a long triangle at 12 pointing down.",
+   "at": [
+    80,
+    104
    ]
   },
   {
@@ -124,14 +154,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large ridged gold crown at 3, on a short collar. No pushers.",
-   "at": [
-    180,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -205,7 +227,8 @@
    "src": 1
   }
  },
- "story": "Tudor launched the Black Bay in 2012 as a new take on its early Submariner dive watches. In 2013 it won the Revival prize at the Grand Prix d'Horlogerie de Genève. The hour hand with its angular square, called the snowflake hand, comes from older Tudor Submariners. The smaller Black Bay 58 followed in 2018. It is named after 1958, the year of the first Tudor Submariner that was water-resistant to 200 metres. The gold watch arrived in 2021 on a strap. According to Professional Watches it was the first Tudor dive watch in 18-carat yellow gold and the first with a see-through back. The gold bracelet drawn here followed in 2024. The gold is matt, not shiny, and the dial and ring are green. Most Black Bays are steel.",
+ "story": "Tudor launched the Black Bay in 2012 as a new take on its early Submariner dive watches. In 2013 it won the Revival prize at the Grand Prix d'Horlogerie de Genève. The hour hand with its angular square, called the snowflake hand, comes from older Tudor Submariners. The smaller Black Bay 58 followed in 2018. It is named after 1958, the year of the first Tudor Submariner that was water-resistant to 200 metres. The gold watch arrived in 2021 on a strap. According to Professional Watches it was the first Tudor dive watch in 18-carat yellow gold and the first with a see-through back. The gold bracelet drawn here followed in 2024. The gold is matt, not shiny, and the dial and ring are green.",
+ "note": "The drawing shows the Black Bay 58 in yellow gold with a green dial and ring, on the gold bracelet of 2024. It is automatic and runs on calibre MT5400. Most Black Bays are steel.",
  "lookalikes": [
   {
    "id": 119,
@@ -229,7 +252,9 @@
   }
  ],
  "price": {
-  "range": "about €37,000",
+  "low": 37000,
+  "high": 37000,
+  "state": "new",
   "covers": "new, yellow gold on the gold bracelet as drawn; maker's list price of 40,500 dollars, converted from dollars",
   "estimate": true,
   "date": "2026-12",

@@ -12,6 +12,10 @@
   "what": "6139-600x type, yellow dial",
   "when": "from 1969"
  },
+ "real": {
+  "label": "ref. 6139-6002",
+  "source": 2
+ },
  "summary": "A steel stopwatch watch with a bulging barrel shape and a bright yellow dial. The ring with the speed scale is dark blue, with a red part from 12 to almost 3. A cream ring lies between them. One small dial sits at 6, and the bracelet is steel.",
  "identify": [
   "Bright yellow dial inside a cream ring and a blue speed ring with a red part from 12 to almost 3",
@@ -41,6 +45,14 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "Thin flat crown at 3, almost hidden in the case. Round pushers at 2 and 4, pointing outward.",
+   "at": [
+    172,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Dark blue with a thin steel edge. The part from 60 to 50 is red. White numbers all stand upright.",
    "at": [
@@ -49,8 +61,9 @@
    ]
   },
   {
-   "name": "Speed scale (tachymeter)",
-   "text": "60 at 12, then 59 to 50 in the red part, and 250 down to 65 in the blue part, with small dots.",
+   "name": "Speed scale",
+   "of": "Ring",
+   "text": "A tachymeter. 60 at 12, then 59 to 50 in the red part, and 250 down to 65 in the blue part, with small dots.",
    "at": [
     152,
     170
@@ -62,19 +75,20 @@
    "at": null
   },
   {
+   "name": "Dial",
+   "text": "Golden yellow with soft lighter rays.",
+   "at": [
+    76,
+    152
+   ]
+  },
+  {
    "name": "Inner wall (rehaut)",
+   "of": "Dial",
    "text": "A wide cream ring that can turn, with black 10 to 50, lines, bars and a small open triangle at 12.",
    "at": [
     57,
     116
-   ]
-  },
-  {
-   "name": "Dial",
-   "text": "Golden yellow with soft lighter rays. Very fine lines run around the edge.",
-   "at": [
-    76,
-    152
    ]
   },
   {
@@ -83,6 +97,14 @@
    "at": [
     100,
     117
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Very fine dark lines around the edge of the yellow dial.",
+   "at": [
+    86,
+    180.5
    ]
   },
   {
@@ -118,14 +140,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "One at 6 that counts 30 stopwatch minutes. Yellow with a dark rim, marked 10, 20 and 30, with an orange-red hand.",
-   "at": [
-    108,
-    172
-   ]
-  },
-  {
    "name": "Date",
    "text": "Two dark windows at 3 in one steel frame with cut corners: FRI and 25 in white.",
    "at": [
@@ -134,11 +148,11 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Thin flat crown at 3, almost hidden in the case. Round pushers at 2 and 4, pointing outward.",
+   "name": "Small dials",
+   "text": "One at 6 that counts 30 stopwatch minutes. Yellow with a dark rim, marked 10, 20 and 30, with an orange-red hand.",
    "at": [
-    172,
-    140
+    108,
+    172
    ]
   },
   {
@@ -213,6 +227,7 @@
   }
  },
  "story": "Seiko put the 6139 on sale in Japan in May 1969. Craft & Tailored describes it as the first automatic stopwatch watch that people could buy, and adds that this claim is disputed. It has one small dial that counts 30 minutes, a weekday and date, and a ring under the glass that can be turned to time something. The version with the yellow dial and the blue and red ring became the famous one. The American astronaut William Pogue bought his in 1972 for 71 dollars and took it along on the Skylab 4 mission in 1973, without official approval. Analog:Shift calls it the first automatic chronograph worn in space. Collectors have called this version the Pogue ever since.",
+ "note": "The drawing shows a steel model from 1969 on with a yellow dial. It is automatic and runs on calibre 6139.",
  "lookalikes": [
   {
    "id": 19,
@@ -232,7 +247,9 @@
   }
  ],
  "price": {
-  "range": "About €1,000",
+  "low": 1000,
+  "high": 1000,
+  "state": "used",
   "covers": "vintage ref. 6139-6002 from 1971 at a dealer, now sold; converted from dollars",
   "estimate": false,
   "date": "2026-12",

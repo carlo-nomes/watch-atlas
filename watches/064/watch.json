@@ -12,6 +12,10 @@
   "what": "white ceramic, 38 mm",
   "when": "from 2003"
  },
+ "real": {
+  "label": "ref. H0970",
+  "source": 1
+ },
  "summary": "A glossy white ceramic watch with a white bracelet. The white ring has a steel edge with wide notches, like a gear. Upright black numerals stand around a thin inner circle with a cross. The small date sits between 4 and 5.",
  "identify": [
   "All-white ceramic, a toothed steel edge and upright numerals around a small inner circle.",
@@ -36,6 +40,11 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None. The case ends in a straight edge at the top and bottom.",
+   "at": null
+  },
+  {
    "name": "Crown and buttons",
    "text": "Ridged steel crown at 3 with a rounded white stone at the end. No buttons.",
    "at": [
@@ -45,6 +54,7 @@
   },
   {
    "name": "Crown guard",
+   "of": "Crown and buttons",
    "text": "Two small white bumps, above and below the crown.",
    "at": [
     178,
@@ -61,6 +71,7 @@
   },
   {
    "name": "Dive scale",
+   "of": "Ring",
    "text": "0, 15, 30 and 45 with their tops outwards, and dark lines at the hours between them.",
    "at": [
     163,
@@ -77,10 +88,18 @@
   },
   {
    "name": "Dial",
-   "text": "White, with a steel circle in the middle and a thin cross inside it. Bars stand in for the two names. AUTOMATIC is written out.",
+   "text": "White, with a steel circle in the middle and a thin cross inside it.",
    "at": [
     82,
     150
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Bars stand in for the two names. AUTOMATIC is written out below the centre.",
+   "at": [
+    96,
+    124.5
    ]
   },
   {
@@ -146,7 +165,7 @@
   },
   {
    "name": "Join",
-   "text": "The bracelet meets the straight end of the case. There are no separate lugs.",
+   "text": "The bracelet meets the straight end of the case.",
    "at": [
     100,
     57
@@ -212,7 +231,8 @@
    "src": 1
   }
  },
- "story": "Chanel launched the J12 in 2000 in glossy black ceramic. It was the idea of Jacques Helleu, then the artistic director of the house. The white version drawn here followed in 2003. Ceramic is about four times harder than steel and very hard to scratch, so the watch keeps its shine. The shape borrows from dive watches: a ring that turns one way, a screw-down crown and 200 m of water resistance. But the upright numerals, the small railway circle in the middle and the single bright colour make it look like nothing else. According to Tatler Asia, the J12 helped Chanel to be taken seriously as a watchmaker. Since 2019 it has used a movement developed by Kenissi, a maker in which Chanel holds a share.",
+ "story": "Chanel launched the J12 in 2000 in glossy black ceramic. It was the idea of Jacques Helleu, then the artistic director of the house. Ceramic is about four times harder than steel and very hard to scratch, so the watch keeps its shine. The shape borrows from dive watches: a ring that turns one way, a screw-down crown and 200 m of water resistance. But the upright numerals, the small railway circle in the middle and the single bright colour make it look like nothing else. According to Tatler Asia, the J12 helped Chanel to be taken seriously as a watchmaker. Since 2019 it has used a movement developed by Kenissi, a maker in which Chanel holds a share.",
+ "note": "The drawing shows the 38 mm model in white ceramic and steel, made from 2003. It is automatic.",
  "lookalikes": [
   {
    "id": 1,
@@ -228,7 +248,9 @@
   }
  ],
  "price": {
-  "range": "€3,500–8,500",
+  "low": 3500,
+  "high": 8500,
+  "state": "both",
   "covers": "pre-owned to new. New means the current version, ref. H5700, which replaced this one in 2019",
   "estimate": true,
   "date": "2026-12",

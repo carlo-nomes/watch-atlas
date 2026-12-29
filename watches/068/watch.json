@@ -12,6 +12,10 @@
   "what": "Freak Vision",
   "when": "from 2018"
  },
+ "real": {
+  "label": "ref. 2505-250",
+  "source": 7
+ },
  "summary": "A large silver-grey watch with a deep blue ring and dial. It has no crown and no normal hands. A long metal bridge shaped like a boat turns with the movement and shows the minutes. A pale triangle shows the hours.",
  "identify": [
   "No crown, and a boat-shaped bridge with a balance wheel in place of hands.",
@@ -29,16 +33,33 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, 45 mm, with a platinum body and silver-grey brushed sides. Four broad lugs flow out of the sides in a curve and narrow towards the strap.",
+   "text": "Round, 45 mm, with a platinum body and silver-grey brushed sides.",
    "at": [
     52,
     75
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four broad lugs flow out of the sides of the case in a curve and narrow towards the strap.",
+   "at": [
+    146,
+    60
+   ]
+  },
+  {
    "name": "Crown and buttons",
    "text": "None. The watch is wound by turning the back, and set with the ring.",
    "at": null
+  },
+  {
+   "name": "Safety button or catch",
+   "of": "Crown and buttons",
+   "text": "A wide metal tab at 6. It is flipped up to unlock the ring. It is drawn without its lettering.",
+   "at": [
+    100,
+    213
+   ]
   },
   {
    "name": "Ring",
@@ -50,18 +71,11 @@
   },
   {
    "name": "Grips on the ring",
+   "of": "Ring",
    "text": "Three raised metal wedges, near 1, 5 and 9. They move with the ring.",
    "at": [
     128,
     75
-   ]
-  },
-  {
-   "name": "Safety button or catch",
-   "text": "A wide metal tab at 6. It is flipped up to unlock the ring. It is drawn without its lettering.",
-   "at": [
-    100,
-    213
    ]
   },
   {
@@ -71,11 +85,33 @@
   },
   {
    "name": "Dial",
-   "text": "Bright to deep blue with fine circles. A narrow dark edge has a ring of small teeth. Two curved pale bars at the lower right stand in for the name.",
+   "text": "Bright to deep blue with fine circles. A narrow dark edge has a ring of small teeth.",
    "at": [
     110,
     108
    ]
+  },
+  {
+   "name": "Balance wheel",
+   "of": "Dial",
+   "text": "A large dark balance wheel with thin spokes and small square weights sits at the other end of the bridge.",
+   "at": [
+    77,
+    157
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two curved pale bars at the lower right stand in for the name.",
+   "at": [
+    132,
+    153
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None. The small lines on the dark edge of the dial are teeth.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -99,14 +135,6 @@
    "at": [
     136,
     112
-   ]
-  },
-  {
-   "name": "Moving parts and symbols",
-   "text": "A large dark balance wheel with thin spokes and small square weights sits at the other end of the bridge.",
-   "at": [
-    77,
-    157
    ]
   },
   {
@@ -134,7 +162,7 @@
   },
   {
    "name": "Join",
-   "text": "It sits between the lugs and touches the case without a gap.",
+   "text": "The strap sits between the lugs and touches the case without a gap.",
    "at": [
     100,
     57
@@ -202,6 +230,7 @@
   }
  },
  "story": "The first Freak of 2001 broke three habits at once: it had no crown, no dial and no hands. The movement itself turns to show the time. A long bridge that carries the wheels and the balance points to the minutes, and a disc below shows the hours. The idea came from Carole Forestier, and Ludwig Oechslin developed it for Ulysse Nardin. The watch is set by turning the ring and wound by turning the back. According to Monochrome, its silicon escapement wheels were the start of silicon in watchmaking, which is why it counts as a first of its kind. The Freak Vision of 2018, drawn here, was the first Freak that winds itself. It has a silicon balance wheel with small nickel weights, and a thinner case under a box-shaped glass.",
+ "note": "The drawing shows the Freak Vision of 2018 in platinum and titanium with blue. It is automatic and runs on calibre UN-250, for 50 hours.",
  "lookalikes": [
   {
    "id": 32,
@@ -229,7 +258,9 @@
   }
  ],
  "price": {
-  "range": "€45,000–48,000",
+  "low": 45000,
+  "high": 48000,
+  "state": "used",
   "covers": "pre-owned, from two dealers. New, it cost 95,000 Swiss francs in 2018. Converted from dollars ($50,900–55,000) at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

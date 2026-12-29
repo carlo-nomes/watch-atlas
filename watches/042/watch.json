@@ -12,6 +12,10 @@
   "what": "early two-register model",
   "when": "from 1962"
  },
+ "real": {
+  "label": "ref. 3646",
+  "source": 3
+ },
  "summary": "A round steel stopwatch watch with a black turning ring and a black dial. Two very large cream small dials sit left and right, almost touching the centre. The 12, the 6 and the bars have aged to a golden tan. It is on a dark brown crocodile strap.",
  "identify": [
   "Two oversized cream dials on black, with a golden 12 and 6.",
@@ -41,6 +45,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3. Two small, smooth round pushers with visible necks point outward at 2 and 4.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Black turning ring with a finely notched steel edge. White numbers 10 to 50, with their feet towards the centre, white lines at the fives between them, and small dots.",
    "at": [
@@ -50,6 +62,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Orange-tan triangle at the zero point, pointing at the dial. In the photo the ring is turned. It is drawn with zero at 12.",
    "at": [
     100,
@@ -66,7 +79,7 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black, with a fine white track of minutes and fifths of a second at the edge.",
+   "text": "Matt black.",
    "at": [
     100,
     165
@@ -81,19 +94,19 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "A fine white track of minutes and fifths of a second at the edge.",
+   "at": [
+    65,
+    175
+   ]
+  },
+  {
    "name": "Hour markers",
    "text": "Golden tan bars, cut short beside the small dials. Bold 12 and 6, each with a small triangle at the edge. Only small stubs at 3 and 9.",
    "at": [
     100,
     103
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "Two large cream dials, level with the centre. Left counts seconds with 60, 20 and 40. Right counts minutes with 45, 15 and 30. Both have thin black hands.",
-   "at": [
-    71,
-    141
    ]
   },
   {
@@ -126,11 +139,11 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3. Two small, smooth round pushers with visible necks point outward at 2 and 4.",
+   "name": "Small dials",
+   "text": "Two large cream dials, level with the centre. Left counts seconds with 60, 20 and 40. Right counts minutes with 45, 15 and 30. Both have thin black hands.",
    "at": [
-    181,
-    140
+    71,
+    141
    ]
   },
   {
@@ -206,7 +219,8 @@
    "src": 3
   }
  },
- "story": "Heuer used the name Autavia from 1933 for dashboard timers in cars and aircraft. It joins AUTomobile and AVIAtion. In 1962 the name moved to a wrist chronograph, the first new one under Jack Heuer, who was 29. According to TAG Heuer it was the first Heuer chronograph known by a name and not only by a number. It was also the first Heuer wrist chronograph with a turning ring. The two-dial reference 3646 drawn here uses the hand-wound Valjoux 92. The three-dial reference 2446 uses the Valjoux 72. The first dials have extra large white small dials and hands fully covered in glowing paint. In 1969 the Autavia got the automatic Calibre 11. The Formula 1 driver Jo Siffert gave his name to one of its colour schemes, which is the racing tie.",
+ "story": "Heuer used the name Autavia from 1933 for dashboard timers in cars and aircraft. It joins AUTomobile and AVIAtion. In 1962 the name moved to a wrist chronograph, the first new one under Jack Heuer, who was 29. According to TAG Heuer it was the first Heuer chronograph known by a name and not only by a number. It was also the first Heuer wrist chronograph with a turning ring. The first dials have extra large white small dials and hands fully covered in glowing paint. In 1969 the Autavia got the automatic Calibre 11. The Formula 1 driver Jo Siffert gave his name to one of its colour schemes, which is the racing tie.",
+ "note": "The drawing shows an early steel Autavia of 1962 with two small dials and a minute ring. It is wound by hand and runs on the Valjoux 92. There is also a version with three small dials, on the Valjoux 72.",
  "lookalikes": [
   {
    "id": 55,
@@ -242,7 +256,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–20,000",
+  "low": 5000,
+  "high": 20000,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

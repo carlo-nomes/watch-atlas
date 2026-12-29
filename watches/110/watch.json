@@ -16,6 +16,10 @@
   "what": "DW-5000C-1A",
   "when": "1983"
  },
+ "real": {
+  "label": "ref. DW-5000C-1A",
+  "source": 4
+ },
  "summary": "The square black resin watch that started the line. A red eight-sided line frames a brick pattern, and in its middle sits a grey digital screen in a white frame. The word PROTECTION stands in white on the resin above the glass. A steel case hides under the resin and shows at the back, where a round steel lid is screwed in.",
  "identify": [
   "Red line with a brick pattern inside it. The later watch 7 has a thin bronze line and a plain black panel.",
@@ -37,6 +41,28 @@
    "at": [
     28,
     140
+   ]
+  },
+  {
+   "name": "Shield",
+   "of": "Case",
+   "text": "A small yellow shield with a point at the bottom and a yellow triangle in it. On the watch it holds two words about shock resistance, drawn here as two bars.",
+   "at": [
+    81,
+    110
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None that stand out. Wide resin ends lead from the case to the strap.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown. Four round polished steel buttons. At the left ADJUST above and MODE below, at the right LIGHT above and 24HR below. On most later squares the light button sits lower right.",
+   "at": [
+    171.5,
+    114
    ]
   },
   {
@@ -64,11 +90,12 @@
    ]
   },
   {
-   "name": "Shield",
-   "text": "A small yellow shield with a point at the bottom and a yellow triangle in it. On the watch it holds two words about shock resistance, drawn here as two bars.",
+   "name": "Digital screen",
+   "of": "Dial",
+   "text": "Dark figures on a grey ground, in a white frame with rounded corners. There is no glowing panel behind it. A small lamp lights it.",
    "at": [
-    81,
-    110
+    72,
+    153
    ]
   },
   {
@@ -80,12 +107,9 @@
    ]
   },
   {
-   "name": "Digital screen",
-   "text": "Dark figures on a grey ground, in a white frame with rounded corners. There is no glowing panel behind it. A small lamp lights it.",
-   "at": [
-    72,
-    153
-   ]
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -128,14 +152,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "No crown. Four round polished steel buttons. At the left ADJUST above and MODE below, at the right LIGHT above and 24HR below. On most later squares the light button sits lower right.",
-   "at": [
-    171.5,
-    114
-   ]
   },
   {
    "name": "Band",
@@ -221,6 +237,7 @@
   }
  },
  "story": "In the early 1980s a dropped wristwatch was usually a broken one. Kikuo Ibe, an engineer at Casio, threw test pieces out of a third-floor window and studied how they failed. A rubber ball in a park gave him the answer: hold the electronics at a few small points inside a hollow shell, and the shock hardly reaches them. A thick resin cover and a downward curving strap take the first blow. The DW-5000C came out in April 1983 for 11,400 yen. Few people in Japan noticed it. That changed when an American commercial used one as an ice hockey puck. The standard squares gave up the screwed steel back from the DW-5600E of 1996 on, which is watch 7 in this atlas. In 2024 Casio brought the first look back as the DW-5000R.",
+ "note": "The drawing shows the first G-Shock of 1983, with a black resin cover over a steel case. It runs on a battery with quartz module 240.",
  "lookalikes": [
   {
    "id": 7,
@@ -241,7 +258,9 @@
   "Casio G-Shock GW-5000U"
  ],
  "price": {
-  "range": "€1,900–4,700",
+  "low": 1900,
+  "high": 4700,
+  "state": "used",
   "covers": "Original 1983 watches in good working order. One value guide of 2026 gives 2,000 to 5,000 dollars, less with a replaced strap and far more when never worn. Converted at the ECB rate of December 2026",
   "estimate": true,
   "date": "2026-12",

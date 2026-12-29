@@ -12,6 +12,10 @@
   "what": "Quartz Astron 35SQ",
   "when": "1969"
  },
+ "real": {
+  "label": "ref. 35SQ",
+  "source": 4
+ },
  "summary": "A gold cushion-shaped watch from 1969, the first quartz wristwatch on sale. The wide case has a hand-cut, bark-like surface, and a thin polished ring frames the round dial. The dial is pale champagne with slim markers. The strap is dark brown crocodile leather.",
  "identify": [
   "Gold cushion case with a rough, hand-cut surface and a smooth ring.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Yellow gold cushion: curved sides, wide corners that end as lugs, and a cut-out for the strap. Covered in short cut lines.",
+   "text": "Yellow gold cushion with curved sides and wide corners. Covered in short cut lines.",
    "at": [
     46,
     100
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "The four wide corners of the case end as lugs, with a cut-out for the strap between them.",
+   "at": [
+    149,
+    72
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged gold crown at 3. No buttons.",
+   "at": [
+    175,
+    140
    ]
   },
   {
@@ -118,14 +138,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Small ridged gold crown at 3. No buttons.",
-   "at": [
-    175,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Dark brown crocodile leather with large scales in the middle and small ones at the sides. No bright stitching. It follows the watch in the museum photo. It is not known if that is its first strap.",
    "at": [
@@ -191,6 +203,7 @@
   }
  },
  "story": "On 25 December 1969 Seiko put the Quartz Astron on sale in Tokyo. It was the first quartz wristwatch that anyone could buy. A team at Suwa Seikosha, now Seiko Epson, had worked towards it for about ten years. Inside, a tiny quartz crystal swings 8,192 times a second and a very small stepping motor moves the hands. Seiko claimed the watch kept time to within five seconds a month. Only about 100 were made, in gold, at 450,000 yen each. That was roughly the price of a Toyota Corolla. Seiko later opened most of its quartz patents to others. As prices fell, quartz watches spread everywhere, and by the late 1970s Swiss watchmaking was in what is now called the Quartz Crisis.",
+ "note": "The drawing shows the first Quartz Astron of 1969 in yellow gold. It runs on a battery, with a quartz crystal that swings 8,192 times a second.",
  "lookalikes": [
   {
    "id": 72,
@@ -206,7 +219,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–15,000",
+  "low": 5000,
+  "high": 15000,
+  "state": "used",
   "covers": "1969 original",
   "estimate": true,
   "date": "2026-12",

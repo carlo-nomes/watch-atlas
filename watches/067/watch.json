@@ -12,6 +12,10 @@
   "what": "Color Dreams",
   "when": ""
  },
+ "real": {
+  "label": "ref. 8880 CH COL DRM",
+  "source": 1
+ },
  "summary": "A tall, curved barrel-shaped steel watch with a black dial. Very large numerals in many colours stand in the wrong order, with an 8 at the top. The blue hour hand jumps to the right numeral each hour. There is no date and no seconds hand.",
  "identify": [
   "An 8 at the top and coloured numerals in the wrong order.",
@@ -37,11 +41,17 @@
   },
   {
    "name": "Case edge",
+   "of": "Case",
    "text": "Broad smooth steel, thickest at the top and bottom.",
    "at": [
     130,
     52
    ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Crown and buttons",
@@ -66,19 +76,33 @@
   },
   {
    "name": "Dial",
-   "text": "Black, with faint grey ghost numerals in the background. Only a few are drawn. Soft bars stand in for most of the lettering: grey ones above the centre, two of them curved, and a coloured one below.",
+   "text": "Black, with faint grey ghost numerals in the background. Only a few are drawn.",
    "at": [
     112,
     150
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "No bars and no minute lines. The numerals fill the whole edge.",
+   "name": "Lettering",
+   "text": "Soft bars stand in for most of the lettering: grey ones above the centre, two of them curved, and a coloured one below.",
+   "at": [
+    99,
+    120.5
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour markers",
+   "text": "No bars. Twelve large coloured numerals in a mixed order fill the whole edge.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Clockwise from the top: 8, 1, 6, 11, 4, 9, 2, 7, 12, 5, 10, 3. They follow the edge, each with a white outline. The colours follow one photographed watch. Other Color Dreams watches use other colours.",
    "at": [
     103,
@@ -87,6 +111,7 @@
   },
   {
    "name": "Colours of the numerals",
+   "of": "Hour markers",
    "text": "Pink 8 and 10, yellow 1, red 4, orange 9 and 12, green 2, cream 7, and white 3, 5, 6 and 11.",
    "at": [
     95,
@@ -197,6 +222,7 @@
   }
  },
  "story": "Franck Muller founded his brand in 1991 and became known for curved, barrel-shaped cases. The story goes that he thought of the Crazy Hours in 2003 while on holiday, annoyed by the rules of the resort. The numerals stand in the wrong order, yet the watch tells the right time. Each time the minute hand finishes a round, the hour hand jumps straight to the next numeral, which sits five places further on. The minute hand moves normally, so only the hours need getting used to. The Color Dreams version drawn here gives the numerals different colours. Revolution calls the watch a playful break from the usual order of the twelve hours. It showed that a technical idea can be made purely for fun.",
+ "note": "The drawing shows the Color Dreams version in steel with a black dial. It is automatic and runs on calibre FM 2800, according to two dealers.",
  "lookalikes": [
   {
    "id": 41,
@@ -216,7 +242,9 @@
   }
  ],
  "price": {
-  "range": "€6,000–18,000",
+  "low": 6000,
+  "high": 18000,
+  "state": "used",
   "covers": "pre-owned. New, two dealers ask about $20,000 to $27,000",
   "estimate": true,
   "date": "2026-12",

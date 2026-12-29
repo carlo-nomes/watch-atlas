@@ -13,6 +13,10 @@
   "what": "Spezimatic with date, gold-plated, blue dial",
   "when": "late 1960s to early 1970s"
  },
+ "real": {
+  "label": "the gold-plated type with date",
+  "source": 1
+ },
  "summary": "A small, simple round watch from East Germany with a gold-plated case of 33 mm. The dial is bright blue in the middle and fades to almost black at the edge. Short raised gold blocks mark the hours. Those at 12, 6 and 9 have white strips on both sides. The hands are straight flat gold bars with short tails. The date stands at 3 in a thin square frame. Script lettering under 12 names the town, with SPEZIMATIC below it, and 26 RUBIS stands above 6.",
  "identify": [
   "The word SPEZIMATIC in small capitals under a line of script, and 26 RUBIS above 6.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A small round gold-plated crown at 3 with coarse ribs.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A narrow polished gold ring that slopes gently to the outside.",
    "at": [
@@ -69,11 +81,11 @@
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "Raised gold blocks, short and flat. The one at 12 is wide, with a white strip on each long side. The slimmer ones at 6 and 9 have white strips too. There is none at 3.",
+   "name": "Lettering",
+   "text": "The name of the town stands under 12 in flowing white script, with the model name in small capitals below it. Both are drawn as plain bars. 26 RUBIS stands above 6.",
    "at": [
     100,
-    90
+    173.8
    ]
   },
   {
@@ -85,11 +97,11 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "The name of the town stands under 12 in flowing white script, with the model name in small capitals below it. Both are drawn as plain bars. 26 RUBIS stands above 6.",
+   "name": "Hour markers",
+   "text": "Raised gold blocks, short and flat. The one at 12 is wide, with a white strip on each long side. The slimmer ones at 6 and 9 have white strips too. There is none at 3.",
    "at": [
     100,
-    173.8
+    90
    ]
   },
   {
@@ -125,19 +137,24 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A small round gold-plated crown at 3 with coarse ribs.",
-   "at": [
-    178,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Strap",
-   "text": "Black leather with a fine lizard-like grain, 18 mm wide. It starts straight between the lugs, with a gap to the case.",
+   "name": "Band",
+   "text": "Black leather with a fine lizard-like grain, 18 mm wide.",
    "at": [
     100,
     30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap starts straight between the lugs, with a gap to the case.",
+   "at": [
+    100,
+    61.5
    ]
   }
  ],
@@ -198,6 +215,7 @@
   }
  },
  "story": "In 1951 East Germany merged the watch firms of Glashütte into one state company, called GUB for short. The Spezimatic of 1964 became its best known product. The name stands for special automatic, because the watch winds itself on the wrist. It came in many cases and with countless dials, with a date as calibre 75 or without one as calibre 74. It was also sold abroad, in West Germany for example. The museum in Glashütte counts about four million watches and movements up to 1980; another source gives 3.7 million. A few had a solid gold case. In 1969 a tough diving version followed, tested to 20 bar. After German reunification the state company became the brand Glashütte Original, which still uses the look of these years.",
+ "note": "The drawing shows a gold-plated watch of the late 1960s to early 1970s with a blue dial and a date. It is automatic and runs on a calibre of the 75 series. It came with many other cases and dials.",
  "lookalikes": [
   {
    "id": 196,
@@ -223,7 +241,9 @@
   "Glashütte Original Sixties"
  ],
  "price": {
-  "range": "about €350 to €1,000",
+  "low": 350,
+  "high": 1000,
+  "state": "used",
   "covers": "Pre-owned and serviced. Poljot24 asks €345 to €395 for the watches we saw, most of them 36 mm wide. Dumarko asked 1,200 US dollars for the drawn watch, which has sold out.",
   "estimate": true,
   "date": "2026-12",

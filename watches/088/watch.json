@@ -12,6 +12,10 @@
   "what": "Tangente 38, ref. 164",
   "when": ""
  },
+ "real": {
+  "label": "ref. 164",
+  "source": 1
+ },
  "summary": "A flat, round steel watch with a plain white dial and a very thin rim. Tall narrow numerals alternate with long thin lines. Fine blue hands and a small seconds dial at 6 are the only other parts, and the lugs are thin and square.",
  "identify": [
   "Glance: narrow even numerals, long lines between them, blue hands, and thin angled lugs.",
@@ -36,6 +40,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Long thin straight bars with square ends and a visible bend.",
+   "at": [
+    56,
+    60
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged steel crown at 3. No pushers.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Only a thin smooth steel rim. No scale.",
    "at": [
@@ -50,10 +70,26 @@
   },
   {
    "name": "Dial",
-   "text": "White silver-plated, very plain, with fine minute lines and thicker marks at the fives.",
+   "text": "White silver-plated, very plain.",
    "at": [
     75,
     145
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two dark bars under 12 stand in for the two lines of the brand name. A thin curved bar at the bottom edge stands for small print.",
+   "at": [
+    100,
+    115
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine black lines at the edge of the dial, with thicker marks at the fives.",
+   "at": [
+    84,
+    200
    ]
   },
   {
@@ -65,19 +101,12 @@
    ]
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Tall narrow 12, 2, 4, 8 and 10, turned with the dial. 4 and 8 read from below. The small dial replaces 6.",
    "at": [
     100,
     92
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "Two dark bars under 12 stand in for the two lines of the brand name. A thin curved bar at the bottom edge stands for small print.",
-   "at": [
-    100,
-    115
    ]
   },
   {
@@ -98,7 +127,7 @@
   },
   {
    "name": "Seconds hand",
-   "text": "Short blue hand on the small dial, with a short tail.",
+   "text": "None from the centre. A short blue hand with a short tail runs on the small dial at 6.",
    "at": [
     95,
     173
@@ -115,22 +144,6 @@
    "at": [
     112,
     160
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Small ridged steel crown at 3. No pushers.",
-   "at": [
-    178,
-    140
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Long thin straight bars with square ends and a visible bend.",
-   "at": [
-    56,
-    60
    ]
   },
   {
@@ -208,6 +221,7 @@
   }
  },
  "story": "Nomos Glashütte was founded in January 1990 by Roland Schwertner, two months after the fall of the Berlin Wall. The Tangente was one of four models in its first collection in 1992. Susanne Günther drew the designs, influenced by the plain style of the Bauhaus. Nomos itself links the five narrow numerals to lettering from that time. Until 2005 the watches used a movement based on a Swiss one. Since April 2005 Nomos has used only movements of its own, and the first was the hand-wound Alpha. By 2018 Nomos watches had won more than 150 design awards. The Tangente 38 drawn here is one of the larger sizes. It is only 6.8 mm high, and a sapphire back shows the movement.",
+ "note": "The drawing shows the Tangente 38 in steel. It is wound by hand and runs on calibre DUW 4001.",
  "lookalikes": [
   {
    "id": 89,
@@ -239,7 +253,9 @@
   }
  ],
  "price": {
-  "range": "€1,400–2,400",
+  "low": 1400,
+  "high": 2400,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": false,
   "date": "2026-12",

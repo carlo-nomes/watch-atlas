@@ -14,6 +14,10 @@
   "what": "broad arrow type, black dial",
   "when": "1966"
  },
+ "real": {
+  "label": "the broad arrow type",
+  "source": 1
+ },
  "summary": "A steel stopwatch with a busy black ring and a black dial. The ring turns and has two rows of numbers: large ones for minutes and small ones for hours. The hour hand is a fat arrowhead, which gives this type its name. Two black small dials lie at 3 and 9. The right one has a bright red sector, the only strong colour on the watch. A speed scale runs around the edge of the dial, and three short lines of text name every job the watch can do.",
  "identify": [
   "A bright red sector in the small dial at 3, with a countdown from 5 to 0.",
@@ -40,17 +44,30 @@
    "at": null
   },
   {
-   "name": "Turning ring",
+   "name": "Crown and buttons",
+   "text": "A large ribbed steel crown at 3 without guards.",
+   "at": null
+  },
+  {
+   "name": "Buttons",
+   "of": "Crown and buttons",
+   "text": "Two round steel buttons at 2 and 4 on short stems.",
+   "at": null
+  },
+  {
+   "name": "Ring",
    "text": "Black with a thin steel edge that is cut into fine teeth. White strokes mark each minute.",
    "at": null
   },
   {
    "name": "Ring numbers",
+   "of": "Ring",
    "text": "White minutes 5 to 55 in steps of five on the outer edge. Smaller hours 1 to 11 stand just inside them. All heads point outwards, so the numbers at the bottom are upside down.",
    "at": null
   },
   {
-   "name": "Ring triangle",
+   "name": "Ring marker",
+   "of": "Ring",
    "text": "A large plain silver triangle at 12 with its point towards the dial.",
    "at": null
   },
@@ -60,18 +77,8 @@
    "at": null
   },
   {
-   "name": "Speed scale",
-   "text": "Small white figures on the edge of the dial: 60 at 12, then 600 near 1 and down to 70 near 11. The word TACHYMETRE stands before 60. The figures at the bottom are upright.",
-   "at": null
-  },
-  {
    "name": "Dial",
-   "text": "Matt black, with fine white strokes inside the speed scale.",
-   "at": null
-  },
-  {
-   "name": "Hour markers",
-   "text": "Short bars of aged, orange-brown luminous paint. At 12 the bar has a dot on each side. At 3 and 9 the small dials take their place.",
+   "text": "Matt black.",
    "at": null
   },
   {
@@ -80,13 +87,19 @@
    "at": null
   },
   {
-   "name": "Small dial at 9",
-   "text": "Black and slightly sunken, with white strokes and the figures 60 and 10 to 50. It shows the running seconds.",
+   "name": "Minute track",
+   "text": "Fine white strokes inside the speed scale.",
    "at": null
   },
   {
-   "name": "Small dial at 3",
-   "text": "The same size, counting 30 minutes. A red sector fills the first five or six minutes after the top, with small white figures 5 to 0. The figures 10, 15 and 20 follow.",
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "Small white figures on the edge of the dial: 60 at 12, then 600 near 1 and down to 70 near 11. The word TACHYMETRE stands before 60. The figures at the bottom are upright.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Short bars of aged, orange-brown luminous paint. At 12 the bar has a dot on each side. At 3 and 9 the small dials take their place.",
    "at": null
   },
   {
@@ -100,23 +113,40 @@
    "at": null
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A thin plain steel needle with a short tail that reaches the strokes.",
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin plain steel needle with a short tail that reaches the strokes.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A large ribbed steel crown at 3 without guards.",
+   "name": "Date",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Buttons",
-   "text": "Two round steel buttons at 2 and 4 on short stems.",
+   "name": "Small dials",
+   "text": "Two, at 3 and 9.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "Black and slightly sunken, with white strokes and the figures 60 and 10 to 50. It shows the running seconds.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 3",
+   "of": "Small dials",
+   "text": "The same size, counting 30 minutes. A red sector fills the first five or six minutes after the top, with small white figures 5 to 0. The figures 10, 15 and 20 follow.",
    "at": null
   },
   {
    "name": "Band",
-   "text": "Red-brown suede with stitching in the same colour along both edges. It runs straight between the lugs and gets a little narrower.",
+   "text": "Red-brown suede with stitching in the same colour along both edges. It gets a little narrower.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap runs straight between the lugs.",
    "at": null
   }
  ],
@@ -172,6 +202,7 @@
   }
  },
  "story": "Nivada started in Grenchen in 1926 and made its name with tough watches such as the Antarctic. The Chronomaster arrived in 1961 and tried to serve everyone. Its long name lists the jobs: Chronomaster, Aviator, Sea Diver. A turning ring keeps track of minutes or hours, a speed scale runs around the dial, and the red sector counts down the last minutes before a sailing race. The watch stayed in production into the 1970s, with many different hands, dials and movements bought from Valjoux, Venus and Landeron. In the United States many carried the name of the importer, Croton. One dealer adds that Nivada sounded too much like Movado. Collectors shorten the name to CASD. After a revival in 2020 the firm makes it again, also with these arrow hands.",
+ "note": "The drawing shows a steel watch of 1966 with a black dial and broad arrow hands, on a brown suede strap. It is wound by hand. The model was made with many different hands, dials and movements.",
  "lookalikes": [
   {
    "id": 42,
@@ -200,7 +231,9 @@
   "Breitling Co-Pilot"
  ],
  "price": {
-  "range": "about €1,800 to €2,500",
+  "low": 1800,
+  "high": 2500,
+  "state": "auction",
   "covers": "Bonhams' estimate of 2021 for a black watch with the same hands, reference 85004. That is an estimate, not a sale price. The new version with a restored Valjoux 23 cost 5,000 US dollars.",
   "link": "https://wwtest.bonhams.com/auction/27299/lot/229/nivada-grenchen-chronographe-bracelet-en-acier-mouvement-mecanique-nivada-grenchen-a-stainless-steel-manual-wind-chronograph-wristwatch-chronomaster-aviator-sea-diver-ref-85004-circa-1960",
   "date": "2026-12",

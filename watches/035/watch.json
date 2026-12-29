@@ -12,6 +12,10 @@
   "what": "Saint-Exupéry edition",
   "when": "2009"
  },
+ "real": {
+  "label": "ref. IW500422",
+  "source": 2
+ },
  "summary": "A very large round steel pilot’s watch with a dark brown dial and big white numbers. A triangle with two dots marks 12. A gauge at 3 shows how many days of power are left. The big cone-shaped crown sticks out at the right, on a riveted brown leather strap.",
  "identify": [
   "Huge cone crown, triangle with two dots, and a power gauge at 3.",
@@ -33,6 +37,22 @@
    "at": [
     56,
     70
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four wide, sloping lugs with rounded ends.",
+   "at": [
+    143,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Very large ridged crown at 3 that gets wider outward, like a cone. No guards or buttons.",
+   "at": [
+    185,
+    140
    ]
   },
   {
@@ -82,6 +102,7 @@
   },
   {
    "name": "Triangle at 12",
+   "of": "Hour markers",
    "text": "White triangle that points up, with one dot on each side.",
    "at": [
     100,
@@ -129,14 +150,6 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Very large ridged crown at 3 that gets wider outward, like a cone. No guards or buttons.",
-   "at": [
-    185,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Dark brown leather with pale stitching and two steel rivets near each end.",
    "at": [
@@ -146,7 +159,7 @@
   },
   {
    "name": "Join",
-   "text": "Strap on a pin between wide, sloping lugs. The gap is small.",
+   "text": "Strap on a pin between the lugs. The gap is small.",
    "at": [
     100,
     62
@@ -207,6 +220,7 @@
   }
  },
  "story": "In 1940 IWC built 1,000 very large watches for the German air force. They were observation watches for navigation, 55 mm wide, with glowing numerals and a big cone-shaped crown that could be turned with gloves on. IWC brought the idea back in 2002 as the Big Pilot’s Watch, reference 5002. It was still huge at 46 mm, and it added an automatic movement that runs for seven days, with a gauge at 3 to show what is left. The cone crown, the triangle at 12 and that gauge make it easy to spot. The watch drawn here is one of 1,149 steel pieces from 2009 with a tobacco brown dial. They honour the pilot and writer Antoine de Saint-Exupéry, whose portrait is on the back.",
+ "note": "The drawing shows the Saint-Exupéry edition of 2009 in steel with a brown dial, 46 mm wide. It is automatic and runs on calibre 51111, for seven days on one winding.",
  "lookalikes": [
   {
    "id": 43,
@@ -234,7 +248,9 @@
   }
  ],
  "price": {
-  "range": "€6,000–14,000",
+  "low": 6000,
+  "high": 14000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

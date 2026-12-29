@@ -16,6 +16,10 @@
   "what": "Series 2, Royal Navy, black dial",
   "when": "1960s"
  },
+ "real": {
+  "label": "the Royal Navy Series 2",
+  "source": 1
+ },
  "summary": "A plain steel military stopwatch of 38 mm with one button at 2 instead of two. The glossy black dial has fat white numerals, but the 12 and the 6 are aged orange. Orange dots mark the other hours. A small dial sits on each side. Below 12 there is a T in a circle, and under the centre the broad arrow that marks British government property. The slim syringe hands are white with a tan fill. The strap goes behind the watch on fixed bars.",
  "identify": [
   "A single round button at 2, next to a big ribbed crown. It starts, stops and resets the stopwatch.",
@@ -42,6 +46,17 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A large flat steel crown at 3 with straight ribs.",
+   "at": null
+  },
+  {
+   "name": "Button",
+   "of": "Crown and buttons",
+   "text": "One round pump button at 2, with a smooth cap on a thinner stem. It points away from the centre.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A narrow smooth steel ring with a fine groove between it and the glass.",
    "at": null
@@ -57,13 +72,14 @@
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Wide upright numerals 1, 2, 4, 5, 7, 8, 10 and 11 in white. The 12 and the 6 have the same shape, filled with paint that has aged to orange. The 4 is open at the top with a flat foot.",
+   "name": "Lettering",
+   "text": "A small crown emblem and the maker name below 12, drawn as a bar. Under it stands a white T in a circle, a sign for the tritium paint.",
    "at": null
   },
   {
-   "name": "Hour dots",
-   "text": "Orange dots outside the numerals, and square orange blocks at 12, 3, 6 and 9.",
+   "name": "Broad arrow",
+   "of": "Lettering",
+   "text": "A white arrow of three short strokes that points up, just below the centre. It marks British government property.",
    "at": null
   },
   {
@@ -72,48 +88,67 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "A small crown emblem and the maker name below 12, drawn as a bar. Under it stands a white T in a circle, a sign for the tritium paint.",
+   "name": "Hour markers",
+   "text": "White and orange numerals, with orange dots and blocks outside them.",
    "at": null
   },
   {
-   "name": "Broad arrow",
-   "text": "A white arrow of three short strokes that points up, just below the centre. It marks British government property.",
+   "name": "Hour numerals",
+   "of": "Hour markers",
+   "text": "Wide upright numerals 1, 2, 4, 5, 7, 8, 10 and 11 in white. The 12 and the 6 have the same shape, filled with paint that has aged to orange. The 4 is open at the top with a flat foot.",
+   "at": null
+  },
+  {
+   "name": "Hour dots",
+   "of": "Hour markers",
+   "text": "Orange dots outside the numerals, and square orange blocks at 12, 3, 6 and 9.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A white syringe hand: a bar with a tan fill that ends in a thin needle.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape. It reaches the minute track.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin white needle from a large round hub, with a pointed tail.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Two, at 3 and 9.",
    "at": null
   },
   {
    "name": "Small dial at 9",
+   "of": "Small dials",
    "text": "Running seconds in a thin white circle with lines, figures 20, 40 and 60 and a thin white hand.",
    "at": null
   },
   {
    "name": "Small dial at 3",
+   "of": "Small dials",
    "text": "Stopwatch minutes: the same circle with the figures 10, 20 and 30.",
    "at": null
   },
   {
-   "name": "Hour and minute hands",
-   "text": "White syringe hands: a bar with a tan fill that ends in a thin needle. The minute hand reaches the minute track.",
+   "name": "Band",
+   "text": "A strap of ribbed khaki fabric in one piece, 20 mm wide.",
    "at": null
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A thin white needle from a large round hub, with a pointed tail.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "A large flat steel crown at 3 with straight ribs.",
-   "at": null
-  },
-  {
-   "name": "Button",
-   "text": "One round pump button at 2, with a smooth cap on a thinner stem. It points away from the centre.",
-   "at": null
-  },
-  {
-   "name": "Strap",
-   "text": "A strap of ribbed khaki fabric in one piece, 20 mm wide. It runs over the fixed bars and behind the case.",
+   "name": "Join",
+   "text": "The strap runs over the fixed bars and behind the case.",
    "at": null
   }
  ],
@@ -179,6 +214,7 @@
   }
  },
  "story": "From the late 1940s the British armed forces ordered stopwatches with one button from several Swiss firms. Lemania became the best known supplier. Its watches went to the Royal Navy and the Royal Air Force. The button does everything in a fixed order: start, stop, back to zero. Collectors divide the watches into three series. The second still has an even case and the calibre 15 CHT. The third has a thicker right side that protects the button. Marks on dial and back tell where a watch served. The broad arrow stands for government property and the T for tritium paint. Some watches were first engraved HS for the hydrographic service, which made sea charts. Those letters were later struck out when the watch moved to the fleet.",
+ "note": "The drawing shows a steel Royal Navy watch of the second series, about the 1960s, on a khaki fabric strap. It is wound by hand and runs on the Lemania 15 CHT.",
  "lookalikes": [
   {
    "id": 43,
@@ -204,7 +240,9 @@
   "Rodania and Breitling monopushers for British forces"
  ],
  "price": {
-  "range": "about €3,000 to €6,000",
+  "low": 3000,
+  "high": 6000,
+  "state": "used",
   "covers": "Pre-owned. The drawn watch sold for 37,500 Hong Kong dollars in 2026, about €4,100 at the rate used in the auction's own estimate. Bulang & Sons asked €5,900 for a similar one.",
   "estimate": true,
   "date": "2026-12",

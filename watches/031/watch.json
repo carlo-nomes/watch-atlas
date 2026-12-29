@@ -12,6 +12,10 @@
   "what": "Historiques 222",
   "when": "from 2022"
  },
+ "real": {
+  "label": "ref. 4200H/222J-B935",
+  "source": 4
+ },
  "summary": "A flat, barrel-shaped watch entirely in yellow gold. A round ring with small notches cut into its outer edge nearly fills the case. The dial is pale gold with slim raised bars. The case flows straight into a wide bracelet with broad six-sided middle links.",
  "identify": [
   "Notched round ring on a gold barrel case, with six-sided middle links.",
@@ -33,6 +37,28 @@
    "at": [
     55,
     61
+   ]
+  },
+  {
+   "name": "Case badge",
+   "of": "Case",
+   "text": "A small round badge set into the lower right corner of the case. The real one carries the maker’s cross. Here it holds a plain bar.",
+   "at": [
+    147,
+    203
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One gold crown with flat faces at 3. No guards and no buttons.",
+   "at": [
+    181,
+    140
    ]
   },
   {
@@ -61,7 +87,7 @@
   },
   {
    "name": "Lettering",
-   "text": "Plain bars stand in for the name: a raised gold one and two dark ones under 12, and a thin one above 6. The small round badge at the lower right of the case is kept, with a bar inside.",
+   "text": "Plain bars stand in for the name: a raised gold one and two dark ones under 12, and a thin one above 6.",
    "at": [
     100,
     117
@@ -118,14 +144,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One gold crown with flat faces at 3. No guards and no buttons.",
-   "at": [
-    181,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Gold bracelet that is part of the design. Each row has one wide six-sided middle link between two slim side links. It narrows away from the case.",
    "at": [
@@ -139,14 +157,6 @@
    "at": [
     100,
     50
-   ]
-  },
-  {
-   "name": "Case badge",
-   "text": "A small round badge set into the lower right corner of the case. The real one carries the maker’s cross. Here it holds a plain bar.",
-   "at": [
-    147,
-    203
    ]
   }
  ],
@@ -209,6 +219,7 @@
   }
  },
  "story": "Vacheron Constantin launched the 222 in 1977 and named it after its 222nd anniversary. The designer was Jorg Hysek, although the watch is sometimes wrongly credited to Gérald Genta, who drew the Royal Oak and the Nautilus. Like those two, it is a flat sports watch whose case flows into the bracelet. What sets it apart is the round ring with notches around its edge and the small cross badge at the lower right of the case. The first version used the very thin calibre 1120 behind a closed back. Only about 800 of the 37 mm size were made before it ended in 1984. It is seen as a forerunner of the Overseas. In 2022 the maker brought it back in yellow gold, now with a see-through back.",
+ "note": "The drawing shows the Historiques 222, made since 2022, in yellow gold and 37 mm wide. It is automatic and runs on calibre 2455/2.",
  "lookalikes": [
   {
    "id": 57,
@@ -232,7 +243,9 @@
   }
  ],
  "price": {
-  "range": "€30,000–80,000",
+  "low": 30000,
+  "high": 80000,
+  "state": "both",
   "covers": "vintage to modern re-edition",
   "estimate": true,
   "date": "2026-12",

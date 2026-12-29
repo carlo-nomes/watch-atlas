@@ -15,6 +15,10 @@
   "what": "steel, 24-hour dial, sold by Türler",
   "when": "about 1955"
  },
+ "real": {
+  "label": "the first type of Airman",
+  "source": 1
+ },
  "summary": "A round steel watch of 36 mm whose hour hand goes around once a day instead of twice. The silver-coloured dial carries the numbers 1 to 24, with 24 at the top and 12 at the bottom. A second set of 24 hours is cut into the wide steel ring around the glass. That ring turns, so it can show the time in another place, and a second crown at 4 locks it. The date at 3 is red and sits under a small round magnifier. Four long, straight lugs hold a brown strap.",
  "identify": [
   "A dial with the numbers 1 to 24. Noon is at the bottom, where other watches have a 6.",
@@ -37,10 +41,27 @@
   },
   {
    "name": "Lugs",
-   "text": "Four long straight steel lugs with a flat polished top. They stand almost parallel and get only slightly narrower towards a square end. A clear gap stays between case and strap.",
+   "text": "Four long straight steel lugs with a flat polished top. They stand almost parallel and get only slightly narrower towards a square end.",
    "at": [
     51,
     62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Two crowns and no buttons. The one at 3 is a round ridged steel crown with a slightly domed end. It has no guards.",
+   "at": [
+    177,
+    140
+   ]
+  },
+  {
+   "name": "Crown at 4",
+   "of": "Crown and buttons",
+   "text": "A ridged crown of nearly the same size, set at an angle on a curved steel plate. Screwing it in presses the plate against the ring and locks it.",
+   "at": [
+    176,
+    174.5
    ]
   },
   {
@@ -53,6 +74,7 @@
   },
   {
    "name": "Ring numbers",
+   "of": "Ring",
    "text": "The even numbers 2 to 24 are cut into the ring in a rounded style, with a wedge between each pair that points to the centre. All are filled with glow paint that has aged to yellow-green. They stand with their feet to the centre.",
    "at": [
     100,
@@ -76,15 +98,15 @@
    ]
   },
   {
-   "name": "Hour numbers",
-   "text": "Black numerals 1 to 24 near the edge, tall and narrow, with 24 at the top. All are turned so that their feet point to the centre in the upper half. In the lower half, from about 7 to 17, they are flipped so that they can be read upright.",
+   "name": "Lettering",
+   "text": "Three bars under 12 stand for the names of the maker, the model and the shop that sold the watch. Below the centre stand AUTOMATIQUE and 23 RUBIS, and SWISS MADE at the very bottom.",
    "at": [
-    51,
-    140
+    100,
+    121.5
    ]
   },
   {
-   "name": "Minute scale",
+   "name": "Minute track",
    "text": "Inside the hour numbers runs a circle of thin black minute lines with small black numbers from 5 to 60 on its inner side. The 15 is hidden by the date.",
    "at": [
     112.6,
@@ -93,10 +115,19 @@
   },
   {
    "name": "Glowing markers",
+   "of": "Minute track",
    "text": "On the minute scale stand small orange-brown bars at every five minutes, a triangle pointing down at 60 and one pointing up at 30, and a small round dot halfway between each pair.",
    "at": [
     120.2,
     105
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black numerals 1 to 24 near the edge, tall and narrow, with 24 at the top. All are turned so that their feet point to the centre in the upper half. In the lower half, from about 7 to 17, they are flipped so that they can be read upright.",
+   "at": [
+    51,
+    140
    ]
   },
   {
@@ -132,28 +163,9 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "Three bars under 12 stand for the names of the maker, the model and the shop that sold the watch. Below the centre stand AUTOMATIQUE and 23 RUBIS, and SWISS MADE at the very bottom.",
-   "at": [
-    100,
-    121.5
-   ]
-  },
-  {
-   "name": "Crown at 3",
-   "text": "A round ridged steel crown with a slightly domed end. It has no guards.",
-   "at": [
-    177,
-    140
-   ]
-  },
-  {
-   "name": "Crown at 4",
-   "text": "A ridged crown of nearly the same size, set at an angle on a curved steel plate. Screwing it in presses the plate against the ring and locks it.",
-   "at": [
-    176,
-    174.5
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -161,6 +173,14 @@
    "at": [
     100,
     43
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap ends straight between the lugs. A clear gap stays between case and strap.",
+   "at": [
+    100,
+    59.5
    ]
   }
  ],
@@ -213,6 +233,7 @@
   }
  },
  "story": "In July 1953 the sales manager of Glycine, Samuel Glur, wrote to the owner of the firm about a talk with a pilot, Captain Ched Brown of Thai Airways. The pilot wanted a waterproof automatic watch with a date, a 24-hour dial and a turning 24-hour ring. Glycine listened and shipped the first Airman before Christmas of the same year. Pilots who cross time zones could now read home time and local time at one glance, without mixing up day and night. In 1955 a neat trick was added. When the crown is pulled out, a tiny pin comes up through the dial at 24 and stops the seconds hand there, so the watch can be set to the second. Later the Airman became closely linked with the war in Vietnam, although it was not standard kit for soldiers there.",
+ "note": "The drawing shows the first steel type of about 1955 with a silver-coloured 24-hour dial, on a brown leather strap. It is automatic and runs on the Felsa 692N.",
  "lookalikes": [
   {
    "id": 62,
@@ -237,7 +258,9 @@
   "Glycine Airman No. 1"
  ],
  "price": {
-  "range": "about €1,000 to €2,500",
+  "low": 1000,
+  "high": 2500,
+  "state": "used",
   "covers": "Vintage examples in steel. Oracle of Time put most of them around 1,000 British pounds in 2022. In the same year Dr. Crott sold a black Airman Special of about 1965 for €2,400. No sale of the drawn early type was found.",
   "link": "https://oracleoftime.com/glycine-airman-vintage-pilot-watch/",
   "estimate": true,

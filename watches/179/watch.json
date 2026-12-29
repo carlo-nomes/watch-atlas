@@ -13,6 +13,10 @@
   "what": "steel, automatic with date, silver dial",
   "when": "1960s"
  },
+ "real": {
+  "label": "the automatic DS with date",
+  "source": 1
+ },
  "summary": "A plain round steel watch of 36 mm that hides a very tough build. The silver-coloured dial has raised steel numerals at 12, 6 and 9 and thick steel bars at the other hours. The date at 3 sits in a large raised steel frame. The hour, minute and seconds hands all have short tails. The case is thick for its size, with a smooth wide ring and four strong lugs. The surprise is on the back: a turtle in a round medal, with twelve soft waves around it.",
  "identify": [
   "The letters DS above 6, drawn as one linked sign.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A medium-sized ridged steel crown at 3 with the round emblem on its end. It has no guards.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A smooth polished steel ring, fairly wide, that slopes gently up to the glass.",
    "at": [
@@ -62,14 +74,36 @@
   },
   {
    "name": "Dial",
-   "text": "Silver-coloured with a soft shine, slightly bowl-shaped towards the edge. It has no printed minute scale.",
+   "text": "Silver-coloured with a soft shine, slightly bowl-shaped towards the edge.",
    "at": [
     121,
     160
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Lettering",
+   "text": "A small raised round emblem stands under 12. A bar stands for the maker name, with automatic in small letters under it. DS is printed in thin black lines halfway between the centre and 6. In the drawing a second bar stands for those letters.",
+   "at": [
+    100,
+    119
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Numerals at 12, 6 and 9 and bars at the other hours. The date stands at 3.",
+   "at": [
+    106,
+    91
+   ]
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Raised steel 12, 6 and 9 in a plain upright style.",
    "at": [
     50.3,
@@ -77,19 +111,12 @@
    ]
   },
   {
-   "name": "Bars",
+   "name": "Hour bars",
+   "of": "Hour markers",
    "text": "Eight thick raised steel bars at 1, 2, 4, 5, 7, 8, 10 and 11. Each has sloping sides that catch the light.",
    "at": [
     56.8,
     115
-   ]
-  },
-  {
-   "name": "Emblem and lettering",
-   "text": "A small raised round emblem stands under 12. A bar stands for the maker name, with automatic in small letters under it. DS is printed in thin black lines halfway between the centre and 6. In the drawing a second bar stands for those letters.",
-   "at": [
-    100,
-    119
    ]
   },
   {
@@ -125,15 +152,12 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A medium-sized ridged steel crown at 3 with the round emblem on its end. It has no guards.",
-   "at": [
-    178,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Bracelet",
+   "name": "Band",
    "text": "Steel with five rows of small links: two wider outer rows and three narrow inner rows, set in steps like bricks.",
    "at": [
     100,
@@ -209,6 +233,7 @@
   }
  },
  "story": "DS stands for Double Security. In 1959 Certina brought out a wristwatch made to survive hard knocks. The trick was to let the movement float. It hangs in an elastic ring, and a small gap around the dial lets it move in every direction when the watch is hit. The first DS was rated for a fall from six metres and for water down to 200 metres. In 1960 a Swiss and Austrian team took the DS to Dhaulagiri, a mountain of more than 8,000 metres in Nepal. The first cases had a flat back. From the end of 1960 the back got its turtle, a fitting sign for a watch with a hard shell. In 1968 the DS-2 followed. The turtle is still the emblem of the DS line.",
+ "note": "The drawing shows a steel watch of the 1960s with a silver-coloured dial and a framed date. It is automatic and runs on calibre 25-651.",
  "lookalikes": [
   {
    "id": 117,
@@ -233,7 +258,9 @@
   "Certina DS-1 Automatic"
  ],
  "price": {
-  "range": "about €300 to €500",
+  "low": 300,
+  "high": 500,
+  "state": "used",
   "covers": "Vintage DS and DS-2 watches. Fratello wrote in 2023 that they can be found for less than 500 euros. The lower end is our estimate.",
   "link": "https://www.fratellowatches.com/the-certina-ds-and-ds-2-vintage-value/",
   "estimate": true,

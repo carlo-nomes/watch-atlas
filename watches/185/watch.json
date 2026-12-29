@@ -14,6 +14,10 @@
   "what": "MultiChron 30M, steel, two-tone silver dial",
   "when": "1940s"
  },
+ "real": {
+  "label": "the MultiChron 30M",
+  "source": 1
+ },
  "summary": "A small round steel stopwatch of about 34 mm with a wide polished ring. The silver dial is split into circles: a cream centre with a red spiral, a grey band with dark numerals, a cream minute track and a red scale at the edge. Two small dials stand at 3 and 9. The slim dark blue hands have a pale fill. Two round pump buttons flank a ribbed crown. The secret is on the back, where four screws at the root of the lugs press the two halves of the case together.",
  "identify": [
   "Four slotted screws on the back, one at the root of each lug. They hold the two shells of the case together.",
@@ -40,6 +44,17 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A round ribbed steel crown at 3, of middle size.",
+   "at": null
+  },
+  {
+   "name": "Buttons",
+   "of": "Crown and buttons",
+   "text": "Two round pump buttons at 2 and 4: a smooth cap on a thinner stem. They point away from the centre.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A wide, smooth, polished ring that slopes down to the outside. It is part of the front shell.",
    "at": null
@@ -50,18 +65,25 @@
    "at": null
   },
   {
+   "name": "Dial",
+   "text": "Silver in two tones and split into circles.",
+   "at": null
+  },
+  {
    "name": "Dial centre",
+   "of": "Dial",
    "text": "A cream disc over about half of the dial, printed with a thin red spiral of several turns. Small red figures along it give speeds.",
    "at": null
   },
   {
    "name": "Hour band",
+   "of": "Dial",
    "text": "A silver-grey band around the centre. It carries the hour numerals.",
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Large upright numerals 1, 2, 4, 5, 6, 7, 8, 10, 11 and 12, dark with an aged grey-green fill. There is no 3 and no 9.",
+   "name": "Lettering",
+   "text": "The maker name above the centre, drawn as a bar, and WATERPROOF in small capitals below it. SWISS stands at the lower edge.",
    "at": null
   },
   {
@@ -71,47 +93,60 @@
   },
   {
    "name": "Distance scale",
+   "of": "Minute track",
    "text": "A red scale at the very edge of the dial, with the words TELEMETER and 1 MILE near 12 to 1. It gives the distance of something you first see and then hear.",
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The maker name above the centre, drawn as a bar, and WATERPROOF in small capitals below it. SWISS stands at the lower edge.",
+   "name": "Hour markers",
+   "text": "Large upright numerals 1, 2, 4, 5, 6, 7, 8, 10, 11 and 12, dark with an aged grey-green fill. There is no 3 and no 9.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A slim leaf-shaped hand in dark blue with a cream fill.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape. It reaches the minute track.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin dark hand from the centre that reaches the red scale, with a short counterweight.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Two, at 3 and 9.",
    "at": null
   },
   {
    "name": "Small dial at 9",
+   "of": "Small dials",
    "text": "Running seconds: a cream circle with a black railway edge, figures 10 to 60 and one thin dark hand.",
    "at": null
   },
   {
    "name": "Small dial at 3",
+   "of": "Small dials",
    "text": "Stopwatch minutes: the same size, figures 5 to 30. Both small dials cut into the red spiral and the grey band.",
    "at": null
   },
   {
-   "name": "Hour and minute hands",
-   "text": "Slim leaf-shaped hands in dark blue with a cream fill. The minute hand reaches the minute track.",
+   "name": "Band",
+   "text": "Tan suede-like leather with pale stitching along the sides, 18 mm wide at the case.",
    "at": null
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A thin dark hand from the centre that reaches the red scale, with a short counterweight.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "A round ribbed steel crown at 3, of middle size.",
-   "at": null
-  },
-  {
-   "name": "Buttons",
-   "text": "Two round pump buttons at 2 and 4: a smooth cap on a thinner stem. They point away from the centre.",
-   "at": null
-  },
-  {
-   "name": "Strap",
-   "text": "Tan suede-like leather with pale stitching along the sides, 18 mm wide at the case. It fills the space between the lugs and leaves a small gap to the case.",
+   "name": "Join",
+   "text": "The strap fills the space between the lugs and leaves a small gap to the case.",
    "at": null
   }
  ],
@@ -168,7 +203,8 @@
    "src": "est"
   }
  },
- "story": "In 1936 Schmitz Freres, a case maker in Grenchen, had a design for a case that keeps water out. Gallet bought the rights and used it for its MultiChron stopwatches. The back is a deep bucket that slides into the front. Four screws in the lugs press both parts together, like a clam closing its shell. That is probably where the nickname comes from. Gallet also sold the watch under other names, and firms such as Mulco and Fortis used similar cases. It was claimed to be the first waterproof wrist chronograph. That claim is hard to prove, because the case was not Gallet's own idea. The dials came in black, silver and two tones, full of scales for speed and distance. Production ended in 1951.",
+ "story": "In 1936 Schmitz Freres, a case maker in Grenchen, had a design for a case that keeps water out. Gallet bought the rights and used it for its MultiChron stopwatches. The back is a deep bucket that slides into the front. Four screws in the lugs press both parts together, like a clam closing its shell. That is probably where the nickname comes from. Gallet also sold the watch under other names, and firms such as Mulco and Fortis used similar cases. It was claimed to be the first waterproof wrist chronograph. That claim is hard to prove, because the case was not Gallet's own idea. Production ended in 1951.",
+ "note": "The drawing shows a steel watch of the 1940s with a two-tone silver dial, on a tan leather strap. It is wound by hand and runs on the Venus 150. The dial also came in black.",
  "lookalikes": [
   {
    "id": 82,
@@ -190,7 +226,9 @@
   "Gallet Flying Officer"
  ],
  "price": {
-  "range": "about €3,000 to €9,000",
+  "low": 3000,
+  "high": 9000,
+  "state": "used",
   "covers": "Pre-owned. Antiquorum sold a black one for 5,625 Swiss francs. The drawn watch was offered at 3,500 US dollars and Wind Vintage asked 6,900 for another. Fratello gave about 4,000 to 10,000 US dollars in 2023. Euros are a rough conversion.",
   "estimate": true,
   "date": "2026-12",

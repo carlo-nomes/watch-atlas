@@ -12,6 +12,10 @@
   "what": "Professional, orange dial",
   "when": "from 1967"
  },
+ "real": {
+  "label": "the Professional of 1967",
+  "source": 5
+ },
  "summary": "A wide steel dive watch with a barrel-shaped case and a rather small bright orange dial. The steel ring has coarse teeth and two scales, black for minutes and red-orange for depth. The minute hand is much longer than the hour hand, and the seconds hand carries a black square. The bracelet has rows of long rounded beads.",
  "identify": [
   "Orange dial with a black square on the seconds hand",
@@ -36,6 +40,19 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None. The bracelet sits in a straight cut in the case.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One large ridged crown at 3 with a rounded end. It covers almost the full height of the case side. No buttons.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Steel ring that turns, with a coarse toothed edge. The inner scale shows minutes in black, from 5 to 55. It has 30 teeth, one for every two minutes.",
    "at": [
@@ -45,6 +62,7 @@
   },
   {
    "name": "Depth scale",
+   "of": "Ring",
    "text": "The outer scale on the ring shows depth in feet in red-orange: 65, 80, 100, 115, 130, 145, 165, 180 and 195, with FT beside the marker. It tells how long a diver can stay at each depth.",
    "at": [
     158,
@@ -53,6 +71,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Two dots at the zero point: a black one on the minute scale and a red-orange one above it on the depth scale.",
    "at": [
     100,
@@ -69,7 +88,7 @@
   },
   {
    "name": "Dial",
-   "text": "Flat bright orange, only about two thirds of the case width. Thin black minute lines run along the edge, and a broken cross of thin lines points to the centre.",
+   "text": "Flat bright orange, only about two thirds of the case width. A broken cross of thin lines points to the centre.",
    "at": [
     100,
     112
@@ -81,6 +100,14 @@
    "at": [
     81,
     123
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Thin black lines along the edge of the dial.",
+   "at": [
+    131,
+    171
    ]
   },
   {
@@ -127,14 +154,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One large ridged crown at 3 with a rounded end. It covers almost the full height of the case side. No buttons.",
-   "at": [
-    176,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -204,6 +223,7 @@
   }
  },
  "story": "Doxa began this project in 1964 under product manager Urs Eschle. Tests in Lake Neuchâtel showed that orange stayed the easiest colour to read down to about 30 metres, so the dial became orange. The ring carries two scales taken from the US Navy dive tables. Set at the start of a dive, it shows how long a diver may stay at each depth without decompression stops. Doxa says it invented this ring in 1966, and a United States patent was filed in April 1967. The diver Claude Wesly helped, and Jacques Cousteau's company US Divers planned to sell the watch in America. Monochrome calls it the first watch made for sport divers. Monochrome says it was shown at the Basel fair in 1966 and sold from 1967, the year dealers give as its start.",
+ "note": "The drawing shows the steel Professional of 1967 with an orange dial. It is automatic, with a movement by ETA. This thin case was made for about one year.",
  "lookalikes": [
   {
    "id": 50,
@@ -223,7 +243,9 @@
   }
  ],
  "price": {
-  "range": "€1,500–2,700",
+  "low": 1500,
+  "high": 2700,
+  "state": "both",
   "covers": "the modern SUB 300 reissue, no price found for a 1967 watch",
   "estimate": true,
   "date": "2026-12",

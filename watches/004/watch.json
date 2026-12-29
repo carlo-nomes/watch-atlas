@@ -12,6 +12,10 @@
   "what": "ref. 15202ST",
   "when": "2012 to 2021"
  },
+ "real": {
+  "label": "ref. 15202ST",
+  "source": 1
+ },
  "summary": "A steel watch with an eight-sided ring held by eight visible screws. The round dark blue dial has a pattern of tiny squares. The case has no separate lugs: beyond the ring its ends slope down and run straight into a bracelet that narrows quickly.",
  "identify": [
   "Octagon ring with eight screws over a dial of tiny squares",
@@ -29,10 +33,23 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Steel, about 39 mm wide, brushed on top. The sides bow out gently and are level with the ring. Beside each ring corner the shoulders start to narrow. Just beyond the ring a straight edge runs across the case, and from there each end slopes down to the bracelet. Narrow polished edges follow the shoulders and the sides of these ends. There are no separate lugs.",
+   "text": "Steel, about 39 mm wide, brushed on top. The sides bow out gently and are level with the ring. Beside each ring corner the shoulders start to narrow. Just beyond the ring a straight edge runs across the case, and from there each end slopes down to the bracelet. Narrow polished edges follow the shoulders and the sides of these ends.",
    "at": [
     47,
     80
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. The sloping ends of the case lead straight into the bracelet.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Six-sided steel crown at 3. No guards and no buttons.",
+   "at": [
+    179,
+    140
    ]
   },
   {
@@ -45,6 +62,7 @@
   },
   {
    "name": "Visible screws",
+   "of": "Ring",
    "text": "Eight six-sided screws, one near each corner of the ring. Their slots follow the circle.",
    "at": [
     124,
@@ -126,14 +144,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Six-sided steel crown at 3. No guards and no buttons.",
-   "at": [
-    179,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet of wide flat links. Two small bright blocks bridge each joint. It narrows clearly from the case down.",
    "at": [
@@ -208,6 +218,7 @@
   }
  },
  "story": "Audemars Piguet released the Royal Oak in 1972. Gérald Genta designed it with a bracelet built into the case, which was very unusual then. It was a steel watch priced above gold watches from Patek Philippe, and it is credited with making steel a main material for luxury watches. That is why it counts here as a first of its kind. The eight-sided ring with eight screws and the dial of tiny squares make it easy to recognise. The drawn reference 15202 is the later extra-thin model that stays close to the 39 mm original. It came out in 2000, and in 2012 the steel version got the dial drawn here, with small squares and the emblem above 6. It is only 8.1 mm thick and uses calibre 2121, the same thin automatic movement as the first Royal Oaks. A window in the back shows it.",
+ "note": "The drawing shows the extra-thin steel version with a blue dial, made from 2012 to 2021. It is automatic and runs on calibre 2121.",
  "lookalikes": [
   {
    "id": 107,
@@ -231,7 +242,9 @@
   }
  ],
  "price": {
-  "range": "€65,000–74,000",
+  "low": 65000,
+  "high": 74000,
+  "state": "used",
   "covers": "pre-owned, steel, blue dial; asking prices at two dealers. Converted from dollars ($74,500–83,900) at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

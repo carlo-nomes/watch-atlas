@@ -15,6 +15,10 @@
   "what": "first version",
   "when": "1959"
  },
+ "real": {
+  "label": "the first version of 1959",
+  "source": 2
+ },
  "summary": "A plain round steel watch from 1959 with a silver-white dial and no date. A wide, sloping polished rim holds the domed glass, and four long lugs carry a steel bracelet with three narrow rows of links between two wide ones. The hour markers are raised steel daggers that point to the centre, with a double one at 12. The hands are sharp triangles. Nothing on the front shows what made it new: rubber rings that seal the glass, the back and the crown.",
  "identify": [
   "Raised steel daggers that point to the centre at every hour, with two side by side at 12.",
@@ -47,6 +51,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One large ridged steel crown at 3 with a rounded end. Small rubber rings inside the crown and its tube keep water out. No guards, no pushers.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide, sloping polished steel rim in two bands. It presses the glass onto a large rubber ring. It does not turn and has no scale.",
    "at": [
@@ -64,7 +76,7 @@
   },
   {
    "name": "Dial",
-   "text": "Silver-white and plain. No minute track could be made out on the photos.",
+   "text": "Silver-white and plain.",
    "at": [
     126,
     152
@@ -77,6 +89,11 @@
     100,
     160
    ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None that can be made out on photos.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -119,14 +136,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One large ridged steel crown at 3 with a rounded end. Small rubber rings inside the crown and its tube keep water out. No guards, no pushers.",
-   "at": [
-    176,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -190,6 +199,7 @@
   }
  },
  "story": "In the summer of 1959 Citizen told its dealers about the Parawater, the first water-resistant watch from a Japanese maker. The case had three parts, sealed with rings of synthetic rubber at the glass, the back and inside the crown. Citizen aimed it at people who worked around water and dust, more than at swimmers. With a steel bracelet it cost 6,000 yen, when a school leaver started on about 12,500 yen a month. In 1962 Kenichi Horie took two Parawaters on his solo sail across the Pacific. In 1963 Citizen hung Parawaters under 140 buoys and set them adrift; some were found on the coasts of Oregon and Vancouver. A second test with 47 buoys followed in 1964. Citizen says every watch that was found still worked.",
+ "note": "The drawing shows the first version of 1959 in steel with a silver-white dial, on a steel bracelet. It is wound by hand and has 19 jewels.",
  "lookalikes": [
   {
    "id": 54,
@@ -215,7 +225,9 @@
   "Citizen Kuroshio ’64"
  ],
  "price": {
-  "range": "about €300",
+  "low": 300,
+  "high": 300,
+  "state": "used",
   "covers": "One watch from 1959 was offered on a collector forum in 2024 and 2025 at 300 to 350 US dollars without bracelet, and marked sold at 300 dollars. Taken as roughly the same in euros, not converted at an exact rate.",
   "estimate": true,
   "date": "2026-12",

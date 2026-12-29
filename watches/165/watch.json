@@ -14,6 +14,10 @@
   "what": "ref. 13150, yellow gold",
   "when": "about 1980"
  },
+ "real": {
+  "label": "ref. 13150",
+  "source": 1
+ },
  "summary": "A small upright rectangle of glass between two gold end caps. In the middle stands the whole movement: one narrow engraved gold bar with the wheels lined up behind it from top to bottom. The rest is empty, and you can see right through. Two thin gold hands turn on the bar. There are no numerals, no markers and no crown on the side. The black strap hangs on one narrow gold clip at each end.",
  "identify": [
   "A slim engraved gold bar from top to bottom with all the wheels in one line behind it.",
@@ -36,17 +40,34 @@
   },
   {
    "name": "End caps",
+   "of": "Case",
    "text": "A polished gold cap closes the top and the bottom. Each has a sloping face and a thin step, and its outer edge bows out slightly.",
+   "at": null
+  },
+  {
+   "name": "Inner sides",
+   "of": "Case",
+   "text": "Two narrow gold strips stand inside at the left and right edge. On the drawn watch they have dark stains from age.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "None. A gold clip at each end holds the strap.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown on the sides. A flat round gold crown lies on the back near the bottom.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "None.",
    "at": null
   },
   {
    "name": "Glass",
    "text": "Clear sapphire in front and behind. The left and right edges are cut at a slope, so they show bright vertical stripes. There are no gold walls at the sides of the front.",
-   "at": null
-  },
-  {
-   "name": "Inner sides",
-   "text": "Two narrow gold strips stand inside at the left and right edge. On the drawn watch they have dark stains from age.",
    "at": null
   },
   {
@@ -56,27 +77,47 @@
   },
   {
    "name": "Bridge",
-   "text": "A flat gold bar from the top cap to the bottom cap, about one eighth as wide as the glass. It is engraved with scrolls. The movement number stands at the top and the maker name at the bottom.",
-   "at": null
-  },
-  {
-   "name": "Jewels and screw",
-   "text": "A row of purple-red jewels and a small steel screw sit along the bridge.",
+   "of": "Dial",
+   "text": "A flat gold bar from the top cap to the bottom cap, about one eighth as wide as the glass. It is engraved with scrolls.",
    "at": null
   },
   {
    "name": "Balance wheel",
+   "of": "Dial",
    "text": "A gold-coloured wheel with small screws around its rim, behind the bridge near the top. It is about 35 percent as wide as the glass and sticks out left and right of the bar.",
    "at": null
   },
   {
    "name": "Wheels",
+   "of": "Dial",
    "text": "Small gold-coloured and steel wheels in one line behind the middle of the bar. Only their edges show.",
    "at": null
   },
   {
    "name": "Barrel",
+   "of": "Dial",
    "text": "The largest wheel, silver-grey with fine teeth, behind the bridge at the bottom. It is about 45 percent as wide as the glass.",
+   "at": null
+  },
+  {
+   "name": "Jewels and screw",
+   "of": "Dial",
+   "text": "A row of purple-red jewels and a small steel screw sit along the bridge.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "Engraved on the bridge: the movement number at the top and the maker name at the bottom.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "None.",
    "at": null
   },
   {
@@ -90,7 +131,7 @@
    "at": null
   },
   {
-   "name": "Hour markers",
+   "name": "Seconds hand",
    "text": "None.",
    "at": null
   },
@@ -100,8 +141,8 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "No crown on the sides. A flat round gold crown lies on the back near the bottom.",
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
@@ -175,6 +216,7 @@
   }
  },
  "story": "Vincent Calabrese taught himself watchmaking. In the 1970s a client brought him an old pocket watch and wanted only the case repaired, not the movement. That gave him an idea: a movement so good to look at that nobody could leave it out. He lined up all the wheels in one narrow bar, and in 1977 his design won a prize at the inventors' fair in Geneva. René Bannwart, the founder of Corum, bought the patent. The Golden Bridge appeared at the Basel fair of 1980 and became one of the best known watches of the brand. The first type was delicate and not very reliable. Years later Laurent Besse and his workshop designed a stronger movement. An automatic version followed in 2011, wound by a weight that slides up and down.",
+ "note": "The drawing shows the first type of about 1980 in yellow gold, on a black lizard strap. It is wound by hand. Newer models are larger and have the crown at 6.",
  "lookalikes": [
   {
    "id": 142,
@@ -199,7 +241,9 @@
   "Corum Ti-Bridge"
  ],
  "price": {
-  "range": "about €3,000 to €5,000",
+  "low": 3000,
+  "high": 5000,
+  "state": "auction",
   "covers": "Pre-owned. The drawn watch sold for 4,000 Swiss francs at Antiquorum in January 2022, and its estimate was €2,700 to €3,700. Taken as euros roughly.",
   "estimate": true,
   "link": "https://catalog.antiquorum.swiss/en/lots/corum-ref-13150-golden-bridge-lot-346-75",

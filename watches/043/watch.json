@@ -12,6 +12,10 @@
   "what": "6B/346 with triangle and circled T",
   "when": "1949 to 1953, dial from about 1962"
  },
+ "real": {
+  "label": "ref. 6B/346",
+  "source": 6
+ },
  "summary": "A small, plain steel pilot’s watch of 36 mm with a matt black dial and white numerals from 1 to 11. A cream triangle stands in place of the 12, with cream blocks at 12, 3, 6 and 9. The hour hand is short with a blunt, squared end. Under the middle of the dial is a small T in a circle, and above it the broad arrow that marks British government property. There is no date.",
  "identify": [
   "Cream triangle in place of the 12, and a T in a circle above the 6.",
@@ -41,6 +45,14 @@
    "at": [
     61,
     64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One large ridged steel crown at 3, almost a fifth as wide as the case, sitting close against it. No guards, no pushers.",
+   "at": [
+    176,
+    140
    ]
   },
   {
@@ -76,19 +88,28 @@
    ]
   },
   {
-   "name": "Triangle at 12",
-   "text": "Solid cream triangle pointing up, where the 12 would be. The first dials, until about 1952, had a 12 instead.",
+   "name": "Minute track",
+   "text": "Outside the numerals runs a track of short white lines for the minutes, with longer lines at the hours. At 12, 3, 6 and 9 a cream block that glows replaces the line and almost touches the numeral. A black margin is left between the track and the edge of the dial.",
    "at": [
-    100,
-    107
+    142,
+    162
    ]
   },
   {
    "name": "Hour markers",
-   "text": "White upright numerals from 1 to 11 in a plain, even type; the 1 is a simple stroke. Outside them runs a track of short white lines for the minutes, with longer lines at the hours. At 12, 3, 6 and 9 a cream block that glows replaces the line and almost touches the numeral. A black margin is left between the track and the edge of the dial.",
+   "text": "White upright numerals from 1 to 11 in a plain, even type; the 1 is a simple stroke.",
    "at": [
     136,
     140
+   ]
+  },
+  {
+   "name": "Triangle at 12",
+   "of": "Hour markers",
+   "text": "Solid cream triangle pointing up, where the 12 would be. The first dials, until about 1952, had a 12 instead.",
+   "at": [
+    100,
+    107
    ]
   },
   {
@@ -124,14 +145,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One large ridged steel crown at 3, almost a fifth as wide as the case, sitting close against it. No guards, no pushers.",
-   "at": [
-    176,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -211,6 +224,7 @@
   }
  },
  "story": "In the late 1940s the British Ministry of Defence set a new standard for a navigator’s watch, with the store number 6B/346. It asked for a black dial of soft iron, very steady timekeeping, a seconds hand that stops for setting, and a shell that keeps magnetism out. IWC and Jaeger-LeCoultre won the order, and the watches were issued from 1949. IWC built nearly 8,000 between 1949 and 1953, with the hand-wound calibre 89. Each watch was tested at the Royal Greenwich Observatory before issue and again every year. Around 1952 the 12 gave way to a triangle, and around 1962 a circled T marked new tritium paint. The RAF kept the watch until 1981. Its plain dial is the model for IWC’s later Mark watches, from the Mark XII of 1994 on.",
+ "note": "The drawing shows a steel Royal Air Force watch of 1949 to 1953 on a grey fabric strap, with the later dial of about 1962. It is wound by hand and runs on calibre 89.",
  "lookalikes": [
   {
    "id": 35,
@@ -238,7 +252,9 @@
   }
  ],
  "price": {
-  "range": "€4,600–8,700",
+  "low": 4600,
+  "high": 8700,
+  "state": "used",
   "covers": "RAF-issued examples at dealers, 2022 to 2026: sold or offered at 3,950 pounds, 7,650 dollars, 8,500 dollars and 7,500 pounds. Converted at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

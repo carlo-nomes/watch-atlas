@@ -12,6 +12,10 @@
   "what": "Lange 1 Moon Phase, ref. 192.029",
   "when": ""
  },
+ "real": {
+  "label": "ref. 192.029",
+  "source": 4
+ },
  "summary": "A round white gold watch with a black dial where nothing sits in the centre. The time is on a large dial at the left. A double date window, a power gauge and a small seconds dial with a bright blue moon display fill the right side.",
  "identify": [
   "Time dial at the left and a large double date at the upper right.",
@@ -29,10 +33,35 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, 38.5 mm, white gold, with slim, straight lugs that have a notch line.",
+   "text": "Round, 38.5 mm, white gold.",
    "at": [
     163,
     169
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four slim, straight lugs, each with a notch line across it.",
+   "at": [
+    145,
+    64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3. One flat button at 10.",
+   "at": [
+    180,
+    140
+   ]
+  },
+  {
+   "name": "Date button",
+   "of": "Crown and buttons",
+   "text": "A flat, slanted button in the case side near 10. Each press moves the large date one day on.",
+   "at": [
+    33,
+    102
    ]
   },
   {
@@ -62,6 +91,14 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "White lines around the time dial, with a small white square at each hour.",
+   "at": [
+    57,
+    163
+   ]
+  },
+  {
    "name": "Hour markers",
    "text": "On the time dial: raised XII, III, VI and IX, turned with the dial, and small diamond shapes between them.",
    "at": [
@@ -87,7 +124,7 @@
   },
   {
    "name": "Seconds hand",
-   "text": "On the lower right dial, which is numbered 20, 30 and 40. Thin, with a small tail.",
+   "text": "None from the centre. A thin one with a small tail runs on the lower right dial, which is numbered 20, 30 and 40.",
    "at": [
     112,
     181
@@ -111,6 +148,7 @@
   },
   {
    "name": "Moon phase",
+   "of": "Small dials",
    "text": "In the top half of the seconds dial. A white moon and stars on a bright blue sky.",
    "at": [
     118,
@@ -119,26 +157,11 @@
   },
   {
    "name": "Power gauge",
+   "of": "Small dials",
    "text": "One hand at the right that points along a curved row of small triangles, from AUF (full) to AB (empty).",
    "at": [
     141,
     146
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3. A flat button at 10 changes the date.",
-   "at": [
-    180,
-    140
-   ]
-  },
-  {
-   "name": "Date button",
-   "text": "A flat, slanted button in the case side near 10. Each press moves the large date one day on.",
-   "at": [
-    33,
-    102
    ]
   },
   {
@@ -211,7 +234,8 @@
    "src": 1
   }
  },
- "story": "A. Lange & Söhne was founded in 1845 in Glashütte, a small town in Saxony. After the Second World War the company was taken over by the state and the name disappeared. On 7 December 1990 Walter Lange and Günter Blümlein started it again. The first new wristwatches were presented in 1994, and the Lange 1 was one of the first models. Its dial is asymmetrical: the time sits off-centre at the left and the other displays are spread around it. The large double date was inspired by the stage clock of the Semper opera house in Dresden. The version drawn here adds a moon display to the small seconds dial, and it also shows day and night. It is wound by hand and runs for 72 hours. The watch has been part of the Richemont group since 2000.",
+ "story": "A. Lange & Söhne was founded in 1845 in Glashütte, a small town in Saxony. After the Second World War the company was taken over by the state and the name disappeared. On 7 December 1990 Walter Lange and Günter Blümlein started it again. The first new wristwatches were presented in 1994, and the Lange 1 was one of the first models. Its dial is asymmetrical: the time sits off-centre at the left and the other displays are spread around it. The large double date was inspired by the stage clock of the Semper opera house in Dresden. The version drawn here adds a moon display to the small seconds dial, and it also shows day and night. The watch has been part of the Richemont group since 2000.",
+ "note": "The drawing shows the Lange 1 Moon Phase in white gold with a black dial. It is wound by hand and runs on calibre L121.3, for 72 hours.",
  "lookalikes": [
   {
    "id": 69,
@@ -235,7 +259,9 @@
   }
  ],
  "price": {
-  "range": "€29,000–42,000",
+  "low": 29000,
+  "high": 42000,
+  "state": "both",
   "covers": "pre-owned to new, gold",
   "estimate": false,
   "date": "2026-12",

@@ -12,6 +12,10 @@
   "what": "barrel-shaped steel model",
   "when": "modern version"
  },
+ "real": {
+  "label": "the Amphibia 090",
+  "source": 3
+ },
  "summary": "A heavy, polished steel dive watch in a wide barrel shape. The steel ring has small cut-outs, black figures and a red scale at the start. The black dial carries thick white blocks and bars. The hour hand is a clear arrow and the seconds hand is red. It has a steel mesh band.",
  "identify": [
   "Barrel case, steel ring with wavy cut-outs, and a red comb scale.",
@@ -29,10 +33,23 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Polished steel barrel: widest in the middle, narrower at the top and bottom, with no separate lugs in view.",
+   "text": "Polished steel barrel: widest in the middle and narrower at the top and bottom.",
    "at": [
     45,
     185
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None can be seen.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged crown at 3 that screws down. No pushers.",
+   "at": [
+    180,
+    140
    ]
   },
   {
@@ -45,6 +62,7 @@
   },
   {
    "name": "Dive scale",
+   "of": "Ring",
    "text": "15, 30 and 45 turn with the ring, so 30 is upside down. Black arcs with short lines fill the space between.",
    "at": [
     157,
@@ -53,6 +71,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A small open red circle at 12, as on the photo, followed by a red comb scale up to about 13 minutes. On other examples the mark is a filled red dot.",
    "at": [
     100,
@@ -69,7 +88,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black with a slight sparkle in real life, and short white minute lines.",
+   "text": "Black with a slight sparkle in real life.",
    "at": [
     118,
     152
@@ -81,6 +100,14 @@
    "at": [
     105,
     125
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short white lines at the edge of the dial.",
+   "at": [
+    84,
+    181
    ]
   },
   {
@@ -124,14 +151,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large ridged crown at 3 that screws down. No pushers.",
-   "at": [
-    180,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -209,6 +228,7 @@
   }
  },
  "story": "The Amphibia came out in 1967, made at the Chistopol watch factory for Soviet navy divers. The factory took the name Vostok in 1969. The designers, Mikhail Novikov and Vera Belova, could not mill steel as finely as Swiss makers, so they reached 200 metres another way. The thick plastic glass and the back press harder onto their seals as the water pressure rises. The back is a loose lid held down by a separate screw ring, and the crown wobbles on purpose, so that knocks do not reach the movement. The watch is still made in Chistopol with an automatic movement and costs very little. Bill Murray wore one in the film The Life Aquatic with Steve Zissou in 2004.",
+ "note": "The drawing shows the modern barrel-shaped model in steel with a black dial and no date. It is automatic and runs on calibre 2415.",
  "lookalikes": [
   {
    "id": 45,
@@ -228,7 +248,9 @@
   }
  ],
  "price": {
-  "range": "€80–200",
+  "low": 80,
+  "high": 200,
+  "state": "new",
   "covers": "new",
   "estimate": true,
   "date": "2026-12",

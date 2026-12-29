@@ -12,6 +12,10 @@
   "what": "Serpenti Tubogas, steel",
   "when": "line since 2010"
  },
+ "real": {
+  "label": "ref. 102824",
+  "source": 1
+ },
  "summary": "A steel bracelet watch shaped like a snake. The case is the head: a soft drop, narrow at the top and wide below the middle. The dial is black with fine rays. The band is a flexible ribbed steel coil that winds around the wrist, so its end shows next to the head.",
  "identify": [
   "Drop-shaped snake-head case on a ribbed coil that wraps the wrist.",
@@ -33,6 +37,19 @@
    "at": [
     126,
     203
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small steel crown at the right with a rounded pink stone in the end. No guards or buttons.",
+   "at": [
+    181,
+    135
    ]
   },
   {
@@ -109,14 +126,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Small steel crown at the right with a rounded pink stone in the end. No guards or buttons.",
-   "at": [
-    181,
-    135
-   ]
-  },
-  {
    "name": "Band",
    "text": "One long ribbed steel coil, like a flexible pipe. No separate links. After one turn round the wrist it passes at the left of the head and lies right against it. Other versions wind around twice or more.",
    "at": [
@@ -191,6 +200,7 @@
   }
  },
  "story": "Bulgari is a jeweller from Rome, and the snake is its best-known motif. The first Serpenti of 1948 was a gold bracelet watch with a square head on a body that coils around the wrist. The body was made in a technique called Tubogas, which means gas tube: bands of metal are wound into a springy pipe. In the 1950s the head became a lifelike snake with jewelled eyes and the dial hidden in its mouth. The actress Elizabeth Taylor bought a Serpenti in Rome in the 1960s while filming Cleopatra, according to Sotheby’s. In 2010 Bulgari joined the Tubogas coil to a smooth drop-shaped head. That is the version drawn here, in steel with one coil and a pink stone in the crown.",
+ "note": "The drawing shows the Serpenti Tubogas in steel, 35 mm wide with a single coil. It runs on a battery with quartz calibre B033.",
  "lookalikes": [
   {
    "id": 72,
@@ -206,7 +216,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–15,000",
+  "low": 5000,
+  "high": 15000,
+  "state": "both",
   "covers": "steel to part gold",
   "estimate": true,
   "date": "2026-12",

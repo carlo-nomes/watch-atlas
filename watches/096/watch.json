@@ -12,6 +12,10 @@
   "what": "Mission to Jupiter",
   "when": "2022 to today"
  },
+ "real": {
+  "label": "ref. SO33C100",
+  "source": 1
+ },
  "summary": "A light stopwatch in sand and beige with a matt ceramic-plastic case. It has the shape of the Speedmaster, with sloping lugs and a speed scale on the ring. Bright orange hands stand out on the beige dial. The strap is plain black fabric.",
  "identify": [
   "The Speedmaster shape, but all in beige with orange hands.",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3, plain round pushers at 2 and 4, all in the case colour.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Flat, light beige, paler than the case.",
    "at": [
@@ -53,6 +65,7 @@
   },
   {
    "name": "Speed scale",
+   "of": "Ring",
    "text": "Small brown numbers from 500 down to 60, with the orange word TACHYMETRE between 60 and 500.",
    "at": [
     122,
@@ -69,7 +82,7 @@
   },
   {
    "name": "Dial",
-   "text": "Beige, one thin dark circle, and an outer track of long and very short lines.",
+   "text": "Beige, with one thin dark circle.",
    "at": [
     78,
     160
@@ -81,6 +94,14 @@
    "at": [
     107,
     112
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Long and very short dark lines, outside the dark circle.",
+   "at": [
+    87,
+    188
    ]
   },
   {
@@ -116,24 +137,16 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Three with a pale rim: 60 minutes at 10, tenths of a second at 2, running seconds at 6.",
-   "at": [
-    107,
-    172
-   ]
-  },
-  {
    "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3, plain round pushers at 2 and 4, all in the case colour.",
+   "name": "Small dials",
+   "text": "Three with a pale rim: 60 minutes at 10, tenths of a second at 2, running seconds at 6.",
    "at": [
-    181,
-    140
+    107,
+    172
    ]
   },
   {
@@ -216,6 +229,7 @@
   }
  },
  "story": "Swatch and Omega, sister brands in the Swatch Group, released the MoonSwatch on 24 March 2022. It copies the shape of the Omega Speedmaster, but in Bioceramic. Swatch describes that as about two thirds ceramic and one third plastic made from castor oil. Inside is a quartz stopwatch movement. There were eleven colours, each named after a body in the solar system. This one is the Mission to Jupiter, in beige with orange hands. The orange is a nod to an Omega Speedmaster known as the Ultraman. The price was 260 dollars at the start. On the first day shops saw crowds and long lines, and many people left without a watch. It is sold only in selected Swatch shops.",
+ "note": "The drawing shows the 42 mm Mission to Jupiter in beige with orange hands. It runs on a battery with a quartz movement. There are eleven colours in the first series.",
  "lookalikes": [
   {
    "id": 2,
@@ -227,7 +241,9 @@
   }
  ],
  "price": {
-  "range": "€250–300",
+  "low": 250,
+  "high": 300,
+  "state": "new",
   "covers": "new",
   "estimate": true,
   "date": "2026-12",

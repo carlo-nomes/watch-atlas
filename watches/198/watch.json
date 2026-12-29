@@ -14,6 +14,10 @@
   "what": "ref. CH 6321, yellow gold, hand-wound",
   "when": "about 1988"
  },
+ "real": {
+  "label": "ref. CH 6321",
+  "source": 1
+ },
  "summary": "A gold dress watch of 38 mm on which each hand has its own place. The long blue hand in the middle shows only the minutes. The hours are on a small dial at 12, with Roman numerals, and the seconds are on another at 6. A gold ring with fine ridges surrounds the silvered dial, and the crown is a round ribbed ball. Four straight gold bars serve as lugs, with a screw through the end of each. The strap is brown leather.",
  "identify": [
   "One long blue hand in the centre, for the minutes only.",
@@ -35,13 +39,30 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A gold ring with fine even ridges all around. Inside it a smooth polished slope runs down to the dial.",
+   "name": "Back ridge",
+   "of": "Case",
+   "text": "The rim of the back has the same ridges, so the case shows two ridged bands from the side.",
    "at": null
   },
   {
-   "name": "Back ridge",
-   "text": "The rim of the back has the same ridges, so the case shows two ridged bands from the side.",
+   "name": "Lugs",
+   "text": "Four straight gold bars that stand on the case, side by side with the strap. Each is rounded at the end.",
+   "at": null
+  },
+  {
+   "name": "Lug screws",
+   "of": "Lugs",
+   "text": "A gold screw head on the outer side of each lug near its end. It holds the bar for the strap.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A round gold crown with deep ribs, like an onion, at 3.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A gold ring with fine even ridges all around. Inside it a smooth polished slope runs down to the dial.",
    "at": null
   },
   {
@@ -55,23 +76,29 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "Left of the centre a round emblem with the maker's name below it. Right of the centre the word Régulateur in flowing script. SWISS MADE at the lower edge.",
+   "at": null
+  },
+  {
    "name": "Minute track",
    "text": "A thin black double circle split into sixty cells, with a thick short bar at every five minutes.",
    "at": null
   },
   {
    "name": "Minute numerals",
+   "of": "Minute track",
    "text": "Thin black numerals 5, 10, 15 and on to 55, inside the track. Their feet point to the centre, so the lower ones stand upside down. There is no 60 and no 30, because the small dials stand there.",
    "at": null
   },
   {
-   "name": "Hour dial",
-   "text": "A small dial between the centre and 12, with a fine dotted edge. Slim black Roman numerals, all pointing to its middle. Numerals I and II show as short strokes.",
+   "name": "Hour markers",
+   "text": "On the small dial at 12: slim black Roman numerals, all pointing to its middle. Numerals I and II show as short strokes.",
    "at": null
   },
   {
    "name": "Hour hand",
-   "text": "A short blue hand with a large round hub and a tip like a spade.",
+   "text": "In the small dial at 12, not in the centre. A short blue hand with a large round hub and a tip like a spade.",
    "at": null
   },
   {
@@ -80,33 +107,30 @@
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "A small dial between the centre and 6, a little larger than the hour dial, with 60, 10, 20, 30, 40 and 50 split by thin lines.",
-   "at": null
-  },
-  {
    "name": "Seconds hand",
-   "text": "A thin blue needle with a widened middle and a tail that ends in a small disc.",
+   "text": "None from the centre. A thin blue needle with a widened middle and a tail that ends in a small disc runs in the dial at 6.",
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "Left of the centre a round emblem with the maker's name below it. Right of the centre the word Régulateur in flowing script. SWISS MADE at the lower edge.",
+   "name": "Date",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A round gold crown with deep ribs, like an onion, at 3.",
+   "name": "Small dials",
+   "text": "Two, at 12 and 6.",
    "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four straight gold bars that stand on the case, side by side with the strap. Each is rounded at the end.",
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "Shows the seconds. It lies between the centre and 6 and is a little larger than the hour dial, with 60, 10, 20, 30, 40 and 50 split by thin lines.",
    "at": null
   },
   {
-   "name": "Lug screws",
-   "text": "A gold screw head on the outer side of each lug near its end. It holds the bar for the strap.",
+   "name": "Small dial at 12",
+   "of": "Small dials",
+   "text": "Shows the hours. It lies between the centre and 12 and has a fine dotted edge.",
    "at": null
   },
   {
@@ -172,6 +196,7 @@
   }
  },
  "story": "A regulator is a very exact wall clock that workshops and observatories used to set other clocks. Its hours, minutes and seconds have separate places, so no hand covers another. Gerd-Rüdiger Lang, a watchmaker who had worked for Heuer, founded Chronoswiss in Munich in 1983 and put this layout on a wristwatch. The brand dates it to 1987 and calls it the first regulator wristwatch made in series. A few single ones existed before. Two magazines say it was shown in 1988. The first edition was wound by hand and used a reworked Unitas movement. When it was sold out, an automatic one with calibre 122 followed in 1990. The ridged ring, onion crown and screwed bar lugs became the look of the whole brand. In 2012 the Ebstein family bought Chronoswiss and moved it to Lucerne in Switzerland.",
+ "note": "The drawing shows the early yellow gold version of about 1988 with a silvered dial, on a brown leather strap. It is wound by hand and runs on calibre 6376. An automatic version came in 1990.",
  "lookalikes": [
   {
    "id": 120,
@@ -201,7 +226,9 @@
   "Louis Erard Le Régulateur"
  ],
  "price": {
-  "range": "about €1,000 to €3,500",
+  "low": 1000,
+  "high": 3500,
+  "state": "auction",
   "covers": "Used. The drawn gold watch sold for €3,300 at Dr. Crott in 2024. A steel one with a gold ring from 1990 sold for €1,122 at Van Ham.",
   "link": "https://uhren-muser.de/en/archives/111/60285",
   "date": "2026-12",

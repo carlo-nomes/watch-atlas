@@ -16,6 +16,10 @@
   "what": "number H3162, Type B dial",
   "when": "about 1940 (Phillips)"
  },
+ "real": {
+  "label": "number H3162",
+  "source": 1
+ },
  "summary": "A huge grey steel watch of 55 mm, made to be worn over the sleeve of a flight jacket. The flat black dial has no maker's name. Large numerals from 5 to 55 count the minutes, and the hours sit in a small circle in the middle. An arrow takes the place of 60. The short hour hand looks like a diamond and only reaches the inner circle. A ribbed crown, almost round like an onion, stands out at the right.",
  "identify": [
   "Two rings of numerals: big minutes from 5 to 55 outside, small hours 1 to 12 in a thin circle inside.",
@@ -40,6 +44,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four long, straight-sided lugs of plain grey steel with square ends.",
+   "at": [
+    60,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A large crown at 3, almost a ball, with deep ribs and a flat round end. No guards and no buttons.",
+   "at": [
+    180,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A narrow, smooth, sloping grey rim without print.",
    "at": [
@@ -57,11 +77,16 @@
   },
   {
    "name": "Dial",
-   "text": "Flat matt black without any name.",
+   "text": "Flat matt black.",
    "at": [
     122,
     150
    ]
+  },
+  {
+   "name": "Lettering",
+   "text": "None. The dial has no name.",
+   "at": null
   },
   {
    "name": "Minute track",
@@ -73,6 +98,7 @@
   },
   {
    "name": "Minute numerals",
+   "of": "Minute track",
    "text": "Large upright pale numerals inside the track: 5, 10, 15 and on to 55. There is no 60.",
    "at": [
     62,
@@ -81,6 +107,7 @@
   },
   {
    "name": "Arrow",
+   "of": "Minute track",
    "text": "A pale triangle on a short stem at 12. It points up to the thick bar and its stem ends just above the inner circle.",
    "at": [
     100,
@@ -88,19 +115,20 @@
    ]
   },
   {
+   "name": "Hour markers",
+   "text": "Small upright pale numerals 1 to 12, just inside a thin circle.",
+   "at": [
+    100,
+    164.2
+   ]
+  },
+  {
    "name": "Hour circle",
+   "of": "Hour markers",
    "text": "A thin pale circle about half as wide as the dial opening.",
    "at": [
     121,
     161
-   ]
-  },
-  {
-   "name": "Hour numerals",
-   "text": "Small upright pale numerals 1 to 12, just inside the circle.",
-   "at": [
-    100,
-    164.2
    ]
   },
   {
@@ -128,20 +156,14 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A large crown at 3, almost a ball, with deep ribs and a flat round end. No guards and no buttons.",
-   "at": [
-    180,
-    140
-   ]
+   "name": "Date",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four long, straight-sided lugs of plain grey steel with square ends.",
-   "at": [
-    60,
-    66
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -153,6 +175,7 @@
   },
   {
    "name": "Rivets",
+   "of": "Band",
    "text": "Two large domed grey metal rivets side by side in each strap end, a little away from the case.",
    "at": [
     81.6,
@@ -218,6 +241,7 @@
   }
  },
  "story": "Bomber crews in the Second World War had to know the exact time to find their way. The German air ministry therefore ordered large observer's watches, and five firms made them: Lange, IWC, Wempe, Stowa and Laco, short for Lacher & Co in Pforzheim. Laco's movement came from its sister firm Durowe. The watches were set at the airbase from a time signal and had to be handed back after service. Two dials existed. The first, now called Type A, shows the hours 1 to 11 and a triangle with two dots. From 1941 the second, Type B, put the minutes outside in large numerals, because a navigator needs those most. The watch on this page has that second dial. Laco still sells watches in both styles. Most are smaller, but there is also a 55 mm copy.",
+ "note": "The drawing shows an original observer’s watch of the 1940s in grey steel, 55 mm wide, with the Type B dial. It is wound by hand and runs on the Durowe D5.",
  "lookalikes": [
   {
    "id": 195,
@@ -245,7 +269,9 @@
   "Laco Replika 55, a modern 55 mm copy with the Type A dial"
  ],
  "price": {
-  "range": "about €4,500 to €8,000",
+  "low": 4500,
+  "high": 8000,
+  "state": "auction",
   "covers": "Originals at auction. Antiquorum sold one for €4,810 in 2021. Phillips sold the drawn watch, almost unused, for 8,750 Swiss francs in 2019, converted at the rate in its own estimate.",
   "link": "https://catalog.antiquorum.swiss/en/lots/laco-ref-fl23883-beobachtungsuhr-flieger-lot-335-73",
   "date": "2026-12",

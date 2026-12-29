@@ -12,6 +12,10 @@
   "what": "ref. 1016",
   "when": "until about 1989"
  },
+ "real": {
+  "label": "ref. 1016",
+  "source": 2
+ },
  "summary": "A simple round steel watch with a black dial and a smooth, wide steel ring. White digits stand at 3, 6 and 9, with a triangle at 12. The hour hand has a disc near its tip. There is no date.",
  "identify": [
   "3, 6 and 9 on black with a smooth steel ring and no date.",
@@ -41,6 +45,14 @@
    "at": [
     48,
     62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3 without guards. No buttons.",
+   "at": [
+    181,
+    140
    ]
   },
   {
@@ -126,14 +138,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3 without guards. No buttons.",
-   "at": [
-    181,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet with three flat columns. The middle column is wider.",
    "at": [
@@ -210,7 +214,8 @@
    "src": 1
   }
  },
- "story": "Rolex introduced the Explorer in 1953, the year Edmund Hillary and Tenzing Norgay climbed Everest. Rolex had sponsored that expedition and gave it watches to wear and return for testing. The aim was a tool watch for mountaineers: steel, water resistant, with a black dial and large numerals that are easy to read. It has no date and no turning ring, which sets it apart from the dive watches of the same maker. The reference 1016, drawn here, was made until about 1989 with only small changes. Early ones have glossy dials with gold print, later ones matt dials with white print. Ian Fleming, who wrote the James Bond novels, wore a 1016. The Explorer II of 1971 added a 24-hour hand. The plain Explorer is still made, now in 36 and 40 mm.",
+ "story": "Rolex introduced the Explorer in 1953, the year Edmund Hillary and Tenzing Norgay climbed Everest. Rolex had sponsored that expedition and gave it watches to wear and return for testing. The aim was a tool watch for mountaineers: steel, water resistant, with a black dial and large numerals that are easy to read. It has no date and no turning ring, which sets it apart from the dive watches of the same maker. The reference 1016, drawn here, was made until about 1989 with only small changes. Ian Fleming, who wrote the James Bond novels, wore a 1016. The Explorer II of 1971 added a 24-hour hand. The plain Explorer is still made, now in 36 and 40 mm.",
+ "note": "The drawing shows the steel Explorer with a matt dial that was made until about 1989. It is automatic and runs on calibre 1560 or 1570. Early ones have a glossy dial with gold print.",
  "lookalikes": [
   {
    "id": 1,
@@ -234,7 +239,9 @@
   }
  ],
  "price": {
-  "range": "About €15,000–17,500",
+  "low": 15000,
+  "high": 17500,
+  "state": "used",
   "covers": "vintage ref. 1016, pre-owned. Asking prices run from about $12,500 to over $40,000. Converted from dollars (About $17,000–20,000) at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

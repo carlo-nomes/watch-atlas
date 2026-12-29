@@ -12,6 +12,10 @@
   "what": "ref. 1655",
   "when": "1971 to 1984"
  },
+ "real": {
+  "label": "ref. 1655",
+  "source": 2
+ },
  "summary": "A round steel watch with a black dial and a flat steel ring marked with 24 hours. A large orange arrow hand points to the ring. Many small cream blocks and white lines crowd the edge of the dial. The date at 3 sits under a raised lens.",
  "identify": [
   "The large orange arrow, the steel 24-hour ring and the crowded marks on a black dial.",
@@ -29,10 +33,18 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round brushed steel case, 39 mm, with four long lugs that narrow towards the band.",
+   "text": "Round brushed steel case, 39 mm.",
    "at": [
     53,
     60
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long lugs that narrow towards the band.",
+   "at": [
+    147,
+    62
    ]
   },
   {
@@ -45,6 +57,7 @@
   },
   {
    "name": "Crown guard",
+   "of": "Crown and buttons",
    "text": "Two pointed steel shoulders, one above and one below the crown.",
    "at": [
     177,
@@ -61,6 +74,7 @@
   },
   {
    "name": "24-hour scale",
+   "of": "Ring",
    "text": "Black even numbers from 2 to 24, with a black line between each pair. The lower numbers stand upright.",
    "at": [
     100,
@@ -77,18 +91,18 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black. Plain pale bars stand in for the lettering: three above the centre and two thin ones below. The small emblem under the triangle is left out.",
+   "text": "Matt black.",
    "at": [
     112,
     112
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "Cream triangle at 12 pointing down, wide bars at 6 and 9, and smaller blocks at the other hours. The date takes the place of 3.",
+   "name": "Lettering",
+   "text": "Plain pale bars stand in for the lettering: three above the centre and two thin ones below. The small emblem under the triangle is left out.",
    "at": [
-    56,
-    140
+    100,
+    123
    ]
   },
   {
@@ -100,6 +114,14 @@
    ]
   },
   {
+   "name": "Hour markers",
+   "text": "Cream triangle at 12 pointing down, wide bars at 6 and 9, and smaller blocks at the other hours. The date takes the place of 3.",
+   "at": [
+    56,
+    140
+   ]
+  },
+  {
    "name": "Hour hand",
    "text": "White stick with a blunt point. Its inner part is black, so it seems to float.",
    "at": [
@@ -108,19 +130,20 @@
    ]
   },
   {
+   "name": "Extra hand",
+   "of": "Hour hand",
+   "text": "Orange 24-hour hand with a large triangle filled with cream, and a thin tip that reaches the ring.",
+   "at": [
+    115,
+    165
+   ]
+  },
+  {
    "name": "Minute hand",
    "text": "Longer white stick, also with a black inner part.",
    "at": [
     128,
     118
-   ]
-  },
-  {
-   "name": "Extra hand",
-   "text": "Orange 24-hour hand with a large triangle filled with cream, and a thin tip that reaches the ring.",
-   "at": [
-    115,
-    165
    ]
   },
   {
@@ -221,7 +244,8 @@
    "src": 1
   }
  },
- "story": "The Explorer II came out in 1971 as a tool for cave explorers, who cannot tell day from night underground. A large orange hand goes around once in 24 hours and points to a fixed steel ring marked with 24 hours. On this first version, reference 1655, that hand is tied to the normal hour hand. It shows whether it is day or night, not a second time zone. That only came with the next reference in 1985. The 1655 was made until 1984. It is 39 mm wide, a little larger than the first Explorer, and has a plastic glass, which resists breaking better. Collectors know it as the Freccione, after its big arrow hand. It is also called the Steve McQueen, but according to Monochrome the actor never wore one.",
+ "story": "The Explorer II came out in 1971 as a tool for cave explorers, who cannot tell day from night underground. A large orange hand goes around once in 24 hours and points to a fixed steel ring marked with 24 hours. On this first version, reference 1655, that hand is tied to the normal hour hand. It shows whether it is day or night, not a second time zone. That only came with the next reference in 1985. It is 39 mm wide, a little larger than the first Explorer, and has a plastic glass, which resists breaking better. Collectors know it as the Freccione, after its big arrow hand. It is also called the Steve McQueen, but according to Monochrome the actor never wore one.",
+ "note": "The drawing shows the first Explorer II in steel, made from 1971 to 1984, with an orange 24-hour hand. It is automatic and runs on calibre 1575.",
  "lookalikes": [
   {
    "id": 10,
@@ -241,7 +265,9 @@
   }
  ],
  "price": {
-  "range": "€13,000–22,000",
+  "low": 13000,
+  "high": 22000,
+  "state": "auction",
   "covers": "Sotheby's estimate for a ref. 1655 in 2026. Fine examples have sold for more: 35,560 Swiss francs at Phillips in 2023 and 60,480 at Christie's in 2022. Converted from dollars ($15,000–25,000) at the ECB rate of 1 July 2026",
   "estimate": true,
   "date": "2026-12",

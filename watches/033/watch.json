@@ -12,6 +12,10 @@
   "what": "London version",
   "when": "1967"
  },
+ "real": {
+  "label": "the London version of 1967",
+  "source": 2
+ },
  "summary": "A tall yellow gold watch that looks as if it melted. The oval bulges at the left, is pinched on the right below the crown, and is pulled out to a tip at the lower right. The cream dial follows this shape, with black Roman numerals stretched to fit.",
  "identify": [
   "The bent, pinched outline is enough. No other well-known watch has it.",
@@ -37,10 +41,24 @@
   },
   {
    "name": "Case edge",
+   "of": "Case",
    "text": "A plain gold rim that follows every bend of the outline.",
    "at": [
     137,
     108
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged gold crown on the right, above the pinch, with a pointed blue stone in the end. No buttons.",
+   "at": [
+    156,
+    133
    ]
   },
   {
@@ -114,14 +132,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Small ridged gold crown on the right, above the pinch, with a pointed blue stone in the end. No buttons.",
-   "at": [
-    156,
-    133
-   ]
-  },
-  {
    "name": "Band",
    "text": "Brown leather strap with pale side stitching. The strap differs per example. The auction watch behind the sizes has an exotic-skin strap.",
    "at": [
@@ -187,6 +197,7 @@
   }
  },
  "story": "The Crash was created in 1967 at Cartier in London. According to the family of Jean-Jacques Cartier, who ran the London house, he worked it out together with the designer Rupert Emmerson. They took the long Cartier oval and bent it for the mood of the 1960s. Two popular stories say it copies a watch damaged in a car crash, or the melting clocks painted by Dalí. Auction houses treat both as doubtful and describe a deliberate design. Only a handful were made in the 1960s, each with a small hand-wound calibre 841. Cartier has returned to the shape in small numbers, for example 400 pieces made in Paris in 1991. London examples now sell for more than a million at auction.",
+ "note": "The drawing shows the London version of 1967 in yellow gold. It is wound by hand and runs on calibre 841.",
  "lookalikes": [
   {
    "id": 72,
@@ -202,7 +213,9 @@
   }
  ],
  "price": {
-  "range": "€150,000–1.7 million",
+  "low": 150000,
+  "high": 1700000,
+  "state": "auction",
   "covers": "auction; London model is the record",
   "estimate": false,
   "date": "2026-12",

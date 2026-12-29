@@ -12,6 +12,11 @@
   "what": "ref. 7928 type",
   "when": "1959 to about 1967"
  },
+ "real": {
+  "label": "ref. 7928",
+  "source": 3,
+  "probably": true
+ },
  "summary": "An old steel dive watch, shown with its age. The once darker turning ring has faded to blue-grey, and the glowing paint on the black dial has turned warm orange. The hands and the fine minute circle are gold-coloured. Two pointed guards stand beside the small crown. A well-kept one has a black ring and pale markers.",
  "identify": [
   "Round dots, disc hour hand and no date, with pointed guards and warm aged colours.",
@@ -29,10 +34,35 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round brushed steel case, 39 mm, with thick tapering lugs.",
+   "text": "Round brushed steel case, 39 mm.",
    "at": [
     57,
     62
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four thick, tapering lugs.",
+   "at": [
+    143,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged steel crown at 3, clear of the case. No buttons.",
+   "at": [
+    182,
+    140
+   ]
+  },
+  {
+   "name": "Crown guard",
+   "of": "Crown and buttons",
+   "text": "Two short pointed tips, one above and one below the crown. The maker shows this shape on watches of 1960 and 1961, and the rounded shape from 1964.",
+   "at": [
+    170,
+    118
    ]
   },
   {
@@ -45,6 +75,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Pale triangle at the zero point that points down, with an orange-aged dot.",
    "at": [
     100,
@@ -126,22 +157,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Small ridged steel crown at 3, clear of the case. No buttons.",
-   "at": [
-    182,
-    140
-   ]
-  },
-  {
-   "name": "Crown guard",
-   "text": "Two short pointed tips, one above and one below the crown. The maker shows this shape on watches of 1960 and 1961, and the rounded shape from 1964.",
-   "at": [
-    170,
-    118
-   ]
-  },
-  {
    "name": "Band",
    "text": "Three-row steel bracelet with short flat links and a slightly lighter middle row. The bracelet is riveted: a small round rivet head sits on its edge at every link. The heads show in the side and turned views. From the front they are too small to draw.",
    "at": [
@@ -216,7 +231,8 @@
    "src": 3
   }
  },
- "story": "Tudor’s first Submariner, reference 7922, came out in 1954 and was waterproof to 100 metres. Tudor is closely tied to Rolex: the early Submariners used cases, crowns and bracelets signed by Rolex. In 1956 the French Navy’s diving research group in Toulon received Tudor Submariners to test. Reference 7928 followed in 1959. It was 39 mm wide, rated to 200 metres, and the first with guards beside the crown: square at first, then pointed, then rounded from 1964. According to Tudor, the French Navy adopted it as soon as it was available, and its divers used every version. The watch drawn here has the pointed guards. From 1969 Tudor gave its dive watch square markers and a square-tipped hour hand of its own.",
+ "story": "Tudor’s first Submariner, reference 7922, came out in 1954 and was waterproof to 100 metres. Tudor is closely tied to Rolex: the early Submariners used cases, crowns and bracelets signed by Rolex. In 1956 the French Navy’s diving research group in Toulon received Tudor Submariners to test. Reference 7928 followed in 1959. It was 39 mm wide, rated to 200 metres, and the first with guards beside the crown: square at first, then pointed, then rounded from 1964. According to Tudor, the French Navy adopted it as soon as it was available, and its divers used every version. From 1969 Tudor gave its dive watch square markers and a square-tipped hour hand of its own.",
+ "note": "The drawing shows the steel model made from 1959 to about 1967, with pointed guards beside the crown and an aged dial. It is automatic and runs on calibre 390.",
  "lookalikes": [
   {
    "id": 1,
@@ -236,7 +252,9 @@
   }
  ],
  "price": {
-  "range": "€4,000–15,000",
+  "low": 4000,
+  "high": 15000,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

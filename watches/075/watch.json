@@ -12,6 +12,10 @@
   "what": "rose gold, engraved centre",
   "when": "1953 to the late 1960s"
  },
+ "real": {
+  "label": "ref. 2523",
+  "source": 7
+ },
  "summary": "A round rose gold world time watch with a crown on each side. The centre is gold with an engraved pattern. Around it runs a ring with 24 hours, half black and half silver, and a wide white ring with place names. It has large angular lugs and a dark brown strap.",
  "identify": [
   "Two large crowns, one on each side of a round gold case",
@@ -44,6 +48,23 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Two equal, large ribbed gold crowns, at 3 and at 9. One winds and sets the watch, the other turns the city ring. No buttons.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
+   "name": "Second crown",
+   "of": "Crown and buttons",
+   "text": "A crown at 9, the same size as the one at 3. This second crown is what gives the watch away.",
+   "at": [
+    24,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "No scale on the outside, only the smooth gold rim.",
    "at": [
@@ -57,15 +78,16 @@
    "at": null
   },
   {
-   "name": "City ring",
-   "text": "Wide white ring with place names in 24 time zones, turned with the dial. Drawn as three-letter codes instead of full names.",
+   "name": "Dial",
+   "text": "Gold centre with a round engraved pattern of crossing curves and a plain gold edge.",
    "at": [
-    132,
-    96
+    88,
+    160
    ]
   },
   {
    "name": "24-hour scale",
+   "of": "Dial",
    "text": "Narrow ring with 1 to 23 and gold dots for 12 and 24. The night half is black with white numbers, the day half silver with black ones.",
    "at": [
     135,
@@ -73,11 +95,12 @@
    ]
   },
   {
-   "name": "Dial",
-   "text": "Gold centre with a round engraved pattern of crossing curves and a plain gold edge.",
+   "name": "City ring",
+   "of": "Dial",
+   "text": "Wide white ring with place names in 24 time zones, turned with the dial. Drawn as three-letter codes instead of full names.",
    "at": [
-    88,
-    160
+    132,
+    96
    ]
   },
   {
@@ -89,8 +112,13 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
    "name": "Hour markers",
-   "text": "Raised gold XII, III, VI and IX, and thin gold bars at the other hours. No minute lines.",
+   "text": "Raised gold XII, III, VI and IX, and thin gold bars at the other hours.",
    "at": [
     100,
     168
@@ -118,30 +146,14 @@
    "at": null
   },
   {
-   "name": "Small dials",
-   "text": "None.",
-   "at": null
-  },
-  {
    "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Two equal, large ribbed gold crowns, at 3 and at 9. One winds and sets the watch, the other turns the city ring. No buttons.",
-   "at": [
-    176,
-    140
-   ]
-  },
-  {
-   "name": "Second crown",
-   "text": "A crown at 9, the same size as the one at 3. This second crown is what gives the watch away.",
-   "at": [
-    24,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -212,6 +224,7 @@
   }
  },
  "story": "Louis Cottier, an independent watchmaker in Geneva, patented a world time display in 1931. A ring of place names sits next to a ring of 24 hours that turns once a day, so you can read the time in every zone at once. Patek Philippe first used it on watches such as ref. 1415, where the names were engraved on the outer ring. Ref. 2523, launched in 1953, moved the names under the glass and added a second crown at 9 to turn them. At about 36 mm it was large for its time, with heavy faceted lugs. Phillips calls it a commercial failure, and estimates that only 29 to 36 were made, with engraved, blue enamel or painted map centres. Collectors now rank it among the most wanted Patek watches. A pink gold one with blue enamel sold for about 9 million US dollars in 2019, according to SJX.",
+ "note": "The drawing shows the rose gold version with an engraved gold centre, from a model made from 1953 to the late 1960s. It is wound by hand and runs on calibre 12-400 HU. Others have a blue enamel or painted map centre.",
  "lookalikes": [
   {
    "id": 60,
@@ -235,7 +248,9 @@
   }
  ],
  "price": {
-  "range": "€2.3–4.6 million",
+  "low": 2300000,
+  "high": 4600000,
+  "state": "auction",
   "covers": "pink gold watches with an engraved centre of the close ref. 2523/1, at auction in 2016 and 2020; a pink gold ref. 2523 with a blue enamel centre made about €8 million in 2019; converted from Hong Kong dollars, Swiss francs and dollars",
   "estimate": false,
   "date": "2026-12",

@@ -14,6 +14,10 @@
   "what": "ref. LCF001.02.J1.E10, yellow gold, white enamel",
   "when": ""
  },
+ "real": {
+  "label": "ref. LCF001.02.J1.E10",
+  "source": 1
+ },
  "summary": "A round yellow gold watch of 41 mm with soft, rounded forms, like a pebble. The white enamel dial carries very long, thin black Roman numerals. The dark hands look like slim spears. A small seconds dial at 6 has fine red marks. The tourbillon does not show from the front: only a line of pale text tells you it is there. The crown is a ribbed ball.",
  "identify": [
   "Very tall, thin Roman numerals on a plain white enamel dial.",
@@ -35,6 +39,16 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "Four slim gold lugs that grow out of the case in a smooth inward curve. Seen from the side, the tips curl like a small scroll.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A gold ball with many fine ribs, on a short neck. Its end is flattened.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A wide, smooth, rounded gold ring that slopes to the outside. It has no marks.",
    "at": null
@@ -50,13 +64,8 @@
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Tall, thin, black Roman numerals that all point outward from the centre, with IIII at 4. Each is about a third as long as the dial's radius. There is none at 6. The maker calls the colour slate grey, but they look black.",
-   "at": null
-  },
-  {
-   "name": "Cut numerals",
-   "text": "The small seconds dial covers part of V and VII, so their inner ends are missing on one side.",
+   "name": "Lettering",
+   "text": "The maker's name in black capitals above the centre, with GENEVE below. TOURBILLON DOUBLE SPIRAL in very pale letters below the centre. SWISS under the small dial.",
    "at": null
   },
   {
@@ -65,8 +74,14 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The maker's name in black capitals above the centre, with GENEVE below. TOURBILLON DOUBLE SPIRAL in very pale letters below the centre. SWISS under the small dial.",
+   "name": "Hour markers",
+   "text": "Tall, thin, black Roman numerals that all point outward from the centre, with IIII at 4. Each is about a third as long as the dial's radius. There is none at 6. The maker calls the colour slate grey, but they look black.",
+   "at": null
+  },
+  {
+   "name": "Cut numerals",
+   "of": "Hour markers",
+   "text": "The small seconds dial covers part of V and VII, so their inner ends are missing on one side.",
    "at": null
   },
   {
@@ -81,27 +96,35 @@
   },
   {
    "name": "Centre",
+   "of": "Minute hand",
    "text": "A dark round hub with a pale pin.",
    "at": null
   },
   {
-   "name": "Small seconds dial",
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at 6.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, at 6, for the seconds.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
    "text": "A slightly sunken white disc with a thin dark rim, about a third as wide as the main dial. Short red marks stand for the seconds, longer at every five. There are no numbers.",
    "at": null
   },
   {
    "name": "Small seconds hand",
+   "of": "Small dials",
    "text": "A thin dark needle with a short, thicker tail on a small round hub.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "A gold ball with many fine ribs, on a short neck. Its end is flattened.",
-   "at": null
-  },
-  {
-   "name": "Lugs",
-   "text": "Four slim gold lugs that grow out of the case in a smooth inward curve. Seen from the side, the tips curl like a small scroll.",
    "at": null
   },
   {
@@ -176,7 +199,8 @@
    "src": 3
   }
  },
- "story": "Laurent Ferrier worked at Patek Philippe for 37 years and led its technical side before he started his own brand. This was its first watch, shown in 2010. Galet is French for pebble, and the case has the rounded shape of a stone from a river. The movement has a tourbillon, a cage that turns the balance once a minute. Inside it are two balance springs that work in opposite directions, so that errors cancel out. Many brands would cut a hole in the dial to show this. Here the dial only names it, in letters so pale that you can miss them. The watch won the men's prize at the Geneva Grand Prix in the same year. It has since been made in white gold, pink gold, steel and with many dials. The maker still sells the yellow gold version with white enamel.",
+ "story": "Laurent Ferrier worked at Patek Philippe for 37 years and led its technical side before he started his own brand. This was its first watch, shown in 2010. Galet is French for pebble, and the case has the rounded shape of a stone from a river. The movement has a tourbillon, a cage that turns the balance once a minute. Inside it are two balance springs that work in opposite directions, so that errors cancel out. Many brands would cut a hole in the dial to show this. Here the dial only names it, in letters so pale that you can miss them. The watch won the men's prize at the Geneva Grand Prix in the same year. The maker still sells the yellow gold version with white enamel.",
+ "note": "The drawing shows the yellow gold version with a white enamel dial, 41 mm wide. It is wound by hand and runs on calibre LF 619.01, for 80 hours, with a tourbillon. It has also been made in white gold, pink gold and steel.",
  "lookalikes": [
   {
    "id": 102,
@@ -205,7 +229,9 @@
   "Laurent Ferrier Galet Classic Tourbillon in steel"
  ],
  "price": {
-  "range": "about €65,000 used to €190,000 new",
+  "low": 65000,
+  "high": 190000,
+  "state": "both",
   "covers": "The maker asks 180,000 Swiss francs for a new one. A pink gold one of 2011 sold for 63,500 Swiss francs at Phillips in March 2025. Converted at the rate on the Phillips page.",
   "estimate": true,
   "date": "2026-12",

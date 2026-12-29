@@ -14,6 +14,10 @@
   "what": "ref. 5131, steel and gold",
   "when": "1985 or later"
  },
+ "real": {
+  "label": "ref. 5131",
+  "source": 1
+ },
  "summary": "A slim steel watch with a gold ring that has twelve flat sides, one for each hour. The case under it repeats the shape. The round white dial carries black Roman numerals inside a circle of short gold bars. The straight gold hands have a narrow pale strip and short wide tails. The date is at 6 and the word Riviera stands above it in script. The bracelet has three rows, with gold blocks in every second middle link.",
  "identify": [
   "A brushed gold ring with twelve flat sides and no screws, on a steel case with the same twelve sides.",
@@ -35,13 +39,18 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A flat, brushed yellow gold ring with twelve sides. The sides are at the hours and the corners lie between them. Soft facets run in from the corners. There are no screws.",
+   "name": "Lugs",
+   "text": "Two steel lugs stand out at the top and two at the bottom, close to the case.",
    "at": null
   },
   {
-   "name": "Inner rim",
-   "text": "A thin polished steel rim between the gold ring and the glass.",
+   "name": "Crown and buttons",
+   "text": "A small gold crown at 3 with fine ribs and the emblem on its end. No pushers.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A flat, brushed yellow gold ring with twelve sides. The sides are at the hours and the corners lie between them. Soft facets run in from the corners. There are no screws.",
    "at": null
   },
   {
@@ -55,13 +64,20 @@
    "at": null
   },
   {
-   "name": "Hour bars",
-   "text": "Eleven short, shiny gold bars at the edge, each with a small pale glowing dot at the outer end. They can look dark in some light. None at 6, where the date is.",
+   "name": "Inner rim",
+   "of": "Dial",
+   "text": "A thin polished steel rim between the gold ring and the glass.",
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Black Roman numerals inside the bars, with their feet to the centre. The four is written IIII. There is none at 12 and 6.",
+   "name": "Lettering",
+   "text": "The maker name and GENEVE under the emblem. Riviera in thin script between the centre and 6. T SWISS MADE T follows the edge at the bottom.",
+   "at": null
+  },
+  {
+   "name": "Emblem",
+   "of": "Lettering",
+   "text": "The Greek letter phi in gold on a thin gold line, below the bar at 12.",
    "at": null
   },
   {
@@ -70,13 +86,20 @@
    "at": null
   },
   {
-   "name": "Emblem",
-   "text": "The Greek letter phi in gold on a thin gold line, below the bar at 12.",
+   "name": "Hour markers",
+   "text": "Short gold bars at the edge with black Roman numerals inside them.",
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The maker name and GENEVE under the emblem. Riviera in thin script between the centre and 6. T SWISS MADE T follows the edge at the bottom.",
+   "name": "Hour bars",
+   "of": "Hour markers",
+   "text": "Eleven short, shiny gold bars at the edge, each with a small pale glowing dot at the outer end. They can look dark in some light. None at 6, where the date is.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
+   "text": "Black Roman numerals inside the bars, with their feet to the centre. The four is written IIII. There is none at 12 and 6.",
    "at": null
   },
   {
@@ -105,18 +128,13 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A small gold crown at 3 with fine ribs and the emblem on its end. No pushers.",
-   "at": null
-  },
-  {
    "name": "Band",
    "text": "Three rows of links. The outer links are polished steel. The middle links are wide and brushed, and every second one is yellow gold. The first middle link at the case is steel. The band gets a little narrower.",
    "at": null
   },
   {
    "name": "Join",
-   "text": "Two steel lugs stand out at the top and at the bottom, close to the case, and hold the first links with a pin. They have the same width as the bracelet, so there is no gap.",
+   "text": "The lugs hold the first links with a pin. They have the same width as the bracelet, so there is no gap.",
    "at": null
   }
  ],
@@ -174,6 +192,7 @@
   }
  },
  "story": "In 1972 the Royal Oak had shown that a steel sports watch could be a luxury. A year later Baume & Mercier had its own answer: a steel watch with a built-in bracelet and a ring of twelve sides, one for each hour. The design is credited to Jean-Claude Gueit. In the years that followed it came in several sizes, in steel and with gold. According to one guide the name Riviera only appeared on the dial from 1981. In 1985 the ring became softer and the bracelet got three rows, as on the watch here. In 2004 a sportier type put four screws on the ring. Then the line stopped for a while. It came back in 2021, and in 2026 the Riviera 73 returned to the slim quartz watch of the beginning.",
+ "note": "The drawing shows a 34 mm watch of 1985 or later in steel with a yellow gold ring. It runs on a battery with a quartz movement. It was also made in steel only.",
  "lookalikes": [
   {
    "id": 166,
@@ -198,7 +217,9 @@
   "Baume & Mercier Riviera Baumatic"
  ],
  "price": {
-  "range": "about €550 to €750",
+  "low": 550,
+  "high": 750,
+  "state": "used",
   "covers": "Pre-owned. One dealer asked 650 and 800 US dollars for two watches with this reference. Both are sold out. Taken as euros roughly, not at an exact rate.",
   "estimate": true,
   "link": "https://thewatchpreserve.com/collections/vintage-watches/products/vintage-baume-mercier-riviera-5131",

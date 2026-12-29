@@ -15,6 +15,10 @@
   "what": "ref. 383.513, first series",
   "when": "about 1987"
  },
+ "real": {
+  "label": "ref. 383.513",
+  "source": 4
+ },
  "summary": "A small, light sports watch with a black case of steel coated in fibreglass and a black plastic turning ring. The case is taller than it is wide, with flat ends that cover the strap and a bulge that guards the steel crown. The ring has twelve raised blocks with white numbers from 5 to 55. The black dial has a red ring, round glowing dots and three larger, split markers at 12, 6 and 9. The date sits at 3 in a small white window with a black frame. The strap is black rubber.",
  "identify": [
   "Black case that is taller than wide, with flat hooded ends: the strap disappears under them and there are no lugs.",
@@ -47,11 +51,11 @@
    ]
   },
   {
-   "name": "Model name",
-   "text": "The lower end of the case carries the model name in raised letters. It is drawn as a plain raised bar.",
+   "name": "Crown and buttons",
+   "text": "A ridged steel crown at 3 that screws down, set between two black guards that are part of the case.",
    "at": [
-    100,
-    208
+    173,
+    140
    ]
   },
   {
@@ -72,7 +76,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black, with a red ring near the edge. The red ring carries a white dot for every minute and a white line at every hour.",
+   "text": "Black, with a red ring near the edge.",
    "at": [
     84,
     160
@@ -84,6 +88,23 @@
    "at": [
     100,
     158
+   ]
+  },
+  {
+   "name": "Model name",
+   "of": "Lettering",
+   "text": "The lower end of the case carries the model name in raised letters. It is drawn as a plain raised bar.",
+   "at": [
+    100,
+    208
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "The red ring carries a white dot for every minute and a white line at every hour.",
+   "at": [
+    113.2,
+    176.2
    ]
   },
   {
@@ -130,14 +151,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A ridged steel crown at 3 that screws down, set between two black guards that are part of the case.",
-   "at": [
-    173,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -219,6 +232,7 @@
   }
  },
  "story": "TAG bought Heuer in June 1985, and the Formula 1 of 1986 was the first new watch under the name TAG Heuer. Eddy Burgener designed it. The idea was a cheerful, tough sports watch at a low price: a steel inner case coated with fibreglass, a plastic ring, a quartz movement and a plastic strap that the buyer could cut to length. It came in two sizes, 28 and 34 mm, and in black, white, red, blue and pink, with green and yellow rings as well. A steel case and bracelet followed in 1987 and a stopwatch version in 1989. The fibreglass models stayed on sale until 1993 or 1994. The maker says the whole Formula 1 line has sold more than three million watches.",
+ "note": "The drawing shows an early 34 mm watch of about 1987 with a black case and ring and a black dial. It runs on a battery with a quartz movement. It was also made in 28 mm and in several colours.",
  "lookalikes": [
   {
    "id": 15,
@@ -243,7 +257,9 @@
   "Swatch Scuba 200"
  ],
  "price": {
-  "range": "€230–330",
+  "low": 230,
+  "high": 330,
+  "state": "used",
   "covers": "Three used watches of this reference offered on eBay in December 2026 for 263, 348 and 375 dollars, without shipping. Rough conversion to euros, not at a dated rate",
   "estimate": true,
   "date": "2026-12",

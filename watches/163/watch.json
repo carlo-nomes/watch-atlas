@@ -14,6 +14,10 @@
   "what": "ref. AT100.40.AC.SD.A, rose gold",
   "when": ""
  },
+ "real": {
+  "label": "ref. AT100.40.AC.SD.A",
+  "source": 2
+ },
  "summary": "A very large and very tall rose gold watch under a high sapphire dome. It has no normal dial. Four arms stand out from the middle and turn together above a dark blue sparkling floor with gold spokes. One arm carries a small open dial with blue hands, one a tourbillon, one a blue globe and one a round cut diamond. The case wall has large windows, so you can look in from the side. There is no crown: it is wound and set from the back.",
  "identify": [
   "Four arms in a cross that hold a small open dial, a tourbillon, a blue globe and a ball-shaped diamond.",
@@ -36,7 +40,8 @@
   },
   {
    "name": "Side windows",
-   "text": "Four large openings with rounded corners, one in each side of the wall: at 12, 3, 6 and 9. Each is filled with sapphire. On some photos the maker name stands in gold letters in the window at 6.",
+   "of": "Case",
+   "text": "Four large openings with rounded corners, one in each side of the wall: at 12, 3, 6 and 9. Each is filled with sapphire.",
    "at": null
   },
   {
@@ -45,68 +50,105 @@
    "at": null
   },
   {
-   "name": "Dome",
-   "text": "One high sapphire dome that covers the whole front and rises well above the gold rim.",
+   "name": "Crown and buttons",
+   "text": "None can be seen from the front or side. The back has two folding keys.",
    "at": null
   },
   {
-   "name": "Rim",
+   "name": "Ring",
    "text": "A narrow polished rose gold ring at the foot of the dome, without marks or screws.",
    "at": null
   },
   {
+   "name": "Glass",
+   "text": "One high sapphire dome that covers the whole front and rises well above the gold rim.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "No normal dial. Four arms turn together above a dark blue floor.",
+   "at": null
+  },
+  {
+   "name": "Arms",
+   "of": "Dial",
+   "text": "Four arms at right angles. Dial and tourbillon stand opposite each other, and so do globe and diamond. The whole cross turns once in 20 minutes, so its position on photos differs.",
+   "at": null
+  },
+  {
+   "name": "Tourbillon",
+   "of": "Dial",
+   "text": "A round cage of thin steel arms with a gold-coloured balance and red jewels, on the arm opposite the time dial. It turns on itself and also tips over around its arm.",
+   "at": null
+  },
+  {
+   "name": "Centre",
+   "of": "Dial",
+   "text": "A round grey metal base with visible gears and screws. Above it stands the cross-shaped carrier with a round silver-coloured cap.",
+   "at": null
+  },
+  {
    "name": "Floor",
+   "of": "Dial",
    "text": "A flat dark blue disc, almost black, with many tiny sparkles. It is made of aventurine, a glittering glass.",
    "at": null
   },
   {
    "name": "Spokes",
+   "of": "Dial",
    "text": "About twelve thin rose gold spokes run from a gold ring in the middle to the edge and divide the floor into wedges.",
    "at": null
   },
   {
-   "name": "Centre",
-   "text": "A round grey metal base with visible gears and screws. Above it stands the cross-shaped carrier with a round silver-coloured cap.",
-   "at": null
-  },
-  {
-   "name": "Arms",
-   "text": "Four arms at right angles. Dial and tourbillon stand opposite each other, and so do globe and diamond. The whole cross turns once in 20 minutes, so its position on photos differs.",
-   "at": null
-  },
-  {
-   "name": "Time dial",
-   "text": "An open silver-coloured ring, about 40 percent as wide as the floor. Thin bars join its outer and inner edge at the hours. Gears and red jewels show through the middle. It stays upright while the arm turns.",
-   "at": null
-  },
-  {
-   "name": "Numerals",
-   "text": "Black Roman XII, III, VI and IX, set in the ring. XII and VI are both upright. III and IX lie on their side with their feet to the centre.",
-   "at": null
-  },
-  {
-   "name": "Hands",
-   "text": "Two blue hands on the small dial. They widen towards the end and finish in a point. The minute hand reaches the outer edge of the small ring, the hour hand its inner edge.",
-   "at": null
-  },
-  {
-   "name": "Tourbillon",
-   "text": "A round cage of thin steel arms with a gold-coloured balance and red jewels, on the arm opposite the time dial. It turns on itself and also tips over around its arm.",
-   "at": null
-  },
-  {
    "name": "Globe",
+   "of": "Dial",
    "text": "A shiny blue ball with silver-coloured continents, about half as wide as the time dial.",
    "at": null
   },
   {
    "name": "Diamond",
+   "of": "Dial",
    "text": "A clear ball-shaped diamond of one carat with 288 facets, on the arm opposite the globe. It is a little more than half as wide as the globe.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "None can be seen from the front or side. The back has two folding keys.",
+   "name": "Lettering",
+   "text": "On some photos the maker name stands in gold letters in the side window at 6.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "None. The small time dial marks only the hours.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Roman XII, III, VI and IX, set in the ring of the small time dial. Plain bars mark the other hours. XII and VI are both upright. III and IX lie on their side with their feet to the centre.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A blue hand on the small time dial. It widens towards the end and finishes in a point. It reaches the inner edge of the small ring.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, longer. It reaches the outer edge of the small ring.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None. The turning globe takes its place.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, for the time, on one of the four arms. An open silver-coloured ring, about 40 percent as wide as the floor. Thin bars join its outer and inner edge at the hours. Gears and red jewels show through the middle. It stays upright while the arm turns.",
    "at": null
   },
   {
@@ -181,6 +223,7 @@
   }
  },
  "story": "Jacob Arabo is best known as a jeweller. For this watch he worked with Luca Soprana, whose workshop Studio 7h38 designed the movement. It was shown at the Basel fair of 2014. Most movements lie flat. This one stands upright: the spring barrel is at the bottom, and a carrier with four arms turns above it once every 20 minutes. The tourbillon cage also turns once a minute, and its arm once every five minutes. A set of gears keeps the little dial upright all the way round, so XII is always at the top. The diamond is more than decoration, because it balances the globe across from it. The price in 2015 was 540,000 Swiss francs. Many versions followed, among them one with a roulette wheel and one whose carrier turns in a single minute.",
+ "note": "The drawing shows the rose gold version of 50 mm with a dark blue base, on a black alligator strap. It is wound by hand and runs for 60 hours. There are also 47 mm and diamond-set versions.",
  "lookalikes": [
   {
    "id": 68,
@@ -201,7 +244,9 @@
   "Jacob & Co. Astronomia Casino"
  ],
  "price": {
-  "range": "about €500,000 to €600,000",
+  "low": 500000,
+  "high": 600000,
+  "state": "new",
   "covers": "New. List prices from different years: 540,000 Swiss francs in 2015 (aBlogtoWatch) and 660,000 US dollars later (The Watch Pages). Taken as euros roughly, not at an exact rate. No sale of a used one was checked.",
   "estimate": true,
   "link": "https://www.thewatchpages.com/watches/jacob-co-astronomia-tourbillon-at10040acsda/",

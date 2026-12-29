@@ -12,6 +12,10 @@
   "what": "40 years of Gagarin’s flight, 42 mm",
   "when": "2001 anniversary model"
  },
+ "real": {
+  "label": "the 2001 anniversary model",
+  "source": 1
+ },
  "summary": "A round matt steel stopwatch with a black dial and yellow bars. A black inner ring with the hours 1 to 12 is turned by a second crown at 10. Three small dials, bright red hands and a diamond-shaped date window stand out. The strap is black leather.",
  "identify": [
   "The date window stands on its corner.",
@@ -44,6 +48,23 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3 and round pushers at 2 and 4.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
+   "name": "Second crown",
+   "of": "Crown and buttons",
+   "text": "A smaller ridged crown at 10 that turns the inner ring.",
+   "at": [
+    30,
+    101
+   ]
+  },
+  {
    "name": "Ring",
    "text": "No outer scale. A black ring under the glass shows the hours 1 to 12, turned with the dial.",
    "at": [
@@ -58,7 +79,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black with a fine white track around the edge.",
+   "text": "Black.",
    "at": [
     78,
     172
@@ -70,6 +91,14 @@
    "at": [
     110,
     105
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A fine white track around the edge of the dial.",
+   "at": [
+    88,
+    194
    ]
   },
   {
@@ -105,14 +134,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Running seconds at 9 and a 30-minute counter at 3, both with a white circle and red hand. A 24-hour dial with a white hand is at 6.",
-   "at": [
-    71.5,
-    140
-   ]
-  },
-  {
    "name": "Date",
    "text": "A small square turned on its corner, between 4 and 5. White figures on black, inside a white double frame.",
    "at": [
@@ -121,19 +142,11 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3 and round pushers at 2 and 4.",
+   "name": "Small dials",
+   "text": "Running seconds at 9 and a 30-minute counter at 3, both with a white circle and red hand. A 24-hour dial with a white hand is at 6.",
    "at": [
-    181,
+    71.5,
     140
-   ]
-  },
-  {
-   "name": "Second crown",
-   "text": "A smaller ridged crown at 10 that turns the inner ring.",
-   "at": [
-    30,
-    101
    ]
   },
   {
@@ -209,6 +222,7 @@
   }
  },
  "story": "Sturmanskie means navigator's. The first watches with that name were made in Moscow, from about 1949 by some accounts and 1954 by others, only for the Soviet air force. They were not sold to the public. Yuri Gagarin got one when he finished flight school in 1957. It is said to have been on his wrist during the first human spaceflight in 1961, and it is now shown in the Museum of Cosmonautics in Moscow. Later the name was also used for pilot's stopwatches built on the Poljot 3133 movement. The watch drawn here is one of those: a 42 mm model made for forty years of Gagarin's flight, hand-wound, with a 24-hour dial and a turning hour ring under the glass. The early Sturmanskie looked very different.",
+ "note": "The drawing shows the 42 mm stopwatch of 2001, made for forty years of Gagarin’s flight. It is wound by hand and runs on the Poljot 31681.",
  "lookalikes": [
   {
    "id": 55,
@@ -224,7 +238,9 @@
   }
  ],
  "price": {
-  "range": "€200–800",
+  "low": 200,
+  "high": 800,
+  "state": "both",
   "covers": "modern version",
   "estimate": true,
   "date": "2026-12",

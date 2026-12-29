@@ -12,6 +12,10 @@
   "what": "naval type",
   "when": "1958 to 1959"
  },
+ "real": {
+  "label": "the naval Type XX",
+  "source": 6
+ },
  "summary": "A round steel pilot's stopwatch with a black dial and large cream numerals. Two small dials sit at 9 and 3, and the right one is clearly bigger. The crown is large and onion-shaped. The black leather strap leaves a visible gap to the case.",
  "identify": [
   "Black dial with two unequal small dials, the right one larger",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case, 38.4 mm, with four long slim lugs.",
+   "text": "Round steel case, 38.4 mm.",
    "at": [
     56,
     78
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long, slim lugs.",
+   "at": [
+    143,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged onion-shaped crown at 3. Two round pushers on thin necks point away from the centre at about 2 and 4.",
+   "at": [
+    181,
+    140
    ]
   },
   {
@@ -45,6 +65,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A small cream triangle at 12 on the ring. It points to the centre.",
    "at": [
     100,
@@ -129,14 +150,6 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Large ridged onion-shaped crown at 3. Two round pushers on thin necks point away from the centre at about 2 and 4.",
-   "at": [
-    181,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Plain black leather strap, about half as wide as the case.",
    "at": [
@@ -206,6 +219,7 @@
   }
  },
  "story": "In the 1950s the French air force wanted a wrist stopwatch for its pilots, known as the Type 20. Several makers built one. Breguet's version is the most sought after today. Its special function is the flyback: one press sets the stopwatch to zero and starts it again at once. According to Breguet, the air force ordered 1,100 pieces under a contract numbered 5101/54, delivered from 1955. The watch drawn here follows the 500 made for French naval aviation and delivered in January 1960. They have a signed dial and a larger counter that runs to 15 minutes. About 4,000 first-generation watches were made until 1970, some for civilian buyers.",
+ "note": "The drawing shows the steel naval type of 1958 to 1959, with a large counter that runs to 15 minutes. It is wound by hand and runs on the Valjoux 222.",
  "lookalikes": [
   {
    "id": 42,
@@ -233,7 +247,9 @@
   }
  ],
  "price": {
-  "range": "€20,000–35,000",
+  "low": 20000,
+  "high": 35000,
+  "state": "auction",
   "covers": "vintage first-generation watch with the 15-minute counter, from auction estimates and results of 2016 to 2023",
   "estimate": true,
   "date": "2026-12",

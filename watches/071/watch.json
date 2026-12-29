@@ -12,6 +12,10 @@
   "what": "rose gold, engraved dial",
   "when": "2000 to about 2021"
  },
+ "real": {
+  "label": "the engraved rose gold version",
+  "source": 5
+ },
  "summary": "A small, round dress watch in rose gold on a brown crocodile strap. The dial is silver-white, with a disc of curved engraved lines in the middle and a fine minute track at the edge of the dial. Applied rose gold numerals stand at 12, 3 and 9, with slim wedges between them. A small seconds dial at 6 cuts into the engraved centre.",
  "identify": [
   "Engraved centre disc on a plain silver-white dial, with a fine railway minute track at the edge",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One broad ribbed gold crown at 3, without a mark. No buttons.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "None. Only the smooth, wide and rounded gold rim around the glass.",
    "at": [
@@ -68,19 +80,19 @@
    ]
   },
   {
-   "name": "Minute track",
-   "text": "Two thin black circles with short lines between them, like a railway track. It runs at the edge of the dial, outside the markers. Thicker line at every hour.",
-   "at": [
-    54,
-    110
-   ]
-  },
-  {
    "name": "Lettering",
    "text": "A framed plate under 12 holds the maker’s name, here a plain bar. A thin curved bar below the seconds dial stands in for small print.",
    "at": [
     100,
     121
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Two thin black circles with short lines between them, like a railway track. It runs at the edge of the dial, outside the markers. Thicker line at every hour.",
+   "at": [
+    54,
+    110
    ]
   },
   {
@@ -109,18 +121,10 @@
   },
   {
    "name": "Seconds hand",
-   "text": "Not in the centre. A thin gold pointer with a small ring on its tail turns on the small dial at 6.",
+   "text": "None from the centre. A thin gold pointer with a small ring on its tail turns on the small dial at 6.",
    "at": [
     94,
     176
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "One at 6 for the seconds, quite large. White, with fine rings in the middle and short black lines. It overlaps the lower part of the engraved disc.",
-   "at": [
-    114,
-    177
    ]
   },
   {
@@ -129,11 +133,11 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One broad ribbed gold crown at 3, without a mark. No buttons.",
+   "name": "Small dials",
+   "text": "One at 6 for the seconds, quite large. White, with fine rings in the middle and short black lines. It overlaps the lower part of the engraved disc.",
    "at": [
-    176,
-    140
+    114,
+    177
    ]
   },
   {
@@ -204,6 +208,7 @@
   }
  },
  "story": "Philippe Dufour is an independent watchmaker in the Vallée de Joux in Switzerland. He worked for large makers and then spent about twenty years building chiming watches and the Duality under his own name. In 2000 he showed the Simplicity at the Basel fair: a watch with only hours, minutes and small seconds, in 34 or 37 mm. According to Phillips he planned 100 pieces, but demand pushed the number to just over 200, made over more than twenty years. Dufour has said he first had buyers in Japan in mind. The watch is known for its finishing. Quill & Pad describes bridge edges bevelled by hand, broad stripes and black-polished screws, all visible through the back. Phillips calls that finishing a benchmark for the industry.",
+ "note": "The drawing shows the rose gold version with an engraved silver-coloured dial, from a model made from 2000 to about 2021. It is wound by hand and runs for about 52 hours. It was also made in white gold and platinum.",
  "lookalikes": [
   {
    "id": 9,
@@ -231,7 +236,9 @@
   }
  ],
  "price": {
-  "range": "€650,000–2.1 million",
+  "low": 650000,
+  "high": 2100000,
+  "state": "auction",
   "covers": "37 mm watches at auction, 2024 to 2026: the drawn rose gold version at the low end, white gold and platinum higher; converted from dollars and Swiss francs",
   "estimate": false,
   "date": "2026-12",

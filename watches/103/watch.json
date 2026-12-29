@@ -13,6 +13,10 @@
   "what": "ref. 16622",
   "when": "about 1999"
  },
+ "real": {
+  "label": "ref. 16622",
+  "source": 2
+ },
  "summary": "A round steel sports watch of 40 mm in which almost everything is silver-grey. The wide ring is matt grey platinum with broad, raised, shiny numerals from 10 to 50 and a large raised triangle at 12. The dial is pale grey platinum with white dots, a triangle at 12 and bars at 6 and 9. The date at 3 sits under a magnifier. The only colour is red: a thin seconds hand and one line of lettering. The steel bracelet has three rows with a shiny row in the middle.",
  "identify": [
   "A matt grey ring with broad, raised, polished numerals 10, 20, 30, 40 and 50 that stand up from the surface, where a dive watch has a flat black ring.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A ridged steel crown at 3 that screws down, about a third of the case radius across. Two rounded shoulders of the case protect it. No buttons.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide platinum ring that turns in both directions. Its face is sandblasted to a matt pale grey. Its edge has 60 rounded scallops for grip, one for every minute.",
    "at": [
@@ -54,6 +66,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A wide raised triangle at 12, polished and pointing towards the dial.",
    "at": [
     100,
@@ -62,6 +75,7 @@
   },
   {
    "name": "Ring numerals",
+   "of": "Ring",
    "text": "Broad, square, raised numerals 10, 20, 30, 40 and 50, polished, with their tops towards the edge, so the 30 stands upside down. Raised bars mark 5, 15, 25, 35, 45 and 55. Short raised lines mark the minutes 2 to 4, 6 to 8 and 12 to 14. The triangle and the 10 take the place of the lines beside them.",
    "at": [
     156,
@@ -144,14 +158,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A ridged steel crown at 3 that screws down, about a third of the case radius across. Two rounded shoulders of the case protect it. No buttons.",
-   "at": [
-    181,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -237,6 +243,7 @@
   }
  },
  "story": "Rolex first used the name Yacht-Master in 1992, on a sports watch in yellow gold. In 1999 it added this version in steel and platinum, a pairing the maker calls Rolesium. The case and bracelet are steel. The ring is solid platinum, sandblasted to a matt grey, with numerals that stand up from the surface and are polished to a shine. It turns in both directions. The dial is platinum too, with a fine grainy surface. A red seconds hand and the red model name are the only colour on the watch. Inside is the automatic calibre 3135 with a date. Smaller versions of 35 mm and 29 mm came out at the same time. In 2012 the reference 116622 took its place.",
+ "note": "The drawing shows the steel watch of about 1999 with a platinum ring and dial. It is automatic and runs on calibre 3135.",
  "lookalikes": [
   {
    "id": 38,
@@ -261,7 +268,9 @@
   "Rolex Submariner Date 16610"
  ],
  "price": {
-  "range": "€8,900–10,600",
+  "low": 8900,
+  "high": 10600,
+  "state": "used",
   "covers": "three used ref. 16622 at Bob’s Watches, listed at 9,495, 10,295 and 11,295 dollars. Converted at the ECB rate of 24 December 2026, 1.0695 dollars per euro",
   "estimate": true,
   "date": "2026-12",

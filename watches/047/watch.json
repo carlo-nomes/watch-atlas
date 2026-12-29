@@ -12,6 +12,10 @@
   "what": "modern quartz model",
   "when": "modern version"
  },
+ "real": {
+  "label": "the modern quartz model",
+  "source": 2
+ },
  "summary": "A gold-coloured watch shaped like a shield lying on its side. The point is on the left and the tall side is on the right. The black dial has gold dots on thin lines and a zigzag across the middle. Stepped metal lugs lead to a strap that is half gold, half black.",
  "identify": [
   "Shield shape with its point to the left. Hardly any other watch has it.",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One small ridged gold-coloured crown at 3, on the bend of the tall side. No pushers.",
+   "at": [
+    165,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "None. The gold-coloured case edge is wide and smooth, broadest at the right, where a darker sloped face runs along the side.",
    "at": null
@@ -62,6 +74,15 @@
    ]
   },
   {
+   "name": "Zigzag line",
+   "of": "Dial",
+   "text": "Fine gold zigzag from left to right through the centre. It looks like an electric pulse and joins the lines at 9 and 3.",
+   "at": [
+    116,
+    141
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "One long, thin, dull gold bar between the 12 and the centre stands for the maker name.",
    "at": [
@@ -70,12 +91,9 @@
    ]
   },
   {
-   "name": "Zigzag line",
-   "text": "Fine gold zigzag from left to right through the centre. It looks like an electric pulse and joins the lines at 9 and 3.",
-   "at": [
-    116,
-    141
-   ]
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -118,14 +136,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One small ridged gold-coloured crown at 3, on the bend of the tall side. No pushers.",
-   "at": [
-    165,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -199,7 +209,8 @@
    "src": 1
   }
  },
- "story": "Hamilton released the Ventura in 1957. According to Chronos it was the first wristwatch in the world to run on a battery, which is why it is in the collection of firsts. Its calibre 500 took its power from a small mercury cell but still ticked with a balance, much like a mechanical watch. The industrial designer Richard Arbib gave it a case like a shield, far from the usual round shape, with the crown worked into the outline. Elvis Presley wore a Ventura in the film Blue Hawaii in 1961 and kept wearing it in public and in private. That is its screen link. Hamilton still builds on it with Elvis editions. The Ventura drawn here is the modern quartz model in gold-coloured steel.",
+ "story": "Hamilton released the Ventura in 1957. According to Chronos it was the first wristwatch in the world to run on a battery, which is why it is in the collection of firsts. Its calibre 500 took its power from a small mercury cell but still ticked with a balance, much like a mechanical watch. The industrial designer Richard Arbib gave it a case like a shield, far from the usual round shape, with the crown worked into the outline. Elvis Presley wore a Ventura in the film Blue Hawaii in 1961 and kept wearing it in public and in private. That is its screen link. Hamilton still builds on it with Elvis editions.",
+ "note": "The drawing shows the modern model in gold-coloured steel, on a two-tone strap. It runs on a battery with quartz calibre F05.111.",
  "lookalikes": [
   {
    "id": 33,
@@ -211,7 +222,9 @@
   }
  ],
  "price": {
-  "range": "€900–1,500",
+  "low": 900,
+  "high": 1500,
+  "state": "new",
   "covers": "new",
   "estimate": true,
   "date": "2026-12",

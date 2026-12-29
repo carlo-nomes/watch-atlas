@@ -15,6 +15,10 @@
   "what": "ref. 1158 CHN, first version",
   "when": "1970"
  },
+ "real": {
+  "label": "ref. 1158 CHN",
+  "source": 1
+ },
  "summary": "A solid gold stopwatch watch of 38 mm. The case is a broad barrel whose sides run into the lugs in one curve, with a wide polished ring on top. The champagne dial has two large black small dials, at 9 and 3, and a date at 6 on a black disc. The crown sits on the left, the two fluted buttons on the right. The woven gold bracelet starts in a straight notch in the case.",
  "identify": [
   "Gold all over, with two black small dials on a champagne dial.",
@@ -47,6 +51,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A ridged gold crown on the left, at 9. The two pushers at 2 and 4 have fluted round heads.",
+   "at": [
+    21.5,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide, round, smooth ring of polished gold around the glass. It does not turn.",
    "at": [
@@ -63,16 +75,8 @@
    ]
   },
   {
-   "name": "Speed scale",
-   "text": "A sloped gold ring under the glass with black upright figures from 60 at the top round to 500, and the word TACHY. Time a kilometre or a mile and the stopwatch hand points at the speed.",
-   "at": [
-    50.5,
-    107
-   ]
-  },
-  {
    "name": "Dial",
-   "text": "Champagne colour with fine upright brushing. A track in fifths of a second runs along the edge.",
+   "text": "Champagne colour with fine upright brushing.",
    "at": [
     79,
     186
@@ -84,6 +88,23 @@
    "at": [
     108,
     116.5
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A black track in fifths of a second runs along the edge of the dial.",
+   "at": [
+    86,
+    88
+   ]
+  },
+  {
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "A sloped gold ring under the glass with black upright figures from 60 at the top round to 500, and the word TACHY. Time a kilometre or a mile and the stopwatch hand points at the speed.",
+   "at": [
+    50.5,
+    107
    ]
   },
   {
@@ -119,14 +140,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Two black discs with fine rings and gold print. At 9 a counter for 12 hours with all numerals, at 3 one for 30 minutes with 10, 20 and 30.",
-   "at": [
-    130.6,
-    151
-   ]
-  },
-  {
    "name": "Date",
    "text": "At 6, in a gold frame with a wide black slope. The figure is white on black, here 15. The second version has black figures on a white disc.",
    "at": [
@@ -135,11 +148,11 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "A ridged gold crown on the left, at 9. The two pushers at 2 and 4 have fluted round heads.",
+   "name": "Small dials",
+   "text": "Two black discs with fine rings and gold print. At 9 a counter for 12 hours with all numerals, at 3 one for 30 minutes with 10, 20 and 30.",
    "at": [
-    21.5,
-    140
+    130.6,
+    151
    ]
   },
   {
@@ -221,6 +234,7 @@
   }
  },
  "story": "In 1969 Heuer and its partners brought out one of the first automatic stopwatch movements. The crown was only needed to set the time, and Heuer put it on the left, where it set the new watches apart. The solid gold Carrera 1158 CHN followed in 1970, the year the company went to the stock exchange. In 1971 Heuer became a partner of the Ferrari racing team, and its drivers received a gold Carrera. Niki Lauda, Clay Regazzoni, Jacky Ickx and Mario Andretti were among them, and collectors now speak of the Ferrari Carrera. CHN is the version with a champagne dial and black small dials. The 1158 was always the dearest Heuer range. A price of 1,700 dollars is known for early 1978, without the bracelet.",
+ "note": "The drawing shows the first version of 1970 in yellow gold, with a champagne dial and two black small dials, on a woven gold bracelet. It is automatic and runs on calibre 12.",
  "lookalikes": [
   {
    "id": 22,
@@ -245,7 +259,9 @@
   "TAG Heuer Carrera 1158 CHN re-edition"
  ],
  "price": {
-  "range": "€32,000–57,000",
+  "low": 32000,
+  "high": 57000,
+  "state": "used",
   "covers": "First and later watches: 30,000 Swiss francs (Phillips, 2019) on leather, 52,500 francs (Antiquorum, 2018) on the gold bracelet, and a dealer price of 34,500 euros. Francs converted at the ECB rate of December 2026",
   "estimate": true,
   "date": "2026-12",

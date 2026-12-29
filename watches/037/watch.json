@@ -12,6 +12,10 @@
   "what": "eight-sided first type",
   "when": "from 1926"
  },
+ "real": {
+  "label": "the eight-sided type of 1926",
+  "source": 4
+ },
  "summary": "An early gold wristwatch with an eight-sided case that is taller than it is wide. A round ring with fine ridges frames a white dial with black Roman numerals. The hands are thin and blue, and the seconds have their own small dial at 6. Wire loops hold a black strap.",
  "identify": [
   "Eight-sided case, round ridged ring, large crown and wire loops.",
@@ -33,6 +37,19 @@
    "at": [
     57,
     196
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. Thin wire loops hold the strap.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large round ridged crown at 3 in a yellower gold, on a short neck. No guards or buttons.",
+   "at": [
+    185,
+    140
    ]
   },
   {
@@ -98,7 +115,7 @@
   },
   {
    "name": "Seconds hand",
-   "text": "Not in the centre. A small black hand with a round counterweight turns on the small dial.",
+   "text": "None from the centre. A small black hand with a round counterweight turns on the small dial.",
    "at": [
     96,
     180
@@ -115,14 +132,6 @@
    "at": [
     110,
     166
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large round ridged crown at 3 in a yellower gold, on a short neck. No guards or buttons.",
-   "at": [
-    185,
-    140
    ]
   },
   {
@@ -189,6 +198,7 @@
   }
  },
  "story": "Rolex brought out the Oyster in 1926. The ring on the front, the back and the crown all screw down onto the case, which keeps out water and dust. It is often called the first waterproof wristwatch, and it was named after the shellfish. The first Oysters came in two shapes, eight-sided and cushion. The eight-sided one was dropped after a few years. On 21 October 1927 the swimmer Mercedes Gleitze carried a gold Oyster around her neck during a Channel swim. She was pulled from the cold water after more than ten hours without reaching the shore, but the watch had stayed dry. A month later Rolex used the story in an advertisement on the front page of the Daily Mail. Which watch she wore is not fully certain. In 2025 Sotheby’s offered an eight-sided gold Oyster engraved with her name and that date.",
+ "note": "The drawing shows the first eight-sided Oyster in rose gold, made from 1926 for a few years. It is wound by hand and runs on calibre 10 1/2. The other first shape was a cushion.",
  "lookalikes": [
   {
    "id": 4,
@@ -204,7 +214,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–10,000",
+  "low": 5000,
+  "high": 10000,
+  "state": "used",
   "covers": "gold eight-sided originals from the 1920s, based on a dealer price of 2019 and an auction result of 2026",
   "estimate": true,
   "date": "2026-12",

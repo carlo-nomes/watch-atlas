@@ -12,6 +12,10 @@
   "what": "steel, silver dial",
   "when": "late 1930s"
  },
+ "real": {
+  "label": "the late 1930s type",
+  "source": 1
+ },
  "summary": "A round steel stopwatch watch from the 1930s with a stepped ring and curved lugs. The two-tone silver dial has black numerals, two small dials side by side, and thin blue and red scales around the edge. The hands are blued steel leaves.",
  "identify": [
   "Glance: two small dials at 3 and 9, stepped steel ring, blue and red scales, leaf hands.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, steel, of medium size for today, with polished surfaces. Four curved lugs narrow towards the tips.",
+   "text": "Round, steel, of medium size for today, with polished surfaces.",
    "at": [
     57,
     215
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four curved lugs that narrow towards the tips.",
+   "at": [
+    146,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3. Rectangular pushers at 2 and 4, on short necks. Other versions have mushroom pushers.",
+   "at": [
+    178,
+    138
    ]
   },
   {
@@ -57,7 +77,24 @@
    ]
   },
   {
+   "name": "Lettering",
+   "text": "A plain dark bar under 12 stands in for the brand name.",
+   "at": [
+    100,
+    111
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short black lines around the cream centre, thicker at the hours, with finer lines between them.",
+   "at": [
+    88,
+    187
+   ]
+  },
+  {
    "name": "Speed scale",
+   "of": "Minute track",
    "text": "Thin blue tachymeter scale in the outer band, from 400 down to 60.",
    "at": [
     100,
@@ -66,6 +103,7 @@
   },
   {
    "name": "Distance scale",
+   "of": "Minute track",
    "text": "Thin red telemeter scale at the very edge, numbered 2 to 20.",
    "at": [
     100,
@@ -78,14 +116,6 @@
    "at": [
     80,
     106
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "A plain dark bar under 12 stands in for the brand name.",
-   "at": [
-    100,
-    111
    ]
   },
   {
@@ -123,14 +153,6 @@
    "at": [
     75,
     140
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3. Rectangular pushers at 2 and 4, on short necks. Other versions have mushroom pushers.",
-   "at": [
-    178,
-    138
    ]
   },
   {
@@ -208,6 +230,7 @@
   }
  },
  "story": "13ZN is the name of a movement, the stopwatch mechanism that Longines made and sold from 1936 to 1951. Watches that carry it are known by that name. It is famous for the flyback: one press sends the running stopwatch hand back to zero without stopping it first. Longines filed the patent in 1935 and it was registered in 1936. Pilots liked it for timing one leg of a flight after another. Wikipedia dates the first Longines flyback to 1934, so the 13ZN was not the very first, but it is the movement that made the function widely used. It went into many different cases and dials, which is why two 13ZN watches seldom look alike. Collectors count these early Longines stopwatch watches among the most beautiful of their time. Fakes and assembled examples are common.",
+ "note": "The drawing shows a typical steel example of the late 1930s with a silver dial. It is wound by hand and runs on calibre 13ZN.",
  "lookalikes": [
   {
    "id": 28,
@@ -231,7 +254,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–40,000",
+  "low": 5000,
+  "high": 40000,
+  "state": "used",
   "covers": "vintage steel examples at auction and at dealers; the drawn one sold for €5,280 at Van Ham",
   "estimate": true,
   "date": "2026-12",

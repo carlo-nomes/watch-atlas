@@ -14,6 +14,10 @@
   "what": "ref. 44009, yellow gold",
   "when": ""
  },
+ "real": {
+  "label": "ref. 44009",
+  "source": 1
+ },
  "summary": "A very long, narrow gold rectangle that bends along the wrist. The crown is not at the side but at the top, between the two upper lugs. A tall silver dial carries curly applied gold numerals, squeezed close together at the sides, and a black track like a railway line. Two short gold hands turn above a small rectangular seconds dial. Wide plain gold bars close the case above and below the dial.",
  "identify": [
   "The crown stands at 12, between the upper lugs. Both long sides are bare.",
@@ -36,17 +40,29 @@
   },
   {
    "name": "Long sides",
+   "of": "Case",
    "text": "Two rounded gold bars run the full length without a break and end as the lugs. Seen from the front they are widest in the middle and bend inwards at the tips.",
    "at": null
   },
   {
    "name": "Cross bars",
+   "of": "Case",
    "text": "A plain flat gold bar above the dial and one below it, each about as high as a tenth of the case.",
    "at": null
   },
   {
    "name": "Lugs",
    "text": "Four short lugs with rounded outer corners, the ends of the long sides. Between them is an open gap.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A flat gold crown with fine ribs at 12, in the gap between the upper lugs. From the front only its upper half shows.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "None.",
    "at": null
   },
   {
@@ -60,18 +76,18 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "The maker name in black capitals across the upper part, just above 10 and 2.",
+   "at": null
+  },
+  {
    "name": "Minute track",
    "text": "A double black line that follows the edge of the dial, divided by thin strokes like a railway line. Thicker black strokes mark each five minutes. In the corners the strokes lean.",
    "at": null
   },
   {
-   "name": "Numerals",
+   "name": "Hour markers",
    "text": "Twelve applied gold numerals in a curly style, all upright. 12, 1, 11, 5, 6 and 7 are large. 2, 3, 4, 8, 9 and 10 are smaller and close to the sides.",
-   "at": null
-  },
-  {
-   "name": "Lettering",
-   "text": "The maker name in black capitals across the upper part, just above 10 and 2.",
    "at": null
   },
   {
@@ -85,18 +101,18 @@
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "A small rectangle between the middle and 6 with a double black outline, divided by twelve strokes. It has no numerals.",
-   "at": null
-  },
-  {
    "name": "Seconds hand",
-   "text": "A very short dark blue needle on a round blue hub.",
+   "text": "None from the centre. A very short dark blue needle on a round blue hub runs in the small dial.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A flat gold crown with fine ribs at 12, in the gap between the upper lugs. From the front only its upper half shows.",
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, for the seconds. It is a small rectangle between the middle and 6 with a double black outline, divided by twelve strokes. It has no numerals.",
    "at": null
   },
   {
@@ -166,6 +182,7 @@
   }
  },
  "story": "A straight movement does not fit well in a curved case. Movado solved this by bending the movement itself. The middle plate lies flat and both ends slope down, so the parts follow the wrist. A Swiss patent for it is dated 7 June 1912. The stem comes out at the end of the case, so the crown sits at 12. The balance could be large, because it has its own sloping end under the dial. Christie's, Bonhams and Sotheby's all say that only about 1,500 were made. Dials vary a great deal, from curly gold numerals to outlined ones. One white gold Polyplan belonged to the artist Arman and was later sold by Monaco Legend.",
+ "note": "The drawing shows a yellow gold watch with a silver dial, 22 by 55 mm, on a brown leather strap. It is wound by hand and runs on calibre 400.",
  "lookalikes": [
   {
    "id": 3,
@@ -189,7 +206,9 @@
   "Gruen Curvex"
  ],
  "price": {
-  "range": "about €6,000 to €15,000",
+  "low": 6000,
+  "high": 15000,
+  "state": "auction",
   "covers": "Auction prices for the large gold watches. The drawn one sold for 8,750 US dollars in 2015, another 44009 for 15,000 Swiss francs in 2012 and a white gold 4009 for 8,125 Swiss francs in 2023. The Arman watch reached €17,500. Smaller ones cost much less. Converted roughly.",
   "link": "https://catalog.antiquorum.swiss/en/lots/movado-ref-4009-polyplan-lot-360-122",
   "date": "2026-12",

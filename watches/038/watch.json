@@ -12,6 +12,10 @@
   "what": "ref. 16600",
   "when": "about 1988 to 2008"
  },
+ "real": {
+  "label": "ref. 16600",
+  "source": 3
+ },
  "summary": "A steel dive watch with a black turning ring and a black dial with large white dots. It looks like a Submariner with a date, but there is no magnifier over the date. A small gas valve sits in the left side of the case.",
  "identify": [
   "A Submariner look with a date but no magnifier, and a valve in the left side.",
@@ -29,10 +33,35 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case with solid, tapering lugs. Brushed on top.",
+   "text": "Round steel case. Brushed on top.",
    "at": [
     57,
     62
+   ]
+  },
+  {
+   "name": "Helium valve",
+   "of": "Case",
+   "text": "Small flat disc in the case side at 9. Seen from the front it only just shows.",
+   "at": [
+    25,
+    140
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four solid, tapering lugs.",
+   "at": [
+    143,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged screw-down crown at 3, between two shoulder guards. No buttons.",
+   "at": [
+    183,
+    140
    ]
   },
   {
@@ -45,6 +74,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "White triangle at the zero point that points down, with a pale glowing dot.",
    "at": [
     100,
@@ -126,22 +156,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged screw-down crown at 3, between two shoulder guards. No buttons.",
-   "at": [
-    183,
-    140
-   ]
-  },
-  {
-   "name": "Helium valve",
-   "text": "Small flat disc in the case side at 9. Seen from the front it only just shows.",
-   "at": [
-    25,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Three-row steel bracelet with flat links. The centre links are drawn lighter.",
    "at": [
@@ -219,6 +233,7 @@
   }
  },
  "story": "Rolex introduced the Sea-Dweller in 1967 as a deeper-diving sibling of the Submariner, which was then rated to 200 metres. It was rated to 610 metres, a few early test pieces to 500. It was made for divers who live for days in pressure chambers filled with a helium mix. Helium creeps into a watch. When the pressure outside drops again, the gas inside can push the glass off. The answer was a small one-way valve in the case side that lets the helium out. The idea is credited to the US Navy diver Robert Barth. Divers of the French firm COMEX have been issued Sea-Dwellers since 1977. The version drawn here, reference 16600, is rated to 1,220 metres and was made until 2008. The date has no magnifier, which is the quickest way to tell it from a Submariner. The much larger Deepsea followed in 2008.",
+ "note": "The drawing shows the steel 40 mm model made from about 1988 to 2008. It is automatic and runs on calibre 3135.",
  "lookalikes": [
   {
    "id": 1,
@@ -238,7 +253,9 @@
   }
  ],
  "price": {
-  "range": "€8,000–15,000",
+  "low": 8000,
+  "high": 15000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

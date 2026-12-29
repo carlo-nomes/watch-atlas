@@ -14,6 +14,10 @@
   "what": "No. 26, yellow gold",
   "when": "about 1995"
  },
+ "real": {
+  "label": "number 26",
+  "source": 1
+ },
  "summary": "A round gold watch of 39 mm without a closed dial. Three pink gold bridges lie across the movement, one above the other, and each ends in an arrow point on both sides. A silver-coloured wheel sits under the top bridge. The middle bridge carries two blue hands. Under the bottom bridge a tourbillon turns: a small cage with the balance wheel in it. A narrow gold ring with black Roman numerals runs around it all. Four wide gold lugs hold a black crocodile strap.",
  "identify": [
   "Three flat gold bridges, stacked like the rungs of a ladder, with an arrow point at both ends.",
@@ -35,58 +39,91 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A smooth, rounded gold ring, polished, without marks. It is about as wide as the numeral ring inside it.",
-   "at": null
-  },
-  {
    "name": "Lugs",
    "text": "Four broad gold lugs with flat tops and square ends. They widen towards the case and run into it with a soft curve. A slotted screw sits in the outer side of each lug.",
    "at": null
   },
   {
-   "name": "Numeral ring",
-   "text": "A flat brushed gold ring at the edge of the opening. It carries everything you read the time from.",
+   "name": "Crown and buttons",
+   "text": "A gold crown at 3 with fine ridges and a smooth domed end. No pushers.",
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Twelve small black Roman numerals with serifs. Their feet point to the centre, so VI stands upside down. Four short black marks with serifs stand between each pair.",
+   "name": "Ring",
+   "text": "A smooth, rounded gold ring, polished, without marks. It is about as wide as the numeral ring inside it.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Clear. Its material is not known.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "There is no closed dial. Three pink gold bridges lie across the movement, one above the other.",
    "at": null
   },
   {
    "name": "Plate",
+   "of": "Dial",
    "text": "The flat base behind the bridges. It is silver-coloured and covered with a fine engraved pattern of tiny grains in waves.",
    "at": null
   },
   {
+   "name": "Barrel wheel",
+   "of": "Dial",
+   "text": "A silver-coloured toothed disc under the top bridge, about one third as wide as the case. It holds the mainspring.",
+   "at": null
+  },
+  {
    "name": "Top bridge",
+   "of": "Dial",
    "text": "A pink gold bar with a wide plate at each end. Each plate ends in an arrow point that faces outwards. A round eye in the middle holds a large ruby-coloured jewel.",
    "at": null
   },
   {
    "name": "Middle bridge",
+   "of": "Dial",
    "text": "The same shape, but longer, so its points almost touch the numeral ring. The hands turn on its centre.",
    "at": null
   },
   {
    "name": "Bottom bridge",
+   "of": "Dial",
    "text": "The same shape and length as the top one. The jewel in its round eye holds the tourbillon.",
    "at": null
   },
   {
+   "name": "Tourbillon",
+   "of": "Dial",
+   "text": "A round opening under the bottom bridge. In it turns a cage with three curved steel arms with dark blue ends, and a gold-coloured balance wheel with small gold screws around its rim.",
+   "at": null
+  },
+  {
    "name": "Bridge screws",
+   "of": "Dial",
    "text": "Three slotted steel screws in each end plate, one large and two smaller, with small polished steel pins beside them.",
    "at": null
   },
   {
-   "name": "Barrel wheel",
-   "text": "A silver-coloured toothed disc under the top bridge, about one third as wide as the case. It holds the mainspring. The maker name and the number of the watch stand on it in gold. The name becomes bars in a drawing.",
+   "name": "Lettering",
+   "text": "The maker name and the number of the watch stand in gold on the barrel wheel. The name becomes bars in a drawing.",
    "at": null
   },
   {
-   "name": "Tourbillon",
-   "text": "A round opening under the bottom bridge. In it turns a cage with three curved steel arms with dark blue ends, and a gold-coloured balance wheel with small gold screws around its rim.",
+   "name": "Minute track",
+   "text": "Four short black marks with serifs stand between each pair of hour numerals.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve small black Roman numerals with serifs. Their feet point to the centre, so VI stands upside down.",
+   "at": null
+  },
+  {
+   "name": "Numeral ring",
+   "of": "Hour markers",
+   "text": "A flat brushed gold ring at the edge of the opening. It carries everything you read the time from.",
    "at": null
   },
   {
@@ -100,8 +137,18 @@
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A gold crown at 3 with fine ridges and a smooth domed end. No pushers.",
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
@@ -163,6 +210,7 @@
   }
  },
  "story": "Constant Girard worked for years on a watch whose bridges should be more than hidden supports. In 1867 a pocket watch with three parallel bridges earned a first-class result at the observatory of Neuchâtel. He asked for an American patent on the design in 1884. In 1889 a version with gold bridges won a gold medal at the world fair in Paris. About a century later the firm took the idea up again and made twenty new pocket watches. The next step was harder. From 1986 a team had to shrink the movement and turn it over, so that the bridges could be seen from the front. The wristwatch was ready for the 200th birthday of the company in 1991. The three bridges have stayed its best known design ever since.",
+ "note": "The drawing shows number 26 of about 1995, the first round wristwatch version, in yellow gold. It is wound by hand and runs on calibre GP9000, with a tourbillon.",
  "lookalikes": [
   {
    "id": 41,
@@ -195,7 +243,9 @@
   "Girard-Perregaux La Esmeralda"
  ],
  "price": {
-  "range": "about €30,000 to €40,000",
+  "low": 30000,
+  "high": 40000,
+  "state": "auction",
   "covers": "Pre-owned, the round gold version of the 1990s. Two were sold by Phillips for about 33,020 Swiss francs each, in 2024 and in spring 2026. Converted roughly with the euro figures on the auction pages.",
   "link": "https://www.phillips.com/detail/girard-perregaux/226589",
   "estimate": true,

@@ -14,6 +14,10 @@
   "what": "ref. 117837, steel, black dial",
   "when": "2018"
  },
+ "real": {
+  "label": "ref. 117837",
+  "source": 1
+ },
  "summary": "A steel watch of 42 mm with a black dial and two small domed globes. The one at the top shows the northern half of the earth, the one at the bottom the southern half. Both turn once in 24 hours, inside a ring that shows day and night. A small dial at 9 gives a second time zone, and the date is at 3. A black ring with N, E, S and W runs around the glass. Large beige numerals and church-window hands give it an old explorer look.",
  "identify": [
   "Two domed half globes on the dial, the north at 12 and the south at 6.",
@@ -40,12 +44,18 @@
    "at": null
   },
   {
+   "name": "Crown and buttons",
+   "text": "A large steel crown at 3 with deep ribs and the emblem on its end. The button for the second time zone lies flush in the left side near 10 and cannot be seen from the front.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A steel ring with small, regular teeth around the edge. It turns both ways. It holds a glossy black ceramic insert.",
    "at": null
   },
   {
    "name": "Ring marks",
+   "of": "Ring",
    "text": "Beige N at 12, E at 3, S at 6 and W at 9, with their feet to the centre. Four small beige arrowheads point outwards halfway between them.",
    "at": null
   },
@@ -60,38 +70,30 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "The maker name and a mountain logo stand to the left of the date. NORTH HEMISPHERE and SOUTH HEMISPHERE curve along the right side of the globes.",
+   "at": null
+  },
+  {
    "name": "Minute track",
    "text": "A white ring at the edge with black outlines, like railway tracks. Small white figures from 5 to 55 stand inside it at every five minutes, except where the globes are.",
    "at": null
   },
   {
-   "name": "Numerals",
+   "name": "Hour markers",
+   "text": "Beige numerals and short beige bars.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Four large raised beige numerals: 10, 2, 4 and 8, all upright.",
    "at": null
   },
   {
    "name": "Hour bars",
+   "of": "Hour markers",
    "text": "Short beige bars at 1, 5, 7, 9 and 11.",
-   "at": null
-  },
-  {
-   "name": "North globe",
-   "text": "A domed black half globe at 12 with white grid lines, beige continents seen from above the North Pole, and small red dots. With its ring it is about 40 percent as wide as the dial.",
-   "at": null
-  },
-  {
-   "name": "South globe",
-   "text": "The same at 6, seen from above the South Pole, with Antarctica in the middle.",
-   "at": null
-  },
-  {
-   "name": "Globe rings",
-   "text": "Each globe has a fixed ring with 24 hours. The half for the day is light grey with a sun, the half for the night is black with a moon. NORTH HEMISPHERE and SOUTH HEMISPHERE curve along the right side.",
-   "at": null
-  },
-  {
-   "name": "Second time zone",
-   "text": "A small black dial at 9 with a fine white edge, the figures 12 and 6, short strokes and one short beige hand with a round base.",
    "at": null
   },
   {
@@ -105,18 +107,52 @@
    "at": null
   },
   {
-   "name": "Date",
-   "text": "A black window at 3 with a white figure and a thin edge. The maker name and a mountain logo stand to its left.",
+   "name": "Seconds hand",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A large steel crown at 3 with deep ribs and the emblem on its end. The button for the second time zone lies flush in the left side near 10 and cannot be seen from the front.",
+   "name": "Date",
+   "text": "A black window at 3 with a white figure and a thin edge.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, at 9. Two domed globes stand at 12 and 6.",
+   "at": null
+  },
+  {
+   "name": "North globe",
+   "of": "Small dials",
+   "text": "A domed black half globe at 12 with white grid lines, beige continents seen from above the North Pole, and small red dots. With its ring it is about 40 percent as wide as the dial.",
+   "at": null
+  },
+  {
+   "name": "South globe",
+   "of": "Small dials",
+   "text": "The same at 6, seen from above the South Pole, with Antarctica in the middle.",
+   "at": null
+  },
+  {
+   "name": "Globe rings",
+   "of": "Small dials",
+   "text": "Each globe has a fixed ring with 24 hours. The half for the day is light grey with a sun, the half for the night is black with a moon.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "Shows a second time zone. A small black dial with a fine white edge, the figures 12 and 6, short strokes and one short beige hand with a round base.",
    "at": null
   },
   {
    "name": "Band",
-   "text": "A one-piece black woven strap with a fine zigzag pattern. A wide steel loop shows above the watch. The strap runs under the case and has a steel pin buckle.",
+   "text": "A one-piece black woven strap with a fine zigzag pattern. A wide steel loop shows above the watch. It has a steel pin buckle.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap runs under the case in one piece.",
    "at": null
   }
  ],
@@ -181,7 +217,8 @@
    "src": 2
   }
  },
- "story": "The number 1858 is the year in which the Minerva watch factory in Villeret began. That factory is now part of Montblanc. The Geosphere was shown at the Geneva watch fair in 2018 and became one of the best known models of the 1858 line. It shows world time in its own way. In place of a ring with city names it has two half globes that turn once a day, the north one against the clock and the south one with it, so you can see where it is day and night. Red dots mark the highest mountain on each continent, known to climbers as the Seven Summits. The base movement is a Sellita, but the globes were added by Montblanc itself. A bronze version, limited to 1,858 pieces, was shown at the same time. Green, blue and titanium versions followed later.",
+ "story": "The number 1858 is the year in which the Minerva watch factory in Villeret began. That factory is now part of Montblanc. The Geosphere was shown at the Geneva watch fair in 2018 and became one of the best known models of the 1858 line. It shows world time in its own way. In place of a ring with city names it has two half globes that turn once a day, the north one against the clock and the south one with it, so you can see where it is day and night. Red dots mark the highest mountain on each continent, known to climbers as the Seven Summits. The base movement is a Sellita, but the globes were added by Montblanc itself. A bronze version, limited to 1,858 pieces, was shown at the same time.",
+ "note": "The drawing shows the first steel version of 2018 with a black dial, on a black woven strap. It is automatic and runs on calibre MB 29.25, for 42 hours. There are also bronze and titanium versions, and green and blue ones.",
  "lookalikes": [
   {
    "id": 75,
@@ -206,7 +243,9 @@
   "Montblanc 1858 Geosphere 0 Oxygen"
  ],
  "price": {
-  "range": "about €3,750 used, €5,190 new in 2018",
+  "low": 3750,
+  "high": 5190,
+  "state": "both",
   "covers": "The used price is what one dealer asks for a full set in excellent condition. The new price is the one at launch. A US dealer listed it new at 6,200 dollars and is sold out.",
   "estimate": true,
   "link": "https://www.wewatches.com/en/marketplace/montblanc/1858/montblanc1858-117837-excellent-full-set291665",

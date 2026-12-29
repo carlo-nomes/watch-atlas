@@ -13,6 +13,10 @@
   "what": "103 St, ref. 103.031, on leather strap",
   "when": ""
  },
+ "real": {
+  "label": "ref. 103.031",
+  "source": 1
+ },
  "summary": "A round steel pilot's watch of 41 mm with a black turning ring that has teeth all around its edge. The matt black dial is crowded but easy to read: large pale numerals, white blocks at the edge and three small black dials at 6, 9 and 12. Day and date share a white frame at 3. The hands are wide, pale and end in a thin needle. A thick clear dome of acrylic rises well above the ring. The crown sits between two guards, with a round button above and below it.",
  "identify": [
   "A black turning ring with a toothed edge, a pale triangle at 12 and the minutes 5 to 55 all around.",
@@ -45,7 +49,24 @@
    ]
   },
   {
-   "name": "Turning ring",
+   "name": "Crown and buttons",
+   "text": "A ribbed steel crown at 3 that screws down. The case rises in a point on each side of it.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
+   "name": "Pushers",
+   "of": "Crown and buttons",
+   "text": "Two plain round steel pushers at about 2 and 4, polished, pointing outwards.",
+   "at": [
+    165.5,
+    103
+   ]
+  },
+  {
+   "name": "Ring",
    "text": "A flat matt black ring of aluminium, as wide as the case. Its outer edge has groups of small teeth all the way round.",
    "at": [
     36.5,
@@ -54,6 +75,7 @@
   },
   {
    "name": "Ring scale",
+   "of": "Ring",
    "text": "A pale triangle at 12 that points inwards. Silver-coloured numbers 5 to 55 in steps of five stand with their tops outwards, so the 30 is upside down. Below each number is a small block, with thin lines for the minutes in between.",
    "at": [
     100,
@@ -70,74 +92,10 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black with white printing. Thin white minute lines run around the edge.",
+   "text": "Matt black with white printing.",
    "at": [
     138,
     154
-   ]
-  },
-  {
-   "name": "Hour blocks",
-   "text": "White rectangles at all twelve hours at the edge of the dial, all pointing at the centre.",
-   "at": [
-    124,
-    182
-   ]
-  },
-  {
-   "name": "Numerals",
-   "text": "Large pale upright numerals 1, 2, 4, 5, 7, 8, 10 and 11, with open rounded shapes. The 1 has a small flag at the top. The small dials take the place of 12, 6 and 9 and the day and date the place of 3.",
-   "at": [
-    134.2,
-    119.5
-   ]
-  },
-  {
-   "name": "Small dial at 12",
-   "text": "The 30-minute counter: black, slightly sunk, white lines, with 30 at the top and 10 and 20 below. A thin white hand with an arrow tip.",
-   "at": [
-    89,
-    115
-   ]
-  },
-  {
-   "name": "Small dial at 9",
-   "text": "The running seconds: a little smaller, with 60 at the top, 20 and 40 below. A plain white needle.",
-   "at": [
-    71.1,
-    140
-   ]
-  },
-  {
-   "name": "Small dial at 6",
-   "text": "The 12-hour counter with small numbers 1 to 12 and a thin white hand with an arrow tip.",
-   "at": [
-    111,
-    170
-   ]
-  },
-  {
-   "name": "Hour and minute hands",
-   "text": "Two wide pale bars with a white rim. Each ends in a thin needle. The hour hand reaches the numerals, the minute hand the white blocks. Both start at a round silver-coloured hub.",
-   "at": [
-    118,
-    123.5
-   ]
-  },
-  {
-   "name": "Stopwatch hand",
-   "text": "A thin white hand from the centre to the minute lines, with a small pale diamond shortly before its tip.",
-   "at": [
-    100,
-    105.5
-   ]
-  },
-  {
-   "name": "Day and date",
-   "text": "At 3 one thin white frame with a line in the middle: the day in three capitals on the left, the date on the right, white on black.",
-   "at": [
-    131.8,
-    140
    ]
   },
   {
@@ -149,19 +107,104 @@
    ]
   },
   {
-   "name": "Crown and guards",
-   "text": "A ribbed steel crown at 3 that screws down. The case rises in a point on each side of it.",
+   "name": "Minute track",
+   "text": "Thin white lines run around the edge of the dial.",
    "at": [
-    181,
+    53,
+    127.5
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "White blocks at all twelve hours, with pale numerals inside them at eight of the hours.",
+   "at": [
+    51.5,
     140
    ]
   },
   {
-   "name": "Pushers",
-   "text": "Two plain round steel pushers at about 2 and 4, polished, pointing outwards.",
+   "name": "Hour blocks",
+   "of": "Hour markers",
+   "text": "White rectangles at all twelve hours at the edge of the dial, all pointing at the centre.",
    "at": [
-    165.5,
-    103
+    124,
+    182
+   ]
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
+   "text": "Large pale upright numerals 1, 2, 4, 5, 7, 8, 10 and 11, with open rounded shapes. The 1 has a small flag at the top. The small dials take the place of 12, 6 and 9 and the day and date the place of 3.",
+   "at": [
+    134.2,
+    119.5
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A wide pale bar with a white rim that ends in a thin needle. It reaches the numerals.",
+   "at": [
+    85,
+    130
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape, longer. It reaches the white blocks. Both hands start at a round silver-coloured hub.",
+   "at": [
+    118,
+    123.5
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin white hand from the centre to the minute lines, with a small pale diamond shortly before its tip.",
+   "at": [
+    100,
+    105.5
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "At 3 one thin white frame with a line in the middle: the day in three capitals on the left, the date on the right, white on black.",
+   "at": [
+    131.8,
+    140
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "Three, at 6, 9 and 12, black with white print and thin white hands.",
+   "at": [
+    112,
+    117
+   ]
+  },
+  {
+   "name": "Small dial at 12",
+   "of": "Small dials",
+   "text": "The 30-minute counter: black, slightly sunk, white lines, with 30 at the top and 10 and 20 below. A thin white hand with an arrow tip.",
+   "at": [
+    89,
+    115
+   ]
+  },
+  {
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "The running seconds: a little smaller, with 60 at the top, 20 and 40 below. A plain white needle.",
+   "at": [
+    71.1,
+    140
+   ]
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "The 12-hour counter with small numbers 1 to 12 and a thin white hand with an arrow tip.",
+   "at": [
+    111,
+    170
    ]
   },
   {
@@ -258,6 +301,7 @@
   }
  },
  "story": "Helmut Sinn was a pilot and flying instructor who started selling watches in Frankfurt in 1961. He sold only straight to the customer, not through shops. The 103 appeared in the late 1960s, at first with parts and whole watches bought from others. Its looks follow the stopwatches that French military pilots wore, made to a standard called Type 20. Numerals came in the 1970s. In the 1980s the 103 grew into a full family, first wound by hand and later automatic. The first automatic ones showed only the date; the weekday came later. In 1994 Lothar Schmidt bought the company. Later came versions in titanium, with sapphire glass and with a dry gas inside against fog. The plain 103 St with its plastic dome has stayed in the catalogue since at least the 1980s.",
+ "note": "The drawing shows the current basic model in steel, 41 mm wide, on a black leather strap. It is automatic and runs on the Concepto C99001. Other versions came in titanium and with sapphire glass.",
  "lookalikes": [
   {
    "id": 55,
@@ -296,7 +340,8 @@
   "Tutima Bundeswehr chronograph"
  ],
  "price": {
-  "range": "€2,150",
+  "low": 2150,
+  "state": "new",
   "covers": "New on a leather strap, from Sinn's own data sheet of June 2024. With a steel bracelet €2,450. The price today may be higher. The American dealer WatchBuys asks 3,150 US dollars. Pre-owned ones trade at about 1,850 US dollars according to WatchCharts.",
   "estimate": false,
   "date": "2026-12",

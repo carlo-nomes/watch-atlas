@@ -12,6 +12,10 @@
   "what": "automatic, ref. CC1.710",
   "when": ""
  },
+ "real": {
+  "label": "ref. CC1.710",
+  "source": 2
+ },
  "summary": "A square dial between two rounded steel bars that bend inwards at both ends, like half links of an anchor chain. A small steel tab sits in the middle above and below the square. The pale silver dial has large outlined numerals around a round dotted minute track. It is worn on a brown leather strap with pale stitching.",
  "identify": [
   "A square dial with two rounded side bars like half chain links, and a small tab above and below.",
@@ -207,7 +211,8 @@
    "src": 2
   }
  },
- "story": "Henri d'Origny designed the Cape Cod for Hermès in 1991, at the request of chairman Jean-Louis Dumas. The aim was a square inside a rectangle. The side bars come from the Chaîne d'Ancre, an anchor chain link that Hermès has used in jewellery since 1938. Cut in half, the links frame the square dial and hold the strap. The watch is named after Cape Cod in Massachusetts. In 1998 Martin Margiela, who then led women's fashion at Hermès, gave it a long strap that goes around the wrist twice, the Double Tour. According to Quill & Pad, that strap made the watch famous around the world, and many other brands now use the idea. The version drawn here has a single strap and an automatic movement.",
+ "story": "Henri d'Origny designed the Cape Cod for Hermès in 1991, at the request of chairman Jean-Louis Dumas. The aim was a square inside a rectangle. The side bars come from the Chaîne d'Ancre, an anchor chain link that Hermès has used in jewellery since 1938. Cut in half, the links frame the square dial and hold the strap. The watch is named after Cape Cod in Massachusetts. In 1998 Martin Margiela, who then led women's fashion at Hermès, gave it a long strap that goes around the wrist twice, the Double Tour. According to Quill & Pad, that strap made the watch famous around the world, and many other brands now use the idea.",
+ "note": "The drawing shows the automatic version in steel on a single strap. It runs on the ETA 2000-1. Hermès also sells a quartz version.",
  "lookalikes": [
   {
    "id": 3,
@@ -227,7 +232,9 @@
   }
  ],
  "price": {
-  "range": "€1,500–4,000",
+  "low": 1500,
+  "high": 4000,
+  "state": "both",
   "covers": "pre-owned automatic to a new Cape Cod. The maker lists a new quartz large model at €2,975",
   "estimate": true,
   "date": "2026-12",

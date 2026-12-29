@@ -12,6 +12,10 @@
   "what": "ref. 3748",
   "when": ""
  },
+ "real": {
+  "label": "ref. 3748",
+  "source": 5
+ },
  "summary": "A thin gold dress watch shaped like a soft, upright oval, between an ellipse and a rounded rectangle. The dial is deep blue with lighter rays from the centre. It has only slim gold bars and two thin gold hands, on a black crocodile strap.",
  "identify": [
   "Soft upright oval case, between an ellipse and a rounded rectangle, with no lugs in sight",
@@ -37,6 +41,7 @@
   },
   {
    "name": "Case edge",
+   "of": "Case",
    "text": "Narrow, with one step between the outer rim and the dial.",
    "at": [
     100,
@@ -47,6 +52,14 @@
    "name": "Lugs",
    "text": "None to be seen from the front.",
    "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One small ribbed gold crown at 3. No buttons.",
+   "at": [
+    173,
+    140
+   ]
   },
   {
    "name": "Ring",
@@ -78,17 +91,17 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
    "name": "Hour markers",
    "text": "Thin applied gold bars that follow the oval. The bar at 12 is wider, with a line down the middle. The one at 6 is long and slim.",
    "at": [
     147,
     168
    ]
-  },
-  {
-   "name": "Minute track",
-   "text": "None.",
-   "at": null
   },
   {
    "name": "Hour hand",
@@ -112,22 +125,14 @@
    "at": null
   },
   {
-   "name": "Small dials",
-   "text": "None.",
-   "at": null
-  },
-  {
    "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One small ribbed gold crown at 3. No buttons.",
-   "at": [
-    173,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -191,6 +196,7 @@
   }
  },
  "story": "Patek Philippe launched the Golden Ellipse in 1968. The maker describes the shape as half rectangle, half circle, with proportions based on the golden section. The first one, ref. 3548, measured 27 by 32 mm, according to the maker’s own timeline. It came eight years before the Nautilus. The watch drawn here is a ref. 3748 of the same small size: a thin gold case, a blue sunburst dial, plain gold bars and two hands. Larger versions followed. A 31 by 35.5 mm model arrived in 1982 with the automatic calibre 240, and a 34.5 by 39.5 mm model in 2008. For the 50th birthday in 2018 Patek made a platinum version with matching cufflinks and called the Ellipse one of its cult watches.",
+ "note": "The drawing shows the small yellow gold model with a blue dial, on a black strap. It is wound by hand and runs on calibre 215. Larger versions are automatic.",
  "lookalikes": [
   {
    "id": 90,
@@ -210,7 +216,9 @@
   }
  ],
  "price": {
-  "range": "€14,000–16,000",
+  "low": 14000,
+  "high": 16000,
+  "state": "used",
   "covers": "vintage ref. 3748 in yellow gold: a dealer’s price for one on a gold bracelet, and a 2021 auction result for one on a strap, converted from Swiss francs",
   "estimate": false,
   "date": "2026-12",

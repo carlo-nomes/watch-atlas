@@ -12,6 +12,10 @@
   "what": "ref. 165.024 type",
   "when": "1960s"
  },
+ "real": {
+  "label": "ref. 165.024",
+  "source": 2
+ },
  "summary": "A round steel dive watch with a black dial and a wide black ring with aged orange numbers. A large pale triangle marks 12, and 3, 6 and 9 are written as numerals. The hands are broad swords and the strap is grey-green fabric.",
  "identify": [
   "Glance: big triangle at 12, numerals 3-6-9, sword hands and a full minute scale on the ring.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Steel, with long angled lugs. The right side is slightly fuller, around the crown.",
+   "text": "Steel. The right side is slightly fuller, around the crown.",
    "at": [
     56,
     70
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long, angled steel lugs that narrow towards the strap.",
+   "at": [
+    145,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged steel crown at 3 with a rounded end. No pushers.",
+   "at": [
+    182,
+    140
    ]
   },
   {
@@ -45,6 +65,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Orange triangle at 12, pointing down.",
    "at": [
     100,
@@ -61,10 +82,26 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black, with long thin minute lines.",
+   "text": "Matt black.",
    "at": [
     118,
     150
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Three white bars under the triangle stand in for the emblem, the brand and a small word. A long bar above the 6 stands in for the model name.",
+   "at": [
+    100,
+    123
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Long, thin white lines between the hour wedges.",
+   "at": [
+    88,
+    184.5
    ]
   },
   {
@@ -76,19 +113,12 @@
    ]
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Large white 3, 6 and 9, upright, just inside their wedges.",
    "at": [
     65,
     140
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "Three white bars under the triangle stand in for the emblem, the brand and a small word. A long bar above the 6 stands in for the model name.",
-   "at": [
-    100,
-    123
    ]
   },
   {
@@ -124,14 +154,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large ridged steel crown at 3 with a rounded end. No pushers.",
-   "at": [
-    182,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -200,6 +222,7 @@
   }
  },
  "story": "Omega introduced the Seamaster 300 in 1957, together with the Speedmaster and the Railmaster. It was built as a watch for professional divers. The drawn watch is the later type from the 1960s, reference 165.024, with sword hands and a case with twisted lugs that is not the same on both sides. From 1967 to 1971 the British Royal Navy and Army issued Seamaster 300s to specialist units, which puts it in the group of military watches. The photo that this drawing follows shows such a military one, with a large triangle at 12 and a one-piece fabric strap. Omega still makes a Seamaster 300 as a modern take on the 1957 watch. It shares the Seamaster name with the Diver 300M and the Ploprof.",
+ "note": "The drawing shows a steel model of the 1960s without a date. It is automatic and runs on calibre 552.",
  "lookalikes": [
   {
    "id": 1,
@@ -219,7 +242,9 @@
   }
  ],
  "price": {
-  "range": "about €8,000",
+  "low": 8000,
+  "high": 8000,
+  "state": "used",
   "covers": "vintage ref. 165.024 from 1966; one dealer's asking price of 9,000 dollars, converted from dollars",
   "estimate": true,
   "date": "2026-12",

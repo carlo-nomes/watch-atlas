@@ -13,6 +13,10 @@
   "what": "ref. PFC914-1020001-100182, steel with platinum ring",
   "when": "2021"
  },
+ "real": {
+  "label": "ref. PFC914-1020001",
+  "source": 1
+ },
  "summary": "A thin round steel watch of 40 mm on a bracelet that grows out of the case. Around the glass runs a smooth polished ring, and outside it a wider ring with a great many tiny ridges, like the edge of a coin. The dark grey dial has a fine pattern of small barley grains, very short markers at the edge, a small oval emblem below 12 and a date at 6. There are only two hands, both open in the middle. No maker name is written out on the dial.",
  "identify": [
   "A ring in two steps: a ridged outer band like the edge of a coin, then a smooth polished band.",
@@ -37,7 +41,32 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four teardrop-shaped lugs, two at the top and two at the bottom. Seen from the front each is a polished wedge that starts wide beside the ring, just above and below 3 and 9, and runs inwards to the bracelet. A sharp step shows where the lug begins.",
+   "at": [
+    51,
+    73
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small steel crown at 3 with deep ridges and the oval emblem on its end. No guards and no pushers.",
+   "at": [
+    177.6,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Two bands side by side: a ridged one outside and a smooth one inside.",
+   "at": [
+    148.4,
+    91.6
+   ]
+  },
+  {
    "name": "Ridged ring",
+   "of": "Ring",
    "text": "The outer part of the ring, in platinum. Narrow, slightly sloping, cut with a very large number of fine ridges that point to the centre. It reaches the full width of the watch.",
    "at": [
     30,
@@ -46,6 +75,7 @@
   },
   {
    "name": "Polished ring",
+   "of": "Ring",
    "text": "A smooth shiny band inside the ridged one, about as wide as it. It slopes down to the glass.",
    "at": [
     34.8,
@@ -53,11 +83,11 @@
    ]
   },
   {
-   "name": "Lugs",
-   "text": "Four teardrop-shaped lugs, two at the top and two at the bottom. Seen from the front each is a polished wedge that starts wide beside the ring, just above and below 3 and 9, and runs inwards to the bracelet. A sharp step shows where the lug begins.",
+   "name": "Glass",
+   "text": "Sapphire.",
    "at": [
-    51,
-    73
+    128,
+    176
    ]
   },
   {
@@ -69,7 +99,24 @@
    ]
   },
   {
-   "name": "Edge of the dial",
+   "name": "Lettering",
+   "text": "Only SWISS MADE in tiny white capitals along the bottom edge, on both sides of 6.",
+   "at": [
+    93.2,
+    196.2
+   ]
+  },
+  {
+   "name": "Emblem",
+   "of": "Lettering",
+   "text": "A small upright silver-coloured oval of solid gold below 12 with the letters P and F inside. In the drawing the letters are a small bar.",
+   "at": [
+    100,
+    107
+   ]
+  },
+  {
+   "name": "Minute track",
    "text": "A smooth darker track around the pattern, with a tiny white line for every minute between the hours.",
    "at": [
     72,
@@ -82,14 +129,6 @@
    "at": [
     152.4,
     140
-   ]
-  },
-  {
-   "name": "Emblem",
-   "text": "A small upright silver-coloured oval of solid gold below 12 with the letters P and F inside. In the drawing the letters are a small bar.",
-   "at": [
-    100,
-    107
    ]
   },
   {
@@ -110,11 +149,17 @@
   },
   {
    "name": "Centre",
-   "text": "A round silver-coloured cap with a smaller pin in the middle holds both hands. There is no seconds hand.",
+   "of": "Minute hand",
+   "text": "A round silver-coloured cap with a smaller pin in the middle holds both hands.",
    "at": [
     100,
     140
    ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Date",
@@ -125,23 +170,12 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "Only SWISS MADE in tiny white capitals along the bottom edge, on both sides of 6.",
-   "at": [
-    93.2,
-    196.2
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Crown",
-   "text": "Small steel crown at 3 with deep ridges and the oval emblem on its end. No guards and no pushers.",
-   "at": [
-    177.6,
-    140
-   ]
-  },
-  {
-   "name": "Bracelet",
+   "name": "Band",
    "text": "Steel bracelet that gets clearly narrower. Each row has one wide brushed link in the middle and a narrow link on each side with a polished sloping edge.",
    "at": [
     100,
@@ -216,6 +250,7 @@
   }
  },
  "story": "Michel Parmigiani, a master watchmaker, started his brand in 1996. Twenty-five years later, in September 2021, the firm showed the Tonda PF at Geneva Watch Days. By then Guido Terreni, who came from Bulgari, was in charge. The new line took the older round Tonda and made it calmer and sportier: a bracelet that grows out of the case, a thin profile and a dial with almost no words. The quietest model has only hours, minutes and date. A small winding weight sits inside the movement instead of on top of it, which keeps the watch thin. A stopwatch, a yearly calendar and a split-seconds stopwatch in platinum were shown at the same time. The steel Micro-Rotor competed at the Geneva watch prize of 2022.",
+ "note": "The drawing shows the plain steel model of 2021 with a platinum ring and a warm grey dial, 40 mm wide. It is automatic and runs on calibre PF703, for 48 hours.",
  "lookalikes": [
   {
    "id": 5,
@@ -244,7 +279,9 @@
   "Parmigiani Fleurier Tonda PF Chronograph"
  ],
  "price": {
-  "range": "about €27,000",
+  "low": 27000,
+  "high": 27000,
+  "state": "new",
   "covers": "New, list price at a French dealer: €27,400. In 2021 the same watch was listed at 22,900 US dollars.",
   "estimate": false,
   "date": "2026-12",

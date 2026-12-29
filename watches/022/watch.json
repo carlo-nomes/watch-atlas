@@ -12,6 +12,11 @@
   "what": "ref. 2447S type",
   "when": "about 1964"
  },
+ "real": {
+  "label": "ref. 2447S",
+  "source": 3,
+  "probably": true
+ },
  "summary": "A round steel stopwatch watch with long, angular lugs and a very clean silver dial. Slim bars mark the hours and three small dials sit at 3, 6 and 9. The fine seconds scale is on a sloped ring at the edge, so the dial itself stays empty.",
  "identify": [
   "Long faceted lugs, plain dial, scale moved to the inner wall.",
@@ -44,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Wide ridged crown at 3. Two pushers with thick round heads at 2 and 4, angled outward.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "None. Only a narrow polished steel rim.",
    "at": null
@@ -54,14 +67,6 @@
    "at": null
   },
   {
-   "name": "Inner wall (rehaut)",
-   "text": "Pale ring between glass and dial. It carries the seconds scale, with fine lines for fifths of a second.",
-   "at": [
-    55,
-    95
-   ]
-  },
-  {
    "name": "Dial",
    "text": "Silver, almost plain, with a slightly warm tone.",
    "at": [
@@ -70,11 +75,28 @@
    ]
   },
   {
+   "name": "Inner wall",
+   "of": "Dial",
+   "text": "Pale ring between glass and dial. It carries the seconds scale.",
+   "at": [
+    55,
+    95
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "Two plain dark bars under 12 stand in for the names: a long thin one, and a shorter, thicker one below it.",
    "at": [
     100,
     117
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Dark lines on the pale inner wall, with fine lines for fifths of a second between them.",
+   "at": [
+    57,
+    183
    ]
   },
   {
@@ -120,14 +142,6 @@
    "at": [
     66,
     142
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Wide ridged crown at 3. Two pushers with thick round heads at 2 and 4, angled outward.",
-   "at": [
-    181,
-    140
    ]
   },
   {
@@ -199,6 +213,7 @@
   }
  },
  "story": "Jack Heuer, who led the Swiss stopwatch maker Heuer, showed the Carrera at the Basel fair in April 1963. He had heard of the Carrera Panamericana, a dangerous road race through Mexico, at the Sebring race in 1962, and registered the name soon after. He wanted a stopwatch watch that a driver could read at a glance, so the dial was kept almost empty. The fine seconds scale moved to a sloped ring under the glass. That ring also pressed the glass tight against water. The steel case measured 36 mm and had sharp, faceted lugs, and the hand-wound Valjoux 72 movement was inside. The large pushers could be used with driving gloves. An automatic Carrera in a new case followed in 1969. In 1996 TAG Heuer brought back the first design in the same size.",
+ "note": "The drawing shows an early steel Carrera of about 1964 with a silver dial. It is wound by hand and runs on the Valjoux 72.",
  "lookalikes": [
   {
    "id": 113,
@@ -230,7 +245,9 @@
   }
  ],
  "price": {
-  "range": "€3,000–12,000",
+  "low": 3000,
+  "high": 12000,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

@@ -12,6 +12,10 @@
   "what": "T001 wrist unit",
   "when": "1982 to 1983"
  },
+ "real": {
+  "label": "ref. T001",
+  "source": 5
+ },
  "summary": "A square steel digital watch with two screens in one black panel. The narrow top screen shows the time in dark figures. Below it is a much larger blue-grey screen for television. The bracelet is made of wide steel steps. A separate receiver was joined by cable.",
  "identify": [
   "Two screens: a thin one for time and a large blue one for pictures.",
@@ -33,6 +37,19 @@
    "at": [
     32,
     120
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown. Two small metal buttons on the right and one on the left.",
+   "at": [
+    173,
+    98
    ]
   },
   {
@@ -58,6 +75,7 @@
   },
   {
    "name": "Digital screen",
+   "of": "Dial",
    "text": "Narrow grey-green strip at the top with dark figures: time, seconds and date from left to right. The small words above the figures are left out. One blue and three red marks stand below it.",
    "at": [
     85,
@@ -66,6 +84,7 @@
   },
   {
    "name": "TV screen",
+   "of": "Dial",
    "text": "Large blue-grey rectangle, drawn blank with a few vertical bands.",
    "at": [
     100,
@@ -79,6 +98,11 @@
     120,
     113
    ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -112,14 +136,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "No crown. Two small metal buttons on the right and one on the left.",
-   "at": [
-    173,
-    98
-   ]
   },
   {
    "name": "Band",
@@ -197,6 +213,7 @@
   }
  },
  "story": "Seiko showed the TV Watch in Tokyo in 1982 and sold it in the United States from 1983 for 495 dollars. The watch itself holds only the screens. A cable runs from the top of the case to a receiver the size of a pocket cassette player, which picks up television and FM radio. The picture screen is a 1.2 inch liquid crystal display in shades of grey with no light of its own, and a set of batteries lasts about five hours. The narrow top screen works as a normal digital watch with alarm and stopwatch. The 1984 Guinness Book of Records listed it as the smallest television set. Roger Moore wore one as James Bond in Octopussy in 1983. It was made for about two years.",
+ "note": "The drawing shows the wrist unit of 1982 and 1983, without the cable plug. It runs on a battery with quartz module T001.",
  "lookalikes": [
   {
    "id": 44,
@@ -212,7 +229,9 @@
   }
  ],
  "price": {
-  "range": "€300–1,500",
+  "low": 300,
+  "high": 1500,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

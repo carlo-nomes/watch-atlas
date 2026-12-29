@@ -14,6 +14,10 @@
   "what": "pink gold, number 8",
   "when": "1996"
  },
+ "real": {
+  "label": "number 8",
+  "source": 1
+ },
  "summary": "A small, plain round watch of 34 mm in pink gold. The silver-coloured dial has four applied numerals, 12, 3, 6 and 9, and slim wedges between them. A thin black railway track makes a circle well inside the hour markers. The seconds dial is not in the usual place: it sits at the lower left, halfway between 7 and 8, and cuts through that circle. Dagger-shaped hands in pink gold show the time. The real surprise is on the back, where two balance wheels swing side by side.",
  "identify": [
   "A small seconds dial at the lower left, between 7 and 8, not at 6.",
@@ -35,13 +39,23 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "Four long, fairly straight lugs with flat tops and sharp edges. They stand apart from the ring and get a little narrower towards their blunt ends.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A pink gold crown with coarse ribs and a smooth domed end, at 3. No pushers.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A smooth, rounded, polished ring. It is wide for such a small watch.",
    "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four long, fairly straight lugs with flat tops and sharp edges. They stand apart from the ring and get a little narrower towards their blunt ends.",
+   "name": "Glass",
+   "text": "A clear round glass inside the ring.",
    "at": null
   },
   {
@@ -50,13 +64,8 @@
    "at": null
   },
   {
-   "name": "Numerals",
-   "text": "Four applied pink gold numerals, 12, 3, 6 and 9, upright, in a plain rounded style with flat tops.",
-   "at": null
-  },
-  {
-   "name": "Hour markers",
-   "text": "Slim pink gold wedges at 1, 2, 4, 5, 10 and 11, wide at the outside and pointed towards the centre. There is none at 7 and 8, where the seconds dial lies.",
+   "name": "Lettering",
+   "text": "The maker name in small black capitals, across the upper part of the railway circle. SWISS in tiny capitals under the 6.",
    "at": null
   },
   {
@@ -65,8 +74,14 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The maker name in small black capitals, across the upper part of the railway circle. SWISS in tiny capitals under the 6.",
+   "name": "Hour markers",
+   "text": "Slim pink gold wedges at 1, 2, 4, 5, 10 and 11, wide at the outside and pointed towards the centre. There is none at 7 and 8, where the seconds dial lies.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
+   "text": "Four applied pink gold numerals, 12, 3, 6 and 9, upright, in a plain rounded style with flat tops.",
    "at": null
   },
   {
@@ -80,18 +95,18 @@
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "A slightly sunken circle at the lower left, with its centre halfway between 7 and 8, about a third as wide as the dial. Fine rings are cut into it, and short black strokes run around it, longer every five seconds. No numbers.",
-   "at": null
-  },
-  {
    "name": "Seconds hand",
-   "text": "A small pink gold leaf-shaped hand with a round centre and a short round tail.",
+   "text": "None from the centre. A small pink gold leaf-shaped hand with a round centre and a short round tail runs in the small dial.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A pink gold crown with coarse ribs and a smooth domed end, at 3. No pushers.",
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, for the seconds. It is a slightly sunken circle at the lower left, with its centre halfway between 7 and 8, about a third as wide as the dial. Fine rings are cut into it, and short black strokes run around it, longer every five seconds. No numbers.",
    "at": null
   },
   {
@@ -148,6 +163,7 @@
   }
  },
  "story": "Philippe Dufour works in the Vallée de Joux and went to its watchmaking school. An old school watch gave him the idea for the Duality. One train of wheels drove two balances through a differential, a small set of gears that shares out the force. When one balance runs a little fast and the other a little slow, the hands show the average. Dufour made the differential tiny, so that everything fits in a watch of 34 mm. Phillips and Quill & Pad call it the first wristwatch with two linked escapements. He planned 25 pieces but stopped after nine. Phillips says his next watch, the Simplicity, took his time. Quill & Pad says few people asked for the Duality. In 2024 an unknown tenth came to light. It had been delivered in 2014, in brushed platinum with a grey dial.",
+ "note": "The drawing shows number 8 of 1996 in pink gold, on a tan nubuck strap. It is wound by hand and runs on calibre 10. There are also platinum ones.",
  "lookalikes": [
   {
    "id": 71,
@@ -167,7 +183,9 @@
   "Philippe Dufour Simplicity 34 mm"
  ],
  "price": {
-  "range": "about €1.6 to €3.5 million",
+  "low": 1600000,
+  "high": 3500000,
+  "state": "auction",
   "covers": "Two results at Phillips in Geneva: CHF 3,660,000 for the drawn watch in 2021 and CHF 1,512,000 for number 10 in 2024. Put into euros at the rates in the two catalogues.",
   "estimate": true,
   "date": "2026-12",

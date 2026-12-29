@@ -12,6 +12,10 @@
   "what": "Polerouter Date",
   "when": "1960s"
  },
+ "real": {
+  "label": "the Polerouter Date",
+  "source": 1
+ },
  "summary": "A steel watch with a smooth case that swells in the middle and flows into its lugs. The dark dial is ringed by a wide mirror-like metal band, cut into twelve parts. A thin line crosses the dial and runs into a framed date.",
  "identify": [
   "Glance: the wide polished ring inside the glass, and the framed date that breaks into it.",
@@ -36,6 +40,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Built into the case. They narrow to slim tips beside the strap.",
+   "at": [
+    147,
+    68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small ridged steel crown at 3. No pushers.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "No separate turning ring, only a narrow steel rim around the glass.",
    "at": [
@@ -49,14 +69,6 @@
    "at": null
   },
   {
-   "name": "Inner ring",
-   "text": "Wide polished steel band between glass and dial, split into twelve parts by dark lines.",
-   "at": [
-    52,
-    160
-   ]
-  },
-  {
    "name": "Dial",
    "text": "Dark charcoal, with one thin pale line from 9 to the date.",
    "at": [
@@ -65,11 +77,12 @@
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "Small cream glowing dots at the edge of the dark centre, two at 12. Tiny dots mark the minutes.",
+   "name": "Inner ring",
+   "of": "Dial",
+   "text": "Wide polished steel band between glass and dial, split into twelve parts by dark lines.",
    "at": [
-    124,
-    98
+    52,
+    160
    ]
   },
   {
@@ -78,6 +91,22 @@
    "at": [
     100,
     165
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Tiny cream dots between the hour dots, at the edge of the dark centre.",
+   "at": [
+    87.5,
+    186
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Small cream glowing dots at the edge of the dark centre, two at 12.",
+   "at": [
+    124,
+    98
    ]
   },
   {
@@ -116,22 +145,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Small ridged steel crown at 3. No pushers.",
-   "at": [
-    178,
-    140
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Built into the case. They narrow to slim tips beside the strap.",
-   "at": [
-    147,
-    68
-   ]
   },
   {
    "name": "Band",
@@ -197,7 +210,8 @@
    "src": 1
   }
  },
- "story": "Universal Genève first sold this watch in 1954 as the Polarouter and renamed it Polerouter in 1955. It was designed by Gérald Genta, which is why it sits in the group of his designs. According to Wikipedia, pilots of Scandinavian Airlines who flew over the Arctic preferred it, and the dealer Hairspring says it was released in honour of a first flight over the North Pole. From 1955 it had a movement with a micro-rotor. That is a small winding weight set into the movement and not on top of it, which keeps the watch thinner. Production ran until late 1969. The drawn Polerouter Date is a version from the 1960s. Its wide mirror-like ring inside the glass and the framed date at 3 make it easy to pick out.",
+ "story": "Universal Genève first sold this watch in 1954 as the Polarouter and renamed it Polerouter in 1955. It was designed by Gérald Genta, which is why it sits in the group of his designs. According to Wikipedia, pilots of Scandinavian Airlines who flew over the Arctic preferred it, and the dealer Hairspring says it was released in honour of a first flight over the North Pole. From 1955 it had a movement with a micro-rotor. That is a small winding weight set into the movement and not on top of it, which keeps the watch thinner. Production ran until late 1969. Its wide mirror-like ring inside the glass and the framed date at 3 make it easy to pick out.",
+ "note": "The drawing shows a steel Polerouter Date of the 1960s with a dark dial. It is automatic and runs on calibre 69, with a micro-rotor.",
  "lookalikes": [
   {
    "id": 34,
@@ -213,7 +227,9 @@
   }
  ],
  "price": {
-  "range": "€1,000–3,500",
+  "low": 1000,
+  "high": 3500,
+  "state": "used",
   "covers": "vintage steel Polerouter Date, pre-owned",
   "estimate": true,
   "date": "2026-12",

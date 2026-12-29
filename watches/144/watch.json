@@ -14,6 +14,10 @@
   "what": "UR-103.01, white gold with fine grooves",
   "when": "2003"
  },
+ "real": {
+  "label": "ref. UR-103.01",
+  "source": 1
+ },
  "summary": "A tall white gold shield of 50 by 36 mm, covered in fine upright grooves. It has no normal dial and no hands. The only opening is a crescent at the bottom, like a smile. Inside it, a silver disc with the hour on it slides slowly along a scale of 60 minutes. The number gives the hour and its place gives the minutes. A thick crown sits in a cut-out at the top, against the strap. The back holds small gauges.",
  "identify": [
   "A grooved metal front with only one crescent-shaped window at the bottom.",
@@ -36,17 +40,41 @@
   },
   {
    "name": "Front plate",
+   "of": "Case",
    "text": "One large curved plate with fine grooves that run from top to bottom over its whole width.",
    "at": null
   },
   {
-   "name": "Window",
-   "text": "A crescent low on the front, almost as wide as the case, with its two points turned up. The upper edge is a deep round curve and the lower edge a flat one. A smooth narrow rim follows the upper edge.",
+   "name": "Sides",
+   "of": "Case",
+   "text": "Smooth white gold with a long raised oval panel on each side.",
    "at": null
   },
   {
    "name": "Lower lip",
+   "of": "Case",
    "text": "A curved strip of short grooves below the window, like the edge of a coin.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "None at the top. At the bottom the strap hangs on a small lug.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A thick white gold crown at the top, lying flat in a cut-out. It has broad flats and deep notches. Only its front half shows.",
+   "at": null
+  },
+  {
+   "name": "Crown cut-out",
+   "of": "Crown and buttons",
+   "text": "A step in the middle of the top edge, about 55 percent of the width. The end of the strap fills it, and a narrower notch below leaves room for the crown.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "None. The front plate covers the whole front.",
    "at": null
   },
   {
@@ -55,18 +83,20 @@
    "at": null
   },
   {
-   "name": "Minute scale",
-   "text": "A blue-grey curved band along the bottom of the window with thin pale lines. The numbers 0, 15, 30, 45 and 60 run from right to left. A line cuts through the middle of each number.",
+   "name": "Dial",
+   "text": "None of the usual kind. The time shows in one window at the bottom of the front.",
+   "at": null
+  },
+  {
+   "name": "Window",
+   "of": "Dial",
+   "text": "A crescent low on the front, almost as wide as the case, with its two points turned up. The upper edge is a deep round curve and the lower edge a flat one. A smooth narrow rim follows the upper edge.",
    "at": null
   },
   {
    "name": "Hour discs",
+   "of": "Dial",
    "text": "Four silver domed discs hang on a turning cross inside. Each carries three hours. One or two show in the window at a time.",
-   "at": null
-  },
-  {
-   "name": "Hour number",
-   "text": "A large dark number in a square, technical style at the edge of the disc, with a short line under it that points to the minutes.",
    "at": null
   },
   {
@@ -75,33 +105,60 @@
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A thick white gold crown at the top, lying flat in a cut-out. It has broad flats and deep notches. Only its front half shows.",
+   "name": "Minute track",
+   "text": "A blue-grey curved band along the bottom of the window with thin pale lines. The numbers 0, 15, 30, 45 and 60 run from right to left. A line cuts through the middle of each number.",
    "at": null
   },
   {
-   "name": "Crown cut-out",
-   "text": "A step in the middle of the top edge, about 55 percent of the width. The end of the strap fills it, and a narrower notch below leaves room for the crown.",
+   "name": "Hour markers",
+   "text": "A large dark number in a square, technical style at the edge of the hour disc, with a short line under it that points to the minutes.",
    "at": null
   },
   {
-   "name": "Sides",
-   "text": "Smooth white gold with a long raised oval panel on each side.",
+   "name": "Hour hand",
+   "text": "None. The number on the disc gives the hour.",
    "at": null
   },
   {
-   "name": "Upper strap join",
-   "text": "The strap has a tab that drops between the two top corners of the case. There are no lugs.",
+   "name": "Minute hand",
+   "text": "None. The place of the hour number along the scale gives the minutes.",
    "at": null
   },
   {
-   "name": "Lower strap join",
-   "text": "The strap comes out from under the curved bottom edge. It is nearly as wide as the case and is held by a bar with a slotted screw at each end.",
+   "name": "Seconds hand",
+   "text": "None on the front. A small dial on the back shows the seconds.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
    "name": "Band",
    "text": "Dark brown alligator leather with large scales and brown stitching along both edges. It gets clearly narrower away from the case.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap meets the case in a different way at the top and at the bottom.",
+   "at": null
+  },
+  {
+   "name": "Upper strap join",
+   "of": "Join",
+   "text": "The strap has a tab that drops between the two top corners of the case.",
+   "at": null
+  },
+  {
+   "name": "Lower strap join",
+   "of": "Join",
+   "text": "The strap comes out from under the curved bottom edge. It is nearly as wide as the case and is held by a bar with a slotted screw at each end.",
    "at": null
   }
  ],
@@ -167,6 +224,7 @@
   }
  },
  "story": "Urwerk began in the 1990s with the watchmakers Felix and Thomas Baumgartner and the designer Martin Frei. Some sources say 1995, others 1997. The UR-101 and UR-102 came first. For the UR-103, shown at the Basel fair in 2003, they took an old idea, the wandering hour, and rebuilt it. Four discs ride on a turning cross. Each carries three hour numbers. While one crosses the minute scale, the others turn to get the next hour ready. The front stayed closed except for a crescent. The makers moved everything else to the back and called it a control board, with a power gauge, a seconds dial and a screw to make the watch run faster or slower. In 2005 the UR-103.03 got a much larger window that showed the discs, and that version made the bigger impact. Production ended in 2010.",
+ "note": "The drawing shows the first version of 2003 in white gold, with a crescent-shaped window. It is wound by hand and runs on calibre 3.03, for 43 hours. Later versions have a much larger window.",
  "lookalikes": [
   {
    "id": 68,
@@ -195,7 +253,9 @@
   "Urwerk UR-110"
  ],
  "price": {
-  "range": "about €38,000 to €57,000",
+  "low": 38000,
+  "high": 57000,
+  "state": "auction",
   "covers": "Pre-owned, first version in white gold. At Phillips the watch shown here sold for 47,880 Swiss francs in 2020 and number 3 for 53,340 in 2024. A Collected Man asked 33,000 and 41,500 pounds for two listings. Rough conversions.",
   "estimate": true,
   "date": "2026-12",

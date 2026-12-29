@@ -12,6 +12,10 @@
   "what": "38 mm, hand-wound",
   "when": "since 2019"
  },
+ "real": {
+  "label": "ref. H69439931",
+  "source": 1
+ },
  "summary": "A plain round field watch in matt grey steel. The black dial has large white numbers 1 to 12, a smaller inner ring from 13 to 24, and sand-coloured triangles at the edge. A ribbed olive-brown fabric strap runs between wide lugs. There is no date.",
  "identify": [
   "Two rings of numbers, 1 to 12 and 13 to 24, on a black dial with small sand triangles.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, matt steel, 38 mm wide. The sides run in one long line into four broad, plain lugs with straight tips.",
+   "text": "Round, matt steel, 38 mm wide. The sides run in one long line into the lugs.",
    "at": [
     48,
     214
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four broad, plain lugs with straight tips.",
+   "at": [
+    147,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged steel crown at 3, without guards. No pushers.",
+   "at": [
+    183,
+    140
    ]
   },
   {
@@ -84,7 +104,8 @@
    ]
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "All of 1 to 12 in bold white, upright. Inside them stands a small upright ring from 13 to 24.",
    "at": [
     142,
@@ -124,14 +145,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large ridged steel crown at 3, without guards. No pushers.",
-   "at": [
-    183,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -208,7 +221,8 @@
    "src": 1
   }
  },
- "story": "Hamilton made field watches for United States forces. The model behind this one is a general-issue watch of the Vietnam War years. It followed a military rule book, MIL-W-3818B of 1962, which became MIL-W-46374 in 1964. Hamilton, Benrus and others built such watches, and one type was issued from 1969 into the 1980s. They were small, about 34 mm, with a black dial, two rings of numbers and a hand-wound movement. In late 2017 Hamilton brought the design back as the Khaki Field Mechanical, first in Japan. It is larger, at 38 mm, and has a sapphire glass. Since 2019 it uses the H-50 movement, which runs for 80 hours. Hamilton calls it a faithful recreation of its 1960s forebear. It meets no military rule today.",
+ "story": "Hamilton made field watches for United States forces. The model behind this one is a general-issue watch of the Vietnam War years. It followed a military rule book, MIL-W-3818B of 1962, which became MIL-W-46374 in 1964. Hamilton, Benrus and others built such watches, and one type was issued from 1969 into the 1980s. They were small, about 34 mm, with a black dial, two rings of numbers and a hand-wound movement. In late 2017 Hamilton brought the design back as the Khaki Field Mechanical, first in Japan. It is larger, at 38 mm, and has a sapphire glass. Hamilton calls it a faithful recreation of its 1960s forebear. It meets no military rule today.",
+ "note": "The drawing shows the modern 38 mm version in steel with a black dial, made with this movement since 2019. It is wound by hand and runs on calibre H-50, for 80 hours.",
  "lookalikes": [
   {
    "id": 43,
@@ -232,7 +246,9 @@
   }
  ],
  "price": {
-  "range": "€625",
+  "low": 625,
+  "high": 625,
+  "state": "new",
   "covers": "new from the maker, this 38 mm version on a fabric strap",
   "estimate": false,
   "date": "2026-12",

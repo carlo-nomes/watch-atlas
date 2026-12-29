@@ -14,6 +14,10 @@
   "what": "ref. DB28TIS8C6PN/S, titanium",
   "when": "2011"
  },
+ "real": {
+  "label": "ref. DB28TIS8C6PN/S",
+  "source": 1
+ },
  "summary": "A large round watch in mirror-polished titanium with its crown at 12. Long hollow arms hold the strap. They turn on round pivots at 3 and 9. There is no closed dial: a tall black triangle stands in the middle of a grey striped movement. The hours are small polished balls on a silver ring. The balance wheel swings in the open below the centre, and under it sits a ball that shows the moon.",
  "identify": [
   "Four long, hollow arms instead of lugs, hinged on round pivots at 3 and 9.",
@@ -35,28 +39,86 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A wide, smooth, rounded titanium ring. At 6 its inner edge dips down in a flat, angular step to make room for the moon.",
+   "name": "Lugs",
+   "text": "None of the usual kind. Arms that swing hold the strap.",
    "at": null
   },
   {
    "name": "Arms",
+   "of": "Lugs",
    "text": "Four long, curved titanium arms take the place of lugs. Each has a long slot cut out, so you can see through it. They run from the pivots to the corners of the strap.",
    "at": null
   },
   {
    "name": "Pivots",
+   "of": "Lugs",
    "text": "A round polished cap at 3 and one at 9. The upper and the lower arm meet there and can swing.",
    "at": null
   },
   {
-   "name": "Crown",
+   "name": "Crown and buttons",
    "text": "At 12, between the strap and the case. A short cylinder with cut-out sides and a ribbed top.",
    "at": null
   },
   {
-   "name": "Hour ring",
-   "text": "A polished silver-coloured ring with a groove along its middle. It carries the hour balls.",
+   "name": "Ring",
+   "text": "A wide, smooth, rounded titanium ring. At 6 its inner edge dips down in a flat, angular step to make room for the moon.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Sapphire.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "There is no closed dial. A tall dark triangle stands in the middle of a grey striped movement.",
+   "at": null
+  },
+  {
+   "name": "Middle plate",
+   "of": "Dial",
+   "text": "A tall black-looking triangle with slightly curved sides and a narrow top just below 12. It is polished like a mirror and widens towards the balance wheel.",
+   "at": null
+  },
+  {
+   "name": "Striped plate",
+   "of": "Dial",
+   "text": "Dark grey metal with broad vertical stripes fills the rest of the dial. Its two curved edges sweep down from the top. Part of a toothed wheel shows at 10 and at 2, with a few red stones.",
+   "at": null
+  },
+  {
+   "name": "Balance wheel",
+   "of": "Dial",
+   "text": "A wheel with thin blue spokes and small weights below the centre. A straight steel bar crosses it from left to right.",
+   "at": null
+  },
+  {
+   "name": "Balance supports",
+   "of": "Dial",
+   "text": "A thin triangular steel arm at each end of the bar, screwed to the lower corners of the black plate. Each holds a red stone.",
+   "at": null
+  },
+  {
+   "name": "Moon phase",
+   "text": "A ball at 6 in a round polished cup, one half blue and one half silver-coloured. It turns to show the phase.",
+   "at": null,
+   "of": "Dial"
+  },
+  {
+   "name": "Running pointer",
+   "of": "Dial",
+   "text": "A tiny pointer at the inner edge of the minute ring between 2 and 3.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "The name, the model and the number stand on a plate on the back.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "A narrow, matt silver ring inside the hour ring, split by sixty thin black lines. It stops at the moon.",
    "at": null
   },
   {
@@ -65,48 +127,40 @@
    "at": null
   },
   {
-   "name": "Minute ring",
-   "text": "A narrow, matt silver ring inside the hour ring, split by sixty thin black lines. It stops at the moon.",
+   "name": "Hour ring",
+   "of": "Hour markers",
+   "text": "A polished silver-coloured ring with a groove along its middle. It carries the hour balls.",
    "at": null
   },
   {
-   "name": "Middle plate",
-   "text": "A tall black-looking triangle with slightly curved sides and a narrow top just below 12. It is polished like a mirror and widens towards the balance wheel.",
+   "name": "Hour hand",
+   "text": "Silver-coloured, made of two thin bars that run together into a small ring and a sharp point. It ends well inside the minute ring.",
    "at": null
   },
   {
-   "name": "Striped plate",
-   "text": "Dark grey metal with broad vertical stripes fills the rest of the dial. Its two curved edges sweep down from the top. Part of a toothed wheel shows at 10 and at 2, with a few red stones.",
-   "at": null
-  },
-  {
-   "name": "Hands",
-   "text": "Two silver-coloured hands, each made of two thin bars that run together into a small ring and a sharp point. The hour hand ends well inside the minute ring, the minute hand reaches it.",
+   "name": "Minute hand",
+   "text": "Made in the same way. It reaches the minute ring.",
    "at": null
   },
   {
    "name": "Centre",
+   "of": "Minute hand",
    "text": "A round polished hub with a short, wide tail below it.",
    "at": null
   },
   {
-   "name": "Balance wheel",
-   "text": "A wheel with thin blue spokes and small weights below the centre. A straight steel bar crosses it from left to right.",
+   "name": "Seconds hand",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Balance supports",
-   "text": "A thin triangular steel arm at each end of the bar, screwed to the lower corners of the black plate. Each holds a red stone.",
+   "name": "Date",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Moon",
-   "text": "A ball at 6 in a round polished cup, one half blue and one half silver-coloured. It turns to show the phase.",
-   "at": null
-  },
-  {
-   "name": "Running pointer",
-   "text": "A tiny pointer at the inner edge of the minute ring between 2 and 3.",
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
@@ -191,6 +245,7 @@
   }
  },
  "story": "David Zanetta and Denis Flageollet founded De Bethune in 2002. The workshop is in Sainte-Croix in Switzerland. The DB28 of 2010 is one of their best-known watches. It looks like a spaceship, but part of the idea is old: the crown stands at 12, as on a pocket watch. The arms that hold the strap are hinged and sprung, so they follow the wrist. De Bethune had patented them in 2006. The moon is a real ball that turns, and it should be one day off only after 122 years. The movement runs for six days, and a gauge on the back shows how much is left. In November 2011 the DB28 won the Aiguille d'Or, the top prize of the Geneva Grand Prix. A series of fifty followed in 2012 to mark it, and many more versions have come since.",
+ "note": "The drawing shows the titanium watch that won the Geneva prize of 2011, with a silver-coloured hour ring. It is wound by hand and runs on calibre DB2115, for six days. A sister version has a blue hour ring and blue hands.",
  "lookalikes": [
   {
    "id": 41,
@@ -216,7 +271,9 @@
   "De Bethune DB28 Tourbillon"
  ],
  "price": {
-  "range": "about €70,000 to €130,000",
+  "low": 70000,
+  "high": 130000,
+  "state": "used",
   "covers": "Pre-owned, titanium. A dealer asked 60,000 pounds for the version with the blue ring, and two others made 126,000 Swiss francs each at Phillips in 2021 and 2022. A rare one of 2010 made 195,300. Rough conversions. New in 2011: 89,400 Swiss francs.",
   "estimate": true,
   "date": "2026-12",

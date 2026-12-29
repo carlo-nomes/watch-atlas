@@ -14,6 +14,10 @@
   "what": "ref. 722.936, orange minute hand",
   "when": "1970s"
  },
+ "real": {
+  "label": "ref. 722.936",
+  "source": 3
+ },
  "summary": "A big steel dive watch of 43 mm with a barrel-shaped case that swallows the lugs. The black turning ring carries only the numbers 15, 30 and 45. Inside it stands a second, polished steel ring with many flat sides, like a large nut, that holds the glass. The black dial has big blocks of pale glow paint in orange frames, with larger ones at 12, 6 and 9. The minute hand is bright orange with a broad arrow-shaped tip. The date at 3 has a raised steel frame. Under the centre the dial says 75 ATM, which stands for 750 metres.",
  "identify": [
   "A polished steel ring with many flat sides between the glass and the black turning ring.",
@@ -31,7 +35,17 @@
  "parts": [
   {
    "name": "Case",
-   "text": "A thick barrel-shaped steel case, 43 mm wide and a little taller. The top and bottom are rounded and brushed, the sides bulge out. There are no separate lugs.",
+   "text": "A thick barrel-shaped steel case, 43 mm wide and a little taller. The top and bottom are rounded and brushed, the sides bulge out.",
+   "at": null
+  },
+  {
+   "name": "Lugs",
+   "text": "None that can be seen.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A thick ridged steel crown at 3 with a smooth domed end. It has no guards and sits partly in the bulge of the case.",
    "at": null
   },
   {
@@ -40,12 +54,14 @@
    "at": null
   },
   {
-   "name": "Ring marks",
+   "name": "Dive scale",
+   "of": "Ring",
    "text": "A pale green-white triangle at 12 points inwards. Thin white lines stand at every five minutes, and short ones at every minute from 0 to 15. The numbers 15, 30 and 45 stand with their feet to the centre, so 30 is upside down.",
    "at": null
   },
   {
    "name": "Glass ring",
+   "of": "Ring",
    "text": "A wide polished steel ring inside the black one. Its outer edge is cut into many flat sides, so it looks like a nut. It holds the glass.",
    "at": null
   },
@@ -60,12 +76,17 @@
    "at": null
   },
   {
-   "name": "Minute lines",
+   "name": "Lettering",
+   "text": "A round emblem with a cross stands under 12, then a bar for the maker name, then AUTOMATIC. Below the centre stand Super Sea Wolf in script and 75 ATM in small pale capitals. SWISS T and < 25 mc follow the lower edge.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
    "text": "Thin grey-white lines for each minute on the outer ring, with thicker ones at the hours.",
    "at": null
   },
   {
-   "name": "Hour blocks",
+   "name": "Hour markers",
    "text": "Upright blocks of pale green-cream glow paint, each in an orange frame. Those at 12 and 6 are tall and wide, the one at 9 is wide and lies flat. The smaller ones at 1, 2, 4, 5, 7, 8, 10 and 11 turn with the dial.",
    "at": null
   },
@@ -90,23 +111,18 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "A round emblem with a cross stands under 12, then a bar for the maker name, then AUTOMATIC. Below the centre stand Super Sea Wolf in script and 75 ATM in small pale capitals. SWISS T and < 25 mc follow the lower edge.",
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A thick ridged steel crown at 3 with a smooth domed end. It has no guards and sits partly in the bulge of the case.",
-   "at": null
-  },
-  {
-   "name": "Bracelet",
+   "name": "Band",
    "text": "Steel, in three columns: a broad middle row with a narrower rounded link on each side, set half a step apart. The Craft and Tailored page says it is the original Zodiac bracelet.",
    "at": null
   },
   {
    "name": "Join",
-   "text": "The bracelet goes straight into a slot in the top and bottom of the case. No lugs can be seen.",
+   "text": "The bracelet goes straight into a slot in the top and bottom of the case.",
    "at": null
   }
  ],
@@ -167,7 +183,8 @@
    "src": 3
   }
  },
- "story": "The Sea Wolf of 1953 was one of the early watches made for divers. Fifteen years later Zodiac built a much tougher one beside it. WatchTime dates the Super Sea Wolf to 1968 and says it was aimed at professional divers. It was rated for 750 metres, far more than a diver needs. The heavy barrel case came from the case maker EPSA, known for its Super Compressor dive cases. The turning ring could be locked, so a bump under water would not change the time that a diver had left. Zodiac advertised its minute hand and markers in Blaze Orange, easy to see at any depth. One version also shows the weekday next to the date. The brand returned to the design later with the Super Sea Wolf 68, which keeps the barrel case, is 44 mm wide and is rated for 1,000 metres.",
+ "story": "The Sea Wolf of 1953 was one of the early watches made for divers. Fifteen years later Zodiac built a much tougher one beside it. WatchTime dates the Super Sea Wolf to 1968 and says it was aimed at professional divers. It was rated for 750 metres, far more than a diver needs. The heavy barrel case came from the case maker EPSA, known for its Super Compressor dive cases. The turning ring could be locked, so a bump under water would not change the time that a diver had left. Zodiac advertised its minute hand and markers in Blaze Orange, easy to see at any depth. The brand returned to the design later with the Super Sea Wolf 68, which keeps the barrel case, is 44 mm wide and is rated for 1,000 metres.",
+ "note": "The drawing shows a steel watch of the 1970s with a black dial and an orange minute hand. It is automatic and runs on calibre 72 B. Another version also shows the weekday.",
  "lookalikes": [
   {
    "id": 95,
@@ -192,7 +209,9 @@
   "Zodiac Super Sea Wolf 68"
  ],
  "price": {
-  "range": "about €1,500 to €4,000",
+  "low": 1500,
+  "high": 4000,
+  "state": "used",
   "covers": "Vintage examples of this reference. Monaco Legend sold one for 3,750 euros, premium included. Craft and Tailored asked 1,650 US dollars for the drawn watch and Emmy Watch 3,000 for another. Dollars were not converted at an exact rate.",
   "link": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-24/lot-71",
   "estimate": true,

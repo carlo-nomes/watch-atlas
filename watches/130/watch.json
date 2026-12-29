@@ -14,6 +14,10 @@
   "what": "first type, no. 53/99T, platinum, 38 mm",
   "when": "about 1999"
  },
+ "real": {
+  "label": "number 53/99T",
+  "source": 1
+ },
  "summary": "A round platinum watch of 38 mm with a warm salmon-coloured dial and no hands in the middle. The time is on a small silver dial on the right, held by three screws. On the left a round opening shows the tourbillon, a turning cage that carries the balance. A third, smaller opening near 6 shows the wheel of the constant-force device. A blue hand at the top left points at a curved row of numbers from 0 to 42, the power gauge. Old-fashioned black lettering follows the edge.",
  "identify": [
   "The time sits on a small silver dial at 3, held by three little ears with screws. The middle of the watch has no hands.",
@@ -35,13 +39,23 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "Four polished lugs that flow out of the case in a curve and end square. They get narrower towards the tips and bend down.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A flat round crown at 3 with a slanting rope pattern. Its colour is a pale pink gold, warmer than the case.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A narrow, smooth, rounded polished ring.",
    "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four polished lugs that flow out of the case in a curve and end square. They get narrower towards the tips and bend down.",
+   "name": "Glass",
+   "text": "Clear. Its material is not known.",
    "at": null
   },
   {
@@ -50,42 +64,32 @@
    "at": null
   },
   {
-   "name": "Time dial",
-   "text": "A round silver dial on the right half, a little under half as wide as the main dial. A steel frame with three round ears holds it, each ear with a slotted screw: at the top, at the lower left and at the lower right.",
-   "at": null
-  },
-  {
-   "name": "Time numerals",
-   "text": "Black Arabic numerals 1 to 12 in an old style, with their tops outwards, so the 6 is upside down. A ring like a railway track follows, then the minutes 5 to 60 in small figures, also with the tops outwards. The middle has a pattern of tiny pyramids.",
-   "at": null
-  },
-  {
-   "name": "Time hands",
-   "text": "Two blue steel hands. Each starts wide at the round centre and narrows in a curve to a thin tip. The minute hand reaches the track, the hour hand the numerals.",
-   "at": null
-  },
-  {
    "name": "Tourbillon opening",
+   "of": "Dial",
    "text": "A large round opening on the left half, about as wide as the time dial. A flat silver ring with a circle of black dots lies around it.",
    "at": null
   },
   {
    "name": "Tourbillon",
-   "text": "In the opening: a steel cage with three curved arms and a gold-coloured balance wheel, with a ruby in the middle.",
+   "of": "Dial",
+   "text": "In the large opening: a steel cage with three curved arms and a gold-coloured balance wheel, with a ruby in the middle.",
    "at": null
   },
   {
    "name": "Tourbillon bridge",
+   "of": "Dial",
    "text": "One straight polished steel arm from the middle of the tourbillon down to about 7, on the outside of the opening. It ends in a foot shaped like a blunt triangle with one large screw and two pins.",
    "at": null
   },
   {
    "name": "Remontoir opening",
+   "of": "Dial",
    "text": "A small round opening just above 6 with a gold-coloured wheel. A short steel arm runs from its middle to the right and ends in the same triangular foot.",
    "at": null
   },
   {
    "name": "Power gauge",
+   "of": "Dial",
    "text": "A blue drop-shaped hand turns on a point at the upper left. It points to the right at the numbers 0, 10, 20, 30 and 42, which run down in a curve from the top near 12.",
    "at": null
   },
@@ -95,17 +99,48 @@
    "at": null
   },
   {
-   "name": "Seconds hand and date",
+   "name": "Minute track",
+   "text": "On the small time dial: a ring like a railway track around the hour numerals, then the minutes 5 to 60 in small figures with their tops outwards.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "On the small time dial: black Arabic numerals 1 to 12 in an old style, with their tops outwards, so the 6 is upside down.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "Blue steel, on the small time dial. It starts wide at the round centre and narrows in a curve to a thin tip that reaches the numerals.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "Blue steel, with the same shape. It reaches the track.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A flat round crown at 3 with a slanting rope pattern. Its colour is a pale pink gold, warmer than the case.",
+   "name": "Date",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Strap",
+   "name": "Small dials",
+   "text": "One, for the time, at 3. The two other round shapes are openings.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 3",
+   "of": "Small dials",
+   "text": "Shows the time. A round silver dial on the right half, a little under half as wide as the main dial. A steel frame with three round ears holds it, each ear with a slotted screw: at the top, at the lower left and at the lower right. The middle has a pattern of tiny pyramids.",
+   "at": null
+  },
+  {
+   "name": "Band",
    "text": "Black alligator leather with large scales and dark stitching, with a platinum pin buckle.",
    "at": null
   },
@@ -173,6 +208,7 @@
   }
  },
  "story": "Breguet turned down a tourbillon by François-Paul Journe, so he built his own. His first tourbillon wristwatch was ready in 1991, and he wore it himself. In 1999 he started his own brand with a series version, and used an old trick to pay for it. Twenty buyers paid in advance, and their watches got the numbers 1 to 20 on the dial. The regular watches followed. A tourbillon turns the balance to even out the pull of gravity. The second device, the remontoir d'égalité, winds a small spring again and again, so that the balance always gets the same push. You can see its wheel near 6. The movements were of brass until 2003, and SJX puts the total between about 280 and 400 watches. In 2004 a new model with jumping seconds took over. That one was made until 2018.",
+ "note": "The drawing shows the first type in platinum of about 1999, 38 mm wide, with a pink gold-coloured dial. It is wound by hand and runs on calibre 1498, with a tourbillon. A model with jumping seconds took over in 2004.",
  "lookalikes": [
   {
    "id": 69,
@@ -202,7 +238,9 @@
   "F.P. Journe Ruthenium Tourbillon, 40 mm"
  ],
  "price": {
-  "range": "about €450,000 to €1,200,000",
+  "low": 450000,
+  "high": 1200000,
+  "state": "auction",
   "covers": "Auction results at Phillips in 2022 for this first type: 441,000 Swiss francs for a white gold dial from 2003, and 1,240,000 US dollars for a pink gold dial from about 1999. Rounded and not converted at an exact rate. Later models with jumping seconds cost less.",
   "estimate": true,
   "date": "2026-12",

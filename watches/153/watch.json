@@ -14,6 +14,10 @@
   "what": "rose gold, silver-coloured dial, tan strap",
   "when": "about 2018"
  },
+ "real": {
+  "label": "the rose gold version",
+  "source": 1
+ },
  "summary": "A calm round watch of 40.8 mm in rose gold that hides a full calendar. The silver-coloured dial has slim gold bars and leaf-shaped hands. A large window at 3 shows the date. In the centre sits one more, very short hand with an arrow tip. It points to the hour marker that stands for the month: 1 is January, 12 is December. A seconds dial is at 6 and a small power gauge marked UP and DOWN is at 9. The leap year shows only on the back.",
  "identify": [
   "A tiny arrow-shaped third hand in the centre that points to the month.",
@@ -35,13 +39,18 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A smooth, domed, polished ring, about a tenth as wide as the dial.",
+   "name": "Lugs",
+   "text": "Four lugs that flow out of the case in a soft curve and bend down. They are narrow at the waist and end in a broad, blunt foot.",
    "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four lugs that flow out of the case in a soft curve and bend down. They are narrow at the waist and end in a broad, blunt foot.",
+   "name": "Crown and buttons",
+   "text": "Medium-sized, finely ribbed rose gold crown at 3, with an M on its end. No pushers show on the sides.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A smooth, domed, polished ring, about a tenth as wide as the dial.",
    "at": null
   },
   {
@@ -55,13 +64,18 @@
    "at": null
   },
   {
-   "name": "Hour markers",
-   "text": "Slim applied rose gold bars at 1, 2, 4, 5, 7, 8, 10 and 11, and a double bar at 12. Those at 5 and 7 are shorter. There is none at 3, 6 and 9.",
+   "name": "Lettering",
+   "text": "The maker name in thin black flowing script, under 12. SWISS and MADE in tiny capitals at the lower edge, left and right of the seconds dial.",
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The maker name in thin black flowing script, under 12. SWISS and MADE in tiny capitals at the lower edge, left and right of the seconds dial.",
+   "name": "Minute track",
+   "text": "None. Only the hours are marked.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Slim applied rose gold bars at 1, 2, 4, 5, 7, 8, 10 and 11, and a double bar at 12. Those at 5 and 7 are shorter. There is none at 3, 6 and 9.",
    "at": null
   },
   {
@@ -75,28 +89,36 @@
    "at": null
   },
   {
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at 6.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "A large window at 3 shows the date. A very short hand in the centre shows the month.",
+   "at": null
+  },
+  {
    "name": "Month hand",
+   "of": "Date",
    "text": "A very short gold hand with an arrow tip, under the other two. It is hardly longer than the centre cap is wide. In the photos it points to 5, which stands for May.",
    "at": null
   },
   {
    "name": "Date window",
+   "of": "Date",
    "text": "A large, almost square window at 3 with a sloped, stepped frame in the dial colour. It shows one large black number on a pale grey ground.",
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "At 6, about a third as wide as the dial. A thin dark circle, twelve fine strokes and a slightly sunken lighter centre. It has one thin dark hand.",
+   "name": "Small dials",
+   "text": "One, for the seconds. It stands at 6 and is about a third as wide as the dial. A thin dark circle, twelve fine strokes and a slightly sunken lighter centre. It has one thin dark hand.",
    "at": null
   },
   {
    "name": "Power gauge",
+   "of": "Small dials",
    "text": "At 9, without a frame. A short thin hand turns from a small pin and points outwards to a few strokes. UP stands above and DOWN below, in small black capitals that follow the curve.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "Medium-sized, finely ribbed rose gold crown at 3, with an M on its end. No pushers show on the sides.",
    "at": null
   },
   {
@@ -171,6 +193,7 @@
   }
  },
  "story": "H. Moser & Cie is an old name that was brought back in this century. This watch was presented at the end of 2005, 200 years after the founder was born, and it was called Perpetual 1. The movement was developed with the watchmaker Andreas Strehler. It won the prize for complicated watches in Geneva in 2006. Most perpetual calendars crowd the dial with small circles for day, month and leap year. This one leaves nearly all of that out. The twelve hour markers also serve as the twelve months, so one short arrow is enough. The date jumps at midnight in one go, also at the end of a short month. It can be set forwards and backwards with the crown. The leap year sits on the back, where it does not disturb the dial. Later versions have smoky dials that darken towards the edge, called fumé.",
+ "note": "The drawing shows the rose gold version of about 2018 with a silver-coloured dial, on a tan leather strap. It is wound by hand and runs on calibre HMC 341, for seven days.",
  "lookalikes": [
   {
    "id": 29,
@@ -191,7 +214,9 @@
   "H. Moser & Cie Mayu"
  ],
  "price": {
-  "range": "about €14,000 to €23,000",
+  "low": 14000,
+  "high": 23000,
+  "state": "auction",
   "covers": "Estimate for the drawn watch at Phillips in 2020. It sold for CHF 23,940. New, Mr Porter listed a rose gold one with a blue dial at €56,650.",
   "estimate": true,
   "date": "2026-12",

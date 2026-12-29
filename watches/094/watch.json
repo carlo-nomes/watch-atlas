@@ -12,6 +12,10 @@
   "what": "steel on bracelet",
   "when": "2020 to today"
  },
+ "real": {
+  "label": "ref. WSPA0013",
+  "source": 4
+ },
  "summary": "A round polished steel watch with a wide smooth ring. The silver dial has only four large numbers and a square minute track inside the circle. A cap with a blue stone covers the crown and hangs on a small link. The bracelet sits on a bar with rounded caps.",
  "identify": [
   "A square track in a round dial, with only four big numbers.",
@@ -33,6 +37,22 @@
    "at": [
     144,
     190
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "No normal lugs. A bar above and below the case ends in rounded caps.",
+   "at": [
+    148,
+    64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged steel cap with a pointed blue stone, screwed over the crown at 3. A small bent link just below it keeps the cap on the case. No pushers.",
+   "at": [
+    181,
+    140
    ]
   },
   {
@@ -84,7 +104,8 @@
    ]
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Only 12, 3, 6 and 9: large, black and upright. The real ones have more curl than drawn here.",
    "at": [
     100,
@@ -126,14 +147,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged steel cap with a pointed blue stone, screwed over the crown at 3. A small bent link just below it keeps the cap on the case. No pushers.",
-   "at": [
-    181,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet with two plain side rows and a ribbed centre.",
    "at": [
@@ -143,7 +156,7 @@
   },
   {
    "name": "Join",
-   "text": "No normal lugs. A bar above and below the case ends in rounded caps and carries the bracelet.",
+   "text": "The bars above and below the case carry the bracelet.",
    "at": [
     50,
     64
@@ -208,6 +221,7 @@
   }
  },
  "story": "Cartier launched the Pasha in 1985 as a round, sporty watch in yellow gold, 38 mm wide. That was unusual for a house known for the rectangular Tank and the square Santos. The design is usually credited to Gérald Genta, who also drew the Royal Oak and the Nautilus. Cartier itself does not name him; the credit comes from dealers and writers. The story goes that Louis Cartier made a waterproof watch for the Pasha of Marrakesh in the 1930s, but there is no hard evidence for that watch. The look is certain: a screw cap over the crown, held by a small chain, four large numerals and a square track inside a round dial. Cartier relaunched the Pasha in 2020 in 41 and 35 mm, with its own automatic movement and a see-through back.",
+ "note": "The drawing shows the modern steel model on a bracelet, made since 2020, without a date. It is automatic and runs on calibre 1847 MC.",
  "lookalikes": [
   {
    "id": 53,
@@ -219,7 +233,9 @@
   }
  ],
  "price": {
-  "range": "€2,500–8,000",
+  "low": 2500,
+  "high": 8000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

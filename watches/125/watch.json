@@ -15,6 +15,10 @@
   "what": "ref. 3646, Type D",
   "when": "1943"
  },
+ "real": {
+  "label": "ref. 3646, Type D",
+  "source": 3
+ },
  "summary": "A very large steel watch of 47 mm from 1943 with a cushion-shaped case: four bulging sides that meet in four clear corners. A wire loop at the top and the bottom holds a thick leather strap. A round polished ring stands up around a domed plastic glass. The black dial is bare: large numerals 12, 3, 6 and 9, a bar at each other hour, two straight hands with short points, and no name, no seconds and no date. The glowing paint has aged to orange.",
  "identify": [
   "Large cushion case with a thin wire loop at top and bottom instead of lugs.",
@@ -47,6 +51,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A ridged onion crown at 3: widest near its outer end and tapering towards the case. It screws down. There is no guard; the lever guard came with later models.",
+   "at": [
+    173,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A round polished steel ring with a tall, upright wall. It does not turn.",
    "at": [
@@ -64,11 +76,21 @@
   },
   {
    "name": "Dial",
-   "text": "Plain black, built in two layers: the markers are cut out of the top layer so that the glowing layer below shows through. Earlier dials carried the words RADIOMIR PANERAI under 12; this one has no lettering at all.",
+   "text": "Plain black, built in two layers: the markers are cut out of the top layer so that the glowing layer below shows through.",
    "at": [
     112,
     158
    ]
+  },
+  {
+   "name": "Lettering",
+   "text": "None at all. Earlier dials carried the words RADIOMIR PANERAI under 12.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -108,14 +130,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A ridged onion crown at 3: widest near its outer end and tapering towards the case. It screws down. There is no guard; the lever guard came with later models.",
-   "at": [
-    173,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -189,6 +203,7 @@
   }
  },
  "story": "Panerai of Florence supplied the Italian navy with instruments and had its own glowing paste, Radiomir, named in a patent paper of 1916. Around 1936 the navy asked for a watch that its divers could wear under water. After a few prototypes, the reference 3646 followed, delivered from April 1940. Rolex made the watches and Panerai the dials. The first ones had RADIOMIR PANERAI on the dial. The version drawn here is later: Type D of 1943, with a dial that names nobody. It comes from an order of 720 watches made in 1943, almost all of which went to the German navy and its combat swimmers. About 211 watches of this reference are known today, 79 of them of Type D.",
+ "note": "The drawing shows the steel Type D of 1943 with a dial without a name, on a dark brown leather strap. It is wound by hand and runs on calibre 618. The first ones had a name on the dial.",
  "lookalikes": [
   {
    "id": 26,
@@ -209,7 +224,9 @@
   "Rolex 2533"
  ],
  "price": {
-  "range": "€56,000–93,000",
+  "low": 56000,
+  "high": 93000,
+  "state": "auction",
   "covers": "Sales of reference 3646 at Phillips: a Type D watch for 65,000 Swiss francs in May 2018 and a watch of a later batch for 94,500 Swiss francs in May 2022. Converted at the rates Phillips shows on each page",
   "estimate": true,
   "date": "2026-12",

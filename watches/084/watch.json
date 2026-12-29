@@ -12,6 +12,10 @@
   "what": "automatic version",
   "when": "second half of the 1980s"
  },
+ "real": {
+  "label": "the 1980s version",
+  "source": 3
+ },
  "summary": "A round calendar stopwatch watch with a wide gold-coloured ring carrying large Roman numerals. The cream dial holds four black-rimmed circles in a cross, with weekday, month and moon. A separate hand points to the date at the edge.",
  "identify": [
   "Glance: Roman numerals on a gold-coloured ring, four circles in a cross, and a moon at 6.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round, with steel lugs and a gold-coloured top.",
+   "text": "Round, with a gold-coloured top.",
    "at": [
     57,
     215
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four straight steel lugs with flat ends.",
+   "at": [
+    145,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged gold-coloured crown at 3. Square pushers at 2 and 4 with a dark stripe.",
+   "at": [
+    180,
+    140
    ]
   },
   {
@@ -50,18 +70,10 @@
   },
   {
    "name": "Dial",
-   "text": "Warm cream, with a fine minute track inside the date numbers.",
+   "text": "Warm cream.",
    "at": [
     120,
     165
-   ]
-  },
-  {
-   "name": "Hour markers",
-   "text": "Eight short black bars. The circles take the places at 12, 3, 6 and 9.",
-   "at": [
-    122,
-    103
    ]
   },
   {
@@ -70,6 +82,22 @@
    "at": [
     130,
     140
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine black lines in a ring, just inside the date numbers.",
+   "at": [
+    83,
+    186.5
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Eight short black bars. The circles take the places at 12, 3, 6 and 9.",
+   "at": [
+    122,
+    103
    ]
   },
   {
@@ -106,6 +134,7 @@
   },
   {
    "name": "Weekday and month",
+   "of": "Date",
    "text": "Two small windows side by side in the top circle, showing FRI and DEC.",
    "at": [
     100,
@@ -122,18 +151,11 @@
   },
   {
    "name": "Moon phase",
+   "of": "Small dials",
    "text": "Curved window in the upper half of the circle at 6, with a gold moon and stars on dark blue.",
    "at": [
     100,
     163
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged gold-coloured crown at 3. Square pushers at 2 and 4 with a dark stripe.",
-   "at": [
-    180,
-    140
    ]
   },
   {
@@ -146,7 +168,7 @@
   },
   {
    "name": "Join",
-   "text": "Strap on a pin between straight steel lugs, with a small open gap.",
+   "text": "Strap on a pin between the lugs, with a small open gap.",
    "at": [
     100,
     63
@@ -205,6 +227,7 @@
   }
  },
  "story": "Universal Genève presented the Tri-Compax in 1943 and launched it in 1944, for the 50th anniversary of the company. It put a stopwatch, a full calendar with date, weekday and month, and the phases of the moon into one wristwatch. According to Wikipedia, President Harry Truman wore one at the Potsdam Conference, and Eric Clapton wore a version with a so-called panda dial in the 1960s. The watch drawn here is a much later one, from the second half of the 1980s, with an automatic Valjoux 7751 movement. It keeps the calendar, the moon and the date shown by a hand, and adds a wide gold-coloured ring with Roman numerals. Classic examples look different: they are wound by hand and have no such ring.",
+ "note": "The drawing shows the version of the second half of the 1980s, with a gold-coloured ring and steel lugs. It is automatic and runs on the Valjoux 7751. The classic ones are wound by hand.",
  "lookalikes": [
   {
    "id": 28,
@@ -224,7 +247,9 @@
   }
  ],
  "price": {
-  "range": "€2,500–15,000",
+  "low": 2500,
+  "high": 15000,
+  "state": "used",
   "covers": "from the 1980s automatic version (low end) to classic hand-wound ones from the 1940s to 1960s (high end)",
   "estimate": true,
   "date": "2026-12",

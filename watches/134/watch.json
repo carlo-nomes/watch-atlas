@@ -14,6 +14,10 @@
   "what": "ref. 263-22, steel, white dial",
   "when": ""
  },
+ "real": {
+  "label": "ref. 263-22",
+  "source": 1
+ },
  "summary": "A round steel watch of 38 mm with the face of an old ship's clock. Tall black Roman numerals stand on a white dial. A small power gauge sits at 12 and a larger seconds dial at 6, with the red number 1846 and a round date window inside it. The dark blue hands carry glow paint: a round spot on the hour hand, a long strip on the minute hand. The edge of the steel ring is cut into fine ridges, like a coin. Four straight lugs hold a black leather strap.",
  "identify": [
   "The red number 1846 inside the small seconds dial at 6.",
@@ -35,8 +39,9 @@
    "at": null
   },
   {
-   "name": "Ring",
-   "text": "A steel ring that is wider than the case below it. Its outer edge has fine upright ridges all round. Inside, a smooth brushed slope leads down to the dial.",
+   "name": "Number plate",
+   "of": "Case",
+   "text": "A narrow steel plate on the left side of the case, held by two small screws. The number of the watch stands on it in script.",
    "at": null
   },
   {
@@ -45,8 +50,18 @@
    "at": null
   },
   {
-   "name": "Number plate",
-   "text": "A narrow steel plate on the left side of the case, held by two small screws. The number of the watch stands on it in script.",
+   "name": "Crown and buttons",
+   "text": "A large steel crown at 3 with deep ridges and an emblem on its end, which is left out of a drawing. No guards and no pushers.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "A steel ring that is wider than the case below it. Its outer edge has fine upright ridges all round. Inside, a smooth brushed slope leads down to the dial.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Sapphire.",
    "at": null
   },
   {
@@ -55,43 +70,36 @@
    "at": null
   },
   {
-   "name": "Minute track",
-   "text": "Two thin black circles with a line for each minute between them, at the very edge of the dial. It runs all the way round, and the seconds dial almost touches it at 6.",
-   "at": null
-  },
-  {
-   "name": "Glow dots",
-   "text": "A round pale yellow dot at each hour, set on the minute track.",
-   "at": null
-  },
-  {
-   "name": "Numerals",
-   "text": "Tall black Roman numerals with thick and thin strokes and serifs. Four is written IIII. Their feet point to the centre. VI is missing, and V and VII are partly cut off by the seconds dial.",
-   "at": null
-  },
-  {
-   "name": "Power gauge",
-   "text": "A small round dial at 12, just under XII. It has a black ring scale with 1/4, 1/2 and 3/4, and a short black hand. DOWN stands at the upper left and UP at the upper right, both in red.",
-   "at": null
-  },
-  {
    "name": "Lettering",
    "text": "The maker name stands in two words under the power gauge, with LE LOCLE and SUISSE in small letters below. The name becomes bars in a drawing.",
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "A round dial at 6, a good third as wide as the case. It has a fine double ring with 60, 10, 20, 40 and 50, and thin black lines that cross its outer zone.",
-   "at": null
-  },
-  {
    "name": "Red number",
+   "of": "Lettering",
    "text": "1846 in red numerals with serifs, in the upper half of the seconds dial. OFFICIALLY CERTIFIED CHRONOMETER runs in a small arc above it.",
    "at": null
   },
   {
-   "name": "Date",
-   "text": "A small round window low in the seconds dial. The figure is white or pale on a dark grey disc.",
+   "name": "Minute track",
+   "text": "Two thin black circles with a line for each minute between them, at the very edge of the dial. It runs all the way round, and the seconds dial almost touches it at 6.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Roman numerals inside the minute track, none at 6, with a round glow dot at every hour.",
+   "at": null
+  },
+  {
+   "name": "Glow dots",
+   "of": "Hour markers",
+   "text": "A round pale yellow dot at each hour, set on the minute track.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
+   "text": "Tall black Roman numerals with thick and thin strokes and serifs. Four is written IIII. Their feet point to the centre. VI is missing, and V and VII are partly cut off by the seconds dial.",
    "at": null
   },
   {
@@ -105,18 +113,46 @@
    "at": null
   },
   {
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at 6.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "A small round window low in the seconds dial. The figure is white or pale on a dark grey disc.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Two: the power gauge at 12 and the seconds at 6.",
+   "at": null
+  },
+  {
+   "name": "Power gauge",
+   "of": "Small dials",
+   "text": "A small round dial at 12, just under XII. It has a black ring scale with 1/4, 1/2 and 3/4, and a short black hand. DOWN stands at the upper left and UP at the upper right, both in red.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "A round dial at 6, a good third as wide as the case. It has a fine double ring with 60, 10, 20, 40 and 50, and thin black lines that cross its outer zone.",
+   "at": null
+  },
+  {
    "name": "Small seconds hand",
+   "of": "Small dials",
    "text": "A thin black needle with a small round tail.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A large steel crown at 3 with deep ridges and an emblem on its end, which is left out of a drawing. No guards and no pushers.",
+   "name": "Band",
+   "text": "Black leather with a crocodile pattern and black stitching.",
    "at": null
   },
   {
-   "name": "Band",
-   "text": "Black leather with a crocodile pattern and black stitching. It fits between the lugs with a straight end.",
+   "name": "Join",
+   "text": "The strap fits between the lugs with a straight end.",
    "at": null
   }
  ],
@@ -189,6 +225,7 @@
   }
  },
  "story": "Ulysse Nardin founded his firm in Le Locle in 1846. It became known for marine chronometers, the exact clocks that ships needed to find their position at sea. In 1983 the businessman Rolf Schnyder bought the company and gave it a new start with the watchmaker Ludwig Oechslin. For the 150th birthday in 1996 they looked back at the old ship's clocks. The result was a wristwatch with the same kind of face: Roman numerals, a power gauge at the top and a large seconds dial at the bottom. The year 1846 stands on it in red. A Swiss testing office checked each movement, so the word chronometer is more than decoration. The watch opened a whole family. Larger Marine models followed in the years after 2000.",
+ "note": "The drawing shows the steel 38 mm version with a white dial, sold from about 1996 to at least 2010. It is automatic and runs on calibre UN-26.",
  "lookalikes": [
   {
    "id": 190,
@@ -217,7 +254,9 @@
   "Ulysse Nardin Marine Torpilleur"
  ],
  "price": {
-  "range": "about €2,000 to €3,500",
+  "low": 2000,
+  "high": 3500,
+  "state": "auction",
   "covers": "Pre-owned in steel, at auction. Reference 263-22 reached 2,125 Swiss francs at Antiquorum in 2020, 3,500 euros at Uhren Muser in 2023 and 3,380 euros at Dorotheum in 2024. The last two had papers.",
   "link": "https://dorotheum.com/en/l/8909825",
   "estimate": true,

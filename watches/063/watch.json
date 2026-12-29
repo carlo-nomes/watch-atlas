@@ -12,6 +12,10 @@
   "what": "Automatic, ref. 102713",
   "when": "from 2017"
  },
+ "real": {
+  "label": "ref. 102713",
+  "source": 4
+ },
  "summary": "A very thin, all-grey titanium watch. A round ring lies on an octagon and frames an eight-sided dial. The case has four cut corner blocks that hold the bracelet. The matt grey dial has thin black bars and tall figures at 12 and 6. Small seconds sit low on the left.",
  "identify": [
   "A round ring on an octagon with an eight-sided dial, everything in one matt grey, and small seconds between 7 and 8.",
@@ -81,6 +85,11 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
    "name": "Hour markers",
    "text": "Long, thin black bars at 1 to 5 and 9 to 11. There are none at 7 and 8, where the small seconds sit.",
    "at": [
@@ -89,7 +98,8 @@
    ]
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Tall, narrow black 12 and 6. No other numerals.",
    "at": [
     100,
@@ -114,11 +124,16 @@
   },
   {
    "name": "Seconds hand",
-   "text": "No seconds hand in the centre. A small black pointed one runs on the small seconds.",
+   "text": "None from the centre. A small black pointed one runs on the small seconds.",
    "at": [
     76,
     160
    ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Small dials",
@@ -127,11 +142,6 @@
     62,
     170
    ]
-  },
-  {
-   "name": "Date",
-   "text": "None.",
-   "at": null
   },
   {
    "name": "Band",
@@ -214,6 +224,7 @@
   }
  },
  "story": "Bulgari used the thin Octo Finissimo line to set one record after another. A tourbillon came in 2014 and a minute repeater in 2016. In 2017 this automatic version followed, presented as the thinnest automatic watch in the world. Its movement, calibre BVL 138, is only 2.23 mm thick. It winds itself with a small platinum weight set into the movement. The whole watch is 5.15 mm thick. Case, crown, dial and bracelet are all sandblasted titanium, so everything has the same matt grey. That single colour and the round ring on a many-sided case make it easy to spot. The eight-sided Octo case goes back to a 2004 watch from the Gérald Genta brand, which belonged to Bulgari. Bulgari relaunched it under its own name in 2012. Fabrizio Buonamassa, head of watch design at Bulgari, was responsible for the design.",
+ "note": "The drawing shows the automatic version in titanium, made from 2017. It runs on calibre BVL 138.",
  "lookalikes": [
   {
    "id": 4,
@@ -229,7 +240,9 @@
   }
  ],
  "price": {
-  "range": "€10,000–17,700",
+  "low": 10000,
+  "high": 17700,
+  "state": "both",
   "covers": "pre-owned to new. The maker lists this version at €17,700",
   "estimate": true,
   "date": "2026-12",

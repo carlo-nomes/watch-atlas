@@ -12,6 +12,10 @@
   "what": "first type, steel and gold",
   "when": "from 1984"
  },
+ "real": {
+  "label": "the first type of 1984",
+  "source": 3
+ },
  "summary": "A steel stopwatch with gold details and a white dial. Four raised gold tabs sit on the ring at 12, 3, 6 and 9. Three small dials stand at 12, 9 and 6. The crown and both pushers are gold and onion-shaped. The strap is red-brown leather.",
  "identify": [
   "Four raised tabs on the ring at 12, 3, 6 and 9",
@@ -29,7 +33,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Steel, wide, with long straight corners at the top and bottom. The right side bulges around the crown.",
+   "text": "Steel, wide. The right side bulges around the crown.",
    "at": [
     47,
     72
@@ -37,10 +41,27 @@
   },
   {
    "name": "Case screws",
+   "of": "Case",
    "text": "Eight small gold round heads on the case around the ring, two between each pair of tabs.",
    "at": [
     63,
     77
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "The corners of the case do the work of lugs. They are wide, straight and cut off flat, one on each side of the strap.",
+   "at": [
+    143,
+    64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged gold onion crown at 3. Two smaller gold onion pushers point outwards at about 2 and 4.",
+   "at": [
+    185,
+    140
    ]
   },
   {
@@ -53,6 +74,7 @@
   },
   {
    "name": "Ring tabs",
+   "of": "Ring",
    "text": "Four raised gold blocks at 12, 3, 6 and 9 that grip the ring. Drawn with a round dot at 12 and with 15, 30 and 45.",
    "at": [
     32,
@@ -69,14 +91,31 @@
   },
   {
    "name": "Dial",
-   "text": "Cream white, with a fine minute scale. Plain dark bars stand in for the lettering: an emblem, a name and a year between the centre and the date, and tiny print in the lower small dial.",
+   "text": "Cream white.",
    "at": [
     86,
     154
    ]
   },
   {
+   "name": "Lettering",
+   "text": "Plain dark bars stand in for the lettering: an emblem, a name and a year between the centre and the date, and tiny print in the lower small dial.",
+   "at": [
+    120,
+    135
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine dark lines on a thin circle near the edge of the dial.",
+   "at": [
+    90,
+    189
+   ]
+  },
+  {
    "name": "Speed scale",
+   "of": "Minute track",
    "text": "Small black numbers around the edge of the dial, from 60 at 12 and up to 700. Only some of the numbers are drawn.",
    "at": [
     151,
@@ -128,14 +167,6 @@
    "text": "Three equal white dials with grey rims. At 12 a 30-minute counter, at 9 the running seconds, at 6 a 12-hour counter.",
    "at": [
     70,
-    140
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged gold onion crown at 3. Two smaller gold onion pushers point outwards at about 2 and 4.",
-   "at": [
-    185,
     140
    ]
   },
@@ -215,6 +246,7 @@
   }
  },
  "story": "Breitling had used the name Chronomat since the early 1940s for a stopwatch with a slide rule. The watch of 1984 shares only the name. According to Swisswatches, Breitling developed it in 1983 for the Frecce Tricolori, the Italian air force display team, and put it on sale in 1984, the firm's 100th year. In place of the slide rule it has a turning ring with four raised tabs. They protect the glass and make the ring easy to grip. The tabs at 3 and 9 can be swapped, so the wearer can count up or down. Inside is the automatic Valjoux 7750. It came out when Swiss makers were still shaken by quartz, and was one of the first new mechanical stopwatches after that crisis. It became one of Breitling's best sellers.",
+ "note": "The drawing shows the first type of the 1980s in steel and gold, with a white dial and a red-brown leather strap. It is automatic and runs on the Valjoux 7750.",
  "lookalikes": [
   {
    "id": 16,
@@ -230,7 +262,9 @@
   }
  ],
  "price": {
-  "range": "€2,000–3,300",
+  "low": 2000,
+  "high": 3300,
+  "state": "used",
   "covers": "pre-owned watches of the 1990s at one dealer site. A steel and gold ref. B13047 of 1992 was offered at €2,050",
   "estimate": true,
   "date": "2026-12",

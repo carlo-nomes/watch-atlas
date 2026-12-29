@@ -16,6 +16,10 @@
   "what": "titanium, black rubber strap",
   "when": "about 2014"
  },
+ "real": {
+  "label": "the titanium RM 011",
+  "source": 1
+ },
  "summary": "A large barrel-shaped watch in brushed titanium, about 50 mm tall and 40 mm wide. Twelve star-shaped screws show around the front. There is no closed dial: you look into a dark grey movement full of wheels. Three open small dials sit at 3, 6 and 9, and a big two-digit date in a red and white striped frame sits below the 12. The skeleton numerals are white outlines. Two large buttons with red words stand above and below a thick crown with a black rubber collar.",
  "identify": [
   "A tall barrel case with twelve star-shaped screws around the front.",
@@ -37,23 +41,35 @@
    "at": null
   },
   {
-   "name": "Front ring",
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "At 3. A thick titanium crown with a wide black rubber collar next to the case. The outer end is notched.",
+   "at": null
+  },
+  {
+   "name": "Buttons",
+   "of": "Crown and buttons",
+   "text": "Two large wedge-shaped titanium buttons that lie along the side of the case. The upper one has the red words START / STOP, the lower one RESET / FLY-BACK.",
+   "at": null
+  },
+  {
+   "name": "Ring",
    "text": "A wide flat titanium plate with straight vertical brushed lines and a narrow polished edge. The opening for the dial is a smaller barrel with straight top and bottom.",
    "at": null
   },
   {
    "name": "Ring screws",
+   "of": "Ring",
    "text": "Twelve dark round screws with a star-shaped recess: two at the top, two at the bottom, and four down each side. The outer four sit close to the corners.",
    "at": null
   },
   {
-   "name": "Edge scale",
-   "text": "A black sloping rim around the dial with a white speed scale. It starts at 65 near the 11 and ends at 700 near the 1, with the word TACHYMETER between the 1 and the 2.",
-   "at": null
-  },
-  {
-   "name": "Edge dots",
-   "text": "Twelve round white glowing dots on the inner edge of the rim: three along the top, three along the bottom and three on each side.",
+   "name": "Glass",
+   "text": "Clear. Its material is not known.",
    "at": null
   },
   {
@@ -62,63 +78,101 @@
    "at": null
   },
   {
-   "name": "Numerals",
+   "name": "Lettering",
+   "text": "A small red frame between 7 and 8 with the text RM011-FM.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "None on the main dial. The rim around it carries a speed scale.",
+   "at": null
+  },
+  {
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "A black sloping rim around the dial with a white speed scale. It starts at 65 near the 11 and ends at 700 near the 1, with the word TACHYMETER between the 1 and the 2.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "White outline numerals, and white glowing dots at the edge. There is no 3, 6 or 9, because the small dials stand there.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "White outline digits, open inside: 10, 11, 12, 1, 2, 4, 5, 7 and 8. The 2, 4 and 5 lie turned to follow the edge.",
    "at": null
   },
   {
+   "name": "Edge dots",
+   "of": "Hour markers",
+   "text": "Twelve round white glowing dots on the inner edge of the rim: three along the top, three along the bottom and three on each side.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A broad white bar, open along the middle, with a white glowing block near its squared end and a short wide tail.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same kind of bar, with a blunt point.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin white needle from the centre with a red block at its tip and a white bar as tail.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "Two large digits below the 12 show the day of the month, and a small number between 4 and 5 shows the month.",
+   "at": null
+  },
+  {
    "name": "Big date",
+   "of": "Date",
    "text": "A wide window below the 12 with two large dark digits. The ground behind them is pale and partly see-through. A thick frame around it has slanting red and white stripes.",
    "at": null
   },
   {
    "name": "Month window",
+   "of": "Date",
    "text": "A small tilted white window between 4 and 5 with one black number.",
    "at": null
   },
   {
+   "name": "Small dials",
+   "text": "Three, at 3, 6 and 9.",
+   "at": null
+  },
+  {
    "name": "Small dial at 3",
+   "of": "Small dials",
    "text": "A black ring with white lines and small numbers from 5 to 60 for the running seconds. Its hand is an open yellow arrow.",
    "at": null
   },
   {
    "name": "Small dial at 6",
+   "of": "Small dials",
    "text": "The largest of the three. Outside numbers from 5 to 60 for minutes, inside 3, 6 and 9 for hours. A longer hand has a red tip, a shorter one a yellow tip.",
    "at": null
   },
   {
    "name": "Small dial at 9",
+   "of": "Small dials",
    "text": "A black ring with numbers that run backwards from 60, for a 60-minute countdown. Its hand is black with a red tip.",
    "at": null
   },
   {
-   "name": "Hour and minute hands",
-   "text": "Broad white bars, open along the middle, with a white glowing block near the tip. The hour hand has a squared end and the minute hand a blunt point. Both have a short wide tail.",
-   "at": null
-  },
-  {
-   "name": "Stopwatch hand",
-   "text": "A thin white needle from the centre with a red block at its tip and a white bar as tail.",
-   "at": null
-  },
-  {
-   "name": "Model tag",
-   "text": "A small red frame between 7 and 8 with the text RM011-FM.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "At 3. A thick titanium crown with a wide black rubber collar next to the case. The outer end is notched.",
-   "at": null
-  },
-  {
-   "name": "Buttons",
-   "text": "Two large wedge-shaped titanium buttons that lie along the side of the case. The upper one has the red words START / STOP, the lower one RESET / FLY-BACK.",
-   "at": null
-  },
-  {
    "name": "Band",
-   "text": "Black rubber, as wide as the case end and getting narrower. It starts straight at the case without lugs. Wide slots run across it near the case.",
+   "text": "Black rubber, as wide as the case end and getting narrower. Wide slots run across it near the case.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap starts straight at the case.",
    "at": null
   }
  ],
@@ -192,6 +246,7 @@
   }
  },
  "story": "The Brazilian Formula One driver Felipe Massa was a friend of the brand and told it what he thought of its watches. In 2007 the brand put his name on a new chronograph. Its lower button does two jobs: while the stopwatch runs, one press sends the hand back to zero and starts it again at once. The small dial at 9 counts down 60 minutes. The date knows the short months and needs a hand only at the end of February. The automatic movement came from Vaucher, with an extra plate by Dubois-Dépraz for the stopwatch and calendar. The case middle is titanium, also on many versions with a gold front and back. The RM 011 stayed on sale for nine years, in a long row of colours and materials, until the RM 11-03 replaced it in 2016.",
+ "note": "The drawing shows a titanium watch of about 2014 with an open dark grey dial, on a black rubber strap. It is automatic and runs on calibre RMAC1, for about 50 hours. Many others exist in gold, ceramic and carbon.",
  "lookalikes": [
   {
    "id": 41,
@@ -212,7 +267,8 @@
   "Richard Mille RM 011 Le Mans Classic"
  ],
  "price": {
-  "range": "from about €130,000",
+  "low": 130000,
+  "state": "used",
   "covers": "Pre-owned, titanium. Luxury Bazaar says prices start near 150,000 US dollars, converted roughly. Sotheby’s estimate for the drawn watch in 2023 was 1.2 to 1.8 million Hong Kong dollars, and its final price was not visible. Special versions can cost more.",
   "estimate": true,
   "date": "2026-12",

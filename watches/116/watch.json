@@ -13,6 +13,10 @@
   "what": "ref. 4420-9000",
   "when": "1967"
  },
+ "real": {
+  "label": "ref. 4420-9000",
+  "source": 2
+ },
  "summary": "A steel dress watch of about 38 mm with a silver dial and no date. The case is its mark: wide, flat lugs with straight flanks that slant away sharply, and a broad, flat polished ring around a tall plastic glass. Twelve wide raised steel bars mark the hours, with a double bar at 12. The hands are broad, sharp triangles, and a thin seconds hand turns from the centre. The large crown sits half sunk into the case side at 3.",
  "identify": [
   "Wide flat lugs with straight flanks, so the case looks like a barrel with cut corners, not a circle with four legs.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One large ridged steel crown at 3. Its inner end sits in a hollow in the case side, so it sticks out less than its size suggests. No guards, no pushers.",
+   "at": [
+    174,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A broad, flat, polished steel ring around the glass. It does not turn and has no scale. At 3 and 9 it reaches almost to the edge of the case.",
    "at": [
@@ -62,7 +74,7 @@
   },
   {
    "name": "Dial",
-   "text": "Silver with a faint sunburst and no pattern. A fine black minute track runs well inside the edge, with a slightly thicker line just beyond each hour bar.",
+   "text": "Silver with a faint sunburst and no pattern.",
    "at": [
     128,
     170
@@ -74,6 +86,14 @@
    "at": [
     100,
     164
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A fine black track runs well inside the edge of the dial, with a slightly thicker line just beyond each hour bar.",
+   "at": [
+    113,
+    188.3
    ]
   },
   {
@@ -117,14 +137,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One large ridged steel crown at 3. Its inner end sits in a hollow in the case side, so it sticks out less than its size suggests. No guards, no pushers.",
-   "at": [
-    174,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -197,6 +209,7 @@
   }
  },
  "story": "The 44GS came out in 1967, seven years after the first Grand Seiko. It was built at the Daini factory and made for only about two years. Its hand-wound calibre 4420 beats 18,000 times an hour. What lasted was the case. It is often named as the purest example of the design rules of Taro Tanaka, known as the Grammar of Design. The 44GS has flat, distortion-free surfaces, sharp edges, a mirror-polished ring, wide faceted markers and hands, and a crown set partly into the case. Grand Seiko calls this look the Grand Seiko Style and says the 44GS established it. The shape has returned in many modern models. Early dials carry a word under the name; later ones, like the dial drawn here, show a small symbol instead.",
+ "note": "The drawing shows a steel watch of 1967 with the later silver dial, on a dark brown crocodile strap that is not original. It is wound by hand and runs on calibre 4420B.",
  "lookalikes": [
   {
    "id": 54,
@@ -218,7 +231,9 @@
   "Grand Seiko SBGW047"
  ],
  "price": {
-  "range": "€2,000–3,000",
+  "low": 2000,
+  "high": 3000,
+  "state": "used",
   "covers": "A good steel example, as estimated by Fratello in 2023. The writer paid about €2,000 including service. A boxed early-dial watch sold for 59,220 Swiss francs at Phillips in November 2021, far above the usual level.",
   "estimate": true,
   "date": "2026-12",

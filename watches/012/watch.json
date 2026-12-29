@@ -12,6 +12,10 @@
   "what": "Reverso Tribute",
   "when": "modern version"
  },
+ "real": {
+  "label": "ref. Q716848J",
+  "source": 1
+ },
  "summary": "A tall, narrow steel rectangle in Art Deco style. Three raised grooves run across the case above and below the dial. The dial is deep blue with slim silver bars and two pointed hands. The case body can slide and turn over in its frame, and the strap is dark blue leather.",
  "identify": [
   "Tall rectangle with three grooves above and three below the dial.",
@@ -37,6 +41,7 @@
   },
   {
    "name": "Grooves",
+   "of": "Case",
    "text": "Three raised steel ridges across the full width at the top and three at the bottom. They stick out a little at the sides.",
    "at": [
     100,
@@ -49,6 +54,14 @@
    "at": [
     49,
     56
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One ridged steel crown at 3. No buttons.",
+   "at": [
+    162,
+    140
    ]
   },
   {
@@ -69,10 +82,18 @@
   },
   {
    "name": "Dial",
-   "text": "Deep blue with a ray finish. It looks bright blue in the light and almost black at the sides. A plain white bar below 12 for the name, with a very short bar above it for the emblem.",
+   "text": "Deep blue with a ray finish. It looks bright blue in the light and almost black at the sides.",
    "at": [
     84,
     160
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A plain white bar below 12 stands in for the name, with a very short bar above it for the emblem.",
+   "at": [
+    100,
+    120
    ]
   },
   {
@@ -121,14 +142,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "One ridged steel crown at 3. No buttons.",
-   "at": [
-    162,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -199,7 +212,8 @@
    "src": 1
   }
  },
- "story": "The Reverso dates from 1931. The story goes that polo players asked the watch dealer César de Trey for a watch that could survive their sport. He wrote to the watchmaker Jacques-David LeCoultre, and the French engineer René-Alfred Chauvot designed the answer: a case that swivels in its carrier and turns over. The steel back then faces outward and protects the glass and the dial. The name comes from the Latin for \"I turn around\". With its straight lines and the three grooves above and below the dial, the watch is seen as a classic of Art Deco design. According to the maker, the Tribute models such as this one bring back the look of the first 1931 watch. Some later versions carry more than one dial.",
+ "story": "The Reverso dates from 1931. The story goes that polo players asked the watch dealer César de Trey for a watch that could survive their sport. He wrote to the watchmaker Jacques-David LeCoultre, and the French engineer René-Alfred Chauvot designed the answer: a case that swivels in its carrier and turns over. The steel back then faces outward and protects the glass and the dial. The name comes from the Latin for \"I turn around\". With its straight lines and the three grooves above and below the dial, the watch is seen as a classic of Art Deco design. According to the maker, the Tribute models such as this one bring back the look of the first 1931 watch.",
+ "note": "The drawing shows the modern Reverso Tribute with two hands, in steel with a blue dial. It is wound by hand and runs on calibre 822. Some other versions carry more than one dial.",
  "lookalikes": [
   {
    "id": 108,
@@ -223,7 +237,9 @@
   }
  ],
  "price": {
-  "range": "€6,000–13,000",
+  "low": 6000,
+  "high": 13000,
+  "state": "new",
   "covers": "new, steel",
   "estimate": true,
   "date": "2026-12",

@@ -15,6 +15,10 @@
   "what": "ref. TW2R47900, reissue in steel, 34 mm",
   "when": "2017"
  },
+ "real": {
+  "label": "ref. TW2R47900",
+  "source": 1
+ },
  "summary": "A small round steel watch of 34 mm that copies a Timex of the 1960s. The silver-coloured dial has fine rays that spread from the centre. Tall, playful black numerals stand at the even hours and short black bars at the odd ones. Three thin black hands run from the centre. There is no date. A high domed glass bends the edge of the dial. Slim lugs hold a glossy black strap with a lizard pattern.",
  "identify": [
   "Tall narrow numerals with curved strokes at 12, 2, 4, 6, 8 and 10. The bars stand in between.",
@@ -39,19 +43,27 @@
    ]
   },
   {
-   "name": "Ring",
-   "text": "A narrow smooth polished rim that slopes outwards. A second fine ring lies around the glass.",
-   "at": [
-    164,
-    111
-   ]
-  },
-  {
    "name": "Lugs",
    "text": "Four slim polished lugs that get narrower towards the ends. They start from flat cut corners on the case and point almost straight up and down. A small hole goes through each lug near the tip and shows from the side.",
    "at": [
     143,
     64
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small round steel crown at 3 with fine ribs and a smooth domed end. No pushers.",
+   "at": [
+    175,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A narrow smooth polished rim that slopes outwards. A second fine ring lies around the glass.",
+   "at": [
+    164,
+    111
    ]
   },
   {
@@ -71,7 +83,32 @@
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Lettering",
+   "text": "A black bar below the 12, about half way between the edge and the centre, stands for the maker name, which is in small thin capitals on the watch. A thin line along the bottom edge below the 6 stands for tiny figures.",
+   "at": [
+    100,
+    113
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine short black lines all around the very edge, a little longer at the hours.",
+   "at": [
+    42.9,
+    133
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Numerals at the even hours and short bars at the odd hours, all in black.",
+   "at": [
+    143,
+    164
+   ]
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Black 12, 2, 4, 6, 8 and 10, all upright, tall and narrow. The strokes swell and thin out like brush lettering. The 6 has a long curved neck.",
    "at": [
     60,
@@ -80,26 +117,11 @@
   },
   {
    "name": "Hour bars",
+   "of": "Hour markers",
    "text": "Short black bars at 1, 3, 5, 7, 9 and 11, all pointing at the centre. Those at 3 and 9 lie level.",
    "at": [
     76,
     99
-   ]
-  },
-  {
-   "name": "Minute lines",
-   "text": "Fine short black lines all around the very edge, a little longer at the hours.",
-   "at": [
-    42.9,
-    133
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "The maker name in small thin black capitals below the 12, about half way between the edge and the centre. Tiny figures follow the bottom edge below the 6.",
-   "at": [
-    100,
-    113
    ]
   },
   {
@@ -128,6 +150,7 @@
   },
   {
    "name": "Centre",
+   "of": "Seconds hand",
    "text": "A round black hub with fine rings in it.",
    "at": [
     100,
@@ -135,20 +158,17 @@
    ]
   },
   {
-   "name": "Date and small dials",
+   "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A small round steel crown at 3 with fine ribs and a smooth domed end. No pushers.",
-   "at": [
-    175,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Strap",
+   "name": "Band",
    "text": "Glossy black leather, pressed with rows of small scales like lizard skin, 18 mm wide at the case. Black stitching along the edges and a steel pin buckle.",
    "at": [
     100,
@@ -229,6 +249,7 @@
   }
  },
  "story": "Timex was known in America for cheap, tough watches. The Marlin got its name to say that it could stand water. In television adverts Timex tied a watch to the propeller of a boat and showed that it still ran. The name goes back to the 1950s, probably 1953, and the line changed its look often. Early ones resembled army watches, and in the 1960s came slim, elegant ones with curved numerals. In 2017 Timex brought one of those back, with the same width of 34 mm and a movement that is wound by hand. It was the first mechanical Timex since 1982. The first batch sold out quickly, and more colours, a 40 mm automatic and many special versions followed. The new one is not an exact copy: its case is solid steel, while the old one was plated metal. Timex now sells it as the Marlin 1965 Reissue.",
+ "note": "The drawing shows the steel reissue of 2017, not the original of the 1960s. It is wound by hand and runs for about 40 hours. There are also other colours and a 40 mm automatic.",
  "lookalikes": [
   {
    "id": 89,
@@ -262,7 +283,9 @@
   "Timex Viscount of the 1960s and 1970s"
  ],
  "price": {
-  "range": "€229",
+  "low": 229,
+  "high": 229,
+  "state": "new",
   "covers": "New, the list price on Timex's own European site in December 2026. It cost 199 US dollars when it came out in 2017.",
   "estimate": false,
   "date": "2026-12",

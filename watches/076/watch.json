@@ -12,6 +12,10 @@
   "what": "the first one made",
   "when": "1982"
  },
+ "real": {
+  "label": "the first one made",
+  "source": 1
+ },
  "summary": "A gold pocket watch with a silver engraved dial that shows two kinds of time side by side. The left dial has 24 hours for star time, the right one 12 hours for normal time. Two large seconds dials overlap them from below. A fan-shaped scale hangs at the top.",
  "identify": [
   "Two equal time dials side by side on a silver face, the left one with 24 hours",
@@ -36,12 +40,14 @@
    ]
   },
   {
-   "name": "Loop and chain",
-   "text": "A round gold ring that widens where it meets the case. No chain is drawn.",
-   "at": [
-    100,
-    25
-   ]
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown is drawn. The watch is wound and set with a separate key.",
+   "at": null
   },
   {
    "name": "Ring",
@@ -62,19 +68,19 @@
    ]
   },
   {
-   "name": "Second time display",
-   "text": "Two equal dials side by side. Left: star time over 24 hours, marked by a silver star. Right: normal time, marked by a gold sun, drawn as a dot.",
-   "at": [
-    140,
-    150
-   ]
-  },
-  {
    "name": "Lettering",
    "text": "A small silver plate at the bottom holds the maker’s name, here a plain bar.",
    "at": [
     100,
     199
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A ring of small black dots around the edge of both large dials.",
+   "at": [
+    39.5,
+    136
    ]
   },
   {
@@ -110,14 +116,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Two large ones for seconds, side by side at the bottom. Only a silver ring with dots, so you can see the dials behind it.",
-   "at": [
-    110,
-    185
-   ]
-  },
-  {
    "name": "Date",
    "text": "A curved gold window under the right dial, for the calendar of the year. It shows 25.",
    "at": [
@@ -126,7 +124,25 @@
    ]
   },
   {
+   "name": "Small dials",
+   "text": "Two large ones for seconds, side by side at the bottom. Only a silver ring with dots, so you can see the dials behind it.",
+   "at": [
+    110,
+    185
+   ]
+  },
+  {
+   "name": "Second time display",
+   "of": "Small dials",
+   "text": "Two equal dials side by side. Left: star time over 24 hours, marked by a silver star. Right: normal time, marked by a gold sun, drawn as a dot.",
+   "at": [
+    140,
+    150
+   ]
+  },
+  {
    "name": "Moon phase",
+   "of": "Small dials",
    "text": "A blue fan-shaped window with a pale moon, above the centre of the left dial. A curved gold window below shows the age of the moon in days.",
    "at": [
     72,
@@ -135,6 +151,7 @@
   },
   {
    "name": "Sun time scale",
+   "of": "Small dials",
    "text": "A fan-shaped scale that hangs from a gold pivot at 12, with a gold hand. It shows how far sundial time differs from clock time (equation of time).",
    "at": [
     100,
@@ -142,14 +159,23 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "No crown is drawn. The watch is wound and set with a separate key.",
+   "name": "Band",
+   "text": "None. It is a pocket watch.",
    "at": null
   },
   {
-   "name": "Band and join",
-   "text": "None. It is a pocket watch.",
+   "name": "Join",
+   "text": "None. A gold loop at the top holds the watch.",
    "at": null
+  },
+  {
+   "name": "Loop and chain",
+   "of": "Join",
+   "text": "A round gold ring that widens where it meets the case. No chain is drawn.",
+   "at": [
+    100,
+    25
+   ]
   }
  ],
  "views": {
@@ -204,6 +230,7 @@
   }
  },
  "story": "George Daniels (1926 to 2011) was an English watchmaker who built his watches by hand, 23 pocket watches and two wristwatches in all. He also invented the co-axial escapement, which Omega has used since 1999. He finished this watch in 1982 and named it in honour of the American moon landing. It shows normal time and star time side by side, each with its own spring and gear train, plus the moon, a calendar for the year and the gap between sundial and clock time. There is no crown: a key winds both springs at once. Daniels sold the watch, regretted it, and built a second one with a stopwatch that he kept until his death. The first sold at Sotheby’s in London in 2019 for 3.62 million pounds. SJX called that the highest price paid for a watch by an independent maker.",
+ "note": "The drawing shows the first Space Traveller, a gold pocket watch of 1982. It is wound with a key and runs for 32 hours.",
  "lookalikes": [
   {
    "id": 69,
@@ -227,7 +254,9 @@
   }
  ],
  "price": {
-  "range": "About €4 million",
+  "low": 4000000,
+  "high": 4000000,
+  "state": "auction",
   "covers": "sold at auction in 2019 for 3.6 million pounds; converted from pounds at the rate of that time",
   "estimate": false,
   "date": "2026-12",

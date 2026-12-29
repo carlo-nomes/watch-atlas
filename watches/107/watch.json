@@ -15,6 +15,10 @@
   "what": "ref. 15202BA, yellow gold",
   "when": "2017"
  },
+ "real": {
+  "label": "ref. 15202BA",
+  "source": 1
+ },
  "summary": "A flat watch of 39 mm, all in brushed yellow gold, with an eight-sided ring held by eight six-sided screws in white gold. The round blue dial is covered with a pattern of small raised squares. Gold bars mark the hours, with two bars at 12, and the date is at 3. There are only two hands. The case has no separate lugs: beyond the ring its ends slope down and run directly into a gold bracelet that narrows quickly.",
  "identify": [
   "Eight-sided ring with eight silver-coloured six-sided screws on a gold case, the slots all lying along the circle.",
@@ -47,6 +51,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A six-sided gold crown at 3, without guards. No pushers.",
+   "at": [
+    179,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "An octagon with gently curved sides, wider than the dial opening by a third. The flat top is brushed and the sloping outer edge is polished.",
    "at": [
@@ -56,6 +68,7 @@
   },
   {
    "name": "Screws",
+   "of": "Ring",
    "text": "Eight six-sided screws in white gold, one near each corner of the ring. All eight slots lie along the same circle.",
    "at": [
     124,
@@ -76,19 +89,19 @@
    ]
   },
   {
-   "name": "Minute track",
-   "text": "Short white lines between the hour bars, one for every minute, level with the outer ends of the bars.",
-   "at": [
-    138.4,
-    167.9
-   ]
-  },
-  {
    "name": "Lettering",
    "text": "A plain bar under 12 stands for the maker name, with AUTOMATIC below it. Above the 6 a small gold block stands for the raised gold emblem. SWISS and MADE flank the bar at 6.",
    "at": [
     100,
     121
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short white lines between the hour bars, one for every minute, level with the outer ends of the bars.",
+   "at": [
+    138.4,
+    167.9
    ]
   },
   {
@@ -132,14 +145,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A six-sided gold crown at 3, without guards. No pushers.",
-   "at": [
-    179,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -216,6 +221,7 @@
   }
  },
  "story": "The first Royal Oak of 1972 was 39 mm wide, which was large for its time, and so it was nicknamed Jumbo. Reference 15202 carried that size and the very thin calibre 2121 into a new century. It was shown in 2000 in steel and in yellow gold, with a dial of larger squares. For the fortieth birthday of the Royal Oak in 2012, the maker gave it a dial close to the first series again: small squares and the emblem above the 6. The yellow gold version had disappeared for some years and returned in 2017, which is the watch drawn here. Demand grew to more than a thousand watches a year from the middle of the 2010s. The maker announced the end of the 15202 in 2021, and reference 16202 with a new movement followed in 2022.",
+ "note": "The drawing shows the yellow gold version of 2017 with a blue dial. It is automatic and runs on calibre 2121.",
  "lookalikes": [
   {
    "id": 4,
@@ -239,7 +245,9 @@
   "Audemars Piguet Royal Oak 5402"
  ],
  "price": {
-  "range": "€107,000–119,000",
+  "low": 107000,
+  "high": 119000,
+  "state": "used",
   "covers": "two used watches of this reference offered by dealers at 121,800 and 134,700 dollars, converted at about 0.88 euro per dollar",
   "estimate": true,
   "date": "2026-12",

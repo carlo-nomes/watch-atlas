@@ -15,6 +15,10 @@
   "what": "ref. BB 33 GL, yellow gold, quartz with date",
   "when": "about the 1990s"
  },
+ "real": {
+  "label": "ref. BB 33 GL",
+  "source": 1
+ },
  "summary": "A thin round watch of yellow gold, 33 mm wide. Its wide flat ring carries the maker name twice in deep capitals, once around the top half and once around the bottom half, with a dot at 3 and at 9 between them. The dial is glossy black. It has a tall narrow 12 and 6 and thin gold lines for the other hours. Two slim gold hands show the time. A small date sits almost hidden at 3. Four straight thin lugs hold a black leather strap.",
  "identify": [
   "The maker name engraved twice around a wide flat ring, like the lettering on a coin.",
@@ -39,6 +43,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four thin straight lugs like flat bars, polished, with square ends. From the front they are plain bars. From the side they slope down a little towards the tips.",
+   "at": [
+    56,
+    69
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small smooth gold cylinder at 3 with a slightly rounded end. No pushers.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide flat polished gold ring. On each side it takes up about a tenth of the width of the watch.",
    "at": [
@@ -48,6 +68,7 @@
   },
   {
    "name": "Ring lettering",
+   "of": "Ring",
    "text": "The maker name in deep capitals with small feet, twice. It reads clockwise with the tops of the letters outwards. The first name starts just after 9, has its G at 12 and ends just before 3. The second starts just after 3 and has its G at 6, so it is upside down from the front. In the drawing two plain arcs in a thin engraved outline, of the same height and length, take their place.",
    "at": [
     146.5,
@@ -56,18 +77,11 @@
   },
   {
    "name": "Ring dots",
+   "of": "Ring",
    "text": "One small engraved dot at 3 and one at 9, between the two names.",
    "at": [
     165.9,
     140
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Four thin straight lugs like flat bars, polished, with square ends. From the front they are plain bars. From the side they slope down a little towards the tips.",
-   "at": [
-    56,
-    69
    ]
   },
   {
@@ -80,14 +94,36 @@
   },
   {
    "name": "Dial",
-   "text": "Plain glossy black, without a pattern or a minute track. The maker name is not on it.",
+   "text": "Plain glossy black, without a pattern.",
    "at": [
     81,
     152
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Lettering",
+   "text": "The maker name is not on the dial. SWISS MADE stands in tiny gold letters along the edge at the bottom, below the 6.",
+   "at": [
+    100,
+    193.6
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Two numerals, at 12 and 6, and thin lines at the other hours. At 3 the date takes the place of the line.",
+   "at": [
+    121,
+    103.5
+   ]
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "A tall narrow gold 12 and 6, both upright, drawn in thin solid strokes with small feet, like tall type.",
    "at": [
     101,
@@ -95,7 +131,8 @@
    ]
   },
   {
-   "name": "Hour lines",
+   "name": "Hour bars",
+   "of": "Hour markers",
    "text": "Thin gold lines at 1, 2, 4, 5, 7, 8, 9, 10 and 11. They start near the ring and all have about the same length.",
    "at": [
     63.5,
@@ -119,6 +156,11 @@
    ]
   },
   {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
    "name": "Date",
    "text": "At 3 a small black window, level with the dial and hard to see, with dark gold figures. It takes the place of the line.",
    "at": [
@@ -127,28 +169,12 @@
    ]
   },
   {
-   "name": "Small lettering",
-   "text": "SWISS MADE in tiny gold letters along the edge at the bottom, below the 6.",
-   "at": [
-    100,
-    193.6
-   ]
-  },
-  {
-   "name": "Seconds hand and small dials",
+   "name": "Small dials",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A small smooth gold cylinder at 3 with a slightly rounded end. No pushers.",
-   "at": [
-    178,
-    140
-   ]
-  },
-  {
-   "name": "Strap",
+   "name": "Band",
    "text": "Black leather with a glossy scale pattern and black stitching. It gets a little narrower towards the buckle.",
    "at": [
     100,
@@ -228,6 +254,7 @@
   }
  },
  "story": "In 1975 Bulgari made a hundred digital watches as a gift for its best clients. They were called Bulgari Roma and had the maker name on the ring. People kept asking for one, so in 1977 a regular watch followed, with the name on the ring twice and hands on the dial. The idea came from Roman coins, where the name of the emperor runs around the edge. The first models were 33 mm wide. Smaller sizes came later, and so did steel, a chronograph and even a tourbillon. The tall 12 and 6 appear on many later Bulgari watches. The line was redrawn in 2006 and in 2013. Gianni Bulgari thought up the Roma. Several watch magazines say that Gérald Genta reworked it into the watch of 1977, but Bulgari's own pages about the model do not name him.",
+ "note": "The drawing shows the 33 mm model in yellow gold of about the 1990s, with a black dial and a date. It runs on a battery with a quartz movement. The same reference also exists as an automatic.",
  "lookalikes": [
   {
    "id": 136,
@@ -253,7 +280,9 @@
   "Bulgari Bulgari Solotempo"
  ],
  "price": {
-  "range": "about €2,000 to €5,000",
+  "low": 2000,
+  "high": 5000,
+  "state": "used",
   "covers": "Pre-owned. Antiquorum put €2,000 to €3,000 on an automatic BB 33 GL in 2023. American dealers have asked 3,950 and 5,555 US dollars, taken as roughly the same or a little less in euros.",
   "estimate": true,
   "date": "2026-12",

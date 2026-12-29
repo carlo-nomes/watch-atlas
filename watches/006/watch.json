@@ -12,6 +12,11 @@
   "what": "“Paul Newman” dial, probably ref. 6263",
   "when": "about 1971 to 1987"
  },
+ "real": {
+  "label": "ref. 6263",
+  "source": 1,
+  "probably": true
+ },
  "summary": "A round steel stopwatch watch with an off-white dial and three black small dials. A black track runs around the dial, next to a black ring with a speed scale. The lines in the small dials end in little squares.",
  "identify": [
   "White dial, three black small dials and a black outer track",
@@ -29,10 +34,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case with four straight, wide lugs and a small shoulder on each side of the crown.",
+   "text": "Round steel case with a small shoulder on each side of the crown.",
    "at": [
     59,
     70
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four straight, wide lugs with flat ends.",
+   "at": [
+    142,
+    68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged crown at 3. Two ridged screw-down buttons at about 2 and 4, angled outward, each with a smaller cap.",
+   "at": [
+    185,
+    140
    ]
   },
   {
@@ -108,24 +129,16 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Black. Left: 60, 15, 30, 45. Right: 30, 10, 20. Bottom: 12, 3, 6, 9. White hands, thin cross lines, and lines that end in small squares.",
-   "at": [
-    100,
-    171
-   ]
-  },
-  {
    "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Large ridged crown at 3. Two ridged screw-down buttons at about 2 and 4, angled outward, each with a smaller cap.",
+   "name": "Small dials",
+   "text": "Black. Left: 60, 15, 30, 45. Right: 30, 10, 20. Bottom: 12, 3, 6, 9. White hands, thin cross lines, and lines that end in small squares.",
    "at": [
-    185,
-    140
+    100,
+    171
    ]
   },
   {
@@ -205,7 +218,8 @@
    "src": 3
   }
  },
- "story": "Rolex launched this chronograph in 1963, a year after it became official timekeeper at Daytona International Speedway. It was meant for racing drivers, so the speed scale was engraved on the ring instead of printed on the dial. From 1965 Rolex offered an unusual dial as an option: small dials in a contrasting colour, lines that end in little squares, and 15, 30, 45 and 60 in the seconds dial. It was later named after the actor Paul Newman, who wore one throughout his racing career. His own watch, a reference 6239, sold for about 17.8 million dollars in New York in 2017. The drawn reference 6263 was made from about 1971 to 1987. It has a black ring, buttons that screw down and a hand-wound movement.",
+ "story": "Rolex launched this chronograph in 1963, a year after it became official timekeeper at Daytona International Speedway. It was meant for racing drivers, so the speed scale was engraved on the ring instead of printed on the dial. From 1965 Rolex offered an unusual dial as an option: small dials in a contrasting colour, lines that end in little squares, and 15, 30, 45 and 60 in the seconds dial. It was later named after the actor Paul Newman, who wore one throughout his racing career. His own watch, a reference 6239, sold for about 17.8 million dollars in New York in 2017.",
+ "note": "The drawing shows a steel Daytona with a “Paul Newman” dial, a black ring and screw-down buttons, made from about 1971 to 1987. It is wound by hand and runs on calibre 727.",
  "lookalikes": [
   {
    "id": 2,
@@ -225,7 +239,8 @@
   }
  ],
  "price": {
-  "range": "€16,200 and up",
+  "low": 16200,
+  "state": "new",
   "covers": "new, steel; “Paul Newman” from €170,000",
   "estimate": false,
   "date": "2026-12",

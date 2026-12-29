@@ -13,6 +13,10 @@
   "what": "R27, solid gold, plain dial",
   "when": "about 1958 to 1960"
  },
+ "real": {
+  "label": "the first type, calibre R27",
+  "source": 1
+ },
  "summary": "A round gold watch of about 38 mm that looks almost ordinary, until you search for the crown. There is none on the side. The silver dial carries a raised gold lightning bolt between the maker name and the word ELECTRONIC in a small frame. Twelve faceted gold markers look like stretched kites. The hands are broad and pointed, and the seconds hand has a tail in the shape of a lightning bolt. Turn the watch over and you see two round battery lids and a flat key to set the time.",
  "identify": [
   "No crown on the side of the case.",
@@ -37,12 +41,29 @@
    ]
   },
   {
+   "name": "Setting key",
+   "of": "Case",
+   "text": "On the back: a round metal knob with a slotted screw in the middle and a stepped edge to grip. It is pulled out and turned.",
+   "at": null
+  },
+  {
+   "name": "Battery lids",
+   "of": "Case",
+   "text": "Two round flat lids on the back, one towards each strap end. Each has two small pits for a tool and an engraved lightning bolt.",
+   "at": null
+  },
+  {
    "name": "Lugs",
    "text": "Four wide lugs with sharp cut faces that end in a point, like folded paper. Each starts at a small step in the wall.",
    "at": [
     54,
     71
    ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "None on the sides. The outline of the case is even all around.",
+   "at": null
   },
   {
    "name": "Ring",
@@ -69,27 +90,20 @@
    ]
   },
   {
-   "name": "Emblem",
-   "text": "A raised gold lightning bolt under 12, lying almost flat. The maker name stands above it in black capitals and is drawn as a bar.",
-   "at": [
-    106.5,
-    117.5
-   ]
-  },
-  {
-   "name": "Electronic frame",
-   "text": "The word for electronic in small black capitals inside a thin black frame, under the lightning bolt.",
+   "name": "Lettering",
+   "text": "The maker name stands under 12 in black capitals and is drawn as a bar. The word for electronic stands lower, in small black capitals inside a thin black frame.",
    "at": [
     100,
     124
    ]
   },
   {
-   "name": "Hour markers",
-   "text": "Twelve raised gold kites with a ridge along the middle, points towards the centre. The ones at 12, 3, 6 and 9 are wider.",
+   "name": "Emblem",
+   "of": "Lettering",
+   "text": "A raised gold lightning bolt between the maker name and the frame, lying almost flat.",
    "at": [
-    100,
-    188.5
+    106.5,
+    117.5
    ]
   },
   {
@@ -98,6 +112,14 @@
    "at": [
     68.8,
     182.9
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Twelve raised gold kites with a ridge along the middle, points towards the centre. The ones at 12, 3, 6 and 9 are wider.",
+   "at": [
+    100,
+    188.5
    ]
   },
   {
@@ -125,26 +147,29 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "None on the sides. The outline of the case is even all around.",
+   "name": "Date",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Setting key",
-   "text": "On the back: a round metal knob with a slotted screw in the middle and a stepped edge to grip. It is pulled out and turned.",
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Battery lids",
-   "text": "Two round flat lids on the back, one towards each strap end. Each has two small pits for a tool and an engraved lightning bolt.",
-   "at": null
-  },
-  {
-   "name": "Strap",
-   "text": "Black crocodile leather with large scales, straight at the case.",
+   "name": "Band",
+   "text": "Black crocodile leather with large scales.",
    "at": [
     100,
     30
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap ends straight between the lugs. A gap shows between strap and case.",
+   "at": [
+    100,
+    56.5
    ]
   }
  ],
@@ -194,6 +219,7 @@
   }
  },
  "story": "Fred Lip believed that the future of the watch was electric. His firm in Besancon started secret research after the war, and in 1949 it agreed to share knowledge with Elgin in America. In March 1952 both showed a prototype, but its batteries were unreliable. Hamilton brought an electric watch to the shops in January 1957. Lip followed on 7 December 1958 with the R27. Two coils keep a balance wheel moving, so it is still partly mechanical. A tiny diode stops sparks at the contacts, and that was enough for Lip to call it Electronic. It needed two batteries, which sit under lids on the back, next to the key that sets the time. General de Gaulle received one of the first. A simpler movement with one battery followed in 1962.",
+ "note": "The drawing shows the first type in solid gold, of about 1958 to 1960, with a plain silver dial. It is electric: two batteries drive a balance wheel in calibre R27. It was also made in steel.",
  "lookalikes": [
   {
    "id": 47,
@@ -215,7 +241,9 @@
   "Hamilton Electric 500"
  ],
  "price": {
-  "range": "about €500 to €2,000",
+  "low": 500,
+  "high": 2000,
+  "state": "used",
   "covers": "Pre-owned R27 in steel or gold. Crazywatches gives 500 to 2,000 US dollars, depending on condition, metal and box, without a date, taken as roughly the same in euros. A French auction in June 2026 estimated a gold one with two batteries at €1,000 to €1,500; the result was not shown.",
   "estimate": true,
   "date": "2026-12",

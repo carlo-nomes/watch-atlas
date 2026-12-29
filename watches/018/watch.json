@@ -12,6 +12,10 @@
   "what": "MIL-SPEC version",
   "when": "late 1950s and 1960s"
  },
+ "real": {
+  "label": "the MIL-SPEC version",
+  "source": 3
+ },
  "summary": "A large steel dive watch for military divers. It has a wide black turning ring with cream numbers and a fairly small black dial. Dots, bars and a triangle mark the hours. A pale two-part disc above 6 changes colour when water gets in. The strap is brown-green ribbed fabric.",
  "identify": [
   "Pale two-part disc above 6 on a black dive watch.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Matt steel, warm grey here. It is mostly hidden under the wide ring. Four long, slim lugs.",
+   "text": "Matt steel, warm grey here. It is mostly hidden under the wide ring.",
    "at": [
     57.5,
     62
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long, slim lugs.",
+   "at": [
+    143,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3, no guards. No buttons.",
+   "at": [
+    180,
+    140
    ]
   },
   {
@@ -45,6 +65,7 @@
   },
   {
    "name": "Dive scale",
+   "of": "Ring",
    "text": "Cream 15, 30 and 45 that turn with the ring, so 30 is upside down. Short bars at the other five-minute points.",
    "at": [
     162,
@@ -53,6 +74,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Large cream triangle at 12. It points down to the dial. Many MIL-SPEC watches have a diamond shape here instead.",
    "at": [
     100,
@@ -69,10 +91,35 @@
   },
   {
    "name": "Dial",
-   "text": "Black and small for the size of the watch. Two plain pale bars below the triangle for the text.",
+   "text": "Black and small for the size of the watch.",
    "at": [
     82,
     148
+   ]
+  },
+  {
+   "name": "Moisture disc",
+   "of": "Dial",
+   "text": "Round, at 6 between the centre and the bar. The upper half is cream and the lower half is pale pink, with a thin line between them.",
+   "at": [
+    100,
+    158
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Two plain pale bars below the triangle stand in for the text.",
+   "at": [
+    100,
+    120
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short cream lines at the edge of the dial, thicker at each hour.",
+   "at": [
+    68,
+    172
    ]
   },
   {
@@ -81,14 +128,6 @@
    "at": [
     135,
     140
-   ]
-  },
-  {
-   "name": "Moisture disc",
-   "text": "Round, at 6 between the centre and the bar. The upper half is cream and the lower half is pale pink, with a thin line between them.",
-   "at": [
-    100,
-    158
    ]
   },
   {
@@ -124,14 +163,6 @@
    "name": "Small dials",
    "text": "None. The disc above 6 has no hand.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3, no guards. No buttons.",
-   "at": [
-    180,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -203,6 +234,7 @@
   }
  },
  "story": "In the early 1950s Captain Robert Maloubier and Lieutenant Claude Riffaud were building up the French Navy's combat diver unit and needed a watch they could trust under water. Jean-Jacques Fiechter, the head of Blancpain and a diver himself, built it to their list of demands. The Fifty Fathoms appeared in 1953, the same year as the Rolex Submariner. It had a turning ring to mark dive time, a double-sealed crown, a sealed back, pale glowing marks on a black dial and an automatic movement, so the crown was used less. The name gives the depth it was made for, about 91 metres. The navies of France, Germany and the United States used it. Around 1957 the MIL-SPEC version added a small disc on the dial that changes colour when water gets into the case.",
+ "note": "The drawing shows the military MIL-SPEC version of the late 1950s and 1960s, in steel on a fabric strap. It is automatic.",
  "lookalikes": [
   {
    "id": 124,
@@ -230,7 +262,9 @@
   }
  ],
  "price": {
-  "range": "€9,000–18,000",
+  "low": 9000,
+  "high": 18000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

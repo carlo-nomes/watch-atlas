@@ -16,6 +16,10 @@
   "what": "ref. CK2915-1",
   "when": "1957 to 1958"
  },
+ "real": {
+  "label": "ref. CK2915-1",
+  "source": 1
+ },
  "summary": "A round steel stopwatch watch of 39 mm with a wide ring of bare brushed steel. The speed scale is engraved into that ring in dark numbers, from 300 down to 60, with the words TACHYMÈTRE BASE 1000. The dial is black with slim yellowed bars and three sunken small dials at 3, 6 and 9. The hour hand ends in a large arrow head filled with glowing paint. The lugs are straight, and there are no guards beside the crown. The steel bracelet has wide flat links in the middle and small links along both sides.",
  "identify": [
   "Hour hand with a large arrow head, next to a long plain blade for the minutes.",
@@ -48,6 +52,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A wide ridged crown at 3. Two round pump buttons at 2 and 4 point away from the centre: the upper one starts and stops the stopwatch, the lower one sets it back to zero.",
+   "at": [
+    175,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide ring of brushed steel around the glass, about a fifteenth of the width of the watch on each side. It does not turn.",
    "at": [
@@ -57,6 +69,7 @@
   },
   {
    "name": "Speed scale",
+   "of": "Ring",
    "text": "Engraved into the steel ring and filled with dark paint. The numbers run clockwise from 300 near 2 o’clock through 120 at the bottom to 60 at the top, and all stand upright. Between 12 and 2 are the words TACHYMÈTRE BASE 1000. With the stopwatch you read the speed over one kilometre or mile from it.",
    "at": [
     164,
@@ -73,7 +86,7 @@
   },
   {
    "name": "Dial",
-   "text": "Black, with a slightly lower outer step that carries the seconds track: a white line for every second and very short lines for the fifths of a second.",
+   "text": "Black, with a slightly lower outer step.",
    "at": [
     123,
     170
@@ -85,6 +98,14 @@
    "at": [
     100,
     115
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A white line for every second and very short lines for the fifths of a second. The track lies on the lower outer step of the dial.",
+   "at": [
+    87,
+    187.5
    ]
   },
   {
@@ -112,19 +133,11 @@
    ]
   },
   {
-   "name": "Stopwatch hand",
+   "name": "Seconds hand",
    "text": "A thin steel needle from the centre with a small spear tip and a short tail. It rests at 12 and only runs when the stopwatch is started.",
    "at": [
     100,
     102
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "Three sunken dials with fine circles, each about a quarter of the dial wide. At 9 the running seconds with 60, 20 and 40. At 3 the stopwatch minutes with 30, 10 and 20. At 6 the stopwatch hours with 12, 3, 6 and 9. Each has a small white leaf-shaped hand.",
-   "at": [
-    124,
-    148
    ]
   },
   {
@@ -133,11 +146,11 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A wide ridged crown at 3. Two round pump buttons at 2 and 4 point away from the centre: the upper one starts and stops the stopwatch, the lower one sets it back to zero.",
+   "name": "Small dials",
+   "text": "Three sunken dials with fine circles, each about a quarter of the dial wide. At 9 the running seconds with 60, 20 and 40. At 3 the stopwatch minutes with 30, 10 and 20. At 6 the stopwatch hours with 12, 3, 6 and 9. Each has a small white leaf-shaped hand.",
    "at": [
-    175,
-    140
+    124,
+    148
    ]
   },
   {
@@ -224,6 +237,7 @@
   }
  },
  "story": "Omega showed the Speedmaster in 1957 together with the Seamaster 300 and the Railmaster, as a set of three professional watches. It was meant for racing drivers and engineers, and adverts spoke of men who reckon time in seconds. Claude Baillod and Pierre Moinat are credited with the design. The new idea was to move the speed scale from the dial to the ring around the glass. Inside worked the hand-wound calibre 321, developed together with Lemania. The first reference, CK2915, was made in three versions until 1959. One dealer thinks that about 300 to 500 of the very first, the 2915-1, were made. Reference CK2998 took over in 1959. One 2915-1 with a faded brown dial sold for over 3.1 million Swiss francs in 2021.",
+ "note": "The drawing shows the very first version in steel, of 1957 and 1958, with broad arrow hands. It is wound by hand and runs on calibre 321.",
  "lookalikes": [
   {
    "id": 2,
@@ -252,7 +266,9 @@
   "Omega Speedmaster Calibre 321"
  ],
  "price": {
-  "range": "€140,000–382,000",
+  "low": 140000,
+  "high": 382000,
+  "state": "both",
   "covers": "Reference 2915-1 with a black dial: one dealer price of 150,000 dollars and one auction result of 408,500 dollars in 2018. Converted at the ECB rate of 24 December 2026, 1.0695 dollars per euro. A brown-dial watch sold for 3,115,500 Swiss francs at Phillips in 2021, far above this.",
   "estimate": true,
   "date": "2026-12",

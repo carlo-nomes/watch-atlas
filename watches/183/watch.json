@@ -13,6 +13,10 @@
   "what": "ref. AL-525NS5AQ6, blue dial",
   "when": "2016"
  },
+ "real": {
+  "label": "ref. AL-525NS5AQ6",
+  "source": 2
+ },
  "summary": "A round steel sports watch of 44 mm with a deep blue dial that shines like silk. The brushed steel ring turns and carries the numbers 10 to 50, with a red triangle at 12. Around it runs a row of tiny beads like the edge of a coin. The hour markers are broad white bars with a point towards the centre, with two side by side at 12. The seconds hand has an open red triangle on its short end. A small red 4 in a circle stands under the centre. The strap is dark brown leather with a red edge.",
  "identify": [
   "A red 4 in a circle on the lower half of the dial.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A large steel crown at 3 with deep square ridges and the emblem on its end. No guards.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A flat, fairly wide steel ring with fine circular brushing. Its outer edge is a row of tiny steel beads.",
    "at": [
@@ -54,6 +66,7 @@
   },
   {
    "name": "Ring marks",
+   "of": "Ring",
    "text": "Black numbers 10, 20, 30, 40 and 50 with their feet to the centre, so 30 is upside down. A black dot stands at 5, 15, 25, 35, 45 and 55. At 12 a dark red triangle points down, with a round white dot in it.",
    "at": [
     100,
@@ -77,7 +90,15 @@
    ]
   },
   {
-   "name": "Minute ring",
+   "name": "Lettering",
+   "text": "A small raised steel triangle with a hole (plain in the drawing) stands under the 12 markers. A bar stands for the maker name, with 1883 GENEVE below it. Under the centre stand a red 4 in a red circle (a red circle with a tiny bar in the drawing) and three white lines: AUTOMATIC, ANTIMAGNETIC and 100M 330FT.",
+   "at": [
+    100,
+    164.8
+   ]
+  },
+  {
+   "name": "Minute track",
    "text": "A sloping blue ring around the dial with thin white lines for the minutes and small white blocks at the hours.",
    "at": [
     74,
@@ -125,20 +146,9 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "A small raised steel triangle with a hole (plain in the drawing) stands under the 12 markers. A bar stands for the maker name, with 1883 GENEVE below it. Under the centre stand a red 4 in a red circle (a red circle with a tiny bar in the drawing) and three white lines: AUTOMATIC, ANTIMAGNETIC and 100M 330FT.",
-   "at": [
-    100,
-    164.8
-   ]
-  },
-  {
-   "name": "Crown",
-   "text": "A large steel crown at 3 with deep square ridges and the emblem on its end. No guards.",
-   "at": [
-    178,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -222,7 +232,8 @@
    "src": 1
   }
  },
- "story": "The 4 in the name stands for four promises. In 1938 Alpina brought out a watch called the Alpina 4. It had to resist magnets, knocks and water, and it had to be made of stainless steel. That sounds normal now, but it was a strong list at the time. The brand used the idea again in 2014 for a new line, the Alpiner 4, first with a stopwatch and with a second time zone. The first simple version with three hands and a date came in September 2016, in silver, black and the blue shown here. It meets the Swiss norms for magnets and shocks and is good for 100 metres. The movement is based on a Sellita that many brands use, so any watchmaker can service it. A smaller version of 40 mm exists too. The mountain on the back points to the name of the brand.",
+ "story": "The 4 in the name stands for four promises. In 1938 Alpina brought out a watch called the Alpina 4. It had to resist magnets, knocks and water, and it had to be made of stainless steel. That sounds normal now, but it was a strong list at the time. The brand used the idea again in 2014 for a new line, the Alpiner 4, first with a stopwatch and with a second time zone. The first simple version with three hands and a date came in September 2016, in silver, black and the blue shown here. It meets the Swiss norms for magnets and shocks and is good for 100 metres. The movement is based on a Sellita that many brands use, so any watchmaker can service it. The mountain on the back points to the name of the brand.",
+ "note": "The drawing shows the 44 mm steel version of 2016 with a blue dial, on a dark brown leather strap. It is automatic and runs on calibre AL-525, for 38 hours. It also comes in silver and black, and in 40 mm.",
  "lookalikes": [
   {
    "id": 118,
@@ -244,7 +255,9 @@
   "Alpina Alpiner 4 of 40 mm"
  ],
  "price": {
-  "range": "about €800 to €1,400",
+  "low": 800,
+  "high": 1400,
+  "state": "both",
   "covers": "Serious Watches offered a used one for 785 euros, now sold, and gives a list price of 1,395 euros when new.",
   "link": "https://www.seriouswatches.com/products/alpina-alpiner-4-automatic-al-525ns5aq6-pre-owned",
   "estimate": true,

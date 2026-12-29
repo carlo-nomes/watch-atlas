@@ -17,6 +17,10 @@
   "what": "ref. 798, steel, dial marked MILITARY",
   "when": "1980s"
  },
+ "real": {
+  "label": "ref. 798",
+  "source": 1
+ },
  "summary": "A matt grey steel stopwatch of 43 mm for jet pilots. The case is a rounded six-sided shape without a single sharp edge. Two long flat buttons are part of the right side, above and below the crown. A sloping black ring under the glass carries the numbers 1 to 12. The black dial has pale green blocks and hands. The stopwatch hands are bright orange, and one of them looks like a small aeroplane. It counts the minutes from the centre, so you read them at a glance. Weekday and date share a white frame at 3.",
  "identify": [
   "Two long flat buttons that lie in the side of the case like blocks, with the crown between them.",
@@ -39,27 +43,28 @@
   },
   {
    "name": "Lugs",
-   "text": "None that stand out. The flat ends of the case reach over the strap, which starts under them.",
+   "text": "None that stand out.",
    "at": null
   },
   {
-   "name": "Buttons",
-   "text": "Two long flat steel blocks set into the right side, one above and one below the crown. They follow the line of the case and have slanted edges.",
-   "at": null
-  },
-  {
-   "name": "Crown",
+   "name": "Crown and buttons",
    "text": "A ribbed steel crown at 3, sunk in between the two buttons.",
    "at": null
   },
   {
-   "name": "Glass",
-   "text": "Flat sapphire, held by a very thin polished edge.",
+   "name": "Buttons",
+   "of": "Crown and buttons",
+   "text": "Two long flat steel blocks set into the right side, one above and one below the crown. They follow the line of the case and have slanted edges.",
    "at": null
   },
   {
-   "name": "Hour ring",
-   "text": "A sloping black ring under the glass with the white numbers 1 to 12. They follow the circle: 12 stands upright, 3 and 9 are turned on their side, and 6 stands upright.",
+   "name": "Ring",
+   "text": "None with a scale. A very thin polished edge holds the glass.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Flat sapphire.",
    "at": null
   },
   {
@@ -68,53 +73,83 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "MILITARY stands above the date and CHRONOGRAPH below it. SWISS MOVT. stands at the lower edge of the dial. There is no maker name on this version.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "Fine white lines around the edge of the dial, longer at each full second.",
+   "at": null
+  },
+  {
    "name": "Hour markers",
    "text": "Pale green blocks at 1, 2, 4, 5, 7, 8, 10 and 11, turned towards the centre, and small ones at 3, 6 and 9. No block at 12.",
    "at": null
   },
   {
-   "name": "Seconds scale",
-   "text": "Fine white lines around the edge of the dial, longer at each full second.",
+   "name": "Hour ring",
+   "of": "Hour markers",
+   "text": "A sloping black ring under the glass with the white numbers 1 to 12. They follow the circle: 12 stands upright, 3 and 9 are turned on their side, and 6 stands upright.",
    "at": null
   },
   {
-   "name": "Hour and minute hands",
-   "text": "Straight bars filled with pale green, with a thin black neck near the centre. The minute hand has a short point and reaches the scale.",
+   "name": "Hour hand",
+   "text": "A straight bar filled with pale green, with a thin black neck near the centre.",
    "at": null
   },
   {
-   "name": "Stopwatch hands",
-   "text": "Both orange and both from the centre: a thin needle for the seconds with a bar as tail, and a hand with the wings of an aeroplane halfway for the minutes.",
+   "name": "Minute hand",
+   "text": "The same shape, with a short point. It reaches the scale.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin orange needle from the centre with a bar as tail.",
+   "at": null
+  },
+  {
+   "name": "Stopwatch minute hand",
+   "of": "Seconds hand",
+   "text": "Also orange and from the centre, with the wings of an aeroplane halfway. It counts the minutes.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "One white rectangular frame at 3 with a German weekday in three letters and the date, white on black.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Three, at 12, 9 and 6.",
    "at": null
   },
   {
    "name": "Small dial at 12",
+   "of": "Small dials",
    "text": "A 24-hour dial with white lines, the figures 6, 12, 18 and 24 and a thin white hand.",
    "at": null
   },
   {
    "name": "Small dial at 9",
+   "of": "Small dials",
    "text": "Running seconds with the figures 20, 40 and 60 and a thin white hand.",
    "at": null
   },
   {
    "name": "Small dial at 6",
+   "of": "Small dials",
    "text": "Stopwatch hours with the figures 3, 6, 9 and 12 and a short orange hand.",
    "at": null
   },
   {
-   "name": "Day and date",
-   "text": "One white rectangular frame at 3 with a German weekday in three letters and the date, white on black. MILITARY stands above it and CHRONOGRAPH below.",
+   "name": "Band",
+   "text": "Dark red-brown leather with thick cream stitching along both sides.",
    "at": null
   },
   {
-   "name": "Small print",
-   "text": "SWISS MOVT. at the lower edge of the dial. There is no maker name on this version.",
-   "at": null
-  },
-  {
-   "name": "Strap",
-   "text": "Dark red-brown leather with thick cream stitching along both sides. It goes under the flat ends of the case without a visible gap.",
+   "name": "Join",
+   "text": "The flat ends of the case reach over the strap, which starts under them without a visible gap.",
    "at": null
   }
  ],
@@ -188,6 +223,7 @@
   }
  },
  "story": "In 1982 the West German air force wrote down what it wanted from a new pilot's watch. About a year later Tutima won a contract, together with the firms Arctos and Tengler. The result came out in 1984, and NATO gave it a store number. Everything serves use in the cockpit. The case has no sharp edges, and Tutima says the large flat buttons are easy to press with gloves on. The glass is fixed so firmly that it stays in place when the air pressure drops. Inside is the Lemania 5100, a sturdy movement that shows the stopped minutes with a hand from the centre. Watches from before German reunification are marked W-Germany. Versions for sale to the public look nearly the same. Lemania ended the 5100 in the early 2000s. Tutima went on with its last stock until about 2005.",
+ "note": "The drawing shows a steel watch of the 1980s with a black dial, on a brown leather strap. It is automatic and runs on the Lemania 5100.",
  "lookalikes": [
   {
    "id": 128,
@@ -213,7 +249,9 @@
   "Orfina Porsche Design with Lemania 5100"
  ],
  "price": {
-  "range": "about €1,700 to €2,800",
+  "low": 1700,
+  "high": 2800,
+  "state": "used",
   "covers": "Pre-owned in steel. Dorotheum sold one of about 1995 for €1,820 in January 2024, with fees. Loupe This put 2,000 to 3,000 US dollars on the drawn watch. Dollars are roughly converted.",
   "estimate": true,
   "date": "2026-12",

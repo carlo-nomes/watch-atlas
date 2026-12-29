@@ -12,6 +12,10 @@
   "what": "round, yellow gold",
   "when": "1979 to the late 1980s"
  },
+ "real": {
+  "label": "ref. 7661 C701",
+  "source": 3
+ },
  "summary": "A watch entirely in yellow gold with a rounded, ribbed case. Polished ridges run straight across the bracelet, the case and the dial, so the watch looks like one striped piece of gold. The dial has only dots and two pointed gold hands. There is no crown on the side.",
  "identify": [
   "Horizontal gold stripes that run through bracelet, case and dial",
@@ -34,6 +38,16 @@
     36,
     140
    ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Nothing on the sides. The small ridged crown sits on the back of the case. No buttons.",
+   "at": null
   },
   {
    "name": "Ring",
@@ -112,11 +126,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Nothing on the sides. The small ridged crown sits on the back of the case. No buttons.",
-   "at": null
-  },
-  {
    "name": "Band",
    "text": "Yellow gold bracelet. Broad brushed bands alternate with polished ridges in the same rhythm as on the case. It narrows away from the case.",
    "at": [
@@ -126,7 +135,7 @@
   },
   {
    "name": "Join",
-   "text": "No lugs and no gap. The case flows into the bracelet, and the stripes simply go on.",
+   "text": "No gap. The case flows into the bracelet, and the stripes simply go on.",
    "at": [
     100,
     203
@@ -190,6 +199,7 @@
   }
  },
  "story": "The Polo came out in 1979. According to Monochrome it grew from a talk between Yves Piaget and Efraim Grinberg, who sold Piaget watches in New York. Other sports watches with a built-in bracelet were mostly steel. This one was made entirely of gold. Polished ridges run across the bracelet, the case and the dial without a break, so the watch reads as one striped band. Inside is the quartz calibre 7P of 1976, then the thinnest quartz movement in the world, which keeps the case flat. The actress Ursula Andress was among its wearers. It sold very well through the 1980s and was dropped late in that decade. In 2024 Piaget brought the design back as the larger Polo 79.",
+ "note": "The drawing shows the round version in yellow gold, made from 1979 to the late 1980s. It runs on a battery with quartz calibre 7P.",
  "lookalikes": [
   {
    "id": 72,
@@ -205,7 +215,9 @@
   }
  ],
  "price": {
-  "range": "€10,000–30,000",
+  "low": 10000,
+  "high": 30000,
+  "state": "used",
   "covers": "vintage, gold",
   "estimate": true,
   "date": "2026-12",

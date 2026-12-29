@@ -12,6 +12,10 @@
   "what": "ref. 806",
   "when": "about 1956 to 1960"
  },
+ "real": {
+  "label": "ref. 806",
+  "source": 3
+ },
  "summary": "A round steel pilot's stopwatch watch with a very busy black dial. A silver ring with a row of small beads around it turns against white scales on the dial. Together they form a slide rule for sums. Three black small dials sit in the middle, and the black strap has red stitches.",
  "identify": [
   "Beaded silver ring and dense slide-rule scales around a black dial.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case with straight, faceted lugs. The ring covers most of it from the front.",
+   "text": "Round steel case. The ring covers most of it from the front.",
    "at": [
     46,
     212
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four straight, faceted lugs.",
+   "at": [
+    148,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3. Two round buttons on necks at 2 and 4, angled away from the centre.",
+   "at": [
+    182,
+    140
    ]
   },
   {
@@ -45,6 +65,7 @@
   },
   {
    "name": "Ring edge",
+   "of": "Ring",
    "text": "A full row of small round steel beads.",
    "at": [
     47.5,
@@ -65,6 +86,15 @@
    ]
   },
   {
+   "name": "Slide rule",
+   "of": "Dial",
+   "text": "White lines and numbers touch the silver ring. Inside them sits a ring of times from 1:10 to 9:00, and a white arrow with MPH at 12.",
+   "at": [
+    141,
+    99
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "Plain bars: two tiny pale ones below 12 and a grey one below the centre for the names, and a gold one for the wings emblem.",
    "at": [
@@ -73,11 +103,11 @@
    ]
   },
   {
-   "name": "Slide rule",
-   "text": "White lines and numbers touch the silver ring. Inside them sits a ring of times from 1:10 to 9:00, and a white arrow with MPH at 12.",
+   "name": "Minute track",
+   "text": "A thin white circle inside the ring of times, with a short line for each minute.",
    "at": [
-    141,
-    99
+    133,
+    173
    ]
   },
   {
@@ -113,23 +143,15 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Three black circles with white marks: seconds at 9, 30 minutes at 3, 12 hours at 6. White hands.",
-   "at": [
-    69,
-    140
-   ]
-  },
-  {
    "name": "Date",
    "text": "None.",
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3. Two round buttons on necks at 2 and 4, angled away from the centre.",
+   "name": "Small dials",
+   "text": "Three black circles with white marks: seconds at 9, 30 minutes at 3, 12 hours at 6. White hands.",
    "at": [
-    182,
+    69,
     140
    ]
   },
@@ -206,6 +228,7 @@
   }
  },
  "story": "In 1952, according to the usual account, the American Aircraft Owners and Pilots Association asked Willy Breitling for a stopwatch watch for its members. Other sources give 1954 as the launch year. Breitling took the round slide rule from his 1940s Chronomat and put it on a turning ring with small beads for grip. With it a pilot could work out speed, fuel use, climb rates and unit conversions on the wrist. The name joins \"navigation\" and \"timer\". The first watches went only to members of the association and showed its wings on the dial. The reference 806 followed in 1956. In 1962 the astronaut Scott Carpenter wore a 24-hour version in space. The slide rule still marks every Navitimer today.",
+ "note": "The drawing shows a steel Navitimer of about 1956 to 1960 with an all-black dial. It is wound by hand and runs on the Venus 178.",
  "lookalikes": [
   {
    "id": 112,
@@ -233,7 +256,9 @@
   }
  ],
  "price": {
-  "range": "€4,000–10,000",
+  "low": 4000,
+  "high": 10000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

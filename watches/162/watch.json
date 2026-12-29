@@ -14,6 +14,10 @@
   "what": "Type 1 Slim Night Blue, titanium",
   "when": "2019"
  },
+ "real": {
+  "label": "the Type 1 Slim",
+  "source": 1
+ },
  "summary": "A smooth pebble of titanium with a domed glass and no crown. The dial is one large blue disc with three smaller discs set into it. White pointers are fixed on the discs, not mounted above them. The large disc turns once an hour and its pointer shows the minutes. It carries the hour disc, the seconds disc and the day disc around with it, so the face looks different every minute. The rings with numbers keep upright while they travel. To set or wind the watch you turn its back.",
  "identify": [
   "No crown and no buttons. The case is smooth all around.",
@@ -35,63 +39,8 @@
    "at": null
   },
   {
-   "name": "Glass",
-   "text": "A strongly domed sapphire glass that covers almost the whole front. Only a narrow band of case shows around it.",
-   "at": null
-  },
-  {
-   "name": "Minute ring",
-   "text": "The fixed outer edge of the dial. White numbers 05, 10, 15 and so on to 60 stand upright, with four short white bars between each pair.",
-   "at": null
-  },
-  {
-   "name": "Main disc",
-   "text": "A large dark blue disc inside the minute ring, brushed in circles. It turns once an hour and holds the three smaller discs.",
-   "at": null
-  },
-  {
-   "name": "Minute pointer",
-   "text": "A white tapered bar set into the main disc. Its wide round end lies near the centre and its sharp tip points at the minute ring.",
-   "at": null
-  },
-  {
-   "name": "Hour ring",
-   "text": "A ring with thin white numbers 1 to 11. It stays upright while it travels around. At ten past the hour it sits at the lower left.",
-   "at": null
-  },
-  {
-   "name": "Emblem",
-   "text": "A small outline of a hand takes the place of the 12 on the hour ring.",
-   "at": null
-  },
-  {
-   "name": "Hour disc",
-   "text": "A plain round blue disc inside the hour ring, about a third as wide as the watch, with a white tapered pointer.",
-   "at": null
-  },
-  {
-   "name": "Seconds disc",
-   "text": "A small disc with a ring of twelve short bars, eleven white and one orange. Its white pointer goes around once a minute. At ten past the hour it sits near the top.",
-   "at": null
-  },
-  {
-   "name": "Day disc",
-   "text": "Another small disc with a ring of seven arcs, five filled white and two orange outlines for the weekend. A short white pointer shows the day. At ten past the hour it sits at the lower right.",
-   "at": null
-  },
-  {
-   "name": "Hands",
-   "text": "There are no hands above the dial.",
-   "at": null
-  },
-  {
-   "name": "Colour",
-   "text": "Dial, discs and strap are all dark blue. White is used for everything you read, orange only for the weekend and one mark on the seconds disc.",
-   "at": null
-  },
-  {
-   "name": "Brushing",
-   "text": "Every disc has its own circular brushing, so each catches the light at a different angle.",
+   "name": "Lugs",
+   "text": "None. The soft shoulders of the case take their place.",
    "at": null
   },
   {
@@ -100,18 +49,104 @@
    "at": null
   },
   {
-   "name": "Strap",
+   "name": "Ring",
+   "text": "None. Only a narrow band of case shows around the glass.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "A strongly domed sapphire glass that covers almost the whole front.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "One large disc with three smaller discs set into it. All are dark blue, like the strap. White is used for everything you read, orange only for the weekend and one mark on the seconds disc.",
+   "at": null
+  },
+  {
+   "name": "Brushing",
+   "of": "Dial",
+   "text": "Every disc has its own circular brushing, so each catches the light at a different angle.",
+   "at": null
+  },
+  {
+   "name": "Main disc",
+   "of": "Dial",
+   "text": "A large dark blue disc inside the minute ring, brushed in circles. It turns once an hour and holds the three smaller discs.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "A small outline of a hand takes the place of the 12 on the hour ring.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "The fixed outer edge of the dial. White numbers 05, 10, 15 and so on to 60 stand upright, with four short white bars between each pair.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "A ring with thin white numbers 1 to 11. It stays upright while it travels around. At ten past the hour it sits at the lower left.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "A white tapered pointer on the hour disc. There are no hands above the dial.",
+   "at": null
+  },
+  {
+   "name": "Hour disc",
+   "of": "Hour hand",
+   "text": "A plain round blue disc inside the hour ring, about a third as wide as the watch.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "A white tapered bar set into the main disc. Its wide round end lies near the centre and its sharp tip points at the minute ring.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "A white pointer on the seconds disc. It goes around once a minute.",
+   "at": null
+  },
+  {
+   "name": "Seconds disc",
+   "of": "Seconds hand",
+   "text": "A small disc with a ring of twelve short bars, eleven white and one orange. At ten past the hour it sits near the top.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None. A small disc shows the weekday.",
+   "at": null
+  },
+  {
+   "name": "Day disc",
+   "of": "Date",
+   "text": "A small disc with a ring of seven arcs, five filled white and two orange outlines for the weekend. A short white pointer shows the day. At ten past the hour it sits at the lower right.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Three turning discs: hours, seconds and day of the week.",
+   "at": null
+  },
+  {
+   "name": "Band",
    "text": "Smooth dark blue leather, 20 mm wide, without padding. One short row of thick blue stitches closes the loop at each edge near the case.",
+   "at": null
+  },
+  {
+   "name": "Buckle",
+   "of": "Band",
+   "text": "A large plain rectangular titanium-coloured pin buckle with round corners.",
    "at": null
   },
   {
    "name": "Join",
    "text": "The strap goes into a slot under each end of the case. The leather fills the space between the soft shoulders.",
-   "at": null
-  },
-  {
-   "name": "Buckle",
-   "text": "A large plain rectangular titanium-coloured pin buckle with round corners.",
    "at": null
   }
  ],
@@ -175,7 +210,8 @@
    "src": 1
   }
  },
- "story": "Benoît Mintiens, the founder of Ressence, showed three trial watches in Basel in 2010. His idea was a dial that is itself the machine: discs that turn on discs, with nothing above them. About 50 watches of the Zero Series followed in 2011, then the Series One in 2012, which still had a crown. The Type 1 of 2014 lost the crown. You turn the back instead. In 2019 the Slim brought the thickness down from 13 to 11 mm with a flatter base movement. A lever in its back does the winding and setting. The firm is based in Antwerp, but the watches carry Made in Switzerland on the back. Round and cushion-shaped versions of the Type 1 exist as well.",
+ "story": "Benoît Mintiens, the founder of Ressence, showed three trial watches in Basel in 2010. His idea was a dial that is itself the machine: discs that turn on discs, with nothing above them. About 50 watches of the Zero Series followed in 2011, then the Series One in 2012, which still had a crown. The Type 1 of 2014 lost the crown. You turn the back instead. In 2019 the Slim brought the thickness down from 13 to 11 mm with a flatter base movement. A lever in its back does the winding and setting. The firm is based in Antwerp, but the watches carry Made in Switzerland on the back.",
+ "note": "The drawing shows the thinner Slim version of 2019 in titanium with a blue dial. It is automatic and runs for 36 hours. There are also round and cushion-shaped versions.",
  "lookalikes": [
   {
    "id": 144,
@@ -201,7 +237,9 @@
   "Ressence Type 8"
  ],
  "price": {
-  "range": "about €13,500 to €24,000",
+  "low": 13500,
+  "high": 24000,
+  "state": "both",
   "covers": "Lowest: pre-owned, one US dealer asks 15,390 US dollars, about €13,700. Highest: new, €24,150 on the maker's site, where it is sold out.",
   "estimate": true,
   "date": "2026-12",

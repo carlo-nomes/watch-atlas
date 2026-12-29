@@ -16,6 +16,10 @@
   "what": "ref. L2.713.4, the modern remake",
   "when": "2007"
  },
+ "real": {
+  "label": "ref. L2.713.4.13.0",
+  "source": 1
+ },
  "summary": "The modern version of a navigator's watch from about 1929. A very large round steel case holds a white dial with bold black numerals from 1 to 12. In the middle sits a silver disc with its own track and the numbers 10 to 60. This disc can be turned, so the seconds scale is moved to the seconds hand and not the other way round. The hands are blued steel with an open ring near the tip. A big onion-shaped crown sticks out at 3, with a small button on a raised shoulder below it at 4, and the strap is brown alligator.",
  "identify": [
   "A silver disc in the centre of the dial with its own seconds track and the numbers 10, 20, 30, 40, 50 and 60.",
@@ -48,6 +52,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A big onion-shaped crown with curved flutes at 3. The originals had such a crown so that it could be gripped with gloves. Just below it, at 4, a small button sits in a raised shoulder of the case. It opens the hinged back cover.",
+   "at": [
+    186,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide, rounded ring of polished steel around the glass. It has no scale and does not turn.",
    "at": [
@@ -72,6 +84,23 @@
    ]
   },
   {
+   "name": "Seconds disc",
+   "of": "Dial",
+   "text": "A silver disc in the centre, a little under half as wide as the case. It has its own fine railway track, a second circle further in, and the numbers 10 to 60 at every ten seconds. The numbers turn with the disc, and a line runs between their two digits. The wearer turns the disc until its 60 is where the seconds hand will be when the radio time signal sounds. So the watch is set to the second without stopping it. The drawing shows the disc with 60 at the top.",
+   "at": [
+    122,
+    157
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A plain bar under the 12 stands for the maker name. The word AUTOMATIC stands above the 6.",
+   "at": [
+    100,
+    102
+   ]
+  },
+  {
    "name": "Minute track",
    "text": "A railway track near the edge of the dial: two thin black circles with a line for every minute and a thicker line at every hour.",
    "at": [
@@ -85,22 +114,6 @@
    "at": [
     149.5,
     140
-   ]
-  },
-  {
-   "name": "Seconds disc",
-   "text": "A silver disc in the centre, a little under half as wide as the case. It has its own fine railway track, a second circle further in, and the numbers 10 to 60 at every ten seconds. The numbers turn with the disc, and a line runs between their two digits. The wearer turns the disc until its 60 is where the seconds hand will be when the radio time signal sounds. So the watch is set to the second without stopping it. The drawing shows the disc with 60 at the top.",
-   "at": [
-    122,
-    157
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "A plain bar under the 12 stands for the maker name. The word AUTOMATIC stands above the 6.",
-   "at": [
-    100,
-    102
    ]
   },
   {
@@ -136,14 +149,6 @@
    "name": "Small dials",
    "text": "None. The seconds disc is part of the main dial and has no hand of its own.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A big onion-shaped crown with curved flutes at 3. The originals had such a crown so that it could be gripped with gloves. Just below it, at 4, a small button sits in a raised shoulder of the case. It opens the hinged back cover.",
-   "at": [
-    186,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -222,7 +227,8 @@
    "src": 1
   }
  },
- "story": "This is a modern watch, brought out in 2007 as a tribute to an idea from 1927. In those days a watch could only be set to the nearest minute. For a navigator in a plane that was not good enough, because an error of a few seconds can put the plane a mile off course. Philip Van Horn Weems, a navigator in the United States Navy, chose to leave the hands alone and turn the seconds scale. The wearer listens to a radio time signal and moves the scale to match it. Longines says it began making such a watch in 1929, and the United States Army Air Corps approved it in 1931. Those early watches were about 47 mm wide, in silver, with a big crown. Smaller versions with a turning outer ring followed, and the Royal Air Force issued those from about 1940.",
+ "story": "In those days a watch could only be set to the nearest minute. For a navigator in a plane that was not good enough, because an error of a few seconds can put the plane a mile off course. Philip Van Horn Weems, a navigator in the United States Navy, chose to leave the hands alone and turn the seconds scale. The wearer listens to a radio time signal and moves the scale to match it. Longines says it began making such a watch in 1929, and the United States Army Air Corps approved it in 1931. Those early watches were about 47 mm wide, in silver, with a big crown. Smaller versions with a turning outer ring followed, and the Royal Air Force issued those from about 1940.",
+ "note": "The drawing shows the modern steel remake of 2007 on a brown alligator strap, not a silver original of about 1929. It is automatic and runs on calibre L699, for 46 hours.",
  "lookalikes": [
   {
    "id": 81,
@@ -247,7 +253,9 @@
   "Zenith Pilot Type 20"
  ],
  "price": {
-  "range": "€5,300",
+  "low": 5300,
+  "high": 5300,
+  "state": "new",
   "covers": "New price on the maker's Dutch website in December 2026",
   "estimate": false,
   "date": "2026-12",

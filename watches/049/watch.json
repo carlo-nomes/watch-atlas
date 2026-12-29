@@ -12,6 +12,10 @@
   "what": "ref. 25721ST",
   "when": "1993 to 2011"
  },
+ "real": {
+  "label": "ref. 25721ST",
+  "source": 6
+ },
  "summary": "A large, heavy steel watch with an eight-sided ring and eight visible screws. The white dial has a pattern of raised squares, three light grey small dials and big cream numerals. The crown and pushers are covered in black rubber. The steel bracelet is part of the design.",
  "identify": [
   "Octagon ring with eight screws, plus black rubber crown and pushers.",
@@ -29,10 +33,32 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Broad brushed steel, 42 mm. It tapers in straight lines to the bracelet, so there are no separate lugs.",
+   "text": "Broad brushed steel, 42 mm. It tapers in straight lines to the bracelet.",
    "at": [
     60,
     63
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. The case itself narrows to the bracelet.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Black rubber crown with six sides and a steel cap, between angular steel guards. Two pushers.",
+   "at": [
+    183,
+    140
+   ]
+  },
+  {
+   "name": "Pushers",
+   "of": "Crown and buttons",
+   "text": "Two black rubber-coated pushers at 2 and 4. They point away from the centre and stand well clear of the case.",
+   "at": [
+    174,
+    97
    ]
   },
   {
@@ -45,6 +71,7 @@
   },
   {
    "name": "Visible screws",
+   "of": "Ring",
    "text": "Eight steel screws with six-sided heads and a straight slot, one at each corner of the octagon.",
    "at": [
     76,
@@ -57,19 +84,20 @@
    "at": null
   },
   {
-   "name": "Inner wall",
-   "text": "Sloped silver-grey ring between glass and dial, with a speed scale in dark numbers.",
-   "at": [
-    118,
-    95
-   ]
-  },
-  {
    "name": "Dial",
    "text": "White with a grid of large raised squares.",
    "at": [
     116,
     151
+   ]
+  },
+  {
+   "name": "Inner wall",
+   "of": "Dial",
+   "text": "Sloped silver-grey ring between glass and dial, with a speed scale in dark numbers.",
+   "at": [
+    118,
+    95
    ]
   },
   {
@@ -81,19 +109,19 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "Fine dark lines on the sloped inner wall, along the edge of the dial.",
+   "at": [
+    70,
+    171
+   ]
+  },
+  {
    "name": "Hour markers",
    "text": "Big cream numerals 1, 2, 4, 5, 7, 8, 10 and 11 with dark outlines. Some are cut off by the small dials. Tiny cream blocks at 12, 6 and 9.",
    "at": [
     68,
     157
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "Three light grey dials at 12, 9 and 6 with black numbers and black hands. They count seconds, 30 minutes and 12 hours.",
-   "at": [
-    100,
-    168
    ]
   },
   {
@@ -129,19 +157,11 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Black rubber crown with six sides and a steel cap, between angular steel guards. Two slanted black rubber pushers at 2 and 4.",
+   "name": "Small dials",
+   "text": "Three light grey dials at 12, 9 and 6 with black numbers and black hands. They count seconds, 30 minutes and 12 hours.",
    "at": [
-    183,
-    140
-   ]
-  },
-  {
-   "name": "Pushers",
-   "text": "Two black rubber-coated pushers at 2 and 4. They point away from the centre and stand well clear of the case.",
-   "at": [
-    174,
-    97
+    100,
+    168
    ]
   },
   {
@@ -225,6 +245,7 @@
   }
  },
  "story": "Audemars Piguet showed the Royal Oak Offshore at the Basel fair in April 1993. The young designer Emmanuel Gueit had been asked for something young men would want to wear. He made the Royal Oak 42 mm wide and about 14 mm thick, added a stopwatch and left the thick rubber seal between ring and case in view. Crown and pushers got a rubber coat too. Gérald Genta, who had drawn the first Royal Oak, told him he had spoilt his watch. The nickname The Beast stuck. The first reference, 25721ST, used a self-winding movement based on a Jaeger-LeCoultre calibre, with a stopwatch module by Dubois Dépraz. According to Monochrome the Offshore helped start the fashion for very large watches in the late 1990s and 2000s. Arnold Schwarzenegger had a say in the black End of Days version of 1999.",
+ "note": "The drawing shows the first Offshore in steel on a bracelet, with a white dial with numerals, a model made from 1993 to 2011. It is automatic and runs on calibre 2226/2840. The first watches of 1993 used calibre 2126/2840.",
  "lookalikes": [
   {
    "id": 4,
@@ -240,7 +261,9 @@
   }
  ],
  "price": {
-  "range": "€17,000–31,000",
+  "low": 17000,
+  "high": 31000,
+  "state": "used",
   "covers": "pre-owned, steel",
   "estimate": false,
   "date": "2026-12",

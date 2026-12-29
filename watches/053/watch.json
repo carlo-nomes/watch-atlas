@@ -12,6 +12,10 @@
   "what": "42 mm, steel",
   "when": "from 2007"
  },
+ "real": {
+  "label": "ref. W69012Z4",
+  "source": 5
+ },
  "summary": "A round, pebble-like steel watch with a smooth rim. The crown with a blue stone sits inside the case outline, under a small metal arch. It pushes the dial inwards at 3, and the date has a round window. The dial is silver with large Roman numerals and blue hands.",
  "identify": [
   "Blue crown stone caught under a metal arch, inside the outline of the case",
@@ -36,19 +40,36 @@
    ]
   },
   {
-   "name": "Ring",
-   "text": "No separate ring. A wide, smooth and polished steel rim runs around the dial.",
+   "name": "Lugs",
+   "text": "Four short, broad lugs with straight ends. They hold the bracelet close.",
    "at": [
-    36,
+    134,
+    68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged steel crown at 3 with a domed blue stone on its end. The maker lists the stone on steel models as a synthetic spinel. It lies inside the arch. No buttons.",
+   "at": [
+    160,
     140
    ]
   },
   {
    "name": "Crown arch",
+   "of": "Crown and buttons",
    "text": "A curved metal bar that runs around the outside of the crown and joins the case above and below it.",
    "at": [
     165,
     124
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "No separate ring. A wide, smooth and polished steel rim runs around the dial.",
+   "at": [
+    36,
+    140
    ]
   },
   {
@@ -129,14 +150,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged steel crown at 3 with a domed blue stone on its end. The maker lists the stone on steel models as a synthetic spinel. It lies inside the arch. No buttons.",
-   "at": [
-    160,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet with three columns. Broad polished pieces in the middle, brushed links at the sides, with staggered joints.",
    "at": [
@@ -146,7 +159,7 @@
   },
   {
    "name": "Join",
-   "text": "Four short, broad lugs with straight ends hold the bracelet close. A polished middle piece fills the space between them.",
+   "text": "A polished middle piece fills the space between the lugs.",
    "at": [
     68,
     68
@@ -213,6 +226,7 @@
   }
  },
  "story": "Cartier launched the Ballon Bleu in 2007. Cartier already had a round watch, the Pasha. What sets this one apart is the crown. It sits inside the outline of the case, under a small metal arch, and carries a blue stone. On current steel models the maker lists that stone as a synthetic spinel. The arch pushes the minute track and the numeral at 3 towards the centre, which gives the dial its dent. The case is rounded on the front and the back, like a pebble. The model comes in many sizes, from 28 to 42 mm, and one history of the model calls it a modern classic for the brand.",
+ "note": "The drawing shows the 42 mm model in steel with a silver dial, made from 2007. It is automatic and runs on calibre 049, for 40 hours.",
  "lookalikes": [
   {
    "id": 94,
@@ -228,7 +242,9 @@
   }
  ],
  "price": {
-  "range": "€4,000–7,500",
+  "low": 4000,
+  "high": 7500,
+  "state": "new",
   "covers": "new, steel",
   "estimate": true,
   "date": "2026-12",

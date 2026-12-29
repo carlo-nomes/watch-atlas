@@ -12,6 +12,11 @@
   "what": "early type, probably ref. 96",
   "when": "1932 to 1973"
  },
+ "real": {
+  "label": "ref. 96",
+  "source": 3,
+  "probably": true
+ },
  "summary": "A small, plain round dress watch in steel with a pale silver-cream dial. It has faceted bar markers, sharp dagger-like hands and a seconds dial at 6. Long slim lugs hold a black leather strap with pale stitching.",
  "identify": [
   "Plain round case, faceted dagger hands and a seconds dial at 6",
@@ -36,19 +41,27 @@
    ]
   },
   {
-   "name": "Ring",
-   "text": "Flat, smooth steel ring, fairly narrow, without a scale.",
-   "at": [
-    100,
-    206
-   ]
-  },
-  {
    "name": "Lugs",
    "text": "Four long, slim lugs that curve inward and end in rounded tips.",
    "at": [
     53,
     70
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged steel crown at 3, wide for such a small case. No buttons.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "Flat, smooth steel ring, fairly narrow, without a scale.",
+   "at": [
+    100,
+    206
    ]
   },
   {
@@ -109,18 +122,10 @@
   },
   {
    "name": "Seconds hand",
-   "text": "No centre hand. A small gold-brown leaf-shaped hand turns in the small dial.",
+   "text": "None from the centre. A small gold-brown leaf-shaped hand turns in the small dial.",
    "at": [
     95,
     181
-   ]
-  },
-  {
-   "name": "Small dials",
-   "text": "One at 6 for the seconds. Two black circles, a fine railway track and thicker lines at the four quarters. No numbers.",
-   "at": [
-    116,
-    175
    ]
   },
   {
@@ -129,11 +134,11 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Large ridged steel crown at 3, wide for such a small case. No buttons.",
+   "name": "Small dials",
+   "text": "One at 6 for the seconds. Two black circles, a fine railway track and thicker lines at the four quarters. No numbers.",
    "at": [
-    178,
-    140
+    116,
+    175
    ]
   },
   {
@@ -205,6 +210,7 @@
   }
  },
  "story": "Patek Philippe launched reference 96 in 1932, the year the brothers Jean and Charles Henri Stern took control of the company. They wanted a simpler watch that more people would buy. The design follows the Bauhaus idea that form follows function: a round case of about 31 mm, a flat ring, lugs that are one piece with the case, bar markers, pointed hands and a seconds dial at 6. Monochrome credits the design to David Penney, but that is disputed. It was the first Patek Philippe with a reference number and stayed in production until 1973. Monochrome calls it the blueprint for the modern dress watch. The name Calatrava comes from the cross of the Calatrava knights, which Patek Philippe registered as a trademark in 1887.",
+ "note": "The drawing shows an early steel Calatrava with faceted markers, a type made from 1932 to 1973. It is wound by hand.",
  "lookalikes": [
   {
    "id": 102,
@@ -228,7 +234,9 @@
   }
  ],
  "price": {
-  "range": "€10,000–30,000",
+  "low": 10000,
+  "high": 30000,
+  "state": "used",
   "covers": "vintage ref. 96",
   "estimate": true,
   "date": "2026-12",

@@ -12,6 +12,11 @@
   "what": "early type, probably ref. 6204 or 6205",
   "when": "about 1953 to 1955"
  },
+ "real": {
+  "label": "ref. 6204 or 6205",
+  "source": 5,
+  "probably": true
+ },
  "summary": "A round steel dive watch with a black turning ring and a black dial. The markers and hands are cream and gold with age. The hands are plain pencil shapes, and the small crown has no guards beside it. It sits on a three-row steel bracelet.",
  "identify": [
   "Black dive ring, pencil hands and a small crown with no guards",
@@ -29,10 +34,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case. The sides run in straight lines from the ring to four long, wide lugs. The left and right sides match.",
+   "text": "Round steel case. The sides run in straight lines from the ring to the lugs. The left and right sides match.",
    "at": [
     55,
     62
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long, wide lugs with flat ends.",
+   "at": [
+    145,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One small ridged steel crown at 3 on a short neck. There are no guards and no buttons.",
+   "at": [
+    179,
+    140
    ]
   },
   {
@@ -45,6 +66,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Silver triangle at 12 that points down, with one small dot inside.",
    "at": [
     100,
@@ -126,14 +148,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One small ridged steel crown at 3 on a short neck. There are no guards and no buttons.",
-   "at": [
-    179,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Steel bracelet with three rows. The wide middle row is offset from the two outer rows. It narrows a little.",
    "at": [
@@ -205,7 +219,8 @@
    "src": 1
   }
  },
- "story": "Rolex put the Submariner into production in 1953 and showed it at the Basel fair in 1954. Sotheby’s describes it as one of three black-dialled steel sport watches that Rolex launched in 1953, and as a tough dive watch sold to hobby divers as well as professionals. The first ones, references 6204 and 6205, had a 37 mm case, a screw-down crown, a black turning ring to time a dive and straight pencil hands. They were rated to 100 metres. Shoulders beside the crown, the disc on the hour hand and the date all came later, and those later versions are the ones most people know. Sean Connery wore a Submariner as James Bond in his first four films. That was a later reference, the 6538.",
+ "story": "Rolex put the Submariner into production in 1953 and showed it at the Basel fair in 1954. Sotheby’s describes it as one of three black-dialled steel sport watches that Rolex launched in 1953, and as a tough dive watch sold to hobby divers as well as professionals. The first ones, references 6204 and 6205, had a 37 mm case, a screw-down crown, a black turning ring to time a dive and straight pencil hands. They were rated to 100 metres. Sean Connery wore a Submariner as James Bond in his first four films. That was a later reference, the 6538.",
+ "note": "The drawing shows an early Submariner of about 1953 to 1955 in steel, with pencil hands. It is automatic and runs on calibre A260. Later versions have shoulders beside the crown, a disc on the hour hand and a date.",
  "lookalikes": [
   {
    "id": 39,
@@ -225,7 +240,9 @@
   }
  ],
  "price": {
-  "range": "€9,950–16,000",
+  "low": 9950,
+  "high": 16000,
+  "state": "both",
   "covers": "new to pre-owned, steel",
   "estimate": false,
   "date": "2026-12",

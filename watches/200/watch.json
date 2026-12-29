@@ -14,6 +14,10 @@
   "what": "ref. 6041.7.01.001, the reissue",
   "when": "2022"
  },
+ "real": {
+  "label": "ref. 6041.7.01.001",
+  "source": 2
+ },
  "summary": "A stopwatch in black from end to end: case, dial, crown, buttons and bracelet are all matt black. White blocks and hands stand out against it, and one bright red hand runs from the centre. A speed scale in thin white numerals lies on a sloping black ring under the glass. Three small dials sit at 12, 9 and 6. The case widens in a smooth curve from the bracelet to the crown, so there are no separate lugs.",
  "identify": [
   "Everything is matt black, with white blocks for the hours and one red stopwatch hand.",
@@ -35,18 +39,44 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "None. The case widens in a smooth curve from the bracelet to the crown.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A large black crown with coarse ridges at 3. Round black buttons stand at about 2 and 4, tilted outwards along the curve of the case. No guards.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A smooth, rounded matt black rim without print. It is part of the black mass of the case.",
    "at": null
   },
   {
-   "name": "Speed scale",
-   "text": "A sloping black ring under the glass. Thin white numerals follow the curve: 1000 just past 12, then 350, 240, 180, 140, 120, 100, 90, 80, 65 and 60. A small 1km stands before 1000. White dots sit at the numerals and between them.",
+   "name": "Glass",
+   "text": "Sapphire.",
    "at": null
   },
   {
    "name": "Dial",
-   "text": "Matt black. A dense white track with fine lines runs around its edge.",
+   "text": "Matt black.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "A white outline emblem above the day window and one line of text below it. In a drawing they become bars. SWISS and MADE stand at the lower edge.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "A dense white track with fine lines runs around the edge of the dial.",
+   "at": null
+  },
+  {
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "A sloping black ring under the glass. Thin white numerals follow the curve: 1000 just past 12, then 350, 240, 180, 140, 120, 100, 90, 80, 65 and 60. A small 1km stands before 1000. White dots sit at the numerals and between them.",
    "at": null
   },
   {
@@ -65,42 +95,40 @@
    "at": null
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A bright red needle from the centre with a red disc and a short straight tail.",
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a bright red needle from the centre with a red disc and a short straight tail.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "Two black windows side by side at 3, day left and date right, in white letters. A white square follows on the right.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Three, at 12, 9 and 6.",
    "at": null
   },
   {
    "name": "Small dial at 12",
+   "of": "Small dials",
    "text": "Counts 30 minutes. Sunken black disc with white lines and the numerals 30, 10 and 20. Thin white needle.",
    "at": null
   },
   {
    "name": "Small dial at 9",
+   "of": "Small dials",
    "text": "Running seconds, with 60, 20 and 40 and only a few long lines. Thin white needle.",
    "at": null
   },
   {
    "name": "Small dial at 6",
+   "of": "Small dials",
    "text": "Counts 12 hours, with 12, 3, 6 and 9 and white lines between them. Thin white needle.",
    "at": null
   },
   {
-   "name": "Day and date",
-   "text": "Two black windows side by side at 3, day left and date right, in white letters. A white square follows on the right.",
-   "at": null
-  },
-  {
-   "name": "Lettering",
-   "text": "A white outline emblem above the day window and one line of text below it. In a drawing they become bars. SWISS and MADE stand at the lower edge.",
-   "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A large black crown with coarse ridges at 3. Round black buttons stand at about 2 and 4, tilted outwards along the curve of the case. No guards.",
-   "at": null
-  },
-  {
-   "name": "Bracelet",
+   "name": "Band",
    "text": "Matt black titanium. Wide links with rounded shoulders and a narrower flat link in the middle.",
    "at": null
   },
@@ -177,6 +205,7 @@
   }
  },
  "story": "Ferdinand Alexander Porsche, who shaped the 911, opened his own design studio in 1972. A stopwatch was its first product. Orfina made it, with a steel case blackened by a coating, and its look came from the dials of a sports car. Later versions got another movement and another dial, and Tom Cruise wore one in Top Gun. In January 2022 the brand marked fifty years with this reissue of the first layout. From a distance the two are easy to mix up. The reissue is titanium with a carbide coating, has a closed back and a movement of its own, and shows the old PD emblem where the first watch says ORFINA. WatchTime reported that all 500 sold soon after the launch. A related watch with a glass back was offered only to buyers of a special 911.",
+ "note": "The drawing shows the titanium reissue of 2022, not the steel watch of 1972. It is automatic and runs on calibre WERK 01.140, for 48 hours.",
  "lookalikes": [
   {
    "id": 131,
@@ -203,7 +232,9 @@
   "Chronograph 1 All Titanium Numbered Edition"
  ],
  "price": {
-  "range": "about €7,000 when new",
+  "low": 7000,
+  "high": 7000,
+  "state": "new",
   "covers": "List price at the launch in 2022: €6,972. The edition was reported as sold out. No sale of a used one was looked up.",
   "link": "https://media.porsche.com/mediakit/50-y-porsche-design-155387465/02-downloads/uhren-broschuere/PD_Chronograph-1-1972-Limited-Edition_Factsheet.pdf",
   "date": "2026-12",

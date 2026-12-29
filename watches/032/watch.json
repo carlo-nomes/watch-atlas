@@ -12,6 +12,10 @@
   "what": "cushion case, steel",
   "when": "about 1969"
  },
+ "real": {
+  "label": "ref. 770T",
+  "source": 1
+ },
  "summary": "A steel cushion-shaped watch with no normal dial. Behind the glass you see the electric movement: two copper coils at the top, green plates left and right, and gold-coloured metal below. A grey ring with pale blocks carries the hours, and a thin orange hand shows the seconds.",
  "identify": [
   "Two copper coils and green plates where the dial should be, and no crown on the side.",
@@ -36,6 +40,16 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None. The bracelet enters the case itself.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "None on the side. The time is set at the back, so both sides are smooth.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "No separate turning ring. Only a thin polished steel rim and a dark inner wall around the glass.",
    "at": [
@@ -57,19 +71,20 @@
    ]
   },
   {
+   "name": "Open dial",
+   "of": "Dial",
+   "text": "Two copper coils in dark holders at the top. Green plates left and right, two thin steel bars on the left plate, and a gold and steel fork-shaped part at 6. The metal parts in the middle are gold-coloured on some examples and steel-coloured on others.",
+   "at": [
+    84,
+    107
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "Two pale bars low on the left green plate stand in for the white printed name.",
    "at": [
     68,
     156
-   ]
-  },
-  {
-   "name": "Open dial",
-   "text": "Two copper coils in dark holders at the top. Green plates left and right, two thin steel bars on the left plate, and a gold and steel fork-shaped part at 6. The metal parts in the middle are gold-coloured on some examples and steel-coloured on others.",
-   "at": [
-    84,
-    107
    ]
   },
   {
@@ -120,11 +135,6 @@
   {
    "name": "Small dials",
    "text": "None.",
-   "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "No crown on the side. The time is set at the back, so both sides are smooth.",
    "at": null
   },
   {
@@ -193,7 +203,8 @@
    "src": 1
   }
  },
- "story": "Bulova released the Accutron in 1960. In place of a balance wheel it has a small tuning fork, kept humming 360 times a second by a battery and a transistor. It was the first wristwatch to use a transistor. One dealer puts its accuracy at about a minute a month. The first movement, the calibre 214, has no crown on the side, so the time is set at the back. Max Hetzel designed it. The Spaceview has no dial at all. According to one dealer it started as a display piece for salesmen, and customers then asked to buy it. That open view of coils and green plates became the best-known face of the Accutron. The run was short, because quartz watches soon took over. This cushion case is a later 214 from the end of the 1960s.",
+ "story": "Bulova released the Accutron in 1960. In place of a balance wheel it has a small tuning fork, kept humming 360 times a second by a battery and a transistor. It was the first wristwatch to use a transistor. One dealer puts its accuracy at about a minute a month. The first movement, the calibre 214, has no crown on the side, so the time is set at the back. Max Hetzel designed it. The Spaceview has no dial at all. According to one dealer it started as a display piece for salesmen, and customers then asked to buy it. That open view of coils and green plates became the best-known face of the Accutron. The run was short, because quartz watches soon took over.",
+ "note": "The drawing shows a steel Spaceview of about 1969 with a cushion case. It is electric: a battery keeps a tuning fork humming in calibre 214.",
  "lookalikes": [
   {
    "id": 41,
@@ -209,7 +220,9 @@
   }
  ],
  "price": {
-  "range": "€300–900",
+  "low": 300,
+  "high": 900,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

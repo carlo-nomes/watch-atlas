@@ -12,6 +12,10 @@
   "what": "steel and gold",
   "when": "from 1975"
  },
+ "real": {
+  "label": "ref. 4266",
+  "source": 3
+ },
  "summary": "A steel and gold watch with a barrel-shaped case and a built-in bracelet. The gold ring is an octagon with soft corners that lies on a round gold base. The dial is white with a pattern of tiny squares. A gold wedge runs down the middle of the steel bracelet and gets narrower away from the case.",
  "identify": [
   "Gold octagon on a round base, without screws",
@@ -36,6 +40,19 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None. The bracelet is built into the case.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One small ridged gold crown at 3, without guards. No buttons.",
+   "at": [
+    177,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Gold ring with eight sides and soft corners. It has a flat side at 12. There are no screws.",
    "at": [
@@ -45,6 +62,7 @@
   },
   {
    "name": "Ring base",
+   "of": "Ring",
    "text": "A round gold ring under the octagon. It shows as small curved pieces along the eight sides.",
    "at": [
     141,
@@ -129,14 +147,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One small ridged gold crown at 3, without guards. No buttons.",
-   "at": [
-    177,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Brushed steel bracelet with wide, plain links. A gold wedge is set into the middle and narrows away from the case.",
    "at": [
@@ -146,7 +156,7 @@
   },
   {
    "name": "Join",
-   "text": "Built-in bracelet without lugs. The first link starts at the straight edge of the case.",
+   "text": "The first link starts at the straight edge of the case.",
    "at": [
     70,
     217
@@ -208,6 +218,7 @@
   }
  },
  "story": "Girard-Perregaux launched this watch in 1975, in steel with gold. It joined the new kind of sports watch with a built-in bracelet, but with a quartz movement inside. Calibre 705 was made in-house and ran at 32,768 Hz, the rate that the firm had introduced in 1971 and that became the standard for quartz watches. Each watch was tested as a chronometer, and the dial said Quartz Chronometer. According to Swisswatches, the certificate gave the watch its Italian name, il laureato, the graduate. The same source says the design was made in-house, and not by Gérald Genta as is sometimes claimed. The octagon on a round base is still the mark of the model. Automatic movements came in 1995, and the model was relaunched in 2016.",
+ "note": "The drawing shows the first Laureato of 1975 in steel and gold, with a white dial. It runs on a battery with quartz calibre 705. Automatic versions came in 1995.",
  "lookalikes": [
   {
    "id": 4,
@@ -235,7 +246,9 @@
   }
  ],
  "price": {
-  "range": "€3,000–6,000",
+  "low": 3000,
+  "high": 6000,
+  "state": "used",
   "covers": "pre-owned steel and gold ref. 4266, from one auction estimate and one dealer price",
   "estimate": true,
   "date": "2026-12",

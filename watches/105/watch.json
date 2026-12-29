@@ -13,6 +13,10 @@
   "what": "ref. WGTA0011, rose gold",
   "when": "2017"
  },
+ "real": {
+  "label": "ref. WGTA0011",
+  "source": 3
+ },
  "summary": "This is the version of 2017, not a watch from the 1920s. An upright rectangular watch in rose gold on a dark brown alligator strap. Two rounded bars run down the sides and stick out past the top and bottom, and the strap sits between their ends. The dial is silvered, with large black Roman numerals that fan out from the centre. Inside the numerals is a small rectangular minute track around a finely patterned centre. The two hands are slim blue swords, and the beaded crown narrows to a pointed blue stone.",
  "identify": [
   "Two rounded side bars that run on past the dial, with the strap held between their ends.",
@@ -38,11 +42,30 @@
   },
   {
    "name": "Side bars",
-   "text": "Two long bars with softly rounded tops and rounded ends, each about a ninth of the width of the watch. They run on past the dial at the top and bottom and take the place of lugs. The rounded edges are what set this model apart from the first, more angular Tank.",
+   "of": "Case",
+   "text": "Two long bars with softly rounded tops and rounded ends, each about a ninth of the width of the watch. They run on past the dial at the top and bottom. The rounded edges are what set this model apart from the first, more angular Tank.",
    "at": [
     51,
     170
    ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. The ends of the side bars take their place.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small rose gold crown at 3 with a ring of beads and a smooth collar that narrows to a blue sapphire with a rounded point. No pushers.",
+   "at": [
+    166,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Glass",
@@ -61,6 +84,14 @@
    ]
   },
   {
+   "name": "Lettering",
+   "text": "One plain bar under the XII, inside the minute track, stands for the maker name. SWISS MADE stands in small letters under the VI.",
+   "at": [
+    100,
+    122.5
+   ]
+  },
+  {
    "name": "Minute track",
    "text": "A small rectangle of two thin lines with a short line for every minute and a black block at every hour, like a railway track. It lies inside the numerals, far from the edge of the dial.",
    "at": [
@@ -74,14 +105,6 @@
    "at": [
     131,
     140
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "One plain bar under the XII, inside the minute track, stands for the maker name. SWISS MADE stands in small letters under the VI.",
-   "at": [
-    100,
-    122.5
    ]
   },
   {
@@ -114,14 +137,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A small rose gold crown at 3 with a ring of beads and a smooth collar that narrows to a blue sapphire with a rounded point. No pushers.",
-   "at": [
-    166,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -202,6 +217,7 @@
   }
  },
  "story": "The watch drawn here came out in 2017, when the Tank turned one hundred, but its shape is much older. Louis Cartier drew the first Tank in 1917, with an eye on the Renault FT-17 tank of the First World War. That first watch was nearly square, with sharp-edged bars. In 1922 Cartier reworked it into the Tank Louis Cartier: a longer rectangle with rounded bars and a more delicate look. The 2017 version keeps that form, with Roman numerals, a railway minute track, blued hands and a blue stone in the crown. One source traces its size to a large Tank of 1974. A surviving platinum watch from about 1925 is smaller, 31 by 23 mm, and its hands have small rings near the tips. Andy Warhol, Jackie Kennedy and Yves Saint Laurent all wore a Tank Louis Cartier.",
+ "note": "The drawing shows the large rose gold model of 2017, on a brown alligator strap. It is wound by hand and runs on calibre 1917 MC, for about 38 hours.",
  "lookalikes": [
   {
    "id": 3,
@@ -227,7 +243,9 @@
   "Cartier Tank Française"
  ],
  "price": {
-  "range": "about €15,400",
+  "low": 15400,
+  "high": 15400,
+  "state": "new",
   "covers": "List price including VAT shown by one German dealer for the new watch. A US dealer shows 15,800 dollars.",
   "estimate": true,
   "date": "2026-12",

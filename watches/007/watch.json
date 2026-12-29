@@ -12,6 +12,10 @@
   "what": "DW-5600E",
   "when": ""
  },
+ "real": {
+  "label": "ref. DW-5600E-1V",
+  "source": 1
+ },
  "summary": "A chunky black resin watch with a soft eight-sided bumper around a rectangular digital screen. The screen is drawn with its blue-green light on, as in the photo. A thin bronze line follows the octagon around the screen.",
  "identify": [
   "Black octagon bumper around a small rectangular screen",
@@ -33,6 +37,19 @@
    "at": [
     45,
     100
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown. Four small bronze-coloured buttons, two on each side, set between the shoulders of the bumper.",
+   "at": [
+    173,
+    114
    ]
   },
   {
@@ -60,6 +77,15 @@
    ]
   },
   {
+   "name": "Digital screen",
+   "of": "Dial",
+   "text": "Wide rectangle with rounded corners. Blue-green with the light on, dark figures. In normal light the screen is grey.",
+   "at": [
+    78,
+    125
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "Real words: WATER 200M RESIST, ALARM, CHRONO, ADJUST, MODE, LIGHT ON/OFF, LIGHT, START/STOP. Plain bars stand in for names and small print. A badge below has a frame, a bar and a red strip.",
    "at": [
@@ -68,12 +94,9 @@
    ]
   },
   {
-   "name": "Digital screen",
-   "text": "Wide rectangle with rounded corners. Blue-green with the light on, dark figures. In normal light the screen is grey.",
-   "at": [
-    78,
-    125
-   ]
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -116,14 +139,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "No crown. Four small bronze-coloured buttons, two on each side, set between the shoulders of the bumper.",
-   "at": [
-    173,
-    114
-   ]
   },
   {
    "name": "Band",
@@ -209,6 +224,7 @@
   }
  },
  "story": "Casio engineer Kikuo Ibe had the idea in 1981, after his mechanical watch broke when he bumped into someone in the street. He wanted a watch that would survive a 10 metre fall, resist water to 10 bar and run 10 years on one battery. His small team built nearly 200 prototypes. The answer came from a rubber ball: its centre does not feel the shock of a bounce, so the module floats inside a soft case. The first G-Shock, the DW-5000C, went on sale in April 1983. The drawn DW-5600E keeps the same square shape with a resin bumper, has a backlight and is rated to 200 metres. According to Wikipedia, NASA has qualified this model for space flight. It costs well under 500 euros new.",
+ "note": "The drawing shows the DW-5600E in black resin, with the screen light on. It runs on a battery with quartz module 3229. Since 2023 it has an LED light and module 3525.",
  "lookalikes": [
   {
    "id": 110,
@@ -228,7 +244,9 @@
   }
  ],
  "price": {
-  "range": "€80–200",
+  "low": 80,
+  "high": 200,
+  "state": "new",
   "covers": "new",
   "estimate": true,
   "date": "2026-12",

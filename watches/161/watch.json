@@ -14,6 +14,10 @@
   "what": "steel, dark blue dial, second time zone",
   "when": "about 2000"
  },
+ "real": {
+  "label": "number 0730/9999",
+  "source": 1
+ },
  "summary": "A smooth round case like a flying saucer, 44 mm wide, without lugs. The brushed steel rim rolls over the edge without a corner. A black rubber strap comes straight out of the underside. The dark blue dial holds four small dials in a cross, each only a thin pale ring, and big rounded numbers for the minutes. The hands start wide and get narrower, and the stopwatch hand is bright orange. Two buttons with orange ends stand on the right. A third, plain one sits at 8.",
  "identify": [
   "A round case without lugs, smooth as a pebble. The rubber strap comes out from under it.",
@@ -31,11 +35,33 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round brushed steel body without lugs, 44 mm wide. Top and underside are both domed, so the edge is one soft curve. It is made as one shell without a separate back.",
+   "text": "Round brushed steel body, 44 mm wide. Top and underside are both domed, so the edge is one soft curve. It is made as one shell without a separate back.",
    "at": null
   },
   {
-   "name": "Rim",
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Steel crown at 3 with wide rounded grooves. It stands clear of the case.",
+   "at": null
+  },
+  {
+   "name": "Buttons at 2 and 4",
+   "of": "Crown and buttons",
+   "text": "Two short round steel buttons with orange-coloured ends. The upper starts and stops, the lower resets, as on most such movements.",
+   "at": null
+  },
+  {
+   "name": "Button at 8",
+   "of": "Crown and buttons",
+   "text": "One shorter, plain steel button on the lower left.",
+   "at": null
+  },
+  {
+   "name": "Ring",
    "text": "The wide smooth upper part of the case. A hair-thin line runs around it where it meets the body.",
    "at": null
   },
@@ -50,72 +76,83 @@
    "at": null
   },
   {
-   "name": "Outer scale",
-   "text": "Fine pale lines all around the edge, with longer ones for the seconds.",
-   "at": null
-  },
-  {
-   "name": "Numbers",
-   "text": "Pale rounded numbers at every five minutes, from 5 to 60. They stand along the edge and turn with it, so 15 and 45 lie on their side. In the lower half they are turned over, so 60 and 30 are both upright.",
-   "at": null
-  },
-  {
-   "name": "Dial at 12",
-   "text": "Thin pale ring with 5 to 30: the minutes of the stopwatch.",
-   "at": null
-  },
-  {
-   "name": "Dial at 3",
-   "text": "Thin pale ring with odd numbers from 1 to 31 and dots: the date.",
-   "at": null
-  },
-  {
-   "name": "Dial at 6",
-   "text": "Thin pale ring with even numbers from 2 to 24: a second time zone.",
-   "at": null
-  },
-  {
-   "name": "Dial at 9",
-   "text": "Thin pale ring with 10 to 60: the running seconds.",
-   "at": null
-  },
-  {
-   "name": "Small hands",
-   "text": "Four short pale hands shaped like a drop, wide and round at the axis and pointed at the tip.",
-   "at": null
-  },
-  {
-   "name": "Hour and minute hands",
-   "text": "Pale, filled with glowing material, wide at the centre and evenly narrower to a rounded tip. The minute hand reaches the numbers.",
-   "at": null
-  },
-  {
-   "name": "Stopwatch hand",
-   "text": "Bright orange, a long thin drop with its round thick end over the centre. It reaches the outer scale.",
-   "at": null
-  },
-  {
    "name": "Lettering",
    "text": "A small oval emblem with the maker name between 3 and 6, with HEMIPODE and CHRONOMETER in small capitals below it. SWISS and MADE stand on both sides of 30.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "Steel crown at 3 with wide rounded grooves. It stands clear of the case.",
+   "name": "Minute track",
+   "text": "Fine pale lines all around the edge, with longer ones for the seconds.",
    "at": null
   },
   {
-   "name": "Buttons at 2 and 4",
-   "text": "Two short round steel buttons with orange-coloured ends. The upper starts and stops, the lower resets, as on most such movements.",
+   "name": "Minute numbers",
+   "of": "Minute track",
+   "text": "Pale rounded numbers at every five minutes, from 5 to 60. They stand along the edge and turn with it, so 15 and 45 lie on their side. In the lower half they are turned over, so 60 and 30 are both upright.",
    "at": null
   },
   {
-   "name": "Button at 8",
-   "text": "One shorter, plain steel button on the lower left.",
+   "name": "Hour markers",
+   "text": "None of their own. The numbers for every five minutes stand at the hour places.",
    "at": null
   },
   {
-   "name": "Strap",
+   "name": "Hour hand",
+   "text": "Pale, filled with glowing material, wide at the centre and evenly narrower to a rounded tip.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape. It reaches the numbers.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: bright orange, a long thin drop with its round thick end over the centre. It reaches the outer scale.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "A small hand shows it in the dial at 3.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Four, at 12, 3, 6 and 9.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 12",
+   "of": "Small dials",
+   "text": "Thin pale ring with 5 to 30: the minutes of the stopwatch.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 3",
+   "of": "Small dials",
+   "text": "Thin pale ring with odd numbers from 1 to 31 and dots: the date.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "Thin pale ring with even numbers from 2 to 24: a second time zone.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "Thin pale ring with 10 to 60: the running seconds.",
+   "at": null
+  },
+  {
+   "name": "Small hands",
+   "of": "Small dials",
+   "text": "Four short pale hands shaped like a drop, wide and round at the axis and pointed at the tip.",
+   "at": null
+  },
+  {
+   "name": "Band",
    "text": "Smooth black rubber, about 24 mm wide at the case and a little narrower further on. No stitching and no holes to see from the front.",
    "at": null
   },
@@ -187,6 +224,7 @@
   }
  },
  "story": "Designer Marc Newson and Swiss businessman Oliver Ike founded Ikepod in 1994. The name joins Ike and Pod, the title of a watch Newson made in 1986. Their first model was the Seaslug. The Hemipode followed in 1997, thicker and 44 mm wide. It has no lugs and no loose back. The case is one shell that opens from above, which makes a repair a hard job. Because the lugs are missing, it feels smaller on the wrist than its size suggests. The firm went bankrupt in 2003 and came back some years later with simpler watches. Newson left in 2012. New owners restarted the brand in 2018. At the end of 2025 they brought back the chronograph as the Hemipod, in titanium.",
+ "note": "The drawing shows a steel chronograph of about 2000 with a dark blue dial and a second time zone, on a black rubber strap. It is automatic and runs on calibre 7754.",
  "lookalikes": [
   {
    "id": 66,
@@ -212,7 +250,9 @@
   "Ikepod Megapode"
  ],
  "price": {
-  "range": "about €1,100 to €3,000",
+  "low": 1100,
+  "high": 3000,
+  "state": "auction",
   "covers": "Pre-owned, steel. Antiquorum sold the drawn watch for 1,875 Swiss francs in 2023 and a steel one with large date for €1,950. Artcurial sold one with pale small dials for €1,105. The top end is what auction houses hoped for, not a result. The new titanium Hemipod costs €5,900 with four small dials.",
   "estimate": true,
   "date": "2026-12",

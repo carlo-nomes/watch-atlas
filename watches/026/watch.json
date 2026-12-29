@@ -12,6 +12,11 @@
   "what": "Luminor Submersible, PAM00024 type",
   "when": ""
  },
+ "real": {
+  "label": "ref. PAM00024",
+  "source": 2,
+  "probably": true
+ },
  "summary": "A large steel cushion case with a big half-moon guard over the crown. The round steel ring has raised studs and black bars up to 15 minutes. The black dial has large pale dots and the digits 12 and 6. The strap is thick brown leather.",
  "identify": [
   "The half-moon crown guard with its lever.",
@@ -44,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3 behind a steel half-moon guard. The guard is a bit more than half as tall as the case. A lever presses against the crown. No pushers.",
+   "at": [
+    184,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Brushed steel, turns, with a finely milled edge. A pale dot marks zero, and black bars mark the first 15 minutes.",
    "at": [
@@ -53,6 +66,7 @@
   },
   {
    "name": "Grips on the ring",
+   "of": "Ring",
    "text": "Small round studs every five minutes. Larger ones carry 15, 30 and 45, which turn with the ring.",
    "at": [
     41.5,
@@ -79,6 +93,11 @@
     100,
     120
    ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None on the dial.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -122,14 +141,6 @@
    "text": "One at 9 for the seconds, marked with four short bars and eight dots.",
    "at": [
     73,
-    140
-   ]
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3 behind a steel half-moon guard. The guard is a bit more than half as tall as the case. A lever presses against the crown. No pushers.",
-   "at": [
-    184,
     140
    ]
   },
@@ -207,6 +218,7 @@
   }
  },
  "story": "Panerai began as a Florence watch shop in 1860 and later supplied the Italian navy with instruments. Between 1935 and 1970 its workshop delivered about 1,600 diving watches, mostly to that navy, and Rolex made nearly all of them. The lever bridge that presses the crown shut is the trademark of the brand. Luminor was first the name of a glowing paint, registered in 1949 and 1950. The maker says the bridge was patented in 1956 and first used on a large watch for the Egyptian navy, which also had a turning ring. Public sales began in 1993. Sylvester Stallone wore a Luminor in the film Daylight, and the Richemont group bought the company in 1997. The Submersible name appeared in 1998 on a Luminor made for professional diving. It has a turning ring and resists water to 300 metres. In 2019 the Submersible became its own collection.",
+ "note": "The drawing shows the Luminor Submersible in steel, with a turning ring. It is automatic and runs on calibre OP III.",
  "lookalikes": [
   {
    "id": 125,
@@ -226,7 +238,9 @@
   }
  ],
  "price": {
-  "range": "€4,500–10,000",
+  "low": 4500,
+  "high": 10000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

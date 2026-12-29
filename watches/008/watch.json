@@ -12,6 +12,10 @@
   "what": "ref. 126234",
   "when": "current model"
  },
+ "real": {
+  "label": "ref. 126234",
+  "source": 3
+ },
  "summary": "A round steel watch with a fluted ring, a black dial and slim pale bars. The date at 3 sits under a raised magnifier. The bracelet has five rows, with three narrow bright rows in the middle.",
  "identify": [
   "Fluted ring, date magnifier and five-row bracelet together",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round steel case with four smooth, sloping lugs. Smaller and slimmer than a dive watch.",
+   "text": "Round steel case. Smaller and slimmer than a dive watch.",
    "at": [
     54,
     73
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four smooth, sloping lugs with flat ends.",
+   "at": [
+    146,
+    70
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged steel crown at 3. No guards and no buttons.",
+   "at": [
+    178,
+    140
    ]
   },
   {
@@ -49,6 +69,15 @@
    "at": [
     58,
     182
+   ]
+  },
+  {
+   "name": "Date magnifier",
+   "of": "Glass",
+   "text": "Raised lens with rounded corners over the date. It looks dark around the white window.",
+   "at": [
+    139,
+    128
    ]
   },
   {
@@ -116,25 +145,9 @@
    ]
   },
   {
-   "name": "Date magnifier",
-   "text": "Raised lens with rounded corners over the date. It looks dark around the white window.",
-   "at": [
-    139,
-    128
-   ]
-  },
-  {
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged steel crown at 3. No guards and no buttons.",
-   "at": [
-    178,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -207,7 +220,8 @@
    "src": 3
   }
  },
- "story": "Rolex introduced the Datejust in 1945 to mark the company’s 40th anniversary. It was the first self-winding chronometer wristwatch to show the date in a window on the dial, which is why it counts here as a first of its kind. The five-row Jubilee bracelet was made for it and named after the occasion, and the first version already had a fluted ring. Early watches changed the date slowly before midnight. From 1955 it jumped at once. Rolex introduced the lens over the date in 1953. It enlarges the date 2.5 times. The drawn reference 126234 is a current 36 mm model in steel with a white gold ring. Its calibre 3235 runs for about 70 hours.",
+ "story": "Rolex introduced the Datejust in 1945 to mark the company’s 40th anniversary. It was the first self-winding chronometer wristwatch to show the date in a window on the dial, which is why it counts here as a first of its kind. The five-row Jubilee bracelet was made for it and named after the occasion, and the first version already had a fluted ring. Early watches changed the date slowly before midnight. From 1955 it jumped at once. Rolex introduced the lens over the date in 1953. It enlarges the date 2.5 times. Its calibre 3235 runs for about 70 hours.",
+ "note": "The drawing shows the current 36 mm model in steel with a white gold ring and a black dial. It is automatic and runs on calibre 3235.",
  "lookalikes": [
   {
    "id": 17,
@@ -227,7 +241,9 @@
   }
  ],
  "price": {
-  "range": "€7,500–11,700",
+  "low": 7500,
+  "high": 11700,
+  "state": "new",
   "covers": "new, steel",
   "estimate": false,
   "date": "2026-12",

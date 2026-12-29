@@ -12,6 +12,10 @@
   "what": "RM 001 Tourbillon",
   "when": "2001"
  },
+ "real": {
+  "label": "ref. RM 001",
+  "source": 6
+ },
  "summary": "A tall barrel-shaped watch in pale metal with a wide flat front ring and eight small screws. There is no closed dial. You look straight at a dark movement, with a turning tourbillon cage at the bottom and two fan-shaped gauges at the top. White numerals and dots sit around the edge.",
  "identify": [
   "Barrel case with eight ring screws, and a movement in full view.",
@@ -36,6 +40,19 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One large black ridged crown at 3. No pushers.",
+   "at": [
+    176,
+    138
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Wide, flat and pale, with the same barrel outline as the case. It has no scale.",
    "at": [
@@ -45,6 +62,7 @@
   },
   {
    "name": "Visible screws",
+   "of": "Ring",
    "text": "Eight round screws with a small notched socket: two at the top, two at the bottom and two on each side.",
    "at": [
     44,
@@ -65,6 +83,15 @@
    ]
   },
   {
+   "name": "Tourbillon",
+   "of": "Dial",
+   "text": "A large round cage at the bottom with a gold-coloured toothed ring and balance wheel. Slim arms hold it, like the suspension of a racing car.",
+   "at": [
+    100,
+    165
+   ]
+  },
+  {
    "name": "Lettering",
    "text": "A pale bar above the 12 stands for the maker name. Two short bars at the bottom edge stand for the small print.",
    "at": [
@@ -73,27 +100,16 @@
    ]
   },
   {
+   "name": "Minute track",
+   "text": "None. Only the hours have dots on the border.",
+   "at": null
+  },
+  {
    "name": "Hour markers",
    "text": "White Arabic numerals, upright, with a white dot at each hour on the border. There is no 6, because the tourbillon is there.",
    "at": [
     61,
     138
-   ]
-  },
-  {
-   "name": "Tourbillon",
-   "text": "A large round cage at the bottom with a gold-coloured toothed ring and balance wheel. Slim arms hold it, like the suspension of a racing car.",
-   "at": [
-    100,
-    165
-   ]
-  },
-  {
-   "name": "Power and torque gauges",
-   "text": "Two small fan-shaped scales beside the barrel below 12. The left one shows the running time left, about 70 hours when full. The right one shows the tension of the spring.",
-   "at": [
-    77,
-    106
    ]
   },
   {
@@ -128,11 +144,12 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One large black ridged crown at 3. No pushers.",
+   "name": "Power and torque gauges",
+   "of": "Small dials",
+   "text": "Two small fan-shaped scales beside the barrel below 12. The left one shows the running time left, about 70 hours when full. The right one shows the tension of the spring.",
    "at": [
-    176,
-    138
+    77,
+    106
    ]
   },
   {
@@ -217,6 +234,7 @@
   }
  },
  "story": "The RM 001 was the first watch of Richard Mille, shown in 2001. Mille had led the watch division of the French jeweller Mauboussin and started his own brand with Dominique Guenat. The tourbillon movement was built by Audemars Piguet Renaud & Papi. There is no dial. The movement itself is what you look at, and case, movement and dial were designed together. The arms that hold the tourbillon were modelled on the front suspension of a Formula 1 car. That is why it is in the racing collection. A second gauge shows the tension of the spring. Only 17 pieces were made, at about 145,000 euros each, and they sold out at once. The RM 002 and RM 003 followed, adding a function selector and a second time zone.",
+ "note": "The drawing shows the RM 001 Tourbillon of 2001 in white gold on a black strap. It is wound by hand and runs on calibre RM001, for about 70 hours.",
  "lookalikes": [
   {
    "id": 67,
@@ -240,7 +258,9 @@
   }
  ],
  "price": {
-  "range": "€200,000–500,000",
+  "low": 200000,
+  "high": 500000,
+  "state": "auction",
   "covers": "at auction; one sold for about €250,000 in 2017",
   "estimate": true,
   "date": "2026-12",

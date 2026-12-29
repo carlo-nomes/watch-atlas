@@ -13,6 +13,10 @@
   "what": "ref. Q3908420",
   "when": "2016"
  },
+ "real": {
+  "label": "ref. Q3908420",
+  "source": 1
+ },
  "summary": "A tall, narrow steel rectangle in Art Deco style, with three raised ridges across the case above and below the dial. The front dial is grained silver with raised blue pointed bars, broad blue hands and a round small seconds dial at 6. The case slides out of its frame and turns over. The other side has a second, blue dial for another time zone, with a small 24-hour dial and the words NIGHT and DAY.",
  "identify": [
   "Tall rectangle with three ridges above and three below the dial, and a line where the case sits in its frame.",
@@ -38,6 +42,7 @@
   },
   {
    "name": "Ridges",
+   "of": "Case",
    "text": "Three raised rounded ridges run across the case above the dial and three below it, and continue round the sides.",
    "at": [
     100,
@@ -45,12 +50,34 @@
    ]
   },
   {
-   "name": "Frame and lugs",
-   "text": "A flat steel frame lies under the case and carries four lugs. Their outer edge slants inwards, so they are narrow at the tip. Between each pair of lugs sits a sloping steel end piece.",
+   "name": "Frame",
+   "of": "Case",
+   "text": "A flat steel frame lies under the case and carries the four lugs. Between each pair of lugs sits a sloping steel end piece.",
+   "at": [
+    130,
+    64
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four steel lugs. Their outer edge slants inwards, so they are narrow at the tip.",
    "at": [
     51,
     61
    ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A ridged steel crown at 3 on a short stem, without guards. No pushers. According to one dealer, a small lever in the top edge of the case moves the hour of the second time zone; it is not visible from the front and is not drawn.",
+   "at": [
+    162,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Glass",
@@ -69,19 +96,19 @@
    ]
   },
   {
-   "name": "Minute track",
-   "text": "A fine blue railway track in the shape of a rectangle, close to the edge of the dial. It stops at a slant on both sides of the small dial.",
-   "at": [
-    64,
-    160
-   ]
-  },
-  {
    "name": "Lettering",
    "text": "A short bar for the emblem and a long bar for the maker name under the 12. SWISS MADE in very small letters at the bottom edge.",
    "at": [
     100,
     122
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A fine blue railway track in the shape of a rectangle, close to the edge of the dial. It stops at a slant on both sides of the small dial.",
+   "at": [
+    64,
+    160
    ]
   },
   {
@@ -109,12 +136,9 @@
    ]
   },
   {
-   "name": "Small dial",
-   "text": "Running seconds at 6: a ring of fine blue lines, longer and thicker every five seconds, and a thin blue hand. No numbers and no visible rim.",
-   "at": [
-    100,
-    169
-   ]
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at 6.",
+   "at": null
   },
   {
    "name": "Date",
@@ -122,11 +146,20 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A ridged steel crown at 3 on a short stem, without guards. No pushers. According to one dealer, a small lever in the top edge of the case moves the hour of the second time zone; it is not visible from the front and is not drawn.",
+   "name": "Small dials",
+   "text": "One, at 6.",
    "at": [
-    162,
-    140
+    113,
+    169
+   ]
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "Running seconds at 6: a ring of fine blue lines, longer and thicker every five seconds, and a thin blue hand. No numbers and no visible rim.",
+   "at": [
+    100,
+    169
    ]
   },
   {
@@ -212,6 +245,7 @@
   }
  },
  "story": "The Reverso dates from 1931. Its case slides out of a frame and turns over, so the dial can be hidden. In this watch the other side has a second dial. In 2016, for the 85th year of the Reverso, it showed the Tribute Duo in steel. The front is a calm silver dial with blue bars, blue hands and small seconds. Turn the case over and a blue dial shows the time in another zone, with a small 24-hour dial that tells day from night. One hand-wound movement, only 3.8 mm thick, drives both sets of hands. The case measures 25.5 by 42.9 mm and is about 9 mm thick. Dealers now list the watch as the Reverso Tribute Duoface.",
+ "note": "The drawing shows the steel watch of 2016 with a silver front dial and a blue second dial, on a blue alligator strap. It is wound by hand and runs on calibre 854A/2.",
  "lookalikes": [
   {
    "id": 12,
@@ -231,7 +265,9 @@
   "Jaeger-LeCoultre Reverso Classic Duoface"
  ],
  "price": {
-  "range": "about €9,200",
+  "low": 9200,
+  "high": 9200,
+  "state": "new",
   "covers": "last US list price of 10,500 dollars shown by one dealer, who no longer has the watch, converted at about 0.88 euro per dollar",
   "estimate": true,
   "date": "2026-12",

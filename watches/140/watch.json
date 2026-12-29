@@ -15,6 +15,10 @@
   "what": "ref. 885103/02, early dial with applied U",
   "when": "about 1966"
  },
+ "real": {
+  "label": "ref. 885103/02",
+  "source": 1
+ },
  "summary": "A round steel stopwatch watch of 36 mm with a white dial and three black small dials, a mix that collectors call panda. Around it lies a black ring with a white speed scale. The hour marks are plain black bars with a tiny glowing block at the outer end. The steel hands are broad at the centre and get narrower towards a square tip. A long blue hand belongs to the stopwatch. The four lugs are wide, with a twisted polished face, and there is no date.",
  "identify": [
   "White dial with three equal black small dials, inside a thin black ring with a white speed scale.",
@@ -47,16 +51,34 @@
    ]
   },
   {
-   "name": "Speed ring",
-   "text": "A flat black metal ring in a narrow polished steel rim. White numbers run from 60 at 12 down the left side in reverse: 65, 70, 75, 80 and so on by way of 120 at 6, up the right side to 500 near 1. Small white dots stand beside the numbers.",
+   "name": "Crown and buttons",
+   "text": "A steel crown at 3 with fine ribs and a large raised U on its end.",
+   "at": [
+    177,
+    140
+   ]
+  },
+  {
+   "name": "Buttons",
+   "of": "Crown and buttons",
+   "text": "Two plain round steel buttons like small drums on short stems, at about 2 and 4.",
+   "at": [
+    170.5,
+    99
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A flat black metal ring in a narrow polished steel rim. It carries the speed scale.",
    "at": [
     36,
     160
    ]
   },
   {
-   "name": "Ring word",
-   "text": "TACHYMÈTRE in white capitals between 60 and 500, along the curve just after 12.",
+   "name": "Speed scale",
+   "of": "Ring",
+   "text": "White numbers run from 60 at 12 down the left side in reverse: 65, 70, 75, 80 and so on by way of 120 at 6, up the right side to 500 near 1. Small white dots stand beside the numbers. TACHYMÈTRE stands in white capitals between 60 and 500, along the curve just after 12.",
    "at": [
     124.4,
     78
@@ -72,10 +94,26 @@
   },
   {
    "name": "Dial",
-   "text": "White with a faint silver grain. A fine black track of short lines runs around the edge.",
+   "text": "White with a faint silver grain.",
    "at": [
     80,
     107
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A small bar below 12 stands for the metal U that is fixed on the dial of the watch. Two bars below it stand for the maker name in black text. A curved bar above the small dial at 6 stands for the word COMPAX. SWISS T stands at the very bottom.",
+   "at": [
+    90,
+    117.2
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A fine black track of short lines runs around the edge of the dial.",
+   "at": [
+    49,
+    126
    ]
   },
   {
@@ -84,46 +122,6 @@
    "at": [
     122.6,
     179
-   ]
-  },
-  {
-   "name": "Emblem and lettering",
-   "text": "A small applied metal U below 12. Two lines of black text below it are the maker name, drawn as bars. COMPAX follows in a shallow curve above the small dial at 6. SWISS T stands at the very bottom.",
-   "at": [
-    90,
-    117.2
-   ]
-  },
-  {
-   "name": "Small dial at 9",
-   "text": "Black, finely grooved, for the running seconds. White numbers 20, 40 and 60 and short white lines. The 60 stands upright at the top. The 20 and 40 lean, with their heads to the centre.",
-   "at": [
-    62,
-    130
-   ]
-  },
-  {
-   "name": "Small dial at 3",
-   "text": "The same size, for 30 stopwatch minutes, with 10, 20 and 30 and a line for each minute.",
-   "at": [
-    139,
-    146
-   ]
-  },
-  {
-   "name": "Small dial at 6",
-   "text": "The same size, for 12 stopwatch hours, with 3, 6, 9 and 12. The 3 and 9 lie on their sides and the 6 stands upright.",
-   "at": [
-    107,
-    178
-   ]
-  },
-  {
-   "name": "Small hands",
-   "text": "White bars with a round hub and a small slot of glowing paint, one in each small dial.",
-   "at": [
-    100,
-    163
    ]
   },
   {
@@ -143,35 +141,76 @@
    ]
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A dark blue hand from the centre to the minute track. It is widest near the middle and gets thinner to a point, with an orange-tan strip near the tip and a short square tail.",
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a dark blue hand from the centre to the minute track. It is widest near the middle and gets thinner to a point, with an orange-tan strip near the tip and a short square tail.",
    "at": [
     100,
     102
    ]
   },
   {
-   "name": "Crown",
-   "text": "A steel crown at 3 with fine ribs and a large raised U on its end.",
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "Three of the same size, at 3, 6 and 9, black with white print.",
    "at": [
-    177,
-    140
+    78,
+    150
    ]
   },
   {
-   "name": "Buttons",
-   "text": "Two plain round steel buttons like small drums on short stems, at about 2 and 4.",
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "Black, finely grooved, for the running seconds. White numbers 20, 40 and 60 and short white lines. The 60 stands upright at the top. The 20 and 40 lean, with their heads to the centre.",
    "at": [
-    170.5,
-    99
+    62,
+    130
+   ]
+  },
+  {
+   "name": "Small dial at 3",
+   "of": "Small dials",
+   "text": "The same size, for 30 stopwatch minutes, with 10, 20 and 30 and a line for each minute.",
+   "at": [
+    139,
+    146
+   ]
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "The same size, for 12 stopwatch hours, with 3, 6, 9 and 12. The 3 and 9 lie on their sides and the 6 stands upright.",
+   "at": [
+    107,
+    178
+   ]
+  },
+  {
+   "name": "Small hands",
+   "of": "Small dials",
+   "text": "White bars with a round hub and a small slot of glowing paint, one in each small dial.",
+   "at": [
+    100,
+    163
    ]
   },
   {
    "name": "Band",
-   "text": "Dark blue, almost black leather with blue stitching. A row of large holes runs down the middle, with pairs of small holes between them. It fits straight between the lugs, 19 mm wide.",
+   "text": "Dark blue, almost black leather with blue stitching. A row of large holes runs down the middle, with pairs of small holes between them. It is 19 mm wide.",
    "at": [
     113,
     45
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap fits straight between the lugs.",
+   "at": [
+    88,
+    65.5
    ]
   }
  ],
@@ -233,7 +272,8 @@
    "src": 1
   }
  },
- "story": "In the 1960s Nina Rindt, a model from Helsinki, stood at the side of the race track and timed the laps of her husband, the Formula One driver Jochen Rindt. She did it with this watch. It was a present from him, and she wore it on a wide leather strap that she had seen in a shop window in Paris. She was photographed with it, and collectors later named the watch after her. A story says that her husband had the stopwatch hand changed to red so that she could read it more easily. The normal watch has a blue or dark one. The same case with a black dial is known as Evil Nina. In 2025 the revived brand built six gold watches as a tribute to it.",
+ "story": "In the 1960s Nina Rindt, a model from Helsinki, stood at the side of the race track and timed the laps of her husband, the Formula One driver Jochen Rindt. She did it with this watch. It was a present from him, and she wore it on a wide leather strap that she had seen in a shop window in Paris. She was photographed with it, and collectors later named the watch after her. A story says that her husband had the stopwatch hand changed to red so that she could read it more easily. The normal watch has a blue or dark one. In 2025 the revived brand built six gold watches as a tribute to it.",
+ "note": "The drawing shows an early steel watch of about 1966 with a white dial and three black small dials, on a strap that is not original. It is wound by hand and runs on the Valjoux 72. The same case also came with a black dial.",
  "lookalikes": [
   {
    "id": 6,
@@ -262,7 +302,9 @@
   "Universal Genève Tri-Compax"
  ],
  "price": {
-  "range": "about €16,000 to €27,500",
+  "low": 16000,
+  "high": 27500,
+  "state": "used",
   "covers": "Pre-owned. Hairspring lists one as sold at 18,500 US dollars. In 2022 it pointed to a full set at a German dealer for 27,500 euros. Rare dials cost more.",
   "estimate": true,
   "date": "2026-12",

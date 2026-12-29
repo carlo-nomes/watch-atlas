@@ -1,300 +1,317 @@
 {
-  "id": 121,
-  "slug": "zenith-el-primero-a386",
-  "brand": "Zenith",
-  "model": "El Primero A386",
-  "year": "1969",
-  "type": "chronograph",
-  "tagline": "The three-colour automatic stopwatch",
-  "family": "el-primero",
-  "collections": [],
-  "version": "Reference A386, first series of about 1969 to 1971, steel, white dial with three small dials in pale grey, dark grey and blue, on the steel ladder bracelet.",
-  "drawn": {
-    "what": "ref. A386, first series",
-    "when": "about 1969 to 1971"
+ "id": 121,
+ "slug": "zenith-el-primero-a386",
+ "brand": "Zenith",
+ "model": "El Primero A386",
+ "year": "1969",
+ "type": "chronograph",
+ "tagline": "The three-colour automatic stopwatch",
+ "family": "el-primero",
+ "collections": [],
+ "version": "Reference A386, first series of about 1969 to 1971, steel, white dial with three small dials in pale grey, dark grey and blue, on the steel ladder bracelet.",
+ "drawn": {
+  "what": "ref. A386, first series",
+  "when": "about 1969 to 1971"
+ },
+ "real": {
+  "label": "ref. A386",
+  "source": 1
+ },
+ "summary": "A round steel stopwatch watch of 38 mm with four pointed lugs and a very narrow polished ring. The white dial has three small dials that overlap: pale grey at 9 and blue at 3 both lie over the dark grey one at 6. A dark ring with white numbers from 5 to 100 runs around the dial, and a speed scale sits on a white ring outside it. The stopwatch hand is red with a small open box near the tip. The date shows in a tilted window between 4 and 5. The steel bracelet has open gaps in the middle, like a ladder.",
+ "identify": [
+  "Three small dials in three colours that overlap: pale grey at 9 and blue at 3 both cover a part of the dark grey one at 6.",
+  "A dark ring with white numbers 5 to 100, between the white dial and a white ring with the speed scale.",
+  "Round case with straight flanks that run into four pointed lugs, and a tilted date window between 4 and 5."
+ ],
+ "facts": {
+  "ring": "Very narrow, smooth polished steel, no scale. The scales are under the glass.",
+  "markers": "Slim raised steel bars with a glowing strip at nine hours. Short black bars at 3, 6 and 9.",
+  "hands": "Straight steel bars with a glowing strip and a black end piece. Red stopwatch hand with an open box.",
+  "small_dials": "Three, overlapping: running seconds at 9 (pale grey), 12 hours at 6 (dark grey), 30 minutes at 3 (blue)",
+  "date": "Tilted window between 4 and 5, black on white",
+  "crown_buttons": "Large ridged crown at 3, two pump pushers with rounded caps at 2 and 4"
+ },
+ "parts": [
+  {
+   "name": "Case",
+   "text": "Steel, 38 mm wide. It is round at 3 and 9, and from there four straight flanks run to the lug tips, so the outline looks like a barrel with a round middle. The top is brushed, the sides are polished.",
+   "at": [
+    44,
+    104
+   ]
   },
-  "summary": "A round steel stopwatch watch of 38 mm with four pointed lugs and a very narrow polished ring. The white dial has three small dials that overlap: pale grey at 9 and blue at 3 both lie over the dark grey one at 6. A dark ring with white numbers from 5 to 100 runs around the dial, and a speed scale sits on a white ring outside it. The stopwatch hand is red with a small open box near the tip. The date shows in a tilted window between 4 and 5. The steel bracelet has open gaps in the middle, like a ladder.",
-  "identify": [
-    "Three small dials in three colours that overlap: pale grey at 9 and blue at 3 both cover a part of the dark grey one at 6.",
-    "A dark ring with white numbers 5 to 100, between the white dial and a white ring with the speed scale.",
-    "Round case with straight flanks that run into four pointed lugs, and a tilted date window between 4 and 5."
-  ],
-  "facts": {
-    "ring": "Very narrow, smooth polished steel, no scale. The scales are under the glass.",
-    "markers": "Slim raised steel bars with a glowing strip at nine hours. Short black bars at 3, 6 and 9.",
-    "hands": "Straight steel bars with a glowing strip and a black end piece. Red stopwatch hand with an open box.",
-    "small_dials": "Three, overlapping: running seconds at 9 (pale grey), 12 hours at 6 (dark grey), 30 minutes at 3 (blue)",
-    "date": "Tilted window between 4 and 5, black on white",
-    "crown_buttons": "Large ridged crown at 3, two pump pushers with rounded caps at 2 and 4"
+  {
+   "name": "Lugs",
+   "text": "Four lugs that narrow to a point. Each is the end of a straight case flank; the inner edge is upright and lies against the bracelet.",
+   "at": [
+    136,
+    61
+   ]
   },
-  "parts": [
-    {
-      "name": "Case",
-      "text": "Steel, 38 mm wide. It is round at 3 and 9, and from there four straight flanks run to the lug tips, so the outline looks like a barrel with a round middle. The top is brushed, the sides are polished.",
-      "at": [
-        44,
-        104
-      ]
-    },
-    {
-      "name": "Lugs",
-      "text": "Four lugs that narrow to a point. Each is the end of a straight case flank; the inner edge is upright and lies against the bracelet.",
-      "at": [
-        136,
-        61
-      ]
-    },
-    {
-      "name": "Ring",
-      "text": "A very narrow polished steel ring around the glass, about 1.5 mm wide. It does not turn and carries no scale.",
-      "at": [
-        100,
-        73
-      ]
-    },
-    {
-      "name": "Glass",
-      "text": "Tall plastic glass with upright walls and a nearly flat top.",
-      "at": [
-        148,
-        186
-      ]
-    },
-    {
-      "name": "Speed scale",
-      "text": "A white ring at the edge of the dial with black numbers from 500 down to 60 and the word TACHYMETRE after 12. With the stopwatch it turns the time over one kilometre into a speed. The numbers follow the ring, but 220 to 160 on the right stand almost upright.",
-      "at": [
-        156,
-        121
-      ]
-    },
-    {
-      "name": "Hundredths ring",
-      "text": "A dark grey ring with white numbers 5 to 100, one every five steps, and four white lines between them. It splits one turn of the stopwatch hand into a hundred parts.",
-      "at": [
-        51,
-        129
-      ]
-    },
-    {
-      "name": "Dial",
-      "text": "Silver-white and plain. At its edge runs a fine black track: one line for each second and four short lines between, for fifths of a second.",
-      "at": [
-        72,
-        171
-      ]
-    },
-    {
-      "name": "Lettering",
-      "text": "Under 12: a bar for the maker name, the words CHRONOGRAPH and AUTOMATIC, and a thinner bar for the model name, which is in handwriting on the watch. A small star above the name is left out.",
-      "at": [
-        109,
-        122
-      ]
-    },
-    {
-      "name": "Hour markers",
-      "text": "Slim raised steel bars with a cream glowing strip at 12, 1, 2, 4, 5, 7, 8, 10 and 11. At 3, 6 and 9 a small dial takes their place and only a short black bar is left at the edge.",
-      "at": [
-        120,
-        105
-      ]
-    },
-    {
-      "name": "Hour hand",
-      "text": "A straight steel bar with a cream glowing strip and a black piece just before the blunt tip.",
-      "at": [
-        84,
-        129
-      ]
-    },
-    {
-      "name": "Minute hand",
-      "text": "The same shape as the hour hand, longer, reaching to the hour markers.",
-      "at": [
-        124,
-        126
-      ]
-    },
-    {
-      "name": "Stopwatch hand",
-      "text": "Thin and red, from the centre, with a small open box about two thirds of the way out and a short, thicker tail. It rests at 12 and reaches the hundredths ring.",
-      "at": [
-        100,
-        109
-      ]
-    },
-    {
-      "name": "Small dials",
-      "text": "Three dials of the same size with fine round grooves. Pale grey at 9 shows the running seconds with 20, 40 and 60 and a line every five seconds. Dark grey at 6 counts 12 hours with 3, 6, 9 and 12. Blue at 3 counts 30 minutes with 10, 20 and 30 and a line for every minute. They overlap: the pale one and the blue one both cover a part of the dark one, and do not touch each other. Each has a thin white hand.",
-      "at": [
-        125,
-        146
-      ]
-    },
-    {
-      "name": "Date",
-      "text": "A rectangular window between 4 and 5, turned by 45 degrees so that the figures read outwards from the centre. It has a pale bevelled frame and black figures on white, and it reaches to the seconds track.",
-      "at": [
-        132,
-        171
-      ]
-    },
-    {
-      "name": "Crown and buttons",
-      "text": "A large ridged steel crown at 3 on a short stem. Two pump pushers at 2 and 4 point away from the centre; each has a thin neck and a wide cap with a rounded end.",
-      "at": [
-        177,
-        140
-      ]
-    },
-    {
-      "name": "Band",
-      "text": "Steel ladder bracelet, 19 mm wide at the case. Two rows of long brushed links are joined by short bars in the middle, with open gaps between the bars.",
-      "at": [
-        77,
-        36
-      ]
-    },
-    {
-      "name": "Join",
-      "text": "A solid steel end link in three parts fills the space between the lugs and is cut to the curve of the case.",
-      "at": [
-        100,
-        64
-      ]
-    }
-  ],
-  "views": {
-    "back": "A plain steel back screwed into the case, with no window and no engraving on this early watch. A wide polished slope leads to a raised centre with about twelve flat sides for the opening tool; the middle is brushed. The end links of the bracelet show their undersides, with a small cut-out at each corner for the spring bar.",
-    "side": "About a third as thick as it is wide. A low back, an upright polished case side, the narrow ring and a tall glass with a nearly flat top. The lugs slope down from the ring to about the level of the case bottom and end in a blunt face. The crown sits at 3 between the two round pusher caps.",
-    "basis": {
-      "back": "photo",
-      "side": "photo"
-    }
+  {
+   "name": "Crown and buttons",
+   "text": "A large ridged steel crown at 3 on a short stem. Two pump pushers at 2 and 4 point away from the centre; each has a thin neck and a wide cap with a rounded end.",
+   "at": [
+    177,
+    140
+   ]
   },
-  "traits": {
-    "case_shape": "round",
-    "case_colour": "steel",
-    "material": "steel",
-    "dial_colour": "white",
-    "display": "analog",
-    "ring": "plain",
-    "markers": "bars",
-    "hands": "baton",
-    "small_dials": 3,
-    "features": [
-      "date",
-      "stopwatch",
-      "pushers"
-    ],
-    "band": "steel-bracelet",
-    "band_colour": "steel",
-    "movement": "automatic",
-    "country": "Switzerland"
+  {
+   "name": "Ring",
+   "text": "A very narrow polished steel ring around the glass, about 1.5 mm wide. It does not turn and carries no scale.",
+   "at": [
+    100,
+    73
+   ]
   },
-  "specs": {
-    "width_mm": {
-      "v": 38,
-      "src": 1,
-      "note": "An auction house lists 37.5 mm."
-    },
-    "thickness_mm": {
-      "v": 12.8,
-      "src": 2
-    },
-    "lug_to_lug_mm": {
-      "v": 45,
-      "src": "est",
-      "note": "Measured on the front photo."
-    },
-    "water_resistance_m": {
-      "v": 30,
-      "src": 2
-    },
-    "movement": {
-      "v": "Automatic, calibre 3019 PHC, 36,000 beats an hour",
-      "src": 2
-    },
-    "reference": {
-      "v": "A386",
-      "src": 1
-    },
-    "made": {
-      "v": "1969 to 1972",
-      "src": 2
-    },
-    "glass": {
-      "v": "Plastic (acrylic), domed",
-      "src": 2
-    }
+  {
+   "name": "Glass",
+   "text": "Tall plastic glass with upright walls and a nearly flat top.",
+   "at": [
+    148,
+    186
+   ]
   },
-  "story": "Zenith presented the El Primero in January 1969. The name is Spanish for “the first”. Its calibre 3019 PHC is an automatic stopwatch movement that beats 36,000 times an hour, and a dealer calls it the first automatic stopwatch movement to run that fast. The A386 was one of the first watches built around it, and the one with the dial people remember: three small dials in three colours, two of which lie over the third. Sources give about 2,500 or about 4,500 pieces made until 1972. In the 1970s the company that owned Zenith turned to quartz and wanted the tools and parts for mechanical movements destroyed. A watchmaker hid them, and he gave them back in 1984.",
-  "lookalikes": [
-    {
-      "id": 19,
-      "differs": "The A384 has the same movement and scales, but an angular barrel-shaped case and three black small dials that do not overlap."
-    },
-    {
-      "id": 6,
-      "differs": "The Daytona has its speed scale on a separate black ring, three black small dials that stand apart and no date."
-    },
-    {
-      "id": 2,
-      "differs": "The Speedmaster has a black dial, a speed scale on a black outer ring and no date."
-    },
-    {
-      "id": 22,
-      "differs": "The Carrera has long angular lugs, a plain silver dial without coloured small dials or a dark ring, and a leather strap."
-    },
-    {
-      "id": 128,
-      "differs": "The Lunar Pilot also has a tilted date and a speed scale inside the ring, but its dial is all black, its buttons are two long flat bars and its case is wider at the middle."
-    }
-  ],
-  "also_similar": [
-    "Zenith Chronomaster Original",
-    "Zenith El Primero A385",
-    "Movado Datron HS 360"
-  ],
-  "price": {
-    "range": "€19,000–25,000",
-    "covers": "Steel A386 on its bracelet: one auction result of 27,720 Swiss francs (Phillips, May 2021) and one dealer price of 22,900 dollars, converted at the rates Phillips shows on the lot page",
-    "estimate": true,
-    "date": "2026-12",
-    "link": "https://phillips.com/detail/zenith/CH080121/17"
+  {
+   "name": "Dial",
+   "text": "Silver-white and plain.",
+   "at": [
+    72,
+    171
+   ]
   },
-  "photo": null,
-  "sources": [
-    {
-      "title": "Analog:Shift, Zenith El Primero A386, AS09210 (straight front, side and back photos, sizes)",
-      "url": "https://www.analogshift.com/products/zenith-el-primero-as09210"
-    },
-    {
-      "title": "Lepage, Zenith El Primero A386, about 1969/1970 (thickness, movement, glass, history)",
-      "url": "https://www.lepage.fr/en/24843-zenith-el-primero-a386-automatic-circa-19691970-a386.html"
-    },
-    {
-      "title": "Hairspring: A386 El Primero in steel (angled photos, number made, price)",
-      "url": "https://hairspring.com/products/a386-el-primero-steel"
-    },
-    {
-      "title": "Phillips, Geneva Watch Auction, May 2021, lot 17: Zenith A386 (history, result)",
-      "url": "https://phillips.com/detail/zenith/CH080121/17"
-    }
-  ],
-  "review": {
-    "front": "Drawn on 26 December 2026 after the straight front photo of Analog:Shift AS09210, an A386 of the first series on its ladder bracelet. Case outline, lugs, ring, scales, small dials, date, markers, hands, crown, pushers and bracelet links were measured on that photo. Second reading on the same day against enlarged parts of that photo and an angled photo of the same watch. Corrected: the pale small dial lies over the dark one, not under it; the lines and the places of the numbers on all three small dials; the date window is tilted, not upright; wider hour markers; a thicker tail on the stopwatch hand.",
-    "views": "Side and top after the straight side photos of the same watch (from 3 and from 12 at an angle). Back after the straight back photo of the same watch. The second reader found no fault in the side and back; the turned views follow the corrected front.",
-    "facts": "Width and bracelet width from Analog:Shift. Thickness, movement, glass, water resistance, launch month and production years from Lepage. Meaning of the name and the story of the hidden tools from Phillips. Number made from Hairspring and Lepage, which disagree.",
-    "by": "first draw, checked and corrected by a second reader",
-    "date": "2026-12-26",
-    "open": [
-      "Sources disagree on the number made: about 2,500 with this dial (Hairspring) or about 4,500 between 1969 and 1972 (Lepage).",
-      "The number of flat sides on the back is an estimate from one photo: about twelve.",
-      "Lug to lug is measured on the front photo, not taken from a listing.",
-      "The small star above the maker name is left out.",
-      "Corrections made after the second reading were not checked by a third person."
-    ]
+  {
+   "name": "Lettering",
+   "text": "Under 12: a bar for the maker name, the words CHRONOGRAPH and AUTOMATIC, and a thinner bar for the model name, which is in handwriting on the watch. A small star above the name is left out.",
+   "at": [
+    109,
+    122
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "A fine black track at the edge of the dial: one line for each second and four short lines between, for fifths of a second.",
+   "at": [
+    88.4,
+    95.5
+   ]
+  },
+  {
+   "name": "Speed scale",
+   "of": "Minute track",
+   "text": "A white ring at the edge of the dial with black numbers from 500 down to 60 and the word TACHYMETRE after 12. With the stopwatch it turns the time over one kilometre into a speed. The numbers follow the ring, but 220 to 160 on the right stand almost upright.",
+   "at": [
+    156,
+    121
+   ]
+  },
+  {
+   "name": "Hundredths ring",
+   "of": "Minute track",
+   "text": "A dark grey ring with white numbers 5 to 100, one every five steps, and four white lines between them. It splits one turn of the stopwatch hand into a hundred parts.",
+   "at": [
+    51,
+    129
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Slim raised steel bars with a cream glowing strip at 12, 1, 2, 4, 5, 7, 8, 10 and 11. At 3, 6 and 9 a small dial takes their place and only a short black bar is left at the edge.",
+   "at": [
+    120,
+    105
+   ]
+  },
+  {
+   "name": "Hour hand",
+   "text": "A straight steel bar with a cream glowing strip and a black piece just before the blunt tip.",
+   "at": [
+    84,
+    129
+   ]
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape as the hour hand, longer, reaching to the hour markers.",
+   "at": [
+    124,
+    126
+   ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: thin and red, from the centre, with a small open box about two thirds of the way out and a short, thicker tail. It rests at 12 and reaches the hundredths ring.",
+   "at": [
+    100,
+    109
+   ]
+  },
+  {
+   "name": "Date",
+   "text": "A rectangular window between 4 and 5, turned by 45 degrees so that the figures read outwards from the centre. It has a pale bevelled frame and black figures on white, and it reaches to the seconds track.",
+   "at": [
+    132,
+    171
+   ]
+  },
+  {
+   "name": "Small dials",
+   "text": "Three dials of the same size with fine round grooves. Pale grey at 9 shows the running seconds with 20, 40 and 60 and a line every five seconds. Dark grey at 6 counts 12 hours with 3, 6, 9 and 12. Blue at 3 counts 30 minutes with 10, 20 and 30 and a line for every minute. They overlap: the pale one and the blue one both cover a part of the dark one, and do not touch each other. Each has a thin white hand.",
+   "at": [
+    125,
+    146
+   ]
+  },
+  {
+   "name": "Band",
+   "text": "Steel ladder bracelet, 19 mm wide at the case. Two rows of long brushed links are joined by short bars in the middle, with open gaps between the bars.",
+   "at": [
+    77,
+    36
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "A solid steel end link in three parts fills the space between the lugs and is cut to the curve of the case.",
+   "at": [
+    100,
+    64
+   ]
   }
+ ],
+ "views": {
+  "back": "A plain steel back screwed into the case, with no window and no engraving on this early watch. A wide polished slope leads to a raised centre with about twelve flat sides for the opening tool; the middle is brushed. The end links of the bracelet show their undersides, with a small cut-out at each corner for the spring bar.",
+  "side": "About a third as thick as it is wide. A low back, an upright polished case side, the narrow ring and a tall glass with a nearly flat top. The lugs slope down from the ring to about the level of the case bottom and end in a blunt face. The crown sits at 3 between the two round pusher caps.",
+  "basis": {
+   "back": "photo",
+   "side": "photo"
+  }
+ },
+ "traits": {
+  "case_shape": "round",
+  "case_colour": "steel",
+  "material": "steel",
+  "dial_colour": "white",
+  "display": "analog",
+  "ring": "plain",
+  "markers": "bars",
+  "hands": "baton",
+  "small_dials": 3,
+  "features": [
+   "date",
+   "stopwatch",
+   "pushers"
+  ],
+  "band": "steel-bracelet",
+  "band_colour": "steel",
+  "movement": "automatic",
+  "country": "Switzerland"
+ },
+ "specs": {
+  "width_mm": {
+   "v": 38,
+   "src": 1,
+   "note": "An auction house lists 37.5 mm."
+  },
+  "thickness_mm": {
+   "v": 12.8,
+   "src": 2
+  },
+  "lug_to_lug_mm": {
+   "v": 45,
+   "src": "est",
+   "note": "Measured on the front photo."
+  },
+  "water_resistance_m": {
+   "v": 30,
+   "src": 2
+  },
+  "movement": {
+   "v": "Automatic, calibre 3019 PHC, 36,000 beats an hour",
+   "src": 2
+  },
+  "reference": {
+   "v": "A386",
+   "src": 1
+  },
+  "made": {
+   "v": "1969 to 1972",
+   "src": 2
+  },
+  "glass": {
+   "v": "Plastic (acrylic), domed",
+   "src": 2
+  }
+ },
+ "story": "Zenith presented the El Primero in January 1969. The name is Spanish for “the first”. Its calibre 3019 PHC is an automatic stopwatch movement that beats 36,000 times an hour, and a dealer calls it the first automatic stopwatch movement to run that fast. The A386 was one of the first watches built around it, and the one with the dial people remember: three small dials in three colours, two of which lie over the third. Sources give about 2,500 or about 4,500 pieces made until 1972. In the 1970s the company that owned Zenith turned to quartz and wanted the tools and parts for mechanical movements destroyed. A watchmaker hid them, and he gave them back in 1984.",
+ "note": "The drawing shows the first steel series of about 1969 to 1971, with small dials in pale grey, dark grey and blue. It is automatic and runs on calibre 3019 PHC.",
+ "lookalikes": [
+  {
+   "id": 19,
+   "differs": "The A384 has the same movement and scales, but an angular barrel-shaped case and three black small dials that do not overlap."
+  },
+  {
+   "id": 6,
+   "differs": "The Daytona has its speed scale on a separate black ring, three black small dials that stand apart and no date."
+  },
+  {
+   "id": 2,
+   "differs": "The Speedmaster has a black dial, a speed scale on a black outer ring and no date."
+  },
+  {
+   "id": 22,
+   "differs": "The Carrera has long angular lugs, a plain silver dial without coloured small dials or a dark ring, and a leather strap."
+  },
+  {
+   "id": 128,
+   "differs": "The Lunar Pilot also has a tilted date and a speed scale inside the ring, but its dial is all black, its buttons are two long flat bars and its case is wider at the middle."
+  }
+ ],
+ "also_similar": [
+  "Zenith Chronomaster Original",
+  "Zenith El Primero A385",
+  "Movado Datron HS 360"
+ ],
+ "price": {
+  "low": 19000,
+  "high": 25000,
+  "state": "used",
+  "covers": "Steel A386 on its bracelet: one auction result of 27,720 Swiss francs (Phillips, May 2021) and one dealer price of 22,900 dollars, converted at the rates Phillips shows on the lot page",
+  "estimate": true,
+  "date": "2026-12",
+  "link": "https://phillips.com/detail/zenith/CH080121/17"
+ },
+ "photo": null,
+ "sources": [
+  {
+   "title": "Analog:Shift, Zenith El Primero A386, AS09210 (straight front, side and back photos, sizes)",
+   "url": "https://www.analogshift.com/products/zenith-el-primero-as09210"
+  },
+  {
+   "title": "Lepage, Zenith El Primero A386, about 1969/1970 (thickness, movement, glass, history)",
+   "url": "https://www.lepage.fr/en/24843-zenith-el-primero-a386-automatic-circa-19691970-a386.html"
+  },
+  {
+   "title": "Hairspring: A386 El Primero in steel (angled photos, number made, price)",
+   "url": "https://hairspring.com/products/a386-el-primero-steel"
+  },
+  {
+   "title": "Phillips, Geneva Watch Auction, May 2021, lot 17: Zenith A386 (history, result)",
+   "url": "https://phillips.com/detail/zenith/CH080121/17"
+  }
+ ],
+ "review": {
+  "front": "Drawn on 26 December 2026 after the straight front photo of Analog:Shift AS09210, an A386 of the first series on its ladder bracelet. Case outline, lugs, ring, scales, small dials, date, markers, hands, crown, pushers and bracelet links were measured on that photo. Second reading on the same day against enlarged parts of that photo and an angled photo of the same watch. Corrected: the pale small dial lies over the dark one, not under it; the lines and the places of the numbers on all three small dials; the date window is tilted, not upright; wider hour markers; a thicker tail on the stopwatch hand.",
+  "views": "Side and top after the straight side photos of the same watch (from 3 and from 12 at an angle). Back after the straight back photo of the same watch. The second reader found no fault in the side and back; the turned views follow the corrected front.",
+  "facts": "Width and bracelet width from Analog:Shift. Thickness, movement, glass, water resistance, launch month and production years from Lepage. Meaning of the name and the story of the hidden tools from Phillips. Number made from Hairspring and Lepage, which disagree.",
+  "by": "first draw, checked and corrected by a second reader",
+  "date": "2026-12-26",
+  "open": [
+   "Sources disagree on the number made: about 2,500 with this dial (Hairspring) or about 4,500 between 1969 and 1972 (Lepage).",
+   "The number of flat sides on the back is an estimate from one photo: about twelve.",
+   "Lug to lug is measured on the front photo, not taken from a listing.",
+   "The small star above the maker name is left out.",
+   "Corrections made after the second reading were not checked by a third person."
+  ]
+ }
 }

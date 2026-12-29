@@ -16,6 +16,10 @@
   "what": "bronze, dark grey dial, quartz",
   "when": "1980s to about 1990"
  },
+ "real": {
+  "label": "the bronze Gefica Safari",
+  "source": 1
+ },
  "summary": "A round bronze watch with rows of small beads around its edge, like the studs on a shield. Inside the bronze rim lies a flat black ring. The dark grey dial looks like short fur or rough stone. It has round gold dots for the hours and four circles in a cross: a blue moon window at 12, the date at 3, a 24-hour dial with a sun at 6 and the day at 9. The strap hangs on one single bronze loop at the top and one at the bottom, and its clasp holds a small working compass.",
  "identify": [
   "Small bronze beads all around the edge of the case, in two rows when you look from the side.",
@@ -37,23 +41,47 @@
    "at": null
   },
   {
-   "name": "Beads",
-   "text": "Small round bronze studs stand out all around the edge, close together, like a string of beads. From the front one row shows. From the side there are two rows with a smooth band between them.",
+   "name": "Lugs",
+   "text": "None. The strap hangs on one bronze loop at the top and one at the bottom.",
    "at": null
   },
   {
-   "name": "Rim",
+   "name": "Crown and buttons",
+   "text": "Small steel crown at 3 with straight ridges and a pin in its end.",
+   "at": null
+  },
+  {
+   "name": "Side pieces",
+   "of": "Crown and buttons",
+   "text": "Small round pieces with a dot in the middle are set into the smooth band of the case side, above and below the crown and again on the left. One seller of a sister model calls them correctors, so they probably set the calendar.",
+   "at": null
+  },
+  {
+   "name": "Ring",
    "text": "A narrow smooth rounded bronze ring inside the beads.",
    "at": null
   },
   {
+   "name": "Beads",
+   "of": "Ring",
+   "text": "Small round bronze studs stand out all around the edge, close together, like a string of beads. From the front one row shows. From the side there are two rows with a smooth band between them.",
+   "at": null
+  },
+  {
    "name": "Black ring",
+   "of": "Ring",
    "text": "A wide flat shiny black ring between the bronze rim and the dial. One auction house calls it onyx.",
    "at": null
   },
   {
    "name": "Inner edge",
+   "of": "Ring",
    "text": "A thin copper-coloured slope between the black ring and the dial.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Mineral glass.",
    "at": null
   },
   {
@@ -62,28 +90,18 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "The maker name in small gold letters on the blue of the moon window.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "Tiny gold lines between the hour dots mark the minutes.",
+   "at": null
+  },
+  {
    "name": "Hour markers",
-   "text": "Round gold-coloured dots at the edge of the dial, two side by side at 12 and one at every other hour. Tiny gold lines mark the minutes between them.",
-   "at": null
-  },
-  {
-   "name": "Moon window",
-   "text": "A round opening below 12 with a polished gold frame, about a quarter as wide as the watch. It shows a deep blue disc with a gold moon. The maker name stands in small gold letters on the blue.",
-   "at": null
-  },
-  {
-   "name": "Date dial",
-   "text": "A circle at 3 drawn with two thin gold lines. Odd numbers from 1 to 31 stand between them with dots in between, read by a short gold hand.",
-   "at": null
-  },
-  {
-   "name": "24-hour dial",
-   "text": "A circle at 6 with even numbers, 12 at the top and 24 at the bottom. Half a gold sun with rays fills its upper part. A short gold hand shows a second time zone.",
-   "at": null
-  },
-  {
-   "name": "Day dial",
-   "text": "A circle at 9 with the days in three letters, in Italian on the drawn watch: LUN, MAR, MER, GIO, VEN, SAB, DOM. A short gold hand points at them.",
+   "text": "Round gold-coloured dots at the edge of the dial, two side by side at 12 and one at every other hour.",
    "at": null
   },
   {
@@ -97,33 +115,64 @@
    "at": null
   },
   {
-   "name": "Thin hand",
-   "text": "A slim orange-red hand from the centre, almost as long as the minute hand, with a red ring at its foot.",
+   "name": "Seconds hand",
+   "text": "A slim orange-red hand from the centre, almost as long as the minute hand, with a red ring at its foot. It is not certain if it shows the seconds or the alarm.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "Small steel crown at 3 with straight ridges and a pin in its end.",
+   "name": "Date",
+   "text": "A short gold hand shows it in the dial at 3.",
    "at": null
   },
   {
-   "name": "Side pieces",
-   "text": "Small round pieces with a dot in the middle are set into the smooth band of the case side, above and below the crown and again on the left. One seller of a sister model calls them correctors, so they probably set the calendar.",
+   "name": "Small dials",
+   "text": "Three, at 3, 6 and 9. A moon window stands at 12.",
    "at": null
   },
   {
-   "name": "Strap loops",
-   "text": "One flat bronze loop in the middle at 12 and one at 6. Each goes into a cut-out in the strap, where a bar with screw ends holds it.",
+   "name": "Moon phase",
+   "of": "Small dials",
+   "text": "A round opening below 12 with a polished gold frame, about a quarter as wide as the watch. It shows a deep blue disc with a gold moon.",
    "at": null
   },
   {
-   "name": "Strap",
+   "name": "Small dial at 3",
+   "of": "Small dials",
+   "text": "Shows the date. A circle drawn with two thin gold lines. Odd numbers from 1 to 31 stand between them with dots in between, read by a short gold hand.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "A 24-hour circle with even numbers, 12 at the top and 24 at the bottom. Half a gold sun with rays fills its upper part. A short gold hand shows a second time zone.",
+   "at": null
+  },
+  {
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "A circle with the days in three letters, in Italian on the drawn watch: LUN, MAR, MER, GIO, VEN, SAB, DOM. A short gold hand points at them.",
+   "at": null
+  },
+  {
+   "name": "Band",
    "text": "Black leather with pressed grooves along its length and dark stitching. The words GEFICA and SAFARI are pressed into the two halves.",
    "at": null
   },
   {
+   "name": "Strap loops",
+   "of": "Band",
+   "text": "One flat bronze loop in the middle at 12 and one at 6.",
+   "at": null
+  },
+  {
    "name": "Clasp",
+   "of": "Band",
    "text": "A folding clasp with a round bronze compass on top, about half as wide as the watch. Its needle is black on one side and pale on the other.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "Each bronze loop goes into a cut-out in the strap, where a bar with screw ends holds it.",
    "at": null
   }
  ],
@@ -188,7 +237,8 @@
    "note": "The white gold version is listed with sapphire."
   }
  },
- "story": "Gérald Genta is best known for drawing the Royal Oak and the Nautilus for others. Under his own name he made far stranger watches. The Gefica is said to have started with three friends who hunted: Geoffroy, Fissore and Canali. The first two letters of each name give Ge-fi-ca. They wanted a watch that would not flash in the sun and scare the animals, so Genta chose bronze, which goes dull and dark. It was a rare choice for a wristwatch at that time. He added a moon, a calendar, a second time zone and a compass on the clasp. The watch was also made in gold, and later in titanium. Bulgari took over the brand in 2000 and later made a Gefica with jumping hours and hands that spring back.",
+ "story": "Gérald Genta is best known for drawing the Royal Oak and the Nautilus for others. Under his own name he made far stranger watches. The Gefica is said to have started with three friends who hunted: Geoffroy, Fissore and Canali. The first two letters of each name give Ge-fi-ca. They wanted a watch that would not flash in the sun and scare the animals, so Genta chose bronze, which goes dull and dark. It was a rare choice for a wristwatch at that time. He added a moon, a calendar, a second time zone and a compass on the clasp. Bulgari took over the brand in 2000 and later made a Gefica with jumping hours and hands that spring back.",
+ "note": "The drawing shows the bronze version of the 1980s to about 1990 with a dark grey dial, on a black leather strap. It runs on a battery with a quartz movement. It was also made in gold and in titanium.",
  "lookalikes": [
   {
    "id": 84,
@@ -213,7 +263,9 @@
   "Gérald Genta Gefica Safari chronograph"
  ],
  "price": {
-  "range": "about €1,800 to €3,000",
+  "low": 1800,
+  "high": 3000,
+  "state": "auction",
   "covers": "Pre-owned, bronze with quartz movement. Cambi expected €2,000 to €3,000 for one in June 2026; this is an estimate, not a result. A dark one whose alarm did not work brought €1,820 at Antiquorum in 2021.",
   "estimate": true,
   "date": "2026-12",

@@ -12,6 +12,10 @@
   "what": "Triathlon 8-Lap",
   "when": "from 1986"
  },
+ "real": {
+  "label": "the Ironman 8-Lap",
+  "source": 3
+ },
  "summary": "A sporty digital watch in grey resin with a glossy black front. An orange ring, flat at the bottom, goes around the screen. Two large grey keys sit below it, and an orange button sticks out on the left. The strap is black and ribbed.",
  "identify": [
   "Orange ring with a flat bottom around the screen.",
@@ -36,6 +40,28 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown. Two wide grey keys on the front, marked START STOP and LAP RESET in orange. Three more buttons sit on the sides.",
+   "at": [
+    81,
+    185
+   ]
+  },
+  {
+   "name": "Orange side button",
+   "of": "Crown and buttons",
+   "text": "One orange button in a bump at the lower left, next to the MODE label. Two dark buttons sit on the right, next to LIGHT and SET.",
+   "at": [
+    28,
+    165
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Black and glossy. It is round around the screen, then becomes a block at the bottom. White patches carry the button names.",
    "at": [
@@ -45,6 +71,7 @@
   },
   {
    "name": "Visible screws",
+   "of": "Ring",
    "text": "Four steel screws with a straight slot, one in each corner. The two at the top sit in small ears of the black ring.",
    "at": [
     64,
@@ -69,6 +96,7 @@
   },
   {
    "name": "Digital screen",
+   "of": "Dial",
    "text": "Grey-green with dark figures. The top row shows the weekday in two letters and the date. The bottom row shows hours, minutes and seconds. A thin line with small marks divides them.",
    "at": [
     100,
@@ -82,6 +110,11 @@
     88,
     113
    ]
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -115,22 +148,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "No crown. Two wide grey keys on the front, marked START STOP and LAP RESET in orange. Three more buttons sit on the sides.",
-   "at": [
-    81,
-    185
-   ]
-  },
-  {
-   "name": "Orange side button",
-   "text": "One orange button in a bump at the lower left, next to the MODE label. Two dark buttons sit on the right, next to LIGHT and SET.",
-   "at": [
-    28,
-    165
-   ]
   },
   {
    "name": "Band",
@@ -209,6 +226,7 @@
   }
  },
  "story": "In 1984 Timex worked with people from the Ironman triathlon on a digital training watch, the Triathlon. Product manager Mario Sabatini took 1,500 pieces to the race in Kona, and all of them sold there. In 1986 Timex bought the right to use the Ironman name and improved the design. The result was the Ironman 8-Lap. It cost 35 dollars and could store eight lap times. The designer John T. Houlihan oversaw both watches. The Ironman was water-resistant to 100 metres, twice the depth of the Triathlon, and became the best-selling line of Timex. Bill Clinton wore early models as governor and in his first years as president. In 1992 the Indiglo light replaced the small lamp in the corner. A recent reissue costs 119 dollars, hence its place among watches under 500 euros.",
+ "note": "The drawing shows the Triathlon 8-Lap of 1986 in grey and black resin. It runs on a battery with a digital quartz movement. A reissue came out for its 40th anniversary.",
  "lookalikes": [
   {
    "id": 7,
@@ -224,7 +242,9 @@
   }
  ],
  "price": {
-  "range": "€115",
+  "low": 115,
+  "high": 115,
+  "state": "new",
   "covers": "new reissue, maker's price",
   "estimate": false,
   "date": "2026-12",

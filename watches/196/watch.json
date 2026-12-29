@@ -13,6 +13,10 @@
   "what": "calibre J82/5, chrome-plated, centre seconds",
   "when": "October 1956"
  },
+ "real": {
+  "label": "the Meister of October 1956",
+  "source": 1
+ },
  "summary": "A small, neat dress watch of 34 mm with a chrome-plated case and a warm silvery white dial. Raised gold-coloured numerals stand at the even hours and short pointed bars at the odd ones. Both hands are long faceted gold triangles with a thin line of glowing fill. A gold seconds needle runs from the centre. Tiny pale dots mark the hours on a fine black track. The glass is high and domed, and the lugs are slim and angular.",
  "identify": [
   "Gold-coloured numerals at 2, 4, 6, 8, 10 and 12, with pointed bars in between.",
@@ -34,6 +38,22 @@
    "at": [
     152,
     190.5
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four slim lugs with flat faceted tops. They narrow towards the ends.",
+   "at": [
+    57.5,
+    68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small round ribbed chrome crown at 3, standing a little away from the case.",
+   "at": [
+    179,
+    140
    ]
   },
   {
@@ -61,6 +81,14 @@
    ]
   },
   {
+   "name": "Lettering",
+   "text": "Two short lines under 12: the maker's name and MEISTER below it. The name becomes a bar in a drawing.",
+   "at": [
+    100,
+    115.5
+   ]
+  },
+  {
    "name": "Minute track",
    "text": "A ring of very fine short black lines close to the edge, five steps to each minute.",
    "at": [
@@ -69,7 +97,16 @@
    ]
   },
   {
+   "name": "Hour markers",
+   "text": "Numerals at the even hours and short bars at the odd hours.",
+   "at": [
+    57.7,
+    164.8
+   ]
+  },
+  {
    "name": "Glowing dots",
+   "of": "Hour markers",
    "text": "Twelve tiny pale green-grey dots on the track, one at each hour.",
    "at": [
     157.8,
@@ -77,7 +114,8 @@
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Raised, upright, gold-coloured: 12, 2, 4, 6, 8 and 10, in a plain rounded style with slim strokes.",
    "at": [
     142.3,
@@ -86,18 +124,11 @@
   },
   {
    "name": "Hour bars",
+   "of": "Hour markers",
    "text": "Short raised gold bars at 1, 3, 5, 7, 9 and 11, with a pointed inner end.",
    "at": [
     54,
     140
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "Two short lines under 12: the maker's name and MEISTER below it. The name becomes a bar in a drawing.",
-   "at": [
-    100,
-    115.5
    ]
   },
   {
@@ -125,20 +156,14 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A small round ribbed chrome crown at 3, standing a little away from the case.",
-   "at": [
-    179,
-    140
-   ]
+   "name": "Date",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four slim lugs with flat faceted tops. They narrow towards the ends.",
-   "at": [
-    57.5,
-    68
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -206,6 +231,7 @@
   }
  },
  "story": "Junghans of Schramberg in the Black Forest was known for its clocks. Its Meister watches, named after the German word for master, go back to 1936. Their mark was a finely finished movement with striped decoration, first the calibre J80. In 1951 the newer J82 followed, with a large balance wheel that has small screws around its rim. A version of the same movement was also used in the brand's chronometers. The one drawn here has the emblem of a steel company from Bochum on its back. This movement was made until 1960, and Meister watches with other movements were sold too. The name is still in use, and today's Meister watches borrow the domed glass and slim markers of the old ones.",
+ "note": "The drawing shows a chrome-plated watch of October 1956 with a silvery white dial. It is wound by hand and runs on calibre J82/5.",
  "lookalikes": [
   {
    "id": 89,
@@ -235,7 +261,9 @@
   "Junghans Trilastic"
  ],
  "price": {
-  "range": "about €150 to €400",
+  "low": 150,
+  "high": 400,
+  "state": "used",
   "covers": "Used watches from the 1950s with a plated or steel case. A gold-plated Meister of 1955 was sold for €240 on Catawiki. The rest of the range is an estimate.",
   "link": "https://www.catawiki.com/de/l/100768525-junghans-meister-1955",
   "date": "2026-12",

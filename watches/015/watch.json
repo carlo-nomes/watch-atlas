@@ -12,6 +12,10 @@
   "what": "olive green, day and date",
   "when": "early 1980s"
  },
+ "real": {
+  "label": "the early 1980s model",
+  "source": 3
+ },
  "summary": "A simple round plastic watch in olive green. The case and strap have the same colour and flow into each other without lugs. The dark green dial has pale Roman numerals, straight pale hands and a window for day and date at 3.",
  "identify": [
   "One-colour plastic case and strap that look like one piece.",
@@ -29,10 +33,23 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Olive green plastic. Round in the middle, then it narrows in one smooth line to the strap. No lugs.",
+   "text": "Olive green plastic. Round in the middle, then it narrows in one smooth line to the strap.",
    "at": [
     52,
     86
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. The case itself runs on to the strap.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small grey ridged crown at 3, set low in the case. No buttons.",
+   "at": [
+    178,
+    140
    ]
   },
   {
@@ -121,14 +138,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Small grey ridged crown at 3, set low in the case. No buttons.",
-   "at": [
-    178,
-    140
-   ]
-  },
-  {
    "name": "Band",
    "text": "Plain olive green plastic, the same colour as the case. No stitching.",
    "at": [
@@ -200,6 +209,7 @@
   }
  },
  "story": "The first twelve Swatch models went on sale in Zürich on 1 March 1983. Swiss makers were losing the cheap end of the market to quartz watches from Japanese firms such as Seiko and Citizen. Ernst Thomke, then head of the movement maker ETA, drove the project, with the engineers Elmar Mock and Jacques Müller. The idea was the opposite of a traditional Swiss watch: a plastic case, a quartz movement, a low price and bright colours. The first watches cost about 40 to 50 Swiss francs. The name is short for \"second watch\", a cheap and casual extra. About a million were sold in the first year. The watch later gave its name to the Swatch Group, which Nicolas Hayek and other investors formed around it from 1985.",
+ "note": "The drawing shows an olive green model of the early 1980s with the day and date. It runs on a battery with a quartz movement.",
  "lookalikes": [
   {
    "id": 123,
@@ -215,7 +225,9 @@
   }
  ],
  "price": {
-  "range": "€30–150",
+  "low": 30,
+  "high": 150,
+  "state": "both",
   "covers": "new and vintage",
   "estimate": true,
   "date": "2026-12",

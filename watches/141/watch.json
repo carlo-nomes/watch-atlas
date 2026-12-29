@@ -15,6 +15,10 @@
   "what": "ref. 01 754 7741 4065-07 5 20 63, blue dial",
   "when": "shown in 2018"
  },
+ "real": {
+  "label": "ref. 01 754 7741 4065",
+  "source": 1
+ },
  "summary": "A round steel watch of 40 mm with a blue-grey dial and large, friendly white numerals from 1 to 12. The numbers 1 to 31 stand around the outer edge, and a long thin hand with a red crescent tip points to the date. The hour hand is shaped like a church window. The steel ring around the glass is cut into fine ridges like the edge of a coin. The crown at 3 is extra large.",
  "identify": [
   "Dates 1 to 31 around the edge of the dial, and a long hand with a red crescent tip that points to them.",
@@ -47,19 +51,19 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A large round steel crown at 3 with coarse ribs. It is almost a fifth as tall as the case. Its flat end carries the maker name, which is not drawn.",
+   "at": [
+    180,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A fixed polished steel ring with fine ridges all around, like the edge of a coin.",
    "at": [
     151,
     90.5
-   ]
-  },
-  {
-   "name": "Inner rim",
-   "text": "A smooth polished steel slope between the ridges and the glass.",
-   "at": [
-    52,
-    185.5
    ]
   },
   {
@@ -79,11 +83,20 @@
    ]
   },
   {
-   "name": "Date numbers",
-   "text": "Small thin white numbers 1 to 31 at the outer edge. The 1 stands at the top, straight above the 12. The numbers follow the circle: 24 to 31 and 1 to 8 have their feet to the centre, 9 to 23 have their heads to the centre, so none is upside down.",
+   "name": "Inner rim",
+   "of": "Dial",
+   "text": "A smooth polished steel slope between the ridges and the glass.",
    "at": [
-    78.5,
-    89
+    52,
+    185.5
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "A white bar below 12 stands for the maker name. Above 6 a thinner bar stands for the name of the model line, with AUTOMATIC in small white capitals below it. SWISS MADE is split on either side of the 6.",
+   "at": [
+    100,
+    116.8
    ]
   },
   {
@@ -95,7 +108,16 @@
    ]
   },
   {
+   "name": "Hour markers",
+   "text": "White numerals at all twelve hours, with a small glowing mark on the minute track at each hour.",
+   "at": [
+    60.5,
+    140
+   ]
+  },
+  {
    "name": "Glowing marks",
+   "of": "Hour markers",
    "text": "Small pale yellow-green triangles on the minute track at each hour, pointing to the centre. At 12 there are two blocks side by side.",
    "at": [
     125,
@@ -104,18 +126,11 @@
   },
   {
    "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "Large rounded white numerals 1 to 12, all standing upright.",
    "at": [
     140.5,
     140.5
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "A white bar below 12 stands for the maker name. Above 6 a thinner bar stands for the name of the model line, with AUTOMATIC in small white capitals below it. SWISS MADE is split on either side of the 6.",
-   "at": [
-    100,
-    116.8
    ]
   },
   {
@@ -143,7 +158,25 @@
    ]
   },
   {
+   "name": "Date",
+   "text": "A hand points to the numbers 1 to 31 around the edge of the dial, here to 23.",
+   "at": [
+    45.5,
+    154
+   ]
+  },
+  {
+   "name": "Date numbers",
+   "of": "Date",
+   "text": "Small thin white numbers 1 to 31 at the outer edge. The 1 stands at the top, straight above the 12. The numbers follow the circle: 24 to 31 and 1 to 8 have their feet to the centre, 9 to 23 have their heads to the centre, so none is upside down.",
+   "at": [
+    78.5,
+    89
+   ]
+  },
+  {
    "name": "Date hand",
+   "of": "Date",
    "text": "A thin steel needle as long as the seconds hand. At its end sits a red crescent. It looks like a small arrowhead that points to the centre, with a hollow outer side that cups the date.",
    "at": [
     66,
@@ -151,19 +184,24 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A large round steel crown at 3 with coarse ribs. It is almost a fifth as tall as the case. Its flat end carries the maker name, which is not drawn.",
-   "at": [
-    180,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
-   "text": "Light brown, suede-like leather, 20 mm wide, with a line of brown stitching along both edges. It fits straight between the lugs.",
+   "text": "Light brown, suede-like leather, 20 mm wide, with a line of brown stitching along both edges.",
    "at": [
     100,
     38
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap fits straight between the lugs.",
+   "at": [
+    100,
+    63.5
    ]
   }
  ],
@@ -233,7 +271,8 @@
    "src": 2
   }
  },
- "story": "In 1938 Oris made a watch for pilots with an extra large crown, so that they could set it without taking off their gloves. The name says just that: Big Crown. The other half of the name is the hand that points to the date. Before little windows became normal, this was a common way to show it, and for most makers it disappeared. At Oris it became the signature. In 1982 the managers bought the company from its parent group and chose to make only mechanical watches. Two years later came the modern version, with the coin-edged ring, the church window hands and the crescent tip. The blue watch described here was shown in 2018, the year in which the Big Crown turned eighty. The line now comes in many colours, in steel and in bronze.",
+ "story": "In 1938 Oris made a watch for pilots with an extra large crown, so that they could set it without taking off their gloves. The name says just that: Big Crown. The other half of the name is the hand that points to the date. Before little windows became normal, this was a common way to show it, and for most makers it disappeared. At Oris it became the signature. In 1982 the managers bought the company from its parent group and chose to make only mechanical watches. Two years later came the modern version, with the coin-edged ring, the church window hands and the crescent tip. The blue watch described here was shown in 2018, the year in which the Big Crown turned eighty.",
+ "note": "The drawing shows the 40 mm steel version of 2018 with a blue-grey dial, on a light brown strap. It is automatic and runs on calibre 754, for about 38 hours. The line comes in many colours, in steel and in bronze.",
  "lookalikes": [
   {
    "id": 91,
@@ -262,7 +301,9 @@
   "Oris Big Crown ProPilot"
  ],
  "price": {
-  "range": "about €1,950 new",
+  "low": 1950,
+  "high": 1950,
+  "state": "new",
   "covers": "New, for the current reference 7785 with the same dial on a leather strap, at Oris in Belgium. On a steel bracelet it is 2,150 euros. The drawn reference is no longer new; one was listed at 1,295 US dollars.",
   "estimate": false,
   "date": "2026-12",

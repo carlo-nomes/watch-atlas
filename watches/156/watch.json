@@ -14,6 +14,10 @@
   "what": "RRCC01 in pink gold, number 20",
   "when": "about 2022"
  },
+ "real": {
+  "label": "ref. RRCC01",
+  "source": 1
+ },
  "summary": "A round pink gold watch of 38 mm with a deep black enamel dial. A thin gold line makes a circle on the dial and steps in or out around each numeral, like a frame in the style of the 1930s. There are only five numerals: XII, II, IIII, VIII and X. A large seconds dial at 6 has a gold rim and touches the centre. The hour hand has a tip like a spearhead, the minute hand is a long needle. The dial carries the name of the watchmaker, Rexhep Rexhepi, and not that of his workshop, Akrivia.",
  "identify": [
   "A thin line that runs around the dial and makes a stepped frame at each numeral.",
@@ -35,13 +39,23 @@
    "at": null
   },
   {
+   "name": "Lugs",
+   "text": "Four long lugs that start narrow, curve down and get a little wider at their blunt, cut ends.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A pink gold crown with rounded ribs and a smooth, slightly domed end, at 3.",
+   "at": null
+  },
+  {
    "name": "Ring",
    "text": "A broad polished ring with a slope that is slightly hollow. It overhangs the wall of the case.",
    "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four long lugs that start narrow, curve down and get a little wider at their blunt, cut ends.",
+   "name": "Glass",
+   "text": "Sapphire.",
    "at": null
   },
   {
@@ -50,23 +64,24 @@
    "at": null
   },
   {
+   "name": "Lettering",
+   "text": "The name of the watchmaker in capitals below XII, with CHRONOMETRE in much smaller capitals under it. SWISS and MADE stand at the bottom in a stepped frame.",
+   "at": null
+  },
+  {
    "name": "Minute track",
    "text": "Two thin circles close to the edge. Fine strokes for the minutes and longer ones for the hours point inwards from them. No numbers.",
    "at": null
   },
   {
-   "name": "Stepped line",
-   "text": "One thin line that follows a circle at about three quarters of the dial. At each numeral it makes a square step, so that the numeral stands in a small frame with one open side. At II and X the line steps outwards, at XII, IIII and VIII it steps inwards. It ends at the seconds dial on both sides.",
-   "at": null
-  },
-  {
-   "name": "Numerals",
+   "name": "Hour markers",
    "text": "Five narrow Roman numerals with thin feet: XII, II, IIII, VIII and X. They fan out, with their feet towards the centre.",
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "The name of the watchmaker in capitals below XII, with CHRONOMETRE in much smaller capitals under it.",
+   "name": "Stepped line",
+   "of": "Hour markers",
+   "text": "One thin line that follows a circle at about three quarters of the dial. At each numeral it makes a square step, so that the numeral stands in a small frame with one open side. At II and X the line steps outwards, at XII, IIII and VIII it steps inwards. It ends at the seconds dial on both sides.",
    "at": null
   },
   {
@@ -80,23 +95,24 @@
    "at": null
   },
   {
-   "name": "Seconds dial",
-   "text": "Large, more than a third as wide as the dial, at 6, slightly sunken with a pink gold rim. It reaches almost to the centre of the watch. A fine railway track runs around it.",
+   "name": "Seconds hand",
+   "text": "None from the centre. A thin pink gold needle with a round disc at the end of its tail runs in the dial at 6.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, for the seconds. It stands at 6 and is large, more than a third as wide as the dial, slightly sunken with a pink gold rim. It reaches almost to the centre of the watch. A fine railway track runs around it.",
    "at": null
   },
   {
    "name": "Seconds numbers",
-   "text": "60 at the top, 20 at the lower right and 40 at the lower left, in plain modern figures. SWISS and MADE stand at the bottom in another stepped frame.",
-   "at": null
-  },
-  {
-   "name": "Seconds hand",
-   "text": "A thin pink gold needle with a round disc at the end of its tail.",
-   "at": null
-  },
-  {
-   "name": "Crown",
-   "text": "A pink gold crown with rounded ribs and a smooth, slightly domed end, at 3.",
+   "of": "Small dials",
+   "text": "60 at the top, 20 at the lower right and 40 at the lower left, in plain modern figures.",
    "at": null
   },
   {
@@ -169,6 +185,7 @@
   }
  },
  "story": "Rexhep Rexhepi began as an apprentice at Patek Philippe when he was 15, and later worked at F.P. Journe. In his twenties he opened his own workshop in Geneva and called it Akrivia, from the Greek word for precision. According to Phillips, this watch of 2018 was his first round one, and the first with his own name on the dial. It won the Men's Watch Prize in Geneva that same year. The enamel is made in the old way, fired at great heat. When you pull the crown, the seconds hand stops and jumps back to zero, so the watch can be set to the second. New, it cost just under 60,000 Swiss francs. At auction in 2023 and 2024 buyers paid more than ten times as much.",
+ "note": "The drawing shows a pink gold watch of the first series, with a black enamel dial, on a brown leather strap. It is wound by hand and runs on calibre RR-01, for 100 hours. It was also made in platinum with a white dial.",
  "lookalikes": [
   {
    "id": 71,
@@ -193,7 +210,9 @@
   "Akrivia AK-06"
  ],
  "price": {
-  "range": "about €840,000 to €1.2 million",
+  "low": 840000,
+  "high": 1200000,
+  "state": "auction",
   "covers": "Two results at Phillips: HK$7,239,000 for the drawn watch in 2023 and CHF 1,155,700 for a platinum one in 2024. Put into euros at the rates in the catalogues. New, it was listed at CHF 59,940 in 2018.",
   "estimate": true,
   "date": "2026-12",

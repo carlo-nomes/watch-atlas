@@ -13,6 +13,10 @@
   "what": "Super-Automatic, case 220, steel",
   "when": "late 1930s"
  },
+ "real": {
+  "label": "the Super-Automatic 220",
+  "source": 1
+ },
  "summary": "A very small round steel watch, only 28 mm wide, with a high domed glass and long slim lugs. The cream dial has all twelve numerals in dark, open figures. Around them lies a copper-brown ring with fine black minute lines. The hands are dark, and the seconds hand has a tail that ends in a small arrow. The words SUPER-AUTOMATIC follow a curve above 6. The crown is large for such a small watch. There is no date.",
  "identify": [
   "A copper-brown ring for the minutes around a cream dial.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A large steel crown at 3 with fine ribs and a domed smooth end. It stands clear of the case and has no guards.",
+   "at": [
+    178,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A wide, rounded, polished steel ring that slopes up to the glass.",
    "at": [
@@ -69,7 +81,15 @@
    ]
   },
   {
-   "name": "Minute ring",
+   "name": "Lettering",
+   "text": "A bar stands for the maker name in script under 12, with a thinner bar for the model name below it. SUPER-AUTOMATIC curves above 6. A tiny SWITZERLAND stands under the minute ring at the bottom.",
+   "at": [
+    100,
+    114.4
+   ]
+  },
+  {
+   "name": "Minute track",
    "text": "A band in copper-brown around the cream centre. Thin black lines mark each minute and its fifths, with a longer line at every five minutes.",
    "at": [
     62.5,
@@ -77,19 +97,11 @@
    ]
   },
   {
-   "name": "Numerals",
+   "name": "Hour markers",
    "text": "Black numerals 1 to 12 just inside the ring, all upright. The figures are broad and drawn as outlines, filled with glow paint that has turned grey-brown.",
    "at": [
     62,
     161.8
-   ]
-  },
-  {
-   "name": "Lettering",
-   "text": "A bar stands for the maker name in script under 12, with a thinner bar for the model name below it. SUPER-AUTOMATIC curves above 6. A tiny SWITZERLAND stands under the minute ring at the bottom.",
-   "at": [
-    100,
-    114.4
    ]
   },
   {
@@ -109,14 +121,6 @@
    ]
   },
   {
-   "name": "Centre",
-   "text": "A large round dark hub covers the middle of the hands.",
-   "at": [
-    100,
-    140
-   ]
-  },
-  {
    "name": "Seconds hand",
    "text": "A thin black needle to the outer edge of the minute ring. Its short tail ends in a small solid arrowhead.",
    "at": [
@@ -125,12 +129,23 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A large steel crown at 3 with fine ribs and a domed smooth end. It stands clear of the case and has no guards.",
+   "name": "Centre",
+   "of": "Seconds hand",
+   "text": "A large round dark hub covers the middle of the hands.",
    "at": [
-    178,
+    100,
     140
    ]
+  },
+  {
+   "name": "Date",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -202,6 +217,7 @@
   }
  },
  "story": "Mido started the Multifort line in 1934. The idea was simple: a watch for every day that could take almost anything. It was guarded against magnets, water and knocks, at a time when many watches could stand none of the three. For the water, the crown was sealed with cork, a system that Mido dates to 1930. The case maker Taubert supplied it. A version that wound itself followed. Mido puts it at the very start, while The Coronet and Time+Tide date it to 1935. The movement came from A. Schild and was sold as Super-Automatic. Early Multiforts are tiny by today's standards: this one is 28 mm wide. Mido says the line was its best seller from the 1930s to the 1950s. The name is still in use, now on much larger watches.",
+ "note": "The drawing shows a small steel watch of the late 1930s with a cream dial, on a later brown leather strap. It is automatic and runs on calibre 817.",
  "lookalikes": [
   {
    "id": 129,
@@ -222,7 +238,9 @@
   "Mido Multifort Powerwind"
  ],
  "price": {
-  "range": "about €300 to €900",
+  "low": 300,
+  "high": 900,
+  "state": "used",
   "covers": "Vintage steel examples. The drawn watch was listed at 339 US dollars and has been sold. Antiquorum put 600 to 900 euros on a hand-wound Multifort of about 1935 in 2021. The dollar price was not converted at an exact rate.",
   "link": "https://secondhandhorology.com/products/vintage-mido-multifort-super-automatic-watch-all-s-s-two-tone-dial-round-case-220",
   "estimate": true,

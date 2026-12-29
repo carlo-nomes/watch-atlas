@@ -12,6 +12,10 @@
   "what": "ref. 1832",
   "when": "1976 to 1983"
  },
+ "real": {
+  "label": "ref. 1832",
+  "source": 2
+ },
  "summary": "A large steel sports watch of 1976 with a barrel-shaped case that runs straight into the bracelet. A wide round ring, screwed onto the case, covers most of the front and has five small round recesses that do not line up with the hours. The black dial is covered with a pattern of small squares, like graph paper. Markers and hands are plain bars, and the date sits at 3. There are no guards beside the crown.",
  "identify": [
   "Five small round recesses in a wide, smooth, round ring. They are evenly spaced but do not line up with the hours.",
@@ -29,10 +33,23 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Brushed steel, 40 mm wide and a little shorter than it is wide. Barrel shape: flat at the top and bottom, with straight slanted flanks that round over at the sides. It has no lugs. Inside, a second shell shields the movement from magnetism.",
+   "text": "Brushed steel, 40 mm wide and a little shorter than it is wide. Barrel shape: flat at the top and bottom, with straight slanted flanks that round over at the sides. Inside, a second shell shields the movement from magnetism.",
    "at": [
     46,
     196
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Large ridged steel crown at 3 on a short neck. No guards beside it and no buttons.",
+   "at": [
+    179,
+    140
    ]
   },
   {
@@ -45,6 +62,7 @@
   },
   {
    "name": "Ring recesses",
+   "of": "Ring",
    "text": "Five small round recesses for the tool that screws the ring on. They are evenly spaced. Because the ring is screwed on, they end up at a different place on every watch. Here they sit near 1, 3, half past 5, 8 and half past 10.",
    "at": [
     125,
@@ -93,6 +111,7 @@
   },
   {
    "name": "Marker at 12",
+   "of": "Hour markers",
    "text": "On the real watch the maker’s raised steel emblem takes the place of the bar at 12. It is drawn as a plain steel block of the same size.",
    "at": [
     100,
@@ -135,14 +154,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Large ridged steel crown at 3 on a short neck. No guards beside it and no buttons.",
-   "at": [
-    179,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -216,6 +227,7 @@
   }
  },
  "story": "The Ingenieur was IWC’s watch for people who work near magnetic fields. In the 1970s IWC asked Gérald Genta to give it a new shape, with a built-in bracelet. He drew it in 1974, and it went on sale in 1976 as the Ingenieur SL, reference 1832. The ring is screwed onto the case and has five recesses for the tool. The dial has a pattern like graph paper. Inside, the automatic calibre 8541ES rests on small rubber cushions, and an inner shell keeps magnetism out. At 40 mm wide and 12.5 mm thick it was a big watch for its time, so collectors call it the Jumbo. Few were made: dealers count about 543 in steel before it ended in 1983. One dealer gives its price in 1979 as 2,370 dollars.",
+ "note": "The drawing shows the steel “Jumbo” made from 1976 to 1983, with a black dial. It is automatic and runs on calibre 8541ES.",
  "lookalikes": [
   {
    "id": 4,
@@ -235,7 +247,9 @@
   }
  ],
  "price": {
-  "range": "€22,000–27,000",
+  "low": 22000,
+  "high": 27000,
+  "state": "used",
   "covers": "steel ref. 1832 with a black dial: one auction result of 203,200 Hong Kong dollars (Phillips, May 2026) and one dealer price of 32,000 dollars, converted at the rate Phillips shows",
   "estimate": true,
   "date": "2026-12",

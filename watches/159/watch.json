@@ -14,6 +14,10 @@
   "what": "ref. C187, yellow gold, early hobnail dial",
   "when": "about 1990"
  },
+ "real": {
+  "label": "ref. C187",
+  "source": 1
+ },
  "summary": "A gold watch with straight sides, short slanted corners and a curved top and bottom, as if an oval lies across a rectangle. The upper half of the silver dial holds a small circle with Roman numerals and two blue arrow hands. The lower half is open. There a tourbillon, a turning cage with the balance wheel, spins once a minute behind a straight steel bridge. Three blue arms of different lengths turn with it. They take turns on a fan of three scales to show the seconds. Turn the watch over and there is a second dial, with date and power gauge.",
  "identify": [
   "The case: straight sides, slanted corners and a curved top and bottom, with thin straight lugs.",
@@ -35,83 +39,120 @@
    "at": null
   },
   {
-   "name": "Rim",
-   "text": "A wide, smooth, rounded polished gold band that follows the outline of the case.",
-   "at": null
-  },
-  {
    "name": "Lugs",
    "text": "Four thin straight gold bars set against the top and bottom curves. They lean slightly and end in a slanted cut.",
    "at": null
   },
   {
-   "name": "Opening",
-   "text": "The glass has the same shape as the case. The dial fills the upper two thirds, and the bottom shows the grey movement plate.",
-   "at": null
-  },
-  {
-   "name": "Dial ground",
-   "text": "Silver-grey, engraved with tiny pyramids in a hobnail pattern.",
-   "at": null
-  },
-  {
-   "name": "Hour circle",
-   "text": "A raised brushed silver ring in the upper half, almost two thirds as wide as the opening. A beaded edge runs around it. The disc inside it has the hobnail pattern again.",
-   "at": null
-  },
-  {
-   "name": "Numerals",
-   "text": "Black Roman numerals that fan out from the centre of the circle: VIII, IX, X, XI, XII, I, II, III and IIII. The space for V, VI and VII is covered by the seconds fan.",
-   "at": null
-  },
-  {
-   "name": "Minute dots",
-   "text": "A ring of small black dots outside the numerals.",
-   "at": null
-  },
-  {
-   "name": "Hour and minute hands",
-   "text": "Blue steel. Each is a thin line with a solid arrowhead at the tip, on a round hub. The hour hand ends at the inner edge of the numerals, the minute hand at the dots.",
-   "at": null
-  },
-  {
-   "name": "Seconds fan",
-   "text": "Three stepped silver arcs below the hour circle, opening downwards. The inner one runs from 0 to 20, the middle one from 20 to 40 and the outer one from 40 to 60, with a figure at every five and dots in between.",
-   "at": null
-  },
-  {
-   "name": "Name bands",
-   "text": "Two silver bands curve down on both sides of the fan to the edges of the dial. The left one carries the maker name, the right one NUMERO and the number of the watch.",
-   "at": null
-  },
-  {
-   "name": "Tourbillon",
-   "text": "A round open cage in the middle of the lower half, with a gold balance wheel and a steel frame with thin spokes. A larger grey steel ring lies around it.",
-   "at": null
-  },
-  {
-   "name": "Bridge",
-   "text": "One straight polished steel bar across the tourbillon, with a red jewel in a round eye at its middle. A slotted screw on a round post holds each end.",
-   "at": null
-  },
-  {
-   "name": "Seconds arms",
-   "text": "Three blue steel arms on the cage, spread evenly and each of a different length. Only the arm that points up into the fan is read.",
-   "at": null
-  },
-  {
-   "name": "Crown",
+   "name": "Crown and buttons",
    "text": "Gold crown at 3 with straight ridges. It stands clear of the edge.",
    "at": null
   },
   {
    "name": "Corrector",
+   "of": "Crown and buttons",
    "text": "A flat piece of the edge at 9, between two small gaps. Pressing it moves the date.",
    "at": null
   },
   {
-   "name": "Strap",
-   "text": "Black leather with black stitching, straight between the lugs, with a small gold pin buckle.",
+   "name": "Ring",
+   "text": "A wide, smooth, rounded polished gold band that follows the outline of the case.",
+   "at": null
+  },
+  {
+   "name": "Glass",
+   "text": "Sapphire, in the same shape as the case.",
+   "at": null
+  },
+  {
+   "name": "Dial",
+   "text": "It fills the upper two thirds of the opening. The bottom shows the grey movement plate.",
+   "at": null
+  },
+  {
+   "name": "Dial ground",
+   "of": "Dial",
+   "text": "Silver-grey, engraved with tiny pyramids in a hobnail pattern.",
+   "at": null
+  },
+  {
+   "name": "Tourbillon",
+   "of": "Dial",
+   "text": "A round open cage in the middle of the lower half, with a gold balance wheel and a steel frame with thin spokes. A larger grey steel ring lies around it.",
+   "at": null
+  },
+  {
+   "name": "Bridge",
+   "of": "Dial",
+   "text": "One straight polished steel bar across the tourbillon, with a red jewel in a round eye at its middle. A slotted screw on a round post holds each end.",
+   "at": null
+  },
+  {
+   "name": "Hour circle",
+   "of": "Dial",
+   "text": "A raised brushed silver ring in the upper half, almost two thirds as wide as the opening. A beaded edge runs around it. The disc inside it has the hobnail pattern again.",
+   "at": null
+  },
+  {
+   "name": "Lettering",
+   "text": "The maker name, NUMERO and the number of the watch stand on two silver bands. The bands curve down on both sides of the seconds fan to the edges of the dial, the left one with the maker name and the right one with the number.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "A ring of small black dots outside the numerals.",
+   "at": null
+  },
+  {
+   "name": "Hour markers",
+   "text": "Black Roman numerals that fan out from the centre of the hour circle: VIII, IX, X, XI, XII, I, II, III and IIII. The space for V, VI and VII is covered by the seconds fan.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "Blue steel. A thin line with a solid arrowhead at the tip, on a round hub. It ends at the inner edge of the numerals.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "The same shape. It reaches the dots.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None from the centre. Three blue arms on the tourbillon show the seconds on a fan of three scales.",
+   "at": null
+  },
+  {
+   "name": "Seconds fan",
+   "of": "Seconds hand",
+   "text": "Three stepped silver arcs below the hour circle, opening downwards. The inner one runs from 0 to 20, the middle one from 20 to 40 and the outer one from 40 to 60, with a figure at every five and dots in between.",
+   "at": null
+  },
+  {
+   "name": "Seconds arms",
+   "of": "Seconds hand",
+   "text": "Three blue steel arms on the cage, spread evenly and each of a different length. Only the arm that points up into the fan is read.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "None on the front. A second dial at the back shows it.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "One, the raised circle for hours and minutes in the upper half.",
+   "at": null
+  },
+  {
+   "name": "Band",
+   "text": "Black leather with black stitching and a small gold pin buckle.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap runs straight between the lugs.",
    "at": null
   }
  ],
@@ -179,7 +220,8 @@
    "src": 1
   }
  },
- "story": "Daniel Roth worked at Audemars Piguet and then spent about 14 years helping to bring Breguet back to life. In 1989 he went on under his own name, and this tourbillon was his first model. Much of it speaks the language of Breguet: fine engraving, blue hands, Roman numerals and a seconds display with three arms that he had worked on there. The shape of the case was his own and became the mark of the brand. The first dials have a hobnail pattern, later ones upright stripes. Some later watches have a plain closed back instead of the second dial. Bulgari bought the firm in 2000. The Louis Vuitton watch workshop revived the name in 2023 with a tourbillon in the same shape, made in 20 pieces.",
+ "story": "Daniel Roth worked at Audemars Piguet and then spent about 14 years helping to bring Breguet back to life. In 1989 he went on under his own name, and this tourbillon was his first model. Much of it speaks the language of Breguet: fine engraving, blue hands, Roman numerals and a seconds display with three arms that he had worked on there. The shape of the case was his own and became the mark of the brand. The first dials have a hobnail pattern, later ones upright stripes. Bulgari bought the firm in 2000. The Louis Vuitton watch workshop revived the name in 2023 with a tourbillon in the same shape, made in 20 pieces.",
+ "note": "The drawing shows an early yellow gold watch of about 1990, with a hobnail pattern on the dial. It is wound by hand and has a tourbillon, on a base by Lemania. Some later watches have a closed back instead of a second dial.",
  "lookalikes": [
   {
    "id": 130,
@@ -208,7 +250,9 @@
   "Breguet 3350 Tourbillon"
  ],
  "price": {
-  "range": "about €195,000 to €275,000",
+  "low": 195000,
+  "high": 275000,
+  "state": "used",
   "covers": "Pre-owned. Phillips sold a yellow gold C187 from 1991 for 254,000 Swiss francs in November 2026, about €275,000, far above its estimate of about €65,000 to €130,000. Hairspring listed an early one at 219,000 US dollars, about €195,000. A white gold one brought 241,300 Swiss francs at Phillips in May 2026. A yellow gold one with a plain closed back brought only £71,000 in 2022.",
   "estimate": true,
   "date": "2026-12",

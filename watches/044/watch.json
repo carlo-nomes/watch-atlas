@@ -12,6 +12,10 @@
   "what": "CD-401, metal",
   "when": "from 1984"
  },
+ "real": {
+  "label": "ref. CD-401",
+  "source": 6
+ },
  "summary": "An almost rectangular metal watch with rounded corners. Three black panels sit on the shiny front: a pill shape with four keys, a screen, and a keypad with twelve silver oval keys. Four small buttons stick out on each side. The band is metal.",
  "identify": [
   "Twelve oval keys below the screen and four more in a pill-shaped panel above it.",
@@ -36,6 +40,37 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "No crown. Four small round metal buttons stick out on each side, in two pairs.",
+   "at": [
+    24,
+    120
+   ]
+  },
+  {
+   "name": "Keypad",
+   "of": "Crown and buttons",
+   "text": "Twelve silver oval keys in three rows below the screen: 7 8 9 0, 4 5 6 point, 1 2 3 plus. The sign is left of each key.",
+   "at": [
+    60,
+    163
+   ]
+  },
+  {
+   "name": "Memory keys",
+   "of": "Crown and buttons",
+   "text": "Four silver oval keys in a pill-shaped black panel above the screen: MC, MR, M- and M+. Green REV and FWD below them are for stepping through the stored data.",
+   "at": [
+    90,
+    79
+   ]
+  },
+  {
    "name": "Ring",
    "text": "No separate ring. The shiny metal frame forms the front.",
    "at": null
@@ -55,6 +90,7 @@
   },
   {
    "name": "Digital screen",
+   "of": "Dial",
    "text": "Grey-green with dark figures. The top row shows weekday and date. The bottom row shows hours, minutes and smaller seconds.",
    "at": [
     85,
@@ -70,20 +106,9 @@
    ]
   },
   {
-   "name": "Keypad",
-   "text": "Twelve silver oval keys in three rows below the screen: 7 8 9 0, 4 5 6 point, 1 2 3 plus. The sign is left of each key.",
-   "at": [
-    60,
-    163
-   ]
-  },
-  {
-   "name": "Memory keys",
-   "text": "Four silver oval keys in a pill-shaped black panel above the screen: MC, MR, M- and M+. Green REV and FWD below them are for stepping through the stored data.",
-   "at": [
-    90,
-    79
-   ]
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -120,14 +145,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "No crown. Four small round metal buttons stick out on each side, in two pairs.",
-   "at": [
-    24,
-    120
-   ]
   },
   {
    "name": "Band",
@@ -203,6 +220,7 @@
   }
  },
  "story": "Casio had already put a calculator on the wrist with the C-80. It went a step further with the first Databank watches, the plastic CD-40 and the metal CD-401. Casio dates them to 1984, other sources to 1983. Besides the time, an alarm, a stopwatch and a calculator, they could store names and phone numbers. A seller of early models calls it a note pad on your wrist. It was not the first watch with a memory, because Pulsar had shown one in 1982. But the Databank grew into a long family. Later models added a schedule and world time, phone dialling, touch screens and voice recording. Smartphones took over these jobs, and today a Databank is mostly worn for its looks. Casio still sold a few models in 2020, and collectors value the old ones.",
+ "note": "The drawing shows the metal CD-401 of 1984. It runs on a battery with a digital quartz movement. The CD-40 was the plastic version.",
  "lookalikes": [
   {
    "id": 99,
@@ -218,7 +236,9 @@
   }
  ],
  "price": {
-  "range": "€200–330",
+  "low": 200,
+  "high": 330,
+  "state": "used",
   "covers": "vintage CD-401, asking prices",
   "estimate": true,
   "date": "2026-12",

@@ -12,6 +12,10 @@
   "what": "calibre 3180",
   "when": "1960 to 1963"
  },
+ "real": {
+  "label": "ref. J14070",
+  "source": 3
+ },
  "summary": "A plain round dress watch of 35 mm in yellow gold-filled metal with a silver-white dial. Twelve raised gold bars mark the hours, and the one at 12 is twice as wide. The gold hands are long, sharp triangles, with a thin gold seconds hand from the centre. There is no date and no small dial. A small eight-pointed star sits above 6. The strap is brown leather.",
  "identify": [
   "Gold bars with grooves along their length, a double-width bar at 12, and long sharp gold hands on a plain silver-white dial.",
@@ -41,6 +45,14 @@
    "at": [
     59,
     68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A small round gold crown at 3 with fine ridges and a domed end. No guards and no buttons.",
+   "at": [
+    175,
+    140
    ]
   },
   {
@@ -77,6 +89,7 @@
   },
   {
    "name": "Star",
+   "of": "Lettering",
    "text": "A small dark eight-pointed star above 6. One dealer reads it as the mark of a dial with solid gold markers.",
    "at": [
     100,
@@ -132,14 +145,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "A small round gold crown at 3 with fine ridges and a domed end. No guards and no buttons.",
-   "at": [
-    175,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -216,6 +221,7 @@
   }
  },
  "story": "On 18 December 1960 Seiko put its best watch on sale in Japan under a new name, Grand Seiko. It was made by Suwa Seikosha. The hand-wound calibre 3180 has 25 jewels and a large balance wheel, and it was built to run between 12 seconds fast and 3 seconds slow per day. The maker tested the watches itself, to a standard meant to equal the top grade of the Swiss chronometer offices, and the dial carries the word Chronometer. The case is not solid gold but gold-filled, with a thick layer of 14 carat gold over base metal. A medallion with a lion is set into the back. The watch stayed on sale for about three years, and at most about 36,000 were made. Collectors simply call it the First.",
+ "note": "The drawing shows an early gold-filled example of about 1960 with a carved name on the dial, on a brown leather strap. It is wound by hand and runs on calibre 3180.",
  "lookalikes": [
   {
    "id": 116,
@@ -239,7 +245,9 @@
   }
  ],
  "price": {
-  "range": "€4,100–20,700",
+  "low": 4100,
+  "high": 20700,
+  "state": "auction",
   "covers": "gold-filled examples at auction: 37,500 Hong Kong dollars at Antiquorum in October 2018 for a worn one, and 19,050 Swiss francs at Phillips for a fine early one. Converted at the rate Phillips shows",
   "estimate": true,
   "date": "2026-12",

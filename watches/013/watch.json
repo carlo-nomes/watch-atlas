@@ -12,6 +12,10 @@
   "what": "40th anniversary edition",
   "when": "2009"
  },
+ "real": {
+  "label": "ref. CAW211A",
+  "source": 5
+ },
  "summary": "A large square steel stopwatch watch with bulging sides. The dial is blue with a round white minute scale, two square white small dials and bright red hands. The crown sits on the left side, opposite the two buttons. The strap is black leather with rows of holes.",
  "identify": [
   "Square case, blue dial, square white small dials and red hands.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Steel and square. The left and right sides bulge outward, and the top and bottom are almost straight. Short square lugs.",
+   "text": "Steel and square. The left and right sides bulge outward, and the top and bottom are almost straight.",
    "at": [
     29,
     175
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four short, square lugs.",
+   "at": [
+    46,
+    56
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown on the left at 9. Two flat, angled buttons on the right, near 2 and 4.",
+   "at": [
+    16,
+    140
    ]
   },
   {
@@ -108,14 +128,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "Two white squares with rounded corners at 3 and 9. The left one counts to 30 minutes, the right one shows 60 seconds. Black hands.",
-   "at": [
-    66,
-    140
-   ]
-  },
-  {
    "name": "Date",
    "text": "White window at 6 in a square steel frame.",
    "at": [
@@ -124,10 +136,10 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ridged crown on the left at 9. Two flat, angled buttons on the right, near 2 and 4.",
+   "name": "Small dials",
+   "text": "Two white squares with rounded corners at 3 and 9. The left one counts to 30 minutes, the right one shows 60 seconds. Black hands.",
    "at": [
-    16,
+    66,
     140
    ]
   },
@@ -210,6 +222,7 @@
   }
  },
  "story": "Heuer showed the Monaco in 1969 in Geneva and New York and named it after the Monaco Grand Prix. It carried the Calibre 11, one of the first self-winding stopwatch movements. Several makers claim to have been first with such a movement, but the Monaco is usually named as the first square, water-resistant chronograph. The crown on the left was its odd mark. In 1971 Steve McQueen wore a Monaco in the racing film Le Mans, and that is how most people know it. Heuer stopped making the watch in the mid-1970s. TAG Heuer brought it back in 1998, and in 2009 it made this 40th anniversary edition of 1,000 pieces, again with a Calibre 11 and the crown on the left.",
+ "note": "The drawing shows the 40th anniversary edition of 2009 in steel with a blue dial. It is automatic and runs on Calibre 11.",
  "lookalikes": [
   {
    "id": 42,
@@ -225,7 +238,9 @@
   }
  ],
  "price": {
-  "range": "€4,000–9,000",
+  "low": 4000,
+  "high": 9000,
+  "state": "both",
   "covers": "pre-owned to new",
   "estimate": true,
   "date": "2026-12",

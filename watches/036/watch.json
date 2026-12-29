@@ -12,6 +12,10 @@
   "what": "7009 type",
   "when": "late 1970s to 1980s"
  },
+ "real": {
+  "label": "the 7009 series",
+  "source": 4
+ },
  "summary": "A plain steel everyday watch with a silver-white dial and dark bar markers. The weekday and the date sit side by side in one steel frame at 3. The small crown is half sunk into the case near 4. In the photo it is on a bright blue suede strap.",
  "identify": [
   "Weekday and date in one frame at 3, with a small half-hidden crown at 4.",
@@ -33,6 +37,22 @@
    "at": [
     155,
     95
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four wide lugs with rounded corners. They continue the curve of the case sides.",
+   "at": [
+    55,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "One small ridged crown at 4, partly sunk into the case. No buttons.",
+   "at": [
+    173,
+    170
    ]
   },
   {
@@ -118,14 +138,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One small ridged crown at 4, partly sunk into the case. No buttons.",
-   "at": [
-    173,
-    170
-   ]
-  },
-  {
    "name": "Band",
    "text": "Bright blue suede with blue side stitching. It is not the original band. The Seiko 5 was designed to be worn on a metal band.",
    "at": [
@@ -197,6 +209,7 @@
   }
  },
  "story": "Seiko launched the Sportsmatic 5 in 1963. According to the maker, the 5 stands for five features: self-winding, water resistance, the weekday and date together in one window at 3, a crown tucked away at 4 that is not needed for winding, and a sturdy design on a metal band. A simple winding system with few parts kept the cost low, and a tough mainspring and shock protection made it last. The Seiko museum says the watch made self-winding popular around the world. The same recipe was used for decades in countless versions, such as the plain 7009 type drawn here. A typical Seiko 5 still costs well under 500 dollars, which is why many people start with one. Seiko relaunched the line in 2019.",
+ "note": "The drawing shows a plain steel model of the late 1970s to 1980s with a silver-white dial. It is automatic and runs on calibre 7009A.",
  "lookalikes": [
   {
    "id": 17,
@@ -216,7 +229,9 @@
   }
  ],
  "price": {
-  "range": "€100–400",
+  "low": 100,
+  "high": 400,
+  "state": "both",
   "covers": "new and vintage",
   "estimate": false,
   "date": "2026-12",

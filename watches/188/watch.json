@@ -14,6 +14,10 @@
   "what": "Superman 53 00 16, blue dial",
   "when": ""
  },
+ "real": {
+  "label": "number 53 00 16",
+  "source": 1
+ },
  "summary": "A steel dive watch of 38.5 mm with a black turning ring and a brushed blue dial. A small steel frame reaches from the crown over the ring. When the crown is screwed down, the frame clamps the ring, so it cannot turn by accident. Large pointed guards stand around the crown. The dial has cream dots, bars at 6 and 9 and a long triangle at 12. The minute hand ends in a broad arrowhead. The date stands in a pale frame at 3.",
  "identify": [
   "A square steel bracket with a window, lying over the black ring beside the crown. It locks the ring.",
@@ -40,7 +44,13 @@
    "at": null
   },
   {
-   "name": "Crown guards",
+   "name": "Crown and buttons",
+   "text": "A large ribbed steel crown at 3 without a clear emblem.",
+   "at": null
+  },
+  {
+   "name": "Crown guard",
+   "of": "Crown and buttons",
    "text": "The right side of the case runs out into two pointed guards, above and below the crown, so the case is wider there.",
    "at": null
   },
@@ -50,17 +60,20 @@
    "at": null
   },
   {
-   "name": "Ring scale",
+   "name": "Dive scale",
+   "of": "Ring",
    "text": "Pale numerals 10, 20, 30, 40 and 50 with their feet towards the centre, thick bars at the five-minute places between them and thin lines for the other minutes.",
    "at": null
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "A small cream shield-shaped mark at zero, now at 12.",
    "at": null
   },
   {
    "name": "Ring lock",
+   "of": "Ring",
    "text": "A square steel frame that starts at the crown and lies over the ring at 3. Through its window you see a piece of the scale.",
    "at": null
   },
@@ -75,8 +88,8 @@
    "at": null
   },
   {
-   "name": "Hour markers",
-   "text": "Cream paint: a long triangle at 12 that points to the centre, round dots, and upright and flat bars at 6 and 9. No marker at 3.",
+   "name": "Lettering",
+   "text": "A Y-shaped emblem and the maker name under 12, drawn as shapes, then SUPERMAN in small capitals. 990 FEET and AUTOMATIC stand above 6.",
    "at": null
   },
   {
@@ -85,8 +98,8 @@
    "at": null
   },
   {
-   "name": "Lettering",
-   "text": "A Y-shaped emblem and the maker name under 12, drawn as shapes, then SUPERMAN in small capitals. 990 FEET and AUTOMATIC stand above 6.",
+   "name": "Hour markers",
+   "text": "Cream paint: a long triangle at 12 that points to the centre, round dots, and upright and flat bars at 6 and 9. No marker at 3.",
    "at": null
   },
   {
@@ -110,13 +123,18 @@
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A large ribbed steel crown at 3 without a clear emblem.",
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Strap",
-   "text": "Dark blue leather with a fine crossed grain and blue stitching, 19 mm wide, straight at the case.",
+   "name": "Band",
+   "text": "Dark blue leather with a fine crossed grain and blue stitching, 19 mm wide.",
+   "at": null
+  },
+  {
+   "name": "Join",
+   "text": "The strap ends straight at the case.",
    "at": null
   }
  ],
@@ -191,6 +209,7 @@
   }
  },
  "story": "Henry Louis Belmont founded Yema in 1948. Most sources date the Superman to 1963. Many dive watches of that time had a ring that could slip when a diver knocked it. Yema fitted a small steel frame around the crown. Screw the crown down and the frame grips the ring. Unscrew it and the ring is free. Yema dates the patent for this lock to 1967. The drawback is that you must set the time of your dive before you enter the water. Some watches carry the name LeJour on the dial. The French Air Force chose the Superman for its crews; Yema says this was in the 1970s. The brand brought the watch back in 2018, lock included.",
+ "note": "The drawing shows a steel watch of about the 1970s with a blue dial and a black ring, on a blue leather strap. It is automatic.",
  "lookalikes": [
   {
    "id": 176,
@@ -224,7 +243,9 @@
   "Yema Sous Marine"
  ],
  "price": {
-  "range": "about €500 to €2,500",
+  "low": 500,
+  "high": 2500,
+  "state": "used",
   "covers": "Pre-owned. The low end is an asking price of €500 for a blue 24.11.17 with a cracked glass and a stuck ring. The high end is old: in 2017 Fratello gave 1,500 to 2,500 US dollars for a good one, taken as roughly the same in euros. No sale price for the drawn version was found.",
   "estimate": true,
   "date": "2026-12",

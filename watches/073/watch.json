@@ -12,6 +12,10 @@
   "what": "ref. 5650G",
   "when": "2017"
  },
+ "real": {
+  "label": "ref. 5650G",
+  "source": 3
+ },
  "summary": "A sporty white gold watch with a softly rounded eight-sided shape. The dark blue dial has large white numerals and an opening on the left that shows moving parts. A ring of dates sits at the bottom. The dark blue strap has three columns of raised blocks in the middle.",
  "identify": [
   "Softly rounded eight-sided ring and case, with a strap of raised blocks in three columns",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "Ribbed crown at 3 in a low guard. Two long flat pushers on the left set local time forward or back.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Wide, smooth and brushed, in the same soft octagon shape. No numbers and no screws.",
    "at": [
@@ -66,18 +78,11 @@
   },
   {
    "name": "Open dial",
+   "of": "Dial",
    "text": "A gap from 8 to 10 shows grey metal parts, two thin blue springs and four screws. It curves around the 9.",
    "at": [
     55,
     125
-   ]
-  },
-  {
-   "name": "Minute track",
-   "text": "White lines around the edge, following the octagon. They stop at the opening.",
-   "at": [
-    112,
-    192
    ]
   },
   {
@@ -86,6 +91,14 @@
    "at": [
     100,
     117
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "White lines around the edge, following the octagon. They stop at the opening.",
+   "at": [
+    112,
+    192
    ]
   },
   {
@@ -121,11 +134,11 @@
    ]
   },
   {
-   "name": "Second time display",
-   "text": "A small white square by the 3 marks day at home. The local square is dark in the photo and is not drawn.",
+   "name": "Date",
+   "text": "Shown by a short white hand on the ring at 6, here at 25. There is no window.",
    "at": [
-    129,
-    148
+    92,
+    166
    ]
   },
   {
@@ -137,27 +150,28 @@
    ]
   },
   {
-   "name": "Date",
-   "text": "Shown by a short white hand on the ring at 6, here at 25. There is no window.",
+   "name": "Second time display",
+   "of": "Small dials",
+   "text": "A small white square by the 3 marks day at home. The local square is dark in the photo and is not drawn.",
    "at": [
-    92,
-    166
+    129,
+    148
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "Ribbed crown at 3 in a low guard. Two long flat pushers on the left set local time forward or back.",
-   "at": [
-    181,
-    140
-   ]
-  },
-  {
-   "name": "Band and join",
-   "text": "Dark blue rubber-like strap with raised blocks in three columns in the middle and plain sides. It fits right up against the case between the lugs.",
+   "name": "Band",
+   "text": "Dark blue rubber-like strap with raised blocks in three columns in the middle and plain sides.",
    "at": [
     100,
     235
+   ]
+  },
+  {
+   "name": "Join",
+   "text": "The strap fits right up against the case between the lugs.",
+   "at": [
+    100,
+    64
    ]
   }
  ],
@@ -222,6 +236,7 @@
   }
  },
  "story": "Patek Philippe launched the Aquanaut in 1997 with the steel ref. 5060A. According to Sotheby’s it followed the success of the Nautilus but was meant for a younger public, with a more casual look, an embossed dial and a composite strap that the maker calls tropical. A larger model, ref. 5167A, came for the tenth birthday in 2007, and a version with two time zones followed. The watch drawn here is the Advanced Research ref. 5650G from 2017, limited to 500 pieces in white gold. It was a test bed for two ideas. The balance spring got a new shape for better accuracy. The part that sets the second time zone became one flexible piece of steel, which cut the mechanism from 37 parts to 12. Patek left the dial open on the left to show it.",
+ "note": "The drawing shows the white gold version of 2017 with two time zones. It is automatic and runs on calibre 324 S C FUS.",
  "lookalikes": [
   {
    "id": 5,
@@ -241,7 +256,9 @@
   }
  ],
  "price": {
-  "range": "€400,000–640,000",
+  "low": 400000,
+  "high": 640000,
+  "state": "used",
   "covers": "pre-owned ref. 5650G: a market estimate from December 2026 and an auction result from May 2026; converted from dollars and Hong Kong dollars",
   "estimate": false,
   "date": "2026-12",

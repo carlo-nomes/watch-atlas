@@ -12,6 +12,10 @@
   "what": "yellow gold, black dial",
   "when": "1960s to 1970s type"
  },
+ "real": {
+  "label": "the 1960s to 1970s type",
+  "source": 4
+ },
  "summary": "A thin round gold watch with a completely black dial. The only mark is one round gold dot at 12, meant to stand for the sun at noon. Two straight gold hands show the time, and a plain black strap keeps the look simple.",
  "identify": [
   "Glance: a black dial with one dot at 12 and nothing else.",
@@ -36,6 +40,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four simple straight gold bars.",
+   "at": [
+    57,
+    65
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Small gold crown at 3. No pushers. Its size is an estimate.",
+   "at": [
+    176,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "Thin, flat and smooth gold rim. No scale.",
    "at": [
@@ -50,11 +70,21 @@
   },
   {
    "name": "Dial",
-   "text": "Plain deep black, with no minute lines and no numbers.",
+   "text": "Plain deep black, with no numbers.",
    "at": [
     100,
     180
    ]
+  },
+  {
+   "name": "Lettering",
+   "text": "None drawn. Older dials have a small, faint gold name at the bottom edge, which is hardly visible.",
+   "at": null
+  },
+  {
+   "name": "Minute track",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Hour markers",
@@ -63,16 +93,12 @@
   },
   {
    "name": "Dot at 12",
+   "of": "Hour markers",
    "text": "One round gold dot close to the top edge, with a slightly hollow look.",
    "at": [
     100,
     87
    ]
-  },
-  {
-   "name": "Lettering",
-   "text": "None drawn. Older dials have a small, faint gold name at the bottom edge, which is hardly visible.",
-   "at": null
   },
   {
    "name": "Hour hand",
@@ -104,22 +130,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Small gold crown at 3. No pushers. Its size is an estimate.",
-   "at": [
-    176,
-    140
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Four simple straight gold bars.",
-   "at": [
-    57,
-    65
-   ]
   },
   {
    "name": "Band",
@@ -187,6 +197,7 @@
   }
  },
  "story": "The designer Nathan George Horwitt drew this dial in 1947: all black, no numbers, and one gold dot at 12. The idea comes from a sundial, and according to WatchTime he said the dot stands for the sun at high noon. In 1959 or 1960, depending on the source, the Museum of Modern Art in New York took one of his watches into its collection, which gave the Museum Watch its name. Sources disagree on when Movado began to make it. Wikipedia and WatchTime say 1948. A detailed study by Fratello says Movado USA started in 1962 and paid Horwitt a share of the sales until 1971. Wikipedia adds that Movado settled with him in 1975 for 29,000 dollars. Movado still sells Museum watches today.",
+ "note": "The drawing shows a yellow gold watch of the 1960s to 1970s with the black dial. It is wound by hand.",
  "lookalikes": [
   {
    "id": 72,
@@ -210,7 +221,9 @@
   }
  ],
  "price": {
-  "range": "€300–1,000",
+  "low": 300,
+  "high": 1000,
+  "state": "new",
   "covers": "new Museum watches today, not a 1960s gold one",
   "estimate": true,
   "date": "2026-12",

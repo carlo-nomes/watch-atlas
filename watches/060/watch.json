@@ -12,6 +12,11 @@
   "what": "automatic, probably ref. E855",
   "when": "1960s"
  },
+ "real": {
+  "label": "ref. E855",
+  "source": 3,
+  "probably": true
+ },
  "summary": "A round steel dress watch with an alarm. The silver dial has a darker disc in the centre with a small black triangle that points to the alarm time. There are two equal crowns on the right, at 2 and 4. The strap is brown crocodile leather.",
  "identify": [
   "Two equal crowns on the right, at 2 and 4",
@@ -36,6 +41,22 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "Four slim curved lugs, narrow at the tips.",
+   "at": [
+    59,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Two equal ridged steel crowns at about 2 and 4. One is for the alarm, the other for the time. No buttons.",
+   "at": [
+    170,
+    105
+   ]
+  },
+  {
    "name": "Ring",
    "text": "None. A smooth steel rim surrounds the glass.",
    "at": null
@@ -50,7 +71,7 @@
   },
   {
    "name": "Dial",
-   "text": "Warm silver. At the top is a raised silver emblem with a wide and a narrow dark line of text below it. Three plain bars stand in for them.",
+   "text": "Warm silver.",
    "at": [
     138,
     177
@@ -58,10 +79,19 @@
   },
   {
    "name": "Alarm disc",
+   "of": "Dial",
    "text": "A slightly darker silver disc in the centre that turns. It carries an outlined black triangle that points outwards to the alarm time, here at 6.",
    "at": [
     100,
     166
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "At the top of the dial is a raised silver emblem with a wide and a narrow dark line of text below it. Three plain bars stand in for them.",
+   "at": [
+    100,
+    95
    ]
   },
   {
@@ -116,22 +146,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Two equal ridged steel crowns at about 2 and 4. One is for the alarm, the other for the time. No buttons.",
-   "at": [
-    170,
-    105
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Four slim curved lugs, narrow at the tips.",
-   "at": [
-    59,
-    66
-   ]
   },
   {
    "name": "Band",
@@ -210,7 +224,8 @@
    "src": 2
   }
  },
- "story": "The Memovox is a wristwatch with a mechanical alarm. Jaeger-LeCoultre showed it in 1950, or 1951 according to some sources, first under the name Wrist Alarm. It answered the Vulcain Cricket, which had come out a year earlier. Its hand-wound calibre 489 kept one spring for the time and another for the alarm, and that is why the watch has two crowns. The disc in the middle of the dial carries a small triangle. You turn the disc until the triangle points to the hour at which the alarm should ring. The watch drawn here is a later version from the 1960s, the E855, with automatic winding and a date. The Memovox has never left the catalogue and lives on in the Polaris line.",
+ "story": "The Memovox is a wristwatch with a mechanical alarm. Jaeger-LeCoultre showed it in 1950, or 1951 according to some sources, first under the name Wrist Alarm. It answered the Vulcain Cricket, which had come out a year earlier. Its hand-wound calibre 489 kept one spring for the time and another for the alarm, and that is why the watch has two crowns. The disc in the middle of the dial carries a small triangle. You turn the disc until the triangle points to the hour at which the alarm should ring. The Memovox has never left the catalogue and lives on in the Polaris line.",
+ "note": "The drawing shows a steel Memovox of the 1960s with a date. It is automatic, with a mechanical alarm, and runs on calibre K825.",
  "lookalikes": [
   {
    "id": 9,
@@ -230,7 +245,9 @@
   }
  ],
  "price": {
-  "range": "€2,000–6,000",
+  "low": 2000,
+  "high": 6000,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

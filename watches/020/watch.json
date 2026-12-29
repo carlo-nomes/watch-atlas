@@ -12,6 +12,10 @@
   "what": "ref. 2531.80",
   "when": "1990s to early 2000s"
  },
+ "real": {
+  "label": "ref. 2531.80",
+  "source": 3
+ },
  "summary": "A steel dive watch with a blue ring and a blue dial with a fine wave pattern. The edge of the ring is wavy, and the hands are open in the middle. A second small crown sticks out at 10. The steel bracelet has many narrow and wide columns.",
  "identify": [
   "Wave pattern on a blue dial, with open hands.",
@@ -29,7 +33,7 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Steel, with angular, twisted lugs that have a bright and a darker face.",
+   "text": "Steel, with curved sides that run out into the lugs.",
    "at": [
     51,
     206
@@ -37,10 +41,27 @@
   },
   {
    "name": "Helium valve",
+   "of": "Case",
    "text": "A small ridged crown at 10 that sticks out at an angle.",
    "at": [
     34,
     95
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four angular, twisted lugs with a bright and a darker face.",
+   "at": [
+    148,
+    68
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3 between two pointed guards. No stopwatch buttons.",
+   "at": [
+    185,
+    140
    ]
   },
   {
@@ -53,6 +74,7 @@
   },
   {
    "name": "Dive scale",
+   "of": "Ring",
    "text": "White 20, 30, 40 and 50 that turn with the ring. White lines for the first 15 minutes, then dots, and a bar every five or ten minutes.",
    "at": [
     44,
@@ -61,6 +83,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Silver triangle at 12, pointing down, with a round pale dot in it.",
    "at": [
     100,
@@ -77,10 +100,26 @@
   },
   {
    "name": "Dial",
-   "text": "Dark blue with thin wavy lines across it. Plain pale bars for the names: two below 12 and three above 6. The depth 300m/1000ft is under them.",
+   "text": "Dark blue with thin wavy lines across it.",
    "at": [
     122,
     150
+   ]
+  },
+  {
+   "name": "Lettering",
+   "text": "Plain pale bars stand in for the names: two below 12 and three above 6. The depth 300m/1000ft is under them.",
+   "at": [
+    100,
+    118
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Short white lines at the edge of the dial.",
+   "at": [
+    137,
+    177
    ]
   },
   {
@@ -127,14 +166,6 @@
    "name": "Small dials",
    "text": "None.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3 between two pointed guards. No stopwatch buttons.",
-   "at": [
-    185,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -220,6 +251,7 @@
   }
  },
  "story": "Omega launched the Seamaster Diver 300M in 1993. It was built as a professional dive watch, water-resistant to 300 metres, with a helium escape valve as a second crown at 10. Its look was its own: a ring with a scalloped edge, a blue dial with a wave pattern and hands with open centres. Its fame came from the cinema. The costume designer Lindy Hemming chose the Seamaster for James Bond in GoldenEye in 1995, where Pierce Brosnan wore the quartz version. From Tomorrow Never Dies in 1997 he wore this automatic one, the 2531.80. Bond has worn Seamasters in the later films too. The 25th anniversary model grew to 42 millimetres, with a ceramic ring and laser-cut waves, but it kept the open hands and the valve.",
+ "note": "The drawing shows the steel model of the 1990s and early 2000s with a blue wave dial. It is automatic and runs on calibre 1120. The newer model is 42 mm wide, with a ceramic ring.",
  "lookalikes": [
   {
    "id": 1,
@@ -247,7 +279,9 @@
   }
  ],
  "price": {
-  "range": "€2,200–6,500",
+  "low": 2200,
+  "high": 6500,
+  "state": "both",
   "covers": "1990s to new",
   "estimate": false,
   "date": "2026-12",

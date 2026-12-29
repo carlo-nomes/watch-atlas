@@ -14,6 +14,10 @@
   "what": "pink gold, number 16/25",
   "when": "2012"
  },
+ "real": {
+  "label": "number 16 of 25",
+  "source": 1
+ },
  "summary": "A square pink gold watch with stepped corners and no hands. Six round windows with thick polished rims stand in two rows of three. Large painted numbers show in them: the hours in blue at the two top corners, the minutes in black at the two bottom corners and the date in red down the middle. Smooth gold ribs in groups of three run up and down from a copper-brown centre panel, like pillars. The strap hangs from four separate rounded gold lugs. A flat gear wheel peeps out on the right as the crown.",
  "identify": [
   "Six round windows in two rows of three, each with one large number.",
@@ -36,46 +40,56 @@
   },
   {
    "name": "Front plates",
+   "of": "Case",
    "text": "Two flat plates, left and right, with fine upright brush lines. A thin polished edge runs around them.",
    "at": null
   },
   {
    "name": "Centre panel",
+   "of": "Case",
    "text": "A smooth copper-brown panel between the plates, with a rounded top and bottom. It carries all lettering.",
    "at": null
   },
   {
    "name": "Ribs",
+   "of": "Case",
    "text": "Three polished gold ribs side by side above the panel and three below. Each has a round outer end that reaches past the edge of the case, like a pillar.",
    "at": null
   },
   {
-   "name": "Windows",
-   "text": "Six equal round windows in two rows of three. Each is about a fifth as wide as the case, with a thick polished gold rim, a dark inner line and a deep copper-coloured cone behind the glass.",
+   "name": "Lugs",
+   "text": "Four separate gold pieces, one at each corner of the strap. Each is a tall rounded block with a raised polished centre. They can swivel.",
    "at": null
   },
   {
-   "name": "Glasses",
+   "name": "Crown and buttons",
+   "text": "A flat gear wheel with coarse teeth, lying level with the case. Only a small slice sticks out, at 3. It has one position for winding and three for setting.",
+   "at": null
+  },
+  {
+   "name": "Ring",
+   "text": "None. Each window has its own gold rim.",
+   "at": null
+  },
+  {
+   "name": "Glass",
    "text": "Each window has its own domed glass, which makes the number look larger. The numbers lie deep and can only be read from straight above.",
    "at": null
   },
   {
-   "name": "Hours",
-   "text": "Two large blue numbers on pale discs, in the upper left and the upper right window. In the photo they read 0 and 7.",
+   "name": "Dial",
+   "text": "None of the usual kind. The time and the date show as large numbers in six windows.",
    "at": null
   },
   {
-   "name": "Minutes",
-   "text": "Two large black numbers in the lower left and the lower right window. In the photo they read 1 and 6.",
+   "name": "Windows",
+   "of": "Dial",
+   "text": "Six equal round windows in two rows of three. Each is about a fifth as wide as the case, with a thick polished gold rim, a dark inner line and a deep copper-coloured cone behind the glass.",
    "at": null
   },
   {
-   "name": "Date",
-   "text": "Two large red numbers in the middle column, tens above and units below. In the photo they read 2 and 6.",
-   "at": null
-  },
-  {
-   "name": "Numerals",
+   "name": "Numbers",
+   "of": "Dial",
    "text": "Thick, rounded and slightly playful, all upright. Some, such as the 0 in the photo, have a thin pale line inside.",
    "at": null
   },
@@ -85,23 +99,48 @@
    "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Four separate gold pieces, one at each corner of the strap. Each is a tall rounded block with a raised polished centre. They can swivel.",
+   "name": "Minute track",
+   "text": "None.",
    "at": null
   },
   {
-   "name": "Crown",
-   "text": "A flat gear wheel with coarse teeth, lying level with the case. Only a small slice sticks out, at 3. It has one position for winding and three for setting.",
+   "name": "Hour markers",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Hour hand",
+   "text": "None. The hours are two large blue numbers on pale discs, in the upper left and the upper right window. In the photo they read 0 and 7.",
+   "at": null
+  },
+  {
+   "name": "Minute hand",
+   "text": "None. The minutes are two large black numbers in the lower left and the lower right window. In the photo they read 1 and 6.",
+   "at": null
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
+  },
+  {
+   "name": "Date",
+   "text": "Two large red numbers in the middle column, tens above and units below. In the photo they read 2 and 6.",
+   "at": null
+  },
+  {
+   "name": "Small dials",
+   "text": "None.",
    "at": null
   },
   {
    "name": "Band",
-   "text": "Black smooth leather with black stitching. The end is cut narrower, so that it fits between the lugs behind the gold ribs.",
+   "text": "Black smooth leather with black stitching.",
    "at": null
   },
   {
-   "name": "Hands",
-   "text": "None.",
+   "name": "Join",
+   "text": "The end of the strap is cut narrower, so that it fits between the lugs behind the gold ribs.",
    "at": null
   }
  ],
@@ -172,6 +211,7 @@
   }
  },
  "story": "Maximilian Büsser started the Opus series at Harry Winston: each watch was made with one independent watchmaker. The first two came from François-Paul Journe and Antoine Preziuso. For the third he asked Vianney Halter, whose Antiqua had impressed him. The result was shown in Basel in 2003. Ten discs with 47 numbers had to jump at the right moment, and there was trouble with the force this needs. Customers waited for years. Sotheby's says the first batch came in 2010, while the site SJX speaks of late 2011. The movement firm Renaud & Papi helped to solve the problems. In the last four seconds of each minute the watch counts down in one of its windows. According to Phillips, the swivelling lugs recall the pillars of the Harry Winston shop in New York.",
+ "note": "The drawing shows number 16 of 25 in pink gold, on a black leather strap. It is wound by hand. It was also made in platinum.",
  "lookalikes": [
   {
    "id": 70,
@@ -192,7 +232,9 @@
   "Harry Winston Opus 5"
  ],
  "price": {
-  "range": "about €73,000 to €146,000",
+  "low": 73000,
+  "high": 146000,
+  "state": "auction",
   "covers": "Estimate for the drawn pink gold watch at Phillips in 2023. It sold for CHF 95,250.",
   "estimate": true,
   "date": "2026-12",

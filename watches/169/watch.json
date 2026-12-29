@@ -13,6 +13,10 @@
   "what": "ref. A481, steel, Anniversary dial",
   "when": ""
  },
+ "real": {
+  "label": "ref. A481",
+  "source": 1
+ },
  "summary": "A small, simple steel dress watch of 34 mm. The pale silver dial carries all twelve numerals except 6 in raised rose gold. Slim gold hands shaped like leaves show the time. A round sunken dial with fine circles shows the seconds at 6. The steel ring is polished and stepped, and four long lugs taper to the strap. The glass back shows why collectors like it: a movement with straight, angular bridges.",
  "identify": [
   "Slim raised numerals in rose gold on a pale dial, with thin gold leaf hands.",
@@ -45,6 +49,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "A steel crown at 3 with wide ribs and an arrow emblem on its end. No pushers.",
+   "at": [
+    180.5,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A narrow, rounded, polished steel ring. A fine step separates it from the case.",
    "at": [
@@ -69,11 +81,11 @@
    ]
   },
   {
-   "name": "Numerals",
-   "text": "Eleven small raised numerals in rose gold: 1 to 5 and 7 to 12, all upright. They stand a little inside the minute strokes. There is no 6.",
+   "name": "Lettering",
+   "text": "The maker name in black script with a line under it, between the centre and 12. SWISS and MADE stand small at the lower edge, left and right of 6.",
    "at": [
-    151,
-    140
+    100,
+    110.5
    ]
   },
   {
@@ -85,11 +97,11 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "The maker name in black script with a line under it, between the centre and 12. SWISS and MADE stand small at the lower edge, left and right of 6.",
+   "name": "Hour markers",
+   "text": "Eleven small raised numerals in rose gold: 1 to 5 and 7 to 12, all upright. They stand a little inside the minute strokes. There is no 6.",
    "at": [
-    100,
-    110.5
+    151,
+    140
    ]
   },
   {
@@ -110,6 +122,7 @@
   },
   {
    "name": "Centre",
+   "of": "Minute hand",
    "text": "A round gold ring with a steel pin in the middle holds the hands.",
    "at": [
     100,
@@ -117,16 +130,8 @@
    ]
   },
   {
-   "name": "Small seconds",
-   "text": "A round dial at 6, slightly sunken, with fine circles like a record. Twelve black strokes mark it, and those at 12, 3, 6 and 9 are thicker. It is about a third as wide as the main dial.",
-   "at": [
-    89,
-    176
-   ]
-  },
-  {
    "name": "Seconds hand",
-   "text": "A short thin gold needle with a round base.",
+   "text": "None from the centre. A short thin gold needle with a round base runs in the dial at 6.",
    "at": [
     112,
     170
@@ -138,11 +143,11 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "A steel crown at 3 with wide ribs and an arrow emblem on its end. No pushers.",
+   "name": "Small dials",
+   "text": "One, for the seconds. It is a round dial at 6, slightly sunken, with fine circles like a record. Twelve black strokes mark it, and those at 12, 3, 6 and 9 are thicker. It is about a third as wide as the main dial.",
    "at": [
-    180.5,
-    140
+    89,
+    176
    ]
   },
   {
@@ -229,6 +234,7 @@
   }
  },
  "story": "In 1943 André Frey, whose family owned Minerva in Villeret, designed a new hand-wound movement. He used the golden ratio, a fixed proportion of about 1 to 1.618, to place its parts. The edges of the bridges are straight and meet at angles of 45 or 90 degrees. The watch with this calibre 48 was named after the Greek thinker Pythagoras. Minerva was a small firm that also made stopwatches. It made only about a thousand wristwatches a year. The movement was still in use more than fifty years later, in steel watches such as this A481. The Frey family sold the firm in 2000 to an Italian investor. Since 2006 it has belonged to the Richemont group, where it works for Montblanc.",
+ "note": "The drawing shows a 34 mm steel watch with a silver-white Anniversary dial, on a light brown ostrich strap. It is wound by hand and runs on calibre 48. Others have Roman, black pilot or salmon dials.",
  "lookalikes": [
   {
    "id": 71,
@@ -257,7 +263,9 @@
   "Minerva Pythagore 38 mm and 40 mm, around 2000"
  ],
  "price": {
-  "range": "about €2,000 to €5,000",
+  "low": 2000,
+  "high": 5000,
+  "state": "used",
   "covers": "Asking prices for pre-owned steel A481 watches. Salmon dials were offered at €5,000 in 2022 and €4,000 in 2026, one with Roman numerals at €2,000 in 2015 and a black one at 2,350 pounds. Phillips estimated one lower, at €860 to €1,700, in 2020. The drawn watch is sold and has no price.",
   "estimate": true,
   "link": "https://www.watchprosite.com/page-c.collection.detail/minerva-a481-ar-a481-ar/ti-1561246/",

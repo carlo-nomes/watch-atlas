@@ -15,6 +15,10 @@
   "what": "the silver 1913 watch",
   "when": "1913"
  },
+ "real": {
+  "label": "the silver watch of 1913",
+  "source": 3
+ },
  "summary": "A small round silver watch of about 30 mm with a white enamel dial. Broad, slanted black numerals run from 1 to 11, and the 12 is red. The seconds have their own small dial at 6, which takes the place of the 6. The hands are thin and blue. A large onion-shaped crown sits at 3. Two wire loops hang from small tubes at the top and the bottom of the case and hold a narrow tan suede strap. There is no date.",
  "identify": [
   "A red 12 above ten broad, slanted black numerals on a white enamel dial. There is no 6.",
@@ -39,19 +43,34 @@
    ]
   },
   {
+   "name": "Hinge",
+   "of": "Case",
+   "text": "Two small tabs stick out on the left side of the case, above and below 9. The back opens on a hinge there. A thin lip at the lower right, between 4 and 5, gives a thumb something to push.",
+   "at": [
+    37,
+    119
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "None. A wire loop at the top and one at the bottom hold the strap.",
+   "at": null
+  },
+  {
    "name": "Wire loops",
-   "text": "In place of lugs, a square loop of silver wire hangs at the top and at the bottom. Each loop swings in a small tube fixed to the case edge and is almost two fifths as wide as the case. Later examples have shorter loops that are fixed to the case.",
+   "of": "Lugs",
+   "text": "A square loop of silver wire hangs at the top and at the bottom. Each loop swings in a small tube fixed to the case edge and is almost two fifths as wide as the case. Later examples have shorter loops that are fixed to the case.",
    "at": [
     76,
     60
    ]
   },
   {
-   "name": "Hinge",
-   "text": "Two small tabs stick out on the left side of the case, above and below 9. The back opens on a hinge there. A thin lip at the lower right, between 4 and 5, gives a thumb something to push.",
+   "name": "Crown and buttons",
+   "text": "One large onion-shaped crown at 3 on a short neck, with curved flutes. It is more than a third as tall as the case is wide. No guards and no buttons.",
    "at": [
-    37,
-    119
+    175,
+    140
    ]
   },
   {
@@ -103,14 +122,6 @@
    ]
   },
   {
-   "name": "Small dial",
-   "text": "The seconds dial at 6 is about a quarter as wide as the case and lies a little lower than the main dial. It has a fine railway track at its edge and the numbers 10, 20, 30, 40, 50 and 60. Its thin blue hand has a short tail.",
-   "at": [
-    100,
-    172
-   ]
-  },
-  {
    "name": "Hour hand",
    "text": "Thin blue steel, with a small pear-shaped swelling a little past the middle and a needle tip beyond it.",
    "at": [
@@ -127,7 +138,13 @@
    ]
   },
   {
+   "name": "Seconds hand",
+   "text": "None from the centre. A small one runs in the dial at 6.",
+   "at": null
+  },
+  {
    "name": "Centre cap",
+   "of": "Seconds hand",
    "text": "A round blue hub with a small brass-coloured dot in the middle.",
    "at": [
     100,
@@ -140,11 +157,20 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "One large onion-shaped crown at 3 on a short neck, with curved flutes. It is more than a third as tall as the case is wide. No guards and no buttons.",
+   "name": "Small dials",
+   "text": "One, at 6.",
    "at": [
-    175,
-    140
+    114,
+    171
+   ]
+  },
+  {
+   "name": "Small dial at 6",
+   "of": "Small dials",
+   "text": "The seconds dial at 6 is about a quarter as wide as the case and lies a little lower than the main dial. It has a fine railway track at its edge and the numbers 10, 20, 30, 40, 50 and 60. Its thin blue hand has a short tail.",
+   "at": [
+    100,
+    172
    ]
   },
   {
@@ -221,6 +247,7 @@
   }
  },
  "story": "Kintaro Hattori, the founder of Seikosha in Tokyo, expected the wristwatch to overtake the pocket watch. His factory built a small 12 ligne movement, probably after a Swiss design, and put it in a silver case with wire loops for a strap. Seiko dates this watch to 1913 and calls it the first wristwatch made in Japan. It relied on imported parts, so the factory finished only 30 to 50 pieces a day. The dial is white enamel. The work on such small parts pushed the factory to improve its design methods and its machine tools. In 2014 the Japan Society of Mechanical Engineers named the watch a Mechanical Engineering Heritage. One historian of the brand reads old catalogues differently and places the wrist version in 1915.",
+ "note": "The drawing shows the silver watch of 1913 with a red 12, on a narrow tan suede strap. It is wound by hand and has 7 jewels.",
  "lookalikes": [
   {
    "id": 37,
@@ -237,7 +264,9 @@
   "First Seiko-branded watch (1924)"
  ],
  "price": {
-  "range": "About €1,450",
+  "low": 1450,
+  "high": 1450,
+  "state": "auction",
   "covers": "one silver example of the later type with fixed loops, sold for 250,000 yen at a Japanese online auction in July 2026. Converted at the ECB rate of 24 December 2026, 173.21 yen per euro. Sales are rare, so this is one data point.",
   "estimate": true,
   "date": "2026-12",

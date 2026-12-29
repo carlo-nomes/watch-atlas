@@ -13,6 +13,10 @@
   "what": "ref. AR4.810, steel, white dial",
   "when": "about 2010"
  },
+ "real": {
+  "label": "ref. AR4.810",
+  "source": 1
+ },
  "summary": "A round steel watch that is different at the top and at the bottom. Above the case stands a rounded steel loop, shaped like the top of a stirrup, and the strap is folded around it. Below, the strap comes straight out from under the case. The white dial has twelve black numerals that lean to the right, as if blown by the wind. They run around a circle of small dots. Two slim blue hands and a small framed date at 6 finish it. The strap is brown leather.",
  "identify": [
   "A steel loop like a stirrup above the case, and nothing like it below.",
@@ -37,15 +41,16 @@
    ]
   },
   {
-   "name": "Ring",
-   "text": "A smooth rounded steel ring, polished. Its inner edge drops in a thin step to the dial.",
+   "name": "Lugs",
+   "text": "None. At the top a steel loop holds the strap. At 6 the strap leaves from under the edge of the case.",
    "at": [
-    165,
-    115
+    67,
+    205
    ]
   },
   {
    "name": "Loop",
+   "of": "Lugs",
    "text": "A rounded steel bar rises near 10 and near 2, bends inwards and disappears into the fold of the strap. It looks like the top of a stirrup and stands only a little above the case.",
    "at": [
     52,
@@ -53,11 +58,19 @@
    ]
   },
   {
-   "name": "Lower side",
-   "text": "There are no lugs at 6. The strap leaves from under the edge of the case.",
+   "name": "Crown and buttons",
+   "text": "A small steel crown at 3 with fine ridges and a smooth domed end. No pushers.",
    "at": [
-    67,
-    205
+    176,
+    140
+   ]
+  },
+  {
+   "name": "Ring",
+   "text": "A smooth rounded steel ring, polished. Its inner edge drops in a thin step to the dial.",
+   "at": [
+    165,
+    115
    ]
   },
   {
@@ -77,27 +90,27 @@
    ]
   },
   {
-   "name": "Numerals",
-   "text": "Twelve black Arabic numerals in a slanting script with thick and thin strokes. They follow the circle with their feet to the centre, so 5 and 7 stand almost upside down. Only the 6 stands upright.",
+   "name": "Lettering",
+   "text": "A black bar in the upper half stands for the maker name, which is in capitals on the watch. PARIS stands below it. AUTOMATIC stands in thin script above the date. SWISS MADE is tiny at the lower edge.",
    "at": [
-    53,
-    117
+    100,
+    112.3
    ]
   },
   {
-   "name": "Dotted circle",
-   "text": "Sixty small black dots just inside the numerals. The dot at each hour is larger.",
+   "name": "Minute track",
+   "text": "A dotted circle: sixty small black dots just inside the numerals. The dot at each hour is larger.",
    "at": [
     59.5,
     155.5
    ]
   },
   {
-   "name": "Lettering",
-   "text": "The maker name stands in capitals in the upper half, in a straight line, with PARIS below it. AUTOMATIC stands in thin script above the date. The name becomes a bar in a drawing. SWISS MADE is tiny at the lower edge.",
+   "name": "Hour markers",
+   "text": "Twelve black Arabic numerals in a slanting script with thick and thin strokes. They follow the circle with their feet to the centre, so 5 and 7 stand almost upside down. Only the 6 stands upright.",
    "at": [
-    100,
-    112.3
+    53,
+    117
    ]
   },
   {
@@ -117,17 +130,18 @@
    ]
   },
   {
-   "name": "Seconds hand",
-   "text": "None.",
-   "at": null
-  },
-  {
    "name": "Hub",
+   "of": "Minute hand",
    "text": "A round blue disc with a small pale centre where the hands meet.",
    "at": [
     100,
     140
    ]
+  },
+  {
+   "name": "Seconds hand",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Date",
@@ -138,12 +152,9 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A small steel crown at 3 with fine ridges and a smooth domed end. No pushers.",
-   "at": [
-    176,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -154,7 +165,7 @@
    ]
   },
   {
-   "name": "Upper join",
+   "name": "Join",
    "text": "The upper part of the strap is folded over the steel bar, so a straight leather edge shows just above the case, between the two arms of the loop.",
    "at": [
     100,
@@ -217,7 +228,8 @@
    "src": 1
   }
  },
- "story": "Hermès started in 1837 as a maker of harness for horses. When it set up its own watch company in Biel in 1978, the first watch looked back to that trade. The designer Henri d'Origny gave a plain round case lugs that do not match. The upper part is a loop like a stirrup, and the lower part almost disappears. He drew the numerals so that they lean forward like a horse at a gallop. The first Arceau had a gold-plated case with a steel loop. Since then the shape has carried many other ideas: a stopwatch, a moon display, a watch with 24 time zones. For its 40th birthday it returned to basics as the Arceau 78, with a dark grey dial. The version here is the large automatic one with a white dial.",
+ "story": "Hermès started in 1837 as a maker of harness for horses. When it set up its own watch company in Biel in 1978, the first watch looked back to that trade. The designer Henri d'Origny gave a plain round case lugs that do not match. The upper part is a loop like a stirrup, and the lower part almost disappears. He drew the numerals so that they lean forward like a horse at a gallop. The first Arceau had a gold-plated case with a steel loop. Since then the shape has carried many other ideas: a stopwatch, a moon display, a watch with 24 time zones. For its 40th birthday it returned to basics as the Arceau 78, with a dark grey dial.",
+ "note": "The drawing shows the large automatic model of about 2010 in steel with a white dial, on a brown leather strap. It runs on the ETA 2892-A2, for about 42 hours.",
  "lookalikes": [
   {
    "id": 65,
@@ -242,7 +254,9 @@
   "Hermès Arceau Le Temps Suspendu"
  ],
  "price": {
-  "range": "about €1,900 to €2,600",
+  "low": 1900,
+  "high": 2600,
+  "state": "used",
   "covers": "Pre-owned AR4.810 in steel. WatchSpare asks 1,850 Swiss francs for one with a white dial, and Royal Jewelers sold one with a grey dial that was priced at 2,900 US dollars. Converted roughly.",
   "link": "https://en.watch-spare.com/hermes-arceau-41mm-automatic-ref-ar4-810.html",
   "estimate": true,

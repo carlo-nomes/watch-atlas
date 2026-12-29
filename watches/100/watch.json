@@ -12,6 +12,10 @@
   "what": "later round model",
   "when": "year not known"
  },
+ "real": {
+  "label": "the later round model",
+  "source": 2
+ },
  "summary": "A small, simple round watch with a shiny silver-coloured case and thin straight lugs. The white dial has black numbers 1 to 12. On the real watch a cartoon mouse stands on the dial and its two gloved arms are the hands. The drawing leaves the figure out and shows plain black hands.",
  "identify": [
   "The gloved hands tell the time. The real dial also has the figure.",
@@ -29,10 +33,26 @@
  "parts": [
   {
    "name": "Case",
-   "text": "Round and small, silver-coloured metal with a rounded rim. Four long, thin, nearly straight lugs stand apart from it.",
+   "text": "Round and small, silver-coloured metal with a rounded rim.",
    "at": [
     55,
     65
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Four long, thin, nearly straight lugs that stand apart from the case.",
+   "at": [
+    145,
+    62
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Ridged crown at 3. No pushers.",
+   "at": [
+    177,
+    140
    ]
   },
   {
@@ -73,17 +93,18 @@
    ]
   },
   {
-   "name": "Arabic numerals",
+   "name": "Hour markers",
+   "text": "No bars. The numbers do the work.",
+   "at": null
+  },
+  {
+   "name": "Hour numerals",
+   "of": "Hour markers",
    "text": "All of 1 to 12, black, upright, with small serifs.",
    "at": [
     100,
     98
    ]
-  },
-  {
-   "name": "Hour markers",
-   "text": "No bars. The numbers do the work.",
-   "at": null
   },
   {
    "name": "Hour hand",
@@ -115,14 +136,6 @@
    "name": "Small dials",
    "text": "None here. The first model of 1933 had a small seconds dial at 6.",
    "at": null
-  },
-  {
-   "name": "Crown and buttons",
-   "text": "Ridged crown at 3. No pushers.",
-   "at": [
-    177,
-    140
-   ]
   },
   {
    "name": "Band",
@@ -179,7 +192,8 @@
    "src": 2
   }
  },
- "story": "The first Mickey Mouse wristwatch came out in 1933. Kay Kamen sold the idea to Ingersoll-Waterbury, a maker of cheap watches that was fighting to avoid bankruptcy. The figure stood on the dial, and his two arms were the hands. At the 1933 World's Fair in Chicago, visitors could see how the watches were made. The price was 3.75 dollars, and Macy's is said to have sold 11,000 on the first day. Within two years the firm added about 2,800 workers. More than five million were sold in the first fifteen years. In 1944 the company became United States Time, today Timex, which kept making them. The round model drawn here is a later one, without the small seconds dial. It is drawn without the figure, with plain hands.",
+ "story": "The first Mickey Mouse wristwatch came out in 1933. Kay Kamen sold the idea to Ingersoll-Waterbury, a maker of cheap watches that was fighting to avoid bankruptcy. The figure stood on the dial, and his two arms were the hands. At the 1933 World's Fair in Chicago, visitors could see how the watches were made. The price was 3.75 dollars, and Macy's is said to have sold 11,000 on the first day. Within two years the firm added about 2,800 workers. More than five million were sold in the first fifteen years. In 1944 the company became United States Time, today Timex, which kept making them. The round model drawn here is a later one, without the small seconds dial.",
+ "note": "The drawing shows a later round model on brown leather, without the figure and with plain hands. It is wound by hand.",
  "lookalikes": [
   {
    "id": 89,
@@ -195,7 +209,9 @@
   }
  ],
  "price": {
-  "range": "€100–650",
+  "low": 100,
+  "high": 650,
+  "state": "used",
   "covers": "vintage, most pieces (converted from dollars). The rarest cost more.",
   "estimate": true,
   "date": "2026-12",

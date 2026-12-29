@@ -12,6 +12,10 @@
   "what": "ref. 166.077",
   "when": "from 1970 or 1971"
  },
+ "real": {
+  "label": "ref. 166.077",
+  "source": 3
+ },
  "summary": "A wide, blocky steel dive watch that looks different on every side. The crown sits in a square block on the left. A red button stands on the upper right shoulder. The dial and turning ring are black, and the big minute hand is orange. It is on a steel mesh band.",
  "identify": [
   "Red button at the top right and the crown on the left.",
@@ -36,12 +40,9 @@
    ]
   },
   {
-   "name": "Safety button",
-   "text": "Bright red round button on top of the right shoulder. The turning ring only moves while it is pressed.",
-   "at": [
-    150,
-    85
-   ]
+   "name": "Lugs",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Crown and buttons",
@@ -49,6 +50,15 @@
    "at": [
     28,
     141
+   ]
+  },
+  {
+   "name": "Safety button",
+   "of": "Crown and buttons",
+   "text": "Bright red round button on top of the right shoulder. The turning ring only moves while it is pressed.",
+   "at": [
+    150,
+    85
    ]
   },
   {
@@ -61,6 +71,7 @@
   },
   {
    "name": "Ring marker",
+   "of": "Ring",
    "text": "Open triangle at 12 pointing at the dial. Small pale points mark the minutes on the inner edge, larger at each ten.",
    "at": [
     100,
@@ -74,7 +85,7 @@
   },
   {
    "name": "Dial",
-   "text": "Matt black, dark and plain, with thin white minute lines.",
+   "text": "Matt black, dark and plain.",
    "at": [
     118,
     153
@@ -86,6 +97,14 @@
    "at": [
     100,
     123
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Thin white lines at the edge of the dial.",
+   "at": [
+    126,
+    166
    ]
   },
   {
@@ -212,6 +231,7 @@
   }
  },
  "story": "Ploprof is short for plongeur professionnel, French for professional diver. Omega made the Seamaster 600 for people who work under water. Omega and Phillips date its launch to 1970, aBlogtoWatch to 1971. According to aBlogtoWatch it cost twice as much as a Rolex Submariner. The case is milled from one block of steel. There is no separate back, and the movement comes out through the front. Every control is locked. The turning ring only moves while the red button is pressed, and the square crown at 9 sits behind a large nut. Rolex let helium escape through a valve. Omega tried to keep the gas out altogether, so the Ploprof has no valve. The diving company COMEX tested the watch, but its contract went to Rolex. The strange outline that came from all this makes the Ploprof easy to spot.",
+ "note": "The drawing shows the steel Seamaster 600, made from 1970 or 1971, on a mesh bracelet. It is automatic and runs on calibre 1002.",
  "lookalikes": [
   {
    "id": 45,
@@ -227,7 +247,9 @@
   }
  ],
  "price": {
-  "range": "€5,000–13,000",
+  "low": 5000,
+  "high": 13000,
+  "state": "used",
   "covers": "vintage ref. 166.077",
   "estimate": true,
   "date": "2026-12",

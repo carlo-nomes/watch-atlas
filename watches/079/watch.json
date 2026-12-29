@@ -12,6 +12,10 @@
   "what": "ref. AW1620-81L",
   "when": "recent model"
  },
+ "real": {
+  "label": "ref. AW1620-81L",
+  "source": 3
+ },
  "summary": "A plain steel watch in the style of a pilot’s watch. The dark blue dial has one bright blue band of light across it and large cream numerals. A triangle with two dots stands at 12. The hands are cream with gold edges. The bracelet is steel with three columns.",
  "identify": [
   "Pilot’s dial: a triangle with two dots at 12 and large cream numerals, each with a block outside it",
@@ -44,6 +48,14 @@
    ]
   },
   {
+   "name": "Crown and buttons",
+   "text": "One ribbed steel crown at 3. No guard and no buttons.",
+   "at": [
+    175,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "None that turns. A wide, flat, smooth steel rim without a scale, with a polished inner edge. It stands on the case like a low drum.",
    "at": [
@@ -65,19 +77,19 @@
    ]
   },
   {
-   "name": "Minute track",
-   "text": "White lines at the edge, with small numbers 5, 10, 20, 25, 35, 40, 50 and 55.",
-   "at": [
-    146,
-    166
-   ]
-  },
-  {
    "name": "Lettering",
    "text": "A plain pale bar under 12 stands in for the name. A second, shorter bar above 6 stands in for the name of the solar technique.",
    "at": [
     100,
     116
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "White lines at the edge, with small numbers 5, 10, 20, 25, 35, 40, 50 and 55.",
+   "at": [
+    146,
+    166
    ]
   },
   {
@@ -90,6 +102,7 @@
   },
   {
    "name": "Triangle at 12",
+   "of": "Hour markers",
    "text": "A cream triangle that points up, with a dot on each side of the tip and a block above it.",
    "at": [
     100,
@@ -121,11 +134,6 @@
    ]
   },
   {
-   "name": "Small dials",
-   "text": "None.",
-   "at": null
-  },
-  {
    "name": "Date",
    "text": "At 3, white on dark, in a thin closed white frame. A small cream triangle points to it.",
    "at": [
@@ -134,12 +142,9 @@
    ]
   },
   {
-   "name": "Crown and buttons",
-   "text": "One ribbed steel crown at 3. No guard and no buttons.",
-   "at": [
-    175,
-    140
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -215,6 +220,7 @@
   }
  },
  "story": "Eco-Drive is not one watch. It is Citizen’s name for its watches that run on light. Citizen introduced the line in Asia, Latin America and Europe in 1995 and in the United States in 1996. Earlier solar watches had their cells on the dial itself. The first Eco-Drive movement hid the cell under the dial: light passes through the glass and the dial and charges a small rechargeable cell, enough to keep running for about six months in the dark. By 2011, according to Wikipedia, about 80 percent of Citizen’s wristwatches used the system. The watch drawn here is a recent example, ref. AW1620-81L, in the style of a classic pilot’s watch. Worn & Wound reviewed this model at about 150 US dollars, which is why it sits in the group of watches under 500 euros.",
+ "note": "The drawing shows a recent pilot style model in steel with a blue dial. It runs on light: a solar cell charges its quartz calibre J810.",
  "lookalikes": [
   {
    "id": 43,
@@ -234,7 +240,9 @@
   }
  ],
  "price": {
-  "range": "€90–200",
+  "low": 90,
+  "high": 200,
+  "state": "new",
   "covers": "new, ref. AW1620-81L: a dealer’s price and the list price; converted from dollars",
   "estimate": false,
   "date": "2026-12",

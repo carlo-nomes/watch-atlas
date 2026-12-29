@@ -12,6 +12,10 @@
   "what": "rose gold, arrowhead markers",
   "when": "about 1956"
  },
+ "real": {
+  "label": "ref. 2852",
+  "source": 2
+ },
  "summary": "A round dress watch in warm rose gold with a dial in the same colour. The dial has a flat twelve-sided centre, and its outer part slopes down like an upturned pie pan. Raised gold arrowheads mark the hours. Four long, bent lugs hold a dark crocodile strap.",
  "identify": [
   "Arrowhead markers on the sloping edge of a pie-pan dial.",
@@ -33,6 +37,22 @@
    "at": [
     50,
     190
+   ]
+  },
+  {
+   "name": "Lugs",
+   "text": "Long and slim. They bend halfway and have a ridge along the top.",
+   "at": [
+    54,
+    66
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "Gold crown with flat faces at 3. No guards or buttons.",
+   "at": [
+    181,
+    140
    ]
   },
   {
@@ -115,22 +135,6 @@
    "at": null
   },
   {
-   "name": "Crown and buttons",
-   "text": "Gold crown with flat faces at 3. No guards or buttons.",
-   "at": [
-    181,
-    140
-   ]
-  },
-  {
-   "name": "Lugs",
-   "text": "Long and slim. They bend halfway and have a ridge along the top.",
-   "at": [
-    54,
-    66
-   ]
-  },
-  {
    "name": "Band",
    "text": "Dark green-black crocodile leather with large scales.",
    "at": [
@@ -199,6 +203,7 @@
   }
  },
  "story": "Omega made a limited automatic chronometer, the Centenary, for its 100th birthday in 1948. It was received so well that the firm turned the idea into a regular line. The Constellation followed in 1952 as a family of automatic watches that were all tested as chronometers. Each has a star and the name above 6. The back carries a medal of the Geneva observatory under eight stars, which recalls the precision records Omega set at observatory trials in the 1930s. The best-known dial is the pie pan: a raised twelve-sided centre with a sloping edge, common in the 1950s and 1960s. One dealer calls the watch Omega’s answer to the Rolex Datejust. Later generations look very different, such as the 1982 model with four claws on the ring.",
+ "note": "The drawing shows a rose gold Constellation of about 1956 with arrowhead markers. It is an automatic chronometer and runs on calibre 505.",
  "lookalikes": [
   {
    "id": 9,
@@ -222,7 +227,9 @@
   }
  ],
  "price": {
-  "range": "€600–3,000",
+  "low": 600,
+  "high": 3000,
+  "state": "used",
   "covers": "vintage",
   "estimate": true,
   "date": "2026-12",

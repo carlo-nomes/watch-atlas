@@ -13,6 +13,10 @@
   "what": "Professional, ref. 28799-4, orange dial",
   "when": "1970s"
  },
+ "real": {
+  "label": "ref. 28799-4",
+  "source": 1
+ },
  "summary": "A wide steel dive watch with a stopwatch and a dial in bright orange. The cushion-shaped case is brushed, with a steel turning ring that has coarse waves in its edge. Orange-red figures on the ring give depths in feet, black ones the minutes. Two small white dials sit left and right. The one at 9 has a black edge, the one at 3 has yellow and black blocks. The minute hand is broad and black, while the hour hand is remarkably short. A triangle sits on the tip of the long stopwatch hand. The date stands at 6.",
  "identify": [
   "A bright orange dial with two small white dials and a date at 6.",
@@ -37,6 +41,19 @@
    ]
   },
   {
+   "name": "Lugs",
+   "text": "None. The case itself reaches past the bracelet on both sides.",
+   "at": null
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A ridged steel crown at 3 and two smooth round pushers at 2 and 4. The pushers stick out of the bevelled side at an angle.",
+   "at": [
+    181,
+    140
+   ]
+  },
+  {
    "name": "Ring",
    "text": "A flat steel ring that covers most of the case. Its edge has groups of fine teeth with wide smooth notches between them, so the outline looks wavy.",
    "at": [
@@ -46,6 +63,7 @@
   },
   {
    "name": "Depth figures",
+   "of": "Ring",
    "text": "On the outer row stands a round orange-red dot at 12, then FT, then clockwise 190, 150, 140, 130, 120, 110, 100, 90, 80, 70 and 60, all in orange-red with the feet to the centre.",
    "at": [
     161,
@@ -54,6 +72,7 @@
   },
   {
    "name": "Minute figures",
+   "of": "Ring",
    "text": "Inside a thin black circle stand black figures from 5 to 55 in steps of five, each between two short lines, with lines for the other minutes. A cream glowing dot sits at 12.",
    "at": [
     100,
@@ -77,7 +96,15 @@
    ]
   },
   {
-   "name": "Minute scale",
+   "name": "Lettering",
+   "text": "At the upper left two bars stand for the names of the maker and the model. At the lower right two more bars stand for the rest of the model name, the last one long and thin. SWISS T and < 25 MC stand beside the date.",
+   "at": [
+    86.3,
+    121.4
+   ]
+  },
+  {
+   "name": "Minute track",
    "text": "Thin dark lines around the edge with fine steps for parts of a minute, and small dark numbers at every five.",
    "at": [
     56.4,
@@ -90,22 +117,6 @@
    "at": [
     82.3,
     109.3
-   ]
-  },
-  {
-   "name": "Small dial at 9",
-   "text": "A white circle in a wide black ring with thin white lines. It carries 60, 15, 30 and 45. A short orange hand with a small open frame near its end shows the seconds.",
-   "at": [
-    73.5,
-    133
-   ]
-  },
-  {
-   "name": "Small dial at 3",
-   "text": "A white circle of the same size with 10 and 20 in black. Its ring has black blocks and yellow blocks in turn. An orange-red hand with an arrow tip counts up to 30 minutes.",
-   "at": [
-    126.5,
-    146
    ]
   },
   {
@@ -125,8 +136,8 @@
    ]
   },
   {
-   "name": "Stopwatch hand",
-   "text": "A thin black needle that carries a large triangle at its end, cream with a black outline, pointing outwards. A small black square sits in the centre.",
+   "name": "Seconds hand",
+   "text": "The stopwatch hand: a thin black needle that carries a large triangle at its end, cream with a black outline, pointing outwards. A small black square sits in the centre.",
    "at": [
     84,
     154
@@ -141,23 +152,33 @@
    ]
   },
   {
-   "name": "Lettering",
-   "text": "At the upper left two bars stand for the names of the maker and the model. At the lower right two more bars stand for the rest of the model name, the last one long and thin. SWISS T and < 25 MC stand beside the date.",
+   "name": "Small dials",
+   "text": "Two white ones of the same size, at 3 and 9.",
    "at": [
-    86.3,
-    121.4
+    73.5,
+    148
    ]
   },
   {
-   "name": "Crown and pushers",
-   "text": "A ridged steel crown at 3 and two smooth round pushers at 2 and 4. The pushers stick out of the bevelled side at an angle.",
+   "name": "Small dial at 9",
+   "of": "Small dials",
+   "text": "A white circle in a wide black ring with thin white lines. It carries 60, 15, 30 and 45. A short orange hand with a small open frame near its end shows the seconds.",
    "at": [
-    181,
-    140
+    73.5,
+    133
    ]
   },
   {
-   "name": "Bracelet",
+   "name": "Small dial at 3",
+   "of": "Small dials",
+   "text": "A white circle of the same size with 10 and 20 in black. Its ring has black blocks and yellow blocks in turn. An orange-red hand with an arrow tip counts up to 30 minutes.",
+   "at": [
+    126.5,
+    146
+   ]
+  },
+  {
+   "name": "Band",
    "text": "Steel, with a wide half-round link at each side and five rows of long shiny beads between them, set like bricks. It gets narrower downwards.",
    "at": [
     73,
@@ -224,6 +245,7 @@
   }
  },
  "story": "Doxa made its name among divers with the SUB 300 of 1967. Its orange dial was meant to be easy to read under water, and its ring told divers how long they could stay at each depth without a stop on the way up. In 1969 the brand added a stopwatch to the recipe and called it the T.Graph. Gear Patrol calls it Doxa's first stopwatch for divers. Inside is a hand-wound movement from Eberhard with a column wheel, sold as calibre 287. It needed a thicker case. The dial came in orange for the Professional, black for the Sharkhunter and silver for the Searambler. Few were made, and Chronopedia speaks of hundreds, not thousands. In 2019 Doxa brought the T.Graph back in a series of 300 steel watches with old Valjoux 7734 movements.",
+ "note": "The drawing shows a steel Professional of the 1970s with an orange dial and two white small dials. It is wound by hand and runs on calibre 287. The dial also came in black and in silver.",
  "lookalikes": [
   {
    "id": 51,
@@ -245,7 +267,9 @@
   "Doxa SUB 200 T.Graph II"
  ],
  "price": {
-  "range": "about €12,000 asked",
+  "low": 12000,
+  "high": 12000,
+  "state": "used",
   "covers": "A vintage example. Hairspring saw a slightly worn original offered for about 13,000 US dollars, around the time of the re-edition. We found no recent sale with a price. Taken as roughly the same in euros, not converted at an exact rate.",
   "link": "https://hairspring.com/blogs/finds/doxa-sub-200-t-graph-reissue",
   "estimate": true,

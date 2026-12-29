@@ -15,6 +15,10 @@
   "what": "AW10 re-edition, black dial, no date",
   "when": "2017"
  },
+ "real": {
+  "label": "the AW 10 re-edition",
+  "source": 1
+ },
  "summary": "A small, flat quartz watch of 33 mm that looks like an instrument. A matt black ring surrounds a black dial with thin white numerals and lines. The hour and minute hands are plain white bars. The seconds hand is yellow, with a round yellow hub and a short thick tail. The case is a grey steel plate with straight sides that runs up and down past the ring to hold a plain black strap. A very small ribbed crown sits at 3.",
  "identify": [
   "A yellow seconds hand with a round yellow hub and a short, thick, rounded tail.",
@@ -39,18 +43,26 @@
    ]
   },
   {
-   "name": "Ring",
-   "text": "A wide, matt, slightly rough black plastic ring, 33 mm across, the widest part of the watch.",
+   "name": "Lugs",
+   "text": "Each steel block ends in two short prongs, left and right of the strap, with a small pin hole in the side.",
    "at": [
-    31,
+    56.7,
+    55.5
+   ]
+  },
+  {
+   "name": "Crown and buttons",
+   "text": "A very small ribbed steel crown at 3, half hidden under the black ring.",
+   "at": [
+    175.5,
     140
    ]
   },
   {
-   "name": "Inner rim",
-   "text": "A thin bright steel rim between the black ring and the dial.",
+   "name": "Ring",
+   "text": "A wide, matt, slightly rough black plastic ring, 33 mm across, the widest part of the watch.",
    "at": [
-    36.4,
+    31,
     140
    ]
   },
@@ -71,18 +83,11 @@
    ]
   },
   {
-   "name": "Minute lines",
-   "text": "Sixty thin white lines at the edge. Those at the hours are about twice as long.",
+   "name": "Inner rim",
+   "of": "Dial",
+   "text": "A thin bright steel rim between the black ring and the dial.",
    "at": [
-    100,
-    86
-   ]
-  },
-  {
-   "name": "Hour numerals",
-   "text": "Upright thin white numerals 1 to 12 in a plain modern style, just inside the long lines.",
-   "at": [
-    144.3,
+    36.4,
     140
    ]
   },
@@ -92,6 +97,22 @@
    "at": [
     100,
     118.2
+   ]
+  },
+  {
+   "name": "Minute track",
+   "text": "Sixty thin white lines at the edge. Those at the hours are about twice as long.",
+   "at": [
+    100,
+    86
+   ]
+  },
+  {
+   "name": "Hour markers",
+   "text": "Upright thin white numerals 1 to 12 in a plain modern style, just inside the long lines.",
+   "at": [
+    144.3,
+    140
    ]
   },
   {
@@ -119,20 +140,14 @@
    ]
   },
   {
-   "name": "Crown",
-   "text": "A very small ribbed steel crown at 3, half hidden under the black ring.",
-   "at": [
-    175.5,
-    140
-   ]
+   "name": "Date",
+   "text": "None.",
+   "at": null
   },
   {
-   "name": "Lugs",
-   "text": "Each steel block ends in two short prongs, left and right of the strap, with a small pin hole in the side.",
-   "at": [
-    56.7,
-    55.5
-   ]
+   "name": "Small dials",
+   "text": "None.",
+   "at": null
   },
   {
    "name": "Band",
@@ -209,6 +224,7 @@
   }
  },
  "story": "Braun made radios, shavers and clocks before it sold a wristwatch with hands. The AW 10 of 1989 was the first. Dietrich Lubs, who had joined Dieter Rams' design team in 1962, designed it. Some sources name Rams as well. It follows the rules of the brand's clocks: thin numerals, plain bars and one yellow hand. The ring was made of a new strengthened plastic, and the crown sits low so the watch could stay flat. It won a design prize in Germany in 1990, and museums in Rotterdam and New York own one. The AW 50 followed in 1991 without numerals. Round, soft shapes became popular in the 1990s, and the AW 10 left the shops. In 2017 it returned in almost the same form. A larger AW 10 EVO followed, also by Lubs.",
+ "note": "The drawing shows the re-edition of 2017 with a black dial and no date, on a black leather strap. It runs on a battery with a quartz movement. The watch of 1989 also came with a white dial, and some have a date.",
  "lookalikes": [
   {
    "id": 89,
@@ -230,7 +246,9 @@
   "Braun AW 20"
  ],
  "price": {
-  "range": "about €250 to €300 when new",
+  "low": 250,
+  "high": 300,
+  "state": "new",
   "covers": "The re-edition was listed at 300 US dollars and is out of stock. The amount in euros is an estimate. Originals were not priced.",
   "link": "https://us.braun-clocks.com/products/aw-10-classic-watch-with-leather-strap",
   "date": "2026-12",
