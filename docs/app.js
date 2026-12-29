@@ -15,10 +15,13 @@ const viewName = (k) => VIEW_NAME[k] || `Turned ${k.slice(1)}° to the ${k[0] ==
 let W = [], G = [], V = {}, ANAT = { chapters: [], terms: {} }, byId = {}, bySlug = {}, gBySlug = {};
 // Normal build: every drawing is its own file under img/. Packed build (tools/build.py --pack): one file per watch under b/.
 const BUNDLE = !!window.ATLAS_PACKED, fronts = {}, bundles = {};
-const bundle = (w) => (bundles[w.id] ||= fetch(`b/${w.id}.json`).then((r) => r.json()));
+// every file is asked for once; a request that failed is forgotten, so that a second try really tries again
+const once = (cache, key, url, as) => (cache[key] ||= fetch(url).then((r) => { if (!r.ok) throw new Error(`${r.status} ${url}`); return r[as](); }).catch((e) => { delete cache[key]; throw e; }));
+const details = {}, turns = {};
+const bundle = (w) => once(bundles, w.id, `b/${w.id}.json`, 'json');
 const front = (w) => (BUNDLE ? fronts[w.id] : `img/${w.slug}/front.svg`);
-const detail = (w) => (BUNDLE ? bundle(w).then((b) => b.w) : fetch(`data/w/${w.slug}.json`).then((r) => r.json()));
-const photo = (w) => (BUNDLE ? bundles[w.id].then((b) => b.photo) : Promise.resolve(`img/${w.slug}/photo.jpg`));
+const detail = (w) => (BUNDLE ? bundle(w).then((b) => b.w) : once(details, w.id, `data/w/${w.slug}.json`, 'json'));
+const photo = (w) => (BUNDLE ? bundle(w).then((b) => b.photo) : Promise.resolve(`img/${w.slug}/photo.jpg`));
 const state = { seq: null, folds: new Set(), quiet: null, more: matchMedia('(min-width: 1000px)').matches, q: '', type: '', sort: 'rank', picks: {}, feats: new Set(), quiz: null, quizScope: 'top-100', quizMode: 'choice' };
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage may be off */ } } };
 
@@ -94,19 +97,30 @@ function day(next) {
 }
 
 // ---------- the turning drawing ----------
-const svgCache = {};
-const turnSvg = (w) => (w.ph ? Promise.resolve('') : BUNDLE ? bundle(w).then((b) => b.turn) : (svgCache[w.slug] ||= fetch(`img/${w.slug}/turn.svg`).then((r) => (r.ok ? r.text() : '')).catch(() => '')));
-// the drawing in its stage, with the slider and the four view buttons under it; onView runs on every new view
-function turner(stage, box, svg, title, onView) {
-  const range = $('input', box), hint = $('.hint', stage); let cur = 'front', x0 = null, i0 = 6;
-  const show = (k, user) => {
-    if (user) hint?.remove();
-    cur = k; $$('.v', svg).forEach((g) => g.classList.toggle('on', g.dataset.v === k));
-    const i = ORDER.indexOf(k); if (i >= 0) range.value = i;
-    range.setAttribute('aria-valuetext', viewName(k)); svg.setAttribute('aria-label', `Simplified drawing of the ${title}. ${viewName(k)}`);
-    $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k))); onView?.(k);
+const turnSvg = (w) => (BUNDLE ? bundle(w).then((b) => b.turn) : once(turns, w.id, `img/${w.slug}/turn.svg`, 'text'));
+// The stage starts with the small front drawing. The file with all the views is thirty times larger: it takes that place, in the
+// same spot, when it is there. A view that was asked for before then shows as soon as it can. onView runs on every new view.
+function turner(stage, box, w, onView) {
+  const range = $('input', box), hint = $('.hint', stage); let svg = null, busy = false, cur = 'front', x0 = null, i0 = 6;
+  const paint = () => { $$('.v', svg).forEach((g) => g.classList.toggle('on', g.dataset.v === cur)); svg.setAttribute('aria-label', `Simplified drawing of the ${name(w)}. ${viewName(cur)}`); };
+  const load = async () => {
+    if (svg || busy) return;
+    busy = true;
+    try {
+      const t = document.createElement('template'); t.innerHTML = await turnSvg(w);
+      if (!stage.isConnected) return;
+      svg = $('svg', t.content); svg.setAttribute('role', 'img'); paint(); $('.fr img', stage).replaceWith(svg);
+      if (hint.dataset.wait) hint.remove();
+    } catch (e) { if (hint.dataset.wait) hint.textContent = 'Could not load this view. Try again'; }
+    busy = false;
   };
-  svg.setAttribute('role', 'img');
+  const show = (k, user) => {
+    cur = k;
+    const i = ORDER.indexOf(k); if (i >= 0) range.value = i;
+    range.setAttribute('aria-valuetext', viewName(k)); $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === k)));
+    if (svg) { paint(); if (user) hint.remove(); } else if (user) { hint.dataset.wait = 1; hint.textContent = 'Loading this view…'; load(); }
+    onView(k);
+  };
   range.addEventListener('input', () => show(ORDER[+range.value], true));
   $$('[data-view]', box).forEach((b) => b.addEventListener('click', () => show(b.dataset.view, true)));
   stage.addEventListener('pointerdown', (e) => { x0 = e.clientX; i0 = ORDER.includes(cur) ? ORDER.indexOf(cur) : 6; stage.setPointerCapture(e.pointerId); stage.classList.add('drag'); });
@@ -114,7 +128,7 @@ function turner(stage, box, svg, title, onView) {
   const end = () => { x0 = null; stage.classList.remove('drag'); };
   stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
   show('front');
-  return show;
+  return { show, load };
 }
 const CONTROLS = `<input type="range" min="0" max="12" step="1" value="6" aria-label="Turn the watch from its left side to its right side"><div class="scale" aria-hidden="true"><span>Left side</span><span>Front</span><span>Right side</span></div><div class="views" role="group" aria-label="View">${['front', 'back', 'top', 'bottom'].map((k) => `<button data-view="${k}" aria-pressed="false">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>`;
 
@@ -132,16 +146,45 @@ function price(w) {
   return `<div class="price" role="group" aria-label="Price"><p>${p.state === 'none' ? '<b>Not for sale</b>' : `<b>${soft ? `<small>${soft}</small> ` : ''}€${range}</b> <span>${SOLD[p.state]}</span>`}</p>
   <details><summary>Checked in ${MONTH[m - 1]} ${y}</summary><p>${esc(sentence(p.covers))}${p.estimate ? ' This is an estimate.' : ''} ${p.link ? out(p.link, 'Read more') : p.state === 'none' ? '' : out(`https://www.chrono24.com/search/index.htm?dosearch=true&query=${encodeURIComponent(name(w))}`, 'See live prices')}</p></details></div>`;
 }
-async function watch(slug) {
+// fetch a watch before it is opened: its text and front drawing, and with all also the large file that lets it turn
+const ahead = (w, all) => { if (!w) return; detail(w).catch(() => {}); if (!BUNDLE) new Image().src = front(w); if (all && !w.ph && !navigator.connection?.saveData) turnSvg(w).catch(() => {}); };
+// for screen readers, and only when it takes a while
+let said = '';
+const say = (t) => { if (t && t === said) t += '\u00A0'; if (t) said = t; $('#busy').textContent = t; };
+// the poster stands at once, from what the list of watches already knows; the text and the turning views fill in
+function watch(slug) {
   const idx = bySlug[slug];
   if (!idx) return missing();
-  app.innerHTML = '<p class="load">Loading…</p>';
-  const [w, svgText] = await Promise.all([detail(idx), turnSvg(idx)]);
-  if (location.hash.slice(1) !== `w-${slug}`) return;
   // the row of watches you came from (a search, a group, the candidates), else the Top 100 order
-  const seq = state.seq && state.seq.includes(w.id) ? state.seq : [...W].sort(sorters.rank).map((x) => x.id);
-  const at = seq.indexOf(w.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
-  const maker = G.find((g) => g.kind === 'brand' && g.ids.includes(w.id)), real = w.sources[w.real.source - 1];
+  const seq = state.seq && state.seq.includes(idx.id) ? state.seq : [...W].sort(sorters.rank).map((x) => x.id);
+  const at = seq.indexOf(idx.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
+  const maker = G.find((g) => g.kind === 'brand' && g.ids.includes(idx.id)), [ref, refUrl, probably] = idx.real;
+  app.innerHTML = `<article class="wpage" style="${colours(idx)}"><div class="poster${idx.ph ? ' ph' : ''}">
+    <nav class="pager" aria-label="Previous and next watch">${prev ? `<a rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(short(prev))}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a rel="next" href="#w-${next.slug}"><span class="pn">${esc(short(next))}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>
+    <header class="wh"><h1>${esc(short(idx))}</h1><p>${maker ? `<a href="#g-${maker.slug}">${esc(idx.brand)}</a>` : esc(idx.brand)}${idx.brand.endsWith('.') ? '' : '.'} ${esc(idx.tagline)}</p><p>Since ${/s$/.test(idx.year) ? 'the ' : ''}${esc(idx.year)} · ${probably ? 'probably ' : ''}${out(refUrl, `${ref} ↗`, ` aria-label="${esc(ref)}, see the real watch, opens in a new tab"`)}</p></header>
+    <section class="viewer" aria-label="${idx.ph ? 'Placeholder' : 'Drawing you can turn'}">
+      <div class="stage" id="stage"><div class="fr"><img src="${front(idx)}" fetchpriority="high" draggable="false" alt="${idx.ph ? '' : `Simplified drawing of the ${esc(name(idx))}. Front`}"></div>${idx.ph ? '' : '<span class="hint">Drag to turn</span>'}</div>
+      ${idx.ph ? '<p class="soon-note"><b>The drawing is still to come.</b> This rough stand-in only shows the shape of the case and the main colours.</p>' : `<div class="ctl" id="ctl"><div class="say" id="say" aria-live="polite" hidden></div>${CONTROLS}</div>`}
+    </section></div>
+  <div class="info" aria-busy="true"><section class="prose"><h2>What makes it special</h2><div class="bars" aria-hidden="true"></div></section></div></article>`;
+  document.title = `${name(idx)} · Watch Atlas`;
+  fit($('.wh h1'));
+  const page = $('.wpage'), turn = idx.ph ? null : turner($('#stage'), $('#ctl'), idx, () => state.quiet?.());
+  if (idx.credit) photo(idx).then((u) => { const im = new Image(); im.src = u; return im.decode().then(() => { const hd = $('.wh', page); hd.style.setProperty('--ph', `url("${u}")`); hd.classList.add('hasph'); }); }).catch(() => {});
+  // somebody who steps quickly through the watches does not need the large file of each one
+  if (turn) setTimeout(() => page.isConnected && turn.load(), turns[idx.id] ? 0 : 120);
+  const text = () => {
+    const slow = setTimeout(() => page.isConnected && say('Loading the text'), 600);
+    detail(idx).then((w) => { if (page.isConnected) { story(w, idx, $('.info', page), turn); setTimeout(() => page.isConnected && (ahead(next, true), ahead(prev)), 300); } }, () => {
+      if (!page.isConnected) return;
+      $('.info', page).innerHTML = '<section class="prose"><h2>What makes it special</h2><p role="alert">The text could not be loaded. Check your connection.</p><p><button class="btn" id="retry">Try again</button></p></section>';
+      $('#retry').addEventListener('click', (e) => { e.target.disabled = true; text(); });
+    }).finally(() => { clearTimeout(slow); if (page.isConnected) { say(''); $('.info', page).removeAttribute('aria-busy'); } });
+  };
+  text();
+}
+// everything beside or under the poster
+function story(w, idx, box, turn) {
   const looks = w.lookalikes.map((l) => byId[l.id]).filter(Boolean), few = looks.length > 5 ? 4 : looks.length;
   const groups = G.filter((g) => g.ids.includes(w.id) && ['Lists', 'Collections', 'Type', 'Families'].includes(g.section));
   const src = (n) => (typeof n === 'number' && w.sources[n - 1] ? ` ${out(w.sources[n - 1].url, `[${n}]`, ` aria-label="Source ${n}"`)}` : n === 'est' ? ' (estimate)' : '');
@@ -149,36 +192,23 @@ async function watch(slug) {
   const part = (p, i) => `<li>${p.at && !idx.ph ? `<button data-i="${i}" aria-label="Show part ${i + 1}, ${esc(p.name)}, on the drawing">${i + 1}</button>` : `<span class="n" aria-hidden="true">${i + 1}</span>`}<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p></li>`;
   const parts = w.parts.map((p, i) => ({ ...p, html: part(p, i) }));
   const fold = (id, title, body) => `<details data-fold="${id}" ${state.folds.has(id) ? 'open' : ''}><summary>${title}</summary><div class="prose">${body}</div></details>`;
-  app.innerHTML = `<article class="wpage" style="${colours(w)}"><div class="poster${idx.ph ? ' ph' : ''}">
-    <nav class="pager" aria-label="Previous and next watch">${prev ? `<a rel="prev" href="#w-${prev.slug}"><span aria-hidden="true">←</span> <span class="pn">${esc(short(prev))}</span></a>` : '<span></span>'}<span class="status">${at + 1} of ${seq.length}</span>${next ? `<a rel="next" href="#w-${next.slug}"><span class="pn">${esc(short(next))}</span> <span aria-hidden="true">→</span></a>` : '<span></span>'}</nav>
-    <header class="wh"><h1>${esc(short(w))}</h1><p>${maker ? `<a href="#g-${maker.slug}">${esc(w.brand)}</a>` : esc(w.brand)}${w.brand.endsWith('.') ? '' : '.'} ${esc(w.tagline)}</p><p>Since ${/s$/.test(w.year) ? 'the ' : ''}${esc(w.year)} · ${w.real.probably ? 'probably ' : ''}${out(real.url, `${w.real.label} ↗`, ` aria-label="${esc(w.real.label)}, see the real watch, opens in a new tab"`)}</p></header>
-    <section class="viewer" aria-label="${idx.ph ? 'Placeholder' : 'Drawing you can turn'}">
-      <div class="stage" id="stage"><div class="fr">${svgText || `<img src="${front(idx)}" alt="">`}</div>${svgText ? '<span class="hint" aria-hidden="true">Drag to turn</span>' : ''}</div>
-      ${svgText ? `<div class="ctl" id="ctl"><div class="say" id="say" aria-live="polite" hidden></div>${CONTROLS}</div>` : '<p class="soon-note"><b>The drawing is still to come.</b> This rough stand-in only shows the shape of the case and the main colours.</p>'}
-    </section></div>
-  <div class="info">
-    <section class="prose"><h2>What makes it special</h2><p>${esc(w.story)}</p><p class="small">${esc(idx.ph ? w.note.replace(/^The drawing shows/, 'The drawing is still to come. It will show') : w.note)}</p>${price(w)}</section>
+  box.innerHTML = `<section class="prose"><h2>What makes it special</h2><p>${esc(w.story)}</p><p class="small">${esc(idx.ph ? w.note.replace(/^The drawing shows/, 'The drawing is still to come. It will show') : w.note)}</p>${price(w)}</section>
     <section class="prose"><h2>Similar</h2><div class="looks">${looks.map((o, i) => `<a class="look" href="#w-${o.slug}" style="${colours(o)}" ${i < few ? '' : 'hidden'}><img loading="lazy" src="${front(o)}" alt=""><span><b>${esc(short(o))}</b><small>${esc(o.brand)}</small></span></a>`).join('')}</div>${few < looks.length ? `<button class="chip" id="more">Show all ${looks.length}</button>` : ''}</section>
     <section class="folds">
     ${fold('parts', 'Every part', `<h3>Look for these first</h3><ul class="first">${w.identify.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><h3>The whole watch</h3><p>${esc(w.summary)}</p><h3>Part by part</h3>${V.parts.map(([title, rows]) => `<h4>${title}</h4><ol class="parts">${parts.filter((p) => rows.includes(p.of || p.name)).map((p) => p.html).join('')}</ol>`).join('')}${sizes ? `<h3>Sizes and materials</h3><dl class="kv">${sizes}</dl>` : ''}`)}
     ${fold('sides', 'Back and sides', `<p>${esc(w.views.back)}</p><p>${esc(w.views.side)}</p>${idx.ph ? '' : `<p class="small">On the drawing the back is ${BASIS[w.views.basis.back] || 'drawn'} and the sides are ${BASIS[w.views.basis.side] || 'drawn'}.</p>`}`)}
     ${fold('sources', 'Sources and doubts', `${w.uncertain?.length ? `<h3>Still uncertain</h3><ul class="first">${w.uncertain.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}<h3>Sources</h3><ol class="src">${w.sources.map((s) => `<li>${out(s.url, s.title)}</li>`).join('')}</ol>${w.photo ? `<p class="small">Photo behind the name: ${out(w.photo.url, w.photo.by)}, ${esc(w.photo.licence)}.</p>` : ''}`)}
     </section>
-    <section class="prose"><h2>Found in</h2><div class="glist">${groups.map((g) => `<a class="chip" href="#g-${g.slug}">${esc(g.name)}</a>`).join('')}</div></section>
-  </div></article>`;
-  document.title = `${name(w)} · Watch Atlas`;
-  fit($('.wh h1'));
-  if (next) detail(next).catch(() => {});
-  if (w.photo) photo(idx).then((u) => { const hd = $('.wh'); if (hd) { hd.style.setProperty('--ph', `url("${u}")`); hd.classList.add('hasph'); } });
+    <section class="prose"><h2>Found in</h2><div class="glist">${groups.map((g) => `<a class="chip" href="#g-${g.slug}">${esc(g.name)}</a>`).join('')}</div></section>`;
   $$('[data-fold]').forEach((d) => d.addEventListener('toggle', () => state.folds[d.open ? 'add' : 'delete'](d.dataset.fold)));
   $('#more')?.addEventListener('click', (e) => { $$('.look').forEach((a) => { a.hidden = false; }); e.target.remove(); $$('.look')[few].focus(); });
-  if (!svgText) return;
+  if (!turn) return;
   // a number in the parts list shows itself on the drawing, with its text beside the controls
-  const stage = $('#stage'), say = $('#say'), show = turner(stage, $('#ctl'), $('svg', stage), name(w), () => quiet());
+  const stage = $('#stage'), say = $('#say');
   function quiet() { say.hidden = true; $('.num', stage)?.remove(); }
   $$('ol.parts button').forEach((b) => b.addEventListener('click', () => {
     const p = parts[+b.dataset.i], num = document.createElement('span'), phone = !matchMedia('(min-width: 900px)').matches;
-    show('front');
+    turn.show('front');
     $('.hint', stage)?.remove(); num.className = 'num'; num.textContent = b.textContent; num.style.left = `${p.at[0] / 2}%`; num.style.top = `${(p.at[1] - 16) / 2.48}%`; $('.fr', stage).append(num);
     say.innerHTML = `<p><b>${esc(p.name)}.</b> ${esc(p.text)}</p>${phone ? '<button>Back to the list</button>' : ''}`; say.hidden = false;
     if (phone) { $('button', say).addEventListener('click', () => { quiet(); b.scrollIntoView({ block: 'center' }); b.focus({ preventScroll: true }); }); stage.scrollIntoView({ block: 'center' }); }
@@ -373,6 +403,13 @@ app.addEventListener('touchend', (e) => { if (!sw) return; const t = e.changedTo
 addEventListener('keydown', (e) => { if (e.key === 'Escape') state.quiet?.(); if (e.altKey || e.ctrlKey || e.metaKey || !$('.pager', app) || e.target.closest('input, select, textarea, button, a')) return; if (e.key === 'ArrowRight') step('next'); if (e.key === 'ArrowLeft') step('prev'); });
 // a watch opened from a grid remembers that grid, so next and previous follow what you were looking at
 app.addEventListener('click', (e) => { const t = e.target.closest('.grid a.tile'); if (t) state.seq = $$('a.tile', t.parentElement).map((a) => bySlug[a.getAttribute('href').slice(3)]?.id).filter(Boolean); });
+
+// the first sign that somebody goes to a watch (the pointer rests on its link, a finger or key press) already fetches it
+const linked = (e) => { const a = e.target.closest?.('a[href^="#w-"]'); return a && bySlug[a.getAttribute('href').slice(3)]; };
+let rest;
+app.addEventListener('pointerover', (e) => { clearTimeout(rest); const w = linked(e); if (w) rest = setTimeout(ahead, 80, w); });
+app.addEventListener('pointerdown', (e) => ahead(linked(e), true));
+app.addEventListener('focusin', (e) => ahead(linked(e)));
 
 // ---------- routing ----------
 let first = true;

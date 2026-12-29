@@ -111,7 +111,7 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 .wh a { font-weight: 700; position: relative; display: inline-block; }
 .wh a::after { content: ""; position: absolute; inset: -13px -4px -9px; }
 .wh p:last-child a::after { inset: -9px -4px -13px; }
-.wh.hasph::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--ph) center 42% / cover no-repeat; filter: grayscale(1) contrast(1.25); mix-blend-mode: multiply; opacity: .13; }
+.wh.hasph::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--ph) center 42% / cover no-repeat; filter: grayscale(1) contrast(1.25); mix-blend-mode: multiply; opacity: .13; animation: appear .25s; }
 .pager { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); border-bottom: var(--bar) solid var(--ink); align-items: stretch; font-size: 16px; }
 .pager a { font-weight: 800; text-decoration: none; padding: 0 var(--gut); min-height: 44px; display: flex; align-items: center; gap: 9px; min-width: 0; }
 .pager a:hover { text-decoration: underline; }
@@ -123,6 +123,7 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 .stage.drag { cursor: grabbing; }
 .poster.ph .stage { cursor: default; }
 .stage .fr { position: absolute; left: 50%; top: 0; height: 100%; aspect-ratio: 200 / 248; transform: translateX(-50%); }
+.stage .fr > img { pointer-events: none; }
 .stage svg, .stage .fr > img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .stage svg { overflow: visible; }
 .stage svg .v { display: none; }
@@ -147,6 +148,11 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 .say[hidden], .look[hidden] { display: none; }
 .say button { font: 700 15px/1.2 var(--face); background: none; border: 0; padding: 0; min-height: 44px; text-decoration: underline; cursor: pointer; color: #0b3fae; }
 .info { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; min-width: 0; padding: 30px var(--gut) 0; align-content: start; }
+/* while the text is on its way: lines where it will stand, but not in the first moment, so a quick page never flickers */
+.bars { height: 14em; background: repeating-linear-gradient(color-mix(in oklab, var(--text) 11%, var(--paper)) 0 .85em, transparent .85em 1.5em); max-width: 64ch; animation: appear .2s .2s backwards; }
+@keyframes appear { from { opacity: 0; } }
+@media (forced-colors: active) { .bars { forced-color-adjust: none; background: repeating-linear-gradient(GrayText 0 .85em, Canvas .85em 1.5em); } }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .info h2 { font-size: clamp(26px, 3vw, 38px); }
 .prose { display: grid; gap: 14px; align-content: start; min-width: 0; grid-template-columns: minmax(0, 1fr); }
 .prose p { max-width: 64ch; }
@@ -316,7 +322,7 @@ ol.tl span.n { border: 0; }
 }
 @media (min-width: 900px) {
   /* the poster stays put for the whole page, the footer too: only the right side scrolls */
-  .wpage { display: block; } .info, main:has(.wpage) + .foot { margin-left: 52.4%; }
+  .wpage { display: block; } .info, main:has(.wpage) ~ .foot { margin-left: 52.4%; }
   .poster { position: fixed; left: 0; top: 62px; width: 52.4%; height: calc(100dvh - 62px); border-right: var(--bar) solid var(--line); border-bottom: 0; }
   .wh { padding-block: 14px 12px; gap: 6px; }
   .wh h1 { font-size: clamp(50px, min(7vw, 11vh), 110px); }
