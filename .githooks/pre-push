@@ -1,0 +1,8 @@
+#!/bin/sh
+# Refuses a push to main when tools/publish_gate.py fails. Other branches pass, so unfinished work can be saved there.
+# Switched on by .claude/settings.json, or by hand: git config core.hooksPath .githooks
+while read -r _ sha ref _; do
+  case "$ref" in refs/heads/main) ;; *) continue ;; esac
+  case "$sha" in *[!0]*) ;; *) continue ;; esac   # all zeros: the branch is being deleted
+  python3 "$(git rev-parse --show-toplevel)/tools/publish_gate.py" "$sha" >&2 || exit 1
+done
