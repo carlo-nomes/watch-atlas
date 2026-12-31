@@ -1,0 +1,183 @@
+# Favre-Leuba Bivouac 53203, about 1964. Steel, 73 units from the centre to the tips of the teeth.
+# The very sharp photo was taken from close by, so the raised ring looks about 3 percent too large on it; the ring sizes are averaged with the second straight photo.
+watch: 174
+mm: 3.744
+colours: {steel: '#c6c5c3', light: '#d6d5d3', bright: '#e6e5e3', mid: '#a4a3a1', dark: '#75757a', deep: '#3b3a3b', black: '#161616', print: '#b9b7b0', dial: '#dbd3cb', scale: '#e5decb', ink2: '#2d2927', name: '#5a524d', marker: '#c4bab0', marker_dark: '#463f3b', hand: '#a59b90', gold: '#d9b36a', red: '#c22a22', blue: '#4a5a9c', wall: '#8f8a86', band: '#b1b3b4', polish: '#d3d5d6', gap: '#2f3032', engraving: '#6f6c69'}
+case:
+  from: &whole "antiquorum.swiss lot 381-52 (straight front, whole watch, 6.2 pixels per unit)"
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 1.7]
+  curved: false
+  sides: [[0, 68.4], [20, 65.6], [35, 60], [46, 54.4], [56, 50.8], [70, 48], [79, 46.2], [81, 45], [81.6, 43.6]]
+  lug_gap: 75.4
+  lug_root: 46
+  tip_width: 87
+  side_lines: [47]
+  top: [[0, 35], [48, 35], [60, 33.4], [70, 30], [81.6, 25.4]]
+  below: [[0, 23], [40, 22.6], [60, 19], [81.6, 13.8]]
+  middle: {r: 66, low: 22, high: 35}
+  back: {r: 62, profile: [[-23, 0], [-7.4, 9.4], [-7, 10.4], [-1.6, 10.8], [-1.2, 14.6], [0, 15], [0, 24]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "antiquorum.swiss lot 381-52 (front); height from watchpool24.com photo 57 (crown side, slightly from below)"
+  angle: 90
+  z: 33
+  shape: round
+  profile: [[66, 7], [73.4, 7], [73.6, 10.6], [80, 10.6], [80.9, 9.4]]
+  ridges: {count: 24, inner: 73.6, outer: 80, width: .9}
+  cap_ring: .55
+  fill: light
+  cap: bright
+band:
+  from: *whole
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: band, edge: mid, lining: none}
+  line: [ink, 1.5]
+  thickness: 7
+  curve: [[60, 31], [70, 28.8], [80, 25], [87, 20.6], [96, 12.6], [108, 0], [120, -14.4], [131, -29], [142, -46]]
+  half: [[60, 37.6], [82, 37.6], [82.01, 34], [100, 33.4], [146, 30.6]]
+  rows:
+  - {x0: -34, x1: 34, d0: 82, d1: 84, joints: none, mirror: false, fill: gap, line: none}
+  - {x0: -33, x1: 33, d0: 99.4, d1: 101.4, joints: none, mirror: false, fill: gap, line: none}
+  - {x0: -32, x1: 32, d0: 116, d1: 118, joints: none, mirror: false, fill: gap, line: none}
+  - {x0: -31, x1: 31, d0: 131.6, d1: 133.4, joints: none, mirror: false, fill: gap, line: none}
+  - {x0: 9.3, x1: 18.7, d0: 76.6, d1: 146, joints: [92, 109, 125, 139.6], mirror: true, fill: polish, line: [ink, 1.1]}
+  joints: none
+  studs: none
+  rivets: none
+ring:
+  from: &sharp "watchpool24.com photo 87 (straight, very sharp, 5.8 pixels per unit) and antiquorum.swiss lot 381-52"
+  layers:
+  - {points: [[-2.2, -71.2], [-1.9, -73.3], [1.9, -73.3], [2.2, -71.2], [5.3, -71.0], [5.8, -73.1], [9.5, -72.7], [9.6, -70.5], [12.7, -70.1], [13.4, -72.1], [17.0, -71.3], [16.9, -69.2], [19.9, -68.4], [20.9, -70.3], [24.4, -69.1], [24.1, -67.0], [27.0, -65.9], [28.1, -67.7], [31.5, -66.2], [30.9, -64.1], [33.7, -62.7], [35.0, -64.4], [38.2, -62.5], [37.5, -60.5], [40.1, -58.9], [41.6, -60.4], [44.6, -58.2], [43.6, -56.3], [46.0, -54.3], [47.7, -55.7], [50.4, -53.2], [49.2, -51.4], [51.4, -49.2], [53.2, -50.4], [55.7, -47.7], [54.3, -46.0], [56.3, -43.6], [58.2, -44.6], [60.4, -41.6], [58.9, -40.1], [60.5, -37.5], [62.5, -38.2], [64.4, -35.0], [62.7, -33.7], [64.1, -30.9], [66.2, -31.5], [67.7, -28.1], [65.9, -27.0], [67.0, -24.1], [69.1, -24.4], [70.3, -20.9], [68.4, -19.9], [69.2, -16.9], [71.3, -17.0], [72.1, -13.4], [70.1, -12.7], [70.5, -9.6], [72.7, -9.5], [73.1, -5.8], [71.0, -5.3], [71.2, -2.2], [73.3, -1.9], [73.3, 1.9], [71.2, 2.2], [71.0, 5.3], [73.1, 5.8], [72.7, 9.5], [70.5, 9.6], [70.1, 12.7], [72.1, 13.4], [71.3, 17.0], [69.2, 16.9], [68.4, 19.9], [70.3, 20.9], [69.1, 24.4], [67.0, 24.1], [65.9, 27.0], [67.7, 28.1], [66.2, 31.5], [64.1, 30.9], [62.7, 33.7], [64.4, 35.0], [62.5, 38.2], [60.5, 37.5], [58.9, 40.1], [60.4, 41.6], [58.2, 44.6], [56.3, 43.6], [54.3, 46.0], [55.7, 47.7], [53.2, 50.4], [51.4, 49.2], [49.2, 51.4], [50.4, 53.2], [47.7, 55.7], [46.0, 54.3], [43.6, 56.3], [44.6, 58.2], [41.6, 60.4], [40.1, 58.9], [37.5, 60.5], [38.2, 62.5], [35.0, 64.4], [33.7, 62.7], [30.9, 64.1], [31.5, 66.2], [28.1, 67.7], [27.0, 65.9], [24.1, 67.0], [24.4, 69.1], [20.9, 70.3], [19.9, 68.4], [16.9, 69.2], [17.0, 71.3], [13.4, 72.1], [12.7, 70.1], [9.6, 70.5], [9.5, 72.7], [5.8, 73.1], [5.3, 71.0], [2.2, 71.2], [1.9, 73.3], [-1.9, 73.3], [-2.2, 71.2], [-5.3, 71.0], [-5.8, 73.1], [-9.5, 72.7], [-9.6, 70.5], [-12.7, 70.1], [-13.4, 72.1], [-17.0, 71.3], [-16.9, 69.2], [-19.9, 68.4], [-20.9, 70.3], [-24.4, 69.1], [-24.1, 67.0], [-27.0, 65.9], [-28.1, 67.7], [-31.5, 66.2], [-30.9, 64.1], [-33.7, 62.7], [-35.0, 64.4], [-38.2, 62.5], [-37.5, 60.5], [-40.1, 58.9], [-41.6, 60.4], [-44.6, 58.2], [-43.6, 56.3], [-46.0, 54.3], [-47.7, 55.7], [-50.4, 53.2], [-49.2, 51.4], [-51.4, 49.2], [-53.2, 50.4], [-55.7, 47.7], [-54.3, 46.0], [-56.3, 43.6], [-58.2, 44.6], [-60.4, 41.6], [-58.9, 40.1], [-60.5, 37.5], [-62.5, 38.2], [-64.4, 35.0], [-62.7, 33.7], [-64.1, 30.9], [-66.2, 31.5], [-67.7, 28.1], [-65.9, 27.0], [-67.0, 24.1], [-69.1, 24.4], [-70.3, 20.9], [-68.4, 19.9], [-69.2, 16.9], [-71.3, 17.0], [-72.1, 13.4], [-70.1, 12.7], [-70.5, 9.6], [-72.7, 9.5], [-73.1, 5.8], [-71.0, 5.3], [-71.2, 2.2], [-73.3, 1.9], [-73.3, -1.9], [-71.2, -2.2], [-71.0, -5.3], [-73.1, -5.8], [-72.7, -9.5], [-70.5, -9.6], [-70.1, -12.7], [-72.1, -13.4], [-71.3, -17.0], [-69.2, -16.9], [-68.4, -19.9], [-70.3, -20.9], [-69.1, -24.4], [-67.0, -24.1], [-65.9, -27.0], [-67.7, -28.1], [-66.2, -31.5], [-64.1, -30.9], [-62.7, -33.7], [-64.4, -35.0], [-62.5, -38.2], [-60.5, -37.5], [-58.9, -40.1], [-60.4, -41.6], [-58.2, -44.6], [-56.3, -43.6], [-54.3, -46.0], [-55.7, -47.7], [-53.2, -50.4], [-51.4, -49.2], [-49.2, -51.4], [-50.4, -53.2], [-47.7, -55.7], [-46.0, -54.3], [-43.6, -56.3], [-44.6, -58.2], [-41.6, -60.4], [-40.1, -58.9], [-37.5, -60.5], [-38.2, -62.5], [-35.0, -64.4], [-33.7, -62.7], [-30.9, -64.1], [-31.5, -66.2], [-28.1, -67.7], [-27.0, -65.9], [-24.1, -67.0], [-24.4, -69.1], [-20.9, -70.3], [-19.9, -68.4], [-16.9, -69.2], [-17.0, -71.3], [-13.4, -72.1], [-12.7, -70.1], [-9.6, -70.5], [-9.5, -72.7], [-5.8, -73.1], [-5.3, -71.0]], fill: light, line: [ink, 1]}
+  - {r: 69.6, fill: black, line: [ink, .6]}
+  - {r: 57.8, fill: bright, line: [ink, .9]}
+  - {r: 55.4, fill: mid, line: [dark, .6]}
+  - {r: 53, fill: light, line: [dark, .5]}
+  edge: smooth
+  scale:
+  - {count: 30, first: 0, skip: [0], shape: bar, ends: square, from: 58.8, to: 61.4, width: .75, fill: print, line: none}
+  - {count: 30, first: 6, shape: bar, ends: square, from: 59.2, to: 60.8, width: .6, fill: print, line: none}
+  - {labels: [[24, 2], [48, 4], [72, 6], [96, 8]], shape: numeral, style: sans, at: 65.2, height: 5, width: 7.6, weight: normal, stroke: 0, facing: out, fill: print}
+  - {labels: [[144, 12], [168, 14], [192, 16], [216, 18], [264, 22], [288, 24], [312, 26], [336, 28]], shape: numeral, style: sans, at: 65.2, height: 5, width: 7.6, weight: normal, stroke: 0, facing: out, fill: print}
+  - {labels: [[0, 30], [120, 10], [240, 20]], shape: numeral, style: sans, at: 65, height: 6.9, width: 9.8, weight: normal, stroke: .25, facing: out, fill: print}
+  screws: none
+dial:
+  from: *sharp
+  layers:
+  - {r: 50.6, fill: scale, line: [ink, .8]}
+  - {r: 40.4, fill: dial, line: none}
+  patterns: none
+track:
+  from: *sharp
+  circles: none
+  marks:
+  - {count: 1, first: 12.7, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 26.5, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 40.4, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 54.6, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 68.4, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 82.4, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 96.8, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 111.3, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 125.8, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 140.6, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 155.4, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 171, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 189, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 203.4, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 219, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 235, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 251, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 267, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 283.6, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 299.4, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 346.8, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 332.8, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 319.6, shape: bar, ends: square, from: 40.4, to: 44.6, width: .5, fill: ink2, line: none}
+  - {count: 1, first: 19.6, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 33.5, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 47.5, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 61.5, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 75.4, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 89.6, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 104.0, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 118.5, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 133.2, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 148.0, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 163.2, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 180.0, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 196.2, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 211.2, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 227.0, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 243.0, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 259.0, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 275.3, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 291.5, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 6.4, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 353.4, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 339.8, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {count: 1, first: 326.2, shape: bar, ends: square, from: 40.4, to: 43.6, width: .45, fill: ink2, line: none}
+  - {labels: [[12.7, 750], [26.5, 740], [40.4, 730], [54.6, 720], [68.4, 710], [82.4, 700], [96.8, 690], [111.3, 680], [125.8, 670], [140.6, 660], [155.4, 650], [171, 640], [189, 630], [203.4, 620], [219, 610], [235, 600], [251, 590], [267, 580], [283.6, 570], [299.4, 560], [346.8, 770], [332.8, 780], [319.6, 790]], shape: numeral, style: sans, at: 46.8, height: 3.2, width: 5.1, weight: normal, stroke: 0, facing: out, fill: ink2}
+  - {count: 1, first: 309.6, shape: bar, ends: square, from: 41.6, to: 50, width: .45, fill: blue, line: none}
+  - {count: 1, first: 0, shape: triangle, base: 40.6, tip: 48.4, width: 4.8, fill: red, line: none}
+markers:
+  from: *sharp
+  each: {shape: bar, ends: square, from: 29.6, to: 38.8, width: 2.8, fill: bright, line: [ink2, .4]}
+  except:
+    12: &big {shape: bar, ends: square, from: 28.1, to: 39.1, width: 4.3, fill: bright, line: [ink2, .4]}
+    3: *big
+    6: *big
+    9: *big
+lettering:
+  from: *sharp
+  lines:
+  - {kind: around, r: 22.2, a0: -33, a1: 33, height: 1.7, fill: name}
+  - {kind: text, text: GENEVE, x: 0, y: -17.5, height: 2, width: 12, style: sans, weight: normal, fill: ink2}
+  - {kind: bar, x: 0, y: 15.6, width: 15.4, height: 1.7, fill: name}
+  - {kind: around, text: mm, r: 43.6, a0: 302.4, a1: 308, height: 2.9, style: sans, weight: normal, facing: out, fill: ink2}
+  - {kind: around, text: Hg, r: 43.6, a0: 311.2, a1: 315.8, height: 2.9, style: sans, weight: normal, facing: out, fill: ink2}
+  - {kind: around, text: SWISS MADE, r: 49.5, a0: 189, a1: 171, height: 1.2, style: sans, weight: normal, facing: in, fill: ink2}
+hands:
+  from: *sharp
+  time: 10:10
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[-10.4, 2], [22.6, 2], [25.4, .3]], fill: hand, line: [ink, .45], strip: {points: [[10.6, .75], [21, .75]], fill: gold}}
+  minute: {shape: points, curved: false, points: [[-11, 1.6], [35.6, 1.6], [38.8, .2]], fill: hand, line: [ink, .45], strip: {points: [[16.6, .65], [34, .65]], fill: gold}}
+  stopwatch: {angle: 25, shape: points, curved: false, points: [[-20.8, 1.9], [0, 1.15], [46.8, .15]], fill: red, line: none}      # not a stopwatch: the hand of the air pressure
+  hub:
+  - {r: .8, fill: deep, line: none}
+heights:
+  from: "watchpool24.com photo 57 (crown side, slightly from below); no source gives the thickness, so the heights are estimates"
+  ring: {r: 73, profile: [[-6, 30], [-6, 35.4], [-1, 35.8], [-1, 36.4], [0, 36.8], [0, 42.6], [-2, 44.2]], teeth: none, fill: light, cap: light, face: 44.2}
+  dial: 41
+  sunk: {r: 50.6, wall: wall}
+  glass: {r: 57.8, profile: [[0, 44.2], [-1, 47], [-5, 49.6], [-14, 52], [-30, 53.8]]}
+custom:
+- {after: markers, z: dial, from: *sharp, svg: '<g fill="#463f3b"><path transform="rotate(0 100 140)" d="M98.05 101.1h1.75v10.6h-1.75z"/><path transform="rotate(30 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(60 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(90 100 140)" d="M100.20 101.1h1.75v10.6h-1.75z"/><path transform="rotate(120 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(150 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(180 100 140)" d="M100.20 101.1h1.75v10.6h-1.75z"/><path transform="rotate(210 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(240 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(270 100 140)" d="M98.05 101.1h1.75v10.6h-1.75z"/><path transform="rotate(300 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/><path transform="rotate(330 100 140)" d="M98.8 105.9h2.4v4.3h-2.4z"/></g>'}
+back:
+  from: "watchpool24.com photo 95 (tilted, all engravings readable), turned so that the crown is on the left"
+  items:
+  - {kind: shape, width: 75.4, height: 128, corner: 0, fill: mid, line: [ink, 1]}
+  - {kind: shape, r: 66.4, fill: mid, line: [ink, 1.1]}
+  - {kind: shape, r: 62, fill: light, line: [ink, 1.3]}
+  - {kind: notches, count: 6, first: 55, at: 57.4, width: 7, height: 5.6, fill: mid, line: [ink, .9]}
+  - {kind: shape, r: 54.6, fill: steel, line: [ink, 1]}
+  - {kind: shape, r: 39, fill: bright, line: [dark, .9]}
+  - {kind: around, r: 46.6, a0: 79, a1: 137, height: 3.6, fill: engraving}
+  - {kind: around, text: GENEVE, r: 46.6, a0: 152, a1: 191, height: 4.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 46.6, a0: 346, a1: 291, height: 4, fill: engraving}
+  - {kind: text, text: "53203", x: -28.4, y: .6, height: 3.2, width: 16, turn: 92, style: sans, weight: normal, fill: engraving}
+  - {kind: shape, r: 17.6, fill: light, line: [engraving, 1]}
+  - {kind: line, through: [[-15.9, -1.2], [-12.9, -5.6], [-9.7, -9.3], [-5.6, -10.9], [-1.9, -11.6]], colour: engraving, width: 0.8}
+  - {kind: line, through: [[-15.5, 1.8], [-11.1, 0.4], [-7.3, -0.6], [-4.3, -3.2], [-2.4, -0.1], [1.5, 3.3]], colour: engraving, width: 0.9}
+  - {kind: line, through: [[-15.9, 3.7], [-14.2, 8.3], [-10.7, 4.2], [-15.9, 3.7]], colour: engraving, width: 0.7}
+  - {kind: line, through: [[-5.9, 4.2], [-12.2, 11.5]], colour: engraving, width: 0.7}
+  - {kind: line, through: [[11.5, -10.2], [4.2, -3.1], [-1.5, 7.5]], colour: engraving, width: 0.9}
+  - {kind: line, through: [[-0.6, -11.4], [0.7, -15.7], [1.5, -13.4], [2.5, -15.4], [3.2, -11.1]], colour: engraving, width: 0.6}
+  - {kind: line, through: [[0.7, 15.7], [-1.0, 12.5], [-0.6, 9.3], [2.2, 9.0], [3.6, 12.8], [6.4, 14.4], [10.8, 10.2], [15.0, 5.8]], curved: true, colour: engraving, width: 0.7}

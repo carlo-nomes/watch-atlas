@@ -1,6 +1,5 @@
 {
  "id": 177,
- "status": "page",
  "slug": "aquastar-deepstar",
  "brand": "Aquastar",
  "model": "Deepstar",
@@ -36,34 +35,52 @@
   {
    "name": "Case",
    "text": "Round steel case of about 38 mm. The top is brushed and flat, and the sides are tall, flat and brushed.",
-   "at": null
+   "at": [
+    151,
+    83
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four straight lugs that grow out of the case without a step. Seen from the front they are wide wedges with a flat, cut-off end. The outer edges run almost straight up from the widest point of the case.",
-   "at": null
+   "at": [
+    57,
+    62
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A thick ridged steel crown at 3. Above and below it two smooth round pushers with wide heads on short thinner stems. They stand at an angle, at 2 and 4.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A flat, turning, silver-coloured steel ring that stands slightly over the case. Its edge has fine teeth all around. A thin black circle divides it into two rows.",
-   "at": null
+   "at": [
+    100,
+    211.6
+   ]
   },
   {
    "name": "Outer row",
    "of": "Ring",
    "text": "Black figures that run clockwise from 12: 1.1, then P= 55 42 34 30 26 22 20 18 16 14 12 m. down to 4, then the word NORMAL, then 2.0, 1.9, 1.8, 1.7, 1.6 and 1.5 along the lower left and 1.4, 1.3 and 1.2 up the left side. All stand with their feet to the centre, so they are upside down at the bottom.",
-   "at": null
+   "at": [
+    56.8,
+    193.3
+   ]
   },
   {
    "name": "Inner row",
    "of": "Ring",
    "text": "Short black lines, one every few minutes on the right half and only at the hours on the left. The figures 1.0, 2.0, 3.0, 4.0 and 5.0 stand near 2, 4, 6, 8 and 10. At 12 sits a round glowing dot.",
-   "at": null
+   "at": [
+    45,
+    171.6
+   ]
   },
   {
    "name": "Glass",
@@ -73,49 +90,76 @@
   {
    "name": "Dial",
    "text": "Dark plum-brown with fine rays from the centre. Many of these dials were lighter or greyer when new and have changed colour with age.",
-   "at": null
+   "at": [
+    84,
+    176
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name stands in script at the upper left, with GENEVE under it. At the lower left stand a small starfish, DEEPSTAR and 10 ATM. in white.",
-   "at": null
+   "at": [
+    84,
+    119.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "A ring of thin white lines at the edge, one for each minute, with a broad white line at each hour.",
-   "at": null
+   "at": [
+    57,
+    115.5
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Wide split wedges at 12, 6 and 9, and round dots at most other hours.",
-   "at": null
+   "at": [
+    100,
+    190
+   ]
   },
   {
    "name": "Large markers",
    "of": "Hour markers",
    "text": "At 12 and 6 a wide steel wedge, split down the middle, with an orange-cream strip of glow paint between the halves. The wide end points outwards. At 9 lies a broader, shorter one.",
-   "at": null
+   "at": [
+    56,
+    140
+   ]
   },
   {
    "name": "Dots",
    "of": "Hour markers",
    "text": "Small round dots of aged orange-cream glow paint at 1, 5, 7, 8, 10 and 11. The large small dial takes the place at 2 and 4.",
-   "at": null
+   "at": [
+    66,
+    120.4
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A steel pencil hand with a long cream strip of glow paint. It ends about halfway to the edge.",
-   "at": null
+   "at": [
+    84,
+    129.3
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. It reaches the hour lines.",
-   "at": null
+   "at": [
+    120,
+    122.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin white needle from the centre to the edge, with a short thicker tail.",
-   "at": null
+   "at": [
+    100,
+    112
+   ]
   },
   {
    "name": "Date",
@@ -125,29 +169,44 @@
   {
    "name": "Small dials",
    "text": "One, at 3. The small seconds hand at 9 has no dial of its own.",
-   "at": null
+   "at": [
+    136,
+    157
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "A large flat pale cream circle, about two fifths of the dial wide, with fine circles cut into it. Black lines run around it, with the numbers 30 at the top, 10 at the lower right and 20 at the lower left. A thin black hand counts up to 30 minutes.",
-   "at": null
+   "at": [
+    130.7,
+    120
+   ]
   },
   {
    "name": "Seconds at 9",
    "of": "Small dials",
    "text": "A small white hand in the shape of a long diamond, balanced on its middle. No circle or scale is printed around it.",
-   "at": null
+   "at": [
+    69,
+    134.5
+   ]
   },
   {
    "name": "Band",
    "text": "Black rubber with a woven pattern and small diamond-shaped holes, the type known as Tropic. The edges have fine ribs.",
-   "at": null
+   "at": [
+    100,
+    45
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fits between the lugs with a small gap to the case.",
-   "at": null
+   "at": [
+    62.5,
+    69
+   ]
   }
  ],
  "views": {
@@ -155,7 +214,7 @@
   "side": "The case side is a flat brushed band that is tallest in the middle and drops down into the lugs, which end in a blunt cut below the level of the back. The toothed ring sits on top as a separate thin layer, and the domed glass rises above it. On the right the ridged crown sits between two round pushers, all at the same height.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -274,10 +333,10 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a tilted photo from Watchnet and a second one on Aquastar's own site, both of other examples. Sides after three tilted Watchnet photos of the crown side and the opposite side.",
+  "front": "Measured on the straight photo at Antiquorum (lot 381-62, case number 512060) and laid over it. The angle and shape of the pushers and all ring figures were measured again on an enlarged photo.",
+  "views": "Back after a turned photo at Aquastar and a tilted one at Watchnet of another example. Side heights after two tilted photos at Watchnet.",
   "facts": "Size, movement and date from Antiquorum. Water resistance from the dial and Gear Patrol. Patent date and inventor from Aquastar. The link with Cousteau's team from Monochrome and Gear Patrol. The names Duward and Lorenz from Hairspring and Vintage Watch Collective.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The start year is not certain. Aquastar's own pages say 1962, 1965 and mid-1960s, Antiquorum says about 1965 and Monochrome 1966. We use 1965.",
@@ -285,7 +344,10 @@
    "The dial colour changes with age. Sources call it grey, purple or brown. The drawn one is a very dark plum-brown.",
    "The width is given as 37, 38 and 40 mm.",
    "No straight photo of the back or the side was found.",
-   "No source gave the thickness or a reference number."
+   "No source gave the thickness or a reference number.",
+   "The heights in the side views are estimates, because no source gives the thickness and no straight photo of the side was found.",
+   "The case number on the back differs per watch, so it is a bar.",
+   "The curve of the strap and the woven pattern in the rubber are simplified."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

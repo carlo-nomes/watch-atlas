@@ -1,6 +1,5 @@
 {
  "id": 148,
- "status": "page",
  "slug": "kari-voutilainen-vingt-8",
  "brand": "Kari Voutilainen",
  "model": "Vingt-8",
@@ -36,69 +35,108 @@
   {
    "name": "Case",
    "text": "Round polished case of 18 carat white gold, 39 mm wide and 11.5 mm thick.",
-   "at": null
+   "at": [
+    36,
+    176
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four short, solid lugs shaped like water drops. They bulge outwards in the middle and get narrower at the tip and where they meet the case.",
-   "at": null
+   "at": [
+    54.5,
+    70
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A large white gold crown at 3 with deep, straight ribs and a flat end.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth, rounded, polished ring with a fine step at its outer edge.",
-   "at": null
+   "at": [
+    168,
+    140
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire.",
-   "at": null
+   "at": [
+    146.5,
+    95
+   ]
   },
   {
    "name": "Dial",
    "text": "Blue, in zones. The middle disc is light blue with an engraved wave pattern. The band with the numerals is darker, with tiny pyramids. A smooth dark blue ring runs around the edge.",
-   "at": null
+   "at": [
+    126,
+    144
+   ]
   },
   {
    "name": "Lettering",
    "text": "HAND at the left and MADE at the right of the seconds dial, small and white, along the edge.",
-   "at": null
+   "at": [
+    80.6,
+    189.6
+   ]
   },
   {
    "name": "Name plate",
    "of": "Lettering",
    "text": "A curved dark blue plate with a thin frame between the centre and XII. It holds the name in white capitals.",
-   "at": null
+   "at": [
+    100,
+    112.7
+   ]
   },
   {
    "name": "Minute track",
    "text": "Small white dots on the outer ring, larger every five minutes. At 12, 3, 6 and 9 there is a polished metal pin instead.",
-   "at": null
+   "at": [
+    151.3,
+    169.6
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Raised Roman numerals in dark metal with bright edges: VIII, IX, X, XI, XII, I, II, III and IV. VIII and IV stand with their feet to the edge, so they read upright. The others point outward from the centre.",
-   "at": null
+   "at": [
+    52,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A thin white gold needle that widens into a large open ring with a blued steel edge. A dark arrow point follows. The tip reaches the numerals.",
-   "at": null
+   "at": [
+    78,
+    125
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same design, longer and with a smaller ring. The tip reaches the outer ring.",
-   "at": null
+   "at": [
+    116,
+    125.6
+   ]
   },
   {
    "name": "Centre",
    "of": "Minute hand",
    "text": "A blue steel hub around a small steel pin.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Seconds hand",
@@ -113,29 +151,44 @@
   {
    "name": "Small dials",
    "text": "One, at 6, for the seconds. It takes the place of V, VI and VII.",
-   "at": null
+   "at": [
+    122,
+    170
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "Large and round, about two fifths as wide as the main dial. A dark blue ring carries white numbers from 05 to 60 in steps of five, which point outward, and a circle of dots. The middle has a fine engraved pattern.",
-   "at": null
+   "at": [
+    100,
+    182
+   ]
   },
   {
    "name": "Small seconds hand",
    "of": "Small dials",
    "text": "A thin gold needle on a blue hub, with an open ring at its tail.",
-   "at": null
+   "at": [
+    90,
+    175.6
+   ]
   },
   {
    "name": "Band",
    "text": "Dark blue alligator with large squares and thick blue stitches.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap end is straight and sits between the lugs, with a narrow gap to the round case.",
-   "at": null
+   "at": [
+    66.5,
+    71.5
+   ]
   }
  ],
  "views": {
@@ -143,7 +196,7 @@
   "side": "The rounded front ring and a slightly rounded wall are separated by a groove. A second thin edge marks the back. The drop-shaped lugs look like separate pieces set on the wall. They are thick and bend down. The ribbed crown has a flat polished end.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -276,17 +329,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after the straight photo of the same watch. Side after an angled photo of its crown side. Both from European Watch Company.",
+  "front": "Measured on the straight front photo of the drawn watch and laid over it. The engraving is reduced to quiet lines: waves in the middle, a fine lattice in the band with the numerals.",
+  "views": "Back after the straight photo of the same watch. Sides and turned views after an angled photo of its crown side and the listed 11.5 mm. All from European Watch Company.",
   "facts": "Sizes, 65 hours and water resistance read on the prize entry of 2011. Start in 2011 from Phillips and Hairspring, history from SJX and Phillips, prices from Phillips. Front, back and side compared with the photos.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "The seller's title calls the dial white and one field calls the case rose gold. The photos show a blue dial and pale metal, and the text says white gold.",
    "Dials are made to order. There is no single standard version.",
    "The number of jewels differs between auction pages.",
    "No straight side photo was found.",
-   "Sources give 65 or 50 hours of running time."
+   "Sources give 65 or 50 hours of running time.",
+   "The fine pattern in the middle of the seconds dial is too small to show and is left out.",
+   "The number 28-031 on the back belongs to the watch in the photo.",
+   "The heights of the lugs and the crown come from an angled photo and are rough.",
+   "The small parts around the balance wheel are simplified."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

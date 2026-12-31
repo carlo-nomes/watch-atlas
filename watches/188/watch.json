@@ -1,6 +1,5 @@
 {
  "id": 188,
- "status": "page",
  "slug": "yema-superman",
  "brand": "Yema",
  "model": "Superman",
@@ -36,91 +35,142 @@
   {
    "name": "Case",
    "text": "Round steel case of 38.5 mm with polished sides.",
-   "at": null
+   "at": [
+    151,
+    85
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long straight lugs that get narrower towards the tip. Their outer sides run in one line with the case. Each has a hole for the strap pin.",
-   "at": null
+   "at": [
+    58,
+    60
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A large ribbed steel crown at 3 without a clear emblem.",
-   "at": null
+   "at": [
+    184,
+    140
+   ]
   },
   {
    "name": "Crown guard",
    "of": "Crown and buttons",
    "text": "The right side of the case runs out into two pointed guards, above and below the crown, so the case is wider there.",
-   "at": null
+   "at": [
+    176,
+    118
+   ]
   },
   {
    "name": "Ring",
    "text": "A turning ring with a glossy black insert and a finely notched steel edge.",
-   "at": null
+   "at": [
+    27.8,
+    140
+   ]
   },
   {
    "name": "Dive scale",
    "of": "Ring",
    "text": "Pale numerals 10, 20, 30, 40 and 50 with their feet towards the centre, thick bars at the five-minute places between them and thin lines for the other minutes.",
-   "at": null
+   "at": [
+    34.5,
+    158
+   ]
   },
   {
    "name": "Ring marker",
    "of": "Ring",
    "text": "A small cream shield-shaped mark at zero, now at 12.",
-   "at": null
+   "at": [
+    100,
+    74
+   ]
   },
   {
    "name": "Ring lock",
    "of": "Ring",
-   "text": "A square steel frame that starts at the crown and lies over the ring at 3. Through its window you see a piece of the scale.",
-   "at": null
+   "text": "A steel frame that rises beside the crown and lies over the ring at 3. Its two outer corners are cut off. Through its window you see a piece of the scale.",
+   "at": [
+    173.5,
+    140
+   ]
   },
   {
    "name": "Glass",
    "text": "Thick domed plastic with a pale edge, higher than the ring.",
-   "at": null
+   "at": [
+    100,
+    81.7
+   ]
   },
   {
    "name": "Dial",
    "text": "Blue with fine vertical brushing. It looks almost black at some angles.",
-   "at": null
+   "at": [
+    80,
+    150
+   ]
   },
   {
    "name": "Lettering",
    "text": "A Y-shaped emblem and the maker name under 12, then SUPERMAN in small capitals. 990 FEET and AUTOMATIC stand above 6.",
-   "at": null
+   "at": [
+    100,
+    124.3
+   ]
   },
   {
    "name": "Minute track",
    "text": "Thin white lines around the edge of the dial.",
-   "at": null
+   "at": [
+    56.5,
+    161
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Cream paint: a long triangle at 12 that points to the centre, round dots, and upright and flat bars at 6 and 9. No marker at 3.",
-   "at": null
+   "at": [
+    61,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A short straight bar with a dark edge, a cream fill and a small dark point.",
-   "at": null
+   "at": [
+    84,
+    129.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same bar, longer, with a broad cream arrowhead that reaches the hour dots.",
-   "at": null
+   "at": [
+    116,
+    128
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin white needle that reaches the minute track.",
-   "at": null
+   "at": [
+    89,
+    163.5
+   ]
   },
   {
    "name": "Date",
    "text": "A square window at 3 with a pale frame, black figures on white.",
-   "at": null
+   "at": [
+    138.6,
+    140.4
+   ]
   },
   {
    "name": "Small dials",
@@ -130,12 +180,18 @@
   {
    "name": "Band",
    "text": "Dark blue leather with a fine crossed grain and blue stitching, 19 mm wide.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight at the case.",
-   "at": null
+   "at": [
+    100,
+    64.5
+   ]
   }
  ],
  "views": {
@@ -299,17 +355,20 @@
   }
  ],
  "review": {
-  "views": "Back and sides after photos of the drawn watch (Analog Shift). One of them is a level view from the end of the watch, the other is angled.",
+  "views": "Heights after the level photo of the same watch from the end of the case. Back after the straight photo from above, turned upright.",
   "facts": "Size and depth from Analog Shift, the year and the lock from Fratello, WatchGecko and Worn & Wound, the air force from Yema. Founder checked with Antiquorum, 1963 also with Gear Patrol.",
   "open": [
    "Sources disagree on the start. Most say 1963. One seller links the first model to a patent of May 1967, and Antiquorum puts the 300 metre Superman in 1968.",
    "The seller gives no year for the drawn watch.",
    "Thickness and length come from another Superman of about the same size.",
    "The tip of the seconds hand cannot be seen clearly on the photos. It may carry a small glowing spot.",
-   "Worn & Wound calls the founder Louis Belmont, Antiquorum Henry Louis Belmont."
+   "Worn & Wound calls the founder Louis Belmont, Antiquorum Henry Louis Belmont.",
+   "The dark band around the dial on the photo comes from the thick glass. The drawing shows it only as a darker blue towards the edge.",
+   "The white plastic piece behind the strap on the photo belongs to the photographer's stand and is left out.",
+   "The curve of the strap is an estimate."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Measured on the straight photo at Analog:Shift (AS03502) and laid over it by eye: dial, markers, hands, ring and lugs agree within about one unit. The bracket and the crown were measured again on an enlarged photo; the bracket was also checked on a sharp photo of a 55 00 16.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

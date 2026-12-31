@@ -1,0 +1,185 @@
+# Kari Voutilainen Vingt-8 in white gold, 39 mm, blue engraved dial with Roman numerals, about 2014. Case 39 mm = 146 units.
+# Front and back measured on straight photos of one watch; heights from an angled photo of the same watch and the listed thickness.
+watch: 148
+mm: 3.744
+colours: {gold: '#d8d3cc', light: '#ece8e2', bright: '#f7f5f2', dark: '#a49d95', deep: '#5f5a55', mid: '#5470b0', wave: '#7a92cc', wavel: '#6d86c2', band: '#1f3f7a', pyr: '#315695', edge: '#16305f', edge2: '#2b4c86', numeral: '#3b4450', white: '#f2f4f8', soft: '#ccd4e4', blued: '#1c6fb0', blued_dark: '#0f3f6b', needle: '#d9d2c4', strap: '#26304a', strap_edge: '#1a2236', scale: '#151c2e', stitch: '#2163a8', lining: '#b4683c', brushed: '#cfcac4', plate: '#c1b58d', stripe: '#d3c79c', recess: '#8b7f66', plate_line: '#6b5f3f', steel: '#d3d6da', wheel: '#a9adb3', black: '#22262d', bronze: '#7c5a45', copper: '#c98d69', ruby: '#a1337f'}
+case:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit); heights from europeanwatch.com angled photo of the crown side of the same watch, and 11.5 mm in total"
+  kind: lugs
+  fill: {top: light, side: gold, under: brushed}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-1.6, 3], [-.6, 5.6], [0, 9], [0, 15], [-.6, 20], [-1.4, 22]]}
+  lug_gap: 74.4
+  lug_wall: 56
+  lug_inside: [[0, 37.2], [87, 37.2]]
+  lug_root: 55
+  lug_outside: [[55, 44.6], [57, 45.4], [60, 47.2], [63, 49], [66.5, 49.9], [71, 49.9], [75, 49], [79, 47.1], [82.5, 44.8], [85, 42.2], [86.6, 39.4]]
+  corner: 1
+  top: [[0, 17], [55, 17], [57, 19], [59.5, 22], [63, 24.4], [67.5, 25.4], [72, 24.6], [76.5, 21.8], [80.5, 17.4], [83.6, 12.4], [85.8, 7.6], [86.6, 4]]
+  below: [[0, 8], [55, 8], [57, 6.6], [59.5, 4], [63, 1.4], [67.5, -.8], [72, -2.4], [76.5, -3.2], [80.5, -2.8], [83.6, -1.2], [85.8, 1.2], [86.6, 3]]
+  back: {r: 72.2, profile: [[-3, 0], [-.6, 1], [0, 3.4]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit); height from europeanwatch.com angled photo of the crown side of the same watch, and 11.5 mm in total"
+  angle: 90
+  z: 12
+  shape: round
+  profile: [[69, 8.6], [71.6, 8.6], [72, 10.8], [73, 11.8], [77, 11.8], [80.8, 11.8], [82.2, 10.4], [83.4, 10.2]]
+  ridges: {count: 28, inner: 73, outer: 80.8, width: 1.2}
+  cap_ring: .82
+  fill: gold
+  cap: light
+band:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit); the strap bends away in the photo, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 73.6
+  gap: 3.5
+  fill: {face: strap, edge: strap_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 8
+  curve: [[73.6, 8], [77, 10], [82, 9], [90, 4], [100, -4], [112, -15], [125, -29], [142, -50]]
+  half: [[73.6, 36.4], [90, 35.8], [110, 34.6], [146, 32.4]]
+  grain: {kind: crocodile, middle: 38, scale: 30, small: 12, seed: 3, colour: scale, width: .9}
+  stitching: {inset: 9, start: 86, colour: stitch, width: 1.9, dash: 5 2.6, across: false}
+ring:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  layers:
+  - {r: 73, fill: gold, line: [ink, 1.2]}
+  - {r: 70.6, fill: light, line: [dark, .6]}
+  - {r: 65.6, fill: dark, line: none}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  layers:
+  - {r: 62.8, fill: edge, line: [ink, 1]}
+  - {r: 56.4, fill: band, line: [edge2, .5]}
+  patterns: [{kind: squares, r: 55.8, step: 3.6, turn: 45, colour: pyr, line_width: .3}]
+custom:
+- after: dial
+  z: dial
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  items:
+  - {kind: shape, r: 40.3, fill: mid, line: [edge, .8]}
+  - {kind: pattern, pattern: waves, r: 39.6, step: 3.6, height: .7, length: 10, colour: wavel, line_width: .4}
+  - {kind: shape, points: [[-17.55, -25.07], [-14.67, -26.86], [-11.6, -28.32], [-8.39, -29.43], [-5.07, -30.18], [-1.7, -30.55], [1.7, -30.55], [5.07, -30.18], [8.39, -29.43], [11.6, -28.32], [14.67, -26.86], [17.55, -25.07], [13.77, -19.66], [11.5, -21.06], [9.1, -22.21], [6.58, -23.08], [3.98, -23.67], [1.33, -23.96], [-1.33, -23.96], [-3.98, -23.67], [-6.58, -23.08], [-9.1, -22.21], [-11.5, -21.06], [-13.77, -19.66]], fill: band, line: [edge, .9]}
+  - {kind: shape, points: [[-16.18, -24.91], [-13.48, -26.46], [-10.64, -27.73], [-7.69, -28.69], [-4.65, -29.33], [-1.55, -29.66], [1.55, -29.66], [4.65, -29.33], [7.69, -28.69], [10.64, -27.73], [13.48, -26.46], [16.18, -24.91], [13.56, -20.88], [11.3, -22.19], [8.92, -23.25], [6.44, -24.05], [3.9, -24.59], [1.3, -24.87], [-1.3, -24.87], [-3.9, -24.59], [-6.44, -24.05], [-8.92, -23.25], [-11.3, -22.19], [-13.56, -20.88]], fill: none, line: [wave, .35]}
+- {after: markers, z: dial, from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)", svg: '<path d="M92 85.5L94.3 85.5L99.3 97L97 97ZM97.3 85.5L99 85.5L94 97L92.3 97ZM91.2 85.95L95.1 85.95L95.1 85.05L91.2 85.05ZM96.2 85.95L100.1 85.95L100.1 85.05L96.2 85.05ZM91.2 97.45L95.1 97.45L95.1 96.55L91.2 96.55ZM96.2 97.45L100.1 97.45L100.1 96.55L96.2 96.55ZM101.6 85.5L103.9 85.5L103.9 97L101.6 97ZM100.8 85.95L104.7 85.95L104.7 85.05L100.8 85.05ZM100.8 97.45L104.7 97.45L104.7 96.55L100.8 96.55ZM105.7 85.5L108 85.5L108 97L105.7 97ZM104.9 85.95L108.8 85.95L108.8 85.05L104.9 85.05ZM104.9 97.45L108.8 97.45L108.8 96.55L104.9 96.55ZM126.25 92.23L128.25 93.38L122.5 103.34L120.5 102.19ZM125.34 92.22L128.71 94.17L129.16 93.39L125.79 91.44ZM119.59 102.18L122.96 104.13L123.41 103.35L120.04 101.4ZM145.6 109.98L146.75 111.97L136.79 117.72L135.64 115.73ZM144.81 109.51L146.76 112.89L147.54 112.44L145.59 109.06ZM134.85 115.26L136.8 118.64L137.58 118.19L135.63 114.81ZM147.65 113.53L148.8 115.52L138.84 121.27L137.69 119.28ZM146.86 113.06L148.81 116.44L149.59 115.99L147.64 112.61ZM136.9 118.81L138.85 122.19L139.63 121.74L137.68 118.36ZM154.5 134.75L154.5 137.05L143 137.05L143 134.75ZM154.05 133.95L154.05 137.85L154.95 137.85L154.95 133.95ZM142.55 133.95L142.55 137.85L143.45 137.85L143.45 133.95ZM154.5 138.85L154.5 141.15L143 141.15L143 138.85ZM154.05 138.05L154.05 141.95L154.95 141.95L154.95 138.05ZM142.55 138.05L142.55 141.95L143.45 141.95L143.45 138.05ZM154.5 142.95L154.5 145.25L143 145.25L143 142.95ZM154.05 142.15L154.05 146.05L154.95 146.05L154.95 142.15ZM142.55 142.15L142.55 146.05L143.45 146.05L143.45 142.15ZM134.21 166.74L135.36 164.75L145.32 170.5L144.17 172.49ZM134.2 167.66L136.15 164.28L135.37 163.83L133.42 167.21ZM144.16 173.41L146.11 170.03L145.33 169.58L143.38 172.96ZM136.51 162.76L137.66 160.76L148.92 164.26L147.77 166.25ZM139.26 157.99L140.11 156.52L148.82 164.44L147.97 165.91ZM136.5 163.67L138.45 160.3L137.67 159.85L135.72 163.22ZM139.1 159.17L141.05 155.79L140.27 155.34L138.32 158.72ZM57.69 152.71L58.84 154.7L50.18 162.7L49.03 160.71ZM60.44 157.47L61.29 158.95L50.08 162.53L49.23 161.06ZM56.9 152.24L58.85 155.62L59.63 155.17L57.68 151.79ZM59.5 156.75L61.45 160.12L62.23 159.67L60.28 156.3ZM62.59 161.2L63.74 163.19L53.78 168.94L52.63 166.95ZM61.8 160.73L63.75 164.11L64.53 163.66L62.58 160.28ZM51.84 166.48L53.79 169.86L54.57 169.41L52.62 166.03ZM64.64 164.75L65.79 166.74L55.83 172.49L54.68 170.5ZM63.85 164.28L65.8 167.66L66.58 167.21L64.63 163.83ZM53.89 170.03L55.84 173.41L56.62 172.96L54.67 169.58ZM66.69 168.3L67.84 170.29L57.88 176.04L56.73 174.05ZM65.9 167.83L67.85 171.21L68.63 170.76L66.68 167.38ZM55.94 173.58L57.89 176.96L58.67 176.51L56.72 173.13ZM45.5 145.95L45.5 143.65L57 143.65L57 145.95ZM45.95 146.75L45.95 142.85L45.05 142.85L45.05 146.75ZM57.45 146.75L57.45 142.85L56.55 142.85L56.55 146.75ZM45.5 141.35L45.5 139.05L57 134.05L57 136.35ZM45.5 136.05L45.5 134.35L57 139.35L57 141.05ZM45.95 142.15L45.95 138.25L45.05 138.25L45.05 142.15ZM45.95 137.15L45.95 133.25L45.05 133.25L45.05 137.15ZM57.45 142.15L57.45 138.25L56.55 138.25L56.55 142.15ZM57.45 137.15L57.45 133.25L56.55 133.25L56.55 137.15ZM50.98 115.91L52.13 113.92L64.59 115.34L63.44 117.33ZM53.63 111.32L54.48 109.85L61.94 119.93L61.09 121.4ZM50.97 116.83L52.92 113.45L52.14 113L50.19 116.38ZM53.47 112.5L55.42 109.12L54.64 108.67L52.69 112.05ZM60.93 122.58L62.88 119.2L62.1 118.75L60.15 122.13ZM63.43 118.25L65.38 114.87L64.6 114.42L62.65 117.8ZM67.6 95.78L69.59 94.63L79.67 102.09L77.68 103.24ZM72.19 93.13L73.66 92.28L75.08 104.74L73.61 105.59ZM67.13 96.57L70.51 94.62L70.06 93.84L66.68 95.79ZM71.46 94.07L74.84 92.12L74.39 91.34L71.01 93.29ZM72.88 106.53L76.26 104.58L75.81 103.8L72.43 105.75ZM77.21 104.03L80.59 102.08L80.14 101.3L76.76 103.25ZM75.91 90.98L77.9 89.83L83.65 99.79L81.66 100.94ZM75.44 91.77L78.82 89.82L78.37 89.04L74.99 90.99ZM81.19 101.73L84.57 99.78L84.12 99L80.74 100.95Z" fill="#cdd2da" stroke="#cdd2da" stroke-width="1" stroke-linejoin="round"/><path d="M92 85.5L94.3 85.5L99.3 97L97 97ZM97.3 85.5L99 85.5L94 97L92.3 97ZM91.2 85.95L95.1 85.95L95.1 85.05L91.2 85.05ZM96.2 85.95L100.1 85.95L100.1 85.05L96.2 85.05ZM91.2 97.45L95.1 97.45L95.1 96.55L91.2 96.55ZM96.2 97.45L100.1 97.45L100.1 96.55L96.2 96.55ZM101.6 85.5L103.9 85.5L103.9 97L101.6 97ZM100.8 85.95L104.7 85.95L104.7 85.05L100.8 85.05ZM100.8 97.45L104.7 97.45L104.7 96.55L100.8 96.55ZM105.7 85.5L108 85.5L108 97L105.7 97ZM104.9 85.95L108.8 85.95L108.8 85.05L104.9 85.05ZM104.9 97.45L108.8 97.45L108.8 96.55L104.9 96.55ZM126.25 92.23L128.25 93.38L122.5 103.34L120.5 102.19ZM125.34 92.22L128.71 94.17L129.16 93.39L125.79 91.44ZM119.59 102.18L122.96 104.13L123.41 103.35L120.04 101.4ZM145.6 109.98L146.75 111.97L136.79 117.72L135.64 115.73ZM144.81 109.51L146.76 112.89L147.54 112.44L145.59 109.06ZM134.85 115.26L136.8 118.64L137.58 118.19L135.63 114.81ZM147.65 113.53L148.8 115.52L138.84 121.27L137.69 119.28ZM146.86 113.06L148.81 116.44L149.59 115.99L147.64 112.61ZM136.9 118.81L138.85 122.19L139.63 121.74L137.68 118.36ZM154.5 134.75L154.5 137.05L143 137.05L143 134.75ZM154.05 133.95L154.05 137.85L154.95 137.85L154.95 133.95ZM142.55 133.95L142.55 137.85L143.45 137.85L143.45 133.95ZM154.5 138.85L154.5 141.15L143 141.15L143 138.85ZM154.05 138.05L154.05 141.95L154.95 141.95L154.95 138.05ZM142.55 138.05L142.55 141.95L143.45 141.95L143.45 138.05ZM154.5 142.95L154.5 145.25L143 145.25L143 142.95ZM154.05 142.15L154.05 146.05L154.95 146.05L154.95 142.15ZM142.55 142.15L142.55 146.05L143.45 146.05L143.45 142.15ZM134.21 166.74L135.36 164.75L145.32 170.5L144.17 172.49ZM134.2 167.66L136.15 164.28L135.37 163.83L133.42 167.21ZM144.16 173.41L146.11 170.03L145.33 169.58L143.38 172.96ZM136.51 162.76L137.66 160.76L148.92 164.26L147.77 166.25ZM139.26 157.99L140.11 156.52L148.82 164.44L147.97 165.91ZM136.5 163.67L138.45 160.3L137.67 159.85L135.72 163.22ZM139.1 159.17L141.05 155.79L140.27 155.34L138.32 158.72ZM57.69 152.71L58.84 154.7L50.18 162.7L49.03 160.71ZM60.44 157.47L61.29 158.95L50.08 162.53L49.23 161.06ZM56.9 152.24L58.85 155.62L59.63 155.17L57.68 151.79ZM59.5 156.75L61.45 160.12L62.23 159.67L60.28 156.3ZM62.59 161.2L63.74 163.19L53.78 168.94L52.63 166.95ZM61.8 160.73L63.75 164.11L64.53 163.66L62.58 160.28ZM51.84 166.48L53.79 169.86L54.57 169.41L52.62 166.03ZM64.64 164.75L65.79 166.74L55.83 172.49L54.68 170.5ZM63.85 164.28L65.8 167.66L66.58 167.21L64.63 163.83ZM53.89 170.03L55.84 173.41L56.62 172.96L54.67 169.58ZM66.69 168.3L67.84 170.29L57.88 176.04L56.73 174.05ZM65.9 167.83L67.85 171.21L68.63 170.76L66.68 167.38ZM55.94 173.58L57.89 176.96L58.67 176.51L56.72 173.13ZM45.5 145.95L45.5 143.65L57 143.65L57 145.95ZM45.95 146.75L45.95 142.85L45.05 142.85L45.05 146.75ZM57.45 146.75L57.45 142.85L56.55 142.85L56.55 146.75ZM45.5 141.35L45.5 139.05L57 134.05L57 136.35ZM45.5 136.05L45.5 134.35L57 139.35L57 141.05ZM45.95 142.15L45.95 138.25L45.05 138.25L45.05 142.15ZM45.95 137.15L45.95 133.25L45.05 133.25L45.05 137.15ZM57.45 142.15L57.45 138.25L56.55 138.25L56.55 142.15ZM57.45 137.15L57.45 133.25L56.55 133.25L56.55 137.15ZM50.98 115.91L52.13 113.92L64.59 115.34L63.44 117.33ZM53.63 111.32L54.48 109.85L61.94 119.93L61.09 121.4ZM50.97 116.83L52.92 113.45L52.14 113L50.19 116.38ZM53.47 112.5L55.42 109.12L54.64 108.67L52.69 112.05ZM60.93 122.58L62.88 119.2L62.1 118.75L60.15 122.13ZM63.43 118.25L65.38 114.87L64.6 114.42L62.65 117.8ZM67.6 95.78L69.59 94.63L79.67 102.09L77.68 103.24ZM72.19 93.13L73.66 92.28L75.08 104.74L73.61 105.59ZM67.13 96.57L70.51 94.62L70.06 93.84L66.68 95.79ZM71.46 94.07L74.84 92.12L74.39 91.34L71.01 93.29ZM72.88 106.53L76.26 104.58L75.81 103.8L72.43 105.75ZM77.21 104.03L80.59 102.08L80.14 101.3L76.76 103.25ZM75.91 90.98L77.9 89.83L83.65 99.79L81.66 100.94ZM75.44 91.77L78.82 89.82L78.37 89.04L74.99 90.99ZM81.19 101.73L84.57 99.78L84.12 99L80.74 100.95Z" fill="#3b4450"/>'}
+- after: small_dials
+  z: dial
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  items:
+  - {kind: shape, centre: [-9.96, 35.55], r: 3, fill: none, line: [ink, 1.5]}
+  - {kind: shape, centre: [-9.96, 35.55], r: 3, fill: none, line: [needle, .8]}
+- {after: hands, z: dial, from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)", svg: '<path d="M66.34 117.3L75.93 119.54L72.01 125.34ZM143.99 100.39L139.38 108.71L135.24 104.11Z" fill="#d5d2cd" stroke="#15171c" stroke-width=".5"/><path d="M66.34 117.3L73.97 122.44L72.01 125.34ZM143.99 100.39L137.31 106.41L135.24 104.11Z" fill="#6f747c"/><circle cx="77.95" cy="125.13" fill="none" r="5.2" stroke="#0f3f6b" stroke-width="1.8"/><circle cx="77.95" cy="125.13" fill="none" r="5.25" stroke="#1c6fb0" stroke-width=".9"/><circle cx="77.95" cy="125.13" fill="none" r="4.35" stroke="#ece8e2" stroke-width=".7"/><circle cx="134.41" cy="109.02" fill="none" r="4" stroke="#0f3f6b" stroke-width="1.7"/><circle cx="134.41" cy="109.02" fill="none" r="4.05" stroke="#1c6fb0" stroke-width=".9"/><circle cx="134.41" cy="109.02" fill="none" r="3.2" stroke="#ece8e2" stroke-width=".7"/>'}
+order: [track, markers, small_dials, lettering, hands]
+track:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: dot, at: 59.2, size: .45, fill: white, line: none}
+  - {count: 12, first: 0, skip: [0, 90, 180, 270], shape: dot, at: 59.2, size: .85, fill: white, line: none}
+  - {count: 4, first: 0, shape: dot, at: 59.2, size: 1.7, fill: light, line: [deep, .4]}
+markers:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  each: none
+  except: none
+small_dials:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  list:
+  - centre: [0, 29.8]
+    shows: running seconds
+    layers: [{r: 24.4, fill: edge, line: [edge2, .6]}, {r: 15.8, fill: band, line: [edge2, .5]}]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: dot, at: 22.2, size: .3, fill: white, line: none}
+    - {count: 12, first: 0, shape: dot, at: 22.2, size: .6, fill: white, line: none}
+    - {labels: [[0, "60"], [30, "05"], [60, "10"], [90, "15"], [120, "20"], [150, "25"], [180, "30"], [210, "35"], [240, "40"], [270, "45"], [300, "50"], [330, "55"]], shape: numeral, at: 19, height: 3, width: 4.2, style: sans, weight: normal, stroke: 0, facing: out, fill: white}
+    hands: [{angle: 60, shape: points, curved: false, points: [[-8.4, .5], [21, .5], [22.2, .2]], fill: needle, line: [ink, .3]}]
+    hub: [{r: 3, fill: black, line: [blued, .9]}, {r: .8, fill: steel, line: none}]
+lettering:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  lines:
+  - {kind: around, r: 27.3, a0: -28, a1: 28, height: 1.9, fill: soft}
+  - {kind: around, text: HAND, r: 53, a0: 206, a1: 196.6, height: 1.9, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: MADE, r: 53, a0: 163.4, a1: 154, height: 1.9, style: sans, weight: normal, facing: in, fill: white}
+hands:
+  from: "europeanwatch.com front photo of the white gold watch 28-031 (straight, 4.25 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[4, .8], [20.6, 1.1]], fill: needle, line: [ink, .4]}
+  minute: {shape: points, curved: false, points: [[4, .7], [41.6, .8]], fill: needle, line: [ink, .4]}
+  hub:
+  - {r: 4.5, fill: blued, line: [blued_dark, .5]}
+  - {r: 2.9, fill: black, line: none}
+  - {r: 1.1, fill: steel, line: none}
+heights:
+  from: "europeanwatch.com angled photo of the crown side of the same watch, and 11.5 mm in total"
+  ring: {r: 73, profile: [[-1.4, 22], [0, 22.6], [0, 24], [-2.2, 25], [-2.2, 28], [-3.6, 33], [-6.6, 36.6], [-7.6, 37]], teeth: none, fill: gold, cap: light, face: [[62.8, 36], [65.6, 37], [69, 34], [70.6, 27], [73, 24]]}
+  dial: 33.4
+  glass: {r: 65.4, profile: [[0, 36.8], [-1.6, 38.6], [-9, 40.6], [-24, 42.4], [-44, 43]]}
+back:
+  from: "europeanwatch.com back photo of the same watch (straight)"
+  strap: {fold: 14, stitching: stitch}
+  items:
+  - {kind: shape, r: 72.2, fill: brushed, line: [ink, 1.3]}
+  - {kind: shape, r: 60.4, fill: light, line: [deep, .7]}
+  - {kind: shape, r: 55.4, fill: recess, line: [ink, 1.1]}
+  - {kind: balance, centre: [3.4, 3], r: 13.4, width: 1.6, fill: bronze, turn: 70}
+  - {kind: balance, centre: [-3.4, 20], r: 9, width: 1.3, fill: bronze, turn: 20}
+  - {kind: shape, points: [[22.6, 32], [24.6, 42], [25, 48.4], [16, 52], [11, 53.2], [14, 44]], fill: plate, line: [plate_line, .7]}
+  - {kind: shape, points: [[28, 34], [36, 36], [40.6, 36.4], [34, 42.6], [27.6, 47], [27, 40]], fill: plate, line: [plate_line, .7]}
+  - {kind: shape, points: [[42, 14], [53.4, 11], [51, 19.6], [46, 29], [42, 31], [35, 25]], fill: plate, line: [plate_line, .7]}
+  - {kind: shape, points: [[-4, 27], [2, 27], [4, 31], [0.6, 36], [1.6, 44], [0, 54.4], [-10, 53.6], [-16, 52], [-12, 40], [-6, 33]], fill: plate, line: [plate_line, .8]}
+  - {kind: shape, points: [[-43, 33.4], [-30, 30], [-22, 26], [-15, 20], [-12.6, 15], [-9, 13], [-5, 15], [-4.6, 20], [-8, 23], [-11.6, 24], [-11, 31], [-7, 32], [-10, 34.6], [-18, 43], [-22.21, 49.88], [-27.92, 46.92], [-33.24, 43.32], [-38.1, 39.11], [-42.43, 34.36]], fill: plate, line: [plate_line, .8]}
+  - {kind: shape, points: [[-46.3, 28.93], [-49.1, 23.88], [-51.35, 18.55], [-53.02, 13.02], [-54.1, 7.35], [-54.58, 1.59], [-54.44, -4.19], [-53.69, -9.92], [-52.34, -15.54], [-50.41, -20.98], [-47.91, -26.19], [-44.87, -31.11], [-41.33, -35.68], [-37.33, -39.85], [-32.91, -43.57], [-28.12, -46.8], [-23.02, -49.51], [-17.66, -51.67], [-12.1, -53.24], [-6.4, -54.22], [-0.64, -54.6], [5.14, -54.36], [10.85, -53.51], [16.45, -52.06], [21.86, -50.03], [27.02, -47.44], [31.89, -44.32], [36.39, -40.7], [40.49, -36.63], [44.13, -32.14], [47.28, -27.3], [44, -25.4], [36, -22], [24, -15], [16, -9], [11, -2], [8, 4], [2, 6.5], [-6, 8], [-13, 12], [-18, 18], [-24, 24], [-32, 27], [-40, 28.4]], fill: plate, line: [plate_line, .8]}
+  - {kind: pattern, pattern: stripes, points: [[-46.3, 28.93], [-49.1, 23.88], [-51.35, 18.55], [-53.02, 13.02], [-54.1, 7.35], [-54.58, 1.59], [-54.44, -4.19], [-53.69, -9.92], [-52.34, -15.54], [-50.41, -20.98], [-47.91, -26.19], [-44.87, -31.11], [-41.33, -35.68], [-37.33, -39.85], [-32.91, -43.57], [-28.12, -46.8], [-23.02, -49.51], [-17.66, -51.67], [-12.1, -53.24], [-6.4, -54.22], [-0.64, -54.6], [5.14, -54.36], [10.85, -53.51], [16.45, -52.06], [21.86, -50.03], [27.02, -47.44], [31.89, -44.32], [36.39, -40.7], [40.49, -36.63], [44.13, -32.14], [47.28, -27.3], [44, -25.4], [36, -22], [24, -15], [16, -9], [11, -2], [8, 4], [2, 6.5], [-6, 8], [-13, 12], [-18, 18], [-24, 24], [-32, 27], [-40, 28.4]], step: 9, turn: 38, offset: 0, colour: stripe, line_width: .8}
+  - {kind: pattern, pattern: stripes, points: [[-43, 33.4], [-30, 30], [-22, 26], [-15, 20], [-12.6, 15], [-9, 13], [-5, 15], [-4.6, 20], [-8, 23], [-11.6, 24], [-11, 31], [-7, 32], [-10, 34.6], [-18, 43], [-22.21, 49.88], [-27.92, 46.92], [-33.24, 43.32], [-38.1, 39.11], [-42.43, 34.36]], step: 9, turn: 38, offset: 0, colour: stripe, line_width: .8}
+  - {kind: shape, centre: [15.6, -41], r: 7, fill: recess, line: [plate_line, .6]}
+  - {kind: wheel, centre: [15.6, -41], r: 5.8, fill: black, line: [ink, .6], teeth: none, hub: 4.2}
+  - {kind: wheel, centre: [-8.2, -27.5], r: 21.8, fill: wheel, line: [deep, .9], teeth: 62, hub: 13}
+  - {kind: shape, centre: [-8.2, -27.5], r: 12.6, fill: bright, line: none}
+  - {kind: wheel, centre: [-28, -.4], r: 13.4, fill: black, line: [wheel, .7], teeth: none, hub: 9.8}
+  - {kind: teeth, centre: [-28, -.4], count: 36, from: 10.8, to: 13.2, width: .8, colour: wheel}
+  - {kind: shape, centre: [-28, -.4], r: 10, fill: black, line: [steel, .5]}
+  - {kind: shape, centre: [24.4, 18.2], r: 25, fill: none, line: [black, 1.3]}
+  - {kind: line, through: [[10.4, 1.6], [38.4, 34.8]], colour: wheel, width: 2}
+  - {kind: line, through: [[41, 4], [7.4, 32.6]], colour: wheel, width: 2}
+  - {kind: shape, centre: [24.4, 18.2], r: 11.6, fill: none, line: [deep, .45]}
+  - {kind: shape, centre: [24.4, 18.2], r: 9.4, fill: none, line: [deep, .45]}
+  - {kind: shape, centre: [24.4, 18.2], r: 7.4, fill: none, line: [deep, .45]}
+  - {kind: screws, size: 2.5, fill: copper, slot: ink, at: [[10.4, 1.8, 20], [41, 4, 70], [7.4, 32.4, 40], [38.6, 35, 10]]}
+  - {kind: line, through: [[19, -7.4], [26.6, -14], [35, -19.4], [44.6, -23.4]], curved: true, colour: plate_line, width: 6}
+  - {kind: line, through: [[19, -7.4], [26.6, -14], [35, -19.4], [44.6, -23.4]], curved: true, colour: copper, width: 4.8}
+  - {kind: line, through: [[23, -11], [29, -15.8], [35, -19.4], [40, -21.6]], curved: true, colour: black, width: 1.5}
+  - {kind: line, through: [[49.4, -9.6], [50.4, -1.4], [49.8, 7]], curved: true, colour: plate_line, width: 6}
+  - {kind: line, through: [[49.4, -9.6], [50.4, -1.4], [49.8, 7]], curved: true, colour: copper, width: 4.8}
+  - {kind: text, text: 28-031, x: 50.2, y: -1.2, turn: -90, width: 10.6, height: 2.6, style: sans, weight: bold, fill: black}
+  - {kind: line, through: [[43.6, -14.6], [5.4, 50.6]], colour: ink, width: 5}
+  - {kind: line, through: [[43.6, -14.6], [5.4, 50.6]], colour: steel, width: 3.6}
+  - {kind: line, through: [[41.4, -10.8], [7.6, 46.8]], colour: deep, width: .7}
+  - {kind: shape, centre: [24.4, 18.2], r: 6, fill: copper, line: [ink, .8]}
+  - {kind: shape, centre: [24.4, 18.2], r: 3.6, fill: '#e2b64e', line: none}
+  - {kind: screws, size: 7.4, fill: black, slot: steel, at: [[-8.2, -27.5, -38]]}
+  - {kind: screws, size: 4.2, fill: black, slot: steel, at: [[15.6, -41, 30], [41.6, -32, 90], [-42.4, 30.6, 85]]}
+  - {kind: shape, centre: [-41, -20.8], r: 4.4, fill: light, line: [plate_line, .5]}
+  - {kind: shape, centre: [-43, 15.8], r: 4.4, fill: light, line: [plate_line, .5]}
+  - {kind: shape, centre: [-26.4, 37.6], r: 4.4, fill: light, line: [plate_line, .5]}
+  - {kind: shape, centre: [-6.6, 45], r: 4.4, fill: light, line: [plate_line, .5]}
+  - {kind: shape, centre: [31, -30.2], r: 4.2, fill: light, line: [plate_line, .5]}
+  - {kind: screws, size: 3, fill: black, slot: steel, at: [[-41, -20.8, 70], [-43, 15.8, 40], [-26.4, 37.6, 50], [-6.6, 45, 30], [31, -30.2, 45], [30.4, -38, 80], [43.6, -14.6, -10], [5.4, 50.6, 10]]}
+  - {kind: screws, size: 2, fill: black, slot: steel, at: [[45, -23, 60], [49.4, -9.4, 60], [49.8, 7, 0], [19, -7.4, 40], [-18.4, 48.6, 40], [18, 43.4, 60], [28.4, 40, 40], [47.6, 14, 20], [42, 27, 70]]}
+  - {kind: screws, size: 1.4, fill: steel, slot: ink, at: [[-33.4, -.4, 40], [-22.6, -.4, 80], [-28, -6, 20], [-28, 5.2, 60]]}
+  - {kind: shape, centre: [.6, .2], r: 4.8, fill: light, line: [plate_line, .5]}
+  - {kind: shape, centre: [-9, 18], r: 4.2, fill: light, line: [plate_line, .5]}
+  - {kind: jewels, r: 2.4, fill: ruby, rim: light, at: [[.6, .2], [-9, 18], [.4, 29.6], [24.4, 18.2]]}
+  - {kind: jewels, r: 1.2, fill: ruby, rim: light, at: [[35.4, 16.4], [33.4, 31]]}
+  - {kind: screws, size: 2.7, fill: light, slot: deep, at: [[.6, -65.6, 80], [50.2, -41.6, 40], [49.8, 41.2, 70], [0, 65, 90], [-49.8, 41.2, 60], [-50.2, -41.6, 30]]}
+  - {kind: around, r: 65.6, a0: 66, a1: 114, height: 3, fill: dark}
+  - {kind: around, text: "750", r: 65.4, a0: 197, a1: 188.6, height: 3.4, style: sans, weight: normal, facing: in, fill: deep}
+  - {kind: shape, centre: [-25.4, 60.6], width: 4.6, height: 2.8, corner: 1.3, fill: none, line: [deep, .5]}
+  - {kind: shape, points: [[11.6, 65.8], [20, 63.6], [22, 60.8], [18, 60.4], [11, 62.4]], fill: none, line: [deep, .5]}
+  - {kind: shape, centre: [27.2, 59.8], r: 1.7, fill: none, line: [deep, .5]}

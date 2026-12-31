@@ -1,6 +1,5 @@
 {
  "id": 176,
- "status": "page",
  "slug": "squale-1521",
  "brand": "Squale",
  "model": "1521",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Polished steel case, 42 mm across the ring and 48 mm long. The body is narrower than the ring, and its sides slope inwards towards the lugs.",
-   "at": null
+   "at": [
+    151,
+    79
+   ]
   },
   {
    "name": "Side cut",
@@ -47,29 +49,44 @@
   {
    "name": "Lugs",
    "text": "Four broad, polished lugs with sharp edges and flat ends. They grow out of the body in straight lines.",
-   "at": null
+   "at": [
+    60,
+    66
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A ribbed steel crown at 4, partly covered by the ring. It points down to the right and screws in.",
-   "at": null
+   "at": [
+    165,
+    184.5
+   ]
   },
   {
    "name": "Ring",
    "text": "A steel ring that turns one way, with fine teeth on its edge. It is wider than the case. It holds a bright blue aluminium insert.",
-   "at": null
+   "at": [
+    29.5,
+    150
+   ]
   },
   {
    "name": "Dive scale",
    "of": "Ring",
    "text": "White numbers 10, 20, 30, 40 and 50 with the heads outwards, each with a tiny arrow on its inside. Broad white lines mark 5, 15, 25, 35, 45 and 55. White dots mark the other minutes.",
-   "at": null
+   "at": [
+    62.5,
+    90
+   ]
   },
   {
    "name": "Ring marker",
    "of": "Ring",
    "text": "A white triangle at 12 with its point inwards. A raised luminous dot with a steel edge sits in it.",
-   "at": null
+   "at": [
+    100,
+    78
+   ]
   },
   {
    "name": "Glass",
@@ -79,48 +96,75 @@
   {
    "name": "Dial",
    "text": "Blue with fine rays, light in the middle and darker at the edge.",
-   "at": null
+   "at": [
+    78,
+    160
+   ]
   },
   {
    "name": "Inner wall",
    "of": "Dial",
    "text": "A polished sloping steel wall between glass and dial, which mirrors the markers.",
-   "at": null
+   "at": [
+    134.5,
+    176.5
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small winged emblem and the maker name in slanting white letters below 12. Above 6 stand 50 ATMOS, the maker name and PROFESSIONAL, with a white shark curling around them.",
-   "at": null
+   "at": [
+    100,
+    122.8
+   ]
   },
   {
    "name": "Minute track",
    "text": "Thin white strokes on the dial.",
-   "at": null
+   "at": [
+    56.5,
+    133.5
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Printed pale green shapes: a long narrow triangle at 12 that points inwards, a horizontal bar at 9, an upright bar at 6 and round dots at the other hours.",
-   "at": null
+   "at": [
+    64,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A short, wide white bar with a pointed tip and a steel edge. It reaches just short of the dots.",
-   "at": null
+   "at": [
+    85,
+    129.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A long orange bar with a white strip and a small point. It reaches the dots.",
-   "at": null
+   "at": [
+    123,
+    126.7
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin white needle with a small white box about two thirds of the way out.",
-   "at": null
+   "at": [
+    75.5,
+    154
+   ]
   },
   {
    "name": "Date",
    "text": "A small white window at 3 with a black figure in a wide white frame.",
-   "at": null
+   "at": [
+    135.8,
+    140.8
+   ]
   },
   {
    "name": "Small dials",
@@ -130,12 +174,18 @@
   {
    "name": "Band",
    "text": "Brushed steel bracelet with wide links. Each link has a broad middle piece between two shorter side pieces that grip around it.",
-   "at": null
+   "at": [
+    100,
+    48
+   ]
   },
   {
    "name": "Join",
    "text": "A brushed steel end piece fills the space between the lugs and runs up to the ring.",
-   "at": null
+   "at": [
+    71,
+    68
+   ]
   }
  ],
  "views": {
@@ -143,7 +193,7 @@
   "side": "The ring with its fine teeth sticks out over a sloping, polished wall. On the crown side the wall has a straight cut, and the crown sits in a hollow at its lower end. The case is 12.5 mm thick. The lugs bend down in one line from the body. The other side has no cut.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -277,10 +327,10 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after the shop's straight photo of the exact watch. Side after two angled photos of the same watch. No straight side photo was found.",
+  "front": "Measured on the straight product photo at Teddy Baldassarre of the exact reference (3.3 pixels per unit) and laid over it.",
+  "views": "Back after the straight photo of the same watch at Teddy Baldassarre. Side heights from the listed 12.5 mm and two angled photos on the same page.",
   "facts": "Sizes, movement and glass from the shop page. History from Teddy Baldassarre and WatchGecko. The Italian navy and the Blancpain Bund also from Monochrome and SJX.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The start year is uncertain. WatchGecko says 1970, Gnomon and Teddy Baldassarre's shop point to the 1960s.",
@@ -288,7 +338,9 @@
    "The return under the Maggi family is dated 2005 by WatchGecko and 2010 by Worn and Wound.",
    "The front photo is a retouched product image, so real colours may be darker.",
    "Sources count 60 or 120 clicks for the ring, probably for different years.",
-   "Worn and Wound measured 41.5 by 48.5 by 13 mm on an older black version."
+   "Worn and Wound measured 41.5 by 48.5 by 13 mm on an older black version.",
+   "The heights of the separate layers in the side views are estimates, because we found no straight photo of the side.",
+   "The flat cut in the crown side lies under the ring from the front, so it shows only in the side, turned and back views."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

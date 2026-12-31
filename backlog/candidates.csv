@@ -46,15 +46,15 @@ id,batch,maker,model,year,type,why,status
 145,2,Rado,Captain Cook,1962,dive,"Turning anchor, inward-sloped ring",live
 146,2,Nomos,Orion,1992,dress,Domed,live
 147,2,George Daniels,Anniversary,2010,high-watchmaking,Co-axial anniversary wristwatch,page
-148,2,Kari Voutilainen,Vingt-8,2011,dress,Hand-finished with teardrop lugs,page
-149,2,Laurent Ferrier,Galet Classic Tourbillon,2010,high-watchmaking,"Pebble case, hidden tourbillon",page
+148,2,Kari Voutilainen,Vingt-8,2011,dress,Hand-finished with teardrop lugs,live
+149,2,Laurent Ferrier,Galet Classic Tourbillon,2010,high-watchmaking,"Pebble case, hidden tourbillon",live
 150,2,De Bethune,DB28,2010,high-watchmaking,Floating lugs and moon sphere,page
 151,3,Greubel Forsey,Double Tourbillon 30°,2004,high-watchmaking,Inclined double tourbillon,page
 152,3,Harry Winston,Opus 3,2003,high-watchmaking,Six portholes by Vianney Halter,page
-153,3,H. Moser & Cie,Endeavour Perpetual Calendar,2005,high-watchmaking,Simplest-looking perpetual,page
+153,3,H. Moser & Cie,Endeavour Perpetual Calendar,2005,high-watchmaking,Simplest-looking perpetual,live
 154,3,Philippe Dufour,Duality,1996,high-watchmaking,Two balances and a differential,page
-155,3,Roger Smith,Series 2,2006,high-watchmaking,English hand-made co-axial,page
-156,3,Akrivia,Chronomètre Contemporain,2018,dress,Rexhep Rexhepi enamel dial,page
+155,3,Roger Smith,Series 2,2006,high-watchmaking,English hand-made co-axial,live
+156,3,Akrivia,Chronomètre Contemporain,2018,dress,Rexhep Rexhepi enamel dial,live
 157,3,Parmigiani Fleurier,Tonda PF,2021,luxury-sport,Knurled ring and micro-rotor,live
 158,3,Roger Dubuis,Excalibur,2005,high-watchmaking,Triple lugs and notched ring,page
 159,3,Daniel Roth,Tourbillon C187,1989,high-watchmaking,Double ellipse case,page
@@ -72,21 +72,21 @@ id,batch,maker,model,year,type,why,status
 171,3,Eterna,KonTiki,1958,dive,Named after the raft,live
 172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,page
 173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,page
-174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,page
+174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,live
 175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,live
-176,4,Squale,1521,1970,dive,500 m with crown at 4,page
-177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,page
+176,4,Squale,1521,1970,dive,500 m with crown at 4,live
+177,4,Aquastar,Deepstar,1965,chronograph,Cousteau's chronograph,live
 178,4,Glycine,Airman,1953,pilot-field,24-hour dial for pilots,live
 179,4,Certina,DS,1959,everyday,Double security suspension,live
 180,4,Mido,Multifort,1934,everyday,Early waterproof automatic,live
-181,4,Zodiac,Super Sea Wolf,1970,dive,Cushion,page
+181,4,Zodiac,Super Sea Wolf,1970,dive,Cushion,live
 182,4,Doxa,SUB 200 T.Graph,1969,chronograph,Dive chronograph,live
 183,4,Alpina,Alpiner 4,1938,everyday,Four sport properties,live
 184,4,Angelus,Chronodato,1942,chronograph,First serial chronograph with calendar,page
 185,4,Gallet,MultiChron Clamshell,1936,chronograph,First waterproof chronograph,page
 186,4,Wittnauer,Professional Chronograph 242T,1960,chronograph,Slide rule three-register,page
 187,4,Lemania,Series 2 monopusher,1955,chronograph,British issue one-button,page
-188,4,Yema,Superman,1963,dive,Ring lock,page
+188,4,Yema,Superman,1963,dive,Ring lock,live
 189,4,Lip,Electronic,1958,electronic,First French electric,live
 190,4,Glashütte Original,Senator Chronometer,2009,dress,German chronometer,page
 191,4,GUB Glashütte,Spezimatic,1964,everyday,East German automatic,live

@@ -1,6 +1,5 @@
 {
  "id": 156,
- "status": "page",
  "slug": "akrivia-chronometre-contemporain",
  "brand": "Akrivia (Rexhep Rexhepi)",
  "model": "Chronomètre Contemporain",
@@ -36,63 +35,99 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat pink gold, 38 mm wide, polished all over.",
-   "at": null
+   "at": [
+    36.6,
+    175
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long lugs that start narrow, curve down and get a little wider at their blunt, cut ends.",
-   "at": null
+   "at": [
+    56.4,
+    72
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A pink gold crown with rounded ribs and a smooth, slightly domed end, at 3.",
-   "at": null
+   "at": [
+    177.5,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A broad polished ring with a slope that is slightly hollow. It overhangs the wall of the case.",
-   "at": null
+   "at": [
+    168.8,
+    140
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire.",
-   "at": null
+   "at": [
+    146,
+    97.5
+   ]
   },
   {
    "name": "Dial",
    "text": "Deep glossy black enamel. All print is in pink gold colour.",
-   "at": null
+   "at": [
+    130,
+    150
+   ]
   },
   {
    "name": "Lettering",
    "text": "The name of the watchmaker in capitals below XII, with CHRONOMETRE in much smaller capitals under it. SWISS and MADE stand at the bottom in a stepped frame.",
-   "at": null
+   "at": [
+    100,
+    112.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "Two thin circles close to the edge. Fine strokes for the minutes and longer ones for the hours point inwards from them. No numbers.",
-   "at": null
+   "at": [
+    158.8,
+    140
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Five narrow Roman numerals with thin feet: XII, II, IIII, VIII and X. They fan out, with their feet towards the centre.",
-   "at": null
+   "at": [
+    138.6,
+    162.4
+   ]
   },
   {
    "name": "Stepped line",
    "of": "Hour markers",
    "text": "One thin line that follows a circle at about three quarters of the dial. At each numeral it makes a square step, so that the numeral stands in a small frame with one open side. At II and X the line steps outwards, at XII, IIII and VIII it steps inwards. It ends at the seconds dial on both sides.",
-   "at": null
+   "at": [
+    145,
+    147
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A pink gold hand with a round eye at the centre. It gets thinner, then ends in a pointed tip like a spearhead, close to the stepped line.",
-   "at": null
+   "at": [
+    79,
+    126
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A long, thin, slightly rounded needle that reaches the minute strokes.",
-   "at": null
+   "at": [
+    124,
+    118.4
+   ]
   },
   {
    "name": "Seconds hand",
@@ -107,23 +142,35 @@
   {
    "name": "Small dials",
    "text": "One, for the seconds. It stands at 6 and is large, more than a third as wide as the dial, slightly sunken with a pink gold rim. It reaches almost to the centre of the watch. A fine railway track runs around it.",
-   "at": null
+   "at": [
+    118,
+    160
+   ]
   },
   {
    "name": "Seconds numbers",
    "of": "Small dials",
    "text": "60 at the top, 20 at the lower right and 40 at the lower left, in plain modern figures.",
-   "at": null
+   "at": [
+    86,
+    180
+   ]
   },
   {
    "name": "Band",
    "text": "Smooth dark brown leather with golden-brown stitching along the sides and a red lining.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap end is straight and sits between the lugs, with a narrow gap to the case.",
-   "at": null
+   "at": [
+    66,
+    71
+   ]
   }
  ],
  "views": {
@@ -131,7 +178,7 @@
   "side": "Fairly slim. The sloping ring overhangs a rounded, hollowed wall, and the back is rounded too. The lugs start high at the wall, curve down like a claw and end below the case. The ribbed crown sits in the middle.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -246,16 +293,21 @@
   }
  ],
  "review": {
-  "views": "Back after two Phillips photos of the drawn watch, one of them straight. Sides after two Phillips photos of the same watch, slightly from above.",
+  "views": "Back after the upright photo of the same watch, corrected for its tilt. Sides after a photo of its crown side; turned views also compared with an angled photo of the platinum version, which has the same case.",
   "facts": "Size, movement, number made and prices from Phillips. Price when new from the Geneva watch prize. Thickness from aBlogtoWatch. The prize itself from the maker. Thickness, dial and the years as an apprentice checked against Deployant.",
   "open": [
    "The prize entry of 2018 gives a thickness of 8 mm. Three later sources give 9.5 mm.",
    "The dial says Rexhep Rexhepi. The movement, the strap and the papers say Akrivia, so both names are used for this watch.",
-   "The front photo of the drawn watch is turned very slightly to the right."
+   "The front photo of the drawn watch is turned very slightly to the right.",
+   "The number on the back, 20R, belongs to the watch in the photo.",
+   "The back photo is tilted, so the heights of the parts there are worked out and can be a little off.",
+   "One engraved mark on a lug at the back is too unclear to read and is left out.",
+   "The heights of the lugs come from a photo taken from above and are rough.",
+   "The name pressed into the red lining lies further down the strap and is outside the picture."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "front": "Measured on the almost straight front photo of the drawn watch and laid over it. That photo is turned a little, so the drawing is made even left and right. The hands are set a little earlier than in the photo, so that they do not cover II.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

@@ -1,0 +1,163 @@
+# Laurent Ferrier Galet Classic Tourbillon LCF001.02.J1.E10: yellow gold, 41 mm, white enamel dial. Case 41 mm = 146 units.
+# Front and back measured on the maker's straight photos; heights from an angled photo and the listed thickness.
+watch: 149
+mm: 3.561
+colours: {gold: '#d3c07c', light: '#e9dca6', bright: '#f3f3f1', dark: '#9c8a4c', deep: '#5e5331', dial: '#f4f4f4', shade: '#d4d4d3', grey: '#8d8d8d', print: '#1b1b1b', pale: '#dadada', hand: '#3a3a3c', hand_dark: '#222224', red: '#c4686c', strap: '#5d524b', strap_edge: '#463d38', lining: '#4a3631', seam: '#3b332e', plate: '#b9b8ba', stripe: '#a7a6a9', recess: '#6d6c6e', black: '#3b3a3c', steel: '#d5d6d8', brass: '#d9a14a', brass_dark: '#8a5f22', letter: '#c99a3e', ruby: '#a1337f'}
+case:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit); heights from europeanwatch.com photo 50054-3 (angled, crown side, steel, same case) and 12.5 mm in total, 9.5 mm without the glass"
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-6, 5], [-2, 7.6], [-.3, 11], [0, 16], [-.8, 20], [-2.6, 22.4]]}
+  lug_gap: 71.4
+  lug_inside: [[0, 35.7], [86.6, 35.7]]
+  lug_root: 14
+  lug_outside: [[14, 71.6], [20, 70.2], [27, 67.8], [34, 64.4], [40, 60.8], [45, 57.4], [50, 54], [55, 51], [60, 48.5], [65, 46.4], [70, 44.8], [75, 43.6], [80, 42.8], [84.6, 42.4], [86.6, 36.4]]
+  corner: .5
+  top: [[0, 22], [14, 21.8], [24, 21], [34, 19.4], [46, 16.6], [55, 14.4], [65, 12], [72, 10], [76, 8.4], [80, 6.2], [83, 3.8], [85.2, 1.4], [86.6, -.6]]
+  below: [[0, 5], [14, 5.2], [24, 5.6], [34, 6], [44, 6], [52, 4.8], [60, 3], [67, 1.6], [71.6, .8], [73.2, 0], [73.8, -1.8], [74.8, -4], [76.6, -5.8], [79, -6.8], [81.6, -6.8], [84, -5.6], [85.6, -3.8], [86.6, -1.6]]
+  back: {r: 69, profile: [[-8, 0], [-3, 1.6], [0, 5]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit); height from europeanwatch.com photo 50054-3 (angled, crown side, steel, same case) and 12.5 mm in total, 9.5 mm without the glass"
+  angle: 90
+  z: 12.6
+  shape: round
+  profile: [[68, 7], [69.6, 9.2], [72, 10.2], [75, 10.8], [78, 10.6], [80.6, 9.4], [82.4, 7.4], [83.4, 5.6]]
+  ridges: {count: 34, inner: 72.6, outer: 79.6, width: .7}
+  cap_ring: .54
+  fill: gold
+  cap: light
+band:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit); the strap bends away in the photo, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 70.6
+  gap: 1.2
+  fill: {face: strap, edge: strap_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 7
+  curve: [[70.6, 6.6], [75, 7.4], [82, 5.2], [90, .4], [100, -7], [112, -18], [125, -32], [142, -53]]
+  half: [[70.6, 34.6], [90, 34.4], [120, 33.6], [146, 32.6]]
+  grain: {kind: crocodile, middle: 46, scale: 36, small: 14, seed: 4, colour: seam, width: .9}
+  stitching: {inset: 4.6, start: 80, colour: seam, width: 1.3, dash: 3.2 1.4, across: false}
+ring:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  layers:
+  - {r: 70, fill: gold, line: [ink, 1]}
+  - {r: 67.4, fill: light, line: none}
+  - {r: 61.4, fill: gold, line: none}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  layers:
+  - {r: 59.4, fill: shade, line: [ink, 1.1]}
+  - {r: 58.5, fill: dial, line: none}
+  patterns: none
+track:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  circles: [{r: 58.4, line: [grey, .4]}, {r: 57, line: [grey, .4]}]
+  marks:
+  - {count: 60, first: 0, shape: bar, ends: square, from: 57, to: 58.4, width: .4, fill: hand, line: none}
+markers:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  each: none
+  except: none
+custom:
+- {after: band, z: band, from: "laurentferrier.ch front photo LCF001.02.J2.E10 (narrower end of the strap that reaches the case)", svg: '<path d="M71.6 69.4V77H128.4V69.4ZM71.6 210.6V203H128.4V210.6Z" fill="#463d38" stroke="#15171c" stroke-width="1.2"/>'}
+- {after: markers, z: dial, from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)", svg: '<path d="M96.62 83.8L97.38 83.8L100.58 104.1L99.83 104.1ZM100.05 83.8L100.35 83.8L97.15 104.1L96.85 104.1ZM96.15 84L97.85 84L97.85 83.6L96.15 83.6ZM99.35 84L101.05 84L101.05 83.6L99.35 83.6ZM96.15 104.3L97.85 104.3L97.85 103.9L96.15 103.9ZM99.35 104.3L101.05 104.3L101.05 103.9L99.35 103.9ZM101.12 83.8L101.88 83.8L101.88 104.1L101.12 104.1ZM100.65 84L102.35 84L102.35 83.6L100.65 83.6ZM100.65 104.3L102.35 104.3L102.35 103.9L100.65 103.9ZM102.62 83.8L103.38 83.8L103.38 104.1L102.62 104.1ZM102.15 84L103.85 84L103.85 83.6L102.15 83.6ZM102.15 104.3L103.85 104.3L103.85 103.9L102.15 103.9ZM127.78 91.14L128.42 91.52L118.27 109.1L117.63 108.72ZM127.26 91.08L128.74 91.93L128.94 91.58L127.46 90.73ZM117.11 108.66L118.59 109.51L118.79 109.16L117.31 108.31ZM148.11 110.93L148.48 111.58L130.9 121.73L130.53 121.08ZM147.7 110.61L148.55 112.09L148.89 111.89L148.04 110.41ZM130.12 120.76L130.97 122.24L131.31 122.04L130.46 120.56ZM148.86 112.22L149.23 112.87L131.65 123.02L131.28 122.37ZM148.45 111.91L149.3 113.39L149.64 113.19L148.79 111.71ZM130.87 122.06L131.72 123.54L132.06 123.34L131.21 121.86ZM156.2 138.12L156.2 138.88L135.9 138.88L135.9 138.12ZM156 137.65L156 139.35L156.4 139.35L156.4 137.65ZM135.7 137.65L135.7 139.35L136.1 139.35L136.1 137.65ZM156.2 139.62L156.2 140.38L135.9 140.38L135.9 139.62ZM156 139.15L156 140.85L156.4 140.85L156.4 139.15ZM135.7 139.15L135.7 140.85L136.1 140.85L136.1 139.15ZM156.2 141.12L156.2 141.88L135.9 141.88L135.9 141.12ZM156 140.65L156 142.35L156.4 142.35L156.4 140.65ZM135.7 140.65L135.7 142.35L136.1 142.35L136.1 140.65ZM149.98 165.83L149.61 166.48L132.03 156.33L132.4 155.68ZM150.05 165.32L149.2 166.79L149.54 166.99L150.39 165.52ZM132.47 155.17L131.62 156.64L131.96 156.84L132.81 155.37ZM149.23 167.13L148.86 167.78L131.28 157.63L131.65 156.98ZM149.3 166.61L148.45 168.09L148.79 168.29L149.64 166.81ZM131.72 156.46L130.87 157.94L131.21 158.14L132.06 156.66ZM148.48 168.42L148.11 169.07L130.53 158.92L130.9 158.27ZM148.55 167.91L147.7 169.39L148.04 169.59L148.89 168.11ZM130.97 157.76L130.12 159.24L130.46 159.44L131.31 157.96ZM147.73 169.72L147.36 170.37L129.78 160.22L130.15 159.57ZM147.8 169.21L146.95 170.68L147.29 170.88L148.14 169.41ZM130.22 159.06L129.37 160.53L129.71 160.73L130.56 159.26ZM129.9 187.63L129.25 188.01L117.63 171.28L118.27 170.9ZM126.76 189.45L126.5 189.6L117.73 171.22L117.99 171.07ZM130.21 187.22L128.74 188.07L128.94 188.42L130.41 187.57ZM127.26 188.92L125.79 189.77L125.99 190.12L127.46 189.27ZM74.91 190.41L74.26 190.03L82.94 171.6L83.59 171.98ZM71.77 188.6L71.51 188.45L83.05 171.67L83.31 171.82ZM75.42 190.47L73.95 189.62L73.75 189.97L75.22 190.82ZM72.48 188.77L71 187.92L70.8 188.27L72.28 189.12ZM70.84 188.06L70.19 187.68L80.34 170.1L80.99 170.48ZM71.35 188.12L69.88 187.27L69.68 187.62L71.15 188.47ZM81.5 170.54L80.03 169.69L79.83 170.04L81.3 170.89ZM69.54 187.31L68.89 186.93L79.04 169.35L79.69 169.73ZM70.05 187.37L68.58 186.52L68.38 186.87L69.85 187.72ZM80.2 169.79L78.73 168.94L78.53 169.29L80 170.14ZM53.44 171.76L53.07 171.11L69.8 159.49L70.17 160.14ZM51.63 168.62L51.48 168.36L69.86 159.6L70.01 159.86ZM53.85 172.07L53 170.6L52.66 170.8L53.51 172.27ZM52.15 169.13L51.3 167.65L50.96 167.85L51.81 169.33ZM51.09 167.69L50.72 167.04L68.3 156.89L68.67 157.54ZM51.5 168L50.65 166.53L50.31 166.73L51.16 168.2ZM69.08 157.85L68.23 156.38L67.89 156.58L68.74 158.05ZM50.34 166.39L49.97 165.74L67.55 155.59L67.92 156.24ZM50.75 166.7L49.9 165.23L49.56 165.43L50.41 166.9ZM68.33 156.55L67.48 155.08L67.14 155.28L67.99 156.75ZM49.59 165.09L49.22 164.44L66.8 154.29L67.17 154.94ZM50 165.4L49.15 163.93L48.81 164.13L49.66 165.6ZM67.58 155.25L66.73 153.78L66.39 153.98L67.24 155.45ZM43.8 142.62L43.8 141.88L64.1 141.88L64.1 142.62ZM44 143.1L44 141.4L43.6 141.4L43.6 143.1ZM64.3 143.1L64.3 141.4L63.9 141.4L63.9 143.1ZM43.8 141.33L43.8 140.58L64.1 137.38L64.1 138.12ZM43.8 137.9L43.8 137.6L64.1 140.8L64.1 141.1ZM44 141.8L44 140.1L43.6 140.1L43.6 141.8ZM44 138.6L44 136.9L43.6 136.9L43.6 138.6ZM64.3 141.8L64.3 140.1L63.9 140.1L63.9 141.8ZM64.3 138.6L64.3 136.9L63.9 136.9L63.9 138.6ZM50.34 113.61L50.72 112.96L69.9 120.34L69.52 120.99ZM52.05 110.64L52.2 110.38L68.18 123.31L68.03 123.57ZM50.28 114.12L51.13 112.65L50.78 112.45L49.93 113.92ZM51.88 111.35L52.73 109.88L52.38 109.68L51.53 111.15ZM67.86 124.27L68.71 122.8L68.36 122.6L67.51 124.07ZM69.46 121.5L70.31 120.03L69.96 119.83L69.11 121.3ZM69.63 92.64L70.28 92.27L83.2 108.25L82.55 108.62ZM72.59 90.93L72.85 90.78L80.23 109.96L79.97 110.11ZM69.32 93.05L70.79 92.2L70.59 91.86L69.12 92.71ZM72.09 91.45L73.56 90.6L73.36 90.26L71.89 91.11ZM79.47 110.63L80.94 109.78L80.74 109.44L79.27 110.29ZM82.24 109.03L83.71 108.18L83.51 107.84L82.04 108.69ZM73.52 90.39L74.17 90.02L84.32 107.6L83.67 107.97ZM73.21 90.8L74.68 89.95L74.48 89.61L73.01 90.46ZM83.36 108.38L84.83 107.53L84.63 107.19L83.16 108.04Z" fill="#1b1b1b"/>'}
+order: [track, markers, small_dials, lettering, hands]
+small_dials:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  list:
+  - centre: [0, 33.4]
+    shows: running seconds
+    layers: [{r: 19.3, fill: grey, line: [hand, .6]}, {r: 18.5, fill: dial, line: [grey, .4]}]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 16.2, to: 17.4, width: .4, fill: red, line: none}
+    - {count: 12, first: 0, shape: bar, ends: square, from: 14, to: 17.6, width: .45, fill: red, line: none}
+    hands: [{angle: 180, shape: points, curved: false, points: [[-8.8, .8], [-1.4, .45], [1.4, .4], [17.4, .15]], fill: hand, line: none}]
+    hub: [{r: 1.8, fill: hand, line: none}, {r: .7, fill: bright, line: none}]
+lettering:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -20.7, width: 43.4, height: 2.3, fill: hand}
+  - {kind: text, text: GENEVE, x: 0, y: -17.4, width: 12, height: 1.6, style: sans, weight: normal, fill: print}
+  - {kind: bar, x: 0, y: 9.4, width: 54, height: 1.7, fill: pale}
+  - {kind: text, text: SWISS, x: 0, y: 54.7, width: 7, height: 1.3, style: sans, weight: normal, fill: print}
+hands:
+  from: "laurentferrier.ch front photo LCF001.02.J2.E10 (maker, straight front, 4.5 pixels per unit)"
+  time: 10:09
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[2.6, 2.4], [5, 1.3], [8, .8], [13.6, .6], [15.4, 1.1], [16.6, 2], [18, 2.4], [20, 2.4], [24, 1.9], [30, 1], [36.6, .1]], fill: hand, line: [hand_dark, .3]}
+  minute: {shape: points, curved: false, points: [[2.6, 2.4], [5, 1.1], [9, .6], [16, .6], [24, .8], [32, 1.2], [37, 1.25], [43, 1], [50, .6], [55.4, .1]], fill: hand, line: [hand_dark, .3]}
+  hub:
+  - {r: 4, fill: hand, line: [hand_dark, .4]}
+  - {r: 1.7, fill: bright, line: none}
+heights:
+  from: "europeanwatch.com photo 50054-3 (angled, crown side, steel, same case) and 12.5 mm in total, 9.5 mm without the glass"
+  ring: {r: 70, profile: [[0, 21.6], [0, 23], [-1, 27], [-3.6, 30.6], [-7, 33]], teeth: none, fill: gold, cap: light, face: [[59.4, 32.8], [62.4, 33.6], [66, 31.6], [69, 27], [70, 23]]}
+  dial: 31
+  glass: {r: 59.4, profile: [[0, 32.6], [-1.6, 35.2], [-8, 38.6], [-20, 42], [-36, 44], [-48, 44.5]]}
+back:
+  from: "laurentferrier.ch caseback photo LCF001.02.J1.E09 (maker, straight back, sister model with the same case)"
+  strap: {fold: 5, stitching: none}
+  items:
+  - {kind: shape, r: 69, fill: light, line: [ink, 1.3]}
+  - {kind: shape, r: 62, fill: gold, line: none}
+  - {kind: shape, points: [[-10, 60.6], [-6, 61.2], [0, 61.4], [6, 61.2], [10, 60.6], [8.6, 64.4], [5.6, 67.2], [2, 68.9], [-2, 68.9], [-5.6, 67.2], [-8.6, 64.4]], fill: light, line: [ink, .9]}
+  - {kind: shape, r: 59.6, fill: plate, line: [ink, 1]}
+  - {kind: pattern, pattern: stripes, r: 58.8, step: 11.3, turn: 90, offset: 1.5, colour: stripe, line_width: 5.4}
+  - {kind: shape, r: 60.9, fill: none, line: [gold, 3]}
+  - {kind: shape, r: 59.6, fill: none, line: [ink, 1]}
+  - {kind: shape, points: [[-42.86, -39.97], [-38.01, -44.6], [-32.67, -48.65], [-26.91, -52.06], [-20.79, -54.79], [-14.4, -56.8], [-7.82, -58.08], [-1.14, -58.59], [5.56, -58.34], [12.18, -57.32], [12, -46], [9.6, -40.6], [5, -37], [-34, -37], [-37, -40]], fill: recess, line: [black, .9]}
+  - {kind: shape, points: [[-34.87, -40.16], [-33.96, -41.72], [-32.95, -43.22], [-31.84, -44.65], [-30.63, -45.99], [-29.33, -47.25], [-27.95, -48.41], [-26.48, -49.47], [-24.95, -50.43], [-23.35, -51.28], [-21.7, -52.01], [-20, -52.63], [-18.27, -53.13], [-16.5, -53.51], [-14.71, -53.76], [-12.9, -53.88], [-11.1, -53.88], [-9.29, -53.76], [-7.5, -53.51], [-5.73, -53.13], [-4, -52.63], [-2.3, -52.01], [-0.65, -51.28], [0.95, -50.43], [2.48, -49.47], [3.95, -48.41], [5.33, -47.25], [6.63, -45.99], [7.84, -44.65], [8.95, -43.22], [9.96, -41.72], [10.87, -40.16]], fill: brass, line: [brass_dark, .7]}
+  - {kind: shape, points: [[-24.87, -40], [-24, -40.87], [-23.08, -41.68], [-22.09, -42.42], [-21.06, -43.09], [-19.99, -43.68], [-18.88, -44.2], [-17.73, -44.64], [-16.56, -45], [-15.36, -45.28], [-14.14, -45.47], [-12.92, -45.58], [-11.69, -45.6], [-10.47, -45.53], [-9.25, -45.38], [-8.04, -45.15], [-6.85, -44.83], [-5.69, -44.43], [-4.56, -43.95], [-3.47, -43.39], [-2.41, -42.76], [-1.41, -42.06], [-0.45, -41.28], [0.45, -40.45]], fill: steel, line: [brass_dark, .5]}
+  - {kind: line, through: [[-36, -38.4], [6, -38.4]], colour: steel, width: 2.2}
+  - {kind: line, through: [[-20.63, 25.41], [-26.1, 20.91], [-30.26, 15.17], [-32.81, 8.56], [-33.6, 1.52], [-32.56, -5.49], [-29.78, -12.01], [-25.43, -17.6], [-19.8, -21.9]], curved: true, colour: recess, width: 1.4}
+  - {kind: shape, points: [[-31, -4], [-26, -9.6], [-18, -12.4], [-5, -12.4], [-4.72, -12], [-3.73, -13.53], [-2.58, -14.94], [-1.28, -16.21], [0.14, -17.35], [1.68, -18.32], [3.31, -19.13], [5.02, -19.75], [6.78, -20.19], [8.59, -20.44], [10.4, -20.5], [12.22, -20.35], [14.01, -20.02], [15.75, -19.5], [17.43, -18.79], [19.02, -17.91], [20.51, -16.86], [21.88, -15.66], [23.11, -14.32], [24.19, -12.86], [25.11, -11.29], [25.86, -9.63], [26.42, -7.9], [27.5, -10], [57.5, -10], [57.5, -6], [14.6, -6], [21, 12], [56.5, 12], [56, 16], [29, 16], [24.5, 18], [24, 24], [18, 18], [8, 10], [-2, 7.6], [-6, 2], [-18, 2.4], [-26, 1]], fill: recess, line: [black, .8]}
+  - {kind: shape, points: [[-30, -4.6], [-24, -8.6], [-15, -9.6], [-6, -9.6], [-3, -5], [-7, 0], [-17, .8], [-26, -1.6]], fill: brass, line: [brass_dark, .6]}
+  - {kind: balance, centre: [24, 5.6], r: 13, width: 1.8, fill: brass, turn: 0}
+  - {kind: balance, centre: [10, -3.5], r: 13.6, width: 1.8, fill: brass, turn: 30}
+  - {kind: balance, centre: [10, -3.5], r: 13.6, width: 1.8, fill: brass, turn: 100}
+  - {kind: shape, points: [[5.4, -5], [7, -7.6], [10, -8.6], [13.4, -7.4], [15, -5.6], [57.6, -5.6], [56.8, 11.8], [23, 11.8], [16, 6.4], [9.4, 3], [6, -.6]], fill: plate, line: [black, .8]}
+  - {kind: shape, centre: [-1, 34.4], r: 25, fill: black, line: [ink, .8]}
+  - {kind: shape, centre: [-1, 34.4], r: 21, fill: recess, line: [steel, .7]}
+  - {kind: balance, centre: [-1, 34.4], r: 15.6, width: 1.5, fill: brass, turn: 0}
+  - {kind: shape, points: [[23, 31.2], [39, 31.2], [36.6, 38], [25, 38], [23, 36]], fill: steel, line: [black, .8]}
+  - {kind: line, through: [[4, 34.6], [24, 34.6]], colour: black, width: 2.6}
+  - {kind: line, through: [[4, 34.6], [24, 34.6]], colour: bright, width: 1.5}
+  - {kind: shape, points: [[-34, 24.4], [-27, 24.4], [-28.6, 29], [-29, 34.4], [-28.4, 40], [-26.6, 45], [-33, 45], [-35, 40], [-35.6, 34], [-35, 28]], fill: steel, line: [black, .7]}
+  - {kind: line, through: [[-27.4, 25.4], [-20, 29], [-11, 30.6], [-5, 31]], curved: true, colour: black, width: 3}
+  - {kind: line, through: [[-27.4, 43.6], [-20, 40], [-11, 38.4], [-5, 38]], curved: true, colour: black, width: 3}
+  - {kind: line, through: [[-28.4, 25], [-20, 29], [-11, 30.6], [-5, 31]], curved: true, colour: bright, width: 1.9}
+  - {kind: line, through: [[-28.4, 44], [-20, 40], [-11, 38.4], [-5, 38]], curved: true, colour: bright, width: 1.9}
+  - {kind: line, through: [[-6, 29.5], [-12, 25.95], [-17, 23]], curved: true, colour: bright, width: 1.3}
+  - {kind: line, through: [[4, 29.5], [10, 25.95], [16, 23]], curved: true, colour: bright, width: 1.3}
+  - {kind: line, through: [[-6, 39.5], [-12, 43.05], [-17, 46]], curved: true, colour: bright, width: 1.3}
+  - {kind: line, through: [[4, 39.5], [10, 43.05], [16, 46]], curved: true, colour: bright, width: 1.3}
+  - {kind: shape, centre: [-1, 34.6], r: 6.8, fill: steel, line: [ink, .8]}
+  - {kind: shape, centre: [-1, 34.6], r: 4.6, fill: brass, line: [brass_dark, .6]}
+  - {kind: line, through: [[-57, 21.2], [-31, 21.2]], colour: recess, width: 2.4}
+  - {kind: line, through: [[26, 44.6], [37, 44.6]], colour: recess, width: 2.4}
+  - {kind: screws, size: 2.9, fill: steel, slot: ink, at: [[4.6, -54.4, 5], [18, -47.4, 50], [47, -17.6, 40], [50.4, 2.6, 80], [43.4, 26.8, 0], [-17.4, 7, 0], [-50, 14.6, 10], [-39.6, 34.2, 60], [-26.4, 48.8, 0]]}
+  - {kind: screws, size: 1.9, fill: steel, slot: ink, at: [[-30.6, 28.6, 20], [-30.6, 41.6, 60], [28.8, 34.6, 20], [-17.4, 22.8, 80], [16, 22.8, 40], [-17.4, 46.2, 30], [16, 46.4, 45]]}
+  - {kind: shape, centre: [-12.4, -27.8], r: 6, fill: steel, line: [black, .8]}
+  - {kind: jewels, r: 4, fill: ruby, rim: steel, at: [[-12.4, -27.8]]}
+  - {kind: jewels, r: 2.3, fill: ruby, rim: steel, at: [[10, -3.5], [24.6, 5.4], [27.4, 20.2], [-1, 34.6]]}
+  - {kind: shape, centre: [-12.4, -27.8], r: 1.3, fill: bright, line: none}
+  - {kind: bar, x: 18.4, y: -29.4, width: 48, height: 2.2, fill: letter}
+  - {kind: text, text: GENEVE, x: 19.6, y: -25.4, width: 13, height: 2, style: sans, weight: normal, fill: letter}
+  - {kind: bar, x: -40.6, y: -19.6, width: 4.6, height: 1.8, fill: letter}
+  - {kind: text, text: "619.01", x: -30, y: -19.6, width: 12.6, height: 2.2, style: sans, weight: normal, fill: letter}
+  - {kind: text, text: N° 042, x: -33, y: -15.4, width: 14.6, height: 2.5, style: sans, weight: normal, fill: letter}
+  - {kind: text, text: Au 750, x: -40.8, y: 68, turn: 37, width: 10.4, height: 2.6, style: sans, weight: normal, fill: deep}
+  - {kind: text, text: SWISS, x: 33.4, y: -13.2, width: 9.6, height: 2, style: sans, weight: normal, fill: letter}
+  - {kind: text, text: TWENTY THREE (23), x: 32.6, y: -2.4, width: 25, height: 2, style: sans, weight: normal, fill: letter}
+  - {kind: text, text: JEWELS, x: 37.4, y: 1.6, width: 9, height: 2, style: sans, weight: normal, fill: letter}
+  - {kind: text, text: ADJUSTED TO, x: 41.6, y: 8.8, width: 17, height: 2, style: sans, weight: normal, fill: letter}
+  - {kind: text, text: ALL POSITIONS, x: 42, y: 19.6, width: 18, height: 2, style: sans, weight: normal, fill: letter}

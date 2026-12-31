@@ -1,0 +1,154 @@
+# Squale 1521 Ocean, reference 1521OCN.SQ20B. Steel, 42 mm over the ring = 146 units.
+watch: 176
+mm: 3.476
+colours: {steel: '#c3c5c7', light: '#d8dadb', bright: '#e8e9ea', mid: '#a3a5a7', dark: '#77797b', deep: '#3c3e41', ring: '#3d87cc', dial: '#1a8fd8', dial_edge: '#0b3f92', wall: '#0a4c90', white: '#f3f3f0', lume: '#d5e6a8', pip: '#c9cfa6', orange: '#f58220', hand: '#ecebe6', handglow: '#dfe2dc', black: '#1c1d20', band: '#b3b2b0', bandlight: '#c4c3c1', bandedge: '#dcdcda', ray: '#2a9be0', engraving: '#9b9390', wave: '#b9b3b0'}
+case:
+  from: &all "teddybaldassarre.com front photo of 1521OCN.SQ20B (straight, 3.33 pixels per unit)"
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 1.8]
+  curved: false
+  sides: [[0, 65], [20, 64], [30, 62.6], [38, 60.6], [46, 58], [60, 52.9], [82.4, 45.2]]
+  lug_gap: 69.4
+  lug_root: 46
+  tip_width: 90.4
+  top: [[0, 26], [50, 26], [62, 24.4], [72, 20.4], [82.4, 14.6]]
+  below: [[0, 8.4], [36, 8], [60, 3.6], [82.4, -2.4]]
+  middle: {r: 65, low: 8, high: 26}
+  back: {r: 58, profile: [[-8, 0], [-1, 2.4], [0, 4], [0, 9]], fill: light}
+  facets:
+  - {points: [[80.4, 42.6], [70, 46.6], [50, 53.6]], line: [dark, .9]}
+  studs: none
+guards:
+- {points: [[56, -36], [62.4, -33], [68, -19], [68, 11], [63.4, 26], [56, 30]], low: 9, high: 24, fill: light, line: [ink, 1.4]}
+crowns:
+- from: "teddybaldassarre.com front photo (straight) and photo 4 (crown side)"
+  angle: 124.6
+  z: 17.4
+  shape: round
+  profile: [[60, 9], [65, 9], [65.2, 10], [75.4, 10], [76.4, 8.6], [79, 5.6], [80.2, 2.6]]
+  ridges: {count: 26, inner: 65.2, outer: 75.4, width: .8}
+  cap_ring: none
+  fill: light
+  cap: bright
+band:
+  from: "teddybaldassarre.com front photo (straight); fall of the links estimated from photo 3 (lying on its side)"
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: band, edge: mid, lining: none}
+  line: [ink, 1.6]
+  thickness: 8
+  curve: [[60, 21.6], [68, 20.4], [76, 17.6], [84, 13.6], [94, 6.6], [106, -4], [118, -17], [130, -32], [142, -49]]
+  half: [[60, 34.6], [83.6, 34.6], [98.8, 33], [112.4, 31.8], [146, 28.4]]
+  rows:
+  - {x0: -22.8, x1: 22.8, d0: 75.4, d1: 146, joints: [94.4, 107.6, 120.4, 132], mirror: false, fill: bandlight, line: [ink, 1.3]}
+  - {x0: -22, x1: 22, d0: 90.6, d1: 94.4, joints: none, mirror: false, fill: bandedge, line: [ink, .7]}
+  - {x0: -21.2, x1: 21.2, d0: 104, d1: 107.6, joints: none, mirror: false, fill: bandedge, line: [ink, .7]}
+  - {x0: -20.4, x1: 20.4, d0: 117, d1: 120.4, joints: none, mirror: false, fill: bandedge, line: [ink, .7]}
+  - {x0: -19.6, x1: 19.6, d0: 128.8, d1: 132, joints: none, mirror: false, fill: bandedge, line: [ink, .7]}
+  joints: [83.6, 98.8, 112.4, 125, 136.4]
+  studs: none
+  rivets: none
+ring:
+  from: *all
+  layers:
+  - {r: 73, fill: light, line: [ink, 1.3]}
+  - {r: 68.4, fill: ring, line: [dark, .7]}
+  - {r: 55.2, fill: bright, line: [black, 1]}
+  - {r: 53, fill: wall, line: [black, .9]}
+  edge: {count: 120, from: 72, to: 73.3, width: .8, fill: deep}
+  scale:
+  - {count: 60, first: 0, skip: [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330], shape: dot, at: 57.7, size: 1.3, fill: white, line: none}
+  - {minutes: [5, 15, 25, 35, 45, 55], shape: bar, ends: square, from: 56.4, to: 66.8, width: 2.9, fill: white, line: none}
+  - {minutes: [10, 20, 30, 40, 50], shape: triangle, base: 58.8, tip: 56, width: 3.8, fill: white, line: none}
+  - {minutes: [10, 20, 30, 40, 50], shape: numeral, style: sans, at: 63.2, height: 7.2, width: 13.4, weight: bold, stroke: 0, facing: out, fill: white}
+  - {minutes: [0], shape: triangle, base: 66.8, tip: 56.6, width: 14.4, fill: white, line: none}
+  - {minutes: [0], shape: dot, at: 62, size: 4.5, fill: light, line: [deep, .8]}
+  - {minutes: [0], shape: dot, at: 62, size: 3.1, fill: pip, line: [dark, .5]}
+  screws: none
+dial:
+  from: *all
+  layers:
+  - {r: 48, fill: dial, fade: dial_edge, line: [dial_edge, .5]}
+  patterns:
+  - {kind: rays, inner: 5, count: 30, r: 47.6, colour: ray, line_width: .12}
+track:
+  from: *all
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip: [0, 180, 90], shape: bar, ends: square, from: 41.6, to: 47, width: .42, fill: white, line: none}
+  - {count: 2, first: 0, shape: bar, ends: square, from: 40, to: 47.4, width: .55, fill: white, line: none}
+markers:
+  from: *all
+  each: {shape: dot, at: 38.6, size: 3.4, fill: lume, line: [white, .5]}
+  except:
+    12: {shape: triangle, base: 41, tip: 26.4, width: 8.8, fill: lume, line: [white, .5]}
+    3: none
+    6: {shape: bar, ends: square, from: 29.8, to: 42.8, width: 3.9, fill: lume, line: [white, .4]}
+    9: {shape: bar, ends: square, from: 29.3, to: 42.2, width: 3.8, fill: lume, line: [white, .4]}
+windows:
+  from: *all
+  list:
+  - {shows: date, centre: [35.8, .8], turn: 0, shape: rectangle, width: 9.4, height: 6.7, corner: 0, fill: white, line: none, frame: [{grow: 2.4, fill: white, line: none}, {grow: 1.8, fill: dial_edge, line: none}], text: [{value: 20, height: 5.3, width: 7.6, style: sans, weight: normal, fill: black}]}
+lettering:
+  from: *all
+  lines:
+  - {kind: bar, x: .6, y: -17.2, width: 25, height: 2.6, fill: white}
+  - {kind: text, text: 50 ATMOS, x: .2, y: 13.8, height: 1.9, width: 14, style: sans, weight: normal, fill: white}
+  - {kind: bar, x: 0, y: 18.2, width: 13.6, height: 2.2, fill: white}
+  - {kind: text, text: PROFESSIONAL, x: 0, y: 25.2, height: 2, width: 23, style: sans, weight: normal, fill: white}
+  - {kind: around, text: SWISS, r: 41, a0: 196.6, a1: 186, height: 1.7, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: MADE, r: 41, a0: 174, a1: 164.4, height: 1.7, style: sans, weight: normal, facing: in, fill: white}
+hands:
+  from: *all
+  time: 10:10
+  seconds: 40
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[0, 2.9], [24, 3], [27.6, .3]], fill: hand, line: [ink, .35], strip: {points: [[5.8, 1.9], [23.4, 2], [24.6, 1.2]], fill: handglow}}
+  minute: {shape: points, curved: false, points: [[0, 1.8], [30, 2.1], [38, 2.7], [41.2, .3]], fill: orange, line: [ink, .35], strip: {points: [[4, .8], [38, 1]], fill: white}}
+  second: {shape: points, curved: false, points: [[0, .4], [24.4, .4], [24.41, 2.1], [32.4, 2.1], [32.41, .35], [42.4, .3]], fill: white, line: none, strip: {points: [[25.4, 1.3], [31.4, 1.3]], fill: handglow}}
+  hub:
+  - {r: 3.7, fill: orange, line: [white, .5]}
+  - {r: 2.3, fill: white, line: none}
+  - {r: .75, fill: deep, line: none}
+heights:
+  from: "listed thickness 12.5 mm; the parts estimated from teddybaldassarre.com photos 3 and 4 (angled)"
+  ring: {r: 73, profile: [[-9, 22], [-9, 26.4], [-1.4, 27], [0, 28.4], [0, 35.4], [-3.4, 39.4], [-4.6, 40]], teeth: 120, fill: light, cap: light, face: [[55, 41.6], [68.4, 40], [73, 36.4]]}
+  dial: 33
+  sunk: {r: 53, wall: wall}
+  glass: {r: 53.4, profile: [[0, 41.6], [-.4, 43], [-1.2, 43.4]]}
+custom:
+- {after: lettering, z: dial, from: *all, svg: '<ellipse cx="91" cy="116.6" rx="4.8" ry="2.3" fill="none" stroke="#f3f3f0" stroke-width=".5"/><path d="M89 116.6h4" stroke="#f3f3f0" stroke-width=".9"/><ellipse cx="100" cy="156.4" rx="12.4" ry="6" fill="none" stroke="#f3f3f0" stroke-width=".6"/>'}
+back:
+  from: "teddybaldassarre.com back photo of the same watch (straight, 6.1 pixels per unit in the enlargement)"
+  items:
+  - {kind: shape, width: 69.4, height: 128, corner: 0, fill: steel, line: [ink, 1]}
+  - {kind: shape, r: 62, fill: mid, line: [ink, 1.1]}
+  - {kind: shape, r: 57.4, fill: light, line: [ink, 1.3]}
+  - {kind: notches, count: 6, first: 30, at: 53, width: 8, height: 6.8, fill: mid, line: [ink, .9]}
+  - {kind: shape, r: 36, fill: bright, line: none}
+  - {kind: shape, r: 32.4, fill: bright, line: [engraving, 1]}
+  - {kind: shape, r: 30.6, fill: none, line: [engraving, .4]}
+  - {kind: pattern, pattern: waves, r: 24.4, step: 4, height: .4, length: 10, colour: wave, line_width: .3}
+  - {kind: shape, r: 24.6, fill: none, line: [engraving, .5]}
+  - {kind: shape, centre: [0, 1.6], width: 41, height: 10.6, corner: .6, fill: bright, line: none}
+  - {kind: shape, points: [[-15.8, -18.9], [-12.4, -15.3], [-8, -17.3], [-4, -18.4], [0, -18.8], [4, -18.4], [8, -17.3], [12.4, -15.3], [15.8, -18.9], [10.2, -22.4], [5, -24.1], [0, -24.6], [-5, -24.1], [-10.2, -22.4]], fill: bright, line: [engraving, .6]}
+  - {kind: around, text: AUTOMATIC, r: 21.7, a0: -31, a1: 31, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SAPPHIRE CRYSTAL, r: 27.6, a0: -35, a1: 35, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SWISS MADE, r: 27.6, a0: 56, a1: 112, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: STAINLESS STEEL, r: 27.6, a0: 244, a1: 310, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: text, text: 50 ATMOS, x: 0, y: -1.2, height: 2.8, width: 20, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: PROFESSIONAL, x: 0, y: 4.4, height: 4, width: 37.4, style: sans, weight: normal, fill: engraving}
+  - {kind: shape, points: [[17.0, 15.4], [16.6, 16.7], [15.3, 17.9], [13.3, 19.0], [10.6, 19.9], [7.4, 20.6], [3.8, 21.1], [0.0, 21.2], [-3.8, 21.1], [-7.4, 20.6], [-10.6, 19.9], [-13.3, 19.0], [-15.3, 17.9], [-16.6, 16.7], [-17.0, 15.4], [-16.6, 14.1], [-15.3, 12.9], [-13.3, 11.8], [-10.6, 10.9], [-7.4, 10.2], [-3.8, 9.7], [-0.0, 9.6], [3.8, 9.7], [7.4, 10.2], [10.6, 10.9], [13.3, 11.8], [15.3, 12.9], [16.6, 14.1]], fill: bright, line: [engraving, .9]}
+  - {kind: bar, x: 0, y: 15.4, width: 20, height: 3.4, fill: engraving}
+  - {kind: shape, points: [[-46.7, 44.3], [-56.4, 51.0], [-58.0, 50.5], [-61.8, 49.5], [-64.5, 47.7], [-67.5, 43.4], [-68.2, 40.3], [-67.8, 36.3], [-67.7, 34.6], [-58.0, 27.9]], fill: light, line: [ink, 1.4]}
+  - {kind: line, through: [[-48.3, 43.8], [-56.9, 49.7]], colour: ink, width: .8}
+  - {kind: line, through: [[-49.4, 42.1], [-58.0, 48.0]], colour: ink, width: .8}
+  - {kind: line, through: [[-50.8, 40.1], [-59.4, 46.0]], colour: ink, width: .8}
+  - {kind: line, through: [[-52.4, 37.8], [-60.9, 43.7]], colour: ink, width: .8}
+  - {kind: line, through: [[-54.0, 35.5], [-62.5, 41.4]], colour: ink, width: .8}
+  - {kind: line, through: [[-55.6, 33.2], [-64.1, 39.1]], colour: ink, width: .8}
+  - {kind: line, through: [[-56.9, 31.3], [-65.5, 37.2]], colour: ink, width: .8}
+  - {kind: line, through: [[-58.1, 29.6], [-66.6, 35.5]], colour: ink, width: .8}

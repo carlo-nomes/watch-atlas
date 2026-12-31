@@ -1,6 +1,5 @@
 {
  "id": 149,
- "status": "page",
  "slug": "laurent-ferrier-galet-classic-tourbillon",
  "brand": "Laurent Ferrier",
  "model": "Galet Classic Tourbillon",
@@ -36,69 +35,108 @@
   {
    "name": "Case",
    "text": "Round, polished case of 18 carat yellow gold, 41 mm wide. All its edges are rounded, like a pebble.",
-   "at": null
+   "at": [
+    36,
+    176
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four slim gold lugs that grow out of the case in a smooth inward curve. Seen from the side, the tips curl like a small scroll.",
-   "at": null
+   "at": [
+    59.5,
+    67
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A gold ball with many fine ribs, on a short neck. Its end is flattened.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, smooth, rounded gold ring that slopes to the outside. It has no marks.",
-   "at": null
+   "at": [
+    164.6,
+    138
+   ]
   },
   {
    "name": "Glass",
    "text": "Clearly domed sapphire. It adds about 3 mm to the height of the case.",
-   "at": null
+   "at": [
+    139,
+    97
+   ]
   },
   {
    "name": "Dial",
    "text": "White enamel, smooth and glossy, without a pattern.",
-   "at": null
+   "at": [
+    122,
+    152
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker's name in black capitals above the centre, with GENEVE below. TOURBILLON DOUBLE SPIRAL in very pale letters below the centre. SWISS under the small dial.",
-   "at": null
+   "at": [
+    100,
+    119.3
+   ]
   },
   {
    "name": "Minute track",
    "text": "Two thin grey circles with a short line for every minute, right at the edge.",
-   "at": null
+   "at": [
+    157.4,
+    144.8
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Tall, thin, black Roman numerals that all point outward from the centre, with IIII at 4. Each is about a third as long as the dial's radius. There is none at 6. The maker calls the colour slate grey, but they look black.",
-   "at": null
+   "at": [
+    146,
+    132
+   ]
   },
   {
    "name": "Cut numerals",
    "of": "Hour markers",
    "text": "The small seconds dial covers part of V and VII, so their inner ends are missing on one side.",
-   "at": null
+   "at": [
+    123,
+    180
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Thin stem, then a rounded shoulder and a long tapering spear point. Dark grey. The tip reaches the inner ends of the numerals.",
-   "at": null
+   "at": [
+    82,
+    127.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same idea but much slimmer and longer. It widens gently and ends in a needle tip near the minute track.",
-   "at": null
+   "at": [
+    130,
+    117
+   ]
   },
   {
    "name": "Centre",
    "of": "Minute hand",
    "text": "A dark round hub with a pale pin.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Seconds hand",
@@ -113,29 +151,44 @@
   {
    "name": "Small dials",
    "text": "One, at 6, for the seconds.",
-   "at": null
+   "at": [
+    88,
+    168
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "A slightly sunken white disc with a thin dark rim, about a third as wide as the main dial. Short red marks stand for the seconds, longer at every five. There are no numbers.",
-   "at": null
+   "at": [
+    112,
+    184
+   ]
   },
   {
    "name": "Small seconds hand",
    "of": "Small dials",
    "text": "A thin dark needle with a short, thicker tail on a small round hub.",
-   "at": null
+   "at": [
+    100,
+    181
+   ]
   },
   {
    "name": "Band",
    "text": "Brown alligator with large squares, padded, with stitches close to the edge.",
-   "at": null
+   "at": [
+    100,
+    38
+   ]
   },
   {
    "name": "Join",
    "text": "The strap end is straight between the lugs. A narrow gap with a curved gold edge stays open next to the case.",
-   "at": null
+   "at": [
+    67,
+    71.6
+   ]
   }
  ],
  "views": {
@@ -143,7 +196,7 @@
   "side": "The front ring bulges out like a cushion and a fine line separates it from the wall. The wall runs without a break into the lugs. These dip down and end in a rounded curl. The glass is domed and the back also swells out. The ribbed ball crown has a flat end.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -269,17 +322,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after the maker's straight photo of a yellow gold sister model with an ivory dial, and a steel one. Side after an angled photo of the crown side of a steel one (European Watch Company). The case shape is the same.",
+  "front": "Measured on the maker's straight front photo of the drawn version and laid over it. The ring runs over into the case in one curve; the drawing shows that as two bands of gold.",
+  "views": "Back after the maker's straight photo of a yellow gold sister model with an ivory dial. Sides and turned views after an angled photo of a steel one (crown side) and a low photo from 6; the case shape is the same. Total height 12.5 mm, 9.5 mm without the glass.",
   "facts": "Reference, sizes, dial, movement and price from the maker. Career, first watch and the men's prize of 2010 agree in Revolution and on the maker's photo. Front, back and side compared with the photos.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "The maker's text says J1 in the reference and the name of its photo says J2.",
    "The maker's photo shows a grey-brown strap; the text only says brown.",
    "Some lists give 9.5 mm as the thickness. That leaves out the glass.",
    "Sources disagree on when the brand began: 2008 or 2009.",
-   "No straight side photo was found."
+   "No straight side photo was found.",
+   "The movement number on the back, 042, belongs to the watch in the photo.",
+   "The heights of the lugs and the crown come from an angled photo and are rough.",
+   "In the photo the case looks about 1 unit taller at the bottom than at the top, because of the camera. The drawing is the same at both ends.",
+   "The pale line of text under the centre and the maker's name are drawn as plain bars."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

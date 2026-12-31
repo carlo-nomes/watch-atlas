@@ -46,7 +46,7 @@
   "width_mm": 40.8,
   "thickness_mm": 11.1,
   "pixels_in_960_view": "case 330 wide = 40.8 mm; dial centre 490,453; dial radius about 137; seconds dial centre 490,530 radius 52; date frame 577 to 621 by 436 to 471; gauge pin 412,454",
-  "counts": "6 back screws, 28 jewels"
+  "counts": "4 back screws, 28 jewels"
  },
  "watch_out": [
   "The month hand is tiny. Do not leave it out: it is the main point of the watch.",

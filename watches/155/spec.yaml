@@ -1,0 +1,202 @@
+# Roger W. Smith Series 2, Edition 3, number 4: white gold, 38 mm, engine-turned silver dial, blue hands. Case 38 mm = 146 units.
+# Front measured on a straight photo of number 1 (same dial and case); back and sides on photos of number 4 itself.
+watch: 155
+mm: 3.842
+colours: {gold: '#c9c1ba', light: '#e2dcd6', bright: '#f3f0ec', dark: '#968d86', deep: '#59524d', wall: '#b9b3ad', centre: '#e8e6df', weave: '#d6d3ca', ring_: '#d5d3cc', brush: '#c8c5bd', bead: '#8f8b82', print: '#1c1b1d', hand: '#252a5a', hand_dark: '#14173a', cap: '#8b919d', steel: '#d3d6da', strap: '#5c2a20', strap_edge: '#3f1b14', scale: '#3a1812', stitch: '#8a5636', lining: '#2d2c30', lin_st: '#0f0f11', plate: '#d9a94c', plate2: '#dfb35c', plate_line: '#8a6220', recess: '#8f6c33', wheel: '#7b8086', wheel_dark: '#2d3034', copper: '#c08f6c', copper_dark: '#6f4a32', blued: '#262f68', ruby: '#7c2a66', letter: '#a9771f', engr: '#4c4742'}
+case:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch); heights from phillips.com photo of the crown side of the drawn watch (from above); total height worked out from that photo, about 12 mm"
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.7]
+  body: {r: 72.4, profile: [[-1, 6.4], [0, 7.4], [0, 27]]}
+  lug_gap: 74.8
+  lug_wall: 52
+  lug_inside: [[0, 37.4], [82, 37.4]]
+  lug_root: 52
+  lug_outside: [[52, 50], [58, 48.7], [66, 47.8], [74, 46.6], [78, 44.6], [80.4, 41.6], [82, 38.4]]
+  corner: 1
+  top: [[0, 25], [50, 24.8], [60, 23.6], [70, 21.4], [76, 18], [80, 12], [82, 6]]
+  below: [[0, 8.4], [52, 8.4], [62, 7.4], [70, 5], [76, 2], [80, .4], [82, .8]]
+  back: {r: 71.4, profile: [[-5, 0], [-1.2, 2], [0, 4.4], [0, 6.2]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch); height from phillips.com photo of the crown side of the drawn watch (from above); total height worked out from that photo, about 12 mm"
+  angle: 90
+  z: 16.6
+  shape: round
+  profile: [[70, 5.6], [73.6, 5.6], [74.2, 10.6], [75.2, 11.7], [78, 11.7], [83, 11.7], [84.4, 10.8]]
+  ridges: {count: 24, inner: 75, outer: 83, width: 1.5}
+  cap_ring: none
+  fill: gold
+  cap: light
+band:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch); colour from the photos of the drawn watch; the strap bends away in the photo, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 68
+  gap: 1
+  fill: {face: strap, edge: strap_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 9.6
+  curve: [[68, 12], [73, 14], [80, 13], [90, 7], [100, -1], [112, -12], [125, -27], [142, -49]]
+  half: [[68, 36.7], [90, 36], [110, 34.8], [146, 32.6]]
+  grain: {kind: crocodile, middle: 40, scale: 22, small: 10, seed: 6, colour: scale, width: .9}
+  stitching: {inset: 8, start: 82, colour: stitch, width: 1.5, dash: 3.4 1.8, across: false}
+ring:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  layers:
+  - {r: 73, fill: gold, line: [ink, 1.3]}
+  - {r: 71, fill: light, line: none}
+  - {r: 67.6, fill: gold, line: [deep, .7]}
+  - {r: 65.8, fill: wall, line: [deep, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  layers:
+  - {r: 61.6, fill: centre, line: [ink, .9]}
+  - {r: 54.4, fill: ring_, line: none}
+  - {r: 50.6, fill: ring_, line: [brush, .4]}
+  - {r: 46.6, fill: ring_, line: [brush, .4]}
+  - {r: 42.7, fill: centre, line: [bead, .6]}
+  patterns: [{kind: squares, r: 42.2, step: 2.2, turn: 45, colour: weave, line_width: .28}]
+track:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  circles: [{r: 55.8, line: [bead, .35]}, {r: 54.4, line: [bead, .35]}]
+  marks:
+  - {count: 120, first: 1.5, shape: bar, ends: square, from: 54.4, to: 55.8, width: 1.1, fill: bead, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: dot, at: 57.6, size: .45, fill: print, line: none}
+  - {count: 12, first: 0, shape: dot, at: 57.6, size: .85, fill: print, line: none}
+markers:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  each: none
+  except: none
+custom:
+- {after: track, z: dial, from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)", svg: '<path d="M93.53 86.6L95.42 86.6L100.22 96.8L98.33 96.8ZM99.03 86.6L99.53 86.6L94.72 96.8L94.22 96.8ZM93.08 86.85L95.88 86.85L95.88 86.35L93.08 86.35ZM97.88 86.85L100.67 86.85L100.67 86.35L97.88 86.35ZM93.08 97.05L95.88 97.05L95.88 96.55L93.08 96.55ZM97.88 97.05L100.67 97.05L100.67 96.55L97.88 96.55ZM101.33 86.6L103.22 86.6L103.22 96.8L101.33 96.8ZM100.88 86.85L103.67 86.85L103.67 86.35L100.88 86.35ZM100.88 97.05L103.67 97.05L103.67 96.55L100.88 96.55ZM104.58 86.6L106.47 86.6L106.47 96.8L104.58 96.8ZM104.12 86.85L106.92 86.85L106.92 86.35L104.12 86.35ZM104.12 97.05L106.92 97.05L106.92 96.55L104.12 96.55ZM125.88 93.28L127.52 94.23L122.42 103.06L120.78 102.11ZM125.36 93.27L127.79 94.67L128.04 94.24L125.61 92.84ZM120.26 102.1L122.69 103.5L122.94 103.07L120.51 101.67ZM144.96 111.07L145.91 112.72L137.07 117.82L136.12 116.17ZM144.52 110.81L145.92 113.23L146.35 112.98L144.95 110.56ZM135.68 115.91L137.08 118.33L137.52 118.08L136.12 115.66ZM146.58 113.88L147.53 115.53L138.7 120.63L137.75 118.98ZM146.14 113.62L147.54 116.04L147.97 115.79L146.57 113.37ZM137.31 118.72L138.71 121.14L139.14 120.89L137.74 118.47ZM153.4 135.8L153.4 137.7L143.2 137.7L143.2 135.8ZM153.15 135.35L153.15 138.15L153.65 138.15L153.65 135.35ZM142.95 135.35L142.95 138.15L143.45 138.15L143.45 135.35ZM153.4 139.05L153.4 140.95L143.2 140.95L143.2 139.05ZM153.15 138.6L153.15 141.4L153.65 141.4L153.65 138.6ZM142.95 138.6L142.95 141.4L143.45 141.4L143.45 138.6ZM153.4 142.3L153.4 144.2L143.2 144.2L143.2 142.3ZM153.15 141.85L153.15 144.65L153.65 144.65L153.65 141.85ZM142.95 141.85L142.95 144.65L143.45 144.65L143.45 141.85ZM149.16 161.66L148.21 163.3L139.37 158.2L140.32 156.56ZM149.17 161.14L147.77 163.57L148.2 163.82L149.6 161.39ZM140.33 156.04L138.93 158.47L139.37 158.72L140.77 156.29ZM147.53 164.47L146.58 166.12L137.75 161.02L138.7 159.37ZM147.54 163.96L146.14 166.38L146.57 166.63L147.97 164.21ZM138.71 158.86L137.31 161.28L137.74 161.53L139.14 159.11ZM145.91 167.28L144.96 168.93L136.12 163.83L137.07 162.18ZM145.92 166.77L144.52 169.19L144.95 169.44L146.35 167.02ZM137.08 161.67L135.68 164.09L136.12 164.34L137.52 161.92ZM144.28 170.1L143.33 171.74L134.5 166.64L135.45 165ZM144.29 169.58L142.89 172.01L143.32 172.26L144.72 169.83ZM135.46 164.48L134.06 166.91L134.49 167.16L135.89 164.73ZM129.43 184.67L127.78 185.62L120.78 177.89L122.42 176.94ZM125.01 187.22L124.58 187.47L121.3 177.59L121.73 177.34ZM129.69 184.23L127.27 185.63L127.52 186.06L129.94 184.66ZM125.88 186.43L123.46 187.83L123.71 188.26L126.13 186.86ZM78.73 189.38L77.09 188.43L80.28 178.5L81.93 179.45ZM74.32 186.83L73.88 186.58L80.8 178.8L81.24 179.05ZM79.25 189.39L76.82 187.99L76.57 188.42L79 189.82ZM75.44 187.19L73.01 185.79L72.76 186.22L75.19 187.62ZM72.33 185.68L70.68 184.73L75.78 175.9L77.43 176.85ZM72.84 185.69L70.42 184.29L70.17 184.72L72.59 186.12ZM77.94 176.86L75.52 175.46L75.27 175.89L77.69 177.29ZM69.51 184.06L67.87 183.11L72.97 174.27L74.61 175.22ZM70.03 184.07L67.6 182.67L67.35 183.1L69.78 184.5ZM75.13 175.23L72.7 173.83L72.45 174.27L74.88 175.67ZM57.7 173.54L56.75 171.9L64.49 164.89L65.44 166.54ZM55.15 169.12L54.9 168.69L64.79 165.41L65.04 165.84ZM58.15 173.81L56.75 171.38L56.31 171.63L57.71 174.06ZM55.95 170L54.55 167.57L54.11 167.82L55.51 170.25ZM54 167.13L53.05 165.49L61.89 160.39L62.84 162.03ZM54.45 167.4L53.05 164.97L52.61 165.22L54.01 167.65ZM63.28 162.3L61.88 159.87L61.45 160.12L62.85 162.55ZM52.38 164.32L51.43 162.67L60.26 157.57L61.21 159.22ZM52.82 164.58L51.42 162.16L50.99 162.41L52.39 164.83ZM61.65 159.48L60.25 157.06L59.82 157.31L61.22 159.73ZM50.75 161.5L49.8 159.86L58.64 154.76L59.59 156.4ZM51.2 161.77L49.8 159.34L49.36 159.59L50.76 162.02ZM60.03 156.67L58.63 154.24L58.2 154.49L59.6 156.92ZM46.6 144.85L46.6 142.95L56.8 142.95L56.8 144.85ZM46.85 145.3L46.85 142.5L46.35 142.5L46.35 145.3ZM57.05 145.3L57.05 142.5L56.55 142.5L56.55 145.3ZM46.6 141.85L46.6 139.95L56.8 135.15L56.8 137.05ZM46.6 136.35L46.6 135.85L56.8 140.65L56.8 141.15ZM46.85 142.3L46.85 139.5L46.35 139.5L46.35 142.3ZM46.85 137.5L46.85 134.7L46.35 134.7L46.35 137.5ZM57.05 142.3L57.05 139.5L56.55 139.5L56.55 142.3ZM57.05 137.5L57.05 134.7L56.55 134.7L56.55 137.5ZM52.08 116.2L53.03 114.56L64.26 115.5L63.31 117.14ZM54.83 111.44L55.08 111.01L61.51 120.26L61.26 120.69ZM52.07 116.72L53.47 114.29L53.04 114.04L51.64 116.47ZM54.47 112.56L55.87 110.13L55.44 109.88L54.04 112.31ZM60.9 121.82L62.3 119.39L61.87 119.14L60.47 121.57ZM63.3 117.66L64.7 115.23L64.27 114.98L62.87 117.41ZM69.1 96.18L70.75 95.23L80 101.66L78.36 102.61ZM73.86 93.43L74.3 93.18L75.24 104.41L74.81 104.66ZM68.84 96.62L71.26 95.22L71.01 94.79L68.59 96.19ZM72.99 94.22L75.42 92.82L75.17 92.39L72.74 93.79ZM73.94 105.45L76.36 104.05L76.11 103.62L73.69 105.02ZM78.09 103.05L80.52 101.65L80.27 101.22L77.84 102.62ZM75.85 92.28L77.5 91.33L82.6 100.16L80.95 101.11ZM75.59 92.72L78.01 91.32L77.76 90.89L75.34 92.29ZM80.69 101.55L83.11 100.15L82.86 99.72L80.44 101.12Z" fill="#1c1b1d"/>'}
+- after: track
+  z: dial
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  items:
+  - {kind: shape, points: [[-11.58, -34.82], [-7.8, -35.86], [-3.92, -36.49], [0, -36.7], [3.92, -36.49], [7.8, -35.86], [11.58, -34.82], [10.16, -30.55], [6.84, -31.46], [3.44, -32.02], [0, -32.2], [-3.44, -32.02], [-6.84, -31.46], [-10.16, -30.55]], fill: bright, line: [bead, .6]}
+- {after: track, z: dial, from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)", svg: '<path d="M94.5 117.3L80.35 149.09L77.04 147.4L73.94 145.37L71.06 143.03L68.46 140.38L66.15 137.48L64.16 134.35L62.52 131.02L61.24 127.54L60.34 123.94Z" fill="#f1efe9" stroke="#8f8b82" stroke-width=".5"/><path d="M60.4 124.2L62.6 124.2L62.6 123.5L60.3 123.9ZM61.2 127.5L61.7 128.8L62.6 128.8L62.6 126.5L61 126.5ZM62.6 124.2L62.6 126.5L64.9 126.5L64.9 124.2ZM62.6 128.8L62.6 131.1L64.9 131.1L64.9 128.8ZM64.2 134.3L64.9 135.6L64.9 133.4L63.7 133.4ZM64.9 123L64.9 124.2L67.2 124.2L67.2 122.6ZM64.9 126.5L64.9 128.8L67.2 128.8L67.2 126.5ZM64.9 131.1L64.9 133.4L67.2 133.4L67.2 131.1ZM66.2 137.5L66.6 138L67.2 138L67.2 135.7L65 135.7ZM67.2 124.2L67.2 126.5L69.5 126.5L69.5 124.2ZM67.2 128.8L67.2 131.1L69.5 131.1L69.5 128.8ZM67.2 133.4L67.2 135.7L69.5 135.7L69.5 133.4ZM68.4 140.3L69.5 140.3L69.5 138L67.2 138L67.2 138.8ZM69.5 122.2L69.5 124.2L71.8 124.2L71.8 121.9L70.8 121.9ZM69.5 126.5L69.5 128.8L71.8 128.8L71.8 126.5ZM69.5 131.1L69.5 133.4L71.8 133.4L71.8 131.1ZM69.5 135.7L69.5 138L71.8 138L71.8 135.7ZM70.6 142.6L71.8 142.6L71.8 140.3L69.5 140.3L69.5 141.5ZM71.8 121.7L71.8 121.9L74.1 121.9L74.1 121.3ZM71.8 124.2L71.8 126.5L74.1 126.5L74.1 124.2ZM71.8 128.8L71.8 131.1L74.1 131.1L74.1 128.8ZM71.8 133.4L71.8 135.7L74.1 135.7L74.1 133.4ZM71.8 138L71.8 140.3L74.1 140.3L74.1 138ZM73.4 144.9L74.1 144.9L74.1 142.6L71.8 142.6L71.8 143.7ZM74.1 121.9L74.1 124.2L76.4 124.2L76.4 121.9ZM74.1 126.5L74.1 128.8L76.4 128.8L76.4 126.5ZM74.1 131.1L74.1 133.4L76.4 133.4L76.4 131.1ZM74.1 135.7L74.1 138L76.4 138L76.4 135.7ZM74.1 140.3L74.1 142.6L76.4 142.6L76.4 140.3ZM76.4 147L76.4 144.9L74.1 144.9L74.1 145.5ZM76.4 120.8L76.4 121.9L78.7 121.9L78.7 120.4ZM76.4 124.2L76.4 126.5L78.7 126.5L78.7 124.2ZM76.4 128.8L76.4 131.1L78.7 131.1L78.7 128.8ZM76.4 133.4L76.4 135.7L78.7 135.7L78.7 133.4ZM76.4 138L76.4 140.3L78.7 140.3L78.7 138ZM76.4 142.6L76.4 144.9L78.7 144.9L78.7 142.6ZM77 147.4L78.7 148.3L78.7 147.2L76.7 147.2ZM78.7 121.9L78.7 124.2L81 124.2L81 121.9ZM78.7 126.5L78.7 128.8L81 128.8L81 126.5ZM78.7 131.1L78.7 133.4L81 133.4L81 131.1ZM78.7 135.7L78.7 138L81 138L81 135.7ZM78.7 140.3L78.7 142.6L81 142.6L81 140.3ZM78.7 144.9L78.7 147.2L81 147.2L81 144.9ZM81 119.9L81 121.9L83.3 121.9L83.3 119.6L82.7 119.6ZM81 124.2L81 126.5L83.3 126.5L83.3 124.2ZM81 128.8L81 131.1L83.3 131.1L83.3 128.8ZM81 133.4L81 135.7L83.3 135.7L83.3 133.4ZM81 138L81 140.3L83.3 140.3L83.3 138ZM83.2 142.6L81 142.6L81 144.9L82.2 144.9ZM83.3 119.5L83.3 119.6L85.6 119.6L85.6 119ZM83.3 121.9L83.3 124.2L85.6 124.2L85.6 121.9ZM83.3 126.5L83.3 128.8L85.6 128.8L85.6 126.5ZM83.3 131.1L83.3 133.4L85.6 133.4L85.6 131.1ZM85.6 137.2L85.6 135.7L83.3 135.7L83.3 138L85.3 138ZM84.3 140.3L83.3 140.3L83.3 142.4ZM85.6 119.6L85.6 121.9L87.9 121.9L87.9 119.6ZM85.6 124.2L85.6 126.5L87.9 126.5L87.9 124.2ZM85.6 128.8L85.6 131.1L87.9 131.1L87.9 128.8ZM87.3 133.4L85.6 133.4L85.6 135.7L86.3 135.7ZM87.9 118.6L87.9 119.6L90.2 119.6L90.2 118.1ZM87.9 121.9L87.9 124.2L90.2 124.2L90.2 121.9ZM90.2 126.9L90.2 126.5L87.9 126.5L87.9 128.8L89.4 128.8ZM92.5 121.7L92.5 119.6L90.2 119.6L90.2 121.9L92.5 121.9ZM91.4 124.2L90.2 124.2L90.2 126.5L90.4 126.5ZM94.5 117.3L92.5 117.7L92.5 119.6L93.5 119.6Z" fill="#dedbd2"/>'}
+- after: track
+  z: dial
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  items:
+  - {kind: shape, points: [[-20.33, 12.94], [-24.2, 11.07], [-27.84, 8.78], [-31.19, 6.11], [-34.24, 3.07], [-36.92, -0.28], [-39.22, -3.91], [-41.1, -7.77], [-42.53, -11.82], [-43.51, -16], [-39.77, -16.66], [-38.89, -12.89], [-37.59, -9.24], [-35.9, -5.76], [-33.83, -2.49], [-31.41, 0.54], [-28.67, 3.27], [-25.64, 5.68], [-22.36, 7.74], [-18.87, 9.43]], fill: bright, line: [bead, .6]}
+  - {kind: text, text: U, x: -40.88, y: -12.95, turn: 74, width: 2.7, height: 2.7, style: serif, weight: normal, fill: print}
+  - {kind: text, text: D, x: -22.39, y: 9.88, turn: 27, width: 2.7, height: 2.7, style: serif, weight: normal, fill: print}
+  - {kind: shape, centre: [-39.28, -8.36], r: 0.5, fill: print, line: none}
+  - {kind: shape, centre: [-37.09, -4.02], r: 0.5, fill: print, line: none}
+  - {kind: shape, centre: [-34.26, 0.1], r: 0.5, fill: print, line: none}
+  - {kind: shape, centre: [-30.9, 3.79], r: 0.5, fill: print, line: none}
+  - {kind: shape, centre: [-27.07, 6.99], r: 0.5, fill: print, line: none}
+  - {kind: shape, points: [[-7.4, -21.61], [-17.98, -7.05], [-25.57, 4.25], [-24.93, 4.72], [-16.53, -5.99], [-5.95, -20.55]], fill: hand, line: [hand_dark, .3]}
+  - {kind: shape, centre: [-5.5, -22.7], r: 3.2, fill: cap, line: [hand_dark, .6]}
+  - {kind: shape, centre: [-5.5, -22.7], r: .8, fill: bright, line: [deep, .3]}
+- after: small_dials
+  z: dial
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  items:
+  - {kind: pattern, pattern: squares, points: [[0, 9.6], [2.49, 9.73], [4.95, 10.12], [7.35, 10.76], [9.68, 11.66], [11.9, 12.79], [13.99, 14.15], [15.93, 15.71], [17.69, 17.47], [19.25, 19.41], [20.61, 21.5], [21.74, 23.72], [22.64, 26.05], [23.28, 28.45], [23.67, 30.91], [23.8, 33.4], [23.67, 35.89], [23.28, 38.35], [22.64, 40.75], [21.74, 43.08], [20.61, 45.3], [19.25, 47.39], [17.69, 49.33], [15.93, 51.09], [13.99, 52.65], [11.9, 54.01], [9.68, 55.14], [7.35, 56.04], [4.95, 56.68], [2.49, 57.07], [0, 57.2], [-2.49, 57.07], [-4.95, 56.68], [-7.35, 56.04], [-9.68, 55.14], [-11.9, 54.01], [-13.99, 52.65], [-15.93, 51.09], [-17.69, 49.33], [-19.25, 47.39], [-20.61, 45.3], [-21.74, 43.08], [-22.64, 40.75], [-23.28, 38.35], [-23.67, 35.89], [-23.8, 33.4], [-23.67, 30.91], [-23.28, 28.45], [-22.64, 26.05], [-21.74, 23.72], [-20.61, 21.5], [-19.25, 19.41], [-17.69, 17.47], [-15.93, 15.71], [-13.99, 14.15], [-11.9, 12.79], [-9.68, 11.66], [-7.35, 10.76], [-4.95, 10.12], [-2.49, 9.73]], step: 1.7, turn: 45, offset: 0, colour: weave, line_width: .28}
+  - {kind: shape, centre: [2.17, 15.73], r: 1.8, fill: hand, line: [hand_dark, .3]}
+  - {kind: shape, points: [[1.77, 16.49], [-0.74, 33.31], [-1.96, 45.25], [-2.95, 56.61], [-2.75, 56.64], [-0.97, 45.37], [0.74, 33.49], [2.37, 16.56]], fill: hand, line: [hand_dark, .25]}
+  - {kind: shape, centre: [0, 33.4], r: 2.7, fill: cap, line: [hand_dark, .5]}
+  - {kind: shape, centre: [0, 33.4], r: .8, fill: bright, line: [deep, .3]}
+order: [track, markers, small_dials, lettering, hands]
+small_dials:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  list:
+  - centre: [0, 33.4]
+    shows: running seconds
+    layers: [{r: 26.7, fill: ring_, line: [deep, .6]}, {r: 24.2, fill: centre, line: [bead, .5]}]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: dot, at: 25.5, size: .4, fill: print, line: none}
+    - {count: 12, first: 0, shape: dot, at: 25.5, size: .75, fill: print, line: none}
+    hands: none
+lettering:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  lines:
+  - {kind: around, r: 34.4, a0: -14.6, a1: 14.6, height: 2, fill: print}
+hands:
+  from: "acollectedman.com front photo of the white gold Series 2 Nr 1 (straight, 8.9 pixels per unit; same dial and case as the drawn watch)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[3, 1.1], [35, 1.25], [35.4, 2.5], [36.6, 3.2], [38, 2.7], [39.8, 1.3], [43.4, .1]], fill: hand, line: [hand_dark, .3]}
+  minute: {shape: points, curved: false, points: [[3, .95], [47.8, 1], [48.2, 2.2], [49.4, 2.8], [50.8, 2.4], [52.6, 1.1], [55.6, .1]], fill: hand, line: [hand_dark, .3]}
+  hub:
+  - {r: 4.4, fill: steel, line: [hand_dark, .6]}
+  - {r: 3.2, fill: cap, line: none}
+  - {r: 1.8, fill: steel, line: [deep, .4]}
+heights:
+  from: "phillips.com photo of the crown side of the drawn watch (from above); total height worked out from that photo, about 12 mm"
+  ring: {r: 73, profile: [[-1, 27], [0, 27.8], [0, 31], [-1.4, 35], [-4, 38.2], [-6, 39]], teeth: none, fill: gold, cap: light, face: [[65.8, 38.6], [67.6, 39], [70, 37], [71, 35], [73, 31]]}
+  dial: 31
+  sunk: {r: 65.8, wall: wall}
+  glass: {r: 66, profile: [[0, 38.6], [-1.4, 41], [-9, 43.4], [-26, 45.4], [-46, 46]]}
+back:
+  from: "phillips.com back photo of the drawn watch (tilted; straightened with the six screws of the back)"
+  strap: {fold: 8, stitching: lin_st}
+  items:
+  - {kind: shape, r: 71.4, fill: light, line: [ink, 1.3]}
+  - {kind: shape, r: 60, fill: wall, line: [deep, .7]}
+  - {kind: shape, r: 58.4, fill: recess, line: [ink, 1]}
+  - {kind: balance, centre: [0, 0], r: 24.6, width: 2.2, fill: plate, turn: 146}
+  - {kind: teeth, centre: [0, 0], count: 90, from: 25.4, to: 26.8, width: .8, colour: plate}
+  - {kind: shape, points: [[2.4, 40], [6, 34], [11, 36], [13, 40], [10, 46], [9, 53], [9.8, 57.4], [.8, 58.2], [.6, 49]], fill: copper, line: [copper_dark, .7]}
+  - {kind: shape, points: [[20.6, 40], [24.6, 34], [30, 34], [33.4, 38], [29.4, 42], [29.8, 47.6], [31.6, 49], [22.4, 53.8], [20.4, 48]], fill: copper, line: [copper_dark, .7]}
+  - {kind: shape, points: [[-7.12, 57.96], [-13.24, 56.88], [-19.21, 55.15], [-24.97, 52.79], [-30.44, 49.84], [-35.57, 46.32], [-40.29, 42.28], [-44.56, 37.75], [-48.32, 32.8], [-51.53, 27.48], [-54.16, 21.84], [-56.18, 15.96], [-57.55, 9.9], [-58.28, 3.72], [-58.35, -2.49], [-57.75, -8.68], [-56.5, -14.78], [-54.61, -20.7], [-52.1, -26.39], [-49, -31.78], [-45.34, -36.81], [-41.17, -41.42], [-36.53, -45.56], [-31.48, -49.19], [-26.07, -52.26], [-20.37, -54.73], [-14.43, -56.59], [-8.34, -57.8], [-2.14, -58.36], [4.07, -58.26], [10, -47], [14, -41], [11, -38], [9, -32], [10, -23], [14, -17], [19.5, -13.5], [25, -12.6], [31, -11], [36, -5.4], [33, -6], [23, -4.6], [15, 1], [10.8, 8.6], [10.4, 14], [5, 18.6], [-1, 25], [-5.6, 32], [-8.4, 40], [-9, 48]], fill: plate, line: [plate_line, 1]}
+  - {kind: line, through: [[19, -13], [10, -1], [9, 5], [5, 9], [0, 10], [-5, 8], [-7.5, 5.4], [-17, 5], [-20, 12], [-26, 17], [-34, 20], [-43, 19], [-50, 12], [-53, 4], [-52.6, -6], [-40.6, -15], [-40.6, -36], [-37, -42], [-26, -50], [-12, -53], [2, -54.6]], colour: plate_line, width: .8}
+  - {kind: shape, centre: [26.2, -30.5], r: 15.4, fill: wheel_dark, line: none}
+  - {kind: teeth, centre: [26.2, -30.5], count: 44, from: 14, to: 16.8, width: 1.2, colour: wheel}
+  - {kind: balance, centre: [26.2, -30.5], r: 13, width: 3.4, fill: wheel, turn: 15}
+  - {kind: balance, centre: [26.2, -30.5], r: 13, width: 3.4, fill: wheel, turn: 75}
+  - {kind: shape, points: [[6.6, -54], [22.6, -50.4], [26, -38], [31.4, -33], [31, -26.6], [45, -18], [38.6, -9.4], [33, -10], [26, -23.6], [21.4, -27], [21, -33], [16.6, -40]], fill: cap, line: [ink, .8]}
+  - {kind: balance, centre: [33, 15.4], r: 21, width: 1.1, fill: steel, turn: 58}
+  - {kind: balance, centre: [33, 15.4], r: 21, width: 1.1, fill: steel, turn: 158}
+  - {kind: shape, points: [[43, -15], [50, -20], [54.4, -20.6], [57.2, -11], [58.2, 0], [55, 3], [46, 11], [40, 19], [36, 22.6], [30, 22], [26.6, 17], [27, 11], [32, 5], [39, -5]], fill: plate2, line: [plate_line, .9]}
+  - {kind: shape, centre: [27.4, -4.6], r: 2.3, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [53.4, 12], r: 2.3, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [16, 25], r: 2.3, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [41.4, 34.6], r: 2.3, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [-10.4, -27], r: 6.2, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [0, 0], r: 5.6, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [-10.5, 22.6], r: 4, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [26.2, -30.5], r: 4.6, fill: copper, line: [copper_dark, .6]}
+  - {kind: shape, centre: [33, 15.4], r: 2.9, fill: plate, line: [plate_line, .6]}
+  - {kind: jewels, r: 3, fill: ruby, rim: steel, at: [[-10.4, -27], [0, 0]]}
+  - {kind: jewels, r: 1.8, fill: ruby, rim: steel, at: [[-10.5, 22.6], [26.2, -30.5], [33, 15.4], [46, -26], [8.4, 38]]}
+  - {kind: screws, size: 3.6, fill: blued, slot: ink, at: [[-46.6, -18.5, 0], [-34.4, 42.5, 40], [-9.4, 53.6, 60]]}
+  - {kind: screws, size: 2.8, fill: blued, slot: ink, at: [[5, 50.2, 80], [25.6, 47.6, 20], [52.6, -6.4, 45]]}
+  - {kind: screws, size: 1.9, fill: blued, slot: ink, at: [[-3, -52, 20], [9.4, -42.6, 0], [-10.4, -35, 0], [-17.4, -22.8, 40], [-3.4, -22.8, 40], [4.4, -4.4, 20], [-6.4, 0, 0], [2.6, 7, 60], [23.8, -9.4, 45], [-7.7, 17.4, 80], [-13.4, 27.6, 30], [36.4, 10.4, 60], [27.6, 13.6, 45], [34.4, 20.6, 60]]}
+  - {kind: screws, size: 2.5, fill: steel, slot: ink, at: [[15.8, -49, 10], [38.6, -14.4, 10]]}
+  - {kind: shape, centre: [-36.8, -27.4], r: 0.9, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-36.8, -23.6], r: 0.9, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-36.2, -20], r: 0.9, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-51, -7.8], r: 1.6, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-35.2, 1.5], r: 1.5, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-36.4, -2.4], r: 0.9, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-31, 2.4], r: 0.9, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [-38, 4.7], r: 0.9, fill: steel, line: [plate_line, .6]}
+  - {kind: shape, centre: [5.6, 44.6], r: 1.4, fill: steel, line: [copper_dark, .6]}
+  - {kind: line, through: [[-27.4, -36.4], [-20.6, -43], [-11.4, -46], [-1.4, -43.6], [6, -37]], curved: true, colour: letter, width: 2.2}
+  - {kind: text, text: ISLE, x: -21.6, y: -13.8, turn: 38, width: 11, height: 3, style: serif, weight: normal, fill: letter}
+  - {kind: text, text: OF, x: -10.4, y: -9.2, turn: 0, width: 6.6, height: 3, style: serif, weight: normal, fill: letter}
+  - {kind: text, text: MAN, x: 1, y: -13.6, turn: -38, width: 11, height: 3, style: serif, weight: normal, fill: letter}
+  - {kind: text, text: Edition, x: -37, y: 14.6, turn: 6, width: 18.6, height: 3.6, style: serif, weight: normal, fill: letter}
+  - {kind: text, text: "3", x: -23, y: 9, turn: -45, width: 3, height: 3.8, style: serif, weight: normal, fill: letter}
+  - {kind: text, text: N° 04, x: -29.6, y: 34, turn: 44, width: 17, height: 3.6, style: serif, weight: normal, fill: letter}
+  - {kind: around, r: 65, a0: -44, a1: -23, height: 2.4, fill: engr}
+  - {kind: text, text: "2", x: -17.9, y: -62.5, turn: -16, width: 2.7, height: 3.4, style: serif, weight: normal, fill: engr}
+  - {kind: around, text: EDITION 3, r: 65, a0: 11, a1: 46, height: 3.4, facing: out, style: serif, weight: normal, fill: engr}
+  - {kind: around, text: N° 0 4, r: 65, a0: 79, a1: 98, height: 3.4, facing: out, style: serif, weight: normal, fill: engr}
+  - {kind: shape, points: [[-27, 58.8], [-20.6, 61.8], [-22, 65.4], [-28.4, 62.4]], fill: none, line: [engr, .6]}
+  - {kind: shape, points: [[-17.4, 63], [-13.2, 64.2], [-14.2, 68.2], [-18.4, 67]], fill: none, line: [engr, .6]}
+  - {kind: around, text: "750", r: 65.6, a0: 170, a1: 162, height: 2.8, facing: in, style: sans, weight: normal, fill: engr}
+  - {kind: shape, points: [[10, 63.6], [20.4, 60.8], [21.6, 65.2], [11, 68.2]], fill: none, line: [engr, .6]}
+  - {kind: shape, points: [[23.2, 59.8], [26.8, 58.2], [28.8, 61.8], [25.2, 63.6]], fill: none, line: [engr, .6]}
+  - {kind: shape, points: [[29.6, 56.8], [32.6, 55], [34.8, 58.4], [31.8, 60.4]], fill: none, line: [engr, .6]}
+  - {kind: screws, size: 2.6, fill: dark, slot: ink, at: [[-.6, -65.6, 70], [56.6, -33.4, 60], [57.2, 32.6, 80], [.4, 65.8, 40], [-57, 32.8, 40], [-56.8, -33, 60]]}

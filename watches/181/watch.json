@@ -1,6 +1,5 @@
 {
  "id": 181,
- "status": "page",
  "slug": "zodiac-super-sea-wolf",
  "brand": "Zodiac",
  "model": "Super Sea Wolf",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "A thick barrel-shaped steel case, 43 mm wide and a little taller. The top and bottom are rounded and brushed, the sides bulge out.",
-   "at": null
+   "at": [
+    150,
+    72
+   ]
   },
   {
    "name": "Lugs",
@@ -46,24 +48,36 @@
   {
    "name": "Crown and buttons",
    "text": "A thick ridged steel crown at 3 with a smooth domed end. It has no guards and sits partly in the bulge of the case.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A turning ring in shiny black bakelite, an early plastic, with a steel edge underneath. The edge has coarse square teeth that stick out around it.",
-   "at": null
+   "at": [
+    38,
+    170
+   ]
   },
   {
    "name": "Dive scale",
    "of": "Ring",
    "text": "A pale green-white triangle at 12 points inwards. Thin white lines stand at every five minutes, and short ones at every minute from 0 to 15. The numbers 15, 30 and 45 stand with their feet to the centre, so 30 is upside down.",
-   "at": null
+   "at": [
+    100,
+    71.5
+   ]
   },
   {
    "name": "Glass ring",
    "of": "Ring",
    "text": "A wide polished steel ring inside the black one. Its outer edge is cut into many flat sides, so it looks like a nut. It holds the glass.",
-   "at": null
+   "at": [
+    142,
+    97.5
+   ]
   },
   {
    "name": "Glass",
@@ -73,42 +87,66 @@
   {
    "name": "Dial",
    "text": "Matt black. The outer edge steps down into a slightly lower black ring.",
-   "at": null
+   "at": [
+    80,
+    150
+   ]
   },
   {
    "name": "Lettering",
    "text": "A round emblem with a cross stands under 12, then the maker name, then AUTOMATIC. Below the centre stand Super Sea Wolf in script and 75 ATM in small pale capitals. SWISS T and < 25 mc follow the lower edge.",
-   "at": null
+   "at": [
+    100,
+    121.4
+   ]
   },
   {
    "name": "Minute track",
    "text": "Thin grey-white lines for each minute on the outer ring, with thicker ones at the hours.",
-   "at": null
+   "at": [
+    56,
+    163.7
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Upright blocks of pale green-cream glow paint, each in an orange frame. Those at 12 and 6 are tall and wide, the one at 9 is wide and lies flat. The smaller ones at 1, 2, 4, 5, 7, 8, 10 and 11 turn with the dial.",
-   "at": null
+   "at": [
+    61,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A short steel bar with a dark edge, a pale strip and a blunt pointed end. It reaches about halfway and has a short wide tail.",
-   "at": null
+   "at": [
+    86,
+    129.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Bright orange and much longer. A pale strip runs along the stem, and the end is a broad arrow-shaped blade filled with pale glow paint. It reaches the hour blocks and has a short orange tail.",
-   "at": null
+   "at": [
+    118,
+    121.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A very thin dark steel needle with a small upright block of glow paint just before its tip. It has a thin tail.",
-   "at": null
+   "at": [
+    119,
+    165
+   ]
   },
   {
    "name": "Date",
    "text": "A cream window at 3 with a black number, in a wide raised steel frame with sloping sides.",
-   "at": null
+   "at": [
+    134.2,
+    140.4
+   ]
   },
   {
    "name": "Small dials",
@@ -118,12 +156,18 @@
   {
    "name": "Band",
    "text": "Steel, in three columns: a broad middle row with a narrower rounded link on each side, set half a step apart. The Craft and Tailored page says it is the original Zodiac bracelet.",
-   "at": null
+   "at": [
+    100,
+    42
+   ]
   },
   {
    "name": "Join",
    "text": "The bracelet goes straight into a slot in the top and bottom of the case.",
-   "at": null
+   "at": [
+    125,
+    61
+   ]
   }
  ],
  "views": {
@@ -131,7 +175,7 @@
   "side": "Built in layers. At the bottom lies the raised back, then the smooth brushed case that curves down at both ends. On top sits the black ring with its coarse toothed edge, and above that the polished nut-shaped ring with the glass. The round crown sits in the middle of the case wall.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -249,17 +293,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a photo of a 722.936 at Emmy Watch, almost straight. Sides after a photo of the crown side of the same watch, a photo of the left side at Craft and Tailored and a view of the end of the case at Analog:Shift.",
+  "front": "Measured on the straight photo at Craft and Tailored (DSC01628), hands checked on the close view (DSC01638). Laid over that photo: dial, markers, ring and glass ring agree within one unit.",
+  "views": "Back after a photo of a 722.936 at Emmy Watch, almost straight. Heights after a sharp level photo of the end of the same case (model 862.836) at Analog:Shift, compared with a photo of the crown side at Emmy Watch.",
   "facts": "Size, glass and bracelet from Craft and Tailored. The movement from Emmy Watch and Heritage. The year and the depth from WatchTime. The case maker and the locking ring from Worn and Wound. The price from Monaco Legend.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Sources disagree on the start: WatchTime says 1968, Craft and Tailored the early 1970s.",
    "The first version of this page showed a watch at Heritage. Its hands were replaced later and its bracelet is from another maker, so the page now shows a watch with its own hands.",
    "An old advertisement shows a ring with numbers every ten minutes. We do not know which ring came first.",
    "The orange is stronger on some examples and almost gone on others.",
-   "No source gave the thickness or the length of the old model."
+   "No source gave the thickness or the length of the old model.",
+   "The outline of the case near the band and the fall of the bracelet are estimates, because the straight photo looks at the watch slightly from below.",
+   "The heights in the side views are estimates, taken from a level photo of the sister model with weekday, because no source gives the thickness."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

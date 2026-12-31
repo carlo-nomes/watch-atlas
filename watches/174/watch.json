@@ -1,6 +1,5 @@
 {
  "id": 174,
- "status": "page",
  "slug": "favre-leuba-bivouac",
  "brand": "Favre-Leuba",
  "model": "Bivouac",
@@ -38,61 +37,94 @@
   {
    "name": "Case",
    "text": "Round steel case with an almost straight body from lug to lug. The ring covers its full width.",
-   "at": null
+   "at": [
+    152,
+    86
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four broad, flat brushed lugs that get only a little narrower. Their ends are cut straight.",
-   "at": null
+   "at": [
+    57.5,
+    67
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A narrow ribbed steel crown at 3 with an hourglass emblem in a circle on its end. No buttons and no guards.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A flat black ring that turns and shows the altitude, with thin pale strokes on its inner edge.",
-   "at": null
+   "at": [
+    38.5,
+    165
+   ]
   },
   {
    "name": "Ring numbers",
    "of": "Ring",
    "text": "Even numbers 2 to 28 in pale grey and a 30 at the top. The 10, 20 and 30 are clearly larger. Each unit stands for 100 metres. The heads point outwards.",
-   "at": null
+   "at": [
+    100,
+    75
+   ]
   },
   {
    "name": "Ring edge",
    "of": "Ring",
    "text": "Coarse square steel teeth all around, about sixty of them.",
-   "at": null
+   "at": [
+    72.6,
+    207.5
+   ]
   },
   {
    "name": "Glass",
    "text": "High domed acrylic glass with a steel rim inside the ring.",
-   "at": null
+   "at": [
+    143.5,
+    175
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver with rays from the middle.",
-   "at": null
+   "at": [
+    79,
+    149
+   ]
   },
   {
    "name": "Pressure scale",
    "of": "Dial",
    "text": "A cream band around the dial with black numbers from 790 to 560 in steps of ten. They fall as you go clockwise, and heads point outwards. The words mm Hg and a thin blue line stand in the gap near 11.",
-   "at": null
+   "at": [
+    56.5,
+    157
+   ]
   },
   {
    "name": "Red triangle",
    "of": "Dial",
    "text": "A small red triangle on the scale at 12, just above the hour marker, with its point outwards. It marks normal pressure at 760.",
-   "at": null
+   "at": [
+    100,
+    96.6
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in black capitals in an arc below 12 with GENEVE under it, and the model name in small thin letters above 6.",
-   "at": null
+   "at": [
+    100,
+    117.8
+   ]
   },
   {
    "name": "Minute track",
@@ -102,17 +134,26 @@
   {
    "name": "Hour markers",
    "text": "Twelve applied steel bars with a ridge, half light and half dark. Those at 12, 3, 6 and 9 are longer and wider.",
-   "at": null
+   "at": [
+    66.4,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A steel bar with a short pointed tip, a luminous strip and a short square tail. It reaches about halfway to the scale.",
-   "at": null
+   "at": [
+    83.5,
+    130.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape and longer. It ends at the outer end of the hour markers.",
-   "at": null
+   "at": [
+    121,
+    128
+   ]
   },
   {
    "name": "Seconds hand",
@@ -123,7 +164,10 @@
    "name": "Pressure hand",
    "of": "Seconds hand",
    "text": "A long red wedge from the middle, thin at the tip and broad at the tail. The tip reaches the pressure numbers and lies above the other hands.",
-   "at": null
+   "at": [
+    112,
+    114.3
+   ]
   },
   {
    "name": "Date",
@@ -138,12 +182,18 @@
   {
    "name": "Band",
    "text": "Steel bracelet with five rows: three wide brushed links and two narrow polished links between them, in a staggered pattern.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "A flat steel end piece fills the space between the lugs and touches the toothed ring.",
-   "at": null
+   "at": [
+    100,
+    62
+   ]
   }
  ],
  "views": {
@@ -151,7 +201,7 @@
   "side": "The coarse teeth of the ring stand on a flat polished wall that runs straight into the lugs. Below it the back drops in several steps, like a shallow bowl, to make room for the pressure capsule. That makes the watch rather thick. The crown sits high, close to the ring.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -263,16 +313,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and crown side after WatchPool's photos of a silver reference 53203. The side photo is taken from slightly below.",
+  "front": "Measured on the very sharp photo at WatchPool24 (dial, scale and ring) and the straight photo of the whole watch at Antiquorum (case, lugs, crown and bracelet), and laid over the second one.",
+  "views": "Back after a tilted photo at WatchPool24, turned so that the crown is on the left. Heights after the photo of the crown side there.",
   "facts": "Reference, date and calibre from Antiquorum. Size and glass from WatchPool. Year, use and climbs from Europa Star and Watchonista. The ring with 2 to 30 is the one for metres: the ring for feet runs from 0 to 100.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Sources disagree on the width: 38, 39 or 40 mm. The ring may be wider than the case.",
    "Sources name the calibre 10032, F320 or Peseux 320. These may be names for the same movement.",
    "That it was the first of its kind comes from watch magazines and sellers, not from an independent study.",
-   "Thickness was not found."
+   "Thickness was not found.",
+   "The heights in the side views are estimates, because no source gives the thickness and the photo of the side was taken slightly from below.",
+   "The mountain scene on the back is drawn as a few simple lines.",
+   "The back screws in, so on another watch its words can stand at another angle."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

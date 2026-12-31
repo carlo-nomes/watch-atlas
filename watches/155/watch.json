@@ -1,6 +1,5 @@
 {
  "id": 155,
- "status": "page",
  "slug": "roger-smith-series-2",
  "brand": "Roger Smith",
  "model": "Series 2",
@@ -36,69 +35,108 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat white gold, 38 mm wide, polished, with straight sides.",
-   "at": null
+   "at": [
+    36,
+    176
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four sturdy lugs with flat tops. They get wider towards the case and curve down to blunt ends.",
-   "at": null
+   "at": [
+    56.4,
+    72
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A wide white gold crown with deep ribs, at 3. It stands clearly away from the case.",
-   "at": null
+   "at": [
+    179.6,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A rounded polished ring with a thin step inside. The dial lies deep below it, so a bright inner wall shows.",
-   "at": null
+   "at": [
+    169.4,
+    140
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire.",
-   "at": null
+   "at": [
+    146,
+    95
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver and built up in layers: a patterned centre, a plain hour ring around it and a beaded line outside that.",
-   "at": null
+   "at": [
+    128,
+    128
+   ]
   },
   {
    "name": "Dial centre",
    "of": "Dial",
    "text": "Silver, covered with a small regular basket-like pattern that sparkles in checks.",
-   "at": null
+   "at": [
+    118,
+    148
+   ]
   },
   {
    "name": "Hour ring",
    "of": "Dial",
    "text": "A flat silver ring with fine brushing in the round. It carries the numerals.",
-   "at": null
+   "at": [
+    146.6,
+    125.4
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small curved silver plate below XII with the maker name in black capitals.",
-   "at": null
+   "at": [
+    100,
+    105.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "A raised beaded line at the edge of the hour ring. Outside it lie small black dots, one for each minute, with a larger dot at every hour.",
-   "at": null
+   "at": [
+    155,
+    137
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Large black Roman numerals that fan out, with their feet towards the centre. IIII stands at 4. The VI is missing, and the seconds dial cuts into V and VII.",
-   "at": null
+   "at": [
+    51.8,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A thick blue bar with a small spade-shaped tip. It reaches the inner edge of the numerals.",
-   "at": null
+   "at": [
+    80,
+    126.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. Its tip reaches the beaded line. A polished steel cap with a blue-grey middle covers the centre.",
-   "at": null
+   "at": [
+    122,
+    120.2
+   ]
   },
   {
    "name": "Seconds hand",
@@ -113,29 +151,44 @@
   {
    "name": "Small dials",
    "text": "One, for the seconds. It stands at 6 and is large, almost half as wide as the dial. Inside is a pattern of tiny pyramids. The plain rim has black dots, larger ones every five seconds, and no numbers.",
-   "at": null
+   "at": [
+    116,
+    164
+   ]
   },
   {
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A fan at the upper left. Its point is a round screw head at 11, close to the maker name. The curved scale lies near 9 and 10, with U at the top, D at the bottom and dots in between.",
-   "at": null
+   "at": [
+    59.4,
+    137.6
+   ]
   },
   {
    "name": "Gauge hand",
    "of": "Small dials",
    "text": "A straight blue bar that turns from the point of the fan. Behind it lies another woven pattern with larger squares.",
-   "at": null
+   "at": [
+    83,
+    132.8
+   ]
   },
   {
    "name": "Band",
    "text": "Reddish brown crocodile strap with large scales and brown stitching, quite thick near the case.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fits between the lugs.",
-   "at": null
+   "at": [
+    65.4,
+    74.6
+   ]
   }
  ],
  "views": {
@@ -143,7 +196,7 @@
   "side": "Fairly thick with a straight, polished wall. A rounded ring lies on top and a thin line near the bottom marks the back. The lugs are joined to the wall halfway up, curve down and end level with the back. The ribbed crown sits in the middle.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -259,17 +312,20 @@
   }
  ],
  "review": {
-  "views": "Back after a tilted Phillips photo of the drawn watch. Sides after two Phillips photos of the same watch, taken from the crown side and the other side, slightly from above.",
+  "views": "Back after the tilted photo of the drawn watch, straightened with the six screws of the back. Sides after the photo of its crown side. Turned views compared with its angled front photo.",
   "facts": "Size, movement, number made and history from Phillips. The making of the dial and the yearly number from Deployant. Series 1, the own movement and the yearly number now checked against the maker's timeline, the size and the Editions against SJX.",
   "open": [
    "The front photo of the drawn watch is turned a few degrees. The straight one shows another white gold Series 2, Nr 1, on a black strap. The dials look the same.",
-   "No thickness was found for the 38 mm case. Deployant lists 13 mm for a 40 mm version in steel.",
    "The number of watches made differs: one Phillips catalogue says one of Edition 1 and five each of Editions 2 and 3. Another catalogue and SJX say five of each.",
-   "The first year differs: 2005 in the timeline of the maker, 2006 at Phillips and SJX. SJX says the first ones were delivered in late 2007."
+   "The first year differs: 2005 in the timeline of the maker, 2006 at Phillips and SJX. SJX says the first ones were delivered in late 2007.",
+   "The heights of case, lugs and crown in the side views are read from a photo taken from an angle, about 12 mm in total. No source gives the thickness of the 38 mm case.",
+   "The word SERIES on the back is drawn as a plain bar, because it is part of the name of the watch.",
+   "The small stamped marks at the lower edge of the back are drawn as plain frames. Only 750 is written out.",
+   "The small parts around the balance wheel are simplified."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "front": "Measured on the straight photo of number 1, which has the same case and dial, and compared with the turned photo of the drawn watch. The engraving is reduced to quiet lines and light checks.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }
