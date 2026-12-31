@@ -1,0 +1,135 @@
+# Riviera ref. 5131, 1985 or later. Steel with a yellow gold ring of twelve sides, 34 mm across the flats = 146 units.
+watch: 167
+mm: 4.294
+colours: {steel: '#c4c3c2', light: '#d5d4d3', bright: '#e8e7e6', mid: '#a3a2a1', dark: '#6f6e6e', gold: '#c9a04a', goldlight: '#d9b560', goldline: '#8f6c2a', white: '#f2f0ee', wall: '#cfcecd', bar: '#dcae6c', barline: '#9a7038', hand: '#d9a760', pale: '#f3e6cc', lume: '#efe2c4', ink2: '#2f3338', name: '#5b5f64', brushed: '#b8b7b5', engraving: '#6f6e6c', gap: '#2f3032', ring_: '#b4b3b2'}
+case:
+  from: &front "grayandsons.com w524705 (ref. 5131.3, straight front of the drawn version, 5.6 pixels per unit)"
+  kind: flanks
+  fill: {top: light, side: steel, under: mid}
+  line: [ink, 1.6]
+  curved: false
+  sides: [[0, 73], [19.6, 73], [53.4, 53.4], [58.9, 44.2], [77.6, 42.4], [78.2, 41.6]]
+  lug_gap: 39.4
+  lug_root: 72.6
+  tip_width: 84
+  side_lines: [19.6, 53.4, 58.9]
+  top: [[0, 16.2], [64, 16.2], [70, 15], [75, 13], [78.2, 11]]
+  below: [[0, 4.6], [56, 4.2], [64, 2.6], [72, 1.4], [78.2, 1.4]]
+  middle: {corners: [[53.4, 53.4], [19.6, 72.6], [-19.6, 72.6], [-53.4, 53.4], [-72, 19.6], [-72, -19.6], [-53.4, -53.4], [-19.6, -72.6], [19.6, -72.6], [53.4, -53.4], [72, -19.6], [72, 19.6]], bulge: none, low: 4.6, high: 16}
+  back: {r: 64.6, profile: [[-3, 0], [0, .6], [0, 3.4], [2, 3.6], [2, 4.8]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "grayandsons.com w524705 (straight front); height from grailzee.com 5131.3, photo 4 (straight view of the crown side, same case)"
+  angle: 90
+  z: 11.3
+  shape: round
+  profile: [[70, 7.7], [76.6, 7.7], [77.8, 6.6], [78.4, 4.6]]
+  ridges: {count: 30, inner: 70, outer: 76.8, width: .8}
+  cap_ring: none
+  fill: goldlight
+  cap: goldlight
+band:
+  from: *front
+  kind: links
+  joins: case-end
+  start: 72.4
+  gap: none
+  fill: {face: light, edge: steel, lining: none}
+  line: [ink, 1.5]
+  thickness: 9.6
+  curve: [[72.4, 13.6], [78, 11.6], [84, 8], [92, 2], [102, -6.4], [114, -18], [124, -29.4], [134, -42.6], [142, -55]]
+  half: [[72.4, 19.6], [77.9, 19.6], [77.91, 42.2], [100, 40.8], [120, 38.9], [146, 36.4]]
+  rows:
+  - {x0: -19.6, x1: 19.6, d0: 72.4, d1: 92.4, joints: none, mirror: false, fill: brushed, line: [ink, 1.2]}
+  - {x0: -19.6, x1: 19.6, d0: 92.4, d1: 112, joints: none, mirror: false, fill: goldlight, line: [ink, 1.2]}
+  - {x0: -19.5, x1: 19.5, d0: 112, d1: 131.6, joints: none, mirror: false, fill: brushed, line: [ink, 1.2]}
+  - {x0: -19.4, x1: 19.4, d0: 131.6, d1: 146, joints: none, mirror: false, fill: goldlight, line: [ink, 1.2]}
+  joints: [101, 121, 140]
+  studs: none
+  rivets: none
+ring:
+  from: *front
+  layers:
+  - {corners: [[18.4, -68.8], [50.4, -50.4], [68.8, -18.4], [68.8, 18.4], [50.4, 50.4], [18.4, 68.8], [-18.4, 68.8], [-50.4, 50.4], [-68.8, 18.4], [-68.8, -18.4], [-50.4, -50.4], [-18.4, -68.8]], bulge: none, fill: gold, line: [ink, 1.1]}
+  - {corners: [[16.5, -61.4], [44.9, -44.9], [61.4, -16.5], [61.4, 16.5], [44.9, 44.9], [16.5, 61.4], [-16.5, 61.4], [-44.9, 44.9], [-61.4, 16.5], [-61.4, -16.5], [-44.9, -44.9], [-16.5, -61.4]], bulge: none, fill: gold, line: none}
+  - {r: 59.7, fill: bright, line: [ink, .9]}
+  - {r: 56.8, fill: mid, line: none}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: *front
+  layers:
+  - {r: 55.4, fill: white, line: [dark, .7]}
+  patterns: none
+track:
+  from: *front
+  circles: none
+  marks:
+  - {count: 300, first: 0, skip: [356.4, 357.6, 358.8, 0, 1.2, 2.4, 3.6, 26.4, 27.6, 28.8, 30, 31.2, 32.4, 33.6, 56.4, 57.6, 58.8, 60, 61.2, 62.4, 63.6, 86.4, 87.6, 88.8, 90, 91.2, 92.4, 93.6, 116.4, 117.6, 118.8, 120, 121.2, 122.4, 123.6, 146.4, 147.6, 148.8, 150, 151.2, 152.4, 153.6, 171.6, 172.8, 174, 175.2, 176.4, 177.6, 178.8, 180, 181.2, 182.4, 183.6, 184.8, 186, 187.2, 188.4, 206.4, 207.6, 208.8, 210, 211.2, 212.4, 213.6, 236.4, 237.6, 238.8, 240, 241.2, 242.4, 243.6, 266.4, 267.6, 268.8, 270, 271.2, 272.4, 273.6, 296.4, 297.6, 298.8, 300, 301.2, 302.4, 303.6, 326.4, 327.6, 328.8, 330, 331.2, 332.4, 333.6], shape: bar, ends: square, from: 49, to: 50.6, width: .3, fill: ink2, line: none}
+  - {count: 60, first: 0, skip: [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 174, 186], shape: bar, ends: square, from: 46.4, to: 50.6, width: .35, fill: ink2, line: none}
+  - {count: 12, first: 0, skip: [180], shape: dot, at: 51.2, size: 1, fill: lume, line: [barline, .3]}
+  - {count: 12, first: 0, skip: [180], shape: bar, ends: square, from: 43.4, to: 50, width: 3.2, fill: bar, line: [barline, .45]}
+markers:
+  from: *front
+  each: {shape: numeral, style: roman, at: 37.8, height: 7.8, thick: 1.75, thin: .55, serif: 2.7, four: IIII, facing: out, fill: ink2}
+  except:
+    12: none
+    6: none
+windows:
+  from: *front
+  list:
+  - {shows: date, centre: [0, 44.2], turn: 0, shape: points, points: [[-4.5, -3.9], [-3.2, -5], [-1.6, -5.6], [0, -5.8], [1.6, -5.6], [3.2, -5], [4.5, -3.9], [4.5, 3.9], [3.2, 5], [1.6, 5.6], [0, 5.8], [-1.6, 5.6], [-3.2, 5], [-4.5, 3.9]], fill: white, line: [mid, .6], frame: none, text: [{value: 8, height: 6.4, width: 4.3, style: sans, weight: normal, fill: ink2}]}
+lettering:
+  from: *front
+  lines:
+  - {kind: bar, x: 0, y: -35.6, width: 7.6, height: 2, fill: bar}
+  - {kind: bar, x: 0, y: -29.6, width: 20.6, height: .9, fill: bar}
+  - {kind: bar, x: 0, y: -21.4, width: 34, height: 2, fill: name}
+  - {kind: text, text: GENEVE, x: 0, y: -17.4, height: 1.9, width: 11.6, style: sans, weight: normal, fill: ink2}
+  - {kind: bar, x: -.6, y: 21.4, width: 22, height: 1.6, fill: name}
+  - {kind: around, text: T SWISS, r: 53, a0: 199, a1: 186, height: 1.5, style: sans, weight: normal, facing: in, fill: ink2}
+  - {kind: around, text: MADE T, r: 53, a0: 174.5, a1: 162, height: 1.5, style: sans, weight: normal, facing: in, fill: ink2}
+hands:
+  from: *front
+  time: "10:09:40"
+  seconds: 43
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-10.2, 2.2], [-3, 1.6], [4, 1.8], [31.4, 1.25], [32.4, .4]], fill: hand, line: [barline, .45], strip: {points: [[15.4, .5], [27.6, .5]], fill: pale}}
+  minute: {shape: points, curved: false, points: [[-10.2, 2], [-3, 1.5], [4, 1.7], [46.4, 1.1], [47.4, .4]], fill: hand, line: [barline, .45], strip: {points: [[20.6, .45], [42, .45]], fill: pale}}
+  second: {shape: points, curved: false, points: [[-19.4, 1.2], [-4, .6], [0, .5], [50.4, .15]], fill: hand, line: [barline, .3]}
+  hub:
+  - {r: 4.1, fill: hand, line: [barline, .45]}
+  - {r: 2.4, fill: hand, line: [barline, .4]}
+  - {r: .8, fill: goldline, line: none}
+heights:
+  from: "grailzee.com 5131.3, photos 4 and 7 (straight side views of the same case, 7.5 pixels per unit), 5.9 mm in all"
+  ring: {low: 16.2, shoulder: 17, face: 22.6, fill: goldlight, edge: gold}
+  dial: 20.6
+  sunk: {r: 56.8, wall: wall}
+  floor: {corners: [[19.4, -72.4], [53.0, -53.0], [72.4, -19.4], [72.4, 19.4], [53.0, 53.0], [19.4, 72.4], [-19.4, 72.4], [-53.0, 53.0], [-72.4, 19.4], [-72.4, -19.4], [-53.0, -53.0], [-19.4, -72.4]], bulge: none, at: 16, fill: light, wall: none}
+  glass: {r: 57.4, profile: [[0, 22.4], [0, 24.6], [-1.4, 25.4]]}
+custom:
+- {after: band, z: band, from: *front, svg: '<path d="M79.9 40.6L60.1 40.6L60.3 37.4L79.9 37.4ZM120.1 40.6L139.9 40.6L139.7 37.4L120.1 37.4ZM79.9 239.4L60.1 239.4L60.3 242.6L79.9 242.6ZM120.1 239.4L139.9 239.4L139.7 242.6L120.1 242.6ZM79.9 20.6L61.9 20.6L62.2 17.4L79.9 17.4ZM120.1 20.6L138.1 20.6L137.8 17.4L120.1 17.4ZM79.9 259.4L61.9 259.4L62.2 262.6L79.9 262.6ZM120.1 259.4L138.1 259.4L137.8 262.6L120.1 262.6ZM79.9 1.6L63.8 1.6L64.1 -1.6L79.9 -1.6ZM120.1 1.6L136.2 1.6L135.9 -1.6L120.1 -1.6ZM79.9 278.4L63.8 278.4L64.1 281.6L79.9 281.6ZM120.1 278.4L136.2 278.4L135.9 281.6L120.1 281.6Z" fill="#d5d4d3"/><path d="M80.1 37.8L59.2 40.2M119.9 37.8L140.8 40.2M80.1 242.2L59.2 239.8M119.9 242.2L140.8 239.8M80.1 17.8L61.1 20.2M119.9 17.8L138.9 20.2M80.1 262.2L61.1 259.8M119.9 262.2L138.9 259.8M80.1 -1.2L62.9 1.2M119.9 -1.2L137.1 1.2M80.1 281.2L62.9 278.8M119.9 281.2L137.1 278.8" fill="none" stroke="#15171c" stroke-width="1.2"/>'}      # the joints of the outer links slope towards the case
+- {after: ring, z: ring, from: *front, svg: '<path d="M118.4 71.2L115.9 80.5M150.3 89.7L143.6 96.4M168.8 121.6L159.5 124.1M168.8 158.4L159.5 155.9M150.3 190.3L143.6 183.6M118.4 208.8L115.9 199.5M81.6 208.8L84.1 199.5M49.7 190.3L56.4 183.6M31.2 158.4L40.5 155.9M31.2 121.6L40.5 124.1M49.7 89.7L56.4 96.4M81.6 71.2L84.1 80.5" fill="none" stroke="#dcb765" stroke-width=".7"/>'}
+- {after: case, z: case, from: *front, svg: '<path d="M173.8 130.6H170.4V149.4H173.8Z" fill="#6f6e6e" stroke="#15171c" stroke-width="1"/><path d="M174.5 132.3H170.4V147.7H174.5Z" fill="#d9b560"/><path d="M174 132.3H170.4V147.7H174M170.8 134.2H174.4M170.8 136.6H174.4M170.8 140H174.4M170.8 143.4H174.4M170.8 145.8H174.4" fill="none" stroke="#15171c" stroke-width=".8"/>'}
+back:
+  from: "thewatchpreserve.com, second 5131 listing, photo 4 (nearly straight, exact version), turned so that the crown is on the left; the number of that one watch and the names are bars"
+  items:
+  - {kind: shape, r: 68, fill: mid, line: [ink, 1]}
+  - {kind: shape, r: 64.6, fill: light, line: [ink, 1.1]}
+  - {kind: shape, r: 61.6, fill: mid, line: [dark, .7]}
+  - {kind: teeth, count: 100, from: 53.4, to: 61.2, colour: gap, width: 1}
+  - {kind: shape, r: 53.2, fill: steel, line: [dark, 1]}
+  - {kind: shape, r: 34, fill: none, line: [ring_, .3]}
+  - {kind: shape, r: 22, fill: none, line: [ring_, .3]}
+  - {kind: shape, r: 10, fill: none, line: [ring_, .3]}
+  - {kind: around, text: STAINLESS STEEL, r: 41, a0: 190, a1: 277, height: 4, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: ACIER INOX, r: 41, a0: 22, a1: 80, height: 4, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 44, a0: 100, a1: 183, height: 2.8, fill: engraving}
+  - {kind: around, text: GENEVE, r: 34.4, a0: 112, a1: 165, height: 4.4, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "5131", r: 34, a0: 312, a1: 337, height: 4, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 43.4, a0: 316, a1: 342, height: 2.4, fill: engraving}
+  - {kind: shape, points: [[26.4, -19.8], [27.4, -18.0], [28.2, -16.3], [28.6, -14.8], [28.6, -13.6], [28.1, -13.0], [27.3, -12.8], [26.3, -13.2], [25.0, -14.1], [23.7, -15.4], [22.4, -17.0], [21.4, -18.8], [20.6, -20.5], [20.2, -22.0], [20.2, -23.2], [20.7, -23.8], [21.5, -24.0], [22.5, -23.6], [23.8, -22.7], [25.1, -21.4]], fill: none, line: [engraving, .9]}
+  - {kind: shape, points: [[-22.4, 19.6], [-21.4, 21.4], [-20.6, 23.1], [-20.2, 24.6], [-20.2, 25.8], [-20.7, 26.4], [-21.5, 26.6], [-22.5, 26.2], [-23.8, 25.3], [-25.1, 24.0], [-26.4, 22.4], [-27.4, 20.6], [-28.2, 18.9], [-28.6, 17.4], [-28.6, 16.2], [-28.1, 15.6], [-27.3, 15.4], [-26.3, 15.8], [-25.0, 16.7], [-23.7, 18.0]], fill: none, line: [engraving, .9]}

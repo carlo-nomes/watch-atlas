@@ -1,6 +1,5 @@
 {
  "id": 160,
- "status": "page",
  "slug": "gerald-genta-gefica-safari",
  "brand": "Gérald Genta",
  "model": "Gefica Safari",
@@ -38,7 +37,10 @@
   {
    "name": "Case",
    "text": "Round case of bronze that turns darker and spotted with age. Sources give 32 to 36 mm.",
-   "at": null
+   "at": [
+    31.2,
+    130
+   ]
   },
   {
    "name": "Lugs",
@@ -48,7 +50,10 @@
   {
    "name": "Crown and buttons",
    "text": "Small steel crown at 3 with straight ridges and a pin in its end.",
-   "at": null
+   "at": [
+    175.5,
+    140
+   ]
   },
   {
    "name": "Side pieces",
@@ -59,25 +64,37 @@
   {
    "name": "Ring",
    "text": "A narrow smooth rounded bronze ring inside the beads.",
-   "at": null
+   "at": [
+    69,
+    78.5
+   ]
   },
   {
    "name": "Beads",
    "of": "Ring",
    "text": "Small round bronze studs stand out all around the edge, close together, like a string of beads. From the front one row shows. From the side there are two rows with a smooth band between them.",
-   "at": null
+   "at": [
+    41.3,
+    99.6
+   ]
   },
   {
    "name": "Black ring",
    "of": "Ring",
    "text": "A wide flat shiny black ring between the bronze rim and the dial. One auction house calls it onyx.",
-   "at": null
+   "at": [
+    45,
+    172
+   ]
   },
   {
    "name": "Inner edge",
    "of": "Ring",
    "text": "A thin copper-coloured slope between the black ring and the dial.",
-   "at": null
+   "at": [
+    155,
+    119.4
+   ]
   },
   {
    "name": "Glass",
@@ -87,82 +104,127 @@
   {
    "name": "Dial",
    "text": "Dark grey to black with a pattern of many short light strokes, like fur.",
-   "at": null
+   "at": [
+    56,
+    156
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in small gold letters on the blue of the moon window.",
-   "at": null
+   "at": [
+    94,
+    100.4
+   ]
   },
   {
    "name": "Minute track",
    "text": "Tiny gold lines between the hour dots mark the minutes.",
-   "at": null
+   "at": [
+    152,
+    133
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Round gold-coloured dots at the edge of the dial, two side by side at 12 and one at every other hour.",
-   "at": null
+   "at": [
+    100,
+    192.3
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Wide straight gold bar with a round end and a pale glowing strip. It ends well inside the dots.",
-   "at": null
+   "at": [
+    80,
+    126
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. It reaches the dots.",
-   "at": null
+   "at": [
+    128,
+    122.4
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A slim orange-red hand from the centre, almost as long as the minute hand, with a red ring at its foot. It is not certain if it shows the seconds or the alarm.",
-   "at": null
+   "at": [
+    103.4,
+    119
+   ]
   },
   {
    "name": "Date",
    "text": "A short gold hand shows it in the dial at 3.",
-   "at": null
+   "at": [
+    136,
+    148
+   ]
   },
   {
    "name": "Small dials",
    "text": "Three, at 3, 6 and 9. A moon window stands at 12.",
-   "at": null
+   "at": [
+    100,
+    157
+   ]
   },
   {
    "name": "Moon phase",
    "of": "Small dials",
    "text": "A round opening below 12 with a polished gold frame, about a quarter as wide as the watch. It shows a deep blue disc with a gold moon.",
-   "at": null
+   "at": [
+    114,
+    110
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Shows the date. A circle drawn with two thin gold lines. Odd numbers from 1 to 31 stand between them with dots in between, read by a short gold hand.",
-   "at": null
+   "at": [
+    144,
+    132
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "A 24-hour circle with even numbers, 12 at the top and 24 at the bottom. Half a gold sun with rays fills its upper part. A short gold hand shows a second time zone.",
-   "at": null
+   "at": [
+    112,
+    181
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "A circle with the days in three letters, in Italian on the drawn watch: LUN, MAR, MER, GIO, VEN, SAB, DOM. A short gold hand points at them.",
-   "at": null
+   "at": [
+    56,
+    146
+   ]
   },
   {
    "name": "Band",
    "text": "Black leather with pressed grooves along its length and dark stitching. The words GEFICA and SAFARI are pressed into the two halves.",
-   "at": null
+   "at": [
+    122,
+    38
+   ]
   },
   {
    "name": "Strap loops",
    "of": "Band",
    "text": "One flat bronze loop in the middle at 12 and one at 6.",
-   "at": null
+   "at": [
+    100,
+    60
+   ]
   },
   {
    "name": "Clasp",
@@ -173,7 +235,10 @@
   {
    "name": "Join",
    "text": "Each bronze loop goes into a cut-out in the strap, where a bar with screw ends holds it.",
-   "at": null
+   "at": [
+    88.4,
+    63
+   ]
   }
  ],
  "views": {
@@ -181,7 +246,7 @@
   "side": "A straight wall in layers: the smooth rim on top, a row of beads, a smooth band with the crown and small round pieces, a second row of beads, and then the steel back. The strap loops come out low at both ends. In old bronze the band often turns green.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -311,7 +376,7 @@
   }
  ],
  "review": {
-  "views": "Back and compass after photos of a dark bronze watch at Monaco Legend. Sides after photos of a silver-dial bronze watch at Cambi and a dark one at Antiquorum.",
+  "views": "Back after a photo of a dark bronze watch at Monaco Legend, taken at a slight angle. Sides after angled photos of a silver-dial bronze watch at Cambi and a dark one at Antiquorum. The layers in the side views are estimates.",
   "facts": "Case, glass and movement type from Pandolfini and Antiquorum. The story of the hunters from Phillips, Gear Patrol and Dr. Crott, who all tell it with care or without proof. Thickness and calibre from a white gold sister model.",
   "open": [
    "The start is given as 1984 by Phillips and Gear Patrol, and as 1988 by Dr. Crott and Iconeek.",
@@ -319,11 +384,14 @@
    "Gear Patrol calls it the first bronze watch and says the back is titanium. Neither claim was confirmed. Pandolfini and Dr. Crott list a screwed steel back, Antiquorum a snap-on one.",
    "It is not clear what the thin orange hand shows: the seconds or the alarm.",
    "One seller lists correctors on a sister model (Iconeek). That these are the small round pieces in the case side is likely, but not confirmed.",
-   "No photo of the back of the drawn watch itself was found."
+   "No photo of the back of the drawn watch itself was found.",
+   "The total height of 10.6 mm in the side views comes from the white gold sister model. How it divides over the beads, the rim and the back is an estimate from angled photos.",
+   "The edge of the photographed dial is damaged between 1 and 4. The drawing shows it whole.",
+   "The real dial has even more and finer strokes than the drawing shows."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "front": "Measured on the straight photo of the drawn watch at Pandolfini and laid over it. Dial, small dials, hands, dots and beads agree within one unit.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

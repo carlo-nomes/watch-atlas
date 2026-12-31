@@ -1,6 +1,5 @@
 {
  "id": 161,
- "status": "page",
  "slug": "ikepod-hemipode",
  "brand": "Ikepod",
  "model": "Hemipode",
@@ -18,7 +17,7 @@
   "label": "number 0730/9999",
   "source": 1
  },
- "summary": "A smooth round case like a flying saucer, 44 mm wide, without lugs. The brushed steel rim rolls over the edge without a corner. A black rubber strap comes straight out of the underside. The dark blue dial holds four small dials in a cross, each only a thin pale ring, and big rounded numbers for the minutes. The hands start wide and get narrower, and the stopwatch hand is bright orange. Two buttons with orange ends stand on the right. A third, plain one sits at 8.",
+ "summary": "A smooth round case like a flying saucer, 44 mm wide, without lugs. The brushed steel rim rolls over the edge without a corner. A black rubber strap comes straight out of the underside. The dark blue dial holds four small dials in a cross, each only a thin pale ring, and big square-cornered numbers for the minutes. The hands start wide and get narrower, and the stopwatch hand is bright orange. Two buttons with orange ends stand on the right. A third, plain one sits at 8.",
  "identify": [
   "A round case without lugs, smooth as a pebble. The rubber strap comes out from under it.",
   "Four small dials in a cross: minutes at 12, date at 3, 24 hours at 6 and seconds at 9.",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Round brushed steel body, 44 mm wide. Top and underside are both domed, so the edge is one soft curve. It is made as one shell without a separate back.",
-   "at": null
+   "at": [
+    31,
+    166
+   ]
   },
   {
    "name": "Lugs",
@@ -46,24 +48,36 @@
   {
    "name": "Crown and buttons",
    "text": "Steel crown at 3 with wide rounded grooves. It stands clear of the case.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Buttons at 2 and 4",
    "of": "Crown and buttons",
    "text": "Two short round steel buttons with orange-coloured ends. The upper starts and stops, the lower resets, as on most such movements.",
-   "at": null
+   "at": [
+    166.5,
+    103
+   ]
   },
   {
    "name": "Button at 8",
    "of": "Crown and buttons",
    "text": "One shorter, plain steel button on the lower left.",
-   "at": null
+   "at": [
+    39.6,
+    180.6
+   ]
   },
   {
    "name": "Ring",
    "text": "The wide smooth upper part of the case. A hair-thin line runs around it where it meets the body.",
-   "at": null
+   "at": [
+    143,
+    95
+   ]
   },
   {
    "name": "Glass",
@@ -73,23 +87,35 @@
   {
    "name": "Dial",
    "text": "Very dark blue, close to black where no light falls. Three quarters as wide as the case.",
-   "at": null
+   "at": [
+    62,
+    162
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small oval emblem with the maker name between 3 and 6, with HEMIPODE and CHRONOMETER in small capitals below it. SWISS and MADE stand on both sides of 30.",
-   "at": null
+   "at": [
+    128.4,
+    169.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine pale lines all around the edge, with longer ones for the seconds.",
-   "at": null
+   "at": [
+    53.8,
+    113.4
+   ]
   },
   {
    "name": "Minute numbers",
    "of": "Minute track",
-   "text": "Pale rounded numbers at every five minutes, from 5 to 60. They stand along the edge and turn with it, so 15 and 45 lie on their side. In the lower half they are turned over, so 60 and 30 are both upright.",
-   "at": null
+   "text": "Pale numbers with cut corners at every five minutes, from 5 to 60. They stand along the edge and turn with it, so 15 and 45 lie on their side. In the lower half they are turned over, so 60 and 30 are both upright.",
+   "at": [
+    58,
+    164.2
+   ]
   },
   {
    "name": "Hour markers",
@@ -99,67 +125,103 @@
   {
    "name": "Hour hand",
    "text": "Pale, filled with glowing material, wide at the centre and evenly narrower to a rounded tip.",
-   "at": null
+   "at": [
+    81,
+    126.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape. It reaches the numbers.",
-   "at": null
+   "at": [
+    121,
+    122
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: bright orange, a long thin drop with its round thick end over the centre. It reaches the outer scale.",
-   "at": null
+   "at": [
+    100,
+    117
+   ]
   },
   {
    "name": "Date",
    "text": "A small hand shows it in the dial at 3.",
-   "at": null
+   "at": [
+    121,
+    141.6
+   ]
   },
   {
    "name": "Small dials",
    "text": "Four, at 12, 3, 6 and 9.",
-   "at": null
+   "at": [
+    118.6,
+    113.4
+   ]
   },
   {
    "name": "Small dial at 12",
    "of": "Small dials",
    "text": "Thin pale ring with 5 to 30: the minutes of the stopwatch.",
-   "at": null
+   "at": [
+    110.6,
+    107.2
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Thin pale ring with odd numbers from 1 to 31 and dots: the date.",
-   "at": null
+   "at": [
+    137,
+    154
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "Thin pale ring with even numbers from 2 to 24: a second time zone.",
-   "at": null
+   "at": [
+    88,
+    170
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Thin pale ring with 10 to 60: the running seconds.",
-   "at": null
+   "at": [
+    72.3,
+    152
+   ]
   },
   {
    "name": "Small hands",
    "of": "Small dials",
    "text": "Four short pale hands shaped like a drop, wide and round at the axis and pointed at the tip.",
-   "at": null
+   "at": [
+    70,
+    138
+   ]
   },
   {
    "name": "Band",
    "text": "Smooth black rubber, about 24 mm wide at the case and a little narrower further on. No stitching and no holes to see from the front.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap comes out of the underside of the case. Two small dark openings show at its corners, right at the edge of the steel.",
-   "at": null
+   "at": [
+    62.6,
+    73.6
+   ]
   }
  ],
  "views": {
@@ -167,7 +229,7 @@
   "side": "Like two shallow bowls set edge to edge, with the widest point a little above the middle. The upper bowl is the rim, the lower one is deeper. The buttons and crown stand out from the widest line. The strap leaves low, close to the wrist, and bends down at once.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -294,18 +356,18 @@
   }
  ],
  "review": {
-  "views": "Back after a slightly turned photo of the drawn watch at Antiquorum. Sides after angled photos of a rose gold Hemipode with the same case at Monaco Legend.",
+  "views": "Back after an almost straight photo of the drawn watch at Antiquorum. Sides after angled photos of a rose gold Hemipode with the same case at Monaco Legend. The heights are estimates.",
   "facts": "Size, calibre, steel case and number from Antiquorum. Years from Wikipedia, Europa Star and Monochrome. The case that opens from the front from Fratello.",
   "open": [
    "The candidate list gave 1994. That is the year of the brand. Three sources date the Hemipode to 1997 and one to 1998.",
    "The thickness of the old Hemipode was not found. The new Hemipod is 18 mm thick.",
    "Auction houses call the dark dial black or do not name the colour. It looks dark blue in every photo seen.",
-   "No straight side photo was found.",
-   "9999 is the engraved limit. Nothing was found on how many were really made."
+   "9999 is the engraved limit. Nothing was found on how many were really made.",
+   "The side views show the case about 16 mm high. That is an estimate from angled photos, because no source gives the thickness of the old Hemipode and no straight side photo was found."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "front": "Measured on the straight photo of the drawn watch at Antiquorum and laid over it. Dial, scales, small dials and hands agree within one unit. The crown and the buttons lie deeper than the rim and look a little lower on the photo.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

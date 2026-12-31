@@ -1,6 +1,5 @@
 {
  "id": 167,
- "status": "page",
  "slug": "baume-mercier-riviera",
  "brand": "Baume & Mercier",
  "model": "Riviera",
@@ -36,22 +35,34 @@
   {
    "name": "Case",
    "text": "Steel, 34 mm wide and about 6 mm thick. The outline has twelve straight sides that follow the ring, with polished edges.",
-   "at": null
+   "at": [
+    36.4,
+    96
+   ]
   },
   {
    "name": "Lugs",
    "text": "Two steel lugs stand out at the top and two at the bottom, close to the case.",
-   "at": null
+   "at": [
+    65,
+    65
+   ]
   },
   {
    "name": "Crown and buttons",
-   "text": "A small gold crown at 3 with fine ribs and the emblem on its end. No pushers.",
-   "at": null
+   "text": "A small gold crown at 3 with fine ribs and the emblem on its end. It sits in a shallow notch in the case. No pushers.",
+   "at": [
+    174.6,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A flat, brushed yellow gold ring with twelve sides. The sides are at the hours and the corners lie between them. Soft facets run in from the corners. There are no screws.",
-   "at": null
+   "at": [
+    52.6,
+    103
+   ]
   },
   {
    "name": "Glass",
@@ -61,66 +72,102 @@
   {
    "name": "Dial",
    "text": "Plain white and round.",
-   "at": null
+   "at": [
+    84,
+    152
+   ]
   },
   {
    "name": "Inner rim",
    "of": "Dial",
    "text": "A thin polished steel rim between the gold ring and the glass.",
-   "at": null
+   "at": [
+    141.4,
+    98.8
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name and GENEVE under the emblem. Riviera in thin script between the centre and 6. T SWISS MADE T follows the edge at the bottom.",
-   "at": null
+   "at": [
+    100,
+    118.6
+   ]
   },
   {
    "name": "Emblem",
    "of": "Lettering",
    "text": "The Greek letter phi in gold on a thin gold line, below the bar at 12.",
-   "at": null
+   "at": [
+    100,
+    104.4
+   ]
   },
   {
    "name": "Minute track",
-   "text": "Very fine black strokes around the edge, several to each minute, on a circle between the hour bars.",
-   "at": null
+   "text": "Very fine black strokes around the edge, five to each minute and a longer one on the minute, on a circle between the hour bars.",
+   "at": [
+    112.6,
+    91
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Short gold bars at the edge with black Roman numerals inside them.",
-   "at": null
+   "at": [
+    137.8,
+    140
+   ]
   },
   {
    "name": "Hour bars",
    "of": "Hour markers",
    "text": "Eleven short, shiny gold bars at the edge, each with a small pale glowing dot at the outer end. They can look dark in some light. None at 6, where the date is.",
-   "at": null
+   "at": [
+    146.7,
+    140
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
    "text": "Black Roman numerals inside the bars, with their feet to the centre. The four is written IIII. There is none at 12 and 6.",
-   "at": null
+   "at": [
+    70.6,
+    162
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A straight gold bar with a pale strip and a short, wide tail. It reaches the inner edge of the numerals.",
-   "at": null
+   "at": [
+    82,
+    127.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. It reaches the hour bars.",
-   "at": null
+   "at": [
+    124,
+    125
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin gold needle from the middle with a wider tail.",
-   "at": null
+   "at": [
+    66,
+    147.2
+   ]
   },
   {
    "name": "Date",
    "text": "A white window at 6 with straight sides and rounded top and bottom, and a black figure. It has no frame.",
-   "at": null
+   "at": [
+    100,
+    184.2
+   ]
   },
   {
    "name": "Small dials",
@@ -130,12 +177,18 @@
   {
    "name": "Band",
    "text": "Three rows of links. The outer links are polished steel. The middle links are wide and brushed, and every second one is yellow gold. The first middle link at the case is steel. The band gets a little narrower.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The lugs hold the first links with a pin. They have the same width as the bracelet, so there is no gap.",
-   "at": null
+   "at": [
+    127,
+    61.6
+   ]
   }
  ],
  "views": {
@@ -262,19 +315,29 @@
   {
    "title": "Hardy Brothers: the five generations of the Riviera",
    "url": "https://www.hardybrothers.com.au/blogs/hardy-brothers-world/the-riviera-collection-five-generations-one-legend"
+  },
+  {
+   "title": "Gray & Sons: Riviera 5131.3 in steel and gold, white dial with Roman numerals, straight front photo",
+   "url": "https://grayandsons.com/w524705-baume-and-mercier-riviera-34mm-51313/"
+  },
+  {
+   "title": "Grailzee: Riviera 5131.3 in steel and gold with a champagne dial, with straight photos of both sides",
+   "url": "https://grailzee.com/products/baume-mercier-riviera-5131-4"
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after a sharp, nearly straight photo of the drawn watch. Sides after angled photos from the left and the right.",
+  "front": "Measured on a straight photo of the same version at Gray and Sons (5131.3) and laid over it. Case, ring, dial, numerals, bars and hands agree within one unit.",
+  "views": "Back after an almost straight photo of a second 5131 at The Watch Preserve. Sides after two straight side photos at Grailzee of a 5131.3 with another dial and the same case.",
   "facts": "Sizes from The Watch Preserve. History from Horbiter, Time and Tide and aBlogtoWatch, checked against the maker and Hardy Brothers.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "This is not the watch of 1973. No good straight photo of a dated first model was found, so a later one with the same idea is shown.",
    "Sources disagree on the glass of the 5131: Collector Square lists mineral, Grailzee lists sapphire. It is left out of the figures.",
    "The exact year of the drawn watch is unknown. Its style began in 1985.",
-   "The maker says the first Riviera was launched with quartz and soon also came as an automatic. Horbiter dates the mechanical and quartz versions to 1975."
+   "The maker says the first Riviera was launched with quartz and soon also came as an automatic. Horbiter dates the mechanical and quartz versions to 1975.",
+   "The joint between the lugs and the first outer link slopes a little on the real watch. It is drawn straight.",
+   "The gold looks yellow on some photos and pinker on others."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

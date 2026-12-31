@@ -1,0 +1,140 @@
+# Gefica Safari G.2796, bronze, 1980s to about 1990. 36 mm over the beads = 146 units.
+watch: 160
+mm: 4.056
+colours: {bronze: '#9a7a45', light: '#b08f57', shade: '#7b5f33', rim: '#a5844c', bead: '#94733d', deep: '#3a2c17', black: '#14110f', copper: '#8a5636', wall: '#7a4a2e', dial: '#2b2d2c', dark: '#25292b', print: '#b98f42', gold: '#e6cf8d', goldline: '#8a6a2c', glow: '#d9c07f', orange: '#d9502e', moonblue: '#23257a', moon: '#c79a52', frame: '#ecd9a2', name: '#b8954f', steel: '#c9c8c4', bright: '#dedcd8', mid: '#98958f', darksteel: '#3f3d3a', strap: '#35322f', strapedge: '#282522', lining: '#3b3733', groove: '#262320', emboss: '#45413d', stitch: '#191715', engraving: '#6b6862'}
+case:
+  from: &front "pandolfini.it lot 274 (straight front of the drawn watch, 12.7 pixels per unit)"
+  kind: wires
+  fill: {top: bronze, side: bronze, under: shade}
+  line: [ink, 1.4]
+  body: {r: 69.6, profile: [[-2.6, 6], [0, 7], [0, 32]]}
+  wire: {x: 8, reach: 78, corner: 2, thickness: 2, z: 14, root: 66, fill: shade}      # hidden under the flat loop, which is in custom and model.py
+  facets: none
+  studs: none
+  back: {r: 67.4, profile: [[-3, 0], [-.4, 1], [0, 2.4], [0, 6.4]], fill: steel}
+crowns:
+- from: "pandolfini.it lot 274 (straight front); shape of the end from antiquorum.swiss lot 341-84, photo 2"
+  angle: 90
+  z: 19.5
+  shape: round
+  profile: [[69, 4], [72, 4], [72.6, 7.4], [76.8, 7.4], [77.2, 7.3], [78.4, 6]]
+  ridges: {count: 26, inner: 72.4, outer: 77, width: .8}
+  cap_ring: none
+  fill: steel
+  cap: mid
+- {from: "pandolfini.it lot 274 (straight front): the dark pin in the end of the crown", angle: 90, z: 19.5, shape: round, profile: [[78.2, 4.8], [80, 4.6], [80.4, 4]], ridges: none, cap_ring: none, fill: darksteel, cap: mid}
+band:
+  from: *front
+  kind: leather
+  joins: case-end
+  start: 74
+  gap: 4
+  fill: {face: strap, edge: strapedge, lining: lining}
+  line: [ink, 1.7]
+  thickness: 8
+  curve: [[74, 17], [77, 20.4], [83, 21.4], [90, 19.6], [100, 14], [112, 3], [124, -12], [142, -40]]
+  half: [[74, 31.6], [88, 31.6], [88.01, 30.8], [146, 30.6]]
+  grain: {kind: lines, at: [-18.6, -15.4, -13, -10, 10.6, 13.4, 16.2, 19], colour: groove, width: .8}
+  stitching: {inset: 6.4, start: 91, colour: stitch, width: 1.3, dash: 3.6 1.8, across: false}
+ring:
+  from: *front
+  layers:
+  - {r: 70.6, fill: rim, line: [ink, 1.1]}
+  - {r: 68.6, fill: light, line: none}
+  - {r: 67, fill: black, line: [deep, .8]}
+  - {r: 59.4, fill: copper, line: [deep, .5]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: *front
+  layers:
+  - {r: 57.7, fill: dial, line: [ink, .7]}
+  patterns: none
+track:
+  from: *front
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip: [0, 6, 354, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330], shape: bar, ends: square, from: 51, to: 53.4, width: .5, fill: print, line: none}
+markers:
+  from: *front
+  each: {shape: dot, at: 52.3, size: 2.1, fill: gold, line: [goldline, .5]}
+  except:
+    12: none
+small_dials:
+  from: *front
+  list:
+  - centre: [28.2, 0]
+    shows: date
+    layers: none
+    marks:
+    - {labels: [[6.0, 1], [29.2, 3], [52.5, 5], [75.7, 7], [98.9, 9], [122.1, 11], [145.4, 13], [168.6, 15], [191.8, 17], [215.0, 19], [238.3, 21], [261.5, 23], [284.7, 25], [307.9, 27], [331.2, 29], [354.4, 31]], shape: numeral, style: sans, at: 16.4, height: 3.5, width: 4.3, weight: normal, stroke: 0, facing: out, fill: print}
+    hands:
+    - {angle: 134, shape: points, curved: false, points: [[2, .65], [11, .65], [14.2, .1]], fill: gold, line: [goldline, .4]}
+    hub: &hub [{r: 3.1, fill: gold, line: [goldline, .5]}, {r: 1.2, fill: steel, line: [ink, .5]}]
+  - centre: [-28.3, 0]
+    shows: day
+    layers: none
+    marks: none
+    hands:
+    - {angle: 50, shape: points, curved: false, points: [[2, .65], [11, .65], [14.2, .1]], fill: gold, line: [goldline, .4]}
+    hub: *hub
+  - centre: [0, 28]
+    shows: second time zone, 24 hours
+    layers: none
+    marks:
+    - {labels: [[210, 2], [240, 4], [270, 6], [300, 8], [330, 10], [0, 12], [30, 14], [60, 16], [90, 18], [120, 20], [150, 22], [180, 24]], shape: numeral, style: sans, at: 16.3, height: 3.7, width: 4, weight: normal, stroke: 0, facing: upright, fill: print}
+    hands:
+    - {angle: 212, shape: points, curved: false, points: [[2, .65], [11, .65], [14.2, .1]], fill: gold, line: [goldline, .4]}
+    hub: *hub
+lettering:
+  from: "pandolfini.it lot 274 (straight front); order of the days from cambiaste.com lot 366109"
+  lines:
+  - {kind: around, text: DOM, centre: [-28.3, 0], r: 16.4, a0: -14.0, a1: 14.0, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: LUN, centre: [-28.3, 0], r: 16.4, a0: 37.4, a1: 65.4, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: MAR, centre: [-28.3, 0], r: 16.4, a0: 88.9, a1: 116.9, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: MER, centre: [-28.3, 0], r: 16.4, a0: 140.3, a1: 168.3, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: GIO, centre: [-28.3, 0], r: 16.4, a0: 191.7, a1: 219.7, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: VEN, centre: [-28.3, 0], r: 16.4, a0: 243.1, a1: 271.1, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: SAB, centre: [-28.3, 0], r: 16.4, a0: 294.6, a1: 322.6, height: 3.7, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: bar, x: 0, y: -39.6, width: 18, height: 1.9, fill: name}
+  - {kind: bar, x: 0, y: -35.9, width: 8.6, height: 1.2, fill: name}
+hands:
+  from: *front
+  time: 10:09:30
+  seconds: none
+  order: [alarm, hour, minute]
+  alarm: {angle: 9.2, shape: points, curved: false, points: [[0, 1.3], [45.6, .75], [48.6, .1]], fill: orange, line: [ink, .35], extras: [{shape: disc, at: 0, size: 4.4, fill: orange, line: [ink, .4]}]}      # it is not certain if it shows the seconds or the alarm
+  hour: {shape: baton, ends: round, start: 5, tail: 0, length: 41, width: 5, fill: gold, line: [goldline, .6], neck: {to: 6, width: 1.4}, strip: {from: 7.4, to: 38.6, width: 1.5, ends: round, fill: glow}}
+  minute: {shape: baton, ends: round, start: 5, tail: 0, length: 54.4, width: 4.4, fill: gold, line: [goldline, .6], neck: {to: 6, width: 1.4}, strip: {from: 7.4, to: 52, width: 1.3, ends: round, fill: glow}}
+  hub:
+  - {r: 3, fill: gold, line: [goldline, .5]}
+  - {r: 1, fill: steel, line: [ink, .4]}
+heights:
+  from: "thickness of 10.6 mm from Iconeek (white gold sister model); the layers are estimates from cambiaste.com photo 11 and antiquorum.swiss lot 341-84 photo 2, both angled"
+  ring: {r: 70.6, profile: [[-1.4, 31.6], [-.2, 32.6], [0, 35], [-.6, 38], [-2, 40]], teeth: none, fill: rim, cap: light, face: 40}
+  dial: 33
+  sunk: {r: 59.4, wall: wall}
+  glass: {r: 67.6, profile: [[0, 40], [-.8, 41.6], [-3, 42.6]]}
+custom:
+- {after: band, z: band, from: *front, svg: '<path d="M89.2 50.2H110.8V72H89.2ZM89.2 229.8H110.8V208H89.2Z" fill="#191715"/><path d="M90.2 52H109.8V72H90.2ZM90.2 228H109.8V208H90.2Z" fill="#9a7a45" stroke="#15171c" stroke-width="1.2"/><path d="M90.8 53.8H109.2M90.8 226.2H109.2" stroke="#c9a96c" stroke-width="1.2"/><path d="M100 0V38M100 242V280" stroke="#45413d" stroke-width="7" stroke-linecap="round"/>'}
+- {after: band, z: case, from: *front, svg: '<path d="M103.3 69.3h0M109.8 69.9h0M116.3 71.1h0M122.6 72.9h0M128.7 75.3h0M134.5 78.2h0M140.1 81.6h0M145.3 85.6h0M150.1 90.0h0M154.5 94.8h0M158.4 100.0h0M161.9 105.6h0M164.8 111.5h0M167.2 117.6h0M168.9 123.9h0M170.1 130.3h0M170.7 136.8h0M170.7 143.3h0M170.1 149.8h0M168.9 156.3h0M167.1 162.6h0M164.7 168.7h0M161.8 174.5h0M158.4 180.1h0M154.4 185.3h0M150.0 190.1h0M145.2 194.5h0M140.0 198.4h0M134.4 201.9h0M128.5 204.8h0M122.4 207.2h0M116.1 208.9h0M109.7 210.1h0M103.2 210.7h0M96.7 210.7h0M90.2 210.1h0M83.7 208.9h0M77.4 207.1h0M71.3 204.7h0M65.5 201.8h0M59.9 198.4h0M54.7 194.4h0M49.9 190.0h0M45.5 185.2h0M41.6 180.0h0M38.1 174.4h0M35.2 168.5h0M32.8 162.4h0M31.1 156.1h0M29.9 149.7h0M29.3 143.2h0M29.3 136.7h0M29.9 130.2h0M31.1 123.7h0M32.9 117.4h0M35.3 111.3h0M38.2 105.5h0M41.6 99.9h0M45.6 94.7h0M50.0 89.9h0M54.8 85.5h0M60.0 81.6h0M65.6 78.1h0M71.5 75.2h0M77.6 72.8h0M83.9 71.1h0M90.3 69.9h0M96.8 69.3h0" fill="none" stroke="#15171c" stroke-width="5.3" stroke-linecap="round"/><path d="M103.3 69.3h0M109.8 69.9h0M116.3 71.1h0M122.6 72.9h0M128.7 75.3h0M134.5 78.2h0M140.1 81.6h0M145.3 85.6h0M150.1 90.0h0M154.5 94.8h0M158.4 100.0h0M161.9 105.6h0M164.8 111.5h0M167.2 117.6h0M168.9 123.9h0M170.1 130.3h0M170.7 136.8h0M170.7 143.3h0M170.1 149.8h0M168.9 156.3h0M167.1 162.6h0M164.7 168.7h0M161.8 174.5h0M158.4 180.1h0M154.4 185.3h0M150.0 190.1h0M145.2 194.5h0M140.0 198.4h0M134.4 201.9h0M128.5 204.8h0M122.4 207.2h0M116.1 208.9h0M109.7 210.1h0M103.2 210.7h0M96.7 210.7h0M90.2 210.1h0M83.7 208.9h0M77.4 207.1h0M71.3 204.7h0M65.5 201.8h0M59.9 198.4h0M54.7 194.4h0M49.9 190.0h0M45.5 185.2h0M41.6 180.0h0M38.1 174.4h0M35.2 168.5h0M32.8 162.4h0M31.1 156.1h0M29.9 149.7h0M29.3 143.2h0M29.3 136.7h0M29.9 130.2h0M31.1 123.7h0M32.9 117.4h0M35.3 111.3h0M38.2 105.5h0M41.6 99.9h0M45.6 94.7h0M50.0 89.9h0M54.8 85.5h0M60.0 81.6h0M65.6 78.1h0M71.5 75.2h0M77.6 72.8h0M83.9 71.1h0M90.3 69.9h0M96.8 69.3h0" fill="none" stroke="#94733d" stroke-width="3.6" stroke-linecap="round"/>'}
+- {after: dial, z: dial, from: *front, svg: '<g transform="translate(100 140) scale(.1)" fill="none"><g id="fur160"><path d="M36-544l-7-16m15 25l5-26m22 26l-1-22m18 18l2-15m43 18l5-14m-93 29l-10-17m28 19l-2-17m14 18l-5-16m66 20l2-15m24 10l3-15m35 21l9-16m-177 26l0-16m23 12l1-16m34 28l0-19m16 17l0-18m19 12l2-18m39 15l0-26m62 39l7-17m-211 28l-9-26m30 26l2-18m33 21l-2-16m24 17l-1-22m34 14l2-16m30 28l1-26m17 26l4-17m44 10l6-13m17 15l10-13m-263 26l-6-24m26 37l1-19m69 17l6-16m15 9l1-16m35 13l1-18m57 26l9-12m12 5l4-15m42 15l20-11m-5 10l11-17m-295 45l-2-27m16 31l1-15m17 6l-11-23m32 22l-2-23m23 31l-3-14m27 11l3-18m28 22l-2-15m29 11l6-20m72 12l10-10m31 17l12-15m-283 41l2-18m23 18l1-14m16 1l2-14m10 25l-4-24m30 17l4-17m34 26l6-22m16 15l0-14m15 8l6-16m12 20l3-17m51 23l5-16m1 11l8-22m34 19l12-17m7 14l12-6m21 9l15-6m-4 17l8-13m-350 19l3-14m11 17l-4-21m23 30l2-21m23 21l-1-24m44 26l1-19m10 14l-1-22m16 22l6-17m15 8l14-14m52 27l4-19m17 18l13-20m0 19l7-20m13 20l9-10m51 4l16-12m11 15l18-17m-372 42l-5-17m121 14l8-26m38 26l-1-16m27 10l15-21m0 30l11-15m25 14l20-18m69 20l22 3m-6-14l19-12m2 10l21-14m-356 45l0-23m49 19l6-19m3 13l1-15m30 19l7-16m28 13l12-20m9 20l5-13m78 18l12-23m24 21l16-15m-2 18l14-7m5 12l12-7m61-4l19-11m-417 35l-1-25m47 22l1-27m39 27l4-21m15 21l-1-26m18 30l5-16m20 16l3-15m15 12l5-15m6 23l10-21m14 17l9-17m13 9l11-26m84 31l14-10m35 13l22-7m-5 6l25 3m-341 17l14-15m16 19l13-24m65 13l7-27m9 32l8-16m30 15l3-22m53 28l13-11m19 1l7-11m12 17l17-7m5 9l18-8m-10 12l11-9m15 7l13-15m19 12l20-11m-441 31l2-20m60 16l2-26m34 35l3-14m38 15l6-15m12 11l5-19m23 19l2-15m4 18l11-15m17 2l12-16m5 27l7-16m18 15l14-13m-4 7l15-16m18 25l11-16m2 4l15-3m11 9l18-9m20 13l13-9m41 7l16-12m-447 27l6-16m38 19l12-21m35 16l-2-24m22 24l5-19m6 25l9-26m16 20l9-19m15 17l7-19m51 21l17-20m-6 26l15-16m8 11l13-14m1 24l16-17m38 11l13-11m34 7l15-10m18 20l22-5m27 1l14-10m-482 30l8-22m7 17l6-19m37 29l10-19m21 17l6-17m33 16l9-15m5 6l-6-25m42 25l6-13m11 14l14-19m13 20l21-12m-1 12l15-21m6 27l17-7m-5 11l20-14m47 0l12-4m9 15l21-5m24 5l22-5m15 2l20-11m-9 9l14-8m-472 33l3-14m36 5l8-19m10 18l12-18m5 24l12-13m27 14l2-21m33 16l9-17m20 19l6-15m7 19l5-14m17 17l15-16m13 15l13-12m43 12l19-6m-7 3l24-10m27 9l14-6m101 9l24-13m-498 27l9-24m9 28l0-19m19 15l4-16m27 23l2-18m9 10l11-22m7 28l6-21m38 15l8-17m32 15l17-22m9 28l11-22m6 23l15-16m12 15l16-11m-4 18l21-6m-1-5l19-13m67 16l15-10m40 11l25-10m-7 10l18-8m11 1l16-5m-6 10l10-8m-494 33l3-13m35 8l12-23m42 24l6-26m63 22l9-11m6 23l18-17m59 11l9-13m35 19l22-11m18 9l17-7m-1-1l17-6m5 14l16-4m22-5l16-14m6 15l16-9m11 9l20-15m-8 16l21-12m-3 9l15-6m-461 28l3-17m35 24l14-24m70 14l10-20m35 23l18-8m-9 7l11-15m15 16l19-15m5 15l18-5m18 12l19 0m7 2l18-4m55 5l18-12m-3 4l19-13m-1 8l24-13m16 13l17-16m-420 39l13-21m4 30l13-23m14 14l16-22m4 29l7-15m63 9l19-12m9 8l17-7m8 14l15-2m11 8l24-6m30 3l18-12m2 11l24 0m-15 1l18-6m4 7l17-5m28 6l25-3m-10-9l24-12m3 19l12-9m-494 34l6-21m14 21l6-25m54 18l14-20m16 25l15-21m-1 22l12-15m33 16l9-14m9 3l9-13m17 20l18-19m61 21l26-3m-6 4l20-4m-8 4l16-3m21 2l24-5m5 5l20-2m12-3l16-6m-419 29l6-18m27 12l18-17m11 20l7-13m24 18l16-19m4 16l15-20m37 13l16-10m42 17l12-8m-2 7l14-6m4 4l25 3m21-4l16 0m49-3l21-1m-395 23l4-19m19 22l9-17m11 21l14-13m10 5l18-17m-1 25l8-13m5 7l16-16m10 21l12-10m6 4l14-13m22 16l23-10m39 8l19-7m9 12l21-8m-8-1l13-1m-303 35l1-15m16 7l1-18m40 17l12-15m65 22l14-14m16 13l14-9m-1 4l19-21m22 26l24-6m-234 29l-3-21m30 7l6-15m10 15l13-24m0 27l16-9m5 14l19-18m3 10l8-14m11 28l15-8m42-5l19-8m-126 30l14-12" stroke="#676864" stroke-width="5.4"/><path d="M3-546l2-16m104 19l0-14m-108 38l-5-18m31 22l4-25m75 19l13-25m3 30l6-16m46 18l2-19m-160 37l-13-25m61 15l-3-19m87 25l-4-22m46 18l7-24m10 29l10-17m-216 36l3-25m63 23l-4-25m62 23l1-17m77 14l6-18m11 27l0-19m66 24l9-12m-242 26l5-17m15 22l-6-23m57 12l-4-16m48 28l3-16m12 4l18-15m49 21l9-12m-138 27l-2-17m58 24l5-14m13 15l2-22m30 16l9-18m29 15l22-17m19 29l9-10m-2 5l20-18m-222 38l3-24m101 19l3-21m55 20l9-16m-198 46l6-19m83 7l12-23m12 27l5-20m100 23l17-18m-1 13l9-14m-303 44l6-16m22 5l0-15m24 27l6-24m1 13l7-27m16 26l-5-25m55 34l10-25m70 24l12-14m22 14l12-17m2 21l11-8m17-4l14-10m65 22l17-15m-1 15l14-6m-414 15l4-18m11 23l4-23m29 21l2-17m79 19l3-17m65 23l10-14m8 9l13-22m0 21l12-10m33 2l21-14m66 16l21-13m-14 11l13-12m-364 36l3-21m47 27l4-20m171 23l13-21m11 11l14-13m11 16l15-8m-6 3l24-5m23 15l24-7m36-3l20-11m-410 34l0-19m12 20l7-27m12 22l5-17m59 23l5-23m16 21l-3-25m30 33l11-23m42 20l17-21m22 15l17-19m12 22l20-19m116 26l23-11m-409 23l9-20m9 20l6-15m34 15l6-24m33 26l6-15m236 12l24-12m17 13l20-9m-2 5l19-11m15 22l9-11m-477 24l5-21m32 25l9-19m29 20l0-18m129 10l10-20m3 21l8-18m88 27l12-11m41 11l14-8m6-4l14-2m44 11l17-17m1 10l19-15m-429 43l10-15m42 14l-3-21m74 12l13-23m123 31l21-4m-5 2l13-9m54 16l22-5m8-2l17-5m-427 31l5-20m76 10l12-21m31 23l5-20m112 18l24-8m0 13l16-12m49 6l18-5m16 14l16-7m8 9l23-10m-8 2l25-8m3 12l15-9m-5 3l16-4m-345 33l2-18m40 19l18-12m127 6l13-10m-1 14l16-4m7-6l22 0m21 8l24-11m-4 5l16-9m-408 40l6-21m33 12l17-21m0 28l11-25m31 20l14-15m14 14l6-13m42 12l15-15m7 14l13-13m15 15l19-6m16 6l15-9m22 18l23-10m65 4l22-14m-417 36l2-19m21 21l10-18m33 12l10-19m28 24l6-17m9 11l3-16m21 11l9-26m30 39l17-14m84 2l22-10m33 19l26-8m-6 12l20-8m2 6l17-4m62-3l22-17m18 18l18-9m-506 34l11-23m13 12l21-18m-12 32l7-12m97 12l12-16m12 11l15-19m2 14l11-11m71 11l21-3m18 10l15-7m91 4l19-15m-395 32l18-16m-4 25l8-19m79 8l7-11m74 19l12-7m7 2l20-18m-1 22l17-10m58 2l11-8m-310 37l16-9m40 1l12-21m53 25l12-14m15 13l13-13m14 14l14-7m69 5l14-3m19 1l24 5m-195 21l9-12m39 4l24-7m-11 20l19-9m-198 23l11-13m20 13l20-19m5 19l16-20m-1 24l12-10m77 8l14-6m-70 17l17-14m-2 20l20-14m-149 30l17-18m7 18l12-11m22 16l26-9" stroke="#9a9994" stroke-width="4.6"/></g><use href="#fur160" transform="rotate(72)"/><use href="#fur160" transform="rotate(144)"/><use href="#fur160" transform="rotate(216)"/><use href="#fur160" transform="rotate(288)"/></g>'}      # one fifth of the fur, turned five times
+- {after: track, z: dial, from: *front, svg: '<path d="M52.4 140.0a19.3 19.3 0 1 0 38.6 0a19.3 19.3 0 1 0 -38.6 0M58.3 140.0a13.4 13.4 0 1 0 26.8 0a13.4 13.4 0 1 0 -26.8 0M108.9 140.0a19.3 19.3 0 1 0 38.6 0a19.3 19.3 0 1 0 -38.6 0M114.8 140.0a13.4 13.4 0 1 0 26.8 0a13.4 13.4 0 1 0 -26.8 0M80.7 168.0a19.3 19.3 0 1 0 38.6 0a19.3 19.3 0 1 0 -38.6 0M86.6 168.0a13.4 13.4 0 1 0 26.8 0a13.4 13.4 0 1 0 -26.8 0" fill="none" stroke="#b98f42" stroke-width=".5"/><path d="M78.8 125.2h.01M87.7 136.4h.01M84.5 150.2h.01M71.7 156.4h.01M58.9 150.2h.01M55.7 136.4h.01M64.6 125.2h.01M133.2 124.4h.01M138.9 127.6h.01M142.9 132.8h.01M144.6 139.2h.01M143.6 145.7h.01M140.0 151.3h.01M134.6 155.1h.01M128.1 156.4h.01M121.7 155.0h.01M116.3 151.3h.01M112.8 145.6h.01M111.8 139.1h.01M113.5 132.7h.01M117.6 127.5h.01M123.3 124.3h.01M104.2 152.2h.01M111.6 156.4h.01M115.8 163.8h.01M115.8 172.2h.01M111.6 179.6h.01M104.2 183.8h.01M95.8 183.8h.01M88.4 179.6h.01M84.2 172.2h.01M84.2 163.8h.01M88.4 156.4h.01M95.8 152.2h.01" fill="none" stroke="#b98f42" stroke-width=".9" stroke-linecap="round"/><path d="M95.7 166.8Q91.6 166.1 87.7 166.7Q91.9 168.3 95.5 168.3ZM96.0 165.9Q92.1 164.4 89.9 164.7Q92.1 166.6 95.6 167.4ZM96.6 165.2Q93.1 162.8 89.3 161.8Q92.5 165.0 95.8 166.4ZM97.2 164.5Q94.3 161.5 92.1 160.9Q93.3 163.5 96.2 165.6ZM98.0 164.0Q95.8 160.5 92.7 158.0Q94.4 162.2 96.8 164.9ZM98.9 163.7Q97.4 159.7 95.7 158.3Q95.7 161.1 97.5 164.3ZM99.8 163.5Q99.2 159.4 97.4 155.9Q97.3 160.4 98.4 163.9ZM100.8 163.6Q101.0 159.4 100.0 157.4Q98.9 160.0 99.2 163.6ZM101.6 163.9Q102.8 159.8 102.6 155.9Q100.6 159.9 100.2 163.5ZM102.5 164.3Q104.4 160.6 104.3 158.3Q102.2 160.2 101.1 163.7ZM103.2 164.9Q105.9 161.6 107.3 158.0Q103.8 160.9 102.0 164.0ZM103.8 165.6Q107.1 163.0 107.9 160.9Q105.2 161.8 102.8 164.5ZM104.2 166.4Q107.9 164.6 110.7 161.8Q106.4 163.0 103.4 165.2ZM104.4 167.4Q108.5 166.3 110.1 164.7Q107.3 164.5 104.0 165.9ZM104.5 168.3Q108.7 168.1 112.3 166.7Q107.8 166.1 104.3 166.8ZM88 168H112V168.6H88Z" fill="#b98f42"/><circle cx="100" cy="168" r="3.4" fill="#b98f42"/>'}
+- {after: markers, z: dial, from: *front, svg: '<g fill="#e6cf8d" stroke="#8a6a2c" stroke-width=".5"><circle cx="97.2" cy="87.8" r="2.1"/><circle cx="102.8" cy="87.8" r="2.1"/></g><circle cx="100" cy="111" r="18.9" fill="#ecd9a2" stroke="#8a6a2c" stroke-width=".7"/><circle cx="100" cy="111" r="16.7" fill="#23257a" stroke="#15171c" stroke-width=".6"/><circle cx="100.3" cy="116.8" r="7" fill="#c79a52"/><path d="M102.6 110.2A7 7 0 0 1 107 115A8 8 0 0 1 102.6 110.2Z" fill="#14143f"/>'}
+back:
+  from: "monacolegendauctions.com p396, photo 97303 (dark bronze version, tilted a little), turned so that the crown is on the left; the case number is a bar"
+  strap: {fold: 13, stitching: stitch}
+  items:
+  - {kind: shape, points: [[-9.8, 66], [9.8, 66], [9.8, 82], [-9.8, 82]], fill: bronze, line: [ink, 1.2]}
+  - {kind: shape, points: [[-9.8, -66], [9.8, -66], [9.8, -82], [-9.8, -82]], fill: bronze, line: [ink, 1.2]}
+  - {kind: shape, r: 69.6, fill: shade, line: [ink, 1.2]}
+  - {kind: shape, r: 67.4, fill: mid, line: [ink, 1]}
+  - {kind: teeth, count: 140, from: 59.4, to: 67, colour: darksteel, width: 1.25}
+  - {kind: shape, r: 59.6, fill: steel, line: none}
+  - {kind: shape, r: 56.4, fill: steel, line: [engraving, 1.1]}
+  - {kind: around, r: 47, a0: 5, a1: 80, height: 5, fill: mid}
+  - {kind: around, r: 47, a0: 187, a1: 260, height: 5, fill: mid}
+  - {kind: bar, x: -26.6, y: -32, width: 20, height: 2.4, turn: -47, fill: mid}
+  - {kind: shape, points: [[35.0, 30.4], [32.3, 33.9], [29.5, 36.9], [26.7, 39.3], [24.2, 40.8], [22.0, 41.4], [20.4, 41.0], [19.4, 39.7], [19.2, 37.5], [19.7, 34.5], [20.9, 31.1], [22.7, 27.4], [25.0, 23.6], [27.7, 20.1], [30.5, 17.1], [33.3, 14.7], [35.8, 13.2], [38.0, 12.6], [39.6, 13.0], [40.6, 14.3], [40.8, 16.5], [40.3, 19.5], [39.1, 22.9], [37.3, 26.6]], fill: none, line: [engraving, 1]}
+  - {kind: bar, x: 30, y: 27, width: 12, height: 1.8, turn: -56, fill: mid}

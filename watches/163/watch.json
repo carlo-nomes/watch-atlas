@@ -1,6 +1,5 @@
 {
  "id": 163,
- "status": "page",
  "slug": "jacob-co-astronomia-tourbillon",
  "brand": "Jacob & Co.",
  "model": "Astronomia Tourbillon",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Round, polished rose gold, 50 mm wide and 25 mm high with the glass. The wall is mostly window.",
-   "at": null
+   "at": [
+    31,
+    166
+   ]
   },
   {
    "name": "Side windows",
@@ -47,7 +49,10 @@
   {
    "name": "Lugs",
    "text": "Four separate rose gold lugs that curve down like short arched legs. From the front each is a narrow block with a flat polished top. They stand wide apart, outside the strap.",
-   "at": null
+   "at": [
+    60,
+    61
+   ]
   },
   {
    "name": "Crown and buttons",
@@ -57,7 +62,10 @@
   {
    "name": "Ring",
    "text": "A narrow polished rose gold ring at the foot of the dome, without marks or screws.",
-   "at": null
+   "at": [
+    151,
+    90.6
+   ]
   },
   {
    "name": "Glass",
@@ -67,49 +75,73 @@
   {
    "name": "Dial",
    "text": "No normal dial. Four arms turn together above a dark blue floor.",
-   "at": null
+   "at": [
+    60,
+    146
+   ]
   },
   {
    "name": "Arms",
    "of": "Dial",
    "text": "Four arms at right angles. Dial and tourbillon stand opposite each other, and so do globe and diamond. The whole cross turns once in 20 minutes, so its position on photos differs.",
-   "at": null
+   "at": [
+    116.6,
+    123.4
+   ]
   },
   {
    "name": "Tourbillon",
    "of": "Dial",
    "text": "A round cage of thin steel arms with a gold-coloured balance and red jewels, on the arm opposite the time dial. It turns on itself and also tips over around its arm.",
-   "at": null
+   "at": [
+    69,
+    109
+   ]
   },
   {
    "name": "Centre",
    "of": "Dial",
    "text": "A round grey metal base with visible gears and screws. Above it stands the cross-shaped carrier with a round silver-coloured cap.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Floor",
    "of": "Dial",
    "text": "A flat dark blue disc, almost black, with many tiny sparkles. It is made of aventurine, a glittering glass.",
-   "at": null
+   "at": [
+    108,
+    92
+   ]
   },
   {
    "name": "Spokes",
    "of": "Dial",
-   "text": "About twelve thin rose gold spokes run from a gold ring in the middle to the edge and divide the floor into wedges.",
-   "at": null
+   "text": "Twelve thin rose gold spokes run from a gold ring in the middle to the edge and divide the floor into wedges.",
+   "at": [
+    151,
+    126.4
+   ]
   },
   {
    "name": "Globe",
    "of": "Dial",
    "text": "A shiny blue ball with silver-coloured continents, about half as wide as the time dial.",
-   "at": null
+   "at": [
+    68.5,
+    171.5
+   ]
   },
   {
    "name": "Diamond",
    "of": "Dial",
    "text": "A clear ball-shaped diamond of one carat with 288 facets, on the arm opposite the globe. It is a little more than half as wide as the globe.",
-   "at": null
+   "at": [
+    131,
+    109
+   ]
   },
   {
    "name": "Lettering",
@@ -124,17 +156,26 @@
   {
    "name": "Hour markers",
    "text": "Black Roman XII, III, VI and IX, set in the ring of the small time dial. Plain bars mark the other hours. XII and VI are both upright. III and IX lie on their side with their feet to the centre.",
-   "at": null
+   "at": [
+    125,
+    142.4
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A blue hand on the small time dial. It widens towards the end and finishes in a point. It reaches the inner edge of the small ring.",
-   "at": null
+   "at": [
+    115,
+    157.2
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer. It reaches the outer edge of the small ring.",
-   "at": null
+   "at": [
+    138,
+    154.6
+   ]
   },
   {
    "name": "Seconds hand",
@@ -149,17 +190,26 @@
   {
    "name": "Small dials",
    "text": "One, for the time, on one of the four arms. An open silver-coloured ring, about 40 percent as wide as the floor. Thin bars join its outer and inner edge at the hours. Gears and red jewels show through the middle. It stays upright while the arm turns.",
-   "at": null
+   "at": [
+    143.2,
+    146
+   ]
   },
   {
    "name": "Band",
    "text": "Black alligator leather with large scales and black stitching, about half as wide as the case.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight between the lugs and disappears under the round edge of the case.",
-   "at": null
+   "at": [
+    134,
+    62
+   ]
   }
  ],
  "views": {
@@ -223,7 +273,7 @@
   }
  },
  "story": "Jacob Arabo is best known as a jeweller. For this watch he worked with Luca Soprana, whose workshop Studio 7h38 designed the movement. It was shown at the Basel fair of 2014. Most movements lie flat. This one stands upright: the spring barrel is at the bottom, and a carrier with four arms turns above it once every 20 minutes. The arms hold a time dial, the tourbillon, a globe and a diamond. The tourbillon cage also turns once a minute, and its arm once every five minutes. A set of gears keeps the little dial upright all the way round, so XII is always at the top. The diamond is more than decoration, because it balances the globe across from it. The price in 2015 was 540,000 Swiss francs. Many versions followed, among them one with a roulette wheel and one whose carrier turns in a single minute.",
- "note": "The drawing shows the rose gold version of 50 mm with a dark blue base, on a black alligator strap. It is wound by hand and runs for 60 hours. There are also 47 mm and diamond-set versions.",
+ "note": "The drawing shows the rose gold version of 50 mm with a dark blue base, on a black alligator strap. It is wound by hand and runs for 60 hours. The arms turn all the time; here the time dial stands at the lower right and the tourbillon at the upper left. There are also 47 mm and diamond-set versions.",
  "lookalikes": [
   {
    "id": 68,
@@ -280,17 +330,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after SJX's straight photo of piece 7 of 18. Side after two almost straight photos by SJX.",
+  "front": "Measured on the photo from above by SJX, turned upright. That photo is taken from close by and a little from one side, so the arms, the dial and the base were placed square to the case.",
+  "views": "Back after the almost straight photo of piece 7 of 18 by SJX. Sides after two almost straight photos by SJX, set to the listed height of 25 mm. The curved model name under the globe on the back is left out.",
   "facts": "Size, floor, turning times, winding and number of pieces from SJX. Reference and water resistance from Watchonista. Launch and people from Revolution and SJX.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "The watch photographed by SJX has a blue strap and carries another reference on its back that starts with 750.100. The maker photos of AT100.40.AC.SD.A show a black strap. Case and movement look the same.",
    "Sources disagree on the globe: aluminium (SJX) or titanium (aBlogtoWatch). They also disagree on whether it turns once a second or once a minute.",
    "The calibre has two names in the sources. JCAM10 has the better support.",
-   "The number of gold spokes is counted from photos on which the arms hide some of them.",
-   "Revolution dates the first showing to Basel 2014. aBlogtoWatch reported it as new in 2015."
+   "Revolution dates the first showing to Basel 2014. aBlogtoWatch reported it as new in 2015.",
+   "No photo taken exactly from above was found. The sizes of the arms are measured on a tilted photo and can be off by a few hundredths of the width.",
+   "The hands are set to nine past ten. On the photo used they cover each other.",
+   "The tourbillon tips over all the time, so its outline differs on every photo. The drawing shows it flat and with fewer parts.",
+   "Twelve spokes are drawn. The arms hide some of them on every photo, but the visible ones stand 30 degrees apart."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
