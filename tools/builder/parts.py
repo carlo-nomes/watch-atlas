@@ -85,7 +85,7 @@ def roman(s,h,thick,thin,serif,stretch=1):
         if c=='I':st(m,H,m,-H,t);ends=[(m,H),(m,-H)]
         if c=='V':st(m-1.5*k,H,m+.02*k,-H,t);st(m+1.8*k,H,m+.05*k,-H,u);ends=[(m-1.5*k,H),(m+1.8*k,H)]
         if c=='X':st(m-1.5*k,H,m+1.5*k,-H,t);st(m+1.65*k,H,m-1.65*k,-H,u);ends=[(m-1.5*k,H),(m+1.65*k,H),(m-1.65*k,-H),(m+1.5*k,-H)]
-        for ex,ey in ends if serif else ():out.append([(ex-serif/2,ey-.22*hk),(ex+serif/2,ey-.22*hk),(ex+serif/2,ey+.22*hk),(ex-serif/2,ey+.22*hk)])
+        for ex,ey in ends if serif else ():out.append([(ex-serif/2,ey+.22*hk),(ex+serif/2,ey+.22*hk),(ex+serif/2,ey-.22*hk),(ex-serif/2,ey-.22*hk)])   # same direction as the strokes, or a gap appears where they overlap
     return out
 def facing(how,a):
     """turn of a figure at angle a. out: tops outwards. in: tops inwards. upright: as you read it. readable: out, but turned round in the lower half"""
