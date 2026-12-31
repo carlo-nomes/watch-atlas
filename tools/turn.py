@@ -1,4 +1,4 @@
-"""Turn views. python3 tools/turn.py 29 [30 ...]  (no numbers = all)
+"""Turn views. python3 tools/turn.py 29 [30 ...]  (or the word all)
 Runs watches/NNN/model.py, takes its 3D parts and writes watches/NNN/turn.svg:
 one group per view (v_front, v_back, v_left, v_right, v_top, v_bottom, v_m75 ... v_p75), all centred, same scale."""
 import sys,os,re,runpy,subprocess
@@ -33,7 +33,8 @@ def one(n):
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -{E} 200 {2*E}" data-src="{stamp(f"{R}/{d}")}"><defs>{defs}<clipPath id="cut"><rect x="-100" y="-{E}" width="200" height="{2*E}"/></clipPath></defs>'+''.join(f'<g data-v="{k}" class="v">{b}</g>' for k,b in o)+'</svg>'
     open(f'{R}/{d}/turn.svg','w').write(svg);print(d,len(svg)//1024,'KB')
 if __name__=='__main__':
-    ns=[int(a) for a in sys.argv[1:]] or [int(x) for x in sorted(os.listdir(R)) if x.isdigit()]
+    if len(sys.argv)<2:sys.exit('Give watch numbers, or the word all to rebuild every watch.')
+    ns=[int(x) for x in sorted(os.listdir(R)) if x.isdigit()] if sys.argv[1:]==['all'] else [int(a) for a in sys.argv[1:]]
     if len(ns)==1:one(ns[0])
     else:
         bad=[n for n in ns if subprocess.run([sys.executable,__file__,str(n)]).returncode]

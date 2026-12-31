@@ -22,7 +22,7 @@ The number in `watches/NNN` is fixed for life and is not the rank. Ranks live in
 ```
 pip install -r requirements.txt
 python tools/check.py          # quality gate, all watches
-python tools/turn.py           # turn views for all watches (or: python tools/turn.py 29 30)
+python tools/turn.py 29 30     # turn views for these watches (all: python tools/turn.py all)
 python tools/build.py          # writes docs/
 python -m http.server -d docs  # look at it on http://localhost:8000
 ```
