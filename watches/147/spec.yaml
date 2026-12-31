@@ -1,0 +1,1983 @@
+# George Daniels Anniversary, yellow gold, 40 mm = 146 units, number 4 of 35.
+# The time ring is not in the middle of the case: it is drawn as the first small dial, its hands under custom.
+watch: 147
+mm: 3.65
+colours: {gold: '#d6b26a', light: '#ecd9a4', bright: '#f7f0d8', dark: '#a5803c', deep: '#5f4720', dial: '#e9e9ea', weave: '#d3d4d6', pyr: '#cfd0d3', tring: '#cbb07e', tgold: '#dcc695', print: '#1d1a18', hand: '#c9a662', hand_dark: '#5f4720', steel: '#c3c6ca', strap: '#1f2228', strap_edge: '#131519', stitch: '#08090b', scale: '#0d0e11', lining: '#191b1f', mv: '#d2a748', mv2: '#dcb85e', rec: '#7a5520', rec2: '#a87a2e', mline: '#6b4a18', blue: '#22305c', ruby: '#9a2f63', eng: '#f0dca0', grey: '#878d95', black: '#2c2a2b', copper: '#d08a62'}
+case:
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit); heights from phillips.com lot CH080322/30 photo 2 (number 24, angled crown side), the tilt of the straightened back photo, and 12.4 mm in total
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.7]
+  body:
+    r: 70
+    profile:
+    - [-3, 1]
+    - [-1.6, 4]
+    - [-0.6, 9]
+    - [0, 15]
+    - [0, 22]
+  lug_gap: 72.8
+  lug_wall: 48
+  lug_inside:
+  - [0, 36.4]
+  - [82, 36.4]
+  lug_root: 48
+  lug_outside:
+  - [48, 44.3]
+  - [60, 44.3]
+  - [70, 44.3]
+  - [78.4, 44.3]
+  - [80.2, 40.6]
+  - [82, 36.9]
+  corner: 0.4
+  top:
+  - [0, 21]
+  - [60, 21]
+  - [68, 20.2]
+  - [75, 17.6]
+  - [80, 14.4]
+  - [82, 12.6]
+  below:
+  - [0, 9]
+  - [60, 9]
+  - [68, 8.4]
+  - [74, 6.4]
+  - [79, 3.4]
+  - [82, 1.6]
+  back:
+    r: 67.4
+    profile:
+    - [-5.4, 0]
+    - [-1, 0.4]
+    - [0, 2]
+    - [0, 5]
+    fill: light
+  facets: none
+  studs: none
+crowns:
+- from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit); height from phillips.com lot CH080322/30 photo 2 (number 24, angled crown side), the tilt of the straightened back photo, and 12.4 mm in total
+  angle: 90
+  z: 14
+  shape: round
+  profile:
+  - [69, 7]
+  - [73.8, 7]
+  - [74.2, 10.6]
+  - [75.4, 11.4]
+  - [82, 11.4]
+  - [83.4, 10.4]
+  - [84, 8.6]
+  ridges: {count: 26, inner: 75.4, outer: 82, width: 1.1}
+  cap_ring: none
+  fill: gold
+  cap: light
+- from: 'part list and lot photos: round sunken date button in the side at 9; its size is an estimate'
+  angle: 270
+  z: 14
+  shape: round
+  profile:
+  - [69, 2.4]
+  - [70, 2.4]
+  - [70.2, 1.4]
+  ridges: none
+  cap_ring: none
+  fill: dark
+  cap: light
+band:
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)
+  kind: leather
+  joins: pins
+  start: 68.4
+  gap: 0.8
+  fill: {face: strap, edge: strap_edge, lining: lining}
+  line: [ink, 1.8]
+  thickness: 9
+  curve:
+  - [68.4, 12]
+  - [74, 12.4]
+  - [80, 10.6]
+  - [88, 5]
+  - [98, -5]
+  - [110, -18]
+  - [124, -34]
+  - [144, -57]
+  half:
+  - [68.4, 36]
+  - [90, 36]
+  - [115, 35]
+  - [146, 33]
+  grain: {kind: crocodile, middle: 46, scale: 27, small: 11, seed: 4, colour: scale, width: 1.1}
+  stitching: {inset: 7, start: 86, colour: stitch, width: 1.3, dash: 3.4 1.6, across: false}
+ring:
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)
+  layers:
+  - r: 73
+    fill: light
+    line: [ink, 1.3]
+  - r: 69.8
+    fill: gold
+    line: [dark, 0.8]
+  - {r: 67.6, fill: light, line: none}
+  - r: 63.8
+    fill: dark
+    line: [deep, 0.8]
+  - {r: 62.6, fill: gold, line: none}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)
+  layers:
+  - r: 60.4
+    fill: dial
+    line: [deep, 0.7]
+  patterns: []
+small_dials:
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)
+  list:
+  - centre: [0, -8]
+    shows: hours and minutes
+    layers:
+    - r: 51.2
+      fill: tring
+      line: [deep, 0.8]
+    - {r: 49.1, fill: tgold, line: none}
+    - {r: 47, fill: tring, line: none}
+    - r: 36.4
+      fill: dial
+      line: [deep, 0.8]
+    marks:
+    - {count: 150, first: 0, shape: bar, ends: square, from: 47, to: 49.1, width: 0.35, fill: dark, line: none}
+    - {count: 60, first: 0, skip_every: 5, shape: dot, at: 50.1, size: 0.28, fill: print, line: none}
+    - {count: 12, first: 0, shape: dot, at: 50.1, size: 0.68, fill: print, line: none}
+    - {count: 12, first: 0, shape: numeral, style: roman, four: IIII, at: 41.8, height: 9, thick: 1.75, thin: 0.5, serif: 2.4, stretch: 1.12, facing: out, fill: print}
+    hands: none
+  - centre: [-28.3, 19.2]
+    shows: date
+    layers:
+    - r: 24.3
+      fill: tring
+      line: [deep, 0.8]
+    - r: 18.8
+      fill: dial
+      line: [deep, 0.6]
+    marks:
+    - labels:
+      - [5.81, '1']
+      - [29.03, '3']
+      - [52.26, '5']
+      - [75.48, '7']
+      - [98.71, '9']
+      - [121.94, '11']
+      - [145.16, '13']
+      - [168.39, '15']
+      - [191.61, '17']
+      - [214.84, '19']
+      - [238.06, '21']
+      - [261.29, '23']
+      - [284.52, '25']
+      - [307.74, '27']
+      - [330.97, '29']
+      - [354.19, '31']
+      shape: numeral
+      at: 21.7
+      height: 4.5
+      width: 5.8
+      style: serif
+      weight: bold
+      stroke: 0
+      facing: out
+      fill: print
+    - {count: 1, first: 17.42, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 40.65, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 63.87, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 87.1, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 110.32, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 133.55, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 156.77, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 180.0, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 203.23, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 226.45, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 249.68, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 272.9, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 296.13, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 319.35, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    - {count: 1, first: 342.58, shape: dot, at: 20.5, size: 0.62, fill: print, line: none}
+    hands: none
+  - centre: [28.6, 19]
+    shows: running seconds
+    layers:
+    - r: 24.3
+      fill: tring
+      line: [deep, 0.8]
+    - r: 21.7
+      fill: dial
+      line: [deep, 0.6]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: dot, at: 22.95, size: 0.34, fill: print, line: none}
+    - {count: 12, first: 0, shape: dot, at: 22.95, size: 0.64, fill: print, line: none}
+    hands: none
+custom:
+- {after: dial, z: dial, from: 'acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)', svg: <g fill="none" stroke="#cfd0d3" stroke-width=".45"><circle cx="100" cy="140" r="38"/><circle cx="100" cy="140" r="40.1"/><circle cx="100" cy="140" r="42.2"/><circle cx="100" cy="140" r="44.3"/><circle cx="100" cy="140" r="46.4"/><circle cx="100" cy="140" r="48.5"/><circle cx="100" cy="140" r="51.6"/><circle cx="100" cy="140" r="53.7"/><circle cx="100" cy="140" r="55.8"/><circle cx="100" cy="140" r="57.9"/></g><circle cx="100" cy="140" r="50" fill="none" stroke="#cfd0d3" stroke-width="20" stroke-dasharray=".42 2.1980"/>}
+- {after: small_dials, z: dial, from: 'acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)', svg: <path d="M122.3 103.8L122.7 104.2M125.2 106.7L128.2 109.7M121.0 103.7L122.1 104.8M124.6 107.3L131.0 113.7M115.5 99.5L117.2 101.2M120.9 104.9L121.5 105.5M123.9 107.9L132.5 116.5M112.6 98.3L114.2 99.9M116.7 102.4L117.3 103.0M121.0 106.7L133.7 119.4M111.8 98.8L116.0 103.0M120.5 107.5L122.1 109.1M124.6 111.5L134.4 121.4M111.2 99.4L114.8 103.0M120.2 108.5L121.5 109.7M123.9 112.2L134.9 123.1M108.2 98.2L113.1 103.0M121.0 110.9L135.4 125.3M107.6 98.8L111.8 103.0M120.3 111.5L135.6 126.8M103.7 96.2L104.5 97.0M107.0 99.4L110.5 103.0M119.7 112.2L135.8 128.3M104.0 98.2L108.8 103.0M121.0 115.1L135.9 130.1M100.6 96.0L100.9 96.3M103.4 98.8L107.5 103.0M120.3 115.8L136.0 131.4M99.3 96.0L100.2 97.0M102.7 99.4L106.3 103.0M119.7 116.4L136.0 132.7M99.8 98.2L104.6 103.0M117.0 115.4L118.5 116.9M121.0 119.4L135.9 134.3M99.1 98.8L103.3 103.0M116.4 116.1L117.9 117.5M120.3 120.0L135.8 135.5M95.3 96.3L96.0 97.0M98.5 99.4L102.0 103.0M115.8 116.8L117.2 118.2M119.7 120.7L134.1 135.0M95.5 98.2L100.3 103.0M116.7 119.4L132.0 134.7M94.9 98.8L99.1 103.0M116.1 120.0L130.6 134.5M94.2 99.4L97.8 103.0M115.5 120.7L129.2 134.4M91.3 98.2L96.1 103.0M112.8 119.7L114.2 121.2M116.7 123.6L127.5 134.5M90.6 98.8L94.8 103.0M112.0 120.2L113.6 121.8M116.1 124.3L126.3 134.5M90.0 99.4L93.5 103.0M111.2 120.7L113.0 122.4M115.5 124.9L125.2 134.7M87.2 98.4L88.8 99.9M91.3 102.4L91.8 103.0M112.5 123.6L123.7 134.9M86.3 98.7L88.2 100.6M111.8 124.3L122.7 135.1M85.8 99.4L89.3 103.0M111.2 124.9L121.7 135.4M87.0 102.4L87.6 103.0M108.2 123.6L120.4 135.8M83.4 100.1L83.9 100.6M107.6 124.3L119.5 136.2M82.6 100.5L83.3 101.2M107.0 124.9L118.6 136.5M82.8 102.4L83.4 103.0M104.0 123.6L105.8 125.4M108.2 127.9L117.5 137.1M103.4 124.3L116.6 137.5M102.7 124.9L115.8 138.0M78.9 102.8L79.1 103.0M100.1 124.0L101.5 125.4M104.0 127.9L114.8 138.7M78.2 103.4L79.1 104.2M99.1 124.3L114.0 139.2M77.5 103.9L79.0 105.5M98.5 124.9L113.3 139.7M78.5 106.7L79.5 107.7M95.3 123.5L97.3 125.4M99.8 127.9L112.4 140.5M77.9 107.3L80.0 109.4M94.9 124.3L111.7 141.1M77.3 107.9L80.8 111.4M94.2 124.9L111.1 141.7M74.4 106.7L76.1 108.4M78.5 110.9L83.1 115.5M87.5 119.9L88.8 121.2M91.3 123.6L110.3 142.6M73.7 107.4L75.4 109.1M77.9 111.5L109.7 143.3M73.1 108.0L74.8 109.7M77.3 112.2L109.1 144.0M74.3 110.9L108.4 145.0M73.7 111.5L107.9 145.8M73.0 112.2L107.4 146.6M70.5 111.4L71.8 112.7M74.3 115.1L106.8 147.6M70.0 112.1L71.2 113.3M73.7 115.8L106.4 148.5M69.5 112.9L70.5 113.9M73.0 116.4L106.0 149.4M70.1 115.1L105.5 150.6M69.4 115.8L105.2 151.5M68.8 116.4L104.9 152.5M70.1 119.4L104.6 153.9M69.4 120.0L104.4 155.0M68.8 120.7L104.2 156.1M66.2 119.7L67.6 121.2M70.1 123.6L84.9 138.5M92.4 146.0L93.0 146.6M95.5 149.1L104.1 157.6M65.8 120.7L66.9 121.8M69.4 124.3L82.1 136.9M94.9 149.7L104.0 158.9M65.5 121.6L66.3 122.4M68.8 124.9L79.9 136.0M94.9 151.0L96.0 152.1M98.5 154.6L104.1 160.2M65.8 123.6L77.5 135.3M95.6 153.4L97.3 155.1M99.8 157.6L104.2 162.0M65.2 124.3L75.9 135.0M95.9 155.0L96.6 155.7M99.1 158.2L104.4 163.5M64.7 125.0L66.3 126.7M68.8 129.1L74.4 134.8M98.5 158.8L104.8 165.2M65.8 127.9L72.6 134.6M96.3 158.3L97.3 159.3M99.8 161.8L105.5 167.6M65.2 128.5L71.3 134.6M96.3 159.6L96.6 160.0M99.1 162.5L104.4 167.7M64.5 129.1L70.1 134.7M98.5 163.1L103.2 167.8M65.8 132.1L68.5 134.8M96.1 162.4L97.3 163.6M99.8 166.1L101.7 168.0M65.2 132.8L67.4 135.0M95.9 163.5L96.6 164.2M99.1 166.7L100.4 168.0M64.5 133.4L66.4 135.2M98.5 167.3L99.1 168.0M95.4 165.9L97.3 167.8M95.1 166.9L95.9 167.8M76.9 104.5L71.8 109.7M81.7 101.0L80.0 102.7M77.5 105.2L69.0 113.7M82.4 101.6L81.0 103.0M78.2 105.8L67.5 116.5M85.4 100.3L82.7 103.0M76.9 108.8L66.3 119.4M89.4 97.6L88.5 98.5M86.0 100.9L84.0 103.0M77.5 109.4L65.6 121.4M90.9 97.3L85.2 103.0M78.2 110.1L65.1 123.1M93.3 96.6L92.1 97.8M89.6 100.3L86.9 103.0M80.1 109.8L79.4 110.5M76.9 113.0L64.6 125.3M94.5 96.7L88.2 103.0M80.5 110.7L80.0 111.2M77.5 113.7L64.4 126.8M95.2 97.3L89.5 103.0M78.2 114.3L64.2 128.3M98.1 96.1L96.4 97.8M93.9 100.3L91.2 103.0M81.2 113.0L64.1 130.1M98.8 96.7L92.5 103.0M81.9 113.6L80.0 115.4M77.5 117.9L64.0 131.4M99.4 97.3L93.7 103.0M82.4 114.4L80.7 116.1M78.2 118.5L64.0 132.7M102.3 96.1L100.6 97.8M98.1 100.3L95.4 103.0M81.2 117.3L64.1 134.3M103.0 96.7L96.7 103.0M81.8 117.9L64.2 135.5M103.6 97.3L98.0 103.0M82.4 118.5L65.6 135.4M106.1 96.5L104.8 97.8M102.4 100.3L99.7 103.0M85.0 117.7L83.6 119.0M81.2 121.5L67.7 135.0M107.2 96.7L105.5 98.5M103.0 100.9L100.9 103.0M85.6 118.3L84.3 119.7M81.8 122.1L69.2 134.7M107.9 97.3L102.2 103.0M86.3 118.9L84.9 120.3M82.4 122.8L70.6 134.7M109.6 97.3L109.1 97.8M106.6 100.3L103.9 103.0M85.4 121.5L72.3 134.6M110.6 97.6L109.7 98.5M107.2 100.9L105.2 103.0M86.0 122.1L73.5 134.7M111.5 97.9L110.4 99.1M107.9 101.6L106.5 103.0M86.7 122.8L74.7 134.8M110.9 100.3L108.2 103.0M89.8 121.3L87.9 123.3M85.4 125.8L76.1 135.0M111.5 100.9L109.4 103.0M90.3 122.1L77.2 135.2M112.1 101.6L110.7 103.0M90.9 122.8L78.2 135.5M115.1 100.3L112.4 103.0M92.7 122.7L92.1 123.3M89.6 125.8L79.5 135.9M115.7 100.9L113.7 103.0M93.7 123.0L92.8 123.9M90.3 126.4L80.4 136.2M116.4 101.6L114.9 103.0M94.7 123.3L93.4 124.5M90.9 127.0L81.4 136.6M118.5 101.1L117.6 102.1M93.9 125.8L82.5 137.1M119.3 101.6L118.2 102.7M94.5 126.4L83.4 137.5M120.1 102.1L119.2 103.0M98.3 123.9L97.6 124.5M95.2 127.0L84.2 138.0M98.1 125.8L85.2 138.7M98.8 126.4L86.0 139.2M102.6 123.8L101.9 124.5M99.4 127.0L86.7 139.7M123.4 104.7L121.8 106.3M102.4 125.8L87.6 140.5M124.1 105.3L122.5 106.9M106.4 123.0L105.5 123.9M103.0 126.4L88.3 141.1M124.8 105.9L123.1 107.6M120.6 110.1L119.2 111.4M107.9 122.8L89.0 141.7M123.6 108.8L116.9 115.5M110.9 121.5L89.8 142.6M124.2 109.4L90.4 143.2M124.9 110.1L91.0 143.9M127.7 109.0L126.1 110.5M123.6 113.0L91.7 144.9M128.2 109.7L126.7 111.2M124.2 113.7L92.2 145.7M128.8 110.4L127.3 111.8M124.9 114.3L92.7 146.4M127.8 113.0L93.3 147.5M128.5 113.7L93.8 148.4M129.1 114.3L94.2 149.2M131.1 114.0L130.3 114.8M127.8 117.3L94.7 150.4M131.6 114.8L130.9 115.4M128.5 117.9L95.0 151.4M132.0 115.6L131.6 116.1M129.1 118.5L95.3 152.3M132.1 117.3L95.6 153.7M132.7 117.9L95.9 154.7M133.4 118.5L131.6 120.3M129.1 122.8L96.0 155.8M132.1 121.5L115.2 138.4M106.6 147.0L96.2 157.4M132.7 122.1L118.0 136.8M106.4 148.4L105.5 149.4M103.0 151.8L96.3 158.6M133.3 122.8L120.2 135.9M103.6 152.5L96.3 159.9M132.1 125.8L122.7 135.2M102.4 155.5L96.2 161.6M132.7 126.4L124.3 134.8M103.0 156.1L96.0 163.1M133.3 127.0L125.8 134.6M103.6 156.7L95.6 164.7M135.6 126.5L134.5 127.5M132.1 130.0L127.6 134.4M102.4 159.7L95.0 167.1M135.7 127.6L135.2 128.2M132.7 130.6L128.9 134.4M103.0 160.3L95.6 167.7M133.3 131.3L130.1 134.5M103.6 161.0L96.8 167.8M136.0 130.3L134.5 131.8M132.1 134.2L131.7 134.6M102.4 163.9L98.3 168.0M136.0 131.6L135.2 132.4M103.0 164.6L99.6 168.0M103.6 165.2L100.9 168.0M135.9 134.7L135.2 135.3" stroke="#c9cbce" stroke-width=".42" stroke-dasharray="2.5 3.5" fill="none"/><path d="M82.23 143.99L86.91 148.67M75.70 141.14L89.76 155.20M71.59 140.70L90.20 159.31M68.24 141.03L89.87 162.66M65.35 141.82L89.08 165.55M62.82 142.97L87.93 168.08M60.59 144.41L86.49 170.31M58.62 146.12L84.78 172.28M56.91 148.09L82.81 173.99M55.47 150.32L80.58 175.43M54.32 152.85L78.05 176.58M53.53 155.74L75.16 177.37M53.20 159.09L71.81 177.70M53.64 163.20L67.70 177.26M56.49 169.73L61.17 174.41M86.91 169.73L82.23 174.41M89.76 163.20L75.70 177.26M90.20 159.09L71.59 177.70M89.87 155.74L68.24 177.37M89.08 152.85L65.35 176.58M87.93 150.32L62.82 175.43M86.49 148.09L60.59 173.99M84.78 146.12L58.62 172.28M82.81 144.41L56.91 170.31M80.58 142.97L55.47 168.08M78.05 141.82L54.32 165.55M75.16 141.03L53.53 162.66M71.81 140.70L53.20 159.31M67.70 141.14L53.64 155.20M61.17 143.99L56.49 148.67" stroke="#cfd0d3" stroke-width=".4" fill="none"/><path d="M122.5 138.5L123.8 138.5M127.2 138.5L134.7 138.5M121.2 139.4L137.2 139.4M118.2 140.6L139.5 140.6M118.2 141.5L140.9 141.5M118.2 142.4L142.1 142.4M115.2 143.6L143.5 143.6M115.2 144.5L144.3 144.5M115.2 145.4L145.1 145.4M112.2 146.6L146.0 146.6M112.2 147.5L146.6 147.5M112.2 148.4L147.2 148.4M109.4 149.6L111.8 149.6M115.2 149.6L147.8 149.6M109.2 150.5L148.2 150.5M109.2 151.4L148.6 151.4M108.2 152.6L108.8 152.6M112.2 152.6L149.0 152.6M107.9 153.5L108.8 153.5M112.2 153.5L149.3 153.5M107.7 154.4L108.8 154.4M112.2 154.4L149.5 154.4M109.2 155.6L149.7 155.6M109.2 156.5L149.8 156.5M109.2 157.4L149.9 157.4M107.2 158.6L108.8 158.6M112.2 158.6L150.0 158.6M107.2 159.5L108.8 159.5M112.2 159.5L150.0 159.5M107.3 160.4L108.8 160.4M112.2 160.4L149.9 160.4M109.2 161.6L149.8 161.6M109.2 162.5L149.7 162.5M109.2 163.4L149.5 163.4M108.0 164.6L108.8 164.6M112.2 164.6L149.2 164.6M108.2 165.5L108.8 165.5M112.2 165.5L149.0 165.5M112.2 166.4L148.7 166.4M109.0 167.6L111.8 167.6M115.2 167.6L148.2 167.6M109.4 168.5L111.8 168.5M115.2 168.5L147.8 168.5M109.9 169.4L111.8 169.4M115.2 169.4L147.3 169.4M112.2 170.6L146.6 170.6M112.2 171.5L146.0 171.5M112.2 172.4L145.3 172.4M115.2 173.6L144.2 173.6M115.2 174.5L143.3 174.5M115.2 175.4L142.3 175.4M118.2 176.6L140.8 176.6M118.2 177.5L139.3 177.5M119.6 178.4L120.8 178.4M124.2 178.4L137.6 178.4M122.8 179.6L123.8 179.6M127.2 179.6L134.4 179.6M107.5 155.5L107.5 157.8M107.5 161.2L107.5 162.5M108.4 155.2L108.4 166.1M109.6 152.2L109.6 168.8M110.5 147.6L110.5 148.8M110.5 152.2L110.5 170.4M111.4 146.3L111.4 148.8M111.4 152.2L111.4 171.7M112.6 144.8L112.6 145.8M112.6 149.2L112.6 173.2M113.5 143.8L113.5 145.8M113.5 149.2L113.5 174.2M114.4 143.2L114.4 175.0M115.6 142.0L115.6 142.8M115.6 146.2L115.6 176.0M116.5 141.4L116.5 142.8M116.5 146.2L116.5 176.6M117.4 140.8L117.4 142.8M117.4 146.2L117.4 177.2M118.6 143.2L118.6 177.9M119.5 143.2L119.5 178.4M120.4 139.2L120.4 139.8M120.4 143.2L120.4 178.8M121.6 140.2L121.6 179.2M122.5 140.2L122.5 179.5M123.4 140.2L123.4 179.8M124.6 138.0L124.6 139.8M124.6 143.2L124.6 180.0M125.5 137.8L125.5 139.8M125.5 143.2L125.5 180.2M126.4 137.7L126.4 139.8M126.4 143.2L126.4 180.3M127.6 140.2L127.6 180.4M128.5 140.2L128.5 180.4M129.4 140.2L129.4 180.4M130.6 137.7L130.6 139.8M130.6 143.2L130.6 180.3M131.5 137.8L131.5 139.8M131.5 143.2L131.5 180.2M132.4 137.9L132.4 139.8M132.4 143.2L132.4 180.1M133.6 140.2L133.6 179.8M134.5 140.2L134.5 179.6M135.4 140.2L135.4 179.3M136.6 139.2L136.6 139.8M136.6 143.2L136.6 178.8M137.5 143.2L137.5 178.5M138.4 143.2L138.4 178.0M139.6 140.6L139.6 142.8M139.6 146.2L139.6 177.4M140.5 141.2L140.5 142.8M140.5 146.2L140.5 176.8M141.4 141.9L141.4 142.8M141.4 146.2L141.4 176.1M142.6 143.2L142.6 175.2M143.5 143.6L143.5 145.8M143.5 149.2L143.5 174.4M144.4 144.6L144.4 145.8M144.4 149.2L144.4 173.4M145.6 146.0L145.6 148.8M145.6 152.2L145.6 172.0M146.5 147.3L146.5 148.8M146.5 152.2L146.5 170.7M147.4 152.2L147.4 169.2M148.6 155.2L148.6 166.6M149.5 155.2L149.5 163.6" stroke="#b9bbc0" stroke-width=".42" stroke-dasharray="2.5 3.5" fill="none"/>}
+- after: small_dials
+  z: dial
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)
+  items:
+  - kind: shape
+    points:
+    - [-22.04, 38.21]
+    - [-23.41, 37.53]
+    - [-24.76, 36.82]
+    - [-26.08, 36.06]
+    - [-27.38, 35.26]
+    - [-28.66, 34.43]
+    - [-29.91, 33.55]
+    - [-31.14, 32.64]
+    - [-32.34, 31.7]
+    - [-33.51, 30.71]
+    - [-34.65, 29.7]
+    - [-35.75, 28.65]
+    - [-36.83, 27.57]
+    - [-37.87, 26.45]
+    - [-38.88, 25.31]
+    - [-39.86, 24.13]
+    - [-40.8, 22.93]
+    - [-41.7, 21.7]
+    - [-42.57, 20.45]
+    - [-43.4, 19.16]
+    - [-44.19, 17.86]
+    - [-44.94, 16.53]
+    - [-45.65, 15.18]
+    - [-46.32, 13.81]
+    - [-46.95, 12.42]
+    - [-44.84, 11.5]
+    - [-44.24, 12.83]
+    - [-43.6, 14.14]
+    - [-42.92, 15.43]
+    - [-42.21, 16.7]
+    - [-41.45, 17.94]
+    - [-40.66, 19.17]
+    - [-39.83, 20.37]
+    - [-38.97, 21.54]
+    - [-38.07, 22.69]
+    - [-37.14, 23.81]
+    - [-36.17, 24.91]
+    - [-35.18, 25.97]
+    - [-34.15, 27.0]
+    - [-33.09, 28.0]
+    - [-32.0, 28.98]
+    - [-30.88, 29.91]
+    - [-29.74, 30.82]
+    - [-28.57, 31.69]
+    - [-27.37, 32.52]
+    - [-26.15, 33.32]
+    - [-24.91, 34.08]
+    - [-23.64, 34.8]
+    - [-22.36, 35.49]
+    - [-21.05, 36.14]
+    fill: tring
+    line: [deep, 0.5]
+  - kind: shape
+    points:
+    - [48.55, 8.25]
+    - [47.93, 10.0]
+    - [47.25, 11.73]
+    - [46.5, 13.44]
+    - [45.69, 15.11]
+    - [44.82, 16.76]
+    - [43.89, 18.37]
+    - [42.9, 19.95]
+    - [41.85, 21.49]
+    - [40.76, 22.99]
+    - [39.6, 24.45]
+    - [38.4, 25.87]
+    - [37.14, 27.24]
+    - [35.83, 28.57]
+    - [34.48, 29.85]
+    - [33.08, 31.08]
+    - [31.64, 32.25]
+    - [30.15, 33.38]
+    - [28.63, 34.45]
+    - [27.07, 35.46]
+    - [25.47, 36.41]
+    - [23.84, 37.31]
+    - [22.18, 38.15]
+    - [20.48, 38.92]
+    - [18.76, 39.64]
+    - [17.92, 37.5]
+    - [19.56, 36.82]
+    - [21.18, 36.07]
+    - [22.77, 35.28]
+    - [24.33, 34.42]
+    - [25.85, 33.51]
+    - [27.34, 32.54]
+    - [28.8, 31.52]
+    - [30.22, 30.45]
+    - [31.6, 29.32]
+    - [32.93, 28.15]
+    - [34.22, 26.93]
+    - [35.47, 25.66]
+    - [36.67, 24.35]
+    - [37.82, 22.99]
+    - [38.92, 21.6]
+    - [39.97, 20.16]
+    - [40.97, 18.69]
+    - [41.92, 17.19]
+    - [42.8, 15.64]
+    - [43.63, 14.07]
+    - [44.41, 12.47]
+    - [45.12, 10.84]
+    - [45.78, 9.19]
+    - [46.37, 7.52]
+    fill: tring
+    line: [deep, 0.5]
+  - kind: shape
+    centre: [-25.05, 35.39]
+    r: 0.68
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-29.45, 32.53]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-33.52, 29.23]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-37.23, 25.52]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-40.53, 21.45]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-43.39, 17.05]
+    r: 0.68
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-45.77, 12.38]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [45.77, 12.38]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [43.39, 17.05]
+    r: 0.68
+    fill: print
+    line: none
+  - kind: shape
+    centre: [40.53, 21.45]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [37.23, 25.52]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [33.52, 29.23]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [29.45, 32.53]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    centre: [25.05, 35.39]
+    r: 0.68
+    fill: print
+    line: none
+  - kind: shape
+    centre: [20.38, 37.77]
+    r: 0.3
+    fill: print
+    line: none
+  - kind: shape
+    points:
+    - [-21.0, -37.0]
+    - [-20.88, -34.8]
+    - [-20.54, -32.63]
+    - [-19.97, -30.51]
+    - [-19.18, -28.46]
+    - [-18.19, -26.5]
+    - [-16.99, -24.66]
+    - [-15.61, -22.95]
+    - [-14.05, -21.39]
+    - [-12.34, -20.01]
+    - [-10.5, -18.81]
+    - [-8.54, -17.82]
+    - [-6.49, -17.03]
+    - [-4.37, -16.46]
+    - [-2.2, -16.12]
+    - [0.0, -16.0]
+    - [2.2, -16.12]
+    - [4.37, -16.46]
+    - [6.49, -17.03]
+    - [8.54, -17.82]
+    - [10.5, -18.81]
+    - [12.34, -20.01]
+    - [14.05, -21.39]
+    - [15.61, -22.95]
+    - [16.99, -24.66]
+    - [18.19, -26.5]
+    - [19.18, -28.46]
+    - [19.97, -30.51]
+    - [20.54, -32.63]
+    - [20.88, -34.8]
+    - [21.0, -37.0]
+    fill: tring
+    line: [deep, 0.8]
+  - kind: shape
+    points:
+    - [-17.4, -37.0]
+    - [-17.3, -35.18]
+    - [-17.02, -33.38]
+    - [-16.55, -31.62]
+    - [-15.9, -29.92]
+    - [-15.07, -28.3]
+    - [-14.08, -26.77]
+    - [-12.93, -25.36]
+    - [-11.64, -24.07]
+    - [-10.23, -22.92]
+    - [-8.7, -21.93]
+    - [-7.08, -21.1]
+    - [-5.38, -20.45]
+    - [-3.62, -19.98]
+    - [-1.82, -19.7]
+    - [0.0, -19.6]
+    - [1.82, -19.7]
+    - [3.62, -19.98]
+    - [5.38, -20.45]
+    - [7.08, -21.1]
+    - [8.7, -21.93]
+    - [10.23, -22.92]
+    - [11.64, -24.07]
+    - [12.93, -25.36]
+    - [14.08, -26.77]
+    - [15.07, -28.3]
+    - [15.9, -29.92]
+    - [16.55, -31.62]
+    - [17.02, -33.38]
+    - [17.3, -35.18]
+    - [17.4, -37.0]
+    fill: dial
+    line: [deep, 0.6]
+  - kind: line
+    through:
+    - [-17.4, -37]
+    - [17.4, -37]
+    colour: dark
+    width: 0.5
+  - kind: shape
+    centre: [-18.22, -30.94]
+    r: 0.75
+    fill: print
+    line: none
+  - kind: shape
+    centre: [-12.6, -22.51]
+    r: 0.75
+    fill: print
+    line: none
+  - kind: shape
+    centre: [0.0, -17.8]
+    r: 0.75
+    fill: print
+    line: none
+  - kind: shape
+    centre: [12.6, -22.51]
+    r: 0.75
+    fill: print
+    line: none
+  - kind: shape
+    centre: [18.22, -30.94]
+    r: 0.75
+    fill: print
+    line: none
+  - kind: around
+    text: U
+    centre: [0, -37]
+    r: 18.9
+    a0: 255
+    a1: 267
+    height: 2.6
+    facing: out
+    style: serif
+    weight: bold
+    fill: print
+  - kind: around
+    text: D
+    centre: [0, -37]
+    r: 18.9
+    a0: 93
+    a1: 105
+    height: 2.6
+    facing: out
+    style: serif
+    weight: bold
+    fill: print
+  - kind: shape
+    points:
+    - [13.72, 51.19]
+    - [11.47, 51.74]
+    - [9.2, 52.19]
+    - [6.92, 52.55]
+    - [4.62, 52.8]
+    - [2.31, 52.95]
+    - [0.0, 53.0]
+    - [-2.31, 52.95]
+    - [-4.62, 52.8]
+    - [-6.92, 52.55]
+    - [-9.2, 52.19]
+    - [-11.47, 51.74]
+    - [-13.72, 51.19]
+    - [-12.42, 46.36]
+    - [-10.39, 46.86]
+    - [-8.34, 47.27]
+    - [-6.27, 47.59]
+    - [-4.18, 47.82]
+    - [-2.09, 47.95]
+    - [0.0, 48.0]
+    - [2.09, 47.95]
+    - [4.18, 47.82]
+    - [6.27, 47.59]
+    - [8.34, 47.27]
+    - [10.39, 46.86]
+    - [12.42, 46.36]
+    fill: tring
+    line: [deep, 0.8]
+  - {kind: around, r: 50.5, a0: 192.6, a1: 167.4, height: 1.8, fill: print}
+- {after: small_dials, z: dial, from: 'acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)', svg: <path d="M114.48 103.00L116.82 105.34M110.80 103.00L116.14 108.34M107.12 103.00L115.02 110.90M103.45 103.00L113.61 113.16M102.00 105.23L111.89 115.12M96.09 103.00L97.22 104.13M98.87 105.78L109.90 116.81M92.42 103.00L107.60 118.18M88.74 103.00L104.98 119.24M85.06 103.00L101.95 119.88M83.09 104.70L98.30 119.91M84.38 109.67L93.33 118.62M115.62 109.67L106.67 118.62M116.91 104.70L101.70 119.91M114.94 103.00L98.05 119.88M111.26 103.00L95.02 119.24M107.58 103.00L92.40 118.18M103.91 103.00L102.78 104.13M101.13 105.78L90.10 116.81M98.00 105.23L88.11 115.12M96.55 103.00L86.39 113.16M92.88 103.00L84.98 110.90M89.20 103.00L83.86 108.34M85.52 103.00L83.18 105.34" stroke="#cfd0d3" stroke-width=".4" fill="none"/>}
+- after: small_dials
+  z: dial
+  from: acollectedman.com photo of number 4 (the drawn watch, straight front, 9.3 pixels per unit)
+  items:
+  - kind: shape
+    points:
+    - [-0.54, -36.75]
+    - [6.78, -21.63]
+    - [7.42, -21.92]
+    - [0.54, -37.25]
+    fill: hand
+    line: [hand_dark, 0.35]
+  - kind: shape
+    centre: [0, -37]
+    r: 2.8
+    fill: hand
+    line: [hand_dark, 0.5]
+  - kind: shape
+    centre: [0, -37]
+    r: 0.7
+    fill: black
+    line: none
+  - kind: shape
+    points:
+    - [-28.79, 19.55]
+    - [-18.24, 33.64]
+    - [-17.67, 33.23]
+    - [-27.81, 18.85]
+    fill: hand
+    line: [hand_dark, 0.35]
+  - kind: shape
+    centre: [-28.3, 19.2]
+    r: 3.1
+    fill: hand
+    line: [hand_dark, 0.5]
+  - kind: shape
+    centre: [-28.3, 19.2]
+    r: 1.6
+    fill: bright
+    line: [hand_dark, 0.4]
+  - kind: shape
+    centre: [-28.3, 19.2]
+    r: 0.7
+    fill: black
+    line: none
+  - kind: shape
+    points:
+    - [29.05, 34.0]
+    - [29.05, 19.0]
+    - [28.85, -2.2]
+    - [28.35, -2.2]
+    - [28.15, 19.0]
+    - [28.15, 34.0]
+    fill: hand
+    line: [hand_dark, 0.35]
+  - kind: shape
+    points:
+    - [25.6, 33.3]
+    - [28.6, 33.8]
+    - [31.6, 33.3]
+    - [31.6, 34.3]
+    - [28.6, 34.9]
+    - [25.6, 34.3]
+    fill: hand
+    line: [hand_dark, 0.35]
+  - kind: shape
+    centre: [28.6, 19]
+    r: 2.2
+    fill: hand
+    line: [hand_dark, 0.5]
+  - kind: shape
+    centre: [28.6, 19]
+    r: 0.8
+    fill: black
+    line: none
+  - kind: shape
+    points:
+    - [0.46, -8.66]
+    - [-22.86, -24.86]
+    - [-21.49, -26.83]
+    - [-30.42, -29.42]
+    - [-30.53, -29.26]
+    - [-25.04, -21.75]
+    - [-23.67, -23.72]
+    - [-0.46, -7.34]
+    fill: hand
+    line: [hand_dark, 0.35]
+  - kind: shape
+    points:
+    - [0.35, -7.34]
+    - [43.05, -30.11]
+    - [42.73, -30.73]
+    - [-0.35, -8.66]
+    fill: hand
+    line: [hand_dark, 0.35]
+  - kind: shape
+    centre: [0, -8]
+    r: 4
+    fill: hand
+    line: [hand_dark, 0.6]
+  - kind: shape
+    centre: [0, -8]
+    r: 2.9
+    fill: light
+    line: none
+  - kind: shape
+    centre: [0, -8]
+    r: 1.8
+    fill: steel
+    line: [hand_dark, 0.5]
+heights:
+  from: phillips.com lot CH080322/30 photo 2 (number 24, angled crown side), the tilt of the straightened back photo, and 12.4 mm in total
+  ring:
+    r: 73
+    profile:
+    - [-2.4, 21]
+    - [-0.6, 22.4]
+    - [0, 25]
+    - [-0.8, 28]
+    - [-3, 30]
+    - [-3.2, 31]
+    - [-3, 34]
+    - [-4.4, 37]
+    - [-6.6, 38.6]
+    - [-9.2, 39]
+    teeth: none
+    fill: gold
+    cap: light
+    face:
+    - [60.4, 31]
+    - [63.8, 38.8]
+    - [67.6, 38]
+    - [69.8, 31]
+    - [73, 25]
+  dial: 31
+  glass:
+    r: 64
+    profile:
+    - [0, 38.8]
+    - [-2, 40.6]
+    - [-14, 43]
+    - [-36, 44.6]
+    - [-50, 45]
+back:
+  from: phillips.com lot NY080223/14 photo 3 (number 16, same model, back straightened with one warp)
+  strap: {fold: 5, stitching: none}
+  items:
+  - kind: shape
+    r: 70
+    fill: light
+    line: [ink, 1.4]
+  - kind: shape
+    r: 67.4
+    fill: gold
+    line: [deep, 0.8]
+  - kind: line
+    through:
+    - [0.0, -62.8]
+    - [3.48, -66.31]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [2.82, -62.74]
+    - [6.45, -66.09]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [5.63, -62.55]
+    - [9.41, -65.73]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [8.43, -62.23]
+    - [12.35, -65.24]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [11.21, -61.79]
+    - [15.26, -64.62]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [13.97, -61.23]
+    - [18.15, -63.87]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [16.71, -60.54]
+    - [21.0, -62.99]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [19.41, -59.73]
+    - [23.8, -61.99]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [22.07, -58.8]
+    - [26.56, -60.86]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [24.68, -57.75]
+    - [29.26, -59.61]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [27.25, -56.58]
+    - [31.91, -58.23]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [29.76, -55.3]
+    - [34.49, -56.74]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [32.21, -53.91]
+    - [37.0, -55.14]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [34.6, -52.41]
+    - [39.43, -53.42]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [36.91, -50.81]
+    - [41.79, -51.6]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [39.16, -49.1]
+    - [44.06, -49.67]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [41.32, -47.29]
+    - [46.25, -47.65]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [43.4, -45.39]
+    - [48.34, -45.52]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [45.39, -43.4]
+    - [50.33, -43.31]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [47.29, -41.32]
+    - [52.22, -41.01]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [49.1, -39.16]
+    - [54.01, -38.62]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [50.81, -36.91]
+    - [55.69, -36.16]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [52.41, -34.6]
+    - [57.26, -33.63]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [53.91, -32.21]
+    - [58.71, -31.02]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [55.3, -29.76]
+    - [60.04, -28.36]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [56.58, -27.25]
+    - [61.25, -25.63]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [57.75, -24.68]
+    - [62.34, -22.86]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [58.8, -22.07]
+    - [63.3, -20.04]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [59.73, -19.41]
+    - [64.14, -17.18]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [60.54, -16.71]
+    - [64.84, -14.29]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [61.23, -13.97]
+    - [65.42, -11.36]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [61.79, -11.21]
+    - [65.86, -8.42]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.23, -8.43]
+    - [66.18, -5.45]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.55, -5.63]
+    - [66.35, -2.48]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.74, -2.82]
+    - [66.4, 0.5]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.8, -0.0]
+    - [66.31, 3.48]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.74, 2.82]
+    - [66.09, 6.45]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.55, 5.63]
+    - [65.73, 9.41]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [62.23, 8.43]
+    - [65.24, 12.35]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [61.79, 11.21]
+    - [64.62, 15.26]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [61.23, 13.97]
+    - [63.87, 18.15]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [60.54, 16.71]
+    - [62.99, 21.0]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [59.73, 19.41]
+    - [61.99, 23.8]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [58.8, 22.07]
+    - [60.86, 26.56]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [57.75, 24.68]
+    - [59.61, 29.26]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [56.58, 27.25]
+    - [58.23, 31.91]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [55.3, 29.76]
+    - [56.74, 34.49]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [53.91, 32.21]
+    - [55.14, 37.0]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [52.41, 34.6]
+    - [53.42, 39.43]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [50.81, 36.91]
+    - [51.6, 41.79]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [49.1, 39.16]
+    - [49.67, 44.06]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [47.29, 41.32]
+    - [47.65, 46.25]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [45.39, 43.4]
+    - [45.52, 48.34]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [43.4, 45.39]
+    - [43.31, 50.33]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [41.32, 47.29]
+    - [41.01, 52.22]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [39.16, 49.1]
+    - [38.62, 54.01]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [36.91, 50.81]
+    - [36.16, 55.69]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [34.6, 52.41]
+    - [33.63, 57.26]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [32.21, 53.91]
+    - [31.02, 58.71]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [29.76, 55.3]
+    - [28.36, 60.04]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [27.25, 56.58]
+    - [25.63, 61.25]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [24.68, 57.75]
+    - [22.86, 62.34]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [22.07, 58.8]
+    - [20.04, 63.3]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [19.41, 59.73]
+    - [17.18, 64.14]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [16.71, 60.54]
+    - [14.29, 64.84]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [13.97, 61.23]
+    - [11.36, 65.42]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [11.21, 61.79]
+    - [8.42, 65.86]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [8.43, 62.23]
+    - [5.45, 66.18]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [5.63, 62.55]
+    - [2.48, 66.35]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [2.82, 62.74]
+    - [-0.5, 66.4]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [0.0, 62.8]
+    - [-3.48, 66.31]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-2.82, 62.74]
+    - [-6.45, 66.09]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-5.63, 62.55]
+    - [-9.41, 65.73]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-8.43, 62.23]
+    - [-12.35, 65.24]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-11.21, 61.79]
+    - [-15.26, 64.62]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-13.97, 61.23]
+    - [-18.15, 63.87]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-16.71, 60.54]
+    - [-21.0, 62.99]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-19.41, 59.73]
+    - [-23.8, 61.99]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-22.07, 58.8]
+    - [-26.56, 60.86]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-24.68, 57.75]
+    - [-29.26, 59.61]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-27.25, 56.58]
+    - [-31.91, 58.23]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-29.76, 55.3]
+    - [-34.49, 56.74]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-32.21, 53.91]
+    - [-37.0, 55.14]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-34.6, 52.41]
+    - [-39.43, 53.42]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-36.91, 50.81]
+    - [-41.79, 51.6]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-39.16, 49.1]
+    - [-44.06, 49.67]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-41.32, 47.29]
+    - [-46.25, 47.65]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-43.4, 45.39]
+    - [-48.34, 45.52]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-45.39, 43.4]
+    - [-50.33, 43.31]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-47.29, 41.32]
+    - [-52.22, 41.01]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-49.1, 39.16]
+    - [-54.01, 38.62]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-50.81, 36.91]
+    - [-55.69, 36.16]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-52.41, 34.6]
+    - [-57.26, 33.63]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-53.91, 32.21]
+    - [-58.71, 31.02]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-55.3, 29.76]
+    - [-60.04, 28.36]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-56.58, 27.25]
+    - [-61.25, 25.63]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-57.75, 24.68]
+    - [-62.34, 22.86]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-58.8, 22.07]
+    - [-63.3, 20.04]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-59.73, 19.41]
+    - [-64.14, 17.18]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-60.54, 16.71]
+    - [-64.84, 14.29]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-61.23, 13.97]
+    - [-65.42, 11.36]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-61.79, 11.21]
+    - [-65.86, 8.42]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.23, 8.43]
+    - [-66.18, 5.45]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.55, 5.63]
+    - [-66.35, 2.48]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.74, 2.82]
+    - [-66.4, -0.5]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.8, 0.0]
+    - [-66.31, -3.48]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.74, -2.82]
+    - [-66.09, -6.45]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.55, -5.63]
+    - [-65.73, -9.41]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-62.23, -8.43]
+    - [-65.24, -12.35]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-61.79, -11.21]
+    - [-64.62, -15.26]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-61.23, -13.97]
+    - [-63.87, -18.15]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-60.54, -16.71]
+    - [-62.99, -21.0]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-59.73, -19.41]
+    - [-61.99, -23.8]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-58.8, -22.07]
+    - [-60.86, -26.56]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-57.75, -24.68]
+    - [-59.61, -29.26]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-56.58, -27.25]
+    - [-58.23, -31.91]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-55.3, -29.76]
+    - [-56.74, -34.49]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-53.91, -32.21]
+    - [-55.14, -37.0]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-52.41, -34.6]
+    - [-53.42, -39.43]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-50.81, -36.91]
+    - [-51.6, -41.79]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-49.1, -39.16]
+    - [-49.67, -44.06]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-47.29, -41.32]
+    - [-47.65, -46.25]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-45.39, -43.4]
+    - [-45.52, -48.34]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-43.4, -45.39]
+    - [-43.31, -50.33]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-41.32, -47.29]
+    - [-41.01, -52.22]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-39.16, -49.1]
+    - [-38.62, -54.01]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-36.91, -50.81]
+    - [-36.16, -55.69]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-34.6, -52.41]
+    - [-33.63, -57.26]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-32.21, -53.91]
+    - [-31.02, -58.71]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-29.76, -55.3]
+    - [-28.36, -60.04]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-27.25, -56.58]
+    - [-25.63, -61.25]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-24.68, -57.75]
+    - [-22.86, -62.34]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-22.07, -58.8]
+    - [-20.04, -63.3]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-19.41, -59.73]
+    - [-17.18, -64.14]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-16.71, -60.54]
+    - [-14.29, -64.84]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-13.97, -61.23]
+    - [-11.36, -65.42]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-11.21, -61.79]
+    - [-8.42, -65.86]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-8.43, -62.23]
+    - [-5.45, -66.18]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-5.63, -62.55]
+    - [-2.48, -66.35]
+    colour: deep
+    width: 0.55
+  - kind: line
+    through:
+    - [-2.82, -62.74]
+    - [0.5, -66.4]
+    colour: deep
+    width: 0.55
+  - kind: shape
+    r: 62.8
+    fill: bright
+    line: [deep, 0.7]
+  - kind: shape
+    r: 61.6
+    fill: mv
+    line: [ink, 0.9]
+  - kind: shape
+    points:
+    - [-51.64, 32.28]
+    - [-33.31, 16.47]
+    - [-10.56, -12.55]
+    - [4.77, -28.24]
+    - [8.29, -39.4]
+    - [18.24, -40.83]
+    - [27.96, -47.26]
+    - [35.31, -39.58]
+    - [30.75, -29.37]
+    - [16.85, -26.76]
+    - [11.47, -12.51]
+    - [-1.82, 4.08]
+    - [-17.28, 16.77]
+    - [-27.06, 22.2]
+    - [-42.43, 36.89]
+    fill: rec
+    line: [mline, 0.6]
+  - kind: wheel
+    centre: [18.24, -40.83]
+    r: 12.4
+    fill: grey
+    line: [black, 0.8]
+    teeth: 36
+    hub: 8
+  - kind: shape
+    points:
+    - [-2.91, 25.15]
+    - [14.3, 29.4]
+    - [15.6, 13.33]
+    - [4.52, 11.81]
+    fill: rec2
+    line: [mline, 0.6]
+  - kind: wheel
+    centre: [4.38, -5.2]
+    r: 20.4
+    fill: mv2
+    line: [mline, 0.8]
+    teeth: 72
+    hub: 16.4
+  - kind: shape
+    centre: [4.38, -5.2]
+    r: 16.4
+    fill: rec2
+    line: [mline, 0.6]
+  - kind: line
+    through:
+    - [4.38, -5.2]
+    - [10.19, -21.17]
+    colour: mv2
+    width: 2.6
+  - kind: line
+    through:
+    - [4.38, -5.2]
+    - [15.31, 7.82]
+    colour: mv2
+    width: 2.6
+  - kind: line
+    through:
+    - [4.38, -5.2]
+    - [-12.36, -2.25]
+    colour: mv2
+    width: 2.6
+  - kind: shape
+    points:
+    - [-53.44, 30.24]
+    - [-56.25, 24.61]
+    - [-58.48, 18.72]
+    - [-60.09, 12.63]
+    - [-61.07, 6.42]
+    - [-61.4, 0.14]
+    - [-61.09, -6.15]
+    - [-60.14, -12.37]
+    - [-58.56, -18.46]
+    - [-56.36, -24.36]
+    - [-53.57, -30.0]
+    - [-50.22, -35.32]
+    - [-46.34, -40.28]
+    - [-41.97, -44.81]
+    - [-37.17, -48.88]
+    - [-31.97, -52.43]
+    - [-26.43, -55.42]
+    - [-20.62, -57.84]
+    - [-14.6, -59.64]
+    - [-8.41, -60.82]
+    - [-2.14, -61.37]
+    - [4.15, -61.26]
+    - [10.4, -60.51]
+    - [16.54, -59.13]
+    - [22.5, -57.13]
+    - [24.88, -49.13]
+    - [20.93, -47.96]
+    - [23.59, -42.07]
+    - [21.81, -36.99]
+    - [17.5, -34.8]
+    - [12.46, -35.58]
+    - [9.33, -38.44]
+    - [7.38, -37.36]
+    - [3.86, -26.19]
+    - [0.17, -19.03]
+    - [-12.47, -10.47]
+    - [-20.02, -0.13]
+    - [-32.4, 14.43]
+    - [-33.27, 17.47]
+    fill: mv2
+    line: [mline, 0.9]
+  - kind: shape
+    points:
+    - [-47.38, 39.05]
+    - [-43.79, 43.03]
+    - [-39.87, 46.69]
+    - [-35.65, 49.98]
+    - [-31.16, 52.9]
+    - [-26.44, 55.42]
+    - [-21.5, 57.51]
+    - [-16.41, 59.16]
+    - [-11.19, 60.38]
+    - [-5.89, 61.12]
+    - [-0.53, 61.4]
+    - [-1.72, 43.12]
+    - [0.73, 39.61]
+    - [6.64, 37.35]
+    - [13.56, 35.44]
+    - [14.3, 29.4]
+    - [-2.92, 24.75]
+    - [-19.37, 14.86]
+    - [-28.1, 21.25]
+    - [-36.66, 31.63]
+    fill: mv2
+    line: [mline, 0.9]
+  - kind: shape
+    points:
+    - [-0.17, 42.05]
+    - [15.6, 36.35]
+    - [22.72, 39.05]
+    - [21.99, 45.08]
+    - [16.17, 49.34]
+    - [8.18, 49.69]
+    - [2.05, 46.96]
+    fill: rec2
+    line: [mline, 0.8]
+  - kind: wheel
+    centre: [11.82, 41.52]
+    r: 8
+    fill: mv
+    line: [mline, 0.6]
+    teeth: 28
+    hub: 5.6
+  - kind: shape
+    points:
+    - [-28.97, 24.29]
+    - [-19.41, 13.86]
+    - [-4.08, 21.2]
+    - [-9.33, 38.44]
+    - [-19.58, 32.89]
+    fill: mv
+    line: [mline, 0.9]
+  - kind: shape
+    points:
+    - [-19.37, 14.86]
+    - [-5.52, -11.77]
+    - [0.43, -13.03]
+    - [4.96, -10.23]
+    - [4.73, -6.21]
+    - [-5.08, 21.24]
+    fill: mv2
+    line: [mline, 0.9]
+  - kind: shape
+    points:
+    - [34.0, -46.53]
+    - [42.21, -41.88]
+    - [50.9, -26.25]
+    - [44.08, -21.94]
+    - [38.48, -35.71]
+    - [33.35, -38.49]
+    fill: mv2
+    line: [mline, 0.8]
+  - kind: line
+    through:
+    - [25.01, -46.13]
+    - [36.13, -43.62]
+    colour: grey
+    width: 1.8
+  - kind: line
+    through:
+    - [14.72, -29.67]
+    - [30.05, -22.33]
+    - [35.31, -39.58]
+    colour: grey
+    width: 2
+  - kind: line
+    through:
+    - [30.05, -22.33]
+    - [32.4, -14.43]
+    - [24.67, -8.08]
+    colour: grey
+    width: 1.6
+  - kind: line
+    through:
+    - [33.49, -12.47]
+    - [56.16, -20.47]
+    colour: grey
+    width: 1.2
+  - kind: shape
+    centre: [33.8, 17.54]
+    r: 22
+    fill: rec2
+    line: [mline, 0.7]
+  - kind: shape
+    centre: [33.8, 17.54]
+    r: 17
+    fill: mv
+    line: none
+  - kind: shape
+    points:
+    - [28.49, 24.38]
+    - [30.21, 28.61]
+    - [34.77, 28.53]
+    - [31.27, 31.47]
+    - [32.75, 35.79]
+    - [28.88, 33.37]
+    - [25.24, 36.11]
+    - [26.34, 31.68]
+    - [22.6, 29.06]
+    - [27.15, 28.74]
+    fill: black
+    line: none
+  - kind: line
+    through:
+    - [33.27, 16.96]
+    - [42.13, 2.16]
+    colour: grey
+    width: 1.9
+  - kind: line
+    through:
+    - [33.27, 16.96]
+    - [18.55, 12.2]
+    colour: grey
+    width: 1.9
+  - kind: line
+    through:
+    - [33.27, 16.96]
+    - [51.22, 26.79]
+    colour: grey
+    width: 1.9
+  - kind: line
+    through:
+    - [33.27, 16.96]
+    - [27.59, 35.83]
+    colour: grey
+    width: 1.9
+  - kind: shape
+    centre: [33.27, 16.96]
+    r: 21.4
+    fill: none
+    line: [ink, 2.2]
+  - kind: shape
+    centre: [33.27, 16.96]
+    r: 21.4
+    fill: none
+    line: [steel, 1.3]
+  - kind: shape
+    centre: [42.13, 2.16]
+    r: 1.9
+    fill: copper
+    line: [mline, 0.4]
+  - kind: shape
+    centre: [18.55, 12.2]
+    r: 1.9
+    fill: copper
+    line: [mline, 0.4]
+  - kind: shape
+    centre: [51.22, 26.79]
+    r: 1.9
+    fill: copper
+    line: [mline, 0.4]
+  - kind: shape
+    centre: [27.59, 35.83]
+    r: 1.9
+    fill: copper
+    line: [mline, 0.4]
+  - kind: shape
+    centre: [29.53, -22.81]
+    r: 1.9
+    fill: copper
+    line: [mline, 0.4]
+  - kind: shape
+    centre: [33.27, 16.96]
+    r: 7
+    fill: none
+    line: [grey, 0.4]
+  - kind: shape
+    centre: [33.27, 16.96]
+    r: 8.6
+    fill: none
+    line: [grey, 0.4]
+  - kind: shape
+    points:
+    - [36.53, 11.42]
+    - [48.95, -2.14]
+    - [56.66, -9.08]
+    - [60.32, -7.64]
+    - [61.07, 0.34]
+    - [55.08, 0.6]
+    - [38.69, 14.93]
+    fill: grey
+    line: [black, 0.7]
+  - kind: shape
+    centre: [33.27, 16.96]
+    r: 5.4
+    fill: grey
+    line: [black, 0.7]
+  - kind: shape
+    points:
+    - [37.54, 34.4]
+    - [44.49, 33.09]
+    - [45.79, 40.04]
+    - [36.8, 40.43]
+    fill: mv2
+    line: [mline, 0.6]
+  - kind: shape
+    centre: [12.85, 55.89]
+    width: 9.4
+    height: 7.4
+    corner: 3.6
+    fill: steel
+    line: [mline, 0.6]
+  - {kind: bar, x: 12.85, y: 55.89, width: 4, height: 1, fill: grey}
+  - kind: screws
+    size: 3.5
+    fill: blue
+    slot: ink
+    at:
+    - [-51.43, -20.28, 40]
+    - [-51.75, 18.27, 60]
+    - [-32.77, 40.47, 70]
+    - [-9.03, 52.14, 10]
+  - kind: screws
+    size: 2.6
+    fill: blue
+    slot: ink
+    at:
+    - [22.2, -53.32, 20]
+    - [-16.89, 25.76, 30]
+    - [44.73, -29.98, 140]
+    - [-47.01, 37.49, 0]
+    - [30.27, 51.33, 80]
+    - [56.47, -4.27, 100]
+    - [36.01, -23.59, 60]
+  - kind: jewels
+    r: 3.4
+    fill: ruby
+    rim: bright
+    at:
+    - [-18.42, -32.23]
+  - kind: jewels
+    r: 2.2
+    fill: ruby
+    rim: bright
+    at:
+    - [-1.15, -7.96]
+    - [17.71, -41.31]
+    - [33.27, 16.96]
+    - [37.7, -42.18]
+  - kind: jewels
+    r: 1.6
+    fill: ruby
+    rim: bright
+    at:
+    - [-8.37, 14.68]
+    - [8.7, 31.95]
+    - [41.15, 36.84]
+  - kind: shape
+    centre: [-55.02, -10.61]
+    r: 1.8
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [-43.34, -29.74]
+    r: 1.3
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [-45.71, -24.43]
+    r: 0.8
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [-40.05, -4.86]
+    r: 0.8
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [-40.34, 2.36]
+    r: 0.8
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [-58.23, 9.75]
+    r: 0.8
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [-37.52, 30.07]
+    r: 1.4
+    fill: steel
+    line: [black, 0.5]
+  - kind: shape
+    centre: [54.29, -17.38]
+    r: 1.9
+    fill: steel
+    line: [black, 0.5]
+  - {kind: text, text: CO-AXIAL ESCAPEMENT, x: -15.66, y: -14.73, turn: -50, width: 74, height: 3.6, style: serif, weight: normal, fill: eng}
+  - {kind: around, r: 47.5, a0: -47, a1: -1, height: 2.6, fill: eng}
+  - {kind: bar, x: -50.91, y: 3.22, turn: -90, width: 17, height: 2.4, fill: eng}

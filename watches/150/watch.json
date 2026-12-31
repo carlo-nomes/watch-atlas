@@ -1,6 +1,5 @@
 {
  "id": 150,
- "status": "page",
  "slug": "de-bethune-db28",
  "brand": "De Bethune",
  "model": "DB28",
@@ -36,80 +35,122 @@
   {
    "name": "Case",
    "text": "Round, drum-shaped case of mirror-polished titanium, about 43 mm wide.",
-   "at": null
+   "at": [
+    143.5,
+    82
+   ]
   },
   {
    "name": "Lugs",
    "text": "None of the usual kind. Arms that swing hold the strap.",
-   "at": null
+   "at": [
+    28.6,
+    89
+   ]
   },
   {
    "name": "Arms",
    "of": "Lugs",
    "text": "Four long, curved titanium arms take the place of lugs. Each has a long slot cut out, so you can see through it. They run from the pivots to the corners of the strap.",
-   "at": null
+   "at": [
+    157.6,
+    66
+   ]
   },
   {
    "name": "Pivots",
    "of": "Lugs",
    "text": "A round polished cap at 3 and one at 9. The upper and the lower arm meet there and can swing.",
-   "at": null
+   "at": [
+    20.6,
+    140
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "At 12, between the strap and the case. A short cylinder with cut-out sides and a ribbed top.",
-   "at": null
+   "at": [
+    94,
+    60.5
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, smooth, rounded titanium ring. At 6 its inner edge dips down in a flat, angular step to make room for the moon.",
-   "at": null
+   "at": [
+    44.6,
+    97
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire.",
-   "at": null
+   "at": [
+    41,
+    183
+   ]
   },
   {
    "name": "Dial",
    "text": "There is no closed dial. A tall dark triangle stands in the middle of a grey striped movement.",
-   "at": null
+   "at": [
+    70,
+    182
+   ]
   },
   {
    "name": "Middle plate",
    "of": "Dial",
    "text": "A tall black-looking triangle with slightly curved sides and a narrow top just below 12. It is polished like a mirror and widens towards the balance wheel.",
-   "at": null
+   "at": [
+    100,
+    112
+   ]
   },
   {
    "name": "Striped plate",
    "of": "Dial",
    "text": "Dark grey metal with broad vertical stripes fills the rest of the dial. Its two curved edges sweep down from the top. Part of a toothed wheel shows at 10 and at 2, with a few red stones.",
-   "at": null
+   "at": [
+    116,
+    111
+   ]
   },
   {
    "name": "Balance wheel",
    "of": "Dial",
    "text": "A wheel with thin blue spokes and small weights below the centre. A straight steel bar crosses it from left to right.",
-   "at": null
+   "at": [
+    112,
+    182
+   ]
   },
   {
    "name": "Balance supports",
    "of": "Dial",
    "text": "A thin triangular steel arm at each end of the bar, screwed to the lower corners of the black plate. Each holds a red stone.",
-   "at": null
+   "at": [
+    129.5,
+    160.4
+   ]
   },
   {
    "name": "Moon phase",
    "text": "A ball at 6 in a round polished cup, one half blue and one half silver-coloured. It turns to show the phase.",
-   "at": null,
+   "at": [
+    99,
+    198.4
+   ],
    "of": "Dial"
   },
   {
    "name": "Running pointer",
    "of": "Dial",
    "text": "A tiny pointer at the inner edge of the minute ring between 2 and 3.",
-   "at": null
+   "at": [
+    147.2,
+    131.6
+   ]
   },
   {
    "name": "Lettering",
@@ -119,34 +160,52 @@
   {
    "name": "Minute track",
    "text": "A narrow, matt silver ring inside the hour ring, split by sixty thin black lines. It stops at the moon.",
-   "at": null
+   "at": [
+    125.3,
+    96.3
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Eleven small polished steel half balls, sunk into the ring at every hour except 6.",
-   "at": null
+   "at": [
+    128.6,
+    90.4
+   ]
   },
   {
    "name": "Hour ring",
    "of": "Hour markers",
    "text": "A polished silver-coloured ring with a groove along its middle. It carries the hour balls.",
-   "at": null
+   "at": [
+    82,
+    81.3
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Silver-coloured, made of two thin bars that run together into a small ring and a sharp point. It ends well inside the minute ring.",
-   "at": null
+   "at": [
+    88,
+    131.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Made in the same way. It reaches the minute ring.",
-   "at": null
+   "at": [
+    120,
+    127
+   ]
   },
   {
    "name": "Centre",
    "of": "Minute hand",
    "text": "A round polished hub with a short, wide tail below it.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Seconds hand",
@@ -166,12 +225,18 @@
   {
    "name": "Band",
    "text": "Black alligator with large squares and black stitches.",
-   "at": null
+   "at": [
+    100,
+    34
+   ]
   },
   {
    "name": "Join",
    "text": "The strap hangs between the tips of the arms, well away from the case. An open gap stays between strap and case, with the crown in the upper one.",
-   "at": null
+   "at": [
+    72,
+    64.4
+   ]
   }
  ],
  "views": {
@@ -179,7 +244,7 @@
   "side": "The case is a low, polished drum. The long arms arch over it in one bow, from strap to strap, with a slot in each half. A large round pivot with a small shaped screw sits in the middle, where a crown would normally be. The crown sits at the end, on the 12 side.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -323,17 +388,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Phillips' photo of a DB28TIS8C3PN with number 35 (closed) and the maker's photo of a DB28TIS8 (open). Side after the maker's photo of the arms of a DB28TIS8 and angled photos.",
+  "front": "Drawn on 31 December 2026 from the straight prize photo of this reference and laid over it. The outline of the arms is averaged with a straight photo of the sister version without a strap.",
+  "views": "Back from the Phillips photo of a closed back, straightened with one warp. The curve of the arms and the pivots follow the maker's profile photo, the thickness the listed 9.3 mm.",
   "facts": "Sizes from the maker and GPHG, prize and lug patent from the maker's document, start in 2010 from three Phillips lots, crown that screws down and closed back from WorldTempus. Front and back compared with the photos.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The maker and GPHG describe the hour ring of this reference as blue. Their own photos show a silver-coloured one, and the page follows the photos.",
    "Sources disagree on the thickness: 9.3 or 11.3 mm.",
    "The middle plate is polished steel. It looks black in the maker's photos and silver in daylight.",
    "The side photo by the maker shows the case on black with a mirrored copy, so the wall is hard to see.",
-   "WorldTempus described a closed back in 2011. The maker's page also shows an open one, and it is not clear since when."
+   "WorldTempus described a closed back in 2011. The maker's page also shows an open one, and it is not clear since when.",
+   "The camera looks slightly from below in the front photo, so the lower arms look about a fifth longer than the upper ones. The drawing gives both the same length.",
+   "The layers of the case wall in the side view are estimates: the maker's profile photo shows the arms, but leaves the wall dark.",
+   "The number on the back differs from watch to watch and is drawn as a bar, like the name and the model.",
+   "The small wheels and springs behind the balance wheel are drawn simpler than they are."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

@@ -1,6 +1,5 @@
 {
  "id": 154,
- "status": "page",
  "slug": "philippe-dufour-duality",
  "brand": "Philippe Dufour",
  "model": "Duality",
@@ -36,68 +35,107 @@
   {
    "name": "Case",
    "text": "Small round case of 18 carat pink gold, 34 mm wide, polished all over. The middle part shows as a second, slightly lower band beside the crown.",
-   "at": null
+   "at": [
+    27.2,
+    143
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long, fairly straight lugs with flat tops and sharp edges. They stand apart from the ring and get a little narrower towards their blunt ends.",
-   "at": null
+   "at": [
+    145.6,
+    65
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A pink gold crown with coarse ribs and a smooth domed end, at 3. No pushers.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth, rounded, polished ring. It is wide for such a small watch.",
-   "at": null
+   "at": [
+    151.4,
+    92
+   ]
   },
   {
    "name": "Glass",
    "text": "A clear round glass inside the ring.",
-   "at": null
+   "at": [
+    144,
+    97
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver-coloured, with very fine brushing that spreads from the centre.",
-   "at": null
+   "at": [
+    122,
+    163
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in small black capitals, across the upper part of the railway circle. SWISS in tiny capitals under the 6.",
-   "at": null
+   "at": [
+    93,
+    119.2
+   ]
   },
   {
    "name": "Minute track",
    "text": "A thin black railway circle at about two thirds of the dial radius, with small open blocks and a black block every five minutes. The seconds dial breaks it at the lower left.",
-   "at": null
+   "at": [
+    131.6,
+    158.5
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Slim pink gold wedges at 1, 2, 4, 5, 10 and 11, wide at the outside and pointed towards the centre. There is none at 7 and 8, where the seconds dial lies.",
-   "at": null
+   "at": [
+    127.6,
+    92.2
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
-   "text": "Four applied pink gold numerals, 12, 3, 6 and 9, upright, in a plain rounded style with flat tops.",
-   "at": null
+   "text": "Four applied pink gold numerals, 12, 3, 6 and 9, upright, in a plain rounded style. The 1 of the 12 is a straight bar without a foot.",
+   "at": [
+    51,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A pink gold dagger, wide near the centre, with a fold along the middle and a short pointed tail. It reaches the railway circle.",
-   "at": null
+   "at": [
+    84,
+    129
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, slimmer and longer. It ends between the railway circle and the edge, level with the wedges.",
-   "at": null
+   "at": [
+    125,
+    121.8
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "None from the centre. A small pink gold leaf-shaped hand with a round centre and a short round tail runs in the small dial.",
-   "at": null
+   "at": [
+    80,
+    166.6
+   ]
   },
   {
    "name": "Date",
@@ -107,17 +145,26 @@
   {
    "name": "Small dials",
    "text": "One, for the seconds. It is a slightly sunken circle at the lower left, with its centre halfway between 7 and 8, about a third as wide as the dial. Fine rings are cut into it, and short black strokes run around it, longer every five seconds. No numbers.",
-   "at": null
+   "at": [
+    71.6,
+    179
+   ]
   },
   {
    "name": "Band",
    "text": "Tan nubuck leather with brown stitching. The stitch line makes a square corner close to the case.",
-   "at": null
+   "at": [
+    100,
+    46
+   ]
   },
   {
    "name": "Join",
    "text": "The strap end is straight, so a narrow gap stays open between strap and case.",
-   "at": null
+   "at": [
+    66.5,
+    72.3
+   ]
   }
  ],
  "views": {
@@ -125,7 +172,7 @@
   "side": "A classic, fairly thin case in three layers: a rounded ring, a middle band and a rounded back. The lugs start at the middle band and curve down gently. The crown is as high as the middle band.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -223,17 +270,20 @@
   }
  ],
  "review": {
-  "views": "Back after three sharp Phillips photos of number 8, all tilted or close up. Side after angled photos of the same watch. No straight side photo was found.",
+  "views": "Back from a tilted Phillips photo of number 8, straightened with one warp. Heights from the shift of the layers in the tilted photos.",
   "facts": "Size, movement, number made and history from Phillips. Dial and first auction from Christie's. Size, year, number made and the claim to be first checked against Quill & Pad. The place of the seconds dial was measured on two photos.",
   "open": [
    "No perfectly straight front photo of the pink gold watch was found. The best ones are turned a few degrees. A platinum one was seen almost straight.",
    "No source gives the thickness.",
    "Sources disagree on the width of number 00: 34 or 35.5 mm.",
    "Phillips places the seconds dial at 8. On the photos its centre lies halfway between 7 and 8.",
-   "Sources differ on why the series stopped at nine: no time or little demand."
+   "Sources differ on why the series stopped at nine: no time or little demand.",
+   "The heights in the side view, about 9 mm in total, are estimates: no source gives the thickness and no straight side photo was found.",
+   "The length of the lugs is an average. In the photos the pair closest to the camera looks up to 10 units longer.",
+   "The wheels between the two balance wheels are drawn simpler than they are."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Drawn on 31 December 2026 from two Phillips photos of number 8, each straightened on the railway circle, and laid over one of them. Lug length checked on a nearly straight photo of a platinum one.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

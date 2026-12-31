@@ -1,6 +1,5 @@
 {
  "id": 132,
- "status": "page",
  "slug": "girard-perregaux-tourbillon-with-three-gold-bridges",
  "brand": "Girard-Perregaux",
  "model": "Tourbillon with Three Gold Bridges",
@@ -36,105 +35,162 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat yellow gold, 39 mm wide, polished. The wall is thick and bulges outwards under the ring.",
-   "at": null
+   "at": [
+    27.2,
+    146
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four broad gold lugs with flat tops and square ends. They widen towards the case and run into it with a soft curve. A slotted screw sits in the outer side of each lug.",
-   "at": null
+   "at": [
+    144.6,
+    65
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A gold crown at 3 with fine ridges and a smooth domed end. No pushers.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth, rounded gold ring, polished, without marks. It is about as wide as the numeral ring inside it.",
-   "at": null
+   "at": [
+    148,
+    95
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear. Its material is not known.",
-   "at": null
+   "at": [
+    143.6,
+    183.8
+   ]
   },
   {
    "name": "Dial",
    "text": "There is no closed dial. Three pink gold bridges lie across the movement, one above the other.",
-   "at": null
+   "at": [
+    53.5,
+    156
+   ]
   },
   {
    "name": "Plate",
    "of": "Dial",
    "text": "The flat base behind the bridges. It is silver-coloured and covered with a fine engraved pattern of tiny grains in waves.",
-   "at": null
+   "at": [
+    126,
+    95.5
+   ]
   },
   {
    "name": "Barrel wheel",
    "of": "Dial",
    "text": "A silver-coloured toothed disc under the top bridge, about one third as wide as the case. It holds the mainspring.",
-   "at": null
+   "at": [
+    100,
+    95.5
+   ]
   },
   {
    "name": "Top bridge",
    "of": "Dial",
    "text": "A pink gold bar with a wide plate at each end. Each plate ends in an arrow point that faces outwards. A round eye in the middle holds a large ruby-coloured jewel.",
-   "at": null
+   "at": [
+    67,
+    107
+   ]
   },
   {
    "name": "Middle bridge",
    "of": "Dial",
    "text": "The same shape, but longer, so its points almost touch the numeral ring. The hands turn on its centre.",
-   "at": null
+   "at": [
+    68,
+    140
+   ]
   },
   {
    "name": "Bottom bridge",
    "of": "Dial",
    "text": "The same shape and length as the top one. The jewel in its round eye holds the tourbillon.",
-   "at": null
+   "at": [
+    66,
+    173
+   ]
   },
   {
    "name": "Tourbillon",
    "of": "Dial",
    "text": "A round opening under the bottom bridge. In it turns a cage with three curved steel arms with dark blue ends, and a gold-coloured balance wheel with small gold screws around its rim.",
-   "at": null
+   "at": [
+    97,
+    184
+   ]
   },
   {
    "name": "Bridge screws",
    "of": "Dial",
    "text": "Three slotted steel screws in each end plate, one large and two smaller, with small polished steel pins beside them.",
-   "at": null
+   "at": [
+    139.9,
+    140
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name and the number of the watch stand in gold on the barrel wheel.",
-   "at": null
+   "at": [
+    111.5,
+    99.2
+   ]
   },
   {
    "name": "Minute track",
    "text": "Four short black marks with serifs stand between each pair of hour numerals.",
-   "at": null
+   "at": [
+    122.3,
+    89.8
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Twelve small black Roman numerals with serifs. Their feet point to the centre, so VI stands upside down.",
-   "at": null
+   "at": [
+    100,
+    84.2
+   ]
   },
   {
    "name": "Numeral ring",
    "of": "Hour markers",
    "text": "A flat brushed gold ring at the edge of the opening. It carries everything you read the time from.",
-   "at": null
+   "at": [
+    43,
+    122
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Slim and blue, with a round swelling a little past the middle and then a needle tip. It ends well inside the numeral ring.",
-   "at": null
+   "at": [
+    84,
+    128.7
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A thin blue blade that is widest in the middle. Its tip reaches the inner edge of the numeral ring.",
-   "at": null
+   "at": [
+    127,
+    131.3
+   ]
   },
   {
    "name": "Seconds hand",
@@ -154,20 +210,26 @@
   {
    "name": "Band",
    "text": "Black crocodile leather with large square scales and black stitching along both edges.",
-   "at": null
+   "at": [
+    100,
+    38
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fits between the lugs with a straight end. A narrow curved gap shows between the strap and the case.",
-   "at": null
+   "at": [
+    67,
+    73.4
+   ]
   }
  ],
  "views": {
-  "back": "A flat polished gold back with a raised rim. Six slotted screws hold it. The emblem and the maker name stand at the top, then the number of the watch, and TOURBILLON SOUS TROIS PONTS D'OR in two curved lines at the bottom. The movement cannot be seen from this side. From behind, the crown is on the left.",
+  "back": "A flat polished gold back with a raised rim. Six slotted screws hold it. The emblem and the maker name stand at the top, then the number of the watch, and TOURBILLON SOUS TROIS PONTS D'OR in two straight lines below the middle. The movement cannot be seen from this side. From behind, the crown is on the left.",
   "side": "A thick rounded gold wall that bulges out below the ring. The lugs start at the height of the ring and bend down past the back. A slotted screw shows in the side of each lug. The crown stands on a short neck and ends in a dome.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -295,17 +357,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and crown side described from Phillips' photos of number 15, a yellow gold watch of about 1992 with the same case.",
+  "front": "Drawn on 31 December 2026 from the straight photo of number 25 at Antiquorum, the same version, and laid over it. Strap colour after the Sotheby's photo of number 26.",
+  "views": "Back from the Phillips photo of number 15, straightened on its six screws. Heights from two tilted photos of the same watch.",
   "facts": "Size, date and front from Sotheby's. Calibre from Phillips and Christie's. History from Sotheby's, Phillips, Watchonista, Monochrome and WorldTempus.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Auction houses name three different calibres for what looks like the same watch: GP9000, GP9910 and 9600S. The page follows Phillips and Christie's.",
    "The reference number is uncertain. 99000 and GP9910 are both used for this version.",
    "The twenty new pocket watches are dated to the late 1970s, the early 1980s or 1982, depending on the source.",
    "No straight side photo and no thickness were found.",
-   "The first pocket watch with three bridges is dated to 1867 by Phillips and Watchonista, and to 1860 by WorldTempus."
+   "The first pocket watch with three bridges is dated to 1867 by Phillips and Watchonista, and to 1860 by WorldTempus.",
+   "The heights in the side view, about 11 mm in total, are estimates: no source gives the thickness and no straight side photo was found.",
+   "The words on the back are drawn as plain bars, because they are the names of the maker and the model. The back in the photo belongs to number 15, so the number is a bar too.",
+   "The third arm of the tourbillon cage lies behind the bottom bridge in the photo. Its place is worked out from the other two.",
+   "The fine grains on the plate are drawn as plain waves."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

@@ -1,6 +1,5 @@
 {
  "id": 147,
- "status": "page",
  "slug": "george-daniels-anniversary",
  "brand": "George Daniels",
  "model": "Anniversary",
@@ -36,17 +35,26 @@
   {
    "name": "Case",
    "text": "Round polished case of 18 carat yellow gold, 40 mm wide and about 12 mm thick, with a plain curved wall.",
-   "at": null
+   "at": [
+    171,
+    157
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four short, straight gold lugs with square ends. They bend down slightly. From the front they are plain bars.",
-   "at": null
+   "at": [
+    140.4,
+    66
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A large, flat gold crown at 3 with straight ribs around it.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Date button",
@@ -57,54 +65,84 @@
   {
    "name": "Ring",
    "text": "A wide polished gold ring in two rounded steps, the upper one narrower. It has no marks.",
-   "at": null
+   "at": [
+    60,
+    81.5
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear. Its material is not known.",
-   "at": null
+   "at": [
+    151,
+    102
+   ]
   },
   {
    "name": "Dial",
    "text": "Solid silver, almost white. The outer zone has a pattern of tiny pyramids, the centre a woven pattern and the right small dial a coarser basket pattern.",
-   "at": null
+   "at": [
+    100,
+    157
+   ]
   },
   {
    "name": "Time ring",
    "of": "Dial",
    "text": "A brushed gold ring set above the middle of the dial. It carries the hour numerals and the minute track.",
-   "at": null
+   "at": [
+    63.3,
+    111.5
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small curved gold plate below VI with DANIELS in black capitals.",
-   "at": null
+   "at": [
+    100,
+    190.5
+   ]
   },
   {
    "name": "Minute track",
    "text": "On the time ring, outside the numerals: a ring of fine minute lines and then black dots, larger at each five minutes.",
-   "at": null
+   "at": [
+    118.5,
+    87
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Black Roman numerals on the time ring: XII, I, II, III, VI, IX, X and XI. All point outward from the centre, so VI is upside down. The small dials cover 4, 5, 7 and 8.",
-   "at": null
+   "at": [
+    100,
+    90.2
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A thin round gold rod with a solid arrow head. The tip touches the inner edge of the time ring.",
-   "at": null
+   "at": [
+    80,
+    118
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A very thin gold needle that reaches the minute lines.",
-   "at": null
+   "at": [
+    125,
+    119.5
+   ]
   },
   {
    "name": "Centre",
    "of": "Minute hand",
    "text": "A raised gold hub with a steel pin.",
-   "at": null
+   "at": [
+    100,
+    132
+   ]
   },
   {
    "name": "Seconds hand",
@@ -119,47 +157,71 @@
   {
    "name": "Small dials",
    "text": "Three: the power gauge at 12, the date at the lower left and the seconds at the lower right.",
-   "at": null
+   "at": [
+    136,
+    152
+   ]
   },
   {
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A half circle of gold hangs below XII, with its open side up. U stands at the left end and D at the right, with five black dots. A short gold hand turns from the middle of its straight top.",
-   "at": null
+   "at": [
+    107,
+    117
+   ]
   },
   {
    "name": "Date dial",
    "of": "Small dials",
    "text": "At the lower left, a silver disc with a brushed gold ring. Odd numbers from 1 to 31 fan out around it, with a black dot for each even day. 31 and 1 stand side by side at the top. The hand is a short gold needle.",
-   "at": null
+   "at": [
+    64,
+    150
+   ]
   },
   {
    "name": "Seconds dial",
    "of": "Small dials",
    "text": "At the lower right, the same size, with a narrow gold ring and sixty black dots, larger at each five seconds. It has no numbers.",
-   "at": null
+   "at": [
+    143,
+    170
+   ]
   },
   {
    "name": "Small seconds hand",
    "of": "Small dials",
    "text": "A thin gold needle with a longer tail. The tail ends in a small curved cross-bar.",
-   "at": null
+   "at": [
+    128.6,
+    147
+   ]
   },
   {
    "name": "Hidden arcs",
    "of": "Small dials",
    "text": "A thin gold arc with dots crosses each of the two lower dials. It continues the outer edge of the time ring.",
-   "at": null
+   "at": [
+    137,
+    164.5
+   ]
   },
   {
    "name": "Band",
    "text": "Black alligator with black stitches along the edges.",
-   "at": null
+   "at": [
+    100,
+    38
+   ]
   },
   {
    "name": "Join",
    "text": "The strap starts straight between the lugs, with a small gap to the case.",
-   "at": null
+   "at": [
+    66,
+    72.2
+   ]
   }
  ],
  "views": {
@@ -167,7 +229,7 @@
   "side": "Thick for a dress watch, about 30 percent of its width. The two rounded steps of the front ring sit on a plain curved wall. The rope-cut edge of the back shows below. Short square lugs bend down, and the large ribbed crown sits in the middle of the right side.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -303,17 +365,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Phillips' photos of number 16. Side after angled photos of numbers 16 and 24. The button at 9 shows in the photos and is explained by aBlogtoWatch.",
+  "front": "Drawn on 31 December 2026 from the straight photo of number 4 at A Collected Man and laid over it. The time ring sits 8 units above the middle of the case.",
+  "views": "Back from the Phillips photo of number 16, straightened with one warp. Heights from the tilt of that photo, an angled photo of number 24 and the listed 12.4 mm.",
   "facts": "Size, layout and numbers checked against Phillips, Sotheby's and SJX. Thickness and running time from aBlogtoWatch, start and price from SJX and aBlogtoWatch. Front, back and side compared with the photos.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "No straight side photo was found.",
    "Sources disagree on the thickness (12 or 12.4 mm) and on how many were made in other metals.",
    "The sources call the watch a work by Daniels, but they differ on how much of the design is by Roger Smith. Smith made the watches after 2011.",
    "The hallmark on the back can carry the initials of Daniels or of Smith, depending on the watch.",
-   "The strap differs from watch to watch: black or brown."
+   "The strap differs from watch to watch: black or brown.",
+   "The heights in the side view and the bend of the lugs are estimates, because every photo of the side is tilted.",
+   "The back is drawn after number 16, because no photo of the back of number 4 was found. The engraved number is therefore left as a plain bar.",
+   "The hallmarks in the case wall below the back cannot be seen in a straight view and are not drawn.",
+   "The size of the date button at 9 is an estimate. It is only visible in the left side view."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

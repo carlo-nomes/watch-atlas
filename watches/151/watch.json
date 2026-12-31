@@ -1,6 +1,5 @@
 {
  "id": 151,
- "status": "page",
  "slug": "greubel-forsey-double-tourbillon-30",
  "brand": "Greubel Forsey",
  "model": "Double Tourbillon 30°",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Round white gold case, 43.5 mm wide and 15.76 mm thick, with a polished front.",
-   "at": null
+   "at": [
+    27.2,
+    143
+   ]
   },
   {
    "name": "Case sides",
@@ -47,76 +49,118 @@
   {
    "name": "Lugs",
    "text": "Four wide lugs that slope down steeply. Their outer face is scooped out, so each ends in a broad rounded foot.",
-   "at": null
+   "at": [
+    144,
+    66
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "Wide, deeply ribbed white gold crown at 3. No pushers.",
-   "at": null
+   "at": [
+    180,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "Plain polished ring, domed, with a low step around the outside.",
-   "at": null
+   "at": [
+    148,
+    92
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear. Its material is not known.",
-   "at": null
+   "at": [
+    143.8,
+    184.4
+   ]
   },
   {
    "name": "Dial",
    "text": "Clean white, made of gold. The lower part is cut away in the shape of a wide bow, with a small bulge upwards in the middle.",
-   "at": null
+   "at": [
+    122,
+    146
+   ]
   },
   {
    "name": "Dial fasteners",
    "of": "Dial",
    "text": "Four round blue discs with two small holes each, at about 1, 4, 8 and 11 o'clock.",
-   "at": null
+   "at": [
+    65.1,
+    104.6
+   ]
   },
   {
    "name": "Double tourbillon",
    "of": "Dial",
    "text": "In the opening a large toothed silver ring holds a smaller, tilted golden cage with the balance wheel. Four thin curved blue pointers spread from its centre. A small copper-coloured plate with the watch number sits at the bottom of the opening.",
-   "at": null
+   "at": [
+    90.5,
+    181.6
+   ]
   },
   {
    "name": "Bridge",
    "of": "Dial",
    "text": "One straight, polished steel arm lies across the opening from side to side, thicker towards the middle. A slotted screw holds each end. Gold-coloured plate shows behind both ends.",
-   "at": null
+   "at": [
+    121,
+    173.2
+   ]
   },
   {
    "name": "Tourbillon scale",
    "of": "Dial",
    "text": "A pale grey arch above the opening, with 0, 15, 30, 45 and 60 in black. The outer cage takes four minutes per turn, so its blue pointers cross this scale.",
-   "at": null
+   "at": [
+    80.6,
+    157.4
+   ]
   },
   {
    "name": "Lettering",
    "text": "An applied round emblem of white gold sits under XII. Below it stands the maker name in black capitals, with a line under it that joins the long first and last letters.",
-   "at": null
+   "at": [
+    90,
+    115.8
+   ]
   },
   {
    "name": "Minute track",
    "text": "Black strokes near the edge, with upright black numerals at 5, 10, 20, 25, 35, 40, 50 and 55. They lean with the circle. Two black triangles stand side by side at 12 and one small triangle each at 3, 6 and 9.",
-   "at": null
+   "at": [
+    126.3,
+    87.8
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Tall applied white gold numerals XII, IIII and VIII, all upright. Slim bars at 1, 2, 3, 10 and 11, and a small dot at 9.",
-   "at": null
+   "at": [
+    104.6,
+    92
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Blue and hollow. A thin stem opens into a long pointed frame. It reaches a little over half way to the edge.",
-   "at": null
+   "at": [
+    73.6,
+    121.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape and longer, ending just inside the minute track. A round silver-coloured cap covers the centre.",
-   "at": null
+   "at": [
+    118,
+    118
+   ]
   },
   {
    "name": "Seconds hand",
@@ -131,29 +175,44 @@
   {
    "name": "Small dials",
    "text": "One round dial at 9 for the seconds, and a power gauge at 3.",
-   "at": null
+   "at": [
+    56,
+    146
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Round and pale grey, at 9, about a quarter as wide as the whole dial. It has 60, 15 and 45 in black, black strokes, a small hollow blue hand, and three lines of words: DOUBLE, TOURBILLON and 30°.",
-   "at": null
+   "at": [
+    74,
+    146
+   ]
   },
   {
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A pale grey fan with its point at the upper right, near 3. The curved scale on the left reads 72, 54, 36, 18 and 0 from top to bottom, with a red block at 0. A hollow blue hand turns from a pin at the upper right.",
-   "at": null
+   "at": [
+    134,
+    128.4
+   ]
   },
   {
    "name": "Band",
    "text": "Dark blue alligator strap with large scales and dark blue stitching.",
-   "at": null
+   "at": [
+    100,
+    38
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fills the space between the lugs and has a straight end.",
-   "at": null
+   "at": [
+    67.2,
+    71.2
+   ]
   }
  ],
  "views": {
@@ -161,7 +220,7 @@
   "side": "Very thick, more than a third of its width. A smooth domed ring sits on a sunken wall with raised, slanting waves. The lugs start high, bend down steeply and end in a rounded foot below the case. The crown is wide and deeply ribbed.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -280,15 +339,20 @@
   }
  ],
  "review": {
-  "views": "Back after a tilted Phillips photo of number 34 in pink gold, which has the same case and movement. Side after angled photos of the same watch. No straight side photo was found.",
+  "views": "Back from the Phillips photo of pink gold number 34, straightened on its six screws and drawn in white gold. Heights from two tilted photos of that watch and the listed 15.76 mm.",
   "facts": "Sizes, years and number made from the maker. Start in 2004 and the four years of work agree in Phillips and Sotheby's. Quill & Pad confirms the first watch and Renaud & Papi. Front, back and side compared with the photos.",
   "open": [
    "The maker calls the watch Double Tourbillon 30°. Auction houses and dealers add the name Vision.",
    "Back and sides are described from the pink gold version. The white gold one was seen only from the front.",
-   "Whether every year of production had exactly this dial was not checked."
+   "Whether every year of production had exactly this dial was not checked.",
+   "The heights in the side view and the bend of the lugs are estimates, because every photo of the side is tilted.",
+   "The back is drawn after a pink gold watch. The numbers on it differ from watch to watch and are bars or left out.",
+   "The number of waves in the long left case side is worked out from the spacing on the right side.",
+   "The inner cage is tilted by 30 degrees. In the front view this shows only as a second, slightly flattened ring.",
+   "The words DOUBLE and TOURBILLON on the small dial are drawn as bars, because they are also the name of the model."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Drawn on 31 December 2026 from the straight European Watch Company photo of the white gold version and laid over it.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
