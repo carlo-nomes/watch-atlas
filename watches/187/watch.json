@@ -1,6 +1,5 @@
 {
  "id": 187,
- "status": "page",
  "slug": "lemania-series-2-monopusher",
  "brand": "Lemania",
  "model": "Series 2 monopusher",
@@ -38,86 +37,134 @@
   {
    "name": "Case",
    "text": "Round brushed steel case of 38 mm, the same on both sides.",
-   "at": null
+   "at": [
+    29.5,
+    140
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long lugs with flat outer sides that curve out of the case and end in squared tips. Steel bars are fixed between them and cannot be taken out.",
-   "at": null
+   "at": [
+    52,
+    62
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A large flat steel crown at 3 with straight ribs.",
-   "at": null
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Button",
    "of": "Crown and buttons",
    "text": "One round pump button at 2, with a smooth cap on a thinner stem. It points away from the centre.",
-   "at": null
+   "at": [
+    170,
+    97
+   ]
   },
   {
    "name": "Ring",
    "text": "A narrow smooth steel ring with a fine groove between it and the glass.",
-   "at": null
+   "at": [
+    51.5,
+    91
+   ]
   },
   {
    "name": "Glass",
    "text": "Domed acrylic that rises above the ring.",
-   "at": null
+   "at": [
+    36,
+    140
+   ]
   },
   {
    "name": "Dial",
    "text": "Glossy black.",
-   "at": null
+   "at": [
+    79,
+    168
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small crown emblem and the maker name below 12. Under it stands a white T in a circle, a sign for the tritium paint.",
-   "at": null
+   "at": [
+    92,
+    113.6
+   ]
   },
   {
    "name": "Broad arrow",
    "of": "Lettering",
    "text": "A white arrow of three short strokes that points up, just below the centre. It marks British government property.",
-   "at": null
+   "at": [
+    100,
+    156
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine white lines at the edge of the dial, longer and thicker at the hours. No figures.",
-   "at": null
+   "at": [
+    141.6,
+    98.4
+   ]
   },
   {
    "name": "Hour markers",
    "text": "White and orange numerals, with orange dots and blocks outside them.",
-   "at": null
+   "at": [
+    78,
+    185
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
    "text": "Wide upright numerals 1, 2, 4, 5, 7, 8, 10 and 11 in white. The 12 and the 6 have the same shape, filled with paint that has aged to orange. The 4 is open at the top with a flat foot.",
-   "at": null
+   "at": [
+    122.6,
+    178.7
+   ]
   },
   {
    "name": "Hour dots",
    "of": "Hour markers",
    "text": "Orange dots outside the numerals, and square orange blocks at 12, 3, 6 and 9.",
-   "at": null
+   "at": [
+    146.6,
+    113.1
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A white syringe hand: a bar with a tan fill that ends in a thin needle.",
-   "at": null
+   "at": [
+    76,
+    124.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape. It reaches the minute track.",
-   "at": null
+   "at": [
+    128,
+    117
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin white needle from a large round hub, with a pointed tail.",
-   "at": null
+   "at": [
+    100,
+    98
+   ]
   },
   {
    "name": "Date",
@@ -127,29 +174,44 @@
   {
    "name": "Small dials",
    "text": "Two, at 3 and 9.",
-   "at": null
+   "at": [
+    62,
+    130
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Running seconds in a thin white circle with lines, figures 20, 40 and 60 and a thin white hand.",
-   "at": null
+   "at": [
+    58,
+    145
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Stopwatch minutes: the same circle with the figures 10, 20 and 30.",
-   "at": null
+   "at": [
+    142,
+    146
+   ]
   },
   {
    "name": "Band",
    "text": "A strap of ribbed khaki fabric in one piece, 20 mm wide.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap runs over the fixed bars and behind the case.",
-   "at": null
+   "at": [
+    100,
+    64
+   ]
   }
  ],
  "views": {
@@ -157,7 +219,7 @@
   "side": "About a third as thick as it is wide. A brushed wall, a narrow ring and a clearly domed glass on top, and a thick back below. The lugs bend down a little and show small round ends of the fixed bars. The crown sits in the middle of the right side and nearly fills the height of the wall.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -288,15 +350,17 @@
   }
  ],
  "review": {
-  "views": "Back after a photo of the drawn watch. Sides after two low photos of a similar watch of Bulang & Sons, which has a slightly different back.",
+  "views": "Back after a photo of the drawn watch, turned so that the crown is on the left. Heights after a low photo of the crown side of a similar watch and the total thickness of 13 mm.",
   "facts": "Calibre and width from Antiquorum, other sizes from Those Watch Guys (read from a stored copy; the site itself has closed), the series from Craft & Tailored and Gear Patrol. First orders and the HS mark checked with Mr Jones Watches, the shape of the third series with Phillips.",
   "open": [
    "Dealers do not use the word series in the same way. Craft & Tailored goes by the notches in the back: at the outer edge for the first series, further in for the second.",
    "The years of the second series are not certain. Dealers say 1950s or 1960s, Antiquorum about the 1970s. A watch of the third series was already made in 1964, so the 1970s look too late.",
-   "The auction photo shows a black leather strap. The fabric strap on the page follows another watch with the same dial."
+   "The auction photo shows a black leather strap. The fabric strap on the page follows another watch with the same dial.",
+   "The heights in the side views are estimates, because the only photo of the side was taken from above.",
+   "The view from behind leaves out the part of the strap that runs across the back, so that the engraving can be seen."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Measured on the straight auction photo of the drawn watch and laid over it. The fabric strap after a photo of another watch with the same dial.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

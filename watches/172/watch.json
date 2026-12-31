@@ -1,6 +1,5 @@
 {
  "id": 172,
- "status": "page",
  "slug": "enicar-sherpa-graph",
  "brand": "Enicar",
  "model": "Sherpa Graph",
@@ -38,74 +37,116 @@
   {
    "name": "Case",
    "text": "Round steel case of 40 mm, brushed and polished.",
-   "at": null
+   "at": [
+    48.5,
+    193
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long, straight lugs that get narrower. A sharp line splits each one into two flat faces, and the tip is cut at an angle.",
-   "at": null
+   "at": [
+    53,
+    65
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A ribbed steel crown at 3 with a ringed planet on its end.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Buttons",
    "of": "Crown and buttons",
    "text": "Two plain round steel buttons on thin stems at 2 and 4. They stand at an angle and point straight away from the middle of the dial.",
-   "at": null
+   "at": [
+    171.6,
+    99.5
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide smooth steel rim that slopes down to the outside. It has no scale.",
-   "at": null
+   "at": [
+    39.5,
+    105.5
+   ]
   },
   {
    "name": "Glass",
    "text": "Domed acrylic glass that covers the speed scale as well as the dial.",
-   "at": null
+   "at": [
+    34.8,
+    140
+   ]
   },
   {
    "name": "Dial",
    "text": "Glossy black.",
-   "at": null
+   "at": [
+    80,
+    165
+   ]
   },
   {
    "name": "Lettering",
    "text": "An emblem of a ringed planet below 12, then the maker name in white capitals, the word Sherpa in script and GRAPH in small capitals.",
-   "at": null
+   "at": [
+    93,
+    116.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine white strokes along the edge of the dial divide the seconds.",
-   "at": null
+   "at": [
+    113,
+    91.6
+   ]
   },
   {
    "name": "Speed scale",
    "of": "Minute track",
    "text": "A silver ring under the glass with black figures from 60 to 300 and black dots. 60 stands at 12. From there the figures rise anticlockwise, with 90 near 8, 120 at 6 and 300 just past 2. The word TACHYMETRE follows the curve between 12 and 2. The figures stand almost upright.",
-   "at": null
+   "at": [
+    58.8,
+    98
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Applied steel bars at 1, 2, 4, 5, 7, 8, 10 and 11, with a square of aged luminous paint at the inner end. At 12 a wide double bar with the paint at the outer end. At 3, 6 and 9 only a short luminous block.",
-   "at": null
+   "at": [
+    138.8,
+    162.4
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A thin rod that widens into a small upright box of luminous paint and ends in a short needle. It reaches the outer edge of the small dials.",
-   "at": null
+   "at": [
+    78.6,
+    125.2
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape and longer. Its needle touches the seconds strokes.",
-   "at": null
+   "at": [
+    130.4,
+    118
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin red needle with a round red hub and a short tail. It reaches the silver scale.",
-   "at": null
+   "at": [
+    100,
+    128
+   ]
   },
   {
    "name": "Date",
@@ -115,41 +156,62 @@
   {
    "name": "Small dials",
    "text": "Three, at 3, 6 and 9.",
-   "at": null
+   "at": [
+    84,
+    140
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Silver, with 60, 20 and 40 in black. It shows the running seconds.",
-   "at": null
+   "at": [
+    62,
+    150
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "The same size, with 30, 10 and 20 and thirty strokes. It counts minutes.",
-   "at": null
+   "at": [
+    140,
+    150
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "The same size, with 12, 3, 6 and 9 and twelve strokes. It counts hours.",
-   "at": null
+   "at": [
+    108,
+    176
+   ]
   },
   {
    "name": "Small hands",
    "of": "Small dials",
    "text": "Thin steel hands. The one at 3 has a small arrowhead. The other two are plain needles.",
-   "at": null
+   "at": [
+    128.8,
+    132
+   ]
   },
   {
    "name": "Band",
    "text": "Steel bracelet with five inner rows of small rounded grains between smooth flat outer links.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "A shaped steel end piece with five ridges fills the gap between the lugs.",
-   "at": null
+   "at": [
+    86,
+    62
+   ]
   }
  ],
  "views": {
@@ -157,7 +219,7 @@
   "side": "A thick, upright steel wall with a polished rim on top and a domed glass above it. The rim has a small notch where the crown sits. Buttons and crown stand clear of the wall. The lugs slope down with a long triangular facet, and the back forms a step below the wall.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -285,17 +347,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Antiquorum's photo of a reference 1308 of 1961 with a grey dial. Side after angled photos of the same watch and a low photo by Fratello. No straight side photo was found.",
+  "front": "Measured on the straight photo of the drawn watch at Sothebys and laid over it. Length of the lugs and place of the buttons also after a straight photo of another reference 1308 at Antiquorum.",
+  "views": "Back after a tilted photo of a reference 1308 of 1961, turned so that the crown is on the left. Heights after angled photos.",
   "facts": "Reference, size, movement and date from Sotheby's. First showing, numbers and marks from Fratello. Name, case and drivers checked against Analog Shift and Hairspring.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Thickness was not found in any source.",
    "Fratello says that early crowns had no emblem, but the crown of the drawn watch shows one. It may be a later crown.",
    "Sotheby's also describes a screwed back, while the case is known for its bayonet lock.",
    "The bracelet is described as right for the period. Most early watches are seen on straps.",
-   "Sotheby's does not say which early type the drawn watch is. Its hands and markers match a grey watch that Antiquorum calls Mark 1B."
+   "Sotheby's does not say which early type the drawn watch is. Its hands and markers match a grey watch that Antiquorum calls Mark 1B.",
+   "The heights in the side views are estimates, because no source gives the thickness and no straight photo of the side was found.",
+   "The small notch in the rim at the crown is not drawn.",
+   "The serial number and the brand words on the back are drawn as plain bars.",
+   "The back has about fourteen flat sides. Only half of the edge can be counted clearly on the photo."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

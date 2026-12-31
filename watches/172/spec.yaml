@@ -1,0 +1,158 @@
+# Enicar Sherpa Graph, reference 1308, early type of about 1960: steel, 40 mm = 146 units, black dial, silver speed scale under the glass, steel bracelet.
+watch: 172
+mm: 3.65
+colours: {steel: '#c4c5c6', light: '#d8d9da', bright: '#e8e9e9', mid: '#9b9d9f', dark: '#66686b', scale: '#d5d6d8', dial: '#17171c', small: '#cfc9bc', small2: '#e0dbcf', print: '#1f1f22', white: '#eceef0', cream: '#d9c7ae', red: '#b5202a', name: '#d8d6d0', band: '#c9c8c5', polish: '#dbdad7', gap: '#2c2d30', wall: '#8b8d90', engraving: '#77797c', hatch: '#8f9194', inner: '#b4b6b8'}
+case:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  kind: lugs
+  fill: {top: steel, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 72.4, profile: [[-3, 7], [0, 8], [0, 23]]}
+  lug_gap: 73.2
+  lug_wall: 47
+  lug_inside: [[0, 37.6], [62, 37.6], [68, 36.8], [87, 36.6]]
+  lug_root: 45
+  lug_outside: [[48, 57], [54, 54.4], [62, 52.4], [72, 50.2], [79, 48.2], [83, 46], [87, 41.4]]
+  corner: .8
+  top: [[0, 23], [49, 23], [58, 21.6], [70, 16.8], [80, 11.4], [87, 7.6]]
+  below: [[0, 7], [49, 7], [60, 4.4], [72, 1.2], [82, -1], [87, .4]]
+  back: {r: 66, profile: [[-12, 0], [-4, 1], [-1, 2.4], [0, 4], [0, 7]], fill: light}
+  facets:
+  - {points: [[86.4, 41.8], [83, 45.6], [79, 47.8], [72, 49.8], [62, 52], [55, 53.8], [62, 50.2], [72, 46.8], [80, 43.6], [84.6, 41]], fill: mid, line: [dark, .6]}
+  studs: none
+crowns:
+- {from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)", angle: 90, z: 19.4, shape: round, profile: [[71, 7], [74.6, 9], [75, 10.9], [82, 10.9], [84.4, 7.6], [85.6, 3.6]], ridges: {count: 22, inner: 75, outer: 82, width: 1.2}, cap_ring: none, fill: light, cap: light}
+- &b {from: "Antiquorum front photo of a reference 1308 of 1961 (straight, same case, lugs and buttons)", angle: 60.8, z: 18, shape: round, neck: {until: 77.8, fill: mid}, profile: [[66, 4.6], [77.8, 4.6], [77.8, 7], [78.4, 7.4], [86.4, 7.4], [87.2, 6.8]], ridges: none, cap_ring: none, fill: light, cap: bright}
+- {<<: *b, angle: 119.2}
+band:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  kind: links
+  joins: end-link
+  start: 60
+  gap: none
+  fill: {face: band, edge: mid, lining: none}
+  line: [ink, 1.5]
+  thickness: 6
+  curve: [[60, 20], [70, 18.4], [80, 14.6], [88, 9.8], [98, 2.4], [110, -8.4], [124, -22.6], [146, -48]]
+  half: [[60, 36.2], [88, 36.2], [88.01, 30.8], [146, 29.6]]
+  rows:
+  - {x0: 10.8, x1: 18, d0: 66, d1: 87, joints: none, mirror: true, fill: polish, line: [ink, .8]}
+  - {x0: 3.6, x1: 10.8, d0: 66, d1: 87, joints: none, mirror: true, fill: polish, line: [ink, .8]}
+  - {x0: -3.6, x1: 3.6, d0: 66, d1: 87, joints: none, mirror: false, fill: polish, line: [ink, .8]}
+  - {x0: 18, x1: 29.8, d0: 88, d1: 146, joints: [98.6, 109.6, 120.6, 131.6, 142.6], mirror: true, fill: band, line: [ink, 1]}
+  - {x0: -18, x1: 18, d0: 87, d1: 146, joints: none, mirror: false, fill: gap, line: none}
+  - {x0: -3.4, x1: 3.4, links: [[87, 92], [93, 103], [104, 114], [115, 125], [126, 136], [137, 146]], corner: 2.4, mirror: false, fill: polish, line: [ink, .8]}
+  - {x0: 10.8, x1: 17.6, links: [[87, 92], [93, 103], [104, 114], [115, 125], [126, 136], [137, 146]], corner: 2.4, mirror: true, fill: polish, line: [ink, .8]}
+  - {x0: 3.7, x1: 10.5, links: [[88, 98], [99, 109], [110, 120], [121, 131], [132, 142], [143, 146]], corner: 2.4, mirror: true, fill: polish, line: [ink, .8]}
+  joints: none
+  studs: none
+  rivets: none
+ring:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  layers:
+  - {r: 73, fill: steel, line: [ink, 1.6]}
+  - {r: 66.2, fill: mid, line: [dark, .7]}
+  - {r: 64.6, fill: gap, line: none}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  layers:
+  - {r: 63, fill: scale, line: [ink, .6]}
+  - {r: 52.6, fill: dial, line: none}
+track:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 47.4, to: 52.6, width: .45, fill: white, line: none}
+  - {speeds: [61, 62, 63, 64, 66, 67, 68, 69, 71, 72, 73, 74, 76, 77, 78, 79, 81, 82, 83, 84, 86, 87, 88, 89, 91, 92, 93, 94, 96, 97, 98, 99], shape: bar, ends: square, from: 53.2, to: 56.4, width: .45, fill: print, line: none}
+  - {speeds: [105, 115, 125, 135], shape: bar, ends: square, from: 53.2, to: 57, width: .45, fill: print, line: none}
+  - {speeds: [65, 70, 75, 80, 85, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 225, 250, 275, 300], shape: dot, at: 54.7, size: .8, fill: print, line: none}
+  - {labels: [[0.0, 60, 58.2], [332.31, 65, 57.8], [308.57, 70, 57.9], [288.0, 75, 58], [270.0, 80, 58.4], [254.12, 85, 58.4], [240.0, 90, 58.6]], shape: numeral, style: sans, at: 58, height: 4.4, width: 5, weight: normal, stroke: .12, facing: upright, fill: print}
+  - {labels: [[68, 300, 59.7], [74.2, 275, 60], [82, 250, 59.8], [95.6, 225, 59.8], [107.4, 200, 60], [113.3, 190, 59.6], [119.6, 180, 59.4], [127, 170, 59], [134.6, 160, 58.6], [143.6, 150, 58.4], [153.6, 140, 58.4], [166, 130, 58.8], [180, 120, 59], [196.4, 110, 58.6], [216, 100, 58.4]], shape: numeral, style: sans, at: 58, height: 4.4, width: 3.8, weight: normal, stroke: .12, facing: upright, fill: print}
+markers:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  each: none
+  except: none
+small_dials:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  list:
+  - centre: [-28.8, 0]
+    shows: running seconds
+    layers: &l [{r: 18.2, fill: small2, line: none}, {r: 13.3, fill: small, line: none}]
+    marks:
+    - {count: 12, first: 0, shape: bar, ends: square, from: 14.4, to: 17.6, width: .5, fill: print, line: none}
+    - &n {labels: [[0, 60], [120, 20], [240, 40]], shape: numeral, style: sans, at: 10.6, height: 4, width: 5.4, weight: normal, stroke: 0, facing: upright, fill: print}
+    hands: [{angle: 200, shape: points, curved: false, points: [[0, .6], [14, .25]], fill: mid, line: [dark, .25]}]
+    hub: &h [{r: 2.3, fill: cream, line: [dark, .4]}, {r: .7, fill: ink, line: none}]
+  - centre: [28.8, 0]
+    shows: stopwatch minutes, up to 30
+    layers: *l
+    marks:
+    - {count: 30, first: 0, shape: bar, ends: square, from: 15, to: 17.6, width: .5, fill: print, line: none}
+    - {<<: *n, labels: [[0, 30], [120, 10], [240, 20]]}
+    hands: [{angle: 0, shape: points, curved: false, points: [[0, .6], [5.2, .5], [5, 1.8], [9.4, .4], [15.6, .2]], fill: cream, line: [dark, .3]}]
+    hub: *h
+  - centre: [0, 28.2]
+    shows: stopwatch hours, up to 12
+    layers: *l
+    marks:
+    - {count: 12, first: 0, shape: bar, ends: square, from: 14.4, to: 17.6, width: .5, fill: print, line: none}
+    - {<<: *n, at: 11.8, labels: [[0, 12], [90, 3], [180, 6], [270, 9]]}
+    hands: [{angle: 0, shape: points, curved: false, points: [[0, .6], [16.6, .25]], fill: cream, line: [dark, .3]}]
+    hub: *h
+lettering:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  lines:
+  - {kind: around, text: TACHYMETRE, r: 58.2, a0: 18.6, a1: 52.6, height: 3, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: bar, x: 0, y: -30.4, width: 3.4, height: .9, fill: name}
+  - {kind: bar, x: 0, y: -23.4, width: 19, height: 2.8, fill: name}
+  - {kind: bar, x: 0, y: -17.8, width: 21, height: 2, fill: name}
+  - {kind: bar, x: 3, y: -12.6, width: 12.6, height: 2, fill: name}
+  - {kind: around, text: SWISS, r: 45.4, a0: 206.6, a1: 197.6, height: 1.6, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: MADE, r: 45.4, a0: 162.4, a1: 153.4, height: 1.6, style: sans, weight: normal, facing: in, fill: white}
+hands:
+  from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)"
+  time: 10:09
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 1], [21.8, .8], [30.6, .8], [37.6, .5]], fill: cream, line: [ink, .4]}
+  minute: {shape: points, curved: false, points: [[0, 1], [30, .8], [45, .8], [51.6, .5]], fill: cream, line: [ink, .4]}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-10.4, .8], [0, .7], [53.6, .3]], fill: red, line: none}
+  hub:
+  - {r: 4.7, fill: cream, line: [dark, .6]}
+  - {r: 2.6, fill: red, line: [dark, .3]}
+  - {r: .5, fill: ink, line: none}
+heights:
+  from: "angled photos of the crown side by Antiquorum and Fratello (no straight side photo, no thickness given)"
+  ring: {r: 73, profile: [[-1, 23], [0, 23.8], [0, 27.4]], teeth: none, fill: light, cap: light, face: [[62, 34], [66.2, 34], [73, 27.4]]}
+  dial: 31
+  sunk: {r: 63.6, wall: gap}
+  glass: {r: 65, profile: [[0, 33.6], [-1.4, 38], [-6, 41.8], [-16, 44.4], [-32, 46]]}
+custom:
+- {after: track, z: dial, from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)", svg: '<circle cx="100" cy="140" r="51.85" fill="none" stroke="#eceef0" stroke-width="1.5" stroke-dasharray=".3 .7859" stroke-dashoffset=".15" transform="rotate(-90 100 140)"/><g transform="rotate(30 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(60 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(120 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(150 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(210 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(240 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(300 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><g transform="rotate(330 100 140)"><path d="M98.3 89.4h3.4v11.2h-3.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M98.3 97.2h3.4v3.4h-3.4z" fill="#c9b487" stroke="#6b5f45" stroke-width=".3"/></g><path d="M96.8 89.6h6.4v12.2h-6.4z" fill="#e6e5e2" stroke="#4c4a48" stroke-width=".35"/><path d="M100 93v8.8" stroke="#4c4a48" stroke-width=".5"/><g fill="#c9b487" stroke="#6b5f45" stroke-width=".3"><path d="M96.8 89.6h6.4v3.1h-6.4zM96.7 187.2h6.6v3.4h-6.6zM147 137.4h4.4v5.2h-4.4zM48.6 137.4h4.4v5.2h-4.4z"/></g><ellipse cx="100" cy="109.6" rx="3.8" ry="2.6" fill="none" stroke="#d8d6d0" stroke-width=".7"/>'}
+- {after: hands, z: dial, from: "Sothebys front photo (straight, the drawn watch, 3.4 pixels per unit)", svg: '<g transform="rotate(304.5 100 140)"><path d="M97.6 109.4h4.8v8.8h-4.8z" fill="#ece3d0" stroke="#5b5144" stroke-width=".5"/><path d="M98.7 110.6h2.6v6.4h-2.6z" fill="#d3b87f"/></g><g transform="rotate(54 100 140)"><path d="M98 95h4v15h-4z" fill="#ece3d0" stroke="#5b5144" stroke-width=".5"/><path d="M98.9 96.4h2.2v12.2h-2.2z" fill="#d3b87f"/></g><path d="M99.2 150.4L99.7 86.4h.6L100.8 150.4z" fill="#b5202a"/><circle cx="100" cy="140" r="4.7" fill="#d9c7ae" stroke="#66686b" stroke-width=".6"/><circle cx="100" cy="140" r="2.6" fill="#b5202a"/><circle cx="100" cy="140" r=".5" fill="#15171c"/>'}
+back:
+  from: "Antiquorum photo of the back of a reference 1308 of 1961 (tilted), turned so that the crown is on the left"
+  items:
+  - {kind: shape, width: 73, height: 130, corner: 0, fill: mid, line: [ink, 1]}
+  - {kind: shape, r: 72.4, fill: steel, line: [ink, 1.6]}
+  - {kind: shape, r: 67.4, fill: light, line: [ink, 1.3]}
+  - {kind: shape, points: [[24.35, -60.27], [48.09, -43.73], [62.3, -18.54], [64.17, 10.33], [53.34, 37.15], [31.94, 56.61], [4.21, 64.86], [-24.35, 60.27], [-48.09, 43.73], [-62.3, 18.54], [-64.17, -10.33], [-53.34, -37.15], [-31.94, -56.61], [-4.21, -64.86]], fill: light, line: [dark, 1]}
+  - {kind: shape, r: 53.6, fill: inner, line: [mid, .8]}
+  - {kind: shape, r: 41.4, fill: steel, line: [engraving, .8]}
+  - {kind: line, through: [[-39, -13.28], [-39, 13.28], [-36, 20.04], [-36, -20.04], [-33, -24.67], [-33, 24.67], [-30, 28.24], [-30, -28.24], [-27, -31.12], [-27, 31.12], [-24, 33.49], [-24, -33.49], [-21, -35.45], [-21, 35.45], [-18, 37.06], [-18, -37.06], [-15, -38.37], [-15, 38.37], [-12, 39.41], [-12, -39.41], [-9, -40.2], [-9, 40.2], [-6, 40.76], [-6, -40.76], [-3, -41.09], [-3, 41.09], [0, 41.2], [0, -41.2], [3, -41.09], [3, 41.09], [6, 40.76], [6, -40.76], [9, -40.2], [9, 40.2], [12, 39.41], [12, -39.41], [15, -38.37], [15, 38.37], [18, 37.06], [18, -37.06], [21, -35.45], [21, 35.45], [24, 33.49], [24, -33.49], [27, -31.12], [27, 31.12], [30, 28.24], [30, -28.24], [33, -24.67], [33, 24.67], [36, 20.04], [36, -20.04], [39, -13.28], [39, 13.28]], colour: hatch, width: .6}
+  - {kind: line, through: [[-13.28, -39], [13.28, -39], [20.04, -36], [-20.04, -36], [-24.67, -33], [24.67, -33], [28.24, -30], [-28.24, -30], [-31.12, -27], [31.12, -27], [33.49, -24], [-33.49, -24], [-35.45, -21], [35.45, -21], [37.06, -18], [-37.06, -18], [-38.37, -15], [38.37, -15], [39.41, -12], [-39.41, -12], [-40.2, -9], [40.2, -9], [40.76, -6], [-40.76, -6], [-41.09, -3], [41.09, -3], [41.2, 0], [-41.2, 0], [-41.09, 3], [41.09, 3], [40.76, 6], [-40.76, 6], [-40.2, 9], [40.2, 9], [39.41, 12], [-39.41, 12], [-38.37, 15], [38.37, 15], [37.06, 18], [-37.06, 18], [-35.45, 21], [35.45, 21], [33.49, 24], [-33.49, 24], [-31.12, 27], [31.12, 27], [28.24, 30], [-28.24, 30], [-24.67, 33], [24.67, 33], [20.04, 36], [-20.04, 36], [-13.28, 39], [13.28, 39]], colour: hatch, width: .6}
+  - {kind: shape, points: [[0.0, -34.5], [3.02, -34.47], [5.99, -33.98], [8.85, -33.03], [11.53, -31.67], [13.95, -29.92], [16.07, -27.84], [17.84, -25.47], [19.22, -22.9], [20.19, -20.19], [20.75, -17.41], [23.39, -16.38], [25.89, -14.95], [28.18, -13.14], [30.2, -10.99], [31.89, -8.54], [33.19, -5.85], [34.07, -2.98], [34.5, -0.0], [34.47, 3.02], [33.98, 5.99], [33.03, 8.85], [31.67, 11.53], [29.92, 13.95], [27.84, 16.07], [25.47, 17.84], [22.9, 19.22], [20.19, 20.19], [17.41, 20.75], [16.38, 23.39], [14.95, 25.89], [13.14, 28.18], [10.99, 30.2], [8.54, 31.89], [5.85, 33.19], [2.98, 34.07], [0.0, 34.5], [-3.02, 34.47], [-5.99, 33.98], [-8.85, 33.03], [-11.53, 31.67], [-13.95, 29.92], [-16.07, 27.84], [-17.84, 25.47], [-19.22, 22.9], [-20.19, 20.19], [-20.75, 17.41], [-23.39, 16.38], [-25.89, 14.95], [-28.18, 13.14], [-30.2, 10.99], [-31.89, 8.54], [-33.19, 5.85], [-34.07, 2.98], [-34.5, 0.0], [-34.47, -3.02], [-33.98, -5.99], [-33.03, -8.85], [-31.67, -11.53], [-29.92, -13.95], [-27.84, -16.07], [-25.47, -17.84], [-22.9, -19.22], [-20.19, -20.19], [-17.41, -20.75], [-16.38, -23.39], [-14.95, -25.89], [-13.14, -28.18], [-10.99, -30.2], [-8.54, -31.89], [-5.85, -33.19], [-2.98, -34.07]], fill: inner, line: [engraving, 1]}
+  - {kind: shape, centre: [-27, 0], points: [[-2.4, 0], [-1.7, -4], [0, -5.6], [1.7, -4], [2.4, 0], [1.7, 4], [0, 5.6], [-1.7, 4]], curved: true, fill: none, line: [engraving, .8]}
+  - {kind: line, through: [[-27, -2.8], [-27, 2.8]], colour: engraving, width: 1.1}
+  - {kind: line, through: [[-19.4, -12.4], [-19.4, 12.4]], colour: engraving, width: 3.4}
+  - {kind: line, through: [[25.4, -8.6], [25.4, 8.6]], colour: engraving, width: 2.4}
+  - {kind: around, text: INCABLOC, r: 47.4, a0: -28, a1: 6, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 47.4, a0: 20, a1: 58, height: 3, fill: engraving}
+  - {kind: around, text: STAINLESS STEEL, r: 47.4, a0: 98, a1: 180, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: ULTRASONIC, r: 47.4, a0: 199, a1: 240, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: SWISS, r: 47.4, a0: 250, a1: 270, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: BREVET, r: 57.6, a0: 110, a1: 92, height: 3.6, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: "314962", r: 57.6, a0: 86, a1: 69, height: 3.6, style: sans, weight: normal, facing: in, fill: engraving}

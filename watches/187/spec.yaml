@@ -1,0 +1,122 @@
+# Lemania monopusher for the Royal Navy, second series, about the 1960s: steel, 38 mm = 146 units, on a khaki fabric strap.
+watch: 187
+mm: 3.842
+colours: {steel: '#c4c2bf', light: '#d6d4d1', bright: '#dedcd8', mid: '#94928f', dark: '#6b6967', dial: '#14151a', white: '#dfe9e8', hand: '#eceae3', lume: '#d9c08c', orange: '#c8874a', strap: '#8f815f', strap2: '#7b7153', engraving: '#6f6d6b'}
+case:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  kind: lugs
+  fill: {top: steel, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 73, profile: [[-2, 9], [0, 10], [0, 28], [-3.4, 31]]}
+  lug_gap: 76.8
+  lug_wall: 44
+  lug_inside: [[0, 39.4], [64, 39.4], [70, 38.7], [85, 38.4]]
+  lug_root: 42
+  lug_outside: [[46, 57], [51, 54.4], [58, 52], [65, 50], [75, 47.4], [82, 45.8], [85, 45.4]]
+  corner: 1
+  top: [[0, 28], [46, 28], [54, 27], [62, 24.4], [72, 19.6], [80, 14.6], [85, 9.6]]
+  below: [[0, 9], [46, 9], [58, 6.6], [70, 3.4], [79, 1.8], [84, 2.6], [85, 4]]
+  back: {r: 71.4, profile: [[-9, 0], [-1, 4], [0, 5], [0, 9]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- {from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)", angle: 90, z: 20, shape: round, profile: [[71, 9.6], [72.6, 10], [74.6, 12.7], [80.6, 12.7], [83, 11.2]], ridges: {count: 34, inner: 74.6, outer: 80.6, width: .9}, cap_ring: none, fill: light, cap: light}
+- {from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)", angle: 59, z: 20, shape: round, neck: {until: 78.4, fill: mid}, profile: [[70, 5.2], [78.4, 5.2], [78.4, 7.2], [79, 7.7], [87, 7.7], [88.4, 6.8], [89, 5.4]], ridges: none, cap_ring: none, fill: light, cap: bright}
+band:
+  from: "bulangandsons.eu photo 1 (same dial, on the fabric strap, turned)"
+  kind: fabric
+  joins: case-end
+  start: 60
+  gap: none
+  fill: {face: strap, edge: strap2, lining: strap}
+  line: [ink, 1.7]
+  thickness: 4
+  curve: [[60, 9], [72, 11], [79, 12.4], [85, 11.8], [95, 6], [108, -4], [122, -16], [146, -39]]
+  half: [[60, 37.6], [146, 37.6]]
+  grain: none
+  stripes: none
+  stitching: none
+ring:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  layers:
+  - {r: 69.4, fill: light, line: [ink, 1.2]}
+  - {r: 67, fill: mid, line: [dark, .7]}
+  - {r: 65.4, fill: bright, line: [dark, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  layers:
+  - {r: 61.2, fill: dial, line: [ink, 1]}
+track:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 57.4, to: 59.8, width: .45, fill: white, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 57.2, to: 59.8, width: 1.4, fill: white, line: none}
+markers:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  each: none
+  except: none
+small_dials:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  list:
+  - centre: [-33.7, 0]
+    shows: running seconds
+    layers: &l [{r: 17.6, fill: dial, line: [white, .5]}]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 16.1, to: 17.6, width: .35, fill: white, line: none}
+    - {count: 12, first: 0, shape: bar, ends: square, from: 15.4, to: 17.6, width: .6, fill: white, line: none}
+    - &up {labels: [[0, 60]], shape: numeral, style: sans, at: 13.4, height: 3.7, width: 5.4, weight: normal, stroke: 0, facing: out, fill: white}
+    - {<<: *up, labels: [[120, 20], [240, 40]], facing: in}
+    hands: [{angle: 165, shape: points, curved: false, points: [[0, .7], [16, .4]], fill: hand, line: none}]
+    hub: [{r: 2.4, fill: hand, line: none}, {r: .4, fill: ink, line: none}]
+  - centre: [33.7, 0]
+    shows: stopwatch minutes, up to 30
+    layers: *l
+    marks:
+    - {count: 30, first: 0, skip_every: 5, shape: bar, ends: square, from: 16.1, to: 17.6, width: .4, fill: white, line: none}
+    - {count: 6, first: 0, shape: bar, ends: square, from: 15.2, to: 17.6, width: .65, fill: white, line: none}
+    - {<<: *up, labels: [[0, 30]]}
+    - {<<: *up, labels: [[120, 10], [240, 20]], facing: in}
+    hands: [{angle: 0, shape: points, curved: false, points: [[0, 1], [15.4, .7], [17, .4]], fill: hand, line: none}]
+    hub: [{r: 2.8, fill: hand, line: none}, {r: .4, fill: ink, line: none}]
+lettering:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -26.4, width: 23.4, height: 3, fill: white}
+hands:
+  from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 1.4], [6.6, 1.4], [8.2, 2.1], [34.4, 2.1], [36.6, .9], [45.6, .3]], fill: hand, line: [ink, .35], strip: {points: [[9.6, 1.1], [33.6, 1.1]], fill: lume}}
+  minute: {shape: points, curved: false, points: [[0, 1.2], [6.6, 1.2], [8, 1.6], [47, 1.6], [49, .8], [60, .3]], fill: hand, line: [ink, .35], strip: {points: [[9.4, .8], [46.2, .8]], fill: lume}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-17, .15], [-14.6, .7], [0, .6], [30, .5], [60.6, .3]], fill: hand, line: [ink, .25]}
+  hub:
+  - {r: 5.8, fill: hand, line: [mid, .6]}
+  - {r: 3, fill: '#dcdacb', line: [mid, .4]}
+  - {r: .5, fill: ink, line: none}
+heights:
+  from: "bulangandsons.eu photo 6 (low view of the crown side of a similar watch) and the total thickness of 13 mm"
+  ring: {r: 69.4, profile: [[0, 30.4], [0, 34], [-1.4, 36.4], [-3, 37]], teeth: none, fill: light, cap: light, face: 37}
+  dial: 33.6
+  sunk: {r: 62.6, wall: mid}
+  glass: {r: 65.4, profile: [[0, 37], [-1.6, 42], [-7, 46], [-18, 48.6], [-34, 49.8]]}
+custom:
+- {after: markers, z: dial, from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch, 5.64 pixels per unit)", svg: '<path d="M62.40 160.40C66.40 160.40 66.40 163.71 62.40 163.71C58.40 163.71 58.40 160.40 62.40 160.40ZM62.40 163.71C67.36 163.71 67.36 167.60 62.40 167.60C57.44 167.60 57.44 163.71 62.40 163.71ZM135.00 114.16C135.14 111.28 141.73 111.28 141.73 114.09C141.73 115.60 138.77 116.90 134.85 119.20L142.10 119.20M136.12 159.75L140.39 159.75L140.39 167.45M138.65 167.45L141.65 167.45M136.12 159.75L133.91 165.14L141.65 165.14M74.30 174.90L81.70 174.90C79.48 177.06 77.63 179.22 76.96 182.10M125.56 175.10L120.38 175.10L119.64 178.34C121.86 177.26 126.30 177.26 126.30 179.85C126.30 182.88 120.75 183.02 118.90 181.29M65.60 112.00C69.75 112.00 69.75 119.20 65.60 119.20C61.45 119.20 61.45 112.00 65.60 112.00ZM59.0 110.7v9.8M57.5 111.4h2.9M57.5 119.8h2.9M76.0 95.5v9.8M74.5 96.2h2.9M74.5 104.6h2.9M82.6 95.5v9.8M81.2 96.2h2.9M81.2 104.6h2.9M123.4 95.7v9.8M121.9 96.4h2.9M121.9 104.8h2.9" fill="none" stroke="#dfe9e8" stroke-width="2.5" stroke-linejoin="miter"/><path d="M102.96 180.49C98.52 179.62 96.30 182.72 96.30 184.95C96.30 188.19 103.70 188.19 103.70 184.95C103.70 182.07 97.41 182.07 96.45 184.52M99.56 93.56C99.70 90.68 105.57 90.68 105.57 93.49C105.57 95.00 102.93 96.30 99.43 98.60L105.90 98.60M94.8 90.1v9.8M93.3 90.8h2.9M93.3 99.2h2.9" fill="none" stroke="#c8874a" stroke-width="2.5" stroke-linejoin="miter"/><g fill="#c8874a"><circle cx="126.90" cy="93.41" r="2.3"/><circle cx="146.59" cy="113.10" r="2.3"/><circle cx="146.59" cy="166.90" r="2.3"/><circle cx="126.90" cy="186.59" r="2.3"/><circle cx="73.10" cy="186.59" r="2.3"/><circle cx="53.41" cy="166.90" r="2.3"/><circle cx="53.41" cy="113.10" r="2.3"/><circle cx="73.10" cy="93.41" r="2.3"/><path d="M98.1 84.2h3.8v5.2h-3.8zM98.1 190.6h3.8v5.2h-3.8zM43.2 138h4.4v4h-4.4zM152.4 138h4.4v4h-4.4z"/></g><circle cx="100" cy="124" r="4" fill="none" stroke="#dfe9e8" stroke-width=".8"/><path d="M97.8 121.9h4.4M100 121.9v4.4" fill="none" stroke="#dfe9e8" stroke-width=".9"/><ellipse cx="100" cy="107.6" rx="2.6" ry="1.7" fill="none" stroke="#dfe9e8" stroke-width=".6"/><path d="M100 151.6V160.2M94 156.2L100 151.4L106 156.2" fill="none" stroke="#dfe9e8" stroke-width="2.4"/>'}
+- {after: case, z: case, from: "catalog.antiquorum.swiss lot 387-12 (straight front of the drawn watch): the lugs flow out of the case, with only a soft edge", svg: '<path d="M139.79 199.89L143.27 197.42L146.22 195.08L149.95 191.72L153.09 188.48L154.52 190.48L151.61 193.45L147.76 196.92L144.71 199.34L140.68 202.17ZM139.79 80.11L143.27 82.58L146.22 84.92L149.95 88.28L153.09 91.52L154.52 89.52L151.61 86.55L147.76 83.08L144.71 80.66L140.68 77.83ZM60.21 199.89L56.73 197.42L53.78 195.08L50.05 191.72L46.91 188.48L45.48 190.48L48.39 193.45L52.24 196.92L55.29 199.34L59.32 202.17ZM60.21 80.11L56.73 82.58L53.78 84.92L50.05 88.28L46.91 91.52L45.48 89.52L48.39 86.55L52.24 83.08L55.29 80.66L59.32 77.83Z" fill="#c4c2bf"/><path d="M139.76 201.22L143.93 198.30L146.92 195.92L150.71 192.51L154.25 188.85M139.76 78.78L143.93 81.70L146.92 84.08L150.71 87.49L154.25 91.15M60.24 201.22L56.07 198.30L53.08 195.92L49.29 192.51L45.75 188.85M60.24 78.78L56.07 81.70L53.08 84.08L49.29 87.49L45.75 91.15" fill="none" stroke="#94928f" stroke-width=".7"/>'}
+- {after: band, z: band, from: "bulangandsons.eu photo 1 (same dial, on the fabric strap, turned)", svg: '<path d="M63.4 198.0h73.2M63.4 82.0h73.2M63.4 201.4h73.2M63.4 78.6h73.2M63.4 204.8h73.2M63.4 75.2h73.2M63.4 208.2h73.2M63.4 71.8h73.2M63.4 211.6h73.2M63.4 68.4h73.2M63.4 215.0h73.2M63.4 65.0h73.2M63.4 218.4h73.2M63.4 61.6h73.2M63.4 221.8h73.2M63.4 58.2h73.2M63.4 225.2h73.2M63.4 54.8h73.2M63.4 228.6h73.2M63.4 51.4h73.2M63.4 232.0h73.2M63.4 48.0h73.2M63.4 235.4h73.2M63.4 44.6h73.2M63.4 238.8h73.2M63.4 41.2h73.2M63.4 242.2h73.2M63.4 37.8h73.2M63.4 245.6h73.2M63.4 34.4h73.2M63.4 249.0h73.2M63.4 31.0h73.2M63.4 252.4h73.2M63.4 27.6h73.2M63.4 255.8h73.2M63.4 24.2h73.2M63.4 259.2h73.2M63.4 20.8h73.2M63.4 262.6h73.2M63.4 17.4h73.2M63.4 266.0h73.2M63.4 14.0h73.2M63.4 269.4h73.2M63.4 10.6h73.2M63.4 272.8h73.2M63.4 7.2h73.2M63.4 276.2h73.2M63.4 3.8h73.2M63.4 279.6h73.2M63.4 0.4h73.2M63.4 283.0h73.2M63.4 -3.0h73.2" stroke="#6d6447" stroke-width=".9" fill="none"/>'}
+back:
+  from: "catalog.antiquorum.swiss lot 387-12 (back of the drawn watch, turned 116 degrees)"
+  strap: none
+  items:
+  - {kind: shape, r: 73, fill: steel, line: [ink, 1.6]}
+  - {kind: shape, r: 71.4, fill: light, line: [ink, 1.1]}
+  - {kind: shape, r: 63.4, fill: steel, line: [dark, .8]}
+  - {kind: notches, count: 6, first: 56, at: 62.6, width: 7, height: 7, fill: mid, line: [ink, .8]}
+  - {kind: line, through: [[-9.2, 3.6], [-15.6, -5], [-6.6, -4.6]], colour: engraving, width: 1.3}
+  - {kind: line, through: [[-15.6, -5], [-7.6, -.6]], colour: engraving, width: 1.3}
+  - {kind: text, text: 0552/920-3305, x: 1.1, y: 2.2, height: 7.4, width: 95, turn: -62, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: "1375", x: 14.7, y: 9.5, height: 7.6, width: 26, turn: -62, style: sans, weight: normal, fill: engraving}

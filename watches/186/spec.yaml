@@ -1,0 +1,136 @@
+# Wittnauer 242T of the 1960s: steel, 38 mm = 146 units, matt black dial with a scale of 100 parts, on a brown strap with holes.
+watch: 186
+mm: 3.842
+colours: {steel: '#cfcdc9', light: '#dedcd9', bright: '#ecebe8', mid: '#a3a19d', dark: '#6c6a67', dial: '#1e2021', faint: '#303335', soft: '#c3c8c7', print: '#e9edec', hand: '#e4e2dc', lume: '#e9dfc4', leather: '#5e4e3c', edge: '#4c3e2f', lining: '#5a4836', stitch: '#b98a4a', hole: '#2c221a', holerim: '#1f1812', brushed: '#d2d1cf', notch: '#8d8b88'}
+case:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 72, profile: [[-3.4, 9], [0, 11], [0, 27.5]]}
+  lug_gap: 76.4
+  lug_wall: 45
+  lug_inside: [[0, 39.4], [62, 39.4], [68, 38.6], [85, 38.2]]
+  lug_root: 43
+  lug_outside: [[47, 56.4], [52, 54], [58, 52.2], [65, 50.6], [75, 48.4], [81, 46.8], [85, 45]]
+  corner: 1.4
+  top: [[0, 27.5], [47, 27.5], [56, 26], [66, 21.8], [76, 16], [85, 10]]
+  below: [[0, 9], [48, 9], [60, 6.4], [72, 2.8], [80, .4], [85, .8]]
+  back: {r: 68.3, profile: [[-14.4, 0], [-13.6, .8], [-3, 5], [0, 6.6], [0, 9]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- {from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)", angle: 90, z: 18, shape: round, profile: [[70, 8], [74.4, 9], [76, 12.7], [82.4, 12.7], [85.3, 10.6]], ridges: {count: 24, inner: 75.8, outer: 83, width: 1.2}, cap_ring: none, fill: light, cap: light}
+- &b {from: "analogshift.com photo 2 (same watch from above, turned; dial, buttons and holes in the strap)", angle: 60, z: 18, shape: round, neck: {until: 75.2, fill: dark}, profile: [[66, 4.6], [75.2, 4.6], [75.2, 7.4], [75.8, 7.9], [84.4, 7.9], [85.8, 6.9]], ridges: none, cap_ring: none, fill: light, cap: bright}
+- {<<: *b, angle: 120}
+band:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  kind: leather
+  joins: pins
+  start: 74.4
+  gap: 4.6
+  fill: {face: leather, edge: edge, lining: lining}
+  line: [ink, 1.7]
+  thickness: 6.4
+  curve: [[74.4, 2.6], [75.6, 7], [79, 9.8], [86, 10.4], [96, 7.6], [109, -1], [123, -13], [146, -37]]
+  half: [[74.4, 37.4], [146, 36.4]]
+  grain: none
+  stitching: {inset: 7.4, start: 83, colour: stitch, width: 1.2, dash: "3.4 1.4", across: false}
+ring:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  layers:
+  - {r: 73, fill: steel, line: [ink, 1.6]}
+  - {r: 69.4, fill: light, line: none}
+  - {r: 64.4, fill: mid, line: [ink, .9]}
+  - {r: 62.8, fill: bright, line: [dark, .6]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  layers:
+  - {r: 60, fill: dial, line: [ink, .9]}
+track:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  circles: none
+  marks:
+  - {count: 100, first: 0, skip: [172.8, 176.4, 180, 183.6, 187.2], shape: bar, ends: square, from: 54.4, to: 58.6, width: .55, fill: print, line: none}
+  - {count: 10, first: 0, skip: [180], shape: bar, ends: square, from: 51, to: 58.6, width: .7, fill: print, line: none}
+  - {labels: [[36, 10], [70, 20], [109, 30], [143.4, 40], [216.8, 60], [249, 70], [291.4, 80], [323.4, 90]], shape: numeral, style: sans, at: 47.4, height: 4, width: 7, weight: normal, stroke: .1, facing: upright, fill: print}
+  - {labels: [[0, 100]], shape: numeral, style: sans, at: 47.4, height: 4, width: 7, weight: normal, stroke: .1, facing: upright, fill: print}
+markers:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  each: none
+  except: none
+small_dials:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  list:
+  - centre: [-29.7, 0]
+    shows: running seconds
+    layers: &l [{r: 18.4, fill: dial, line: [faint, .6]}]
+    marks:
+    - {count: 12, first: 0, shape: bar, ends: square, from: 14.6, to: 17.9, width: .6, fill: print, line: none}
+    - &n {labels: [[0, 60], [120, 20], [240, 40]], shape: numeral, style: sans, at: 10.6, height: 4, width: 7, weight: normal, stroke: .1, facing: upright, fill: print}
+    hands: [{angle: 208, shape: points, curved: false, points: [[0, .5], [13.6, .3]], fill: hand, line: none}]
+    hub: &h [{r: 2.5, fill: hand, line: none}, {r: .7, fill: ink, line: none}]
+  - centre: [29.7, 0]
+    shows: stopwatch minutes, up to 30
+    layers: *l
+    marks:
+    - {count: 30, first: 0, shape: bar, ends: square, from: 14.8, to: 18, width: .5, fill: print, line: none}
+    - {<<: *n, labels: [[0, 30], [120, 10], [240, 20]]}
+    hands: [{angle: 0, shape: points, curved: false, points: [[0, .5], [13.6, .3]], fill: hand, line: none}]
+    hub: *h
+  - centre: [0, 29.4]
+    shows: stopwatch hours, up to 12
+    layers: *l
+    marks:
+    - {count: 12, first: 0, skip: [0], shape: bar, ends: square, from: 15.2, to: 18.4, width: .6, fill: print, line: none}
+    - {<<: *n, at: 11.8, labels: [[0, 12], [90, 3], [180, 6], [270, 9]]}
+    hands: [{angle: 0, shape: points, curved: false, points: [[0, .5], [13.6, .3]], fill: hand, line: none}]
+    hub: *h
+lettering:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  lines:
+  - {kind: bar, x: 0, y: -29.4, width: 32.6, height: 2.8, fill: print}
+  - {kind: text, text: Genève, x: .4, y: -23.4, height: 2.7, width: 17, style: italic, weight: normal, fill: print}
+  - {kind: around, text: T SWISS T, r: 57.4, a0: 186.6, a1: 173.4, height: 1.3, style: sans, weight: normal, facing: in, fill: print}
+hands:
+  from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)"
+  time: 10:10
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 2.3], [5, 2.5], [28.6, 2.9], [32.8, .2]], fill: hand, line: [ink, .4], strip: {points: [[7.4, 1.6], [28.4, 1.9]], fill: lume}}
+  minute: {shape: points, curved: false, points: [[0, 2], [5, 2.1], [46, 2.2], [50.6, .2]], fill: hand, line: [ink, .4], strip: {points: [[7.4, 1.25], [45.6, 1.35]], fill: lume}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-19.4, 1.4], [-18.9, 1.9], [-15.9, 1.9], [-15.5, 1.3], [-15.5, .5], [0, .5], [53.8, .3]], fill: hand, line: [ink, .25]}
+  hub:
+  - {r: 4.9, fill: hand, line: [mid, .6]}
+  - {r: 2.9, fill: light, line: [mid, .5]}
+  - {r: .8, fill: ink, line: none}
+heights:
+  from: "analogshift.com angled photo of the crown side (same watch) and the listed thickness of 13 mm"
+  ring: {r: 73, profile: [[-1.4, 27.5], [0, 28.6], [0, 30.6], [-1.6, 33.6], [-5, 35.8], [-8.4, 36.4]], teeth: none, fill: light, cap: light, face: 36.4}
+  dial: 33
+  sunk: {r: 61.4, wall: mid}
+  glass: {r: 63, profile: [[0, 36.4], [-1.6, 40.6], [-6, 43.8], [-16, 46.6], [-32, 48.4]]}
+custom:
+- {after: lettering, z: dial, from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)", svg: '<g transform="translate(100 169.4)" font-family="Helvetica,Arial,sans-serif" font-size="2.75" text-anchor="middle" fill="#e9edec" stroke="#e9edec" stroke-width=".1"><text transform="rotate(-75.5)" y="-19.6">P</text><text transform="rotate(-69.1)" y="-19.6">R</text><text transform="rotate(-62.2)" y="-19.6">O</text><text transform="rotate(-55.3)" y="-19.6">F</text><text transform="rotate(-48.9)" y="-19.6">E</text><text transform="rotate(-42.6)" y="-19.6">S</text><text transform="rotate(-36.2)" y="-19.6">S</text><text transform="rotate(-31.6)" y="-19.6">I</text><text transform="rotate(-26.3)" y="-19.6">O</text><text transform="rotate(-19.0)" y="-19.6">N</text><text transform="rotate(-12.4)" y="-19.6">A</text><text transform="rotate(-6.0)" y="-19.6">L</text><text transform="rotate(6.0)" y="-19.6">C</text><text transform="rotate(13.1)" y="-19.6">H</text><text transform="rotate(19.8)" y="-19.6">R</text><text transform="rotate(26.8)" y="-19.6">O</text><text transform="rotate(34.2)" y="-19.6">N</text><text transform="rotate(41.5)" y="-19.6">O</text><text transform="rotate(49.0)" y="-19.6">G</text><text transform="rotate(55.9)" y="-19.6">R</text><text transform="rotate(62.3)" y="-19.6">A</text><text transform="rotate(68.7)" y="-19.6">P</text><text transform="rotate(75.5)" y="-19.6">H</text></g>'}
+- {after: small_dials, z: dial, from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)", svg: '<g fill="#e9edec"><circle cx="100.00" cy="101.60" r="0.95"/><circle cx="104.01" cy="101.81" r="0.52"/><circle cx="107.98" cy="102.44" r="0.52"/><circle cx="111.87" cy="103.48" r="0.52"/><circle cx="115.62" cy="104.92" r="0.52"/><circle cx="119.20" cy="106.74" r="0.95"/><circle cx="122.57" cy="108.93" r="0.52"/><circle cx="125.69" cy="111.46" r="0.52"/><circle cx="128.54" cy="114.31" r="0.52"/><circle cx="131.07" cy="117.43" r="0.52"/><circle cx="133.26" cy="120.80" r="0.95"/><circle cx="135.08" cy="124.38" r="0.52"/><circle cx="136.52" cy="128.13" r="0.52"/><circle cx="137.56" cy="132.02" r="0.52"/><circle cx="138.19" cy="135.99" r="0.52"/><circle cx="138.40" cy="140.00" r="0.95"/><circle cx="138.19" cy="144.01" r="0.52"/><circle cx="137.56" cy="147.98" r="0.52"/><circle cx="136.52" cy="151.87" r="0.52"/><circle cx="135.08" cy="155.62" r="0.52"/><circle cx="133.26" cy="159.20" r="0.95"/><circle cx="131.07" cy="162.57" r="0.52"/><circle cx="128.54" cy="165.69" r="0.52"/><circle cx="125.69" cy="168.54" r="0.52"/><circle cx="122.57" cy="171.07" r="0.52"/><circle cx="119.20" cy="173.26" r="0.95"/><circle cx="115.62" cy="175.08" r="0.52"/><circle cx="111.87" cy="176.52" r="0.52"/><circle cx="107.98" cy="177.56" r="0.52"/><circle cx="104.01" cy="178.19" r="0.52"/><circle cx="100.00" cy="178.40" r="0.95"/><circle cx="95.99" cy="178.19" r="0.52"/><circle cx="92.02" cy="177.56" r="0.52"/><circle cx="88.13" cy="176.52" r="0.52"/><circle cx="84.38" cy="175.08" r="0.52"/><circle cx="80.80" cy="173.26" r="0.95"/><circle cx="77.43" cy="171.07" r="0.52"/><circle cx="74.31" cy="168.54" r="0.52"/><circle cx="71.46" cy="165.69" r="0.52"/><circle cx="68.93" cy="162.57" r="0.52"/><circle cx="66.74" cy="159.20" r="0.95"/><circle cx="64.92" cy="155.62" r="0.52"/><circle cx="63.48" cy="151.87" r="0.52"/><circle cx="62.44" cy="147.98" r="0.52"/><circle cx="61.81" cy="144.01" r="0.52"/><circle cx="61.60" cy="140.00" r="0.95"/><circle cx="61.81" cy="135.99" r="0.52"/><circle cx="62.44" cy="132.02" r="0.52"/><circle cx="63.48" cy="128.13" r="0.52"/><circle cx="64.92" cy="124.38" r="0.52"/><circle cx="66.74" cy="120.80" r="0.95"/><circle cx="68.93" cy="117.43" r="0.52"/><circle cx="71.46" cy="114.31" r="0.52"/><circle cx="74.31" cy="111.46" r="0.52"/><circle cx="77.43" cy="108.93" r="0.52"/><circle cx="80.80" cy="106.74" r="0.95"/><circle cx="84.38" cy="104.92" r="0.52"/><circle cx="88.13" cy="103.48" r="0.52"/><circle cx="92.02" cy="102.44" r="0.52"/><circle cx="95.99" cy="101.81" r="0.52"/></g><g fill="#ebdfbb" stroke="#8f8362" stroke-width=".25"><circle cx="100.00" cy="98.60" r="2.6"/><circle cx="125.30" cy="96.18" r="2.05"/><circle cx="143.82" cy="114.70" r="2.05"/><circle cx="150.60" cy="140.00" r="2.6"/><circle cx="143.82" cy="165.30" r="2.05"/><circle cx="125.30" cy="183.82" r="2.05"/><circle cx="100.00" cy="190.60" r="2.6"/><circle cx="74.70" cy="183.82" r="2.05"/><circle cx="56.18" cy="165.30" r="2.05"/><circle cx="49.40" cy="140.00" r="2.6"/><circle cx="56.18" cy="114.70" r="2.05"/><circle cx="74.70" cy="96.18" r="2.05"/></g><path d="M106.47 191.19L106.89 194.57M103.24 191.50L103.45 194.89M100.00 193.60L100.00 195.00M96.76 191.50L96.55 194.89M93.53 191.19L93.11 194.57" stroke="#e9edec" stroke-width=".55" fill="none"/>'}
+- {after: hands, z: dial, from: "analogshift.com photo 1 of the drawn watch (straight front, 5.05 pixels per unit, turned back 2 degrees)", svg: '<circle cx="100" cy="108" r="4.3" fill="#e4e2dc" stroke="#15171c" stroke-width=".35"/><circle cx="100" cy="108" r="3.4" fill="#e9dfc4" stroke="#a3a19d" stroke-width=".4"/>'}
+- {after: band, z: band, from: "analogshift.com photo 2 (same watch from above, turned; dial, buttons and holes in the strap)", svg: '<g fill="#2c221a" stroke="#1f1812" stroke-width=".8"><circle cx="100" cy="248.4" r="6.4"/><circle cx="100" cy="274" r="6.4"/><circle cx="100" cy="31.599999999999994" r="6.4"/><circle cx="100" cy="6" r="6.4"/><circle cx="120" cy="261.4" r="3.1"/><circle cx="80" cy="261.4" r="3.1"/><circle cx="120" cy="18.599999999999994" r="3.1"/><circle cx="80" cy="18.599999999999994" r="3.1"/></g>'}
+back:
+  from: "analogshift.com photo of the back (straight, same watch)"
+  strap: {fold: 14, stitching: stitch}
+  items:
+  - {kind: shape, centre: [0, 108.4], r: 6.4, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [0, 134], r: 6.4, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [0, -108.4], r: 6.4, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [0, -134], r: 6.4, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [20, 121.4], r: 3.1, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [-20, 121.4], r: 3.1, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [20, -121.4], r: 3.1, fill: hole, line: [holerim, .8]}
+  - {kind: shape, centre: [-20, -121.4], r: 3.1, fill: hole, line: [holerim, .8]}
+  - {kind: shape, r: 72.4, fill: steel, line: [ink, 1.6]}
+  - {kind: shape, r: 68.3, fill: light, line: [ink, 1.2]}
+  - {kind: shape, r: 54, fill: brushed, line: [mid, .9]}
+  - {kind: notches, count: 6, first: 51, at: 53.4, width: 6.4, height: 7.4, fill: notch, line: [ink, .7]}

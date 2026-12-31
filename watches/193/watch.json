@@ -1,6 +1,5 @@
 {
  "id": 193,
- "status": "page",
  "slug": "hanhart-417-es",
  "brand": "Hanhart",
  "model": "417 ES",
@@ -40,74 +39,116 @@
   {
    "name": "Case",
    "text": "Round brushed steel case, about 39 mm wide.",
-   "at": null
+   "at": [
+    53,
+    196
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long slim lugs that narrow to a small square end and bend down.",
-   "at": null
+   "at": [
+    57.5,
+    66
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "Flat, wide and ribbed, at 3, close to the case. No guards.",
-   "at": null
+   "at": [
+    181,
+    140
+   ]
   },
   {
    "name": "Buttons",
    "of": "Crown and buttons",
    "text": "Two thick round polished buttons on thinner stems at about 2 and 4, both pointing slightly outwards. They stand equally far from the crown.",
-   "at": null
+   "at": [
+    171,
+    96.5
+   ]
   },
   {
    "name": "Ring",
    "text": "A turning steel ring with fine upright ridges all the way round, on its top and its side. No numerals or lines.",
-   "at": null
+   "at": [
+    49,
+    92.5
+   ]
   },
   {
    "name": "Ring marker",
    "of": "Ring",
    "text": "One small red block set into the ring. It stands at 12 here, but it moves with the ring.",
-   "at": null
+   "at": [
+    100,
+    70.6
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear and strongly domed. It rises above the ring.",
-   "at": null
+   "at": [
+    36.4,
+    140
+   ]
   },
   {
    "name": "Dial",
    "text": "Black and slightly glossy.",
-   "at": null
+   "at": [
+    100,
+    158
+   ]
   },
   {
    "name": "Lettering",
    "text": "A script name and small capitals under 12 and two short lines of text above 6.",
-   "at": null
+   "at": [
+    88,
+    114.4
+   ]
   },
   {
    "name": "Minute track",
-   "text": "Fine white lines at the edge with small upright white numerals every five minutes: 5, 10 and on to 60. Some hide behind the ring in photos.",
-   "at": null
+   "text": "Fine white lines at the edge, five for each second, with small white numerals every five minutes: 5, 10 and on to 60. The numerals turn with the circle, and those from 20 to 40 have their feet outwards. Some hide behind the ring in photos.",
+   "at": [
+    126,
+    85
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Large upright numerals 12, 1, 2, 4, 5, 6, 7, 8, 10 and 11, filled with aged orange-yellow. 3 and 9 are missing.",
-   "at": null
+   "at": [
+    123,
+    181
+   ]
   },
   {
    "name": "Hour hand",
    "text": "White, straight, with a short point and an orange-yellow fill. It reaches the 10.",
-   "at": null
+   "at": [
+    80,
+    124.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer, up to the hour numerals and just past them.",
-   "at": null
+   "at": [
+    128,
+    117
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin needle from the centre to the edge, yellowish near the middle and white at the tip, with a short narrow tail.",
-   "at": null
+   "at": [
+    100,
+    102
+   ]
   },
   {
    "name": "Date",
@@ -117,29 +158,44 @@
   {
    "name": "Small dials",
    "text": "Two, at 3 and 9.",
-   "at": null
+   "at": [
+    62,
+    128
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Running seconds. Black with thin lines around the edge and the numerals 60, 10, 20, 30, 40 and 50. White needle with a round hub.",
-   "at": null
+   "at": [
+    56,
+    146
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Counts 30 minutes, with 30, 5, 10, 15, 20 and 25. White hand with a small arrow tip.",
-   "at": null
+   "at": [
+    144,
+    146
+   ]
   },
   {
    "name": "Band",
    "text": "Black leather with black stitching. A wide pad with curved sides lies behind the case, and a leather loop above and below holds the strap to it.",
-   "at": null
+   "at": [
+    24,
+    120
+   ]
   },
   {
    "name": "Join",
    "text": "The strap runs on a pin between the lugs and leaves a small gap at the case.",
-   "at": null
+   "at": [
+    100,
+    66
+   ]
   }
  ],
  "views": {
@@ -147,7 +203,7 @@
   "side": "A brushed steel wall, with the ridged ring as a separate thick band above it and a high glass dome on top. The lugs curve down below the level of the case. A thin polished edge of the back shows underneath.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -263,15 +319,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side after photos of the drawn watch itself at Analog Shift.",
+  "front": "Measured on the straight photo of the drawn watch at Analog Shift and laid over it.",
+  "views": "Back after a photo of the same watch, turned so that the crown is on the left. Heights after two angled photos of it, from the left and from the top.",
   "facts": "Dates, movement and history from Monochrome and Hanhart itself. Size from Hanhart and Dr. Crott, price from Dr. Crott. The 500 made in steel from Analog Shift and Monochrome. Steve McQueen from WatchTime, the film from InsideHook.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Hanhart and Monochrome give 1954 as the first year. Time+Tide gives 1956 to 1958 for the steel version.",
    "The number made is an estimate: about 500 in steel, out of about 1,000 or more in all.",
-   "The strap with a pad was fitted by the dealer. It fits the period but may not be the first one."
+   "The strap with a pad was fitted by the dealer. It fits the period but may not be the first one.",
+   "The straight photo leans a little, so the lugs above and below look unequal there. The drawing takes the average.",
+   "The heights in the side views are estimates, because the photos of the sides were taken at an angle.",
+   "The view from behind leaves out the loose leather pad, as in the photo of the back. When worn, the pad covers the back.",
+   "The ends of the leather pad fall outside the drawing.",
+   "The numbers 15 and 45 at the edge cannot be seen in the photo, because the glass bends the light there, so they are left out.",
+   "The two leather loops really sit a little further from the case. They are drawn closer so that they stay in view."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

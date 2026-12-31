@@ -1,6 +1,5 @@
 {
  "id": 186,
- "status": "page",
  "slug": "wittnauer-professional-chronograph-242t",
  "brand": "Wittnauer",
  "model": "Professional Chronograph 242T",
@@ -36,74 +35,116 @@
   {
    "name": "Case",
    "text": "Round steel case of 38 mm with brushed sides.",
-   "at": null
+   "at": [
+    52.5,
+    196.5
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four straight lugs that get narrower towards the tip, with a sharp edge along the top. The sides are brushed.",
-   "at": null
+   "at": [
+    55.5,
+    64
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A fairly large round steel crown at 3 with coarse ribs.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Buttons",
    "of": "Crown and buttons",
    "text": "Two round pump buttons at 2 and 4, with a wide flat cap on a thin stem. They point away from the centre.",
-   "at": null
+   "at": [
+    169.3,
+    100
+   ]
   },
   {
    "name": "Ring",
    "text": "A smooth, polished, rounded steel ring, with a thin step between it and the glass.",
-   "at": null
+   "at": [
+    31.2,
+    150
+   ]
   },
   {
    "name": "Glass",
    "text": "Domed acrylic, a little higher than the ring.",
-   "at": null
+   "at": [
+    38.6,
+    152
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt black and flat.",
-   "at": null
+   "at": [
+    80,
+    117
+   ]
   },
   {
    "name": "Lettering",
-   "text": "The maker name in wide white capitals below 12, with Geneve in thin script under it. T SWISS T stands at the lower edge.",
-   "at": null
+   "text": "The maker name in wide white capitals below 12, with Geneve in thin script under it. The words PROFESSIONAL CHRONOGRAPH curve above the small dial at 6 in small white capitals. T SWISS T stands at the lower edge.",
+   "at": [
+    87,
+    110.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "A scale that divides the minute into 100 parts. It has 100 fine white lines around the edge, with white upright numbers 10, 20, 30, 40, 60, 70, 80, 90 and 100. The 100 stands at 12. There is no 50.",
-   "at": null
+   "at": [
+    141,
+    99.6
+   ]
   },
   {
    "name": "Dotted circle",
    "of": "Minute track",
    "text": "A ring of 60 fine white dots about two thirds of the way out from the centre, with a bigger dot every five minutes. The small dials cut into it.",
-   "at": null
+   "at": [
+    72.8,
+    112.8
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Twelve round cream dots just inside the lines, in the gaps between the numbers. Only the one at 12 sits lower, under the 100. Those at 12, 3, 6 and 9 are a little larger.",
-   "at": null
+   "at": [
+    56.2,
+    114.7
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A straight white bar with a short pointed tip and a cream fill.",
-   "at": null
+   "at": [
+    81.8,
+    129.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape. It ends at the hour dots.",
-   "at": null
+   "at": [
+    127.7,
+    124
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin white needle that reaches the outer scale. A large cream disc sits about two thirds of the way out, and the tail ends in a small square block.",
-   "at": null
+   "at": [
+    100,
+    108
+   ]
   },
   {
    "name": "Date",
@@ -113,35 +154,53 @@
   {
    "name": "Small dials",
    "text": "Three, at 3, 6 and 9.",
-   "at": null
+   "at": [
+    88,
+    170
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
-   "text": "Running seconds: white lines, the figures 20, 40 and 60 and one thin white hand. No circle around it.",
-   "at": null
+   "text": "Running seconds: white lines, the figures 20, 40 and 60 and one thin white hand. No circle is printed around it, only its sunken edge shows faintly.",
+   "at": [
+    66,
+    146
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Stopwatch minutes: white lines, the figures 10, 20 and 30 and the same thin hand.",
-   "at": null
+   "at": [
+    136,
+    132
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "Stopwatch hours: white lines, the figures 3, 6, 9 and 12. PROFESSIONAL CHRONOGRAPH follows its upper edge in small white capitals.",
-   "at": null
+   "at": [
+    112,
+    162
+   ]
   },
   {
    "name": "Band",
    "text": "Olive-brown grained leather, 20 mm, with large holes in the middle row, small ones on both sides and yellow-brown stitching.",
-   "at": null
+   "at": [
+    85,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap meets the case straight, with a small gap below.",
-   "at": null
+   "at": [
+    100,
+    66
+   ]
   }
  ],
  "views": {
@@ -149,7 +208,7 @@
   "side": "A brushed wall with the polished ring on top and the domed back below. The ring stands out a little over the wall. The lugs bend down and end lower than the wall. The crown and both buttons sit halfway up.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -274,7 +333,7 @@
   }
  ],
  "review": {
-  "views": "Back after a straight photo of the drawn watch, sides after two angled photos of it (Analog Shift). No exact side photo was found.",
+  "views": "Back after a straight photo of the drawn watch. Heights after its angled photos and the listed thickness of 13 mm.",
   "facts": "Size and movement from Analog Shift, Antiquorum and Fratello, history from Craft & Tailored and Analog Shift, the NASA test from Fratello.",
   "open": [
    "Fratello says the 235T was the Wittnauer that NASA tested, after seeing the letter. Older pages, such as Gear Patrol and Analog Shift, still name the 242T.",
@@ -282,10 +341,13 @@
    "Most sources give 38 mm for the width, Gear Patrol 39 mm.",
    "Many pages say that Longines bought the firm in 1950. Others say that the family sold it to another American company in 1936 and that Westinghouse bought it in 1969, so the page no longer names Longines as owner.",
    "The crown of the drawn watch has no emblem. Fratello and the guide of Analog Shift say the original crown is signed, so this one is probably a replacement.",
-   "Craft & Tailored says the firm was founded in 1885. Analog Shift says Albert Wittnauer took over a family business in the 1880s."
+   "Craft & Tailored says the firm was founded in 1885. Analog Shift says Albert Wittnauer took over a family business in the 1880s.",
+   "The heights in the side views are estimates, because no straight photo of the side was found.",
+   "The number 20 stamped on the inside of the strap is its width in millimetres. It is left out of the drawing.",
+   "The figures on the dial are more square in shape than the plain figures in the drawing."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Measured on the straight photo of the drawn watch at Analog Shift, turned back 2 degrees, and laid over it. Buttons and holes in the strap also after the photo from above.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

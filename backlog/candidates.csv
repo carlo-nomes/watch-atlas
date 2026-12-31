@@ -70,7 +70,7 @@ id,batch,maker,model,year,type,why,status
 169,3,Minerva,Pythagore,1943,dress,Golden ratio bridges,live
 170,3,Movado,Polyplan,1912,dress,Curved three-level movement,page
 171,3,Eterna,KonTiki,1958,dive,Named after the raft,live
-172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,page
+172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,live
 173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,page
 174,3,Favre-Leuba,Bivouac,1962,pilot-field,First altimeter wristwatch,live
 175,3,Vulcain,Cricket,1947,everyday,First loud alarm wristwatch,live
@@ -82,16 +82,16 @@ id,batch,maker,model,year,type,why,status
 181,4,Zodiac,Super Sea Wolf,1970,dive,Cushion,live
 182,4,Doxa,SUB 200 T.Graph,1969,chronograph,Dive chronograph,live
 183,4,Alpina,Alpiner 4,1938,everyday,Four sport properties,live
-184,4,Angelus,Chronodato,1942,chronograph,First serial chronograph with calendar,page
+184,4,Angelus,Chronodato,1942,chronograph,First serial chronograph with calendar,live
 185,4,Gallet,MultiChron Clamshell,1936,chronograph,First waterproof chronograph,page
-186,4,Wittnauer,Professional Chronograph 242T,1960,chronograph,Slide rule three-register,page
-187,4,Lemania,Series 2 monopusher,1955,chronograph,British issue one-button,page
+186,4,Wittnauer,Professional Chronograph 242T,1960,chronograph,Slide rule three-register,live
+187,4,Lemania,Series 2 monopusher,1955,chronograph,British issue one-button,live
 188,4,Yema,Superman,1963,dive,Ring lock,live
 189,4,Lip,Electronic,1958,electronic,First French electric,live
 190,4,Glashütte Original,Senator Chronometer,2009,dress,German chronometer,page
 191,4,GUB Glashütte,Spezimatic,1964,everyday,East German automatic,live
 192,4,Tutima,Military Chronograph 798,1985,chronograph,NATO issue,page
-193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",page
+193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",live
 194,4,Laco,B-Uhr Type A,1940,pilot-field,55 mm observer,live
 195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,live
 196,4,Junghans,Meister,1936,dress,Domed classic,live
