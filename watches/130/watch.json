@@ -1,6 +1,5 @@
 {
  "id": 130,
- "status": "page",
  "slug": "f-p-journe-tourbillon-souverain",
  "brand": "F.P. Journe",
  "model": "Tourbillon Souverain",
@@ -36,81 +35,126 @@
   {
    "name": "Case",
    "text": "Round polished platinum case, 38 mm wide, with a smooth curved wall.",
-   "at": null
+   "at": [
+    33,
+    111
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four polished lugs that flow out of the case in a curve and end square. They get narrower towards the tips and bend down.",
-   "at": null
+   "at": [
+    53.5,
+    64
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A flat round crown at 3 with a slanting rope pattern. Its colour is a pale pink gold, warmer than the case.",
-   "at": null
+   "at": [
+    176.5,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A narrow, smooth, rounded polished ring.",
-   "at": null
+   "at": [
+    161,
+    173
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear. Its material is not known.",
-   "at": null
+   "at": [
+    143,
+    185
+   ]
   },
   {
    "name": "Dial",
    "text": "Salmon to pink gold in colour with a fine grainy surface. Three flat steel screws hold it: one at the left above the tourbillon, one at the upper right and one at the bottom near 5:30.",
-   "at": null
+   "at": [
+    93.5,
+    168
+   ]
   },
   {
    "name": "Tourbillon opening",
    "of": "Dial",
    "text": "A large round opening on the left half, about as wide as the time dial. A flat silver ring with a circle of black dots lies around it.",
-   "at": null
+   "at": [
+    52.6,
+    156.6
+   ]
   },
   {
    "name": "Tourbillon",
    "of": "Dial",
    "text": "In the large opening: a steel cage with three curved arms and a gold-coloured balance wheel, with a ruby in the middle.",
-   "at": null
+   "at": [
+    86,
+    130
+   ]
   },
   {
    "name": "Tourbillon bridge",
    "of": "Dial",
    "text": "One straight polished steel arm from the middle of the tourbillon down to about 7, on the outside of the opening. It ends in a foot shaped like a blunt triangle with one large screw and two pins.",
-   "at": null
+   "at": [
+    69,
+    166
+   ]
   },
   {
    "name": "Remontoir opening",
    "of": "Dial",
    "text": "A small round opening just above 6 with a gold-coloured wheel. A short steel arm runs from its middle to the right and ends in the same triangular foot.",
-   "at": null
+   "at": [
+    93.2,
+    187
+   ]
   },
   {
    "name": "Lettering",
    "text": "Black letters with small feet along the edge: Remontoir at the upper left, d'Egalité at the upper right, Invenit et Fecit at the lower left. The maker name stands at the lower right.",
-   "at": null
+   "at": [
+    125,
+    88
+   ]
   },
   {
    "name": "Minute track",
    "text": "On the small time dial: a ring like a railway track around the hour numerals, then the minutes 5 to 60 in small figures with their tops outwards.",
-   "at": null
+   "at": [
+    128.6,
+    117.6
+   ]
   },
   {
    "name": "Hour markers",
    "text": "On the small time dial: black Arabic numerals 1 to 12 in an old style, with their tops outwards, so the 6 is upside down.",
-   "at": null
+   "at": [
+    128.6,
+    155.6
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Blue steel, on the small time dial. It starts wide at the round centre and narrows in a curve to a thin tip that reaches the numerals.",
-   "at": null
+   "at": [
+    119,
+    132.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Blue steel, with the same shape. It reaches the track.",
-   "at": null
+   "at": [
+    139.4,
+    129.4
+   ]
   },
   {
    "name": "Seconds hand",
@@ -131,23 +175,35 @@
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "Shows the time. A round silver dial on the right half, a little under half as wide as the main dial. A steel frame with three round ears holds it, each ear with a slotted screw: at the top, at the lower left and at the lower right. The middle has a pattern of tiny pyramids.",
-   "at": null
+   "at": [
+    137.4,
+    144
+   ]
   },
   {
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A blue drop-shaped hand turns on a point at the upper left. It points to the right at the numbers 0, 10, 20, 30 and 42, which run down in a curve from the top near 12.",
-   "at": null
+   "at": [
+    84.6,
+    105.2
+   ]
   },
   {
    "name": "Band",
    "text": "Black alligator leather with large scales and dark stitching, with a platinum pin buckle.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap ends straight between the lugs, with a small gap to the round case.",
-   "at": null
+   "at": [
+    100,
+    66
+   ]
   }
  ],
  "views": {
@@ -155,7 +211,7 @@
   "side": "The ring is rounded and the wall curves inwards to the back. The lugs swing out of the wall and bend down in one line. The flat crown has a slanting rope pattern around it and three tiny dots on its end.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -286,10 +342,10 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after tilted photos of two sister watches, no. 038/99T and no. 251-03T (Phillips). Side after a tilted photo of the crown side of no. 038/99T.",
+  "front": "Measured on the straight photo of the drawn watch, no. 53/99T, and laid over it. Small parts of the tourbillon and the openings after the close photo of the sister watch no. 38/99T.",
+  "views": "Back after the tilted photo of no. 38/99T, straightened on its six screws. Sides after the turned photo of the same watch, with 9.9 mm in total.",
   "facts": "The drawn watch from Sotheby's. Numbers, years and types from SJX, Sotheby's and Phillips. The calibre from Sotheby's and Phillips, the thickness from Revolution.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "No photo of the back or the side of no. 53/99T itself was found. Sotheby's says it has a see-through back with six screws.",
@@ -297,7 +353,11 @@
    "The thickness of 9.9 mm comes from one source only. The auction pages for the first type do not give it.",
    "How many were made is an estimate by collectors, not a number from the maker.",
    "Early screws in the back have a slot according to SJX. Those in the photos have three small holes or notches.",
-   "The calibre number: Sotheby's and Phillips say 1498, Revolution says 1463."
+   "The calibre number: Sotheby's and Phillips say 1498, Revolution says 1463.",
+   "The back shows a sister watch, no. 38/99T. Where that watch has its own number in the rim, the drawing has a plain bar.",
+   "The heights in the side views are estimates, because there is no straight photo of the side.",
+   "On the back, bars stand where the name of the maker and the name of the model are engraved or printed.",
+   "The wheels behind the tourbillon and in the small opening are partly hidden on the photos, so they are drawn in a simplified way."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

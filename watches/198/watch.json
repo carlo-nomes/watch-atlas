@@ -1,6 +1,5 @@
 {
  "id": 198,
- "status": "page",
  "slug": "chronoswiss-regulateur",
  "brand": "Chronoswiss",
  "model": "Régulateur",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat yellow gold, 38 mm wide, polished at the front with a brushed side.",
-   "at": null
+   "at": [
+    151,
+    86.5
+   ]
   },
   {
    "name": "Back ridge",
@@ -47,69 +49,108 @@
   {
    "name": "Lugs",
    "text": "Four straight gold bars that stand on the case, side by side with the strap. Each is rounded at the end.",
-   "at": null
+   "at": [
+    57,
+    70
+   ]
   },
   {
    "name": "Lug screws",
    "of": "Lugs",
    "text": "A gold screw head on the outer side of each lug near its end. It holds the bar for the strap.",
-   "at": null
+   "at": [
+    149.4,
+    217.8
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A round gold crown with deep ribs, like an onion, at 3.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A gold ring with fine even ridges all around. Inside it a smooth polished slope runs down to the dial.",
-   "at": null
+   "at": [
+    49.5,
+    189
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear and almost flat.",
-   "at": null
+   "at": [
+    143,
+    181
+   ]
   },
   {
    "name": "Dial",
    "text": "Silvery white and matt.",
-   "at": null
+   "at": [
+    136,
+    150
+   ]
   },
   {
    "name": "Lettering",
    "text": "Left of the centre a round emblem with the maker's name below it. Right of the centre the word Régulateur in flowing script. SWISS MADE at the lower edge.",
-   "at": null
+   "at": [
+    69,
+    140.8
+   ]
   },
   {
    "name": "Minute track",
    "text": "A thin black double circle split into sixty cells, with a thick short bar at every five minutes.",
-   "at": null
+   "at": [
+    100,
+    197.7
+   ]
   },
   {
    "name": "Minute numerals",
    "of": "Minute track",
    "text": "Thin black numerals 5, 10, 15 and on to 55, inside the track. Their feet point to the centre, so the lower ones stand upside down. There is no 60 and no 30, because the small dials stand there.",
-   "at": null
+   "at": [
+    55.6,
+    114.4
+   ]
   },
   {
    "name": "Hour markers",
    "text": "On the small dial at 12: slim black Roman numerals, all pointing to its middle. Numerals I and II show as short strokes.",
-   "at": null
+   "at": [
+    118,
+    111
+   ]
   },
   {
    "name": "Hour hand",
    "text": "In the small dial at 12, not in the centre. A short blue hand with a large round hub and a tip like a spade.",
-   "at": null
+   "at": [
+    88,
+    102.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A long, slim blue leaf from the centre of the watch to the track. Its hub is a small steel-coloured disc.",
-   "at": null
+   "at": [
+    126,
+    118.4
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "None from the centre. A thin blue needle with a widened middle and a tail that ends in a small disc runs in the dial at 6.",
-   "at": null
+   "at": [
+    90.5,
+    181.5
+   ]
   },
   {
    "name": "Date",
@@ -125,23 +166,35 @@
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "Shows the seconds. It lies between the centre and 6 and is a little larger than the hour dial, with 60, 10, 20, 30, 40 and 50 split by thin lines.",
-   "at": null
+   "at": [
+    114,
+    177
+   ]
   },
   {
    "name": "Small dial at 12",
    "of": "Small dials",
    "text": "Shows the hours. It lies between the centre and 12 and has a fine dotted edge.",
-   "at": null
+   "at": [
+    100,
+    90
+   ]
   },
   {
    "name": "Band",
    "text": "Brown leather with a grain, padded in the middle, with stitching in the same colour.",
-   "at": null
+   "at": [
+    100,
+    35
+   ]
   },
   {
    "name": "Join",
    "text": "The strap lies between the lug bars. A clear gap stays open between leather and case.",
-   "at": null
+   "at": [
+    100,
+    63
+   ]
   }
  ],
  "views": {
@@ -149,7 +202,7 @@
   "side": "A smooth brushed wall between two ridged gold bands, one at the ring and one at the back. The bar lugs stand on the wall and bend slightly down. The round crown stands out clearly.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -270,16 +323,18 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side after tilted photos of the drawn watch at Dr. Crott.",
+  "front": "Measured on the straight photo at Classic Driver of the same version, and laid over it. Colours, strap and hub of the minute hand after the photos of the drawn watch at Dr. Crott.",
+  "views": "Back after the tilted photo at Dr. Crott, straightened on its six notches. Sides after the turned photo there.",
   "facts": "Reference, size, movement and price from Dr. Crott. History from Chronoswiss, Classic Driver, Monochrome and Watchtime.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The first year is 1987 for the brand and Monochrome, and 1988 for Classic Driver and Watchtime, which says it was shown in Basel that year.",
    "First in series is the brand's claim, and Monochrome agrees. Monochrome adds that very rare regulator wristwatches existed earlier.",
    "The brand's page ties the first model to calibre 122. Watchtime, Classic Driver and Monochrome all say the first ones were wound by hand, and that is used here.",
-   "No thickness and no number made were found."
+   "No thickness and no number made were found.",
+   "The heights in the side views are estimates: no source gives the thickness, and there is no straight photo of the side.",
+   "The number 2560 in the gold oval on the movement belongs to the drawn watch."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

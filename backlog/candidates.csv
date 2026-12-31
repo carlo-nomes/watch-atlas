@@ -28,11 +28,11 @@ id,batch,maker,model,year,type,why,status
 127,2,Bulgari,Bulgari Bulgari,1977,dress,Name engraved round the ring,live
 128,2,Bulova,Lunar Pilot 96B258,2016,chronograph,Reissue of the Apollo 15 watch,live
 129,2,Timex,Marlin,1960,dress,Hand-wound reissue hero,live
-130,2,F.P. Journe,Tourbillon Souverain,1999,high-watchmaking,First wristwatch with remontoir tourbillon,page
+130,2,F.P. Journe,Tourbillon Souverain,1999,high-watchmaking,First wristwatch with remontoir tourbillon,live
 131,2,Sinn,103,1960,chronograph,Pilot chronograph,live
 132,2,Girard-Perregaux,Tourbillon with Three Gold Bridges,1991,high-watchmaking,Arrow bridges on the dial side,page
 133,2,Tissot,Navigator,1953,everyday,World time for the centenary,live
-134,2,Ulysse Nardin,Marine Chronometer 1846,1996,luxury-sport,Deck chronometer look,page
+134,2,Ulysse Nardin,Marine Chronometer 1846,1996,luxury-sport,Deck chronometer look,live
 135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,live
 136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,live
 137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",live
@@ -57,7 +57,7 @@ id,batch,maker,model,year,type,why,status
 156,3,Akrivia,Chronomètre Contemporain,2018,dress,Rexhep Rexhepi enamel dial,live
 157,3,Parmigiani Fleurier,Tonda PF,2021,luxury-sport,Knurled ring and micro-rotor,live
 158,3,Roger Dubuis,Excalibur,2005,high-watchmaking,Triple lugs and notched ring,page
-159,3,Daniel Roth,Tourbillon C187,1989,high-watchmaking,Double ellipse case,page
+159,3,Daniel Roth,Tourbillon C187,1989,high-watchmaking,Double ellipse case,live
 160,3,Gérald Genta,Gefica Safari,1984,luxury-sport,Bronze with compass,page
 161,3,Ikepod,Hemipode,1994,chronograph,Marc Newson pebble,page
 162,3,Ressence,Type 1,2012,high-watchmaking,Discs turn within discs,page
@@ -88,7 +88,7 @@ id,batch,maker,model,year,type,why,status
 187,4,Lemania,Series 2 monopusher,1955,chronograph,British issue one-button,live
 188,4,Yema,Superman,1963,dive,Ring lock,live
 189,4,Lip,Electronic,1958,electronic,First French electric,live
-190,4,Glashütte Original,Senator Chronometer,2009,dress,German chronometer,page
+190,4,Glashütte Original,Senator Chronometer,2009,dress,German chronometer,live
 191,4,GUB Glashütte,Spezimatic,1964,everyday,East German automatic,live
 192,4,Tutima,Military Chronograph 798,1985,chronograph,NATO issue,live
 193,4,Hanhart,417 ES,1956,chronograph,"Bundeswehr flyback, McQueen",live
@@ -96,7 +96,7 @@ id,batch,maker,model,year,type,why,status
 195,4,Stowa,Flieger Klassik,1997,pilot-field,Revived B-Uhr,live
 196,4,Junghans,Meister,1936,dress,Domed classic,live
 197,4,Damasko,DA36,2004,pilot-field,Ice-hardened steel,live
-198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,page
+198,4,Chronoswiss,Régulateur,1987,dress,First regulator wristwatch,live
 199,4,Braun,AW 10,1989,everyday,Dietrich Lubs design,live
 200,4,Porsche Design,Chronograph 1 1972,2022,chronograph,All black reissue,live
 201,5,Mondaine,Swiss Railways Classic,1986,everyday,Station clock dial,queued

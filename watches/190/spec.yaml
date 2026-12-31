@@ -1,0 +1,239 @@
+# Glashuette Original Senator Chronometer 58-01-01-04-04, white gold, 42 mm = 146 units.
+# Front, back and sides measured on photos of the drawn watch.
+watch: 190
+mm: 3.476
+colours: {gold: '#c9c6c1', light: '#e3e0db', bright: '#f6f4f0', dark: '#94918c', deep: '#55534f', slope: '#b9a98e', dial: '#e8e4db', sunk: '#dfdbd1', shade: '#a9a498', print: '#1a1a1c', name: '#6a6762', blue: '#1f5c86', blue_dark: '#12344d', date: '#f6f5f0', strap: '#212226', strap_edge: '#121316', stitch: '#4a4b50', scale: '#0c0d0f', lining: '#34363b', plate: '#e4e0dc', stripe: '#d3cfcb', recess: '#8b8985', edge: '#5b5956', steel: '#d5d4d2', brass: '#dca540', brass_dark: '#7d5a1d', ruby: '#8a2f63', letter: '#d48f2c'}
+case:
+  from: "phillips.com lot 8148 photo of the crown side (the drawn watch, seen from slightly above) and 12.3 mm in total"
+  kind: lugs
+  fill: {top: light, side: gold, under: dark}
+  line: [ink, 1.7]
+  body: {r: 70.6, profile: [[-1.6, 4.4], [0, 6], [.4, 15], [0, 26]]}
+  lug_gap: 74
+  lug_wall: 48
+  lug_inside: [[0, 37], [86, 37]]
+  lug_root: 48
+  lug_outside: [[48, 53.6], [54, 52.4], [62, 50.6], [70, 48.8], [77, 46.6], [82, 44.2], [85, 41.8], [86, 40]]
+  corner: 1
+  top: [[0, 27], [48, 27], [54, 26.6], [62, 24.6], [70, 20.6], [77, 14.6], [82, 8.4], [86, 2.4]]
+  below: [[0, 6], [48, 6], [54, 6.4], [62, 6], [70, 4.4], [77, 1.4], [82, -.8], [86, -1.6]]
+  back: {r: 70, profile: [[-7, 0], [-4, 1.4], [0, 2.4], [0, 4.4]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  angle: 90
+  z: 16
+  shape: round
+  profile: [[69, 6], [73.6, 6], [74, 8.8], [75, 9.6], [81.4, 9.6], [82.8, 8.8], [83.6, 7]]
+  ridges: {count: 26, inner: 75, outer: 81.4, width: .7}
+  cap_ring: none
+  fill: gold
+  cap: light
+- from: "phillips.com lot 8148 photo of the crown side (the drawn watch, seen from slightly above) and 12.3 mm in total"
+  angle: 122
+  z: 16
+  shape: round
+  profile: [[69.6, 2.6], [71, 2.6], [71.1, 1.6]]
+  ridges: none
+  cap_ring: none
+  fill: dark
+  cap: light
+band:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  kind: leather
+  joins: pins
+  start: 62
+  gap: none
+  fill: {face: strap, edge: strap_edge, lining: lining}
+  line: [ink, 1.8]
+  thickness: 9
+  curve: [[62, 15], [70, 15.4], [76, 14.4], [82, 11], [90, 4], [100, -6], [112, -19], [126, -35], [146, -59]]
+  half: [[62, 36.4], [90, 36], [115, 34.6], [146, 32.6]]
+  grain: {kind: crocodile, middle: 46, scale: 27, small: 11, seed: 4, colour: scale, width: 1.1}
+  stitching: {inset: 5.6, start: 84, colour: stitch, width: 1.1, dash: 3.4 2, across: false}
+ring:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  layers:
+  - {r: 73, fill: light, line: [ink, 1.3]}
+  - {r: 68.6, fill: gold, line: [dark, .8]}
+  - {r: 63.8, fill: bright, line: [deep, .7]}
+  - {r: 62.6, fill: slope, line: [deep, .5]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  layers:
+  - {r: 61, fill: dial, line: [deep, .7]}
+  patterns: none
+track:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  circles: [{r: 59.4, line: [print, .4]}, {r: 57.1, line: [print, .4]}]
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 57.1, to: 59.4, width: .4, fill: print, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 57.1, to: 60, width: 1.1, fill: print, line: none}
+markers:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  each: {shape: numeral, style: roman, four: IIII, at: 48.2, height: 12.4, thick: 1.25, thin: .4, serif: 0, stretch: .8, facing: out, fill: print}
+  except: {1: {shape: bar, ends: square, from: 42, to: 54.4, width: 1.3, fill: print, line: none}, 3: none, 5: none, 6: none, 7: none, 12: none}
+small_dials:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  list:
+  - centre: [0, -30.7]
+    shows: power reserve
+    layers: [{r: 19.6, fill: sunk, line: [shade, .8]}]
+    marks:
+    - {count: 1, first: 71, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 97, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 122, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 156, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 180, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 204, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 238, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 263, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 289, shape: bar, ends: square, from: 15.9, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 71, shape: bar, ends: square, from: 12.8, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 122, shape: bar, ends: square, from: 12.8, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 238, shape: bar, ends: square, from: 12.8, to: 18.2, width: .4, fill: print, line: none}
+    - {count: 1, first: 289, shape: bar, ends: square, from: 12.8, to: 18.2, width: .4, fill: print, line: none}
+    - {labels: [[97, "9"], [152, "18"], [208, "27"], [263, "36"]], shape: numeral, at: 12.8, height: 3.3, width: 4.4, style: serif, weight: bold, stroke: 0, facing: in, fill: print}
+    hands: [{angle: 290, shape: points, curved: false, points: [[-1, .4], [3, .4], [10, .55], [14, .4], [16.8, .1]], fill: blue, line: [blue_dark, .3]}]
+    hub: [{r: 1.7, fill: blue, line: [blue_dark, .4]}, {r: .6, fill: steel, line: none}]
+  - centre: [0, 31.2]
+    shows: running seconds
+    layers: [{r: 24.4, fill: sunk, line: [shade, .9]}, {r: 23.1, fill: sunk, line: [print, .4]}, {r: 21.5, fill: sunk, line: [print, .4]}]
+    marks:
+    - {count: 60, first: 0, shape: bar, ends: square, from: 21.5, to: 23.1, width: .4, fill: print, line: none}
+    - {count: 1, first: 30, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {count: 1, first: 90, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {count: 1, first: 150, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {count: 1, first: 180, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {count: 1, first: 210, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {count: 1, first: 270, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {count: 1, first: 330, shape: bar, ends: square, from: 18.6, to: 23.1, width: .6, fill: print, line: none}
+    - {labels: [[0, "60"], [60, "10"], [300, "50"]], shape: numeral, at: 18.4, height: 4, width: 5.2, style: serif, weight: normal, stroke: 0, facing: out, fill: print}
+    - {labels: [[120, "20"], [240, "40"]], shape: numeral, at: 18.8, height: 4, width: 5.2, style: serif, weight: normal, stroke: 0, facing: in, fill: print}
+    hands: [{angle: 0, shape: points, curved: false, points: [[-12, .1], [-10.6, .9], [-9.4, 1.1], [-8.4, .8], [-7, .35], [0, .5], [10, .5], [22, .2]], fill: blue, line: [blue_dark, .3]}]
+    hub: [{r: 1.8, fill: blue, line: [blue_dark, .4]}, {r: .6, fill: steel, line: none}]
+windows:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  list:
+  - {shows: date, centre: [44.4, .8], turn: 0, shape: rectangle, width: 16.6, height: 9.6, corner: 0, fill: date, line: [shade, .5], frame: none, text: [{value: 24, height: 8.2, width: 14.4, style: serif, weight: bold, fill: print}]}
+custom:
+- after: small_dials
+  z: dial
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  items:
+  - {kind: shape, points: [[13.53, -42.88], [14.84, -41.24], [15.95, -39.47], [16.85, -37.58], [17.53, -35.59], [17.98, -33.55], [18.18, -31.46], [18.15, -29.37], [17.88, -27.29], [17.37, -25.26], [16.63, -23.3], [15.67, -21.44], [14.5, -19.7], [13.14, -18.1], [11.6, -16.68], [9.91, -15.44], [8.09, -14.4], [6.17, -13.58], [4.16, -12.98], [2.09, -12.62], [0.0, -12.5], [-2.09, -12.62], [-4.16, -12.98], [-6.17, -13.58], [-8.09, -14.4], [-9.91, -15.44], [-11.6, -16.68], [-13.14, -18.1], [-14.5, -19.7], [-15.67, -21.44], [-16.63, -23.3], [-17.37, -25.26], [-17.88, -27.29], [-18.15, -29.37], [-18.18, -31.46], [-17.98, -33.55], [-17.53, -35.59], [-16.85, -37.58], [-15.95, -39.47], [-14.84, -41.24], [-13.53, -42.88], [-11.82, -41.34], [-12.96, -39.91], [-13.93, -38.36], [-14.72, -36.71], [-15.31, -34.98], [-15.7, -33.19], [-15.89, -31.37], [-15.86, -29.54], [-15.62, -27.72], [-15.17, -25.95], [-14.53, -24.23], [-13.69, -22.61], [-12.66, -21.09], [-11.48, -19.69], [-10.14, -18.45], [-8.66, -17.37], [-7.07, -16.46], [-5.39, -15.74], [-3.63, -15.22], [-1.83, -14.91], [0.0, -14.8], [1.83, -14.91], [3.63, -15.22], [5.39, -15.74], [7.07, -16.46], [8.66, -17.37], [10.14, -18.45], [11.48, -19.69], [12.66, -21.09], [13.69, -22.61], [14.53, -24.23], [15.17, -25.95], [15.62, -27.72], [15.86, -29.54], [15.89, -31.37], [15.7, -33.19], [15.31, -34.98], [14.72, -36.71], [13.93, -38.36], [12.96, -39.91], [11.82, -41.34]], fill: none, line: [print, .4]}
+  - {kind: shape, points: [[-8.2, -51], [-8.2, -46.8], [-4.8, -40.6], [4.8, -40.6], [8.2, -46.8], [8.2, -51]], fill: dial, line: none}
+  - {kind: line, through: [[-8.4, -47.6], [-4.8, -40.6], [4.8, -40.6], [8.4, -47.6]], colour: shade, width: .8}
+  - {kind: shape, points: [[-3.9, -54.4], [-2.4, -54.4], [.2, -42], [-1.3, -42]], fill: print, line: none}
+  - {kind: line, through: [[-.2, -54.2], [-3.9, -42.2]], colour: print, width: .4}
+  - {kind: shape, points: [[.9, -54.4], [2.2, -54.4], [2.2, -42], [.9, -42]], fill: print, line: none}
+  - {kind: shape, points: [[2.9, -54.4], [4.2, -54.4], [4.2, -42], [2.9, -42]], fill: print, line: none}
+  - {kind: line, through: [[-4, -54.2], [4.4, -54.2]], colour: print, width: .4}
+  - {kind: line, through: [[-4, -42.2], [4.4, -42.2]], colour: print, width: .4}
+  - {kind: shape, points: [[28.91, 46.12], [29.99, 45.5], [23.7, 38.48], [23.24, 39.78]], fill: print, line: none}
+  - {kind: shape, points: [[24.95, 48.41], [25.29, 48.21], [22.68, 41.18], [22.45, 41.68]], fill: print, line: none}
+  - {kind: shape, points: [[30.12, 44.97], [24.23, 48.37], [24.43, 48.71], [30.32, 45.31]], fill: print, line: none}
+  - {kind: shape, points: [[-22.8, 49.65], [-21.73, 50.27], [-20.18, 45.57], [-20.62, 44.98], [-21.04, 44.28]], fill: print, line: none}
+  - {kind: shape, points: [[-26.77, 47.36], [-26.42, 47.56], [-22.12, 42.37], [-22.31, 41.97]], fill: print, line: none}
+  - {kind: shape, points: [[-21.2, 50.12], [-27.09, 46.72], [-27.29, 47.06], [-21.4, 50.46]], fill: print, line: none}
+  - {kind: shape, points: [[-29.64, 45.7], [-28.57, 46.32], [-23.81, 38.08], [-24.24, 36.35]], fill: print, line: none}
+  - {kind: shape, points: [[-25.52, 33.76], [-31.72, 44.5], [-30.65, 45.12], [-24.54, 34.55], [-24.58, 34.31]], fill: print, line: none}
+  - {kind: text, text: AB, x: -8.6, y: -39, turn: -48, width: 4.6, height: 2.9, style: serif, weight: bold, fill: print}
+  - {kind: text, text: AUF, x: 9.2, y: -39.2, turn: 48, width: 6.8, height: 2.9, style: serif, weight: bold, fill: print}
+  - {kind: shape, centre: [0, -17.3], r: 1.7, fill: ink, line: [shade, .4]}
+  - {kind: shape, points: [[33.7, -6.1], [53.6, -6.1], [54.3, -3], [54.6, .4], [54.3, 3.8], [53.6, 6.8], [33.7, 6.8]], fill: sunk, line: [shade, .6]}
+- after: windows
+  z: dial
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  items:
+  - {kind: line, through: [[36.5, -3.6], [52.4, -3.6], [52.4, 5.6]], colour: dark, width: .8}
+  - {kind: line, through: [[44.9, -3.4], [45.5, .8], [44.9, 5.6]], curved: true, colour: shade, width: .5}
+lettering:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  lines:
+  - {kind: bar, x: -22.6, y: -1, width: 27, height: 2, fill: name}
+  - {kind: bar, x: -21.8, y: 4.6, width: 14, height: 1.3, fill: name}
+  - {kind: around, text: CHRONOMETER, centre: [0, -30.7], r: 22.4, a0: 212, a1: 148, height: 2.4, facing: in, style: serif, weight: bold, fill: print}
+  - {kind: around, text: GLASHÜTTE I/SA, centre: [0, 31.2], r: 14.4, a0: 232, a1: 128, height: 2.2, facing: in, style: serif, weight: normal, fill: print}
+  - {kind: around, text: MADE IN, r: 55, a0: 204, a1: 195.5, height: 1.4, facing: in, style: sans, weight: normal, fill: print}
+  - {kind: around, text: GERMANY, r: 55, a0: 164, a1: 154.5, height: 1.4, facing: in, style: sans, weight: normal, fill: print}
+hands:
+  from: "phillips.com lot 8148 photo 1 (the drawn watch, straight front, 3 pixels per unit, height corrected by 4 per cent); dial details from the second front photo in refs.json"
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[3, 1.2], [6, 1.6], [10, 1.8], [13.6, 1.2], [15.4, 1.2], [16.2, 2], [17.2, 2.9], [18.4, 3.4], [19.6, 3.5], [20.8, 3.2], [22, 2.5], [23.2, 1.7], [24.8, 1.1], [31, .7], [38.4, .1]], fill: blue, line: [blue_dark, .4]}
+  minute: {shape: points, curved: false, points: [[3, 1.3], [10, 1.5], [16, 1.8], [22, 1.4], [28, 1.1], [34, 1.2], [42, 1.3], [48, 1], [59.2, .1]], fill: blue, line: [blue_dark, .4]}
+  hub:
+  - {r: 3.9, fill: blue, line: [blue_dark, .5]}
+  - {r: 3, fill: steel, line: [blue_dark, .4]}
+heights:
+  from: "phillips.com lot 8148 photo of the crown side (the drawn watch, seen from slightly above) and 12.3 mm in total"
+  ring: {r: 73, profile: [[-2, 26], [0, 27.4], [0, 31.4], [-2.2, 33.6], [-3, 34.6], [-6.4, 37.6], [-9, 39]], teeth: none, fill: gold, cap: light, face: [[61, 37], [63.8, 39.2], [68.6, 36.4], [73, 32]]}
+  dial: 35
+  glass: {r: 64, profile: [[0, 38.8], [-1.6, 40.4], [-14, 42], [-44, 42.6]]}
+back:
+  from: "phillips.com lot 8148 photo of the back (the drawn watch, straight, 2.9 pixels per unit)"
+  strap: {fold: 5, stitching: none}
+  items:
+  - {kind: shape, r: 72.6, fill: light, line: [ink, 1.6]}
+  - {kind: shape, r: 70.4, fill: gold, line: [deep, .6]}
+  - {kind: shape, r: 64.6, fill: dark, line: [deep, .7]}
+  - {kind: shape, r: 62.6, fill: recess, line: [ink, 1.1]}
+  - {kind: shape, points: [[21.21, -58.26], [25.22, -56.64], [29.11, -54.74], [32.85, -52.58], [36.44, -50.16], [39.85, -47.49], [43.07, -44.6], [46.07, -41.49], [48.86, -38.17], [51.4, -34.67], [53.69, -31.0], [55.73, -27.18], [57.49, -23.23], [58.97, -19.16], [60.16, -15.0], [61.06, -10.77], [61.66, -6.48], [61.96, -2.16], [61.96, 2.16], [61.66, 6.48], [61.06, 10.77], [60.16, 15.0], [58.97, 19.16], [57.49, 23.23], [55.73, 27.18], [53.69, 31.0], [51.4, 34.67], [48.86, 38.17], [46.07, 41.49], [43.07, 44.6], [39.85, 47.49], [36.44, 50.16], [32.85, 52.58], [29.11, 54.74], [25.22, 56.64], [21.21, 58.26], [17.09, 59.6], [12.89, 60.65], [8.63, 61.4], [4.32, 61.85], [0.0, 62.0], [5, 61], [9, 42], [12, 20], [36, 2], [52, -18]], fill: plate, line: none}
+  - {kind: shape, points: [[32.84, 46.2], [30.47, 46.39], [28.1, 46.31], [25.76, 45.95], [23.47, 45.33], [21.27, 44.44], [19.19, 43.3], [17.25, 41.93], [15.49, 40.34], [13.92, 38.56], [12.58, 36.61], [11.46, 34.51], [10.6, 32.3], [10.0, 30.01], [9.67, 27.66], [9.61, 25.29], [9.83, 22.93], [10.33, 20.61], [11.09, 18.36], [12.1, 16.21], [13.36, 14.2], [14.84, 12.35], [16.53, 10.68], [18.4, 9.22], [20.42, 7.99], [22.58, 7.0], [24.83, 6.26], [27.16, 5.8], [29.53, 5.61], [31.9, 5.69], [34.24, 6.05], [42, -3], [50, -13], [57, -19], [58.59, -19.04], [59.54, -15.81], [60.31, -12.54], [60.9, -9.24], [61.32, -5.9], [61.55, -2.55], [61.59, 0.81], [61.46, 4.16], [61.14, 7.51]], fill: recess, line: [edge, .6]}
+  - {kind: balance, centre: [30, 26], r: 16.4, width: 2, fill: brass, turn: 170}
+  - {kind: teeth, centre: [30, 26], count: 18, from: 17, to: 18.6, width: 1.8, colour: brass}
+  - {kind: shape, points: [[5, 61], [7, 50], [9.6, 41], [13, 37.6], [10, 37.6], [5.4, 35.4], [3.2, 31], [5, 26.4], [10, 24.2], [10.6, 18], [15, 12], [22, 8], [30, 6], [36, 4.6], [40, 0.6], [45, -7], [51, -13], [55, -16], [57, -21], [62, -24], [58.41, -23.6], [56.56, -27.75], [54.41, -31.75], [51.98, -35.59], [49.28, -39.25], [46.32, -42.7], [43.13, -45.93], [39.7, -48.91], [36.08, -51.65], [32.26, -54.11], [28.27, -56.3], [24.14, -58.19], [19.89, -59.78], [15.53, -61.06], [11.08, -62.02], [6.59, -62.65], [2.05, -62.97], [-2.49, -62.95], [-7.02, -62.61], [-11.52, -61.94], [-15.95, -60.95], [-20.3, -59.64], [-24.55, -58.02], [-28.67, -56.1], [-32.64, -53.89], [-36.43, -51.4], [-40.04, -48.64], [-43.45, -45.62], [-46.62, -42.37], [-49.55, -38.9], [-52.23, -35.23], [-54.63, -31.37], [-56.75, -27.35], [-58.58, -23.19], [-60.1, -18.91], [-61.3, -14.53], [-62.19, -10.07], [-62.75, -5.56], [-62.99, -1.03], [-62.9, 3.52], [-62.48, 8.04], [-61.74, 12.52], [-60.68, 16.94], [-59.3, 21.27], [-57.61, 25.49], [-55.63, 29.58], [-53.35, 33.51], [-50.8, 37.27], [-47.98, 40.83], [-44.91, 44.18], [-41.61, 47.31], [-38.09, 50.18], [-34.37, 52.8], [-30.48, 55.14], [-26.43, 57.19], [-22.23, 58.95], [-17.93, 60.4], [-13.53, 61.53], [-9.06, 62.35], [-4.54, 62.84], [-0.0, 63.0]], fill: plate, line: none}
+  - {kind: pattern, pattern: stripes, points: [[5, 61], [7, 50], [9.6, 41], [13, 37.6], [10, 37.6], [5.4, 35.4], [3.2, 31], [5, 26.4], [10, 24.2], [10.6, 18], [15, 12], [22, 8], [30, 6], [36, 4.6], [40, 0.6], [45, -7], [51, -13], [55, -16], [57, -21], [62, -24], [58.41, -23.6], [56.56, -27.75], [54.41, -31.75], [51.98, -35.59], [49.28, -39.25], [46.32, -42.7], [43.13, -45.93], [39.7, -48.91], [36.08, -51.65], [32.26, -54.11], [28.27, -56.3], [24.14, -58.19], [19.89, -59.78], [15.53, -61.06], [11.08, -62.02], [6.59, -62.65], [2.05, -62.97], [-2.49, -62.95], [-7.02, -62.61], [-11.52, -61.94], [-15.95, -60.95], [-20.3, -59.64], [-24.55, -58.02], [-28.67, -56.1], [-32.64, -53.89], [-36.43, -51.4], [-40.04, -48.64], [-43.45, -45.62], [-46.62, -42.37], [-49.55, -38.9], [-52.23, -35.23], [-54.63, -31.37], [-56.75, -27.35], [-58.58, -23.19], [-60.1, -18.91], [-61.3, -14.53], [-62.19, -10.07], [-62.75, -5.56], [-62.99, -1.03], [-62.9, 3.52], [-62.48, 8.04], [-61.74, 12.52], [-60.68, 16.94], [-59.3, 21.27], [-57.61, 25.49], [-55.63, 29.58], [-53.35, 33.51], [-50.8, 37.27], [-47.98, 40.83], [-44.91, 44.18], [-41.61, 47.31], [-38.09, 50.18], [-34.37, 52.8], [-30.48, 55.14], [-26.43, 57.19], [-22.23, 58.95], [-17.93, 60.4], [-13.53, 61.53], [-9.06, 62.35], [-4.54, 62.84], [-0.0, 63.0]], step: 11, turn: 120, offset: 5.5, colour: stripe, line_width: 3.6}
+  - {kind: shape, points: [[5, 61], [7, 50], [9.6, 41], [13, 37.6], [10, 37.6], [5.4, 35.4], [3.2, 31], [5, 26.4], [10, 24.2], [10.6, 18], [15, 12], [22, 8], [30, 6], [36, 4.6], [40, 0.6], [45, -7], [51, -13], [55, -16], [57, -21], [62, -24], [58.41, -23.6], [56.56, -27.75], [54.41, -31.75], [51.98, -35.59], [49.28, -39.25], [46.32, -42.7], [43.13, -45.93], [39.7, -48.91], [36.08, -51.65], [32.26, -54.11], [28.27, -56.3], [24.14, -58.19], [19.89, -59.78], [15.53, -61.06], [11.08, -62.02], [6.59, -62.65], [2.05, -62.97], [-2.49, -62.95], [-7.02, -62.61], [-11.52, -61.94], [-15.95, -60.95], [-20.3, -59.64], [-24.55, -58.02], [-28.67, -56.1], [-32.64, -53.89], [-36.43, -51.4], [-40.04, -48.64], [-43.45, -45.62], [-46.62, -42.37], [-49.55, -38.9], [-52.23, -35.23], [-54.63, -31.37], [-56.75, -27.35], [-58.58, -23.19], [-60.1, -18.91], [-61.3, -14.53], [-62.19, -10.07], [-62.75, -5.56], [-62.99, -1.03], [-62.9, 3.52], [-62.48, 8.04], [-61.74, 12.52], [-60.68, 16.94], [-59.3, 21.27], [-57.61, 25.49], [-55.63, 29.58], [-53.35, 33.51], [-50.8, 37.27], [-47.98, 40.83], [-44.91, 44.18], [-41.61, 47.31], [-38.09, 50.18], [-34.37, 52.8], [-30.48, 55.14], [-26.43, 57.19], [-22.23, 58.95], [-17.93, 60.4], [-13.53, 61.53], [-9.06, 62.35], [-4.54, 62.84], [-0.0, 63.0]], fill: none, line: [edge, .9]}
+  - {kind: shape, centre: [10, 31], r: 6.7, fill: plate, line: [edge, .7]}
+  - {kind: shape, points: [[33, 20], [39, 10], [43, 0], [49, -7], [56.4, -12.4], [58.6, -6], [58.6, 6], [55.4, 12.6], [49, 16.4], [43, 17.4], [37, 23.6]], curved: true, fill: brass, line: [edge, .9]}
+  - {kind: shape, points: [[37.96, 13.88], [41.92, 7.28], [44.56, 0.68], [48.52, -3.94], [53.41, -7.5], [54.86, -3.28], [54.86, 4.64], [52.75, 9.0], [48.52, 11.5], [44.56, 12.16], [40.6, 16.26]], curved: true, fill: none, line: [brass_dark, .6]}
+  - {kind: shape, centre: [50, 4.6], r: 7.6, fill: brass, line: [steel, 2]}
+  - {kind: shape, centre: [50, 4.6], r: 8.6, fill: none, line: [edge, .5]}
+  - {kind: line, through: [[33, 24], [44, 13]], colour: edge, width: 4.4}
+  - {kind: line, through: [[33, 24], [44, 13]], colour: steel, width: 3.2}
+  - {kind: shape, centre: [30, 26], r: 6, fill: steel, line: [edge, .8]}
+  - {kind: shape, centre: [30, 26], r: 3.6, fill: brass, line: [brass_dark, .5]}
+  - {kind: wheel, centre: [-25.5, -25.4], r: 23, fill: steel, line: [ink, .9], teeth: 84, hub: 20.6}
+  - {kind: wheel, centre: [23, -24.8], r: 22.6, fill: steel, line: [ink, .9], teeth: 84, hub: 19}
+  - {kind: shape, centre: [23, -24.8], r: 16.6, fill: recess, line: [edge, .6]}
+  - {kind: wheel, centre: [16.6, -36], r: 5.4, fill: brass, line: [brass_dark, .5], teeth: 20, hub: 2}
+  - {kind: wheel, centre: [35, -24], r: 5.4, fill: brass, line: [brass_dark, .5], teeth: 20, hub: 2}
+  - {kind: wheel, centre: [17.4, -13.6], r: 5.4, fill: brass, line: [brass_dark, .5], teeth: 20, hub: 2}
+  - {kind: wheel, centre: [23, -24.8], r: 8.4, fill: brass, line: [brass_dark, .5], teeth: 30, hub: 6}
+  - {kind: line, through: [[23, -24.8], [11.9, -39.0]], colour: edge, width: 4}
+  - {kind: line, through: [[23, -24.8], [40.9, -26.7]], colour: edge, width: 4}
+  - {kind: line, through: [[23, -24.8], [16.3, -8.1]], colour: edge, width: 4}
+  - {kind: line, through: [[23, -24.8], [11.9, -39.0]], colour: steel, width: 2.8}
+  - {kind: line, through: [[23, -24.8], [40.9, -26.7]], colour: steel, width: 2.8}
+  - {kind: line, through: [[23, -24.8], [16.3, -8.1]], colour: steel, width: 2.8}
+  - {kind: wheel, centre: [-8, -46.6], r: 7.4, fill: steel, line: [ink, .8], teeth: 26, hub: 5.4}
+  - {kind: wheel, centre: [5.6, -46.6], r: 7.4, fill: steel, line: [ink, .8], teeth: 26, hub: 5.4}
+  - {kind: shape, centre: [23, -24.8], r: 5.2, fill: steel, line: [edge, .7]}
+  - {kind: screws, size: 4, fill: steel, slot: ink, at: [[-25.5, -25.4, 12], [23, -24.8, 70], [-8, -46.6, 130], [5.6, -46.6, 90]]}
+  - {kind: screws, size: 3.4, fill: steel, slot: ink, at: [[-30.4, -49.4, 150], [-54.4, -26.2, 100], [52, -27, 100], [-10.6, 57, 90]]}
+  - {kind: screws, size: 2, fill: blue, slot: ink, at: [[-.6, -56, 30], [51.8, -19.6, 0], [33, 1, 120], [50, 4.6, 60], [-.4, 54.2, 60], [-57, 10.2, 120]]}
+  - {kind: shape, centre: [-59, 4], r: 1.7, fill: ink, line: none}
+  - {kind: jewels, r: 2.4, fill: ruby, rim: brass, at: [[-28.6, 2.8], [-13.4, 15], [-1.6, 31], [10.2, 31], [30, 26]]}
+  - {kind: jewels, r: 1.5, fill: ruby, rim: steel, at: [[20, 30.4]]}
+  - {kind: screws, size: 1.3, fill: blue, slot: ink, at: [[-32.4, 0, 0], [-24.6, 1, 0], [-29.4, 7.2, 0], [-11.4, 11, 0], [-18, 15.4, 0], [-10.6, 18.6, 0], [.6, 27, 0], [-6.4, 31, 0], [.6, 34.8, 0]]}
+  - {kind: around, text: FIFTY-EIGHT (58), centre: [-25.5, -25.4], r: 28.4, a0: 262, a1: 205, height: 2.4, facing: in, style: sans, weight: normal, fill: letter}
+  - {kind: around, text: JEWELS, centre: [-25.5, -25.4], r: 28.4, a0: 169, a1: 145, height: 2.4, facing: in, style: sans, weight: normal, fill: letter}
+  - {kind: around, text: ADJUSTED TO FIVE (5) POSITIONS, r: 57.6, a0: 252, a1: 198, height: 2.5, facing: in, style: sans, weight: normal, fill: letter}
+  - {kind: around, text: MADE IN GERMANY, centre: [30, 26], r: 25, a0: 279, a1: 348, height: 2.2, facing: out, style: sans, weight: normal, fill: letter}
+  - {kind: bar, x: -28, y: 27, turn: 42, width: 34, height: 2.6, fill: letter}
+  - {kind: bar, x: -33.4, y: 33, turn: 42, width: 16, height: 1.8, fill: letter}
+  - {kind: shape, r: 63.6, fill: none, line: [dark, 2.4]}
+  - {kind: shape, r: 62.4, fill: none, line: [ink, 1.1]}
+  - {kind: around, r: 67.6, a0: 212, a1: 190, height: 1.4, fill: deep}
+  - {kind: around, r: 67.6, a0: 170, a1: 150, height: 1.4, fill: deep}
+  - {kind: around, r: 67.6, a0: 284, a1: 297, height: 1.4, fill: deep}
+  - {kind: around, r: 67.6, a0: 65, a1: 82, height: 1.4, fill: deep}
+  - {kind: shape, points: [[-67.6, -7], [-65.6, 0], [-67.6, 7], [-69.6, 0]], fill: gold, line: [deep, .6]}
+  - {kind: screws, size: 2.7, fill: light, slot: ink, at: [[39.7, -54.7, 70], [64.3, 20.9, 40], [0, 67.6, 150], [-64.3, 20.9, 0], [-39.7, -54.7, 50]]}

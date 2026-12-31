@@ -1,0 +1,214 @@
+# Ulysse Nardin Marine Chronometer 1846, ref. 263-22, steel, 38 mm over the ring = 146 units.
+# Front, back and sides measured on the four photos of the drawn watch.
+watch: 134
+mm: 3.842
+colours: {steel: '#c9cac9', light: '#e6e7e6', bright: '#f6f6f5', dark: '#8f9191', deep: '#4c4e4f', slope: '#d3cdc7', seal: '#4a4a40', dial: '#f7f7f5', print: '#111114', name: '#45454a', red: '#b3202c', blue: '#141b33', lume: '#e6e39a', disc: '#7f868d', strap: '#26272a', strap_edge: '#151618', stitch: '#050506', scale: '#121315', lining: '#b79f70', centre: '#d6d2c9', engr: '#7d7a72', screw: '#7c7873'}
+case:
+  from: "Heritage lot 13025 photos 2 and 3 (crown side and left side of the drawn watch, seen about 18 degrees from above, heights corrected for that) and 11 mm in total"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 70, profile: [[-4.4, 3.6], [-2.6, 9], [-1, 16], [0, 22.4]]}
+  lug_gap: 78
+  lug_wall: 50
+  lug_inside: [[0, 39], [79, 39]]
+  lug_root: 48
+  lug_outside: [[48, 52.2], [54, 51], [62, 49.4], [70, 47.4], [76, 45.8], [79, 45]]
+  corner: .6
+  top: [[0, 21.6], [58, 21.6], [64, 20.2], [70, 17], [75, 12.8], [79, 8]]
+  below: [[0, 4], [50, 4.4], [58, 3.2], [66, .4], [72, -2.2], [76, -3], [79, -3]]
+  back: {r: 65.6, profile: [[-9, 0], [-2, .6], [0, 2], [0, 4]], fill: light}
+  facets: none
+  studs: none
+crowns:
+- from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  angle: 90
+  z: 13.4
+  shape: round
+  profile: [[68, 8], [73.2, 8.6], [73.8, 9.9], [74.6, 10.2], [79, 10.2], [84, 10.2], [85.2, 9.6], [86, 8.4], [86.6, 6.6], [87, 4.6]]
+  ridges: {count: 22, inner: 74.8, outer: 83.6, width: .9}
+  cap_ring: none
+  fill: steel
+  cap: light
+band:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  kind: leather
+  joins: pins
+  start: 70.6
+  gap: 1.6
+  fill: {face: strap, edge: strap_edge, lining: lining}
+  line: [ink, 1.8]
+  thickness: 9
+  curve: [[70.6, 6.4], [74, 7.6], [79, 5], [87, -1], [97, -11], [109, -25], [124, -45], [146, -78]]
+  half: [[70.6, 38.4], [90, 38], [115, 36.8], [146, 35]]
+  grain: {kind: crocodile, middle: 52, scale: 30, small: 13, seed: 6, colour: scale, width: 1}
+  stitching: {inset: 9, start: 84, colour: stitch, width: 1.6, dash: 4 2, across: false}
+ring:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  layers:
+  - {r: 73, fill: steel, line: [ink, 1.3]}
+  - {r: 71, fill: light, line: [dark, .6]}
+  - {r: 67.6, fill: bright, line: [dark, .6]}
+  - {r: 66.6, fill: seal, line: [ink, .4]}
+  - {r: 65, fill: slope, line: [deep, .4]}
+  edge: {count: 112, from: 71, to: 72.5, width: 1.1, fill: deep}
+  scale: none
+  screws: none
+dial:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  layers:
+  - {r: 58.2, fill: dial, line: [dark, .7]}
+  patterns: none
+track:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  circles: [{r: 56.7, line: [print, .8]}, {r: 53.7, line: [print, .8]}]
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 53.7, to: 56.7, width: .7, fill: print, line: none}
+markers:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  each: {shape: numeral, style: roman, four: IIII, at: 47.7, height: 9.8, thick: 2, thin: .6, serif: 3.4, stretch: .84, facing: out, fill: print}
+  except: {5: none, 6: none, 7: none}
+small_dials:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  list:
+  - centre: [0, 27.3]
+    shows: running seconds
+    layers: [{r: 24.5, fill: dial, line: [print, .7]}, {r: 22, fill: dial, line: [print, .5]}, {r: 16.1, fill: dial, line: [print, .5]}]
+    marks:
+    - {count: 60, first: 0, shape: bar, ends: square, from: 22, to: 24.5, width: .5, fill: print, line: none}
+    - {count: 6, first: 30, shape: bar, ends: square, from: 16.1, to: 24.5, width: .7, fill: print, line: none}
+    - {labels: [[0, "60"], [60, "10"], [300, "50"]], shape: numeral, at: 18.9, height: 4, width: 5.2, style: sans, weight: normal, stroke: .2, facing: out, fill: print}
+    - {labels: [[120, "20"], [240, "40"]], shape: numeral, at: 18.9, height: 4, width: 5.2, style: sans, weight: normal, stroke: .2, facing: in, fill: print}
+    hands: none
+windows:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  list:
+  - {shows: date, centre: [0, 39.4], turn: 0, shape: rectangle, width: 13.2, height: 13.2, corner: 6.59, fill: disc, line: [deep, .6], frame: none, text: [{value: 24, height: 6.4, width: 6.2, style: sans, weight: normal, fill: print}]}
+custom:
+- after: markers
+  z: dial
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  items:
+  - {kind: shape, centre: [0.0, -55.2], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [27.6, -47.8], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [47.8, -27.6], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [55.2, -0.0], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [47.8, 27.6], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [27.6, 47.8], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [0.0, 55.2], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [-27.6, 47.8], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [-47.8, 27.6], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [-55.2, 0.0], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [-47.8, -27.6], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, centre: [-27.6, -47.8], r: 1.45, fill: lume, line: [print, .5]}
+  - {kind: shape, points: [[27.99, 44.58], [29.81, 43.53], [23.12, 37.29], [22.22, 39.18], [22.21, 39.2]], fill: print, line: none}
+  - {kind: shape, points: [[23.7, 47.05], [24.22, 46.75], [22.03, 39.5], [21.63, 40.18]], fill: print, line: none}
+  - {kind: shape, points: [[30.33, 42.53], [26.87, 44.53], [27.17, 45.05], [30.63, 43.05]], fill: print, line: none}
+  - {kind: shape, points: [[24.96, 45.63], [22.54, 47.03], [22.84, 47.55], [25.26, 46.15]], fill: print, line: none}
+  - {kind: shape, points: [[-21.49, 48.33], [-19.67, 49.38], [-18.52, 44.35], [-19.48, 43.29], [-20.13, 42.41]], fill: print, line: none}
+  - {kind: shape, points: [[-25.78, 45.85], [-25.26, 46.15], [-20.84, 41.45], [-20.95, 41.3], [-21.17, 40.94]], fill: print, line: none}
+  - {kind: shape, points: [[-18.55, 49.33], [-22.02, 47.33], [-22.32, 47.85], [-18.85, 49.85]], fill: print, line: none}
+  - {kind: shape, points: [[-23.92, 46.23], [-26.35, 44.83], [-26.65, 45.35], [-24.22, 46.75]], fill: print, line: none}
+  - {kind: shape, points: [[-24.56, 35.24], [-29.46, 43.73], [-27.64, 44.78], [-23.21, 37.1], [-23.28, 36.94], [-23.72, 35.73]], fill: print, line: none}
+  - {kind: shape, points: [[-26.69, 44.63], [-29.81, 42.83], [-30.11, 43.35], [-26.99, 45.15]], fill: print, line: none}
+  - {kind: shape, points: [[-25.21, 34.87], [-25.51, 35.39], [-23.4, 36.6], [-23.72, 35.73]], fill: print, line: none}
+  - {kind: shape, points: [[-25.86, 34.49], [-27.68, 33.44], [-32.58, 41.93], [-30.76, 42.98]], fill: print, line: none}
+  - {kind: shape, points: [[-29.81, 42.83], [-32.93, 41.03], [-33.23, 41.55], [-30.11, 43.35]], fill: print, line: none}
+  - {kind: shape, points: [[-25.21, 34.87], [-28.33, 33.07], [-28.63, 33.59], [-25.51, 35.39]], fill: print, line: none}
+  - {kind: line, through: [[6.25, -39.88], [6.98, -41.19]], colour: print, width: 0.5}
+  - {kind: line, through: [[7.03, -39.42], [7.84, -40.68]], colour: print, width: 0.5}
+  - {kind: line, through: [[7.76, -38.9], [8.67, -40.1]], colour: print, width: 0.5}
+  - {kind: line, through: [[8.46, -38.34], [9.45, -39.47]], colour: print, width: 0.5}
+  - {kind: line, through: [[9.12, -37.72], [10.18, -38.78]], colour: print, width: 0.5}
+  - {kind: line, through: [[11.17, -35.05], [12.47, -35.8]], colour: print, width: 0.5}
+  - {kind: line, through: [[12.46, -31.94], [13.91, -32.33]], colour: print, width: 0.5}
+  - {kind: line, through: [[12.89, -29.05], [14.39, -29.1]], colour: print, width: 0.5}
+  - {kind: line, through: [[11.69, -23.15], [13.05, -22.51]], colour: print, width: 0.5}
+  - {kind: line, through: [[10.17, -20.66], [11.35, -19.73]], colour: print, width: 0.5}
+  - {kind: line, through: [[8.12, -18.57], [9.06, -17.41]], colour: print, width: 0.5}
+  - {kind: line, through: [[5.65, -17.01], [6.31, -15.66]], colour: print, width: 0.5}
+  - {kind: line, through: [[2.9, -16.03], [3.24, -14.57]], colour: print, width: 0.5}
+  - {kind: line, through: [[-2.9, -16.03], [-3.24, -14.57]], colour: print, width: 0.5}
+  - {kind: line, through: [[-5.65, -17.01], [-6.31, -15.66]], colour: print, width: 0.5}
+  - {kind: line, through: [[-8.12, -18.57], [-9.06, -17.41]], colour: print, width: 0.5}
+  - {kind: line, through: [[-10.17, -20.66], [-11.35, -19.73]], colour: print, width: 0.5}
+  - {kind: line, through: [[-11.69, -23.15], [-13.05, -22.51]], colour: print, width: 0.5}
+  - {kind: line, through: [[-12.89, -29.05], [-14.39, -29.1]], colour: print, width: 0.5}
+  - {kind: line, through: [[-12.46, -31.94], [-13.91, -32.33]], colour: print, width: 0.5}
+  - {kind: line, through: [[-11.17, -35.05], [-12.47, -35.8]], colour: print, width: 0.5}
+  - {kind: line, through: [[-9.12, -37.72], [-10.18, -38.78]], colour: print, width: 0.5}
+  - {kind: line, through: [[-8.46, -38.34], [-9.45, -39.47]], colour: print, width: 0.5}
+  - {kind: line, through: [[-7.76, -38.9], [-8.67, -40.1]], colour: print, width: 0.5}
+  - {kind: line, through: [[-7.03, -39.42], [-7.84, -40.68]], colour: print, width: 0.5}
+  - {kind: line, through: [[-6.25, -39.88], [-6.98, -41.19]], colour: print, width: 0.5}
+  - {kind: line, through: [[12.66, -26.14], [14.14, -25.85]], colour: print, width: 1.2}
+  - {kind: line, through: [[0.0, -15.7], [0.0, -14.2]], colour: print, width: 1.2}
+  - {kind: line, through: [[-12.66, -26.14], [-14.14, -25.85]], colour: print, width: 1.2}
+  - {kind: line, through: [[6.09, -41.65], [8.26, -40.4], [10.18, -38.78], [11.8, -36.86], [13.05, -34.69], [13.91, -32.33], [14.35, -29.86], [14.35, -27.34], [13.91, -24.87], [13.05, -22.51], [11.8, -20.34], [10.18, -18.42], [8.26, -16.8], [6.09, -15.55], [3.73, -14.69], [1.26, -14.25], [-1.26, -14.25], [-3.73, -14.69], [-6.09, -15.55], [-8.26, -16.8], [-10.18, -18.42], [-11.8, -20.34], [-13.05, -22.51], [-13.91, -24.87], [-14.35, -27.34], [-14.35, -29.86], [-13.91, -32.33], [-13.05, -34.69], [-11.8, -36.86], [-10.18, -38.78], [-8.26, -40.4], [-6.09, -41.65], [-6.09, -41.65], [-5.45, -40.29], [-6.45, -39.77], [-8.29, -38.48], [-9.88, -36.89], [-11.17, -35.05], [-12.12, -33.01], [-12.7, -30.84], [-12.9, -28.6], [-12.7, -26.36], [-12.12, -24.19], [-11.17, -22.15], [-9.88, -20.31], [-8.29, -18.72], [-6.45, -17.43], [-4.41, -16.48], [-2.24, -15.9], [0.0, -15.7], [2.24, -15.9], [4.41, -16.48], [6.45, -17.43], [8.29, -18.72], [9.88, -20.31], [11.17, -22.15], [12.12, -24.19], [12.7, -26.36], [12.9, -28.6], [12.7, -30.84], [12.12, -33.01], [11.17, -35.05], [9.88, -36.89], [8.29, -38.48], [6.45, -39.77], [5.45, -40.29], [6.09, -41.65]], colour: print, width: .6}
+  - {kind: text, text: "1/2", x: 0, y: -18.4, width: 4.8, height: 2.8, style: sans, weight: normal, fill: print}
+  - {kind: text, text: "3/4", x: 9.8, y: -26.7, turn: -79, width: 4.8, height: 2.8, style: sans, weight: normal, fill: print}
+  - {kind: text, text: "1/4", x: -9.8, y: -26.7, turn: 79, width: 4.8, height: 2.8, style: sans, weight: normal, fill: print}
+  - {kind: around, text: DOWN, centre: [0, -28.6], r: 17, a0: 295, a1: 333, height: 3, facing: out, style: sans, weight: bold, fill: red}
+  - {kind: around, text: UP, centre: [0, -28.6], r: 17, a0: 27, a1: 43, height: 3, facing: out, style: sans, weight: bold, fill: red}
+  - {kind: shape, points: [[0.62, -27.82], [3.8, -26.39], [3.91, -25.49], [5.86, -24.77], [9.38, -24.11], [9.47, -24.3], [6.7, -26.57], [4.9, -27.6], [4.14, -27.11], [1.0, -28.63]], fill: print, line: none}
+  - {kind: shape, centre: [0, -28.6], r: 2, fill: print, line: none}
+  - {kind: shape, centre: [0, -28.6], r: .7, fill: dark, line: none}
+- after: windows
+  z: dial
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  items:
+  - {kind: around, text: OFFICIALLY CERTIFIED CHRONOMETER, centre: [0, 27.3], r: 14.1, a0: 268, a1: 452, height: 1.8, facing: out, style: sans, weight: bold, fill: print}
+  - {kind: text, text: "1846", x: 0, y: 21.2, width: 16.4, height: 5.4, style: serif, weight: bold, fill: red}
+  - {kind: line, through: [[0, 27.3], [0, 5.4]], colour: blue, width: .6}
+  - {kind: shape, points: [[-.35, 27.3], [.35, 27.3], [.5, 34.4], [1.1, 35.6], [.9, 36.8], [0, 38], [-.9, 36.8], [-1.1, 35.6], [-.5, 34.4]], fill: blue, line: none}
+  - {kind: shape, centre: [0, 27.3], r: 1.7, fill: blue, line: none}
+  - {kind: shape, centre: [0, 27.3], r: .6, fill: steel, line: none}
+lettering:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  lines:
+  - {kind: bar, x: -14.4, y: -8, width: 19.4, height: 2.2, fill: name}
+  - {kind: bar, x: 12.8, y: -8.4, width: 21.6, height: 2.2, fill: name}
+  - {kind: text, text: LE LOCLE, x: -14.6, y: -.6, width: 15.4, height: 2.3, style: sans, weight: bold, fill: print}
+  - {kind: text, text: SUISSE, x: 15.8, y: -.8, width: 12, height: 2.3, style: sans, weight: bold, fill: print}
+hands:
+  from: "Heritage lot 13025 photo 1 (the drawn watch, straight front, 5 pixels per unit as measured)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[3, 1.2], [10, 1.4], [18, 1.6], [25, 1.6], [28, 2.6], [31, 3.1], [34, 2.4], [38, 1.5], [42, .8], [46.4, .1]], fill: blue, line: [blue, .4], extras: [{shape: disc, at: 29.2, size: 3.2, fill: lume, line: [blue, 1.2]}]}
+  minute: {shape: points, curved: false, points: [[3, 1.1], [10, 1.1], [20, .95], [30, .8], [33, 1.1], [42.4, 3], [51, .9], [55.8, .1]], fill: blue, line: [blue, .4], extras: [{shape: lozenge, from: 32.8, to: 51.4, width: 4.2, fill: lume, line: none}]}
+  hub:
+  - {r: 4.1, fill: blue, line: none}
+  - {r: 1.3, fill: steel, line: none}
+heights:
+  from: "Heritage lot 13025 photos 2 and 3 (crown side and left side of the drawn watch, seen about 18 degrees from above, heights corrected for that) and 11 mm in total"
+  ring: {r: 73, profile: [[-3, 22.4], [-.6, 23], [0, 24], [0, 31], [-.8, 32.2], [-3.4, 34.4], [-6, 35.8]], teeth: 112, fill: steel, cap: light, face: [[58.2, 28], [65, 34], [66.6, 36], [71, 34], [73, 31]]}
+  dial: 27.6
+  glass: {r: 66.8, profile: [[0, 35.6], [-.8, 38.6], [-3, 40.4], [-16, 41.8], [-44, 42.3]]}
+back:
+  from: "Heritage lot 13025 photo 4 (back of the drawn watch, straight, seen slightly from the side)"
+  strap: {fold: 13, stitching: stitch}
+  items:
+  - {kind: shape, r: 73, fill: steel, line: [ink, 1.4]}
+  - {kind: teeth, count: 112, from: 70.8, to: 72.4, width: 1.1, colour: deep}
+  - {kind: shape, r: 70.4, fill: light, line: [deep, .8]}
+  - {kind: shape, r: 65.6, fill: steel, line: [ink, 1.1]}
+  - {kind: shape, r: 54.4, fill: centre, line: [deep, .9]}
+  - {kind: screws, size: 2.6, fill: screw, slot: ink, at: [[0, -60.2, 20], [52.13, -30.1, 30], [52.13, 30.1, 60], [0, 60.2, 0], [-52.13, 30.1, 40], [-52.13, -30.1, 70]]}
+  - {kind: around, r: 60, a0: 313, a1: 348, height: 3, fill: engr}
+  - {kind: around, r: 60, a0: 12, a1: 48, height: 3, fill: engr}
+  - {kind: around, text: 200 METERS, r: 60, a0: 72, a1: 109, height: 4.2, facing: out, style: sans, weight: normal, fill: deep}
+  - {kind: around, text: 263-22, r: 60, a0: 259, a1: 282, height: 4.2, facing: out, style: sans, weight: normal, fill: deep}
+  - {kind: around, r: 60, a0: 224, a1: 199, height: 3, fill: deep}
+  - {kind: around, text: CHRONOMETER, r: 60, a0: 173, a1: 131, height: 4.6, facing: in, style: sans, weight: normal, fill: deep}
+  - {kind: around, text: 18 GOLD MEDALS, r: 46, a0: -36, a1: 38, height: 5.2, facing: out, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "LONDON", x: 0, y: -33.6, width: 22, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "1862 - NEUCHATEL 1868", x: 0, y: -25.4, width: 64, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "PARIS 1889 - 1900 - 1937", x: 0, y: -17.2, width: 67, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "CHICAGO 1893 - MILANO 1906", x: 0, y: -8.8, width: 80, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "BERLIN 1907 - BUENOS AIRES 1910", x: 0, y: -0.4, width: 94, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "BERN 1914 - GENOVA 1914 - LIEGE", x: 0, y: 7.8, width: 93, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "1920 - TOKYO 1922 - BRUXELLES", x: 0, y: 16.2, width: 86, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "1938 - BARCELONA 1938 - NEW", x: 0, y: 24.6, width: 83, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "YORK 1939 - ZURICH 1939", x: 0, y: 32.8, width: 70, height: 4.8, style: sans, weight: normal, fill: engr}
+  - {kind: text, text: "LAUSANNE 1964", x: 0, y: 41, width: 44, height: 4.8, style: sans, weight: normal, fill: engr}

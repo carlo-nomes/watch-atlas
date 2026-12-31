@@ -1,6 +1,5 @@
 {
  "id": 159,
- "status": "page",
  "slug": "daniel-roth-tourbillon-c187",
  "brand": "Daniel Roth",
  "model": "Tourbillon C187",
@@ -36,87 +35,135 @@
   {
    "name": "Case",
    "text": "Yellow gold, 38 mm high and 35 mm wide. The left and right sides are straight, the corners are cut at a slant, and the top and bottom are wide curves. A thin lip runs around the middle where the front and back halves meet.",
-   "at": null
+   "at": [
+    31,
+    113
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four thin straight gold bars set against the top and bottom curves. They lean slightly and end in a slanted cut.",
-   "at": null
+   "at": [
+    52,
+    63
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "Gold crown at 3 with straight ridges. It stands clear of the edge.",
-   "at": null
+   "at": [
+    174.5,
+    140
+   ]
   },
   {
    "name": "Corrector",
    "of": "Crown and buttons",
    "text": "A flat piece of the edge at 9, between two small gaps. Pressing it moves the date.",
-   "at": null
+   "at": [
+    28.6,
+    144.6
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, smooth, rounded polished gold band that follows the outline of the case.",
-   "at": null
+   "at": [
+    160,
+    196
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire, in the same shape as the case.",
-   "at": null
+   "at": [
+    136,
+    196
+   ]
   },
   {
    "name": "Dial",
    "text": "It fills the upper two thirds of the opening. The bottom shows the grey movement plate.",
-   "at": null
+   "at": [
+    52,
+    108
+   ]
   },
   {
    "name": "Dial ground",
    "of": "Dial",
    "text": "Silver-grey, engraved with tiny pyramids in a hobnail pattern.",
-   "at": null
+   "at": [
+    146,
+    108
+   ]
   },
   {
    "name": "Tourbillon",
    "of": "Dial",
    "text": "A round open cage in the middle of the lower half, with a gold balance wheel and a steel frame with thin spokes. A larger grey steel ring lies around it.",
-   "at": null
+   "at": [
+    106,
+    185
+   ]
   },
   {
    "name": "Bridge",
    "of": "Dial",
    "text": "One straight polished steel bar across the tourbillon, with a red jewel in a round eye at its middle. A slotted screw on a round post holds each end.",
-   "at": null
+   "at": [
+    125,
+    172.3
+   ]
   },
   {
    "name": "Hour circle",
    "of": "Dial",
    "text": "A raised brushed silver ring in the upper half, almost two thirds as wide as the opening. A beaded edge runs around it. The disc inside it has the hobnail pattern again.",
-   "at": null
+   "at": [
+    67.2,
+    124
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name, NUMERO and the number of the watch stand on two silver bands. The bands curve down on both sides of the seconds fan to the edges of the dial, the left one with the maker name and the right one with the number.",
-   "at": null
+   "at": [
+    139.5,
+    152.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "A ring of small black dots outside the numerals.",
-   "at": null
+   "at": [
+    74.6,
+    95
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Black Roman numerals that fan out from the centre of the hour circle: VIII, IX, X, XI, XII, I, II, III and IIII. The space for V, VI and VII is covered by the seconds fan.",
-   "at": null
+   "at": [
+    122,
+    115
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Blue steel. A thin line with a solid arrowhead at the tip, on a round hub. It ends at the inner edge of the numerals.",
-   "at": null
+   "at": [
+    88.4,
+    107.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape. It reaches the dots.",
-   "at": null
+   "at": [
+    118,
+    99.6
+   ]
   },
   {
    "name": "Seconds hand",
@@ -127,13 +174,19 @@
    "name": "Seconds fan",
    "of": "Seconds hand",
    "text": "Three stepped silver arcs below the hour circle, opening downwards. The inner one runs from 0 to 20, the middle one from 20 to 40 and the outer one from 40 to 60, with a figure at every five and dots in between.",
-   "at": null
+   "at": [
+    114,
+    140.8
+   ]
   },
   {
    "name": "Seconds arms",
    "of": "Seconds hand",
    "text": "Three blue steel arms on the cage, spread evenly and each of a different length. Only the arm that points up into the fan is read.",
-   "at": null
+   "at": [
+    96.6,
+    145
+   ]
   },
   {
    "name": "Date",
@@ -148,12 +201,18 @@
   {
    "name": "Band",
    "text": "Black leather with black stitching and a small gold pin buckle.",
-   "at": null
+   "at": [
+    100,
+    28
+   ]
   },
   {
    "name": "Join",
    "text": "The strap runs straight between the lugs.",
-   "at": null
+   "at": [
+    100,
+    58
+   ]
   }
  ],
  "views": {
@@ -161,7 +220,7 @@
   "side": "About 11 mm thick. The front and back rims are both rounded, and a thin sharp lip runs between them around the whole case. The crown sits on that lip, the date corrector is a flat section of it on the other side. The lugs are thin bars that come out of the middle and bend slightly down.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -298,17 +357,20 @@
   }
  ],
  "review": {
-  "views": "Back after a straight photo of the same watch as the front. Sides after angled photos of that watch and of Phillips number 89. No straight side photo was found.",
+  "views": "Back after the straight photo there. Sides after the turned photos, with the listed 11 mm.",
   "facts": "Sizes, glass and functions from A Collected Man, sizes also from Phillips. Years from Phillips, A Collected Man and SJX. The sale to Bulgari from the Swiss watch federation. Prices from Phillips, Hairspring and A Collected Man.",
   "open": [
    "Sources differ by a year on the start: designed in 1988 and released in 1989 (A Collected Man), 1989 (Phillips) or 1988 (SJX).",
    "The drawn watch has no known date. Its hobnail dial belongs to the early type, so about 1990 is a guess.",
    "The height is given as 38 mm by most sources and 40.5 mm by Sotheby's, which probably counts the lugs.",
    "A water resistance was not found.",
-   "How many were made is not known. SJX speaks of several hundred tourbillons in the 1990s, all types together."
+   "How many were made is not known. SJX speaks of several hundred tourbillons in the 1990s, all types together.",
+   "The heights in the side views are estimates: the thickness is known, but there is no straight photo of the side.",
+   "The case is drawn 35 mm wide and 38 mm high, measured over the lip. The tips of the lugs come to 41 mm.",
+   "On the back a bar stands where the band says TOURBILLON, because that word is part of the name of the model."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Measured on the straight photo of the drawn watch at A Collected Man, and laid over it. The strap follows the photos of the same watch on its black strap.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

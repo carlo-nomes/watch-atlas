@@ -1,6 +1,5 @@
 {
  "id": 134,
- "status": "page",
  "slug": "ulysse-nardin-marine-chronometer-1846",
  "brand": "Ulysse Nardin",
  "model": "Marine Chronometer 1846",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Round polished steel case, 38 mm wide and 11 mm thick.",
-   "at": null
+   "at": [
+    151,
+    88.5
+   ]
   },
   {
    "name": "Number plate",
@@ -47,70 +49,109 @@
   {
    "name": "Lugs",
    "text": "Four straight, fairly wide polished lugs with square ends. They point almost straight up and down.",
-   "at": null
+   "at": [
+    55,
+    210
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A large steel crown at 3 with deep ridges and an emblem on its end. No guards and no pushers.",
-   "at": null
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A steel ring that is wider than the case below it. Its outer edge has fine upright ridges all round. Inside, a smooth brushed slope leads down to the dial.",
-   "at": null
+   "at": [
+    47,
+    185
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire.",
-   "at": null
+   "at": [
+    137,
+    182
+   ]
   },
   {
    "name": "Dial",
    "text": "Smooth bright white, with a slightly glossy look.",
-   "at": null
+   "at": [
+    134,
+    152
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name stands in two words under the power gauge, with LE LOCLE and SUISSE in small letters below.",
-   "at": null
+   "at": [
+    115,
+    131.6
+   ]
   },
   {
    "name": "Red number",
    "of": "Lettering",
    "text": "1846 in red numerals with serifs, in the upper half of the seconds dial. OFFICIALLY CERTIFIED CHRONOMETER runs in a small arc above it.",
-   "at": null
+   "at": [
+    105,
+    161.2
+   ]
   },
   {
    "name": "Minute track",
    "text": "Two thin black circles with a line for each minute between them, at the very edge of the dial. It runs all the way round, and the seconds dial almost touches it at 6.",
-   "at": null
+   "at": [
+    126.6,
+    93.8
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Black Roman numerals inside the minute track, none at 6, with a round glow dot at every hour.",
-   "at": null
+   "at": [
+    124,
+    98.8
+   ]
   },
   {
    "name": "Glow dots",
    "of": "Hour markers",
    "text": "A round pale yellow dot at each hour, set on the minute track.",
-   "at": null
+   "at": [
+    147.8,
+    167.6
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
    "text": "Tall black Roman numerals with thick and thin strokes and serifs. Four is written IIII. Their feet point to the centre. VI is missing, and V and VII are partly cut off by the seconds dial.",
-   "at": null
+   "at": [
+    147.8,
+    140
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Dark blue, slim at the centre. A round disc with glow paint sits near its end, followed by a pointed tip.",
-   "at": null
+   "at": [
+    76,
+    124
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Dark blue, a long narrow blade with a strip of glow paint and a pointed tip. It reaches the minute track.",
-   "at": null
+   "at": [
+    129,
+    113.2
+   ]
   },
   {
    "name": "Seconds hand",
@@ -119,8 +160,11 @@
   },
   {
    "name": "Date",
-   "text": "A small round window low in the seconds dial. The figure is white or pale on a dark grey disc.",
-   "at": null
+   "text": "A small round window low in the seconds dial. The slim figure is dark on a grey disc.",
+   "at": [
+    96.8,
+    183
+   ]
   },
   {
    "name": "Small dials",
@@ -131,29 +175,44 @@
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A small round dial at 12, just under XII. It has a black ring scale with 1/4, 1/2 and 3/4, and a short black hand. DOWN stands at the upper left and UP at the upper right, both in red.",
-   "at": null
+   "at": [
+    90.6,
+    102
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "A round dial at 6, a good third as wide as the case. It has a fine double ring with 60, 10, 20, 40 and 50, and thin black lines that cross its outer zone.",
-   "at": null
+   "at": [
+    80.5,
+    167.3
+   ]
   },
   {
    "name": "Small seconds hand",
    "of": "Small dials",
-   "text": "A thin black needle with a small round tail.",
-   "at": null
+   "text": "A thin blue-black needle. Its short tail ends in the shape of a drop.",
+   "at": [
+    100,
+    173.4
+   ]
   },
   {
    "name": "Band",
    "text": "Black leather with a crocodile pattern and black stitching.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fits between the lugs with a straight end.",
-   "at": null
+   "at": [
+    100,
+    66
+   ]
   }
  ],
  "views": {
@@ -298,16 +357,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and both sides described from Heritage's photos of the same watch as the front.",
+  "front": "Measured on the straight photo of the drawn watch at Heritage, and laid over it. Shape of the hands also after the close photo of a later one at European Watch Company.",
+  "views": "Back, crown side and left side after the other three photos at Heritage, taken from slightly above and corrected for that, with the listed 11 mm.",
   "facts": "Size, back and front from Heritage and European Watch Company. Movement from Sotheby’s and Dorotheum. History from Quill and Pad and Wikiwand. Prices from three auction houses.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Heritage gives no year for the watch in the photos. A watch with a slightly higher number has papers of October 2000, so it is probably older than that.",
    "The same reference came with other dials and backs. Some have Arabic or blue numerals, and some have a see-through back.",
    "Only Dorotheum calls the crown screw-down. The photos do not show whether it is one.",
-   "Quill and Pad speaks of an enamel dial for the watch of 1996. No source says so for the steel 263-22."
+   "Quill and Pad speaks of an enamel dial for the watch of 1996. No source says so for the steel 263-22.",
+   "The number 4479 on the plate at the left belongs to the drawn watch. Every watch has its own.",
+   "The ridges on the ring were counted by measuring their distance: about 112. One or two more or less is possible.",
+   "The curve of the glass in the side views is an estimate. It fills the space up to the listed 11 mm."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

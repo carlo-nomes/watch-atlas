@@ -1,6 +1,5 @@
 {
  "id": 190,
- "status": "page",
  "slug": "glashutte-original-senator-chronometer",
  "brand": "Glashütte Original",
  "model": "Senator Chronometer",
@@ -36,17 +35,26 @@
   {
    "name": "Case",
    "text": "Round case of 18 carat white gold, 42 mm wide and about 12 mm thick, with polished sides.",
-   "at": null
+   "at": [
+    56.5,
+    81.5
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four short solid lugs that slope down. They are wide at the case and narrower at the tip.",
-   "at": null
+   "at": [
+    57,
+    217
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A ribbed white gold crown at 3 with the double G emblem on its end.",
-   "at": null
+   "at": [
+    179.5,
+    140
+   ]
   },
   {
    "name": "Corrector",
@@ -57,52 +65,82 @@
   {
    "name": "Ring",
    "text": "A broad smooth ring in two steps, with a thin line between the ring and the wall.",
-   "at": null
+   "at": [
+    34,
+    163
+   ]
   },
   {
    "name": "Glass",
    "text": "Sapphire, almost flat and level with the ring.",
-   "at": null
+   "at": [
+    142,
+    182
+   ]
   },
   {
    "name": "Dial",
    "text": "Silver with a very fine grain, close to white.",
-   "at": null
+   "at": [
+    131,
+    157
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in script on the left, in line with the centre. CHRONOMETER bends under the power gauge. GLASHUTTE I/SA bends along the lower part of the seconds dial, and MADE IN GERMANY is split left and right of it at the edge.",
-   "at": null
+   "at": [
+    77.4,
+    139
+   ]
   },
   {
    "name": "Minute track",
    "text": "A thin black railway track at the edge, with a thicker line at each hour.",
-   "at": null
+   "at": [
+    127,
+    87
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Slim black Roman numerals with their feet towards the centre: I, II, IIII, V, VII, VIII, IX, X, XI and XII. The I is a single stroke. V and VII are cut off by the seconds dial.",
-   "at": null
+   "at": [
+    141.7,
+    115.9
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Blue. A thin stem widens into a pear shape halfway and ends in a long thin point. It stops at the numerals.",
-   "at": null
+   "at": [
+    84,
+    129
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Blue, long and slim, widest near the middle, with a point that reaches the track.",
-   "at": null
+   "at": [
+    127,
+    115.6
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "None from the centre. A small blue one runs in the dial at 6.",
-   "at": null
+   "at": [
+    100,
+    181
+   ]
   },
   {
    "name": "Date",
    "text": "A wide sunken window at 3 with two large black digits on white, on two discs that lie level.",
-   "at": null
+   "at": [
+    144.7,
+    140.7
+   ]
   },
   {
    "name": "Small dials",
@@ -113,29 +151,44 @@
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A small sunken dial under 12. Its scale runs from AUF on the right through 9, 18, 27 and 36 to AB on the left. The foot of the XII stands in the open top. A small blue hand shows what is left.",
-   "at": null
+   "at": [
+    111,
+    102
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "Shows the seconds. A sunken dial with a railway track and the upright figures 60, 10, 20, 40 and 50, turned along the circle. A thin blue hand with a pear-shaped tail.",
-   "at": null
+   "at": [
+    114,
+    180
+   ]
   },
   {
    "name": "Day and night",
    "of": "Small dials",
    "text": "A tiny round hole at the bottom of the power gauge: white from 6 in the morning to 6 in the evening, black otherwise.",
-   "at": null
+   "at": [
+    100,
+    122.7
+   ]
   },
   {
    "name": "Band",
    "text": "Black alligator with large scales and black stitching.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap is shaped to follow the round case, so there is no gap.",
-   "at": null
+   "at": [
+    100,
+    64
+   ]
   }
  ],
  "views": {
@@ -143,7 +196,7 @@
   "side": "A polished straight wall with the ring above it standing out a little. The lugs curve down in one bow. The crown sits in the middle of the right side, with the tiny corrector next to it towards 6. The left side is smooth.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -270,13 +323,15 @@
   }
  ],
  "review": {
-  "views": "Back and both sides after photos of the drawn watch at Phillips. The side photos are taken from a low angle, not exactly from the side.",
+  "views": "Back after the straight photo at Phillips. Sides after the two low photos of the crown side and the left side there, with the listed 12.3 mm.",
   "facts": "Launch and functions from Swatch Group and Monochrome, sizes from Phillips and European Watch Company. The date button and the German test of the whole watch checked with SJX and WorldTempus.",
   "open": [
-   "The ring looks satin on one photo and polished on another."
+   "The ring looks satin on one photo and polished on another.",
+   "The total thickness is known, but how it is divided over ring, wall and back is an estimate: the photos of the sides are taken from slightly above.",
+   "The engraved words in the rim of the back are drawn as arcs, because they are too small to read in full."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Measured on the straight photo of the drawn watch at Phillips, seen slightly from below (height corrected by 4 per cent), and laid over it. The lower and upper edge of the ring differ there by 1 to 2 units for that reason.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
