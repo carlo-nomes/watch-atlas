@@ -1,6 +1,5 @@
 {
  "id": 166,
- "status": "page",
  "slug": "ebel-sport-classic",
  "brand": "Ebel",
  "model": "Sport Classic",
@@ -36,73 +35,115 @@
   {
    "name": "Case",
    "text": "Satin-finished steel in one piece, 34 mm wide and about 6 mm thick. The outline is a six-sided shape with soft corners. Its points are at 3 and 9.",
-   "at": null
+   "at": [
+    34,
+    118
+   ]
   },
   {
    "name": "Lugs",
    "text": "The case runs on into four short, wide ends with round corners. They hold the bracelet between them, with no gap.",
-   "at": null
+   "at": [
+    54,
+    69
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A small six-sided gold crown at 3, set in a notch in the point of the case. No pushers.",
-   "at": null
+   "at": [
+    176,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A round, smooth, polished yellow gold ring with a sloping outer edge. It is narrow: on each side it takes about 7 percent of its own full width.",
-   "at": null
+   "at": [
+    142,
+    97.5
+   ]
   },
   {
    "name": "Ring screws",
    "of": "Ring",
    "text": "Five round gold screws with a slot: about 11, 1, 5 and 7, and one at 9. Each sits half in a hollow in the steel and overlaps the ring. The slots point in different directions.",
-   "at": null
+   "at": [
+    60.8,
+    87.8
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat sapphire.",
-   "at": null
+   "at": [
+    120,
+    160
+   ]
   },
   {
    "name": "Dial",
    "text": "Plain matt white.",
-   "at": null
+   "at": [
+    84,
+    160
+   ]
   },
   {
    "name": "Lettering",
    "text": "A small black emblem and the maker name under XII. The word SWISS stands very small under VI.",
-   "at": null
+   "at": [
+    100,
+    119.8
+   ]
   },
   {
    "name": "Minute track",
    "text": "Short black strokes near the ring, a little thicker at each hour.",
-   "at": null
+   "at": [
+    125,
+    97.5
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Thin black Roman numerals I to XII, with the date in place of III. All have their feet to the centre, so V, VI and VII are upside down. The four is written IIII.",
-   "at": null
+   "at": [
+    100,
+    100
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A thin gold bar with a blunt end. It reaches the inner edge of the numerals.",
-   "at": null
+   "at": [
+    85,
+    129.6
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same thin bar, longer. It reaches the minute strokes.",
-   "at": null
+   "at": [
+    121,
+    126
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A fine gold needle from the middle with a short, wider tail.",
-   "at": null
+   "at": [
+    93,
+    156
+   ]
   },
   {
    "name": "Date",
    "text": "A white window at 3 with a black figure, in a thin inner frame and a gold-brown outer frame with round corners.",
-   "at": null
+   "at": [
+    142.7,
+    140
+   ]
   },
   {
    "name": "Small dials",
@@ -112,7 +153,10 @@
   {
    "name": "Band",
    "text": "A flat satin steel bracelet with many narrow links. Every link is cut in a wave with one hump in the middle. A thin gold line runs along each wave. The first links at the case are taller. The band gets slightly narrower.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Clasp",
@@ -123,15 +167,18 @@
   {
    "name": "Join",
    "text": "The first link fits exactly between the wide case ends, so case and band form one surface. Above the case the humps point to 12, below it to 6.",
-   "at": null
+   "at": [
+    70,
+    76
+   ]
   }
  ],
  "views": {
-  "back": "A flat, plain, satin steel back that is one piece with the case. Two small slotted screws sit near the top and two near the bottom, next to the bracelet. The reference, the word SWISS and a number are engraved small near the top. The inside of the bracelet shows wavy lines without gold.",
+  "back": "A flat, plain, satin steel back that is one piece with the case. Two small slotted screws sit near the top and two near the bottom, next to the bracelet. The reference, the word SWISS and a number are engraved small near the bottom. The inside of the bracelet shows wavy lines without gold.",
   "side": "Very flat: 6 to 6.3 mm. The satin steel side has no steps and curves down softly to the ends. The gold ring rises a little above it with a sloping edge, and the glass is flat. The bracelet links look like a row of small blocks from the side.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -267,16 +314,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and sides after angled photos of the drawn watch on 1stDibs.",
+  "front": "Drawn on 31 December 2026 from the straight photo of the drawn watch on 1stDibs, laid over it and compared.",
+  "views": "Back after an angled photo of the drawn watch. Heights from two angled photos and the listed 6.3 mm.",
   "facts": "Reference and year from 1stDibs, where the warranty card is dated 1995. Sizes from Gray and Sons and Right Time. History from Phillips and two Monochrome articles. Sponsoring from 1986 from Monochrome.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Dealers use several names for this reference: Classic Wave, Sport Classique and Wave. The booklet beside the drawn watch starts with the words Sport Classic.",
    "Dealers disagree on the gold: 14 or 18 carat for the ring, and 18 carat for the bracelet, while the clasp itself is marked with 24 carat gold-plated trim.",
    "Widths of 34 and 37 mm are both listed. The larger one includes the crown.",
-   "No straight back or side photo was found."
+   "No straight back or side photo was found.",
+   "No straight side photo was found, so the heights of case, ring and glass in the side views are estimates within the listed 6.3 mm.",
+   "The number written by hand on the back, and a number inside the bracelet, belong to one watch. The first is a plain bar in the drawing, the second is left out.",
+   "The bracelet bends away in the photo, so its links look narrower further from the case. The drawing keeps that look."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

@@ -1,6 +1,5 @@
 {
  "id": 135,
- "status": "page",
  "slug": "chopard-happy-diamonds",
  "brand": "Chopard",
  "model": "Happy Diamonds",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "A soft square of 18 carat white gold, 32 by 32 mm. All four sides bulge a little and the corners are wide curves.",
-   "at": null
+   "at": [
+    31.5,
+    120
+   ]
   },
   {
    "name": "Lugs",
@@ -46,51 +48,78 @@
   {
    "name": "Crown and buttons",
    "text": "A small ridged white gold crown at 3. A round black stone with a domed top fills its end. No pushers.",
-   "at": null
+   "at": [
+    177.5,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "The front edge is a smooth rounded frame around the glass, polished and as wide as about one diamond.",
-   "at": null
+   "at": [
+    100,
+    73.6
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear and slightly raised. A second layer lies under it, and the diamonds move in the space between the two.",
-   "at": null
+   "at": [
+    70,
+    100
+   ]
   },
   {
    "name": "Dial",
-   "text": "A round silver-coloured dial in the middle, half as wide as the case and slightly above the centre. It has a fine matt grain.",
-   "at": null
+   "text": "A round silver-coloured dial in the middle, half as wide as the case and in its centre. It has a fine matt grain.",
+   "at": [
+    84,
+    150
+   ]
   },
   {
    "name": "Inner ring",
    "of": "Dial",
    "text": "A thin polished white gold ring around the small dial. It stands up like a wall, so the diamonds cannot slide over the hands.",
-   "at": null
+   "at": [
+    100,
+    104.6
+   ]
   },
   {
    "name": "Black surface",
    "of": "Dial",
    "text": "Polished black onyx that fills the front around the small dial. It has no marks.",
-   "at": null
+   "at": [
+    122,
+    92
+   ]
   },
   {
    "name": "Diamonds",
    "of": "Dial",
    "text": "Round brilliant-cut stones, all the same size, each a little less than a tenth of the case width. About 24 can be counted in the photo. They lie loose in the lower half and up the right side.",
-   "at": null
+   "at": [
+    144,
+    163.8
+   ]
   },
   {
    "name": "Diamond settings",
    "of": "Dial",
    "text": "Each stone sits in its own thin metal cup, so a narrow silver-coloured edge shows around it.",
-   "at": null
+   "at": [
+    62.3,
+    185.7
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in black script with GENEVE under it, in the upper part of the small dial. SWISS MADE follows its lower edge.",
-   "at": null
+   "at": [
+    100,
+    121
+   ]
   },
   {
    "name": "Minute track",
@@ -105,12 +134,18 @@
   {
    "name": "Hour hand",
    "text": "A short dauphine hand, a faceted triangle in polished silver colour. It covers about half of the way to the edge of the small dial.",
-   "at": null
+   "at": [
+    90,
+    133
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer. It almost reaches the thin ring.",
-   "at": null
+   "at": [
+    115,
+    133
+   ]
   },
   {
    "name": "Seconds hand",
@@ -130,12 +165,18 @@
   {
    "name": "Band",
    "text": "A wide flat band of woven white gold, about two thirds as wide as the case. Its surface shows fine slanting lines like cloth and a frosted finish.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The bracelet starts directly under the top and bottom edge of the case and follows their curve.",
-   "at": null
+   "at": [
+    60,
+    74
+   ]
   }
  ],
  "views": {
@@ -245,17 +286,21 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and crown side described from Sotheby's photos of the same watch as the front.",
+  "front": "Drawn on 31 December 2026 from the straight photo of the drawn watch at Sotheby's and compared with it. The stones lie as in that photo.",
+  "views": "Back after a photo of the drawn watch, turned upright. Heights read from the photo of the crown side.",
   "facts": "Size, metal, date and movement from Sotheby’s. The story of the design from Monochrome, Revolution, WorldTempus and WatchProSite. The name from Chopard.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Sotheby's gives no number of diamonds for the drawn watch. A yellow gold 2106 has 30, but only 24 can be counted in this photo. Some may be hidden or missing.",
    "It is not certain that the prize winner of 1976 carried reference 2106. It is described as a similar white gold watch with a black dial.",
    "Both watches with reference 2106 at Sotheby’s measure 32 mm. Revolution gives 34 mm for the watch of 1976, so that one may have been another case.",
    "WorldTempus calls the first case a barrel shape. The others call it a cushion, which is what the photos show.",
-   "No thickness was found."
+   "No thickness was found.",
+   "No thickness is listed. The heights were read from one photo taken almost straight from the crown side, which gives about 6 mm.",
+   "The front photo is taken slightly from below, which makes the lower edge of the case look wider. The drawing gives all edges the same width.",
+   "The fine weave of the bracelet has far more and smaller links than the drawing.",
+   "The number on the back belongs to the drawn watch. Every watch has its own."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

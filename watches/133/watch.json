@@ -1,6 +1,5 @@
 {
  "id": 133,
- "status": "page",
  "slug": "tissot-navigator",
  "brand": "Tissot",
  "model": "Navigator",
@@ -36,104 +35,161 @@
   {
    "name": "Case",
    "text": "Round polished steel case, 36 mm wide, with a plain straight wall.",
-   "at": null
+   "at": [
+    29.5,
+    132
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four thick steel lugs with polished tops. They curve outwards from under the ring, then run straight to flat square ends.",
-   "at": null
+   "at": [
+    54,
+    66
+   ]
   },
   {
    "name": "Crown and buttons",
-   "text": "A ridged steel crown at 3 with a domed end. Above it, at 2, sits a small round steel pusher on a thin stem.",
-   "at": null
+   "text": "A ridged steel crown at 3 with a domed end. Above it, at 2, sits a small round steel pusher: a short sleeve with a narrower head.",
+   "at": [
+    179,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide, smooth, sloping steel ring. It is fixed and polished like a mirror.",
-   "at": null
+   "at": [
+    37,
+    115
+   ]
   },
   {
    "name": "Ring numerals",
    "of": "Ring",
    "text": "Even hours 12, 2, 4, 6, 8 and 10 are engraved in thin outlines. A small engraved triangle stands at each odd hour, with its point to the centre.",
-   "at": null
+   "at": [
+    100,
+    72.4
+   ]
   },
   {
    "name": "Glass",
    "text": "A high domed glass of acrylic. Its edge stands clearly above the ring.",
-   "at": null
+   "at": [
+    59,
+    98
+   ]
   },
   {
    "name": "Dial",
    "text": "Two zones: a cream ring with 24 hours on the outside and a white disc with city names in the middle.",
-   "at": null
+   "at": [
+    64,
+    103
+   ]
   },
   {
    "name": "Twenty four hour ring",
    "of": "Dial",
    "text": "The outer zone of the dial, cream and slightly shiny. A thin dark circle closes it off from the city disc.",
-   "at": null
+   "at": [
+    100,
+    87
+   ]
   },
   {
    "name": "City disc",
    "of": "Dial",
    "text": "A white disc in the middle, a little more than half as wide as the case. It turns once in 24 hours.",
-   "at": null
+   "at": [
+    108,
+    170
+   ]
   },
   {
    "name": "City names",
    "of": "Dial",
    "text": "Twenty-four names in fine blue capitals, from RIO JANEIRO to BUENOS AIRES. They stand in rays around an empty centre, and a thin blue line links each name to the hour ring.",
-   "at": null
+   "at": [
+    126,
+    140
+   ]
   },
   {
    "name": "Date line",
    "of": "Dial",
    "text": "A small red sign with a slanted stroke stands beside MIDWAY IS. It marks the date line.",
-   "at": null
+   "at": [
+    72,
+    161
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name stands in black slanted script at the bottom of the hour ring. SWISS MADE follows the lower edge.",
-   "at": null
+   "at": [
+    100,
+    186.8
+   ]
   },
   {
    "name": "Minute track",
    "text": "Short grey lines run around the outer edge. Small square dots of glow paint stand there too: two at 24 and one each at 6, 12 and 18.",
-   "at": null
+   "at": [
+    146.5,
+    167
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Gold-coloured numerals at the even hours of the 24, and a dart at each odd hour.",
-   "at": null
+   "at": [
+    146.6,
+    140
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
    "text": "Eleven raised gold-coloured numerals, now brown with age: 24 at the top, then 2, 4, 6, 8, 10, 14, 16, 18, 20 and 22. They follow the circle. The place of 12, at the bottom, is taken by the maker name.",
-   "at": null
+   "at": [
+    123,
+    99.8
+   ]
   },
   {
    "name": "Darts",
    "of": "Hour markers",
    "text": "Twelve raised gold-coloured darts, long thin triangles, one at each odd hour of the 24. Their points face the centre.",
-   "at": null
+   "at": [
+    88,
+    94.6
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A dark brown dauphine hand: a long faceted triangle with a pale line down the middle. It reaches the edge of the city disc.",
-   "at": null
+   "at": [
+    80,
+    127.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, longer and slimmer. It reaches the darts.",
-   "at": null
+   "at": [
+    125,
+    119
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A thin gold-coloured needle with a short arrow-shaped tail.",
-   "at": null
+   "at": [
+    86,
+    167
+   ]
   },
   {
    "name": "Date",
@@ -148,12 +204,18 @@
   {
    "name": "Band",
    "text": "Plain dark brown leather with two pale stitches on each side near the lugs. It is not the first strap.",
-   "at": null
+   "at": [
+    100,
+    62
+   ]
   },
   {
    "name": "Join",
    "text": "The strap goes straight between the lugs.",
-   "at": null
+   "at": [
+    66,
+    74
+   ]
   }
  ],
  "views": {
@@ -299,17 +361,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back, both sides and the view from 12 described from Analog:Shift's photos of the same watch as the front.",
+  "front": "Drawn on 31 December 2026 from the straight photo of the drawn watch at Analog:Shift, laid over it and compared.",
+  "views": "Back and heights after the photos of the same watch from behind, from 12 and from both sides, with the listed 11 mm.",
   "facts": "Size and movement from Analog:Shift, thickness and length from Kibble Watches. Setting from Analog:Shift and Kibble Watches. Jewels, glass and disc from Heritage. The link with the 100th birthday from Worn and Wound and WatchTime.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Analog:Shift gives no reference for the watch in the photos. It looks the same as steel watches sold as 4002.",
    "Sources give the steel version as 4002-1 or 4002-2, and the gold one as 4002-2, 4002-5 or 4002-50.",
    "The page gives 1953: Europa Star, Revolution, WatchTime and Worn and Wound all name it. One collector says 1951, without naming a source, and one dealer dates a gold one to 1952.",
    "The strap is not original.",
-   "The brown colour of the hands and numerals may come from age."
+   "The brown colour of the hands and numerals may come from age.",
+   "The city disc turns. In the photo it stands about two degrees away from the marks of the hour ring, in the drawing it stands exactly on them.",
+   "The hour hand hides part of DENVER and MEXICO, and the minute hand hides LONDON, as in the photo.",
+   "The thickness of 11 mm was measured on another steel watch of the same type."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

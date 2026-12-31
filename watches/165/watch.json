@@ -1,6 +1,5 @@
 {
  "id": 165,
- "status": "page",
  "slug": "corum-golden-bridge",
  "brand": "Corum",
  "model": "Golden Bridge",
@@ -36,19 +35,28 @@
   {
    "name": "Case",
    "text": "An upright rectangle of 18 carat yellow gold and sapphire, 20 mm wide, 33 mm tall and 8 mm thick.",
-   "at": null
+   "at": [
+    155,
+    215.5
+   ]
   },
   {
    "name": "End caps",
    "of": "Case",
    "text": "A polished gold cap closes the top and the bottom. Each has a sloping face and a thin step, and its outer edge bows out slightly.",
-   "at": null
+   "at": [
+    70,
+    219
+   ]
   },
   {
    "name": "Inner sides",
    "of": "Case",
    "text": "Two narrow gold strips stand inside at the left and right edge. On the drawn watch they have dark stains from age.",
-   "at": null
+   "at": [
+    47.3,
+    120
+   ]
   },
   {
    "name": "Lugs",
@@ -68,47 +76,71 @@
   {
    "name": "Glass",
    "text": "Clear sapphire in front and behind. The left and right edges are cut at a slope, so they show bright vertical stripes. There are no gold walls at the sides of the front.",
-   "at": null
+   "at": [
+    125,
+    185
+   ]
   },
   {
    "name": "Dial",
    "text": "None. The space beside the movement is empty and you see the background through it.",
-   "at": null
+   "at": [
+    70,
+    160
+   ]
   },
   {
    "name": "Bridge",
    "of": "Dial",
    "text": "A flat gold bar from the top cap to the bottom cap, about one eighth as wide as the glass. It is engraved with scrolls.",
-   "at": null
+   "at": [
+    100,
+    146.6
+   ]
   },
   {
    "name": "Balance wheel",
    "of": "Dial",
    "text": "A gold-coloured wheel with small screws around its rim, behind the bridge near the top. It is about 35 percent as wide as the glass and sticks out left and right of the bar.",
-   "at": null
+   "at": [
+    84.6,
+    83
+   ]
   },
   {
    "name": "Wheels",
    "of": "Dial",
    "text": "Small gold-coloured and steel wheels in one line behind the middle of the bar. Only their edges show.",
-   "at": null
+   "at": [
+    88.6,
+    161
+   ]
   },
   {
    "name": "Barrel",
    "of": "Dial",
    "text": "The largest wheel, silver-grey with fine teeth, behind the bridge at the bottom. It is about 45 percent as wide as the glass.",
-   "at": null
+   "at": [
+    84,
+    188
+   ]
   },
   {
    "name": "Jewels and screw",
    "of": "Dial",
    "text": "A row of purple-red jewels and a small steel screw sit along the bridge.",
-   "at": null
+   "at": [
+    100,
+    105.2
+   ]
   },
   {
    "name": "Lettering",
    "text": "Engraved on the bridge: the movement number at the top and the maker name at the bottom.",
-   "at": null
+   "at": [
+    100,
+    77
+   ]
   },
   {
    "name": "Minute track",
@@ -123,12 +155,18 @@
   {
    "name": "Hour hand",
    "text": "A short straight gold bar with a dark line, on a gold cap in the middle of the bridge.",
-   "at": null
+   "at": [
+    84.5,
+    129.4
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, about half as long again. It ends well inside the glass.",
-   "at": null
+   "at": [
+    121,
+    128
+   ]
   },
   {
    "name": "Seconds hand",
@@ -148,12 +186,18 @@
   {
    "name": "Band",
    "text": "Black lizard leather with a fine grain of small rows. It is almost as wide as the case and gets narrower.",
-   "at": null
+   "at": [
+    70,
+    34
+   ]
   },
   {
    "name": "Join",
    "text": "A narrow gold clip with an engraved scroll comes out of the middle of each cap and grips the strap through a slot. The strap ends straight, just clear of the case.",
-   "at": null
+   "at": [
+    100,
+    36
+   ]
   }
  ],
  "views": {
@@ -161,7 +205,7 @@
   "side": "About 8 mm thick, which is a lot for such a small watch. The gold runs along the lower part of the side in thin steps, and the clear glass rises above it with sloping edges. The movement stands in the middle like a thin beam. The crown lies under the back near the bottom and stands out a little.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -281,16 +325,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side after Antiquorum's angled photos of the drawn watch. All photos are taken from slightly above or at an angle.",
+  "front": "Drawn on 31 December 2026 from two photos of the drawn watch at Antiquorum and compared with them. Both end caps are drawn equal.",
+  "views": "Back after an angled photo of the drawn watch. The steps in the sides are estimates from two angled photos, within the listed 8 mm.",
   "facts": "Sizes, year and jewels from Antiquorum. History from Phillips and SJX, with the 1977 prize and the patent also in Worldtempus. The folding crown from a listing on WatchProSite.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "No perfectly straight front photo of this reference was found. The best ones look down a little from above.",
    "Listings differ by 1 to 2 mm on the size.",
    "SJX says Calabrese thought of the watch in 1980. Phillips and Worldtempus both have a prize in 1977, and that is used here.",
-   "The strap on the drawn watch is most likely a later one: the photo of its inside shows the stamp of a strap maker, not of Corum. The first strap was not found."
+   "The strap on the drawn watch is most likely a later one: the photo of its inside shows the stamp of a strap maker, not of Corum. The first strap was not found.",
+   "The front photos look down a little from above. The drawing makes both end caps equal, as the watch really is.",
+   "No straight side photo was found, so the heights of gold, glass and movement in the side views are estimates.",
+   "The number 609 on the bridge belongs to the drawn watch. The number at the top of the bridge on the back cannot be read in full and is a plain bar.",
+   "The scrolls on the bridge are drawn as a few simple curls. On the watch the engraving is much finer."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

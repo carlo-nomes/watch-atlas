@@ -1,6 +1,5 @@
 {
  "id": 170,
- "status": "page",
  "slug": "movado-polyplan",
  "brand": "Movado",
  "model": "Polyplan",
@@ -36,29 +35,44 @@
   {
    "name": "Case",
    "text": "Long rectangle of polished yellow gold, 22 mm wide and 55 mm long with the lugs. It curves from top to bottom.",
-   "at": null
+   "at": [
+    61.5,
+    100
+   ]
   },
   {
    "name": "Long sides",
    "of": "Case",
    "text": "Two rounded gold bars run the full length without a break and end as the lugs. Seen from the front they are widest in the middle and bend inwards at the tips.",
-   "at": null
+   "at": [
+    138.5,
+    150
+   ]
   },
   {
    "name": "Cross bars",
    "of": "Case",
    "text": "A plain flat gold bar above the dial and one below it, each about as high as a tenth of the case.",
-   "at": null
+   "at": [
+    100,
+    212
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four short lugs with rounded outer corners, the ends of the long sides. Between them is an open gap.",
-   "at": null
+   "at": [
+    63.5,
+    232
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A flat gold crown with fine ribs at 12, in the gap between the upper lugs. From the front only its upper half shows.",
-   "at": null
+   "at": [
+    100,
+    55.6
+   ]
   },
   {
    "name": "Ring",
@@ -68,42 +82,66 @@
   {
    "name": "Glass",
    "text": "Rectangular and curved along with the case. It stands slightly above the gold.",
-   "at": null
+   "at": [
+    122,
+    108
+   ]
   },
   {
    "name": "Dial",
    "text": "Tall silver rectangle, about twice as high as wide, with a plain matt surface.",
-   "at": null
+   "at": [
+    112,
+    185
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in black capitals across the upper part, just above 10 and 2.",
-   "at": null
+   "at": [
+    100,
+    120.7
+   ]
   },
   {
    "name": "Minute track",
    "text": "A double black line that follows the edge of the dial, divided by thin strokes like a railway line. Thicker black strokes mark each five minutes. In the corners the strokes lean.",
-   "at": null
+   "at": [
+    125,
+    170
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Twelve applied gold numerals in a curly style, all upright. 12, 1, 11, 5, 6 and 7 are large. 2, 3, 4, 8, 9 and 10 are smaller and close to the sides.",
-   "at": null
+   "at": [
+    102,
+    90.5
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Short gold bar with a pointed tip, about a quarter of the dial width long.",
-   "at": null
+   "at": [
+    92,
+    135.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A gold bar of the same shape, nearly twice as long. It reaches the inner edge of the track at the side.",
-   "at": null
+   "at": [
+    110,
+    130.7
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "None from the centre. A very short dark blue needle on a round blue hub runs in the small dial.",
-   "at": null
+   "at": [
+    104.4,
+    160.9
+   ]
   },
   {
    "name": "Date",
@@ -113,25 +151,34 @@
   {
    "name": "Small dials",
    "text": "One, for the seconds. It is a small rectangle between the middle and 6 with a double black outline, divided by twelve strokes. It has no numerals.",
-   "at": null
+   "at": [
+    92,
+    168
+   ]
   },
   {
    "name": "Band",
    "text": "Dark red-brown crocodile leather with large scales and stitching along both edges.",
-   "at": null
+   "at": [
+    100,
+    30
+   ]
   },
   {
    "name": "Join",
    "text": "The strap fits exactly between the lugs on a straight bar. At the top there is room for the crown between case and strap.",
-   "at": null
+   "at": [
+    74,
+    50
+   ]
   }
  ],
  "views": {
-  "back": "The back of the white gold version is one long, plain, curved lid. A hinge runs across its lower end, near 6, and a small notch for the crown stem lies at the upper end. The long sides of the case show as rounded borders. The lid carries no maker text on the outside; owners often had a name engraved there.",
+  "back": "The back of the white gold version is one long, plain, curved lid. A hinge runs across its lower end, near 6, and a small notch for the crown stem lies at the upper end. The long sides of the case show as rounded borders. The lid carries no maker text on the outside. Some examples carry an engraving there.",
   "side": "The whole watch forms one smooth bow. The rounded side wall is thickest in the middle, about 9 mm with the glass, and gets thinner towards the tips of the lugs, which point down. The dial, the glass and the back follow the same curve. A thin line at the bottom marks the edge of the lid.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -246,16 +293,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and sides after Monaco Legend's photos of a white gold reference 4009 with the same type of case. No back or side photo of the yellow gold watch was found.",
+  "front": "Drawn on 31 December 2026 from the auction photo of the drawn watch and compared with it. The numerals were drawn over the photo.",
+  "views": "Back after a photo of a white gold 4009 with the same type of case. The bend from 12 to 6 is an estimate from angled photos of that watch, within the listed 9 mm.",
   "facts": "Size, thickness, movement and reference from Antiquorum. History and number made from Sotheby's, checked against Christie's and Bonhams. Patent date from Bonhams.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "Antiquorum notes that the dial of the drawn watch was reprinted. The numerals match two white gold watches with older dials.",
    "Dates given for these watches run from 1912 to about 1940, and the sources rarely say why.",
    "The number of about 1,500 made is repeated by three auction houses. It may come from one book, The Movado History.",
-   "Sotheby's lists steel cases beside gold ones. Christie's and Bonhams list silver instead."
+   "Sotheby's lists steel cases beside gold ones. Christie's and Bonhams list silver instead.",
+   "No straight side photo was found, so how far the case bends, about 7 mm at the back in the drawing, is an estimate.",
+   "In the photo the bend makes the end at 12 look shorter than the end at 6. The drawing gives both ends the same length.",
+   "The minute hand crosses the 2 in the photo, so that numeral was drawn after the 2 of the 12.",
+   "The back follows a white gold watch with the same type of case. The back of the yellow gold watch was not seen."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

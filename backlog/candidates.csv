@@ -31,9 +31,9 @@ id,batch,maker,model,year,type,why,status
 130,2,F.P. Journe,Tourbillon Souverain,1999,high-watchmaking,First wristwatch with remontoir tourbillon,page
 131,2,Sinn,103,1960,chronograph,Pilot chronograph,live
 132,2,Girard-Perregaux,Tourbillon with Three Gold Bridges,1991,high-watchmaking,Arrow bridges on the dial side,page
-133,2,Tissot,Navigator,1953,everyday,World time for the centenary,page
+133,2,Tissot,Navigator,1953,everyday,World time for the centenary,live
 134,2,Ulysse Nardin,Marine Chronometer 1846,1996,luxury-sport,Deck chronometer look,page
-135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,page
+135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,live
 136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,live
 137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",live
 138,2,MB&F,HM1,2007,high-watchmaking,Figure-eight case,page
@@ -63,12 +63,12 @@ id,batch,maker,model,year,type,why,status
 162,3,Ressence,Type 1,2012,high-watchmaking,Discs turn within discs,page
 163,3,Jacob & Co.,Astronomia Tourbillon,2014,high-watchmaking,Four-arm orbiting display,page
 164,3,Franck Muller,Cintrée Curvex,1992,dress,Curved tonneau with Art Deco numerals,live
-165,3,Corum,Golden Bridge,1980,high-watchmaking,Baguette movement in clear case,page
-166,3,Ebel,Sport Classic,1977,luxury-sport,Wave bracelet,page
+165,3,Corum,Golden Bridge,1980,high-watchmaking,Baguette movement in clear case,live
+166,3,Ebel,Sport Classic,1977,luxury-sport,Wave bracelet,live
 167,3,Baume & Mercier,Riviera,1973,luxury-sport,Twelve-sided,page
 168,3,Montblanc,1858 Geosphere,2018,pilot-field,Two turning globes,live
 169,3,Minerva,Pythagore,1943,dress,Golden ratio bridges,live
-170,3,Movado,Polyplan,1912,dress,Curved three-level movement,page
+170,3,Movado,Polyplan,1912,dress,Curved three-level movement,live
 171,3,Eterna,KonTiki,1958,dive,Named after the raft,live
 172,3,Enicar,Sherpa Graph,1960,chronograph,Racing chronograph,live
 173,3,Nivada Grenchen,Chronomaster Aviator Sea Diver,1961,chronograph,Does everything chronograph,live

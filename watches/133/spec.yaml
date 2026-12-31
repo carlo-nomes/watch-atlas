@@ -1,0 +1,201 @@
+# Tissot Navigator, early steel version of the 1950s with a pusher at 2: 36 mm, 24 cities on a turning disc. Ring 36 mm = 146 units.
+# Front, heights and back measured on Analog:Shift's photos of the same watch.
+watch: 133
+mm: 4.056
+colours: {steel: '#c9cbce', light: '#e4e6e8', bright: '#f3f4f5', dark: '#8b8f94', deep: '#4d5156', cut: '#5d6166', glass: '#c3c1ba', cream: '#efe9d6', disc: '#eeeff0', blue: '#3a4e86', red: '#c0313a', num: '#6e4f2a', gold: '#d8b679', gold_dark: '#8d6a34', lume: '#e6d6bb', track: '#807c74', black: '#1c1a19', hand: '#3a2518', strip: '#c9a591', second: '#a97f35', leather: '#58443b', leather_edge: '#3c2d27', lining: '#6b574b', thread: '#d8ccb3', thread_dark: '#8d8069', plate: '#a9acb0', turned: '#8f9296'}
+case:
+  from: "analogshift.com photos AS01703 from 12, from both sides and of the back; listed thickness 11 mm"
+  kind: lugs
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  body: {r: 71.6, profile: [[-4, 9], [0, 11], [0, 22.6]]}
+  lug_gap: 74
+  lug_root: 48
+  lug_wall: 48
+  lug_outside: [[48, 51.4], [62, 50.4], [75, 48.8], [82, 47.2], [84, 45], [88, 38]]
+  corner: 0
+  top: [[0, 22.6], [48, 22.6], [62, 22.4], [70, 19.6], [80, 11.6], [88, 3.4]]
+  below: [[0, 11], [48, 11], [62, 9], [70, 5], [80, -1.6], [88, -7]]
+  back: {r: 68, profile: [[-7, 0], [-2, 1], [0, 3], [0, 11]], fill: steel}
+  facets: none
+  studs: none
+crowns:
+- from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  angle: 90
+  z: 17
+  shape: round
+  profile: [[70, 4], [74.4, 4], [74.6, 10], [75.6, 11.3], [81.8, 11.3], [82.8, 10], [84.8, 8], [86.2, 4]]
+  ridges: {count: 26, inner: 75.4, outer: 82, width: 1}
+  cap_ring: .8
+  fill: steel
+  cap: bright
+- from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  angle: 63.9
+  z: 17
+  shape: round
+  profile: [[69, 3.4], [77.4, 3.4], [77.8, 2.5], [79.8, 2.5], [80.6, 1.7]]
+  ridges: none
+  cap_ring: none
+  fill: steel
+  cap: light
+band:
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  kind: leather
+  joins: pins
+  start: 70.5
+  gap: 1.4
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 2]
+  thickness: 10
+  curve: [[70.5, 12.6], [73, 15.6], [80, 16.4], [88, 13.4], [98, 6], [110, -5], [124, -20], [142, -44]]
+  half: [[70.5, 36.2], [100, 36.2], [146, 34.4]]
+  grain: none
+  stitching: none
+ring:
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  layers:
+  - {r: 73, fill: bright, line: [ink, 1.5]}
+  - {r: 62.6, fill: dark, line: [ink, .9]}
+  - {r: 61, fill: glass, line: [deep, .5]}
+  edge: smooth
+  scale:
+  - {labels: [[0, "12", 67.6]], shape: numeral, style: sans, height: 6.2, width: 9.6, weight: normal, stroke: 0, facing: out, fill: cut}
+  - {labels: [[60, "2", 67.6]], shape: numeral, style: sans, height: 6.2, width: 9.6, weight: normal, stroke: 0, facing: out, fill: cut}
+  - {labels: [[120, "4", 67.6]], shape: numeral, style: sans, height: 6.2, width: 9.6, weight: normal, stroke: 0, facing: in, fill: cut}
+  - {labels: [[180, "6", 67.6]], shape: numeral, style: sans, height: 6.2, width: 9.6, weight: normal, stroke: 0, facing: in, fill: cut}
+  - {labels: [[240, "8", 67.6]], shape: numeral, style: sans, height: 6.2, width: 9.6, weight: normal, stroke: 0, facing: in, fill: cut}
+  - {labels: [[300, "10", 67.6]], shape: numeral, style: sans, height: 6.2, width: 9.6, weight: normal, stroke: 0, facing: out, fill: cut}
+  - {minutes: [5, 15, 25, 35, 45, 55], shape: triangle, base: 71.8, tip: 66.8, width: 3.2, fill: light, line: [cut, .7]}
+  screws: none
+dial:
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  layers:
+  - {r: 57.6, fill: cream, line: [track, .7]}
+  - {r: 41, fill: disc, line: [deep, .8]}
+  patterns: none
+track:
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  circles: none
+  marks:
+  - {minutes: [2,3,4,6,7,8,9,11,12,13,14,16,17,18,19,21,22,23,24,26,27,28,29,31,32,33,34,36,37,38,39,41,42,43,44,46,47,48,49,51,52,53,54,56,57,58], shape: bar, ends: square, from: 52, to: 53.9, width: .4, fill: track, line: none}
+  - {minutes: [5,10,20,25,35,40,50,55], shape: bar, ends: square, from: 52, to: 53.9, width: 1.1, fill: track, line: none}
+custom:
+- {after: dial, z: dial, from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)", svg: '<path d="M100.0 101.6L100.0 97.8M108.4 108.7L110.9 99.2M114.7 114.5L121.1 103.5M122.6 117.4L129.8 110.2M127.6 124.0L136.5 118.9M128.9 132.3L140.8 129.1M133.9 140.0L142.2 140.0M136.6 149.8L140.8 150.9M131.5 158.2L136.5 161.1M127.1 167.1L129.8 169.8M119.1 173.2L121.1 176.5M109.9 177.0L110.9 180.8M100.0 172.4L100.0 182.2M91.0 173.7L89.1 180.8M82.8 169.8L78.9 176.5M73.2 166.8L70.2 169.8M67.2 159.0L63.5 161.1M63.4 149.8L59.2 150.9M66.1 140.0L57.8 140.0M62.6 130.0L59.2 129.1M70.6 123.0L63.5 118.9M76.4 116.4L70.2 110.2M81.3 107.6L78.9 103.5M89.9 102.4L89.1 99.2" stroke="#3a4e86" stroke-width=".7" fill="none"/>'}
+- after: track
+  z: dial
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  items:
+  - {kind: text, text: "RIO JANEIRO", x: 0.00, y: -26.00, turn: -90, width: 23.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "AZORES", x: 5.89, y: -21.97, turn: -75, width: 17.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "DAKAR", x: 10.62, y: -18.40, turn: -60, width: 14.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "LONDON", x: 15.91, y: -15.91, turn: -45, width: 17.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "GENEVA", x: 19.70, y: -11.38, turn: -30, width: 16.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "CAIRO", x: 21.01, y: -5.63, turn: -15, width: 14.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "BAGHDAD", x: 23.75, y: -0.00, turn: 0, width: 18.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "MAURITIUS", x: 25.11, y: 6.73, turn: 15, width: 22.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "BOMBAY", x: 22.08, y: 12.75, turn: 30, width: 20.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "CALCUTTA", x: 18.88, y: 18.88, turn: 45, width: 21.4, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "BANGKOK", x: 13.35, y: 23.12, turn: 60, width: 21.4, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "TOKYO", x: 0.00, y: 23.50, turn: 90, width: 16.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "SYDNEY", x: -6.47, y: 24.15, turn: 105, width: 18.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "NOUMEA", x: -12.38, y: 21.43, turn: 120, width: 17.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "AUCKLAND", x: -18.92, y: 18.92, turn: 135, width: 20.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "MIDWAY IS.", x: -22.95, y: 13.25, turn: 150, width: 21.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "HONOLULU", x: -25.50, y: 6.83, turn: 165, width: 21.2, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "JUNEAU", x: -24.00, y: 0.00, turn: 180, width: 18.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "S.FRANCISCO", x: -25.50, y: -6.83, turn: -165, width: 22.8, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "DENVER", x: -21.22, y: -12.25, turn: -150, width: 17.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "MEXICO", x: -16.62, y: -16.62, turn: -135, width: 18.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "NEW YORK", x: -12.75, y: -22.08, turn: -120, width: 22.0, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "BUENOS AIRES", x: -6.79, y: -25.36, turn: -105, width: 23.5, height: 2.5, style: sans, weight: normal, fill: blue}
+  - {kind: text, text: "24", x: 0.00, y: -46.60, turn: 0, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "2", x: 23.30, y: -40.36, turn: 30, width: 4.3, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "4", x: 40.36, y: -23.30, turn: 60, width: 4.3, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "6", x: 46.60, y: -0.00, turn: 90, width: 4.3, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "8", x: 40.36, y: 23.30, turn: -60, width: 4.3, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "10", x: 23.30, y: 40.36, turn: -30, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "14", x: -23.30, y: 40.36, turn: 30, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "16", x: -40.36, y: 23.30, turn: 60, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "18", x: -46.60, y: 0.00, turn: -90, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "20", x: -40.36, y: -23.30, turn: -60, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: text, text: "22", x: -23.30, y: -40.36, turn: -30, width: 8.8, height: 6.2, style: sans, weight: bold, fill: num}
+  - {kind: shape, points: [[11.48, -47.86], [13.99, -47.19], [11.18, -41.73]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[12.73, -47.52], [13.89, -47.21], [11.23, -41.92]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[33.87, -35.71], [35.71, -33.87], [30.55, -30.55]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[34.79, -34.79], [35.64, -33.94], [30.69, -30.69]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[47.19, -13.99], [47.86, -11.48], [41.73, -11.18]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[47.52, -12.73], [47.83, -11.57], [41.92, -11.23]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[47.86, 11.48], [47.19, 13.99], [41.73, 11.18]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[47.52, 12.73], [47.21, 13.89], [41.92, 11.23]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[35.71, 33.87], [33.87, 35.71], [30.55, 30.55]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[34.79, 34.79], [33.94, 35.64], [30.69, 30.69]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[13.99, 47.19], [11.48, 47.86], [11.18, 41.73]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[12.73, 47.52], [11.57, 47.83], [11.23, 41.92]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-11.48, 47.86], [-13.99, 47.19], [-11.18, 41.73]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[-12.73, 47.52], [-13.89, 47.21], [-11.23, 41.92]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-33.87, 35.71], [-35.71, 33.87], [-30.55, 30.55]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[-34.79, 34.79], [-35.64, 33.94], [-30.69, 30.69]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-47.19, 13.99], [-47.86, 11.48], [-41.73, 11.18]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[-47.52, 12.73], [-47.83, 11.57], [-41.92, 11.23]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-47.86, -11.48], [-47.19, -13.99], [-41.73, -11.18]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[-47.52, -12.73], [-47.21, -13.89], [-41.92, -11.23]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-35.71, -33.87], [-33.87, -35.71], [-30.55, -30.55]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[-34.79, -34.79], [-33.94, -35.64], [-30.69, -30.69]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-13.99, -47.19], [-11.48, -47.86], [-11.18, -41.73]], fill: gold, line: [gold_dark, .35]}
+  - {kind: shape, points: [[-12.73, -47.52], [-11.57, -47.83], [-11.23, -41.92]], fill: gold_dark, line: none}
+  - {kind: shape, points: [[-4.2, -54.7], [-0.8, -54.7], [-0.8, -51.3], [-4.2, -51.3]], fill: lume, line: [track, .5]}
+  - {kind: shape, points: [[0.8, -54.7], [4.2, -54.7], [4.2, -51.3], [0.8, -51.3]], fill: lume, line: [track, .5]}
+  - {kind: shape, points: [[51.3, -1.7], [54.7, -1.7], [54.7, 1.7], [51.3, 1.7]], fill: lume, line: [track, .5]}
+  - {kind: shape, points: [[-54.7, -1.7], [-51.3, -1.7], [-51.3, 1.7], [-54.7, 1.7]], fill: lume, line: [track, .5]}
+  - {kind: shape, points: [[-1.7, 51.3], [1.7, 51.3], [1.7, 54.7], [-1.7, 54.7]], fill: lume, line: [track, .5]}
+  - {kind: shape, points: [[-30, 21.4], [-28.4, 19.4], [-26, 20.4], [-28, 23]], fill: none, line: [red, .7]}
+  - {kind: line, through: [[-31, 23.6], [-25, 18.8]], colour: red, width: .6}
+- {after: track, z: dial, from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)", svg: '<text x="106.81" y="165.40" font-family="Arial, Helvetica, sans-serif" font-size="3.49" font-weight="normal" text-anchor="middle" dominant-baseline="auto" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#3a4e86" transform="rotate(75 106.81 165.40) translate(0 1.25)">SHANGHAI</text>'}
+- after: band
+  z: band
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  items:
+  - {kind: shape, points: [[-36.2, -93], [-28, -97], [-17, -98.6], [-15.6, -100.4], [-17, -102.2], [-27, -104.6], [-36.2, -104.6]], fill: thread, line: [thread_dark, .8]}
+  - {kind: line, through: [[-35, -98.8], [-18, -100.4]], colour: thread_dark, width: .5}
+  - {kind: shape, points: [[-36.2, 93], [-28, 97], [-17, 98.6], [-15.6, 100.4], [-17, 102.2], [-27, 104.6], [-36.2, 104.6]], fill: thread, line: [thread_dark, .8]}
+  - {kind: line, through: [[-35, 98.8], [-18, 100.4]], colour: thread_dark, width: .5}
+  - {kind: shape, points: [[36.2, -93], [28, -97], [17, -98.6], [15.6, -100.4], [17, -102.2], [27, -104.6], [36.2, -104.6]], fill: thread, line: [thread_dark, .8]}
+  - {kind: line, through: [[35, -98.8], [18, -100.4]], colour: thread_dark, width: .5}
+  - {kind: shape, points: [[36.2, 93], [28, 97], [17, 98.6], [15.6, 100.4], [17, 102.2], [27, 104.6], [36.2, 104.6]], fill: thread, line: [thread_dark, .8]}
+  - {kind: line, through: [[35, 98.8], [18, 100.4]], colour: thread_dark, width: .5}
+lettering:
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: 46.8, width: 14.4, height: 2.6, fill: black}
+  - {kind: around, text: SWISS MADE, r: 56.6, a0: 189.6, a1: 170.6, height: 1.4, style: sans, weight: normal, facing: in, fill: track}
+hands:
+  from: "analogshift.com photo AS01703, straight front (4.66 pixels per unit)"
+  time: 10:08
+  seconds: 34
+  order: [hour, minute, second]
+  hour: {shape: points, curved: false, points: [[-9.8, .1], [3, 3.8], [37.8, .15]], fill: hand, line: [ink, .4], strip: {points: [[5, .75], [26, .6]], fill: strip}}
+  minute: {shape: points, curved: false, points: [[-9.6, .1], [3, 3.8], [51.6, .15]], fill: hand, line: [ink, .4], strip: {points: [[5, .75], [38, .5]], fill: strip}}
+  second: {shape: points, curved: false, points: [[-13.6, .2], [-11.4, 1.2], [0, .45], [42.6, .2]], fill: second, line: [num, .3]}
+  hub:
+  - {r: 2.7, fill: second, line: [num, .6]}
+  - {r: 1, fill: gold, line: [num, .4]}
+heights:
+  from: "analogshift.com photos AS01703 from 12, from both sides and of the back; listed thickness 11 mm"
+  ring: {r: 73, profile: [[-1, 22.6], [0, 23.4], [0, 25]], teeth: none, fill: light, cap: bright, face: [[57.6, 30.6], [62.6, 30.6], [73, 25]]}
+  floor: {r: 70, at: 22.6, fill: steel, wall: none}
+  dial: 28
+  glass: {r: 62, profile: [[0, 30.6], [0, 36.4], [-2.6, 40.4], [-10, 43], [-26, 44.6]]}
+back:
+  from: "analogshift.com photos AS01703 from 12, from both sides and of the back; listed thickness 11 mm"
+  strap: {fold: 24, stitching: none}
+  items:
+  - {kind: shape, r: 68, fill: light, line: [ink, 1]}
+  - {kind: shape, r: 66.4, fill: steel, line: [dark, .6]}
+  - {kind: notches, count: 6, first: 38, at: 63.4, width: 9.6, height: 6, fill: dark, line: [ink, .8]}
+  - {kind: shape, r: 59.6, fill: light, line: [ink, 1]}
+  - {kind: shape, r: 51, fill: plate, line: [dark, .6]}
+  - {kind: pattern, pattern: rings, r: 50, first: 3, step: 3.4, colour: turned, line_width: .7}
+  - {kind: shape, points: [[-36, -94], [-27, -97], [-25.6, -99], [-27, -101.4], [-36, -104]], fill: thread, line: [thread_dark, .8]}
+  - {kind: shape, points: [[-36, 94], [-27, 97], [-25.6, 99], [-27, 101.4], [-36, 104]], fill: thread, line: [thread_dark, .8]}
+  - {kind: shape, points: [[36, -94], [27, -97], [25.6, -99], [27, -101.4], [36, -104]], fill: thread, line: [thread_dark, .8]}
+  - {kind: shape, points: [[36, 94], [27, 97], [25.6, 99], [27, 101.4], [36, 104]], fill: thread, line: [thread_dark, .8]}
