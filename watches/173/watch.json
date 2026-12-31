@@ -1,6 +1,5 @@
 {
  "id": 173,
- "status": "page",
  "slug": "nivada-grenchen-chronomaster-aviator-sea-diver",
  "brand": "Nivada Grenchen",
  "model": "Chronomaster Aviator Sea Diver",
@@ -36,86 +35,134 @@
   {
    "name": "Case",
    "text": "Round steel case of 38 mm with a brushed upper side. The ring sticks out beyond it.",
-   "at": null
+   "at": [
+    46,
+    189
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four slim, straight lugs that get narrower towards a flat end. A polished slanting face runs along the outer side.",
-   "at": null
+   "at": [
+    144,
+    64
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A large ribbed steel crown at 3 without guards.",
-   "at": null
+   "at": [
+    180,
+    140
+   ]
   },
   {
    "name": "Buttons",
    "of": "Crown and buttons",
    "text": "Two round steel buttons at 2 and 4 on short stems.",
-   "at": null
+   "at": [
+    173,
+    100
+   ]
   },
   {
    "name": "Ring",
    "text": "A black ring that turns both ways, with a thin steel edge that is cut into fine teeth. White strokes mark each minute.",
-   "at": null
+   "at": [
+    32.5,
+    128
+   ]
   },
   {
    "name": "Ring numbers",
    "of": "Ring",
    "text": "White minutes 5 to 55 in steps of five on the outer edge. Smaller hours 1 to 11 stand just inside them. All heads point outwards, so the numbers at the bottom are upside down.",
-   "at": null
+   "at": [
+    156,
+    107
+   ]
   },
   {
    "name": "Ring marker",
    "of": "Ring",
    "text": "A large plain silver triangle at 12 with its point towards the dial.",
-   "at": null
+   "at": [
+    100,
+    74
+   ]
   },
   {
    "name": "Glass",
    "text": "Clearly domed acrylic glass that rises above the ring.",
-   "at": null
+   "at": [
+    43.5,
+    148
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt black.",
-   "at": null
+   "at": [
+    100,
+    109
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name in white capitals above the middle. CHRONOMASTER, AVIATOR and SEA DIVER stand on three lines below it.",
-   "at": null
+   "at": [
+    109,
+    119
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine white strokes inside the speed scale.",
-   "at": null
+   "at": [
+    71,
+    173
+   ]
   },
   {
    "name": "Speed scale",
    "of": "Minute track",
    "text": "Small white figures on the edge of the dial: 60 at 12, then 600 near 1 and down to 70 near 11. The word TACHYMETRE stands before 60. The figures at the bottom are upright.",
-   "at": null
+   "at": [
+    140,
+    169
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Short bars of aged, orange-brown luminous paint. At 12 the bar has a dot on each side. At 3 and 9 the small dials take their place.",
-   "at": null
+   "at": [
+    121.2,
+    103.6
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A short stem with a large triangular arrowhead, filled with luminous paint. It reaches the inner edge of the small dial.",
-   "at": null
+   "at": [
+    85,
+    129.5
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A long narrow wedge with luminous filling that ends at the speed scale.",
-   "at": null
+   "at": [
+    117,
+    134
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin plain steel needle with a short tail that reaches the strokes.",
-   "at": null
+   "at": [
+    100,
+    151
+   ]
   },
   {
    "name": "Date",
@@ -125,29 +172,44 @@
   {
    "name": "Small dials",
    "text": "Two, at 3 and 9.",
-   "at": null
+   "at": [
+    70.4,
+    148
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Black and slightly sunken, with white strokes and the figures 60 and 10 to 50. It shows the running seconds.",
-   "at": null
+   "at": [
+    78,
+    140
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "The same size, counting 30 minutes. A red sector fills the first five or six minutes after the top, with small white figures 5 to 0. The figures 10, 15 and 20 follow.",
-   "at": null
+   "at": [
+    136.5,
+    131.5
+   ]
   },
   {
    "name": "Band",
    "text": "Red-brown suede with stitching in the same colour along both edges. It gets a little narrower.",
-   "at": null
+   "at": [
+    100,
+    250
+   ]
   },
   {
    "name": "Join",
    "text": "The strap runs straight between the lugs.",
-   "at": null
+   "at": [
+    78,
+    65
+   ]
   }
  ],
  "views": {
@@ -283,16 +345,18 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after Analog:Shift's straight photo of the drawn watch. Side after their straight photo from the 6 end and two angled photos of the same watch.",
+  "front": "Drawn over the straight photo of the watch at Analog:Shift.",
+  "views": "Back after the straight photo of the same watch. Heights after their straight photo from the 6 end.",
   "facts": "Size, papers and ring from Analog:Shift. History from their article and from Fratello. The red sector as a countdown for sailing races from Fratello, Monochrome and Gear Patrol. Possible calibre and reference from Bonhams.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
    "The year of launch: the maker, Monochrome and Teddy Baldassarre say 1961. Three older articles say 1963, and Bonhams dates one watch to about 1960.",
    "The end of production: Analog:Shift says 1978, Monochrome the early 1970s.",
    "The exact calibre of the drawn watch is not stated, and the number the dealer gives as its reference may be a case number.",
-   "Thickness was not found for the old watch. The new automatic one is 14.8 mm."
+   "Thickness was not found for the old watch. The new automatic one is 14.8 mm.",
+   "The teeth of the ring are counted on a small photo, so their number may be a little off.",
+   "The names on the dial and the shield on the back are plain shapes in the drawing."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

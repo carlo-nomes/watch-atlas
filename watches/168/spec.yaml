@@ -1,0 +1,218 @@
+# Montblanc 1858 Geosphere, reference 117837, steel, black dial, 2018. 42 mm over the ring = 146 units.
+watch: 168
+mm: 3.476
+colours: {steel: '#c9cacb', light: '#dcddde', bright: '#eceded', mid: '#a5a7a9', dark: '#76797b', deep: '#4b4d50', ringblack: '#1c1c1e', dial: '#141415', sub: '#1b1b1d', rim: '#8b8c8e', beige: '#e8c99a', white: '#eeeeec', track: '#e2e3e3', trackline: '#2a2b2d', strap: '#1e1e20', strap_edge: '#141416', plate: '#c3c5c7', relief: '#aeb1b3', engraving: '#5f6366'}
+case:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit); heights from deployant.com angled photos and total height 12.8 mm"
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 1.7]
+  curved: true
+  sides: [[0, 71], [16, 69.4], [30, 64.8], [40, 60.2], [49, 55.8], [54.7, 53.7], [65.8, 50.2], [71.4, 48.7], [77, 47], [83, 45.4], [85.6, 44], [86.4, 42]]
+  lug_gap: 77.4
+  lug_root: 58
+  tip_width: 77.4
+  top: [[0, 26.4], [73.4, 26.4], [77, 23], [82, 16.4], [86.4, 9]]
+  below: [[0, 7], [52, 7], [64, 4.4], [76, .6], [86.4, -2.4]]
+  middle: {r: 70, low: 7, high: 26.4}
+  back: {r: 70, profile: [[-12, 0], [-10, .6], [0, 5.4], [0, 9]], fill: plate}
+  facets: none
+  studs: none
+crowns:
+- from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit); heights from deployant.com angled photos and total height 12.8 mm"
+  angle: 90
+  z: 17
+  shape: round
+  profile: [[68, 7], [73.6, 7], [73.8, 11.6], [74.8, 12.4], [81.4, 12.4], [82.4, 11.2]]
+  ridges: {count: 24, inner: 74.2, outer: 82, width: 1.1}
+  cap_ring: .7
+  fill: light
+  cap: bright
+- from: "europeanwatch.com ref. 119286, photo of the left side: flush button in the case side near 10"
+  angle: 270
+  start: [0, -39]
+  z: 16.2
+  shape: round
+  profile: [[55, 3.6], [58.8, 3.6], [61.2, 2.6]]
+  ridges: none
+  cap_ring: none
+  fill: light
+  cap: steel
+band:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit); the strap is flat in the photo, so its curve is an estimate"
+  kind: fabric
+  joins: case-end
+  start: 60
+  gap: none
+  fill: {face: strap, edge: strap_edge, lining: strap}
+  line: [ink, 1.7]
+  thickness: 4
+  curve: [[60, 6], [72, 8.6], [79, 10], [86, 9.4], [96, 3.6], [109, -7], [122, -20], [134, -35], [146, -50]]
+  half: [[60, 37.6], [146, 37.6]]
+  grain: none
+  stripes: none
+  stitching: none
+ring:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  layers:
+  - {r: 73, fill: light, line: [ink, 1.2]}
+  - {r: 70.3, fill: ringblack, line: [ink, .7]}
+  - {r: 62.8, fill: mid, line: [ink, .7]}
+  - {r: 60.6, fill: bright, line: [mid, .5]}
+  edge: {count: 104, from: 70.9, to: 73.2, width: 1.5, fill: deep}
+  scale: none
+  screws: none
+dial:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  layers:
+  - {r: 57.8, fill: track, line: [mid, .5]}
+  - {r: 53.3, fill: dial, line: [trackline, .5]}
+  patterns: none
+track:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  circles:
+  - {r: 56.5, line: [trackline, .5]}
+  - {r: 54.6, line: [trackline, .5]}
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 54.6, to: 56.5, width: .45, fill: trackline, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 53.6, to: 56.5, width: .75, fill: trackline, line: none}
+markers:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  each: {shape: bar, ends: square, from: 45, to: 50, width: 2.1, fill: beige, line: [mid, .3]}
+  except: {2: none, 3: none, 4: none, 6: none, 8: none, 10: none, 12: none}
+small_dials:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  list:
+  - centre: [-28.8, 0.4]
+    shows: second time zone, 12 hours
+    layers: [{r: 14.7, fill: sub, line: [rim, .6]}]
+    marks:
+    - {labels: [[0, x], [180, x]], shape: bar, ends: square, from: 11.9, to: 13.4, width: .6, fill: white, line: none}
+    - {labels: [[60, x], [120, x], [240, x], [300, x]], shape: bar, ends: square, from: 12, to: 13.3, width: .75, fill: white, line: none}
+    - {labels: [[30, x], [90, x], [150, x], [210, x], [270, x], [330, x]], shape: bar, ends: square, from: 12.2, to: 13.3, width: .4, fill: rim, line: none}
+    - {labels: [[0, 12], [180, 6]], shape: numeral, style: sans, at: 10.1, height: 2.6, width: 3.4, weight: bold, stroke: 0, facing: upright, fill: white}
+    hands: [{angle: 314, shape: points, curved: false, points: [[0, 1.5], [3.6, 1.1], [14, .2]], fill: beige, line: none}]
+    hub: [{r: 2.4, fill: beige, line: none}]
+windows:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  list:
+  - {shows: date, centre: [42.7, .3], turn: 0, shape: rectangle, width: 11.4, height: 8.2, corner: .3, fill: ringblack, line: [deep, .8], frame: none, text: [{value: 8, height: 5.6, width: 4.4, style: sans, weight: normal, fill: white}]}
+lettering:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  lines:
+  - {kind: bar, x: 20.8, y: .4, width: 26, height: 2, fill: white}
+  - {kind: text, text: 0, x: -34, y: -21.4, height: 10.6, width: 8.2, style: sans, weight: bold, fill: beige}
+  - {kind: text, text: 2, x: 38.4, y: -21.4, height: 10.6, width: 8.2, style: sans, weight: bold, fill: beige}
+  - {kind: text, text: 4, x: 37.9, y: 22.6, height: 10.6, width: 8.4, style: sans, weight: bold, fill: beige}
+  - {kind: text, text: 8, x: -37.8, y: 22.6, height: 10.6, width: 8.4, style: sans, weight: bold, fill: beige}
+  - {kind: around, text: "SWISS", r: 52.2, a0: 196.0, a1: 188.0, height: 1.4, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: "MADE", r: 52.2, a0: 172.0, a1: 164.6, height: 1.4, style: sans, weight: normal, facing: in, fill: white}
+  - {kind: around, text: "5", r: 51.8, a0: 28.6, a1: 31.4, height: 2.5, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: around, text: "10", r: 51.8, a0: 57.1, a1: 62.9, height: 2.5, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: around, text: "15", r: 51.8, a0: 87.1, a1: 92.9, height: 2.5, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: around, text: "20", r: 51.8, a0: 122.9, a1: 117.1, height: 2.5, style: sans, weight: bold, facing: in, fill: white}
+  - {kind: around, text: "25", r: 51.8, a0: 152.9, a1: 147.1, height: 2.5, style: sans, weight: bold, facing: in, fill: white}
+  - {kind: around, text: "35", r: 51.8, a0: 212.9, a1: 207.1, height: 2.5, style: sans, weight: bold, facing: in, fill: white}
+  - {kind: around, text: "40", r: 51.8, a0: 242.9, a1: 237.1, height: 2.5, style: sans, weight: bold, facing: in, fill: white}
+  - {kind: around, text: "45", r: 51.8, a0: 267.1, a1: 272.9, height: 2.5, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: around, text: "50", r: 51.8, a0: 297.1, a1: 302.9, height: 2.5, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: around, text: "55", r: 51.8, a0: 327.1, a1: 332.9, height: 2.5, style: sans, weight: bold, facing: out, fill: white}
+  - {kind: around, text: "10", r: 21.8, a0: 23.8, a1: 36.2, height: 2, style: sans, weight: normal, facing: out, fill: ringblack, centre: [0, -28.3]}
+  - {kind: around, text: "8", r: 21.8, a0: 56.9, a1: 63.1, height: 2, style: sans, weight: normal, facing: out, fill: ringblack, centre: [0, -28.3]}
+  - {kind: around, text: "4", r: 21.8, a0: 123.1, a1: 116.9, height: 2, style: sans, weight: normal, facing: in, fill: white, centre: [0, -28.3]}
+  - {kind: around, text: "2", r: 21.8, a0: 153.1, a1: 146.9, height: 2, style: sans, weight: normal, facing: in, fill: white, centre: [0, -28.3]}
+  - {kind: around, text: "22", r: 21.8, a0: 216.2, a1: 203.8, height: 2, style: sans, weight: normal, facing: in, fill: white, centre: [0, -28.3]}
+  - {kind: around, text: "20", r: 21.8, a0: 246.2, a1: 233.8, height: 2, style: sans, weight: normal, facing: in, fill: white, centre: [0, -28.3]}
+  - {kind: around, text: "16", r: 21.8, a0: 293.8, a1: 306.2, height: 2, style: sans, weight: normal, facing: out, fill: ringblack, centre: [0, -28.3]}
+  - {kind: around, text: "14", r: 21.8, a0: 323.8, a1: 336.2, height: 2, style: sans, weight: normal, facing: out, fill: ringblack, centre: [0, -28.3]}
+  - {kind: around, text: "2", r: 21.8, a0: 26.9, a1: 33.1, height: 2, style: sans, weight: normal, facing: out, fill: white, centre: [0, 29.3]}
+  - {kind: around, text: "4", r: 21.8, a0: 56.9, a1: 63.1, height: 2, style: sans, weight: normal, facing: out, fill: white, centre: [0, 29.3]}
+  - {kind: around, text: "8", r: 21.8, a0: 123.1, a1: 116.9, height: 2, style: sans, weight: normal, facing: in, fill: ringblack, centre: [0, 29.3]}
+  - {kind: around, text: "10", r: 21.8, a0: 156.2, a1: 143.8, height: 2, style: sans, weight: normal, facing: in, fill: ringblack, centre: [0, 29.3]}
+  - {kind: around, text: "14", r: 21.8, a0: 216.2, a1: 203.8, height: 2, style: sans, weight: normal, facing: in, fill: ringblack, centre: [0, 29.3]}
+  - {kind: around, text: "16", r: 21.8, a0: 246.2, a1: 233.8, height: 2, style: sans, weight: normal, facing: in, fill: ringblack, centre: [0, 29.3]}
+  - {kind: around, text: "20", r: 21.8, a0: 293.8, a1: 306.2, height: 2, style: sans, weight: normal, facing: out, fill: white, centre: [0, 29.3]}
+  - {kind: around, text: "22", r: 21.8, a0: 323.8, a1: 336.2, height: 2, style: sans, weight: normal, facing: out, fill: white, centre: [0, 29.3]}
+  - {kind: around, text: "NORTH HEMISPHERE", r: 25.9, a0: 68.0, a1: 125.0, height: 1.6, style: sans, weight: normal, facing: out, fill: white, centre: [0, -28.3]}
+  - {kind: around, text: "SOUTH HEMISPHERE", r: 25.9, a0: 54.0, a1: 109.0, height: 1.6, style: sans, weight: normal, facing: out, fill: white, centre: [0, 29.3]}
+  - {kind: around, text: "N", r: 66.6, a0: -2.7, a1: 2.7, height: 5.6, style: sans, weight: bold, facing: out, fill: beige}
+  - {kind: around, text: "E", r: 66.6, a0: 87.6, a1: 92.4, height: 5.6, style: sans, weight: bold, facing: out, fill: beige}
+  - {kind: around, text: "S", r: 66.6, a0: 177.5, a1: 182.5, height: 5.6, style: sans, weight: bold, facing: out, fill: beige}
+  - {kind: around, text: "W", r: 66.6, a0: 266.4, a1: 273.6, height: 5.6, style: sans, weight: bold, facing: out, fill: beige}
+hands:
+  from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[0, 1.9], [16, 1.9], [17.6, 3], [19.4, 3.9], [21.4, 4.2], [23.4, 3.7], [25.6, 2.6], [28.4, 1.4], [31.5, .7], [36.4, .2]], fill: bright, line: [ink, .4], strip: {points: [[5.4, 1], [15.8, 1], [17.8, 2.2], [19.6, 3], [21.4, 3.3], [23.2, 2.8], [25.4, 1.7], [28.4, .6]], fill: beige}}
+  minute: {shape: points, curved: false, points: [[0, 1.9], [42.6, 2.1], [48, .5], [55.4, .2]], fill: bright, line: [ink, .4], strip: {points: [[5.4, 1.1], [41.6, 1.2], [45.4, .4]], fill: beige}}
+  hub:
+  - {r: 4.5, fill: light, line: [ink, .4]}
+  - {r: 1.4, fill: steel, line: [dark, .4]}
+heights:
+  from: "deployant.com two angled photos of the bronze version, same case, and total height 12.8 mm; heights are estimates"
+  ring: {r: 73, profile: [[0, 26.4], [0, 34.4], [-1.6, 35.6], [-10.2, 38.4], [-12.4, 38.6]], teeth: 104, fill: light, cap: light, face: [[0, 35], [57.8, 35], [60.6, 38.6], [62.8, 38.4], [70.3, 36], [73, 35]]}
+  dial: 35
+  sunk: {r: 60.6, wall: bright}
+  glass: {r: 60.6, profile: [[0, 38.6], [-.8, 40], [-8, 42], [-22, 43.8], [-40, 44.5]]}
+custom:
+- {after: case, z: case, from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)", svg: '<path d="M56.6 54.2L55.1 56L51.4 68.6L46.4 85.3L41.6 96L45.4 91L50.4 78L54.4 64Z" fill="#f0f1f1" stroke="#8a8c8e" stroke-width=".5"/><path d="M56.6 225.8L55.1 224L51.4 211.4L46.4 194.7L41.6 184L45.4 189L50.4 202L54.4 216Z" fill="#f0f1f1" stroke="#8a8c8e" stroke-width=".5"/><path d="M143.4 54.2L144.9 56L148.6 68.6L153.6 85.3L158.4 96L154.6 91L149.6 78L145.6 64Z" fill="#f0f1f1" stroke="#8a8c8e" stroke-width=".5"/><path d="M143.4 225.8L144.9 224L148.6 211.4L153.6 194.7L158.4 184L154.6 189L149.6 202L145.6 216Z" fill="#f0f1f1" stroke="#8a8c8e" stroke-width=".5"/>'}
+- {after: band, z: band, from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)", svg: '<path d="M62.6 60l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 52l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 44l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 36l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 28l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 20l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 12l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 4l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 -4l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 220l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 228l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 236l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 244l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 252l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 260l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 268l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 276l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8M62.6 284l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8l5.35 1.8l5.35 -1.8" fill="none" stroke="#2f2f32" stroke-width=".7"/><path d="M58.2 17.4L60.4 14.4H139.6L141.8 17.4Z M58.2 32.4L60.4 35.4H139.6L141.8 32.4Z" fill="#d6d8d9" stroke="#15171c" stroke-width=".9"/><path d="M58.2 17.2H61.4V32.6H58.2Z" fill="#d6d8d9" stroke="#15171c" stroke-width=".9"/><path d="M138.6 17.2H141.8V32.6H138.6Z" fill="#d6d8d9" stroke="#15171c" stroke-width=".9"/>'}
+- {after: ring, z: ring, from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)", svg: '<path d="M149.50 90.50L147.02 97.08L146.24 93.76L142.92 92.98ZM149.50 189.50L142.92 187.02L146.24 186.24L147.02 182.92ZM50.50 189.50L52.98 182.92L53.76 186.24L57.08 187.02ZM50.50 90.50L57.08 92.98L53.76 93.76L52.98 97.08Z" fill="#e8c99a"/>'}
+- {after: windows, z: dial, from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)", svg: '<circle cx="100" cy="111.7" r="23.4" fill="#161617" stroke="#b9b9b7" stroke-width=".5"/><path d="M76.80 111.70A23.2 23.2 0 0 1 123.20 111.70L120.20 111.70A20.2 20.2 0 0 0 79.80 111.70Z" fill="#cdcdcb"/><circle cx="100" cy="111.7" r="19.6" fill="#27272a" stroke="#0d0d0e" stroke-width=".9"/><path d="M85.2 106.7L 87.0 105.4 90.0 104.8 91.4 105.6 95.0 105.9 96.2 104.8 97.8 104.3 98.3 106.0 98.9 106.5 97.0 107.2 95.6 108.3 95.4 109.8 96.6 110.1 97.5 111.0 96.2 111.7 94.8 111.2 94.2 112.7 92.8 113.0 93.6 111.7 92.5 111.0 91.5 112.2 91.1 113.1 92.6 113.7 93.9 114.1 94.5 115.0 92.6 115.3 91.9 116.7 90.6 116.1 89.5 115.2 87.8 114.2 85.9 114.1 85.7 111.2 85.7 109.7 84.5 109.6 84.0 110.2 84.2 112.0 83.0 113.2 81.9 114.3 82.5 115.2 83.2 116.7 84.5 119.7 85.2 121.7 85.2 123.5 83.5 121.2 81.8 118.5 80.9 116.0 81.1 114.7 82.2 112.8 83.5 111.5 83.2 109.7 83.6 108.2ZM95.0 116.2L 96.0 115.7 96.8 114.2 97.8 113.2 98.9 113.5 99.1 114.7 98.2 116.0 97.0 116.2 95.5 116.6ZM99.8 106.5L 100.6 105.2 102.2 105.0 103.3 103.6 103.6 105.3 105.5 105.7 106.1 104.3 107.5 103.9 110.0 104.1 110.8 104.8 112.1 104.2 113.6 104.3 114.6 105.5 115.4 106.8 117.1 107.3 116.6 108.7 117.1 109.5 116.1 110.2 115.6 111.6 116.5 113.1 118.3 115.6 116.0 116.1 114.8 116.3 113.7 118.7 113.4 120.1 111.1 120.9 112.2 121.2 113.7 121.7 113.8 123.5 113.5 125.0 110.0 128.1 105.0 130.5 100.0 131.0 95.8 130.5 94.6 128.9 94.9 127.5 96.4 125.3 97.8 125.0 100.0 124.2 102.2 124.1 103.0 124.7 105.2 124.6 107.2 124.2 107.8 122.8 106.2 122.5 105.3 123.6 104.4 122.0 103.3 121.7 103.6 123.8 102.2 122.3 100.9 122.3 99.9 123.8 97.8 124.0 97.6 122.7 99.4 122.1 100.8 121.2 102.2 120.6 103.6 119.8 102.8 119.5 102.2 120.3 101.0 119.7 100.8 118.1 101.8 116.3 103.0 116.3 104.6 115.2 103.9 114.0 104.5 112.8 103.7 110.7 102.8 108.7 101.5 107.1ZM114.0 102.6L 114.3 101.0 114.8 99.8 115.3 101.0 115.0 102.7ZM118.0 106.5L 118.4 108.0 117.6 108.3ZM99.6 119.2L 100.1 120.1 99.8 120.9 98.7 120.9 99.3 120.1Z" fill="#e6c79a"/><path d="M105.2 121.6L 106.2 120.5 107.8 120.1 107.0 121.1 105.6 121.8ZM108.1 123.4L 110.0 123.8 112.1 124.2 110.0 124.5 108.4 124.0Z" fill="#27272a"/><path d="M100.00 111.70L100.00 92.30M101.29 106.87L105.02 92.96M102.50 107.37L109.70 94.90M103.54 108.16L113.72 97.98M104.33 109.20L116.80 102.00M104.83 110.41L118.74 106.68M100.00 111.70L119.40 111.70M104.83 112.99L118.74 116.72M104.33 114.20L116.80 121.40M103.54 115.24L113.72 125.42M102.50 116.03L109.70 128.50M101.29 116.53L105.02 130.44M100.00 111.70L100.00 131.10M98.71 116.53L94.98 130.44M97.50 116.03L90.30 128.50M96.46 115.24L86.28 125.42M95.67 114.20L83.20 121.40M95.17 112.99L81.26 116.72M100.00 111.70L80.60 111.70M95.17 110.41L81.26 106.68M95.67 109.20L83.20 102.00M96.46 108.16L86.28 97.98M97.50 107.37L90.30 94.90M98.71 106.87L94.98 92.96" stroke="#d9d4cb" stroke-width=".3" fill="none"/><circle cx="100" cy="111.7" r="5" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="100" cy="111.7" r="10" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="100" cy="111.7" r="14.6" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="100" cy="111.7" r="17.8" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="97.1" cy="105.8" r=".7" fill="#d43a2a"/><circle cx="114.1" cy="112.5" r=".7" fill="#d43a2a"/><circle cx="107.5" cy="119.5" r=".7" fill="#d43a2a"/><circle cx="101.1" cy="121.8" r=".7" fill="#d43a2a"/><path d="M105.6 89.69L106.2 90.64L105.6 91.59L105.0 90.64Z" fill="#1c1c1e"/><path d="M115.4 95.34L116.0 96.29L115.4 97.24L114.8 96.29Z" fill="#1c1c1e"/><path d="M121.1 105.11L121.7 106.06L121.1 107.01L120.5 106.06Z" fill="#1c1c1e"/><path d="M121.1 116.39L121.7 117.34L121.1 118.29L120.5 117.34Z" fill="#e4e4e2"/><path d="M115.4 126.16L116.0 127.11L115.4 128.06L114.8 127.11Z" fill="#e4e4e2"/><path d="M105.6 131.81L106.2 132.76L105.6 133.71L105.0 132.76Z" fill="#e4e4e2"/><path d="M94.4 131.81L95.0 132.76L94.4 133.71L93.8 132.76Z" fill="#e4e4e2"/><path d="M84.6 126.16L85.2 127.11L84.6 128.06L84.0 127.11Z" fill="#e4e4e2"/><path d="M78.9 116.39L79.5 117.34L78.9 118.29L78.3 117.34Z" fill="#e4e4e2"/><path d="M78.9 105.11L79.5 106.06L78.9 107.01L78.3 106.06Z" fill="#1c1c1e"/><path d="M84.6 95.34L85.2 96.29L84.6 97.24L84.0 96.29Z" fill="#1c1c1e"/><path d="M94.4 89.69L95.0 90.64L94.4 91.59L93.8 90.64Z" fill="#1c1c1e"/><path d="M99.05 89.35L100.95 90.45" stroke="#1c1c1e" stroke-width=".4"/><path d="M100.00 88.80L100.00 91.00" stroke="#1c1c1e" stroke-width=".4"/><path d="M100.95 89.35L99.05 90.45" stroke="#1c1c1e" stroke-width=".4"/><path d="M100.7 132.3A1.35 1.35 0 1 0 100.7 134.7A1.5 1.5 0 0 1 100.7 132.3Z" fill="#e4e4e2"/><circle cx="100" cy="169.3" r="23.4" fill="#161617" stroke="#b9b9b7" stroke-width=".5"/><path d="M76.80 169.30A23.2 23.2 0 0 0 123.20 169.30L120.20 169.30A20.2 20.2 0 0 1 79.80 169.30Z" fill="#cdcdcb"/><circle cx="100" cy="169.3" r="19.6" fill="#27272a" stroke="#0d0d0e" stroke-width=".9"/><path d="M80.8 165.9L 81.8 163.2 83.8 159.4 86.6 156.2 89.1 154.2 89.8 154.7 89.6 156.4 90.1 157.9 89.1 159.4 89.6 161.9 89.8 163.9 91.6 165.2 92.6 166.2 91.6 167.0 89.1 165.9 86.6 164.9 84.6 163.9 83.6 164.2 82.8 165.4 81.5 166.2ZM94.8 166.7L 96.1 167.0 97.3 167.2 98.6 165.9 99.1 164.9 100.6 164.7 103.6 164.9 104.8 166.2 105.1 167.9 106.0 169.4 105.6 171.7 104.3 173.4 102.1 173.9 100.8 173.5 101.1 172.4 99.1 172.2 97.8 171.7 96.6 170.7 96.3 169.4 95.8 167.9ZM103.5 150.4L 106.6 150.9 109.1 152.2 111.2 153.9 111.8 155.9 110.1 156.2 109.1 157.0 106.6 157.5 104.8 157.4 104.1 155.7 103.8 153.4 103.3 152.9ZM110.3 158.2L 111.8 157.3 113.1 157.7 112.6 158.5 110.8 159.0ZM111.7 175.0L 114.1 175.2 114.2 178.4 113.1 180.9 111.3 182.2 110.3 183.2 106.6 182.4 106.2 180.9 106.6 179.2 109.1 178.7 111.1 177.2ZM102.1 179.5L 102.6 179.2 101.3 181.2 100.8 182.0 100.5 181.2ZM118.8 173.4L 118.1 176.4 116.1 178.9 114.1 181.4 114.6 179.9 116.6 177.4 117.8 174.9ZM113.7 182.5L 114.4 183.3 111.6 185.0 109.1 185.5 110.6 184.3Z" fill="#e6c79a"/><path d="M100.00 169.30L100.00 149.90M101.29 164.47L105.02 150.56M102.50 164.97L109.70 152.50M103.54 165.76L113.72 155.58M104.33 166.80L116.80 159.60M104.83 168.01L118.74 164.28M100.00 169.30L119.40 169.30M104.83 170.59L118.74 174.32M104.33 171.80L116.80 179.00M103.54 172.84L113.72 183.02M102.50 173.63L109.70 186.10M101.29 174.13L105.02 188.04M100.00 169.30L100.00 188.70M98.71 174.13L94.98 188.04M97.50 173.63L90.30 186.10M96.46 172.84L86.28 183.02M95.67 171.80L83.20 179.00M95.17 170.59L81.26 174.32M100.00 169.30L80.60 169.30M95.17 168.01L81.26 164.28M95.67 166.80L83.20 159.60M96.46 165.76L86.28 155.58M97.50 164.97L90.30 152.50M98.71 164.47L94.98 150.56" stroke="#d9d4cb" stroke-width=".3" fill="none"/><circle cx="100" cy="169.3" r="5" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="100" cy="169.3" r="10" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="100" cy="169.3" r="14.6" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="100" cy="169.3" r="17.8" fill="none" stroke="#d9d4cb" stroke-width=".3"/><circle cx="98.0" cy="169.3" r=".7" fill="#d43a2a"/><circle cx="111.4" cy="154.3" r=".7" fill="#d43a2a"/><circle cx="113.1" cy="182.0" r=".7" fill="#d43a2a"/><circle cx="86.6" cy="164.4" r=".7" fill="#d43a2a"/><path d="M105.6 147.29L106.2 148.24L105.6 149.19L105.0 148.24Z" fill="#e4e4e2"/><path d="M115.4 152.94L116.0 153.89L115.4 154.84L114.8 153.89Z" fill="#e4e4e2"/><path d="M121.1 162.71L121.7 163.66L121.1 164.61L120.5 163.66Z" fill="#e4e4e2"/><path d="M121.1 173.99L121.7 174.94L121.1 175.89L120.5 174.94Z" fill="#1c1c1e"/><path d="M115.4 183.76L116.0 184.71L115.4 185.66L114.8 184.71Z" fill="#1c1c1e"/><path d="M105.6 189.41L106.2 190.36L105.6 191.31L105.0 190.36Z" fill="#1c1c1e"/><path d="M94.4 189.41L95.0 190.36L94.4 191.31L93.8 190.36Z" fill="#1c1c1e"/><path d="M84.6 183.76L85.2 184.71L84.6 185.66L84.0 184.71Z" fill="#1c1c1e"/><path d="M78.9 173.99L79.5 174.94L78.9 175.89L78.3 174.94Z" fill="#1c1c1e"/><path d="M78.9 162.71L79.5 163.66L78.9 164.61L78.3 163.66Z" fill="#e4e4e2"/><path d="M84.6 152.94L85.2 153.89L84.6 154.84L84.0 153.89Z" fill="#e4e4e2"/><path d="M94.4 147.29L95.0 148.24L94.4 149.19L93.8 148.24Z" fill="#e4e4e2"/><path d="M99.05 190.55L100.95 191.65" stroke="#1c1c1e" stroke-width=".4"/><path d="M100.00 190.00L100.00 192.20" stroke="#1c1c1e" stroke-width=".4"/><path d="M100.95 190.55L99.05 191.65" stroke="#1c1c1e" stroke-width=".4"/><path d="M100.7 146.3A1.35 1.35 0 1 0 100.7 148.7A1.5 1.5 0 0 1 100.7 146.3Z" fill="#e4e4e2"/><path d="M58.1 113.3h2.9v10.6h-2.9z" fill="#e8c99a"/>'}
+- {after: hands, z: dial, from: "manfredijewels.com 117837 straight front photo (3.5 pixels per unit)", svg: '<path d="M85.41 130.16L75.46 123.45M85.29 132.49L85.41 130.16L87.52 129.17M79.1 130.2Q80.2 126.7 83.1 124.3M109.96 128.34L112.63 131.32M121.25 118.17L123.93 121.14" fill="none" stroke="#e6e7e8" stroke-width=".9"/>'}
+back:
+  from: "europeanwatch.com straight photo of the back of the steel version, ref. 119286 (3.24 pixels per unit)"
+  strap: none
+  items:
+  - {kind: shape, r: 70, fill: plate, line: [ink, 1.4]}
+  - {kind: shape, r: 57, fill: light, line: [engraving, 1.2]}
+  - {kind: shape, r: 54.6, fill: relief, line: [dark, .7]}
+  - {kind: shape, points: [[-50.3, -17.4], [-42.6, -22.7], [-38.7, -20.3], [-27.1, -20.3], [-24.2, -26.1], [-15.5, -24.2], [-10.6, -14.5], [-6.8, -11.6], [6.8, -11.6], [11.6, -15.5], [16.4, -25.1], [23.2, -23.2], [32.9, -26.1], [40.6, -20.3], [49.3, -17.4], [52.2, -7.7], [53.7, 1.9], [52.2, 17.1], [-52.2, 15.3], [-54.0, 1.9], [-52.7, -8.7]], fill: light, line: [engraving, .6]}
+  - {kind: line, through: [[-49.3, -22.2], [-44.5, -26.1], [-38.7, -28.5], [-27.1, -28.5], [-23.2, -32.9], [-15.5, -33.4], [-10.6, -38.2], [-4.8, -44.5], [1.0, -46.9], [5.8, -43.5], [10.6, -40.1], [14.5, -39.2], [19.3, -32.9], [27.1, -32.9], [31.9, -30.0], [36.8, -30.5], [44.5, -25.6], [46.9, -26.4]], width: 1.4, colour: bright}
+  - {kind: shape, points: [[-23.2, -27.1], [-16.4, -23.2], [-12.6, -16.4], [-9.7, -7.7], [-14.5, -12.6], [-19.3, -19.3]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[-27.1, -15.5], [-21.3, -11.6], [-15.5, -5.8], [-12.6, 1.0], [-19.3, -3.9], [-24.2, -8.7]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[-7.7, -21.3], [-3.9, -27.1], [1.0, -30.0], [5.8, -28.0], [2.9, -25.1], [-1.9, -23.2], [-2.9, -17.4], [-5.8, -18.4]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[-6.8, -15.5], [-1.0, -9.7], [4.8, -19.3], [4.8, -9.7], [1.0, 0.0], [-1.9, -6.8]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[10.6, -34.8], [13.5, -30.0], [12.6, -26.1], [8.7, -23.2]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[19.3, -25.1], [15.5, -17.4], [7.7, -13.5], [10.6, -19.3]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[26.1, -10.6], [23.2, -3.9], [18.4, 1.0], [19.3, -5.8]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[-38.7, -17.4], [-35.8, -13.5], [-38.7, -3.9], [-44.5, 2.9], [-41.6, -5.8]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[-30.9, -3.9], [-29.0, 2.9], [-26.1, 7.7], [-31.9, 5.8], [-32.9, 1.9]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[38.7, -7.7], [32.9, -4.8], [28.0, -1.9], [34.8, -1.9]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[42.6, -7.7], [46.4, -1.0], [51.3, 1.9], [45.5, 4.8], [43.5, -1.0]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, points: [[28.0, 3.9], [33.8, 8.7], [22.2, 9.7]], fill: bright, line: [engraving, .7]}
+  - {kind: shape, centre: [-0.5, 23.2], r: 22, fill: relief, line: [bright, 1]}
+  - {kind: line, through: [[-13.1, 5.3], [14.0, 49.3]], width: 3, colour: engraving}
+  - {kind: line, through: [[14.0, 5.8], [-16.4, 48.4]], width: 3, colour: engraving}
+  - {kind: line, through: [[-13.1, 5.3], [14.0, 49.3]], width: 1.6, colour: bright}
+  - {kind: line, through: [[14.0, 5.8], [-16.4, 48.4]], width: 1.6, colour: bright}
+  - {kind: line, through: [[-8.7, 1.9], [-16.4, 5.4], [-23.2, 12.6]], width: 3, colour: engraving}
+  - {kind: line, through: [[9.2, 2.4], [16.0, 5.8], [23.2, 13.5]], width: 3, colour: engraving}
+  - {kind: line, through: [[-8.7, 1.9], [-16.4, 5.4], [-23.2, 12.6]], width: 1.4, colour: bright}
+  - {kind: line, through: [[9.2, 2.4], [16.0, 5.8], [23.2, 13.5]], width: 1.4, colour: bright}
+  - {kind: shape, centre: [-0.5, 23.2], r: 14.6, fill: relief, line: [bright, 1]}
+  - {kind: shape, centre: [-0.5, 23.2], r: 10.2, fill: dark, line: [bright, 1]}
+  - {kind: shape, centre: [-0.5, 23.2], r: 8, fill: light, line: [engraving, .7]}
+  - {kind: text, text: "N", x: -0.5, y: 10.8, height: 3, width: 3, style: sans, weight: bold, fill: bright}
+  - {kind: text, text: "E", x: 11.9, y: 23.2, height: 3, width: 3, style: sans, weight: bold, fill: bright}
+  - {kind: text, text: "S", x: -0.5, y: 35.6, height: 3, width: 3, style: sans, weight: bold, fill: bright}
+  - {kind: text, text: "W", x: -12.9, y: 23.2, height: 3, width: 3, style: sans, weight: bold, fill: bright}
+  - {kind: shape, centre: [-9.3, 14.4], r: 1, fill: bright, line: [engraving, .4]}
+  - {kind: shape, centre: [-9.3, 32.0], r: 1, fill: bright, line: [engraving, .4]}
+  - {kind: shape, centre: [8.3, 14.4], r: 1, fill: bright, line: [engraving, .4]}
+  - {kind: shape, centre: [8.3, 32.0], r: 1, fill: bright, line: [engraving, .4]}
+  - {kind: shape, points: [[-31.7, -59.7], [-24.2, -63.1], [-16.4, -65.6], [-8.2, -67.1], [0.0, -67.6], [8.2, -67.1], [16.4, -65.6], [24.2, -63.1], [31.7, -59.7], [28.0, -52.6], [21.4, -55.6], [14.4, -57.8], [7.3, -59.2], [0.0, -59.6], [-7.3, -59.2], [-14.4, -57.8], [-21.4, -55.6], [-28.0, -52.6]], fill: light, line: [dark, .6]}
+  - {kind: around, r: 63.6, a0: -22, a1: 22, height: 3.4, fill: dark}
+  - {kind: shape, points: [[16.4, 65.6], [12.3, 66.5], [8.2, 67.1], [4.1, 67.5], [0.0, 67.6], [-4.1, 67.5], [-8.2, 67.1], [-12.3, 66.5], [-16.4, 65.6], [-14.5, 58.2], [-10.9, 59.0], [-7.3, 59.6], [-3.7, 59.9], [0.0, 60.0], [3.7, 59.9], [7.3, 59.6], [10.9, 59.0], [14.5, 58.2]], fill: light, line: [dark, .6]}
+  - {kind: around, text: "DENALI", r: 66.6, a0: 231, a1: 247, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "EVEREST", r: 66.6, a0: 254.5, a1: 271, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "MOUNT ELBRUS", r: 66.6, a0: 277, a1: 309, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "PUNCAK JAYA", r: 66.6, a0: 40, a1: 66, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "VINSON", r: 66.6, a0: 71, a1: 84.5, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "KILIMANJARO", r: 66.6, a0: 89.5, a1: 114, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "ACONCAGUA", r: 66.6, a0: 117.5, a1: 141, height: 3, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "SWISS MADE", r: 61.4, a0: 45, a1: 67, height: 2.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "10 BAR", r: 61.4, a0: 78, a1: 90, height: 2.6, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, r: 61.4, a0: 114, a1: 138, height: 1.8, fill: dark}
+  - {kind: around, r: 61.4, a0: 230, a1: 260, height: 1.8, fill: dark}

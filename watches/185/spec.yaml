@@ -1,0 +1,186 @@
+# Gallet MultiChron 30M Clamshell, 1940s, two-tone silver dial with red scales. About 34 mm = 146 units.
+watch: 185
+mm: 4.294
+colours: {steel: '#c9cbcc', light: '#dcdedf', bright: '#eceeee', mid: '#a9acae', dark: '#77797b', deep: '#4a4c4e', brown: '#7d7466', cream: '#e6dccb', centre: '#e8e0d3', band: '#b4b6b1', black: '#26262a', numeral: '#4c4c41', red: '#df5439', hand: '#23232b', blue: '#2b2d3d', lume: '#ecd6a0', groove: '#d3cabb', leather: '#b25a22', leather_edge: '#7d3d17', lining: '#b36a36', stitch: '#eae2d0', plate: '#d9dbdc'}
+case:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit); heights are estimates from two angled photos"
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 1.8]
+  curved: true
+  sides: [[0, 73], [14, 71.6], [28, 67.4], [37, 63.3], [45, 59.4], [55.5, 55.4], [69, 51.4], [79, 48.8], [86, 47.3], [87.6, 46.4], [88.3, 44.6]]
+  lug_gap: 77.4
+  lug_root: 60
+  tip_width: 77.4
+  top: [[0, 27], [73.4, 27], [78, 22.4], [83, 15.6], [88.3, 8]]
+  below: [[0, 6.4], [56, 6.4], [68, 3.6], [80, -.4], [88.3, -2.4]]
+  middle: {r: 72, low: 6.4, high: 27}
+  back: {r: 67, profile: [[-9, 0], [-7, .4], [-1, 3.6], [0, 5], [0, 9]], fill: plate}
+  facets: none
+  studs: none
+crowns:
+- &but {from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit); heights are estimates from two angled photos", angle: 68, start: [0, -7.7], z: 16.6, shape: round, profile: [[63, 5.1], [77.2, 5.1], [77.3, 6.7], [78, 7], [85.6, 7], [86.4, 6.3]], ridges: none, cap_ring: none, fill: light, cap: bright}
+- {<<: *but, angle: 112, start: [0, 7.7]}
+- from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit); heights are estimates from two angled photos"
+  angle: 90
+  z: 16.6
+  shape: round
+  profile: [[69, 5.6], [75.8, 5.6], [76, 14], [77, 14.7], [84.4, 14.7], [85.2, 13.8]]
+  ridges: {count: 32, inner: 76.4, outer: 85, width: 1}
+  cap_ring: none
+  fill: light
+  cap: light
+band:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit); the strap bends away, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 75
+  gap: 5.7
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 1.8]
+  thickness: 8
+  curve: [[75, 2.6], [79, 7], [85, 7.6], [94, 3], [105, -6], [117, -18], [129, -33], [142, -52]]
+  half: [[75, 38], [100, 37], [146, 34.4]]
+  grain: none
+  stitching: {inset: 7.6, start: 95, colour: stitch, width: 1.5, dash: 4.4 2, across: false}
+ring:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  layers:
+  - {r: 72.6, fill: bright, line: [ink, 1.1]}
+  - {r: 64.8, fill: mid, line: [dark, .8]}
+  - {r: 61.7, fill: brown, line: [ink, .7]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  layers:
+  - {r: 59.4, fill: cream, line: [ink, .6]}
+  - {r: 52.2, fill: band, line: [red, .4]}
+  - {r: 50.4, fill: cream, line: none}
+  - {r: 45.5, fill: band, line: [black, .45]}
+  - {r: 32.5, fill: centre, line: none}
+  patterns: none
+track:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  circles: none
+  marks:
+  - {labels: [[5.76, 'x'], [8.64, 'x'], [11.52, 'x'], [17.28, 'x'], [20.16, 'x'], [23.04, 'x'], [25.92, 'x'], [31.68, 'x'], [34.56, 'x'], [37.44, 'x'], [40.32, 'x'], [46.08, 'x'], [48.96, 'x'], [51.84, 'x'], [54.72, 'x'], [60.48, 'x'], [63.36, 'x'], [66.24, 'x'], [69.12, 'x'], [74.88, 'x'], [77.76, 'x'], [80.64, 'x'], [83.52, 'x'], [89.28, 'x'], [92.16, 'x'], [95.04, 'x'], [97.92, 'x'], [103.68, 'x'], [106.56, 'x'], [109.44, 'x'], [112.32, 'x'], [118.08, 'x'], [120.96, 'x'], [123.84, 'x'], [126.72, 'x'], [132.48, 'x'], [135.36, 'x'], [138.24, 'x'], [141.12, 'x'], [146.88, 'x'], [149.76, 'x'], [152.64, 'x'], [155.52, 'x'], [161.28, 'x'], [164.16, 'x'], [167.04, 'x'], [169.92, 'x'], [175.68, 'x'], [178.56, 'x'], [181.44, 'x'], [184.32, 'x'], [190.08, 'x'], [192.96, 'x'], [195.84, 'x'], [198.72, 'x'], [204.48, 'x'], [207.36, 'x'], [210.24, 'x'], [213.12, 'x'], [218.88, 'x'], [221.76, 'x'], [224.64, 'x'], [227.52, 'x'], [233.28, 'x'], [236.16, 'x'], [239.04, 'x'], [241.92, 'x'], [247.68, 'x'], [250.56, 'x'], [253.44, 'x'], [256.32, 'x'], [262.08, 'x'], [264.96, 'x'], [267.84, 'x'], [270.72, 'x'], [276.48, 'x'], [279.36, 'x'], [282.24, 'x'], [285.12, 'x'], [290.88, 'x'], [293.76, 'x'], [296.64, 'x'], [299.52, 'x'], [305.28, 'x'], [308.16, 'x'], [311.04, 'x'], [313.92, 'x'], [319.68, 'x'], [322.56, 'x'], [325.44, 'x'], [328.32, 'x'], [334.08, 'x'], [336.96, 'x'], [339.84, 'x'], [342.72, 'x'], [348.48, 'x'], [351.36, 'x'], [354.24, 'x'], [357.12, 'x']], shape: bar, ends: square, from: 52.2, to: 53.6, width: .4, fill: red, line: none}
+  - {labels: [[14.4, 'x'], [43.2, 'x'], [72.0, 'x'], [100.8, 'x'], [129.6, 'x'], [158.4, 'x'], [187.2, 'x'], [216.0, 'x'], [244.8, 'x'], [273.6, 'x'], [302.4, 'x'], [331.2, 'x']], shape: bar, ends: square, from: 52.2, to: 55.2, width: .5, fill: red, line: none}
+  - {labels: [[28.8, 'x'], [57.6, 'x'], [86.4, 'x'], [115.2, 'x'], [144.0, 'x'], [172.8, 'x'], [201.6, 'x'], [230.4, 'x'], [259.2, 'x'], [288.0, 'x'], [316.8, 'x'], [345.6, 'x']], shape: bar, ends: square, from: 52.2, to: 54.2, width: .5, fill: red, line: none}
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 49.2, to: 50.4, width: .26, fill: black, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 46.8, to: 50.4, width: .4, fill: black, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 49, to: 50.4, width: .8, fill: black, line: none}
+  - {labels: [[0, 60], [30, 5], [60, 10], [120, 20], [150, 25], [180, 30], [210, 35], [240, 40], [300, 50], [330, 55]], shape: numeral, style: sans, at: 47.4, height: 2.7, width: 4.4, weight: normal, stroke: .1, facing: readable, fill: black}
+markers:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  each: {shape: numeral, style: sans, at: 40, height: 7.9, width: 13.4, weight: bold, stroke: 0, facing: upright, fill: numeral}
+  except:
+    1: none
+    3: none
+    9: none
+    10: none
+    11: none
+    12: none
+small_dials:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  list:
+  - centre: [-34.4, 0]
+    shows: running seconds
+    layers: &la [{r: 16.5, fill: centre, line: [groove, .5]}, {r: 15.1, fill: centre, line: [black, .5]}, {r: 14.1, fill: centre, line: [black, .4]}, {r: 8.6, fill: centre, line: [groove, .3]}, {r: 5.6, fill: centre, line: [groove, .3]}]
+    marks:
+    - {count: 60, first: 0, shape: bar, ends: square, from: 14.1, to: 15.1, width: .45, fill: black, line: none}
+    - {count: 6, first: 30, shape: bar, ends: square, from: 11.6, to: 14.1, width: .5, fill: black, line: none}
+    - {labels: [[0, 60], [60, 10], [120, 20], [180, 30], [240, 40], [300, 50]], shape: numeral, style: sans, at: 11.4, height: 3, width: 4, weight: normal, stroke: .1, facing: out, fill: black}
+    hands: [&sh {angle: 272, shape: points, curved: false, points: [[-6.4, .3], [0, .4], [14.4, .2]], fill: hand, line: none}]
+    hub: &hb [{r: 2.6, fill: blue, line: none}, {r: .7, fill: brown, line: none}]
+  - centre: [33.7, 0]
+    shows: stopwatch minutes, up to 30
+    layers: *la
+    marks:
+    - {count: 30, first: 0, shape: bar, ends: square, from: 14.1, to: 15.1, width: .55, fill: black, line: none}
+    - {labels: [[0, 30], [60, 5], [120, 10], [180, 15], [240, 20], [300, 25]], shape: numeral, style: sans, at: 11.4, height: 3, width: 4, weight: normal, stroke: .1, facing: out, fill: black}
+    hands: [{<<: *sh, angle: 0}]
+    hub: *hb
+lettering:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -10.8, width: 20, height: 2, fill: numeral}
+  - {kind: text, text: 2, x: 1.9, y: -40, height: 7.9, width: 6.8, style: sans, weight: bold, fill: numeral}
+  - {kind: text, text: 0, x: -31.2, y: -19.6, height: 7.9, width: 6.6, style: sans, weight: bold, fill: numeral}
+  - {kind: text, text: WATERPROOF, x: 0, y: 11.2, height: 1.9, width: 19.2, style: sans, weight: bold, fill: black}
+  - {kind: around, text: TELEMETER, r: 56, a0: -3.4, a1: 23, height: 2.5, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: 1 MILE, r: 56, a0: 28.4, a1: 41, height: 2.5, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: SWISS, r: 58, a0: 184.4, a1: 175.6, height: 1.3, style: sans, weight: normal, facing: in, fill: black}
+  - {kind: around, text: "2", r: 56, a0: 57.2, a1: 59.5, height: 3.2, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "3", r: 56, a0: 87.2, a1: 89.6, height: 3.2, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "4", r: 56, a0: 117.2, a1: 114.8, height: 3.2, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "5", r: 56, a0: 145.7, a1: 143.3, height: 3.2, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "6", r: 56, a0: 174.5, a1: 172.2, height: 3.2, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "7", r: 56, a0: 202.2, a1: 199.8, height: 3.2, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "8", r: 56, a0: 231.2, a1: 228.8, height: 3.2, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "9", r: 56, a0: 260.4, a1: 258.2, height: 3.2, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "10", r: 56, a0: 286.7, a1: 291.3, height: 3.2, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "11", r: 56, a0: 315.3, a1: 319.9, height: 3.2, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "12", r: 56, a0: 344.0, a1: 348.6, height: 3.2, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "65", r: 30.5, a0: 330.4, a1: 335.6, height: 2.3, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "90", r: 30.5, a0: 241.6, a1: 236.4, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "180", r: 30.5, a0: 125.4, a1: 117.6, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "70", r: 30.5, a0: 305.9, a1: 311.1, height: 2.3, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "100", r: 30.5, a0: 218.9, a1: 211.1, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "110", r: 30.5, a0: 200.4, a1: 192.6, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "120", r: 30.5, a0: 183.9, a1: 176.1, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "140", r: 30.5, a0: 156.9, a1: 149.1, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "160", r: 30.5, a0: 138.4, a1: 130.6, height: 2.3, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "400", r: 30.5, a0: 49.1, a1: 56.9, height: 2.3, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "600", r: 30.5, a0: 32.9, a1: 40.7, height: 2.3, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "750", r: 30.5, a0: 24.7, a1: 32.5, height: 2.3, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "55", r: 26.6, a0: 31.7, a1: 40.3, height: 2.8, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "44", r: 26.6, a0: 134.8, a1: 126.2, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "42", r: 26.6, a0: 158.3, a1: 149.7, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "40", r: 26.6, a0: 184.3, a1: 175.7, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "38", r: 26.6, a0: 212.3, a1: 203.7, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "36", r: 26.6, a0: 237.3, a1: 228.7, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "32", r: 26.6, a0: 309.7, a1: 318.3, height: 2.8, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "29", r: 22.8, a0: 22.9, a1: 33.1, height: 2.8, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "28", r: 22.8, a0: 44.9, a1: 55.1, height: 2.8, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "25", r: 22.8, a0: 150.1, a1: 139.9, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "24", r: 22.8, a0: 185.1, a1: 174.9, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "23", r: 22.8, a0: 222.1, a1: 211.9, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "21", r: 22.8, a0: 306.4, a1: 316.6, height: 2.8, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "19", r: 18.8, a0: 54.9, a1: 67.1, height: 2.8, style: sans, weight: normal, facing: out, fill: red}
+  - {kind: around, text: "18", r: 18.8, a0: 126.7, a1: 114.5, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "17", r: 18.8, a0: 196.7, a1: 184.5, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+  - {kind: around, text: "16", r: 18.8, a0: 276.1, a1: 263.9, height: 2.8, style: sans, weight: normal, facing: in, fill: red}
+hands:
+  from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 1.2], [5, 1.2], [20.4, 3.5], [32.2, .15]], fill: hand, line: [ink, .2], strip: {points: [[6.6, .6], [20.2, 2.5], [28, .3]], fill: lume}}
+  minute: {shape: points, curved: false, points: [[0, 1.1], [5, 1.1], [28, 2.8], [48.8, .15]], fill: hand, line: [ink, .2], strip: {points: [[8, .4], [27.8, 1.9], [41, .3]], fill: lume}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-14.8, .1], [-11, 1.9], [-4.4, .5], [4, .5], [23, 1.6], [37, .5], [53.2, .15]], fill: hand, line: none, strip: {points: [[5.6, .15], [23, 1], [35, .15]], fill: lume}}
+  hub:
+  - {r: 4.6, fill: blue, line: [ink, .4]}
+  - {r: 3.2, fill: blue, line: [dark, .4]}
+  - {r: 1, fill: brown, line: none}
+heights:
+  from: "oliverandclarke.com OC1060 two angled photos; no straight side photo and no listed thickness, so heights are estimates"
+  ring: {r: 72.6, profile: [[0, 27], [0, 29.4], [-1, 30.6], [-7.8, 35], [-11.6, 36]], teeth: none, fill: light, cap: bright, face: [[0, 33.4], [59.4, 33.4], [61, 36], [64.8, 35], [72.6, 30]]}
+  dial: 33.4
+  sunk: {r: 61, wall: brown}
+  glass: {r: 61, profile: [[0, 36], [-.6, 38.4], [-6, 42.4], [-16, 45.6], [-32, 47.4]]}
+custom:
+- {after: dial, z: dial, from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)", svg: '<path d="M112.45 114.47A28.4 28.4 0 1 1 99.50 111.60L100.43 111.77L101.33 112.23L102.19 112.89L103.00 113.67L103.76 114.47L104.48 115.21L105.20 115.79L105.95 116.13A24.6 24.6 0 1 1 99.57 115.40L100.37 115.57L101.15 116.04L101.88 116.71L102.56 117.50L103.19 118.30L103.79 119.03L104.38 119.60L105.01 119.91A20.7 20.7 0 1 1 99.64 119.30L100.31 119.47L100.96 119.95L101.57 120.63L102.12 121.42L102.62 122.23L103.08 122.95L103.54 123.50L104.04 123.80A16.7 16.7 0 1 1 99.71 123.30A16.7 16.7 0 0 1 104.32 123.87M87.11 114.70L86.70 113.89M75.66 154.63L74.88 155.09M124.21 154.84L124.98 155.31M77.77 122.32L77.07 121.76M83.71 163.26L83.19 164.00M91.93 167.23L91.68 168.09M100.00 168.40L100.00 169.30M112.89 165.30L113.30 166.11M120.26 159.91L120.90 160.54M122.68 122.91L123.40 122.37M117.01 117.26L117.55 116.54M113.59 115.07L114.03 114.28M114.46 120.10L114.99 119.37M118.71 155.98L119.39 156.56M110.78 162.11L111.18 162.92M100.00 164.60L100.00 165.50M88.45 161.72L88.03 162.52M80.35 154.80L79.63 155.35M82.30 122.91L81.66 122.29M109.72 121.72L110.14 120.93M115.86 126.69L116.55 126.12M111.87 156.96L112.39 157.69M100.00 160.70L100.00 161.60M87.54 156.53L87.00 157.25M84.50 126.28L83.82 125.69M114.61 131.90L115.39 131.47M114.37 148.50L115.15 148.96M96.93 156.42L96.76 157.30M83.30 140.00L82.40 140.00M114.20 115.40L113.70 116.27M116.69 117.02L116.11 117.83M119.00 118.89L118.33 119.64M121.11 121.00L120.36 121.67M122.98 123.31L122.17 123.89M122.98 156.69L122.17 156.11M121.11 159.00L120.36 158.33M119.00 161.11L118.33 160.36M116.69 162.98L116.11 162.17M114.20 164.60L113.70 163.73M111.55 165.94L111.14 165.03M108.78 167.01L108.47 166.06M105.90 167.78L105.70 166.80M102.97 168.24L102.86 167.25M100.00 168.40L100.00 167.40M97.03 168.24L97.14 167.25M94.10 167.78L94.30 166.80M91.22 167.01L91.53 166.06M88.45 165.94L88.86 165.03M85.80 164.60L86.30 163.73M83.31 162.98L83.89 162.17M81.00 161.11L81.67 160.36M78.89 159.00L79.64 158.33M77.02 156.69L77.83 156.11M77.02 123.31L77.83 123.89M78.89 121.00L79.64 121.67M81.00 118.89L81.67 119.64M83.31 117.02L83.89 117.83M85.80 115.40L86.30 116.27M88.45 114.06L88.86 114.97M91.22 112.99L91.53 113.94M94.10 112.22L94.30 113.20M97.03 111.76L97.14 112.75M112.30 118.70L111.80 119.56M115.15 120.61L114.53 121.40M117.70 122.91L116.98 123.61M119.90 125.54L119.09 126.13M119.90 154.46L119.09 153.87M117.70 157.09L116.98 156.39M115.15 159.39L114.53 158.60M112.30 161.30L111.80 160.44M109.22 162.81L108.84 161.88M105.95 163.87L105.71 162.90M102.57 164.47L102.47 163.47M99.14 164.59L99.18 163.59M95.73 164.23L95.90 163.24M92.40 163.40L92.71 162.44M89.22 162.11L89.65 161.21M86.24 160.39L86.80 159.57M83.54 158.28L84.21 157.54M81.16 155.81L81.92 155.17M81.16 124.19L81.92 124.83M83.54 121.72L84.21 122.46M86.24 119.61L86.80 120.43M89.22 117.89L89.65 118.79M92.40 116.60L92.71 117.56M95.73 115.77L95.90 116.76M110.35 122.07L109.85 122.94M112.74 123.69L112.13 124.48M114.89 125.62L114.17 126.32M116.75 127.83L115.94 128.42M116.75 152.17L115.94 151.58M114.89 154.38L114.17 153.68M112.74 156.31L112.13 155.52M110.35 157.93L109.85 157.06M107.75 159.19L107.38 158.27M105.01 160.09L104.77 159.11M102.16 160.59L102.06 159.59M99.28 160.69L99.31 159.69M96.41 160.39L96.58 159.40M93.60 159.69L93.91 158.74M90.93 158.61L91.36 157.71M88.42 157.16L88.98 156.33M86.15 155.38L86.82 154.64M84.14 153.31L84.91 152.66M82.45 150.97L83.29 150.44M82.45 129.03L83.29 129.56M84.14 126.69L84.91 127.34M86.15 124.62L86.82 125.36M88.42 122.84L88.98 123.67M90.93 121.39L91.36 122.29M93.60 120.31L93.91 121.26M96.41 119.61L96.58 120.60M109.06 110.35L112.20 111.94M111.76 110.89L112.30 111.98L111.13 112.46" fill="none" stroke="#df5439" stroke-width=".38"/>'}
+- {after: small_dials, z: dial, from: "oliverandclarke.com OC1060 straight front photo (6.35 pixels per unit)", svg: '<path d="M95.4 104V96h2.2v8zM61.9 124.4v-8h2.2v8zM78.2 107.8v-8h2.2v8zM82.4 107.8v-8h2.2v8zM119.5 107.8v-8h2.2v8z" fill="#4c4c41"/><circle cx="72.0" cy="139.8" r=".9" fill="#23232b"/><circle cx="133.7" cy="146.4" r=".9" fill="#23232b"/>'}
+back:
+  from: "oliverandclarke.com OC1060 tilted back photo and the black dial version"
+  strap: {fold: 14, stitching: stitch}
+  items:
+  - {kind: shape, r: 67.6, fill: light, line: [ink, 1.4]}
+  - {kind: shape, r: 59, fill: plate, line: [mid, .8]}
+  - {kind: shape, centre: [-45.6, -69.6], r: 3.9, fill: dark, line: [ink, .9]}
+  - {kind: shape, centre: [-45.6, 69.6], r: 3.9, fill: dark, line: [ink, .9]}
+  - {kind: shape, centre: [45.6, -69.6], r: 3.9, fill: dark, line: [ink, .9]}
+  - {kind: shape, centre: [45.6, 69.6], r: 3.9, fill: dark, line: [ink, .9]}
+  - {kind: screws, size: 3, fill: light, slot: ink, at: [[-45.6, -69.6, 40], [45.6, -69.6, 110], [-45.6, 69.6, 80], [45.6, 69.6, 20]]}

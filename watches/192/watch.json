@@ -1,6 +1,5 @@
 {
  "id": 192,
- "status": "page",
  "slug": "tutima-military-chronograph-798",
  "brand": "Tutima",
  "model": "Military Chronograph 798",
@@ -39,7 +38,10 @@
   {
    "name": "Case",
    "text": "Matt grey bead-blasted steel, 43 mm wide. It has six rounded corners: short flat ends at the top and bottom, and sides that run out to a blunt bulge at 3 and 9.",
-   "at": null
+   "at": [
+    40,
+    176
+   ]
   },
   {
    "name": "Lugs",
@@ -49,108 +51,168 @@
   {
    "name": "Crown and buttons",
    "text": "A ribbed steel crown at 3, sunk in between the two buttons.",
-   "at": null
+   "at": [
+    177,
+    140
+   ]
   },
   {
    "name": "Buttons",
    "of": "Crown and buttons",
    "text": "Two long flat steel blocks set into the right side, one above and one below the crown. They follow the line of the case and have slanted edges.",
-   "at": null
+   "at": [
+    167,
+    103
+   ]
   },
   {
    "name": "Ring",
    "text": "None with a scale. A very thin polished edge holds the glass.",
-   "at": null
+   "at": [
+    100,
+    76
+   ]
   },
   {
    "name": "Glass",
    "text": "Flat sapphire.",
-   "at": null
+   "at": [
+    114,
+    123
+   ]
   },
   {
    "name": "Dial",
    "text": "Matt black.",
-   "at": null
+   "at": [
+    86,
+    125
+   ]
   },
   {
    "name": "Lettering",
    "text": "MILITARY stands above the date and CHRONOGRAPH below it. SWISS MOVT. stands at the lower edge of the dial. There is no maker name on this version.",
-   "at": null
+   "at": [
+    127.8,
+    148.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "Fine white lines around the edge of the dial, longer at each full second.",
-   "at": null
+   "at": [
+    66.5,
+    106.5
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Pale green blocks at 1, 2, 4, 5, 7, 8, 10 and 11, turned towards the centre, and small ones at 3, 6 and 9. No block at 12.",
-   "at": null
+   "at": [
+    65,
+    160.2
+   ]
   },
   {
    "name": "Hour ring",
    "of": "Hour markers",
    "text": "A sloping black ring under the glass with the white numbers 1 to 12. They follow the circle: 12 stands upright, 3 and 9 are turned on their side, and 6 stands upright.",
-   "at": null
+   "at": [
+    146.8,
+    113
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A straight bar filled with pale green, with a thin black neck near the centre.",
-   "at": null
+   "at": [
+    84,
+    129
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape, with a short point. It reaches the scale.",
-   "at": null
+   "at": [
+    122,
+    119.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin orange needle from the centre with a bar as tail.",
-   "at": null
+   "at": [
+    100,
+    148
+   ]
   },
   {
    "name": "Stopwatch minute hand",
    "of": "Seconds hand",
    "text": "Also orange and from the centre, with the wings of an aeroplane halfway. It counts the minutes.",
-   "at": null
+   "at": [
+    104,
+    111.7
+   ]
   },
   {
    "name": "Date",
    "text": "One white rectangular frame at 3 with a German weekday in three letters and the date, white on black.",
-   "at": null
+   "at": [
+    132,
+    140
+   ]
   },
   {
    "name": "Small dials",
    "text": "Three, at 12, 9 and 6.",
-   "at": null
+   "at": [
+    90.6,
+    118
+   ]
   },
   {
    "name": "Small dial at 12",
    "of": "Small dials",
    "text": "A 24-hour dial with white lines, the figures 6, 12, 18 and 24 and a thin white hand.",
-   "at": null
+   "at": [
+    108.4,
+    118
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Running seconds with the figures 20, 40 and 60 and a thin white hand.",
-   "at": null
+   "at": [
+    74.5,
+    148
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "Stopwatch hours with the figures 3, 6, 9 and 12 and a short orange hand.",
-   "at": null
+   "at": [
+    91,
+    173
+   ]
   },
   {
    "name": "Band",
    "text": "Dark red-brown leather with thick cream stitching along both sides.",
-   "at": null
+   "at": [
+    100,
+    245
+   ]
   },
   {
    "name": "Join",
    "text": "The flat ends of the case reach over the strap, which starts under them without a visible gap.",
-   "at": null
+   "at": [
+    72,
+    217
+   ]
   }
  ],
  "views": {
@@ -158,7 +220,7 @@
   "side": "A thick, high wall, about a third as thick as the watch is wide. The upper part of the case slopes in towards the glass. On the right the two buttons lie in the wall like long bricks, with the round crown between them. A small hole for the strap pin sits at each end.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -285,17 +347,19 @@
   }
  ],
  "review": {
-  "views": "Back after a tilted photo of the drawn watch (Loupe This). Side after two angled photos of it and a low photo of the crown side of a similar watch at SJX.",
+  "views": "Back after a tilted photo of the drawn watch, straightened on its six notches. Heights of the sides are estimates from a photo of the crown side and the listed 14.6 mm.",
   "facts": "History, thickness, case and movement from SJX, width and year from Loupe This, sale price from Dorotheum. End year and weight from WatchTime Germany.",
   "open": [
    "The drawn watch says MILITARY on the dial and has no military store number on the back, so it was probably sold to the public.",
    "The first year is given as 1984 by SJX and Loupe This, and as 1983 by WatchTime Germany and a dealer on 1stDibs.",
    "Later watches have a screw-down crown (Dorotheum, Right Time). That was not confirmed for the drawn one.",
    "Loupe This lists the movement once as hand-wound and once as automatic. The Lemania 5100 is automatic.",
-   "The brown strap is a replacement. The watch was also sold on a steel bracelet and on black leather with a pad."
+   "The brown strap is a replacement. The watch was also sold on a steel bracelet and on black leather with a pad.",
+   "No photo straight from the side was found, so the heights of the case, the buttons and the glass are estimates.",
+   "The maker's name on the back is a plain bar in the drawing."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
+  "front": "Drawn over the straight photo of the watch at Loupe This. That photo looks slightly from below, so heights were corrected by 3 percent.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

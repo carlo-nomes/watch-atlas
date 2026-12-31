@@ -1,0 +1,177 @@
+# Nivada Grenchen Chronomaster Aviator Sea Diver, broad arrow type, 1966. 38 mm; 146 units over the ring, which sticks out a little past the case.
+watch: 173
+mm: 3.842
+colours: {steel: '#c8c8c6', light: '#dcdddc', bright: '#eceded', mid: '#a3a4a3', dark: '#77797a', deep: '#4c4e50', black: '#17181a', dial: '#1c1d1f', sub: '#18191b', edge: '#4b4d50', print: '#d8dadb', lume: '#e0b483', handlume: '#c98a4c', wall: '#55585a', hand: '#6e6860', hand_dark: '#4f4b46', red: '#c8161d', silver: '#c6cacd', leather: '#98321a', leather_edge: '#5b2113', lining: '#98321a', stitch: '#6d2110', plate: '#d3d3d1', flat: '#b7b8b7', engraving: '#4f5254'}
+case:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit); heights from the photo from the 6 end"
+  kind: flanks
+  fill: {top: steel, side: light, under: dark}
+  line: [ink, 1.7]
+  curved: true
+  sides: [[0, 71.6], [12, 70.6], [24, 67.5], [34, 63.2], [42, 59.4], [50, 55.6], [58, 52.6], [66, 50.2], [74, 48.2], [80, 46.9], [83.6, 46], [85, 44]]
+  lug_gap: 77.4
+  lug_root: 58
+  tip_width: 77.4
+  top: [[0, 28.8], [73.4, 28.8], [78, 24], [82, 18.6], [85, 14]]
+  below: [[0, 11], [48, 11], [60, 8], [74, 4.4], [85, 2.6]]
+  middle: {r: 71, low: 11, high: 28.8}
+  back: {r: 69, profile: [[-14.5, 0], [-13, .4], [-3, 8.6], [0, 9.4], [0, 14]], fill: plate}
+  facets: none
+  studs: none
+crowns:
+- &but {from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit); heights from the photo from the 6 end", angle: 61.2, z: 19, shape: round, profile: [[66, 4.6], [76.2, 4.6], [76.3, 7.7], [87.4, 7.7], [88.2, 6.9]], ridges: none, cap_ring: none, fill: light, cap: bright}
+- {<<: *but, angle: 118.8}
+- from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit); heights from the photo from the 6 end"
+  angle: 90
+  z: 18.4
+  shape: round
+  profile: [[68, 7.4], [75.2, 7.4], [75.4, 11.4], [77, 12.2], [84, 12.2], [85.4, 10.4], [86.2, 6]]
+  ridges: {count: 24, inner: 75.8, outer: 85, width: 1.3}
+  cap_ring: none
+  fill: light
+  cap: light
+band:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit); the strap bends away, so its curve is an estimate"
+  kind: leather
+  joins: pins
+  start: 71.6
+  gap: 2.2
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 1.8]
+  thickness: 8
+  curve: [[71.6, 13], [75, 16.4], [81, 16.4], [90, 12], [101, 3.4], [113, -9], [126, -25], [142, -48]]
+  half: [[71.6, 38], [92, 37.4], [146, 34.4]]
+  grain: none
+  stitching: {inset: 6.4, start: 86, colour: stitch, width: .8, dash: 4.2 2.2, across: false}
+ring:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  layers:
+  - {r: 73, fill: light, line: [ink, 1.2]}
+  - {r: 69.6, fill: black, line: [ink, .7]}
+  - {r: 58, fill: steel, line: [ink, .7]}
+  - {r: 56.6, fill: wall, line: [dark, .5]}
+  - {r: 53.6, fill: deep, line: none}
+  edge: {count: 108, from: 71.2, to: 73.2, width: 1.3, fill: dark}
+  scale:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 64.8, to: 69, width: .95, fill: print, line: none}
+  - {labels: [[30, 5], [60, 10], [90, 15], [120, 20], [150, 25], [180, 30], [210, 35], [240, 40], [270, 45], [300, 50], [330, 55]], shape: numeral, style: sans, at: 66.4, height: 5.2, width: 6.6, weight: normal, stroke: .35, facing: out, fill: print}
+  - {labels: [[30, 1], [60, 2], [90, 3], [120, 4], [150, 5], [180, 6], [210, 7], [240, 8], [270, 9], [300, 10], [330, 11]], shape: numeral, style: sans, at: 61.2, height: 3.5, width: 4.6, weight: normal, stroke: .25, facing: out, fill: print}
+  - {minutes: [0], shape: triangle, base: 69.2, tip: 59.2, width: 11.2, fill: silver, line: none}
+  screws: none
+dial:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  layers:
+  - {r: 52, fill: dial, line: none}
+  patterns: none
+track:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  circles: none
+  marks:
+  - {count: 300, first: 0, skip_every: 5, shape: bar, ends: square, from: 43.8, to: 45.1, width: .28, fill: print, line: none}
+  - {count: 60, first: 0, skip: [72, 78, 84, 90, 96, 102, 108, 252, 258, 264, 270, 276, 282, 288], shape: bar, ends: square, from: 41.5, to: 45.1, width: .42, fill: print, line: none}
+  - {labels: [[72, 'x'], [78, 'x'], [84, 'x'], [90, 'x'], [96, 'x'], [102, 'x'], [108, 'x'], [252, 'x'], [258, 'x'], [264, 'x'], [270, 'x'], [276, 'x'], [282, 'x'], [288, 'x']], shape: bar, ends: square, from: 43.8, to: 45.1, width: .42, fill: print, line: none}
+markers:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  each: {shape: bar, ends: square, from: 39, to: 45.1, width: 2, fill: lume, line: none}
+  except:
+    3: none
+    9: none
+small_dials:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  list:
+  - centre: [-29.6, 0]
+    shows: running seconds
+    layers: [{r: 15.4, fill: sub, line: [edge, .5]}]
+    marks:
+    - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 13.4, to: 14.7, width: .35, fill: print, line: none}
+    - {count: 6, first: 30, shape: bar, ends: square, from: 11.4, to: 14.7, width: .5, fill: print, line: none}
+    - {count: 6, first: 0, shape: bar, ends: square, from: 13.2, to: 14.7, width: .75, fill: print, line: none}
+    - {labels: [[0, 60], [60, 10], [120, 20], [180, 30], [240, 40], [300, 50]], shape: numeral, style: sans, at: 11.4, height: 2.7, width: 3.6, weight: normal, stroke: .15, facing: readable, fill: print}
+    hands: [&sh {angle: 14, shape: points, curved: false, points: [[0, .5], [11, .3], [12.6, .1]], fill: hand, line: none}]
+    hub: &hb [{r: 2, fill: hand_dark, line: [hand, .5]}, {r: .7, fill: bright, line: none}]
+  - centre: [29.7, 0]
+    shows: stopwatch minutes, up to 30, with a red countdown sector
+    layers: [{r: 15.4, fill: sub, line: [edge, .5]}]
+    marks:
+    - {count: 30, first: 0, skip: [0, 12, 24, 36, 48, 60, 72, 108], shape: bar, ends: square, from: 13.4, to: 14.5, width: .4, fill: print, line: none}
+    - {labels: [[120, x], [180, x], [240, x]], shape: bar, ends: square, from: 13.2, to: 14.6, width: .75, fill: print, line: none}
+    - {labels: [[72, x], [108, x]], shape: bar, ends: square, from: 7.8, to: 14.4, width: .4, fill: print, line: none}
+    - {labels: [[120, 10], [180, 15], [240, 20]], shape: numeral, style: sans, at: 11.4, height: 2.7, width: 3.6, weight: normal, stroke: .15, facing: readable, fill: print}
+    hands: [{<<: *sh, angle: 0}]
+    hub: *hb
+lettering:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  lines:
+  - {kind: bar, x: 0, y: -21, width: 36, height: 2.2, fill: print}
+  - {kind: bar, x: 0, y: 20.6, width: 31, height: 1.8, fill: print}
+  - {kind: bar, x: 0, y: 23.8, width: 17.6, height: 1.8, fill: print}
+  - {kind: bar, x: 0, y: 27, width: 20.6, height: 1.8, fill: print}
+  - {kind: text, text: T, x: 0, y: 34.2, width: 1.1, height: 1.2, style: sans, weight: normal, fill: print}
+  - {kind: text, text: SWISS, x: 0, y: 36.4, width: 7.4, height: 1.5, style: sans, weight: normal, fill: print}
+  - {kind: around, text: "600", r: 48.5, a0: 32.4, a1: 39.2, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "500", r: 48.5, a0: 40.2, a1: 47.0, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "400", r: 48.5, a0: 50.6, a1: 57.4, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "330", r: 48.5, a0: 62.6, a1: 69.4, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "275", r: 48.5, a0: 75.6, a1: 82.4, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "70", r: 48.5, a0: 306.4, a1: 311.0, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "80", r: 48.5, a0: 267.7, a1: 272.3, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "60", r: 48.5, a0: -2.3, a1: 2.3, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "240", r: 48.5, a0: 86.2, a1: 93.0, height: 2.8, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: around, text: "220", r: 48.5, a0: 101.3, a1: 94.5, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "200", r: 48.5, a0: 109.0, a1: 102.2, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "190", r: 48.5, a0: 116.0, a1: 109.2, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "180", r: 48.5, a0: 122.4, a1: 115.6, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "170", r: 48.5, a0: 130.2, a1: 123.4, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "160", r: 48.5, a0: 138.2, a1: 131.4, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "150", r: 48.5, a0: 146.8, a1: 140.0, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "140", r: 48.5, a0: 156.4, a1: 149.6, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "130", r: 48.5, a0: 168.8, a1: 162.0, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "120", r: 48.5, a0: 183.4, a1: 176.6, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "110", r: 48.5, a0: 198.9, a1: 192.1, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "100", r: 48.5, a0: 218.7, a1: 211.9, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "90", r: 48.5, a0: 241.7, a1: 237.1, height: 2.8, style: sans, weight: normal, facing: in, fill: print}
+  - {kind: around, text: "TACHYMETRE", r: 48.4, a0: 316.8, a1: 351, height: 2.9, style: sans, weight: normal, facing: out, fill: print}
+  - {kind: text, text: 5, x: 30.69, y: -11.40, height: 2.1, width: 1.5, turn: 0, style: sans, weight: normal, fill: print}
+  - {kind: text, text: 4, x: 32.36, y: -11.15, height: 2.1, width: 1.5, turn: 12, style: sans, weight: normal, fill: print}
+  - {kind: text, text: 3, x: 34.34, y: -10.41, height: 2.1, width: 1.5, turn: 24, style: sans, weight: normal, fill: print}
+  - {kind: text, text: 2, x: 36.40, y: -9.22, height: 2.1, width: 1.5, turn: 36, style: sans, weight: normal, fill: print}
+  - {kind: text, text: 1, x: 38.17, y: -7.63, height: 2.1, width: 1.5, turn: 48, style: sans, weight: normal, fill: print}
+  - {kind: text, text: 0, x: 39.57, y: -5.70, height: 2.1, width: 1.5, turn: 60, style: sans, weight: normal, fill: print}
+hands:
+  from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[-6.6, 3.2], [-1, 4.4], [3.4, 4.4], [11.8, 1.1], [10.9, 6.7], [25.6, .1]], fill: hand, line: [ink, .5], strip: {points: [[12.6, 4], [12.61, 4], [21.6, .1]], fill: handlume}}
+  minute: {shape: points, curved: false, points: [[-6.6, 2], [0, 2], [5, 2.4], [45.2, .3]], fill: hand, line: [ink, .5], strip: {points: [[6, 1.6], [31, .3]], fill: handlume}}
+  stopwatch: {angle: 0, shape: points, curved: false, points: [[-13, .9], [-8, .9], [-7.9, .4], [45, .25]], fill: hand, line: [ink, .2]}
+  hub:
+  - {r: 2.6, fill: hand, line: [ink, .5]}
+  - {r: 1, fill: bright, line: [ink, .3]}
+heights:
+  from: "analogshift.com AS05731 straight photo from the 6 end"
+  ring: {r: 73, profile: [[0, 28.8], [0, 35.2], [-1.4, 36.2], [-3.4, 36.8], [-15, 40]], teeth: 108, fill: light, cap: light, face: [[0, 33], [52, 33], [58, 40], [69.6, 36.8], [73, 36]]}
+  dial: 33
+  sunk: {r: 56, wall: wall}
+  glass: {r: 55.6, profile: [[0, 40], [-1.2, 41.6], [-7, 44.6], [-14, 46], [-30, 46.6]]}
+custom:
+- {after: case, z: case, from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)", svg: '<path d="M55.6 55.8L54.1 57L52.2 65L48.2 80L44.4 90.5L49 85L52.4 73Z" fill="#eeefef" stroke="#8f9192" stroke-width=".5"/><path d="M55.6 224.2L54.1 223L52.2 215L48.2 200L44.4 189.5L49 195L52.4 207Z" fill="#eeefef" stroke="#8f9192" stroke-width=".5"/><path d="M144.4 55.8L145.9 57L147.8 65L151.8 80L155.6 90.5L151 85L147.6 73Z" fill="#eeefef" stroke="#8f9192" stroke-width=".5"/><path d="M144.4 224.2L145.9 223L147.8 215L151.8 200L155.6 189.5L151 195L147.6 207Z" fill="#eeefef" stroke="#8f9192" stroke-width=".5"/>'}
+- {after: small_dials, z: dial, from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)", svg: '<path d="M129.70 138.50L129.70 125.30A14.7 14.7 0 0 1 143.13 134.02L131.07 139.39Z" fill="#c8161d"/><path d="M132.49 126.89L132.71 125.82M135.15 127.76L135.60 126.75M137.58 129.16L138.22 128.27M139.66 131.03L140.48 130.30M141.30 133.30L142.26 132.75" stroke="#d8dadb" stroke-width=".4"/><path d="M129.7 140V127.6" stroke="#6e6860" stroke-width=".7"/><circle cx="129.7" cy="140" r="2" fill="#4f4b46" stroke="#6e6860" stroke-width=".5"/><circle cx="129.7" cy="140" r=".7" fill="#eceded"/>'}
+- {after: lettering, z: dial, from: "analogshift.com AS05731 straight front photo (3.15 pixels per unit)", svg: '<path d="M103.90 91.56A48.6 48.6 0 0 1 118.21 94.94" fill="none" stroke="#d8dadb" stroke-width=".4"/><path d="M120.08 95.74L118.54 94.10L117.87 95.77Z" fill="#d8dadb"/><path d="M140.70 116.50L143.30 115.00M144.80 125.79L147.66 124.88" stroke="#d8dadb" stroke-width=".5"/><circle cx="97.6" cy="100.5" r="1.05" fill="#e0b483"/><circle cx="102.4" cy="100.5" r="1.05" fill="#e0b483"/>'}
+back:
+  from: "analogshift.com AS05731 straight back photo"
+  strap: {fold: 16, stitching: stitch}
+  items:
+  - {kind: shape, r: 69, fill: plate, line: [ink, 1.4]}
+  - {kind: shape, r: 67.2, fill: light, line: [dark, .7]}
+  - {kind: notches, count: 6, first: 49.5, at: 64.4, width: 6.6, height: 5.4, fill: deep, line: [ink, .7]}
+  - {kind: shape, r: 56, fill: flat, line: [dark, .9]}
+  - {kind: around, text: "INCABLOC", r: 50.4, a0: -39, a1: 8, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "STAINLESS STEEL", r: 50.4, a0: 27, a1: 112, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "WATERPROOF", r: 50.4, a0: 130, a1: 195, height: 4.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "COMPENSAMATIC", r: 50.4, a0: 302, a1: 215, height: 4.2, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: bar, x: -13.6, y: 2.5, width: 50, height: 5, turn: 90, fill: engraving}
+  - {kind: bar, x: -25.6, y: 6, width: 44, height: 3.4, turn: 90, fill: engraving}
+  - {kind: text, text: 1581 M 8222, x: -36.4, y: 6, width: 40, height: 4, turn: 90, style: sans, weight: normal, fill: engraving}
+  - {kind: shape, points: [[10.2, -8.4], [10.6, 5], [2, 4.4], [-1.6, 2], [-3.6, -1.4], [-1.8, -5], [1.6, -7.6]], fill: none, line: [engraving, 1]}
+  - {kind: bar, x: 5, y: -1.6, width: 6, height: 1.8, turn: 90, fill: engraving}

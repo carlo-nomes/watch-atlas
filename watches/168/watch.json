@@ -1,6 +1,5 @@
 {
  "id": 168,
- "status": "page",
  "slug": "montblanc-1858-geosphere",
  "brand": "Montblanc",
  "model": "1858 Geosphere",
@@ -36,75 +35,117 @@
   {
    "name": "Case",
    "text": "Round satin steel, 42 mm wide and 12.8 mm high.",
-   "at": null
+   "at": [
+    155,
+    187
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four long lugs that taper and curve down, satin on top with a narrow polished slope along the outer edge.",
-   "at": null
+   "at": [
+    143,
+    67
+   ]
   },
   {
    "name": "Crown and buttons",
-   "text": "A large steel crown at 3 with deep ribs and the emblem on its end. The button for the second time zone lies flush in the left side near 10 and cannot be seen from the front.",
-   "at": null
+   "text": "A large steel crown at 3 with deep ribs and the emblem on its end. The button for the second time zone is small and round and lies flush in the left side near 10. It cannot be seen from the front.",
+   "at": [
+    178,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A steel ring with small, regular teeth around the edge. It turns both ways. It holds a glossy black ceramic insert.",
-   "at": null
+   "at": [
+    28,
+    130
+   ]
   },
   {
    "name": "Ring marks",
    "of": "Ring",
    "text": "Beige N at 12, E at 3, S at 6 and W at 9, with their feet to the centre. Four small beige arrowheads point outwards halfway between them.",
-   "at": null
+   "at": [
+    100,
+    206.6
+   ]
   },
   {
    "name": "Glass",
    "text": "Domed sapphire.",
-   "at": null
+   "at": [
+    57,
+    183
+   ]
   },
   {
    "name": "Dial",
    "text": "Black with very fine lines that spread from the centre.",
-   "at": null
+   "at": [
+    114,
+    134
+   ]
   },
   {
    "name": "Lettering",
    "text": "The maker name and a mountain logo stand to the left of the date. NORTH HEMISPHERE and SOUTH HEMISPHERE curve along the right side of the globes.",
-   "at": null
+   "at": [
+    120.8,
+    140.4
+   ]
   },
   {
    "name": "Minute track",
    "text": "A white ring at the edge with black outlines, like railway tracks. Small white figures from 5 to 55 stand inside it at every five minutes, except where the globes are.",
-   "at": null
+   "at": [
+    60.5,
+    100.5
+   ]
   },
   {
    "name": "Hour markers",
    "text": "Beige numerals and short beige bars.",
-   "at": null
+   "at": [
+    141,
+    129.4
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
    "text": "Four large raised beige numerals: 10, 2, 4 and 8, all upright.",
-   "at": null
+   "at": [
+    62.2,
+    162.6
+   ]
   },
   {
    "name": "Hour bars",
    "of": "Hour markers",
    "text": "Short beige bars at 1, 5, 7, 9 and 11.",
-   "at": null
+   "at": [
+    123.8,
+    181.2
+   ]
   },
   {
    "name": "Hour hand",
    "text": "Steel with a wide leaf shape like a church window, divided by thin bars and filled with beige paint. It has a needle point and ends near the 10.",
-   "at": null
+   "at": [
+    82,
+    127.8
+   ]
   },
   {
    "name": "Minute hand",
    "text": "Steel with a beige strip divided by thin bars, and a long thin point. It reaches the minute track.",
-   "at": null
+   "at": [
+    125,
+    117.6
+   ]
   },
   {
    "name": "Seconds hand",
@@ -114,54 +155,78 @@
   {
    "name": "Date",
    "text": "A black window at 3 with a white figure and a thin edge.",
-   "at": null
+   "at": [
+    142.7,
+    140.3
+   ]
   },
   {
    "name": "Small dials",
    "text": "One, at 9. Two domed globes stand at 12 and 6.",
-   "at": null
+   "at": [
+    71.2,
+    148
+   ]
   },
   {
    "name": "North globe",
    "of": "Small dials",
    "text": "A domed black half globe at 12 with white grid lines, beige continents seen from above the North Pole, and small red dots. With its ring it is about 40 percent as wide as the dial.",
-   "at": null
+   "at": [
+    90,
+    107
+   ]
   },
   {
    "name": "South globe",
    "of": "Small dials",
    "text": "The same at 6, seen from above the South Pole, with Antarctica in the middle.",
-   "at": null
+   "at": [
+    101,
+    170
+   ]
   },
   {
    "name": "Globe rings",
    "of": "Small dials",
    "text": "Each globe has a fixed ring with 24 hours. The half for the day is light grey with a sun, the half for the night is black with a moon.",
-   "at": null
+   "at": [
+    121.8,
+    174
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "Shows a second time zone. A small black dial with a fine white edge, the figures 12 and 6, short strokes and one short beige hand with a round base.",
-   "at": null
+   "at": [
+    65,
+    133.5
+   ]
   },
   {
    "name": "Band",
    "text": "A one-piece black woven strap with a fine zigzag pattern. A wide steel loop shows above the watch. It has a steel pin buckle.",
-   "at": null
+   "at": [
+    100,
+    245
+   ]
   },
   {
    "name": "Join",
    "text": "The strap runs under the case in one piece.",
-   "at": null
+   "at": [
+    72,
+    215
+   ]
   }
  ],
  "views": {
-  "back": "Closed. On the bronze version in the photo it is titanium with a bronze-coloured layer. A raised picture of the Mont Blanc fills the left part of the middle. Over it lie a compass with the maker's star and two crossed ice axes. Around the rim stand the maker name, 1858 GEOSPHERE and the names of the highest mountains of the continents. The woven strap covers most of it when it is on the watch.",
+  "back": "Closed, in brushed steel. A sunk round field shows a raised picture of the Mont Blanc, with a ridge line above it and smooth snowfields. Below the middle lies a compass with N, E, S and W and the maker's star, over two crossed ice axes. On the wide rim around it stand the maker name at 12 and the names of the highest mountains of the seven continents. The woven strap covers most of it when it is on the watch.",
   "side": "12.8 mm high. The satin side curves in one line from lug to lug. The toothed ring stands on top like a separate disc, and the domed glass rises above it. The crown at 3 has deep ribs. On the other side a small flush button lies near 10.",
   "basis": {
    "back": "photo",
-   "side": "photo"
+   "side": "estimate"
   }
  },
  "traits": {
@@ -303,16 +368,17 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back after WatchTime's angled photo of the bronze version. Sides after angled photos of the bronze and green version by Deployant. The steel version has the same shape.",
+  "front": "Drawn over the straight photo of the same reference at Manfredi. The land on the globes is traced from that photo and simplified.",
+  "views": "Back after the straight photo of the steel version on a leather strap, 119286, at European Watch Company. Button in the left side after a side photo of the same watch. Heights of the sides after angled photos and the listed 12.8 mm.",
   "facts": "Strap and movement of this reference from Manfredi. Height, ceramic ring, water resistance, globes and strap references from Monochrome, checked against WatchTime. Launch from Gear Patrol. New price from Time and Tide.",
-  "by": "facts checked by a second reader",
+  "by": "facts checked, drawing checked and corrected by a second reader",
   "date": "2026-12-27",
   "open": [
-   "Back and side were only seen on the bronze versions. The back of the steel version may have other words on the rim.",
-   "The button for the second time zone is described from texts. It could not be seen on the photos.",
-   "The bronze back is titanium. No source names the metal of the back of the steel version.",
-   "MR PORTER says the south globe turns against the clock. Monochrome, WatchTime and Time and Watches all say with it."
+   "The back was seen on the steel version with a leather strap, 119286, the same watch on another strap.",
+   "The small print on the rim of the back is only partly readable on the photo. It is shown as bars.",
+   "MR PORTER says the south globe turns against the clock. Monochrome, WatchTime and Time and Watches all say with it.",
+   "The one-piece strap covers the middle of the back. In the drawing it is left out there, so that the engraving can be seen.",
+   "The heights of the ring and the glass are estimates from angled photos."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

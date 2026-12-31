@@ -1,0 +1,158 @@
+# Porsche Design Chronograph 1, 1972 Limited Edition (6041.7.01.001), black titanium. Case 40.8 mm = 146 units.
+watch: 200
+mm: 3.578
+colours: {case: '#3a3a3d', hi: '#4b4b4f', side: '#333336', rim: '#454549', shade: '#262629', knob: '#434347', knobcap: '#505055', wall: '#121214', ringc: '#232325', dial: '#161617', sub: '#111112', edge: '#2a2a2c', white: '#f2f2f0', soft: '#c9c9c6', red: '#fb2b3a', red_dark: '#a01722', stem: '#4a4a4c', bandc: '#39393c', bandlight: '#444448', slit: '#0e0e0f', plate: '#a9a9a9', plate2: '#bcbcbc', notch: '#77787a', grey: '#8b8b8b', engraving: '#3c3c3e'}
+case:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit); heights from revolutionwatch.com Side_W and total height 14.15 mm"
+  kind: ends
+  fill: {top: case, side: side, under: shade}
+  line: [ink, 1.8]
+  curved: false
+  sides: [[0, 73], [6, 72.8], [12, 72], [18, 70.7], [24, 68.9], [30, 66.5], [36, 63.5], [42, 60], [48, 56.6], [54, 53.7], [60, 51], [66, 48.6], [72, 46.4], [76.3, 45], [76.6, 44], [77.6, 38], [78.7, 26], [79.4, 14], [79.6, 1]]
+  top: [[0, 38], [66, 38], [71.6, 37], [79.6, 31]]
+  below: [[0, 8], [40, 8], [60, 8.4], [79.6, 10]]
+  slope: none
+  back: {r: 62, profile: [[-3, 0], [-.8, .8], [0, 3], [0, 8.6]], fill: plate}
+  facets: none
+  studs: none
+crowns:
+- &but {from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit); height from revolutionwatch.com Side_W", angle: 59.8, z: 22, shape: round, profile: [[66, 6.4], [71.5, 6.4], [71.6, 8.7], [81.4, 8.7], [82.7, 7], [83.7, 5]], ridges: none, cap_ring: none, fill: knob, cap: knobcap}
+- {<<: *but, angle: 120.2}
+- from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit); height from revolutionwatch.com Side_W"
+  angle: 90
+  z: 22
+  shape: round
+  profile: [[69, 7.4], [72.6, 7.4], [72.7, 11.6], [81.4, 11.6], [83, 10.4], [84, 6], [85, 4.6]]
+  ridges: {count: 24, inner: 73, outer: 82.6, width: 1.1}
+  cap_ring: .74
+  fill: knob
+  cap: knobcap
+band:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit); the band bends away in the photo, so the lower links are estimates"
+  kind: links
+  joins: case-end
+  start: 72
+  gap: none
+  fill: {face: bandc, edge: side, lining: none}
+  line: [ink, 1.6]
+  thickness: 10
+  curve: [[72, 27], [80, 26.4], [88, 23], [98, 15.4], [108, 4.6], [120, -10], [131, -25], [142, -42]]
+  half: [[72, 38.4], [78, 38.4], [78.01, 42.8], [84.5, 42.8], [90, 41.2], [96, 38.7], [99.4, 36.6], [99.41, 36.2], [106, 34.4], [110.8, 32.8], [110.81, 32.4], [118, 31.6], [121.4, 31], [121.41, 30.8], [131, 30], [131.01, 29.8], [146, 28.6]]
+  rows:
+  - {x0: -17.7, x1: 17.7, links: [[72, 89.6], [95.6, 105.4], [108.4, 115.8], [119.4, 126.2], [129.4, 135.4], [138, 143]], corner: .5, mirror: false, fill: bandlight, line: [ink, 1.2]}
+  joints: [99.4, 110.8, 121.4, 131, 139.6]
+  studs: none
+  rivets: none
+ring:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  layers:
+  - {r: 71.3, fill: rim, line: [ink, .9]}
+  - {r: 64.3, fill: wall, line: [ink, .8]}
+  - {r: 62.8, fill: ringc, line: [ink, .6]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  layers:
+  - {r: 51.6, fill: dial, line: [ink, 1]}
+  patterns: none
+track:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  circles: none
+  marks:
+  - {labels: [[0, 'x'], [21.4, 'x'], [61.4, 'x'], [90, 'x'], [120, 'x'], [154.2, 'x'], [180, 'x'], [215.9, 'x'], [240, 'x'], [270, 'x'], [332, 'x']], shape: dot, at: 59.6, size: .95, fill: white, line: none}
+  - {labels: [[43, 'x'], [107.9, 'x'], [135, 'x'], [166, 'x'], [196.3, 'x'], [227.4, 'x'], [254, 'x'], [287.8, 'x'], [308.4, 'x']], shape: dot, at: 57.5, size: .95, fill: white, line: none}
+  - {count: 240, first: 0, skip_every: 4, shape: bar, ends: square, from: 48.2, to: 50.8, width: .5, fill: white, line: none}
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: square, from: 45.3, to: 50.8, width: .5, fill: white, line: none}
+  - {count: 12, first: 0, shape: bar, ends: square, from: 47.4, to: 50.8, width: .5, fill: white, line: none}
+markers:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  each: {shape: bar, ends: square, from: 39.9, to: 47.6, width: 2.9, fill: white, line: none}
+  except:
+    12: &sq {from: 46, to: 47.8, width: 3.4}
+    3: {from: 44.4, to: 47.8, width: 3.4}
+    6: *sq
+    9: {from: 47.2, to: 47.9, width: 3.4}
+small_dials:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  list:
+  - centre: [0, -28.6]
+    shows: stopwatch minutes, up to 30
+    layers: &la [{r: 17.4, fill: sub, line: [edge, .5]}, {r: 13.8, fill: sub, line: [edge, .3]}]
+    marks:
+    - {count: 30, first: 0, skip_every: 5, shape: bar, ends: square, from: 14, to: 17.3, width: .5, fill: white, line: none}
+    - {count: 6, first: 0, shape: bar, ends: square, from: 12.4, to: 17.3, width: .5, fill: white, line: none}
+    - {labels: [[0, 30]], shape: numeral, style: sans, at: 9.5, height: 4, width: 6.2, weight: normal, stroke: .22, facing: upright, fill: white}
+    - {labels: [[125, 10], [235, 20]], shape: numeral, style: sans, at: 8.9, height: 4, width: 6, weight: normal, stroke: .22, facing: upright, fill: white}
+    hands: [&nd {angle: 0, shape: baton, ends: square, length: 14.4, width: .75, tail: 0, fill: white, line: none}]
+    hub: &hb [{r: 2.2, fill: white, line: none}, {r: .4, fill: grey, line: none}]
+  - centre: [-29.3, 0]
+    shows: running seconds
+    layers: *la
+    marks:
+    - {count: 12, first: 0, skip_every: 2, shape: bar, ends: square, from: 14, to: 17.3, width: .5, fill: white, line: none}
+    - {count: 6, first: 0, shape: bar, ends: square, from: 12.3, to: 17.3, width: .5, fill: white, line: none}
+    - {labels: [[0, 60]], shape: numeral, style: sans, at: 9.5, height: 4, width: 6.2, weight: normal, stroke: .22, facing: upright, fill: white}
+    - {labels: [[126, 20], [232, 40]], shape: numeral, style: sans, at: 8.4, height: 4, width: 6.2, weight: normal, stroke: .22, facing: upright, fill: white}
+    hands: [{<<: *nd, length: 17.2}]
+    hub: *hb
+  - centre: [0, 28.5]
+    shows: stopwatch hours, up to 12
+    layers: *la
+    marks:
+    - {count: 24, first: 0, skip_every: 2, shape: bar, ends: square, from: 14, to: 17.3, width: .5, fill: white, line: none}
+    - {count: 12, first: 0, shape: bar, ends: square, from: 12.3, to: 17.3, width: .5, fill: white, line: none}
+    - {labels: [[0, 12], [90, 3], [180, 6], [270, 9]], shape: numeral, style: sans, at: 10, height: 4, width: 5.6, weight: normal, stroke: .22, facing: upright, fill: white}
+    hands: [{<<: *nd, length: 17.2}]
+    hub: *hb
+windows:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  list:
+  - {shows: day, centre: [24.1, 0], turn: 0, shape: rectangle, width: 14.6, height: 8.4, corner: 0, fill: slit, line: [stem, .5], frame: none, text: [{value: MON, height: 4.4, width: 12, style: sans, weight: normal, fill: white}]}
+  - {shows: date, centre: [38.1, 0], turn: 0, shape: rectangle, width: 10.6, height: 8.4, corner: 0, fill: slit, line: [stem, .5], frame: none, text: [{value: 8, height: 4.4, width: 3.1, style: sans, weight: normal, fill: white}]}
+lettering:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  lines:
+  - {kind: bar, x: 26.8, y: 7.7, width: 32, height: 2.1, fill: soft}
+  - {kind: around, text: "1km", r: 56, a0: 6, a1: 11.6, height: 3.4, style: sans, weight: normal, facing: out, fill: white}
+  - {kind: around, text: "SWISS", r: 43.4, a0: 206.6, a1: 198, height: 1.7, style: sans, weight: bold, facing: in, fill: white}
+  - {kind: around, text: "MADE", r: 43.4, a0: 161.6, a1: 153.8, height: 1.7, style: sans, weight: bold, facing: in, fill: white}
+hands:
+  from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)"
+  time: 10:08
+  seconds: none
+  order: [hour, minute, stopwatch]
+  hour: {shape: points, curved: false, points: [[0, 1.1], [9.6, 1.1], [9.61, 1.3], [33.4, 1.3]], fill: stem, line: [ink, .3], strip: {points: [[9.6, 1.25], [33.4, 1.25]], fill: white}}
+  minute: {shape: points, curved: false, points: [[0, 1], [10.2, 1], [47.4, 1.05]], fill: stem, line: [ink, .3], strip: {points: [[10.2, 1], [47.4, 1]], fill: white}}
+  stopwatch: {angle: 0, shape: baton, ends: square, length: 50.2, width: 1.5, tail: 11.2, fill: red, line: none}
+  hub:
+  - {r: 2.75, fill: red, line: none}
+  - {r: .5, fill: red_dark, line: none}
+heights:
+  from: "revolutionwatch.com PD_50Y_Chronograph-1-1972-LE_Side_W (three-quarter view of the crown side) and total height 14.15 mm; heights are estimates"
+  ring: {r: 71.3, profile: [[0, 37], [0, 40.6], [-1.2, 43.4], [-4, 45.6], [-7, 46]], teeth: none, fill: rim, cap: rim, face: [[0, 41], [51.6, 41], [62.8, 45], [64.3, 46], [68, 45.4], [71.3, 41]]}
+  dial: 40.6
+  sunk: {r: 62.8, wall: ringc}
+  glass: {r: 64.3, profile: [[0, 46], [-.6, 47.2], [-10, 48.4], [-26, 49.7], [-44, 50.4]]}
+custom:
+- {after: lettering, z: dial, from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)", svg: '<path d="M99.13 82.88 Q98.90 82.39 98.30 82.42 L96.31 82.51 Q95.41 82.55 95.45 83.45 L95.51 84.85 Q95.55 85.75 96.45 85.71 L98.55 85.61 Q99.45 85.57 99.41 84.67 Q99.37 83.77 98.47 83.81 L95.47 83.95 M101.29 82.40 L103.49 82.50 Q104.39 82.53 104.35 83.43 L104.30 84.83 Q104.26 85.73 103.36 85.69 L101.16 85.60 Q100.26 85.56 100.30 84.66 L100.36 83.27 Q100.39 82.37 101.29 82.40 ZM113.19 84.44 L114.18 84.17 L113.42 87.28 M116.06 84.67 L118.16 85.33 Q119.02 85.59 118.75 86.45 L118.34 87.79 Q118.07 88.65 117.21 88.38 L115.11 87.73 Q114.25 87.46 114.52 86.60 L114.93 85.27 Q115.20 84.41 116.06 84.67 ZM120.88 86.31 L122.92 87.14 Q123.75 87.49 123.41 88.32 L122.88 89.61 Q122.53 90.45 121.70 90.10 L119.67 89.27 Q118.83 88.92 119.18 88.09 L119.71 86.80 Q120.05 85.97 120.88 86.31 ZM125.54 88.36 L127.49 89.37 Q128.29 89.79 127.88 90.59 L127.23 91.83 Q126.82 92.63 126.02 92.21 L124.07 91.20 Q123.27 90.79 123.68 89.99 L124.33 88.75 Q124.74 87.95 125.54 88.36 ZM146.13 106.64 Q146.71 106.25 147.16 106.91 L148.39 108.73 Q148.84 109.40 148.17 109.84 Q147.59 110.24 147.14 109.57 L146.14 108.08 M147.14 109.57 Q147.59 110.24 146.84 110.74 Q146.18 111.19 145.73 110.52 L144.51 108.70 Q144.06 108.03 144.64 107.64 M151.15 113.47 L149.50 110.50 L148.28 111.18 L149.64 113.63 Q150.03 114.33 149.24 114.76 Q148.46 115.20 148.07 114.50 L147.00 112.58 Q146.61 111.88 147.22 111.54 M152.11 115.44 L153.01 117.45 Q153.38 118.27 152.56 118.64 L151.28 119.21 Q150.46 119.58 150.09 118.76 L149.19 116.75 Q148.82 115.93 149.65 115.56 L150.92 114.99 Q151.74 114.62 152.11 115.44 ZM156.52 133.13 Q157.21 133.07 157.28 133.87 L157.48 136.06 Q157.55 136.86 156.85 136.92 L156.65 136.94 Q155.95 137.00 155.88 136.20 L155.69 134.01 Q155.62 133.21 154.92 133.27 L154.03 133.35 L154.36 137.14 M154.40 140.85 L157.60 140.85 L155.20 137.95 L155.20 141.85 M157.48 143.84 L157.29 146.03 Q157.22 146.92 156.32 146.85 L154.93 146.73 Q154.03 146.65 154.11 145.75 L154.29 143.56 Q154.37 142.66 155.27 142.74 L156.66 142.86 Q157.56 142.94 157.48 143.84 ZM44.01 143.63 Q44.04 144.33 43.34 144.36 Q42.54 144.39 42.50 143.59 L42.41 141.50 Q42.37 140.70 43.17 140.66 Q43.87 140.63 43.90 141.33 L44.01 143.63 Q44.04 144.43 44.84 144.39 Q45.74 144.35 45.70 143.45 L45.61 141.35 Q45.57 140.46 44.67 140.50 Q43.87 140.53 43.90 141.33 M42.41 138.61 L42.50 136.41 Q42.54 135.51 43.44 135.55 L44.84 135.61 Q45.74 135.65 45.70 136.55 L45.60 138.74 Q45.56 139.64 44.67 139.60 L43.27 139.54 Q42.37 139.50 42.41 138.61 ZM72.59 89.88 Q72.16 89.55 71.65 89.85 L69.92 90.87 Q69.15 91.32 69.60 92.10 L70.31 93.31 Q70.77 94.08 71.54 93.63 L73.35 92.56 Q74.13 92.11 73.67 91.33 Q73.22 90.55 72.44 91.01 L69.85 92.53 M76.72 87.29 L73.65 88.75 L74.25 90.02 L76.78 88.81 Q77.50 88.46 77.89 89.28 Q78.28 90.09 77.56 90.43 L75.57 91.38 Q74.85 91.73 74.55 91.09 M145.21 171.50 L145.31 170.47 L147.95 172.28 M147.51 169.86 Q147.14 170.46 146.54 170.10 Q145.86 169.69 146.27 169.01 L147.35 167.20 Q147.76 166.52 148.45 166.93 Q149.05 167.29 148.69 167.89 L147.51 169.86 Q147.09 170.55 147.78 170.96 Q148.55 171.42 149.01 170.65 L150.10 168.85 Q150.56 168.08 149.79 167.62 Q149.10 167.21 148.69 167.89 M148.60 164.91 L149.56 162.93 Q149.96 162.12 150.77 162.52 L152.02 163.13 Q152.83 163.53 152.44 164.34 L151.48 166.31 Q151.08 167.12 150.27 166.73 L149.01 166.11 Q148.20 165.72 148.60 164.91 ZM119.51 191.53 L120.17 190.74 L121.33 193.72 M124.94 192.15 L123.61 189.24 L121.97 192.63 L125.52 191.01 M126.03 188.01 L127.94 186.92 Q128.72 186.48 129.17 187.26 L129.86 188.48 Q130.30 189.26 129.52 189.71 L127.61 190.79 Q126.82 191.24 126.38 190.46 L125.69 189.24 Q125.24 188.46 126.03 188.01 ZM94.80 194.86 L95.74 194.44 L95.47 197.62 M96.58 195.23 Q96.60 194.53 97.39 194.55 L99.59 194.61 Q100.39 194.63 100.37 195.33 L100.37 195.53 Q100.35 196.23 99.55 196.21 L97.35 196.15 Q96.55 196.13 96.53 196.83 L96.51 197.73 L100.31 197.83 M102.11 194.57 L104.30 194.44 Q105.20 194.39 105.25 195.29 L105.34 196.68 Q105.39 197.58 104.49 197.64 L102.29 197.76 Q101.40 197.82 101.34 196.92 L101.26 195.52 Q101.21 194.62 102.11 194.57 ZM63.48 181.26 L64.49 181.47 L62.38 183.89 M65.83 182.60 L67.57 183.94 Q68.29 184.49 67.74 185.20 L66.88 186.31 Q66.33 187.03 65.62 186.48 L63.88 185.14 Q63.16 184.59 63.71 183.87 L64.57 182.76 Q65.12 182.05 65.83 182.60 ZM69.71 185.44 L71.56 186.62 Q72.32 187.11 71.84 187.87 L71.09 189.05 Q70.60 189.81 69.84 189.32 L67.99 188.14 Q67.23 187.65 67.71 186.90 L68.47 185.72 Q68.95 184.96 69.71 185.44 ZM48.36 164.88 Q48.00 165.29 48.28 165.83 L49.20 167.60 Q49.62 168.40 50.42 167.98 L51.66 167.34 Q52.46 166.92 52.04 166.12 L51.07 164.26 Q50.66 163.46 49.86 163.88 Q49.06 164.29 49.48 165.09 L50.86 167.75 M53.35 168.39 L54.53 170.24 Q55.01 171.00 54.25 171.48 L53.07 172.24 Q52.31 172.72 51.83 171.96 L50.65 170.10 Q50.16 169.35 50.92 168.86 L52.10 168.11 Q52.86 167.63 53.35 168.39 Z" fill="none" stroke="#f2f2f0" stroke-width=".55" stroke-linejoin="round"/>'}
+- {after: lettering, z: dial, from: "product-domain-assets.ppim.aws.porsche.cloud wap0710090n072-01 (straight front, 8.18 pixels per unit)", svg: '<path d="M121.6 133.2v-5.6a1.6 1.6 0 0 1 1.6-1.6h6.8a1.6 1.6 0 0 1 1.6 1.6v4.2a1.6 1.6 0 0 1-1.6 1.6h-8.2a.2.2 0 0 1-.2-.2z" fill="none" stroke="#f2f2f0" stroke-width=".55"/><path d="M124.2 129.7h4.8" stroke="#f2f2f0" stroke-width="1"/><circle cx="100" cy="140" r="5.2" fill="#2a2a2c" stroke="#15171c" stroke-width=".5"/><circle cx="100" cy="140" r="3.8" fill="none" stroke="#4a4a4c" stroke-width=".4"/>'}
+back:
+  from: "revolutionwatch.com PD_50Y_Chronograph-1-1972-LE_Back_W (tilted, straightened)"
+  items:
+  - {kind: shape, r: 62, fill: plate, line: [ink, 1.4]}
+  - {kind: notches, count: 6, first: 30, at: 58, width: 6.4, height: 6, fill: notch, line: [ink, .8]}
+  - {kind: shape, r: 45, fill: plate2, line: [notch, .8]}
+  - {kind: around, text: "TITANIUM 6041.7.01.001", r: 51.4, a0: 277, a1: 324, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "10 bar WATER RESISTANT", r: 51.4, a0: 97, a1: 143, height: 2.8, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "PD48.911", r: 51.4, a0: 215, a1: 230, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "SWISS MADE", r: 51.4, a0: 236, a1: 262, height: 3.2, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: around, text: "000/500", r: 53.6, a0: 190, a1: 166, height: 4, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, r: 28.6, a0: -62, a1: 62, height: 3, fill: engraving}
+  - {kind: around, r: 28.6, a0: 252, a1: 184, height: 2.2, fill: engraving}
+  - {kind: around, r: 28.6, a0: 178, a1: 108, height: 2.2, fill: engraving}
+  - {kind: text, text: 19, x: -27.6, y: 0, height: 4, width: 4.8, style: sans, weight: normal, fill: engraving}
+  - {kind: text, text: 72, x: 27.6, y: 0, height: 4, width: 4.8, style: sans, weight: normal, fill: engraving}
+  - {kind: shape, centre: [0, 0], width: 26, height: 18, corner: 4, fill: none, line: [engraving, 1.1]}
+  - {kind: bar, x: 0, y: 0, width: 12, height: 2.4, fill: engraving}
