@@ -1,0 +1,186 @@
+# Excalibur 42, RDDBEX0354, 42 mm. Steel, 73 units from the centre to the edge of the ring, so 1 mm = 3.476 units; 10.4 mm thick = 36.2 units.
+# The front was measured on two photos of this reference: a straight one and a sharp close one that is turned by 8.4 degrees. After turning they agree within .5 unit.
+watch: 158
+mm: 3.476
+colours: {steel: '#c3c5c7', light: '#d9dbdc', bright: '#e6e7e8', mid: '#a3a5a8', dark: '#77797d', deep: '#3c3e42', dial: '#c3c3c0', ray: '#b3b3b0', flange: '#eceae2', seam: '#a59a82', small: '#f2efe6', guilloche: '#dcd8cb', print: '#15161a', hand: '#1b1e24', ridge: '#464c56', name: '#4a4a4c', leather: '#282a2f', scale: '#3b3e44', edge: '#1c1d21', lining: '#c4a88b', stitch: '#1b1b1e', plate: '#b3b4b7', stripe: '#a2a3a7', gold: '#c99a3c', gold2: '#a87b28', ruby: '#8e2352', engraving: '#7f8184', wall: '#d8d6cf', face: '#e0e1e3', white: '#f4f5f4', frame: '#efede5', frame_edge: '#b9b6ab', shade: '#9fa1a4'}
+case:
+  from: &whole "europeanwatch.com 61645 photo 1 (straight front, 4.11 pixels per unit)"
+  kind: flanks
+  fill: {top: light, side: steel, under: dark}
+  line: [ink, 1.7]
+  curved: true
+  sides: [[0, 71], [15, 69.6], [30, 65.4], [42, 60.6], [52, 58.4], [62, 56.8], [70, 55.3], [77, 54], [78.5, 53.5], [80, 52.8], [81, 52], [82, 50.8], [82.6, 49.5], [83, 48]]
+  lug_gap: 85
+  lug_root: 56
+  tip_width: 85
+  top: [[0, 24.6], [50, 24.6], [58, 24.2], [64, 23.3], [71, 21], [75, 18.6], [78, 16], [80, 13.6], [81.5, 11], [82.5, 8.2], [83, 5.2]]
+  below: [[0, 3], [40, 3], [50, 3.6], [60, 2.8], [66, 1], [69, -1.8], [71, -4.4], [73, -5.8], [75, -6.1], [77.5, -5.6], [79.6, -4.2], [81.4, -2], [82.5, .6], [83, 3]]
+  middle: {r: 68, low: 3, high: 24.6}
+  back: {r: 68, profile: [[-3, 0], [-1, .5], [0, 1.6], [0, 4]], fill: light}
+  facets:                                                                 # the polished bevel along the outer edge of each lug, from the tip to nothing at the ring
+  - {points: [[60, 56.4], [66, 55.2], [72, 54.1], [77, 53.2], [79.6, 52], [81.4, 50.2], [82.2, 48], [82.2, 46.6], [80.2, 48.8], [77, 50.8], [70, 53]], fill: white, line: [mid, .5]}
+  studs: none
+crowns:
+- from: *whole
+  angle: 90
+  z: 12.6
+  shape: round
+  profile: [[68, 7.6], [73.6, 7.6], [74.2, 8.6], [75.9, 10.4], [82.2, 10.4], [82.5, 8.9], [84, 8.8], [84.6, 7.8]]
+  ridges: {count: 16, inner: 75.9, outer: 82.2, width: .6}
+  cap_ring: .55
+  fill: light
+  cap: bright
+band:
+  from: *whole
+  kind: leather
+  joins: pins
+  start: 58
+  gap: none
+  fill: {face: leather, edge: edge, lining: lining}
+  line: [ink, 2]
+  thickness: 7
+  curve: [[58, 20.6], [70, 20.4], [77, 18], [84, 13], [92, 5.4], [102, -5.4], [114, -20], [128, -39], [142, -60]]
+  half: [[58, 41.9], [84, 41.9], [88, 40.6], [98, 39], [142, 35]]
+  grain: none
+  stitching: none
+ring:
+  from: &sharp "genevawatchco.com photo 1 (sharp close front, turned upright by 8.4 degrees, 9.96 pixels per unit) and europeanwatch.com 61645 photo 1"
+  layers:
+  - {points: [[0.0, -72.7], [2.3, -73.4], [6.0, -73.2], [9.6, -72.8], [13.1, -72.2], [16.8, -71.5], [18.8, -70.2], [21.2, -70.3], [24.7, -69.1], [28.1, -67.8], [31.4, -66.4], [34.7, -64.7], [36.3, -63.0], [38.7, -62.4], [41.8, -60.3], [44.7, -58.2], [47.5, -56.0], [50.2, -53.5], [51.4, -51.4], [53.5, -50.2], [56.0, -47.5], [58.2, -44.7], [60.3, -41.8], [62.4, -38.7], [63.0, -36.4], [64.7, -34.7], [66.4, -31.4], [67.8, -28.1], [69.1, -24.7], [70.3, -21.2], [70.2, -18.8], [71.5, -16.8], [72.2, -13.1], [72.8, -9.6], [73.2, -6.0], [73.4, -2.3], [72.7, -0.0], [73.4, 2.3], [73.2, 6.0], [72.8, 9.6], [72.2, 13.1], [71.5, 16.8], [70.2, 18.8], [70.3, 21.2], [69.1, 24.7], [67.8, 28.1], [66.4, 31.4], [64.7, 34.7], [63.0, 36.3], [62.4, 38.7], [60.3, 41.8], [58.2, 44.7], [56.0, 47.5], [53.5, 50.2], [51.4, 51.4], [50.2, 53.5], [47.5, 56.0], [44.7, 58.2], [41.8, 60.3], [38.7, 62.4], [36.3, 63.0], [34.7, 64.7], [31.4, 66.4], [28.1, 67.8], [24.7, 69.1], [21.2, 70.3], [18.8, 70.2], [16.8, 71.5], [13.1, 72.2], [9.6, 72.8], [6.0, 73.2], [2.3, 73.4], [0.0, 72.7], [-2.3, 73.4], [-6.0, 73.2], [-9.6, 72.8], [-13.1, 72.2], [-16.8, 71.5], [-18.8, 70.2], [-21.2, 70.3], [-24.7, 69.1], [-28.1, 67.8], [-31.4, 66.4], [-34.7, 64.7], [-36.4, 63.0], [-38.7, 62.4], [-41.8, 60.3], [-44.7, 58.2], [-47.5, 56.0], [-50.2, 53.5], [-51.4, 51.4], [-53.5, 50.2], [-56.0, 47.5], [-58.2, 44.7], [-60.3, 41.8], [-62.4, 38.7], [-63.0, 36.4], [-64.7, 34.7], [-66.4, 31.4], [-67.8, 28.1], [-69.1, 24.7], [-70.3, 21.2], [-70.2, 18.8], [-71.5, 16.8], [-72.2, 13.1], [-72.8, 9.6], [-73.2, 6.0], [-73.4, 2.3], [-72.7, 0.0], [-73.4, -2.3], [-73.2, -6.0], [-72.8, -9.6], [-72.2, -13.1], [-71.5, -16.8], [-70.2, -18.8], [-70.3, -21.2], [-69.1, -24.7], [-67.8, -28.1], [-66.4, -31.4], [-64.7, -34.7], [-63.0, -36.4], [-62.4, -38.7], [-60.3, -41.8], [-58.2, -44.7], [-56.0, -47.5], [-53.5, -50.2], [-51.4, -51.4], [-50.2, -53.5], [-47.5, -56.0], [-44.7, -58.2], [-41.8, -60.3], [-38.7, -62.4], [-36.4, -63.0], [-34.7, -64.7], [-31.4, -66.4], [-28.1, -67.8], [-24.7, -69.1], [-21.2, -70.3], [-18.8, -70.2], [-16.8, -71.5], [-13.1, -72.2], [-9.6, -72.8], [-6.0, -73.2], [-2.3, -73.4]], fill: bright, line: [ink, 1.5]}
+  - {r: 66.2, fill: shade, line: [ink, .8]}
+  edge: smooth
+  scale: none
+  screws: none
+dial:
+  from: *sharp
+  layers:
+  - {r: 64.9, fill: flange, line: [dark, .6]}
+  - {r: 57.8, fill: dial, line: [seam, .5]}
+  patterns:
+  - {kind: rays, r: 57.5, inner: 12, count: 120, colour: ray, line_width: .35}
+  - {kind: rays, r: 12, inner: 4, count: 60, colour: ray, line_width: .3}
+track:
+  from: *sharp
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip: [0, 30, 60, 90, 120, 150, 174, 180, 186, 210, 240, 270, 300, 330], shape: bar, ends: square, from: 59.4, to: 62, width: .65, fill: print, line: none}
+lettering:
+  from: *sharp
+  lines:
+  - {kind: around, r: 52.7, a0: -17.2, a1: 22.9, height: 2.1, fill: name}
+  - {kind: around, text: POINÇON DE GENEVE, r: 54.8, a0: 196.4, a1: 163.4, height: 2.1, style: serif, weight: normal, facing: in, fill: print}
+  - {kind: around, text: SWISS, r: 60.8, a0: 189.4, a1: 183.6, height: 1.5, style: serif, weight: normal, facing: in, fill: print}
+  - {kind: around, text: MADE, r: 60.8, a0: 176.6, a1: 171.2, height: 1.5, style: serif, weight: normal, facing: in, fill: print}
+small_dials:
+  from: *sharp
+  list:
+  - centre: [-24, 0]
+    shows: running seconds
+    layers: [{r: 23.5, fill: small, line: [print, .8]}, {r: 18, fill: small, line: [guilloche, .3]}, {r: 14, fill: small, line: [guilloche, .3]}, {r: 10, fill: small, line: [guilloche, .3]}, {r: 6, fill: small, line: [guilloche, .3]}]
+    marks:
+    - {count: 60, first: 0, skip: [0, 60, 120, 180, 240, 300], shape: bar, ends: square, from: 20.8, to: 22.2, width: .38, fill: print, line: none}
+    - {count: 6, first: 0, shape: bar, ends: square, from: 19.9, to: 22.1, width: .85, fill: print, line: none}
+    hands: [{angle: 288, shape: points, curved: false, points: [[-6.8, .1], [-5.4, 1.2], [-2, .8], [0, .8], [18.8, .2]], fill: hand, line: none}]
+    hub: [{r: 2.4, fill: hand, line: none}, {r: .75, fill: light, line: [ink, .3]}]
+windows:
+  from: *sharp
+  list:
+  - {shows: date, centre: [.1, 40.8], turn: 0, shape: rectangle, width: 7.4, height: 10.2, corner: 0, fill: white, line: [frame_edge, .5], frame: none, text: none}
+hands:
+  from: *sharp
+  time: 10:09
+  seconds: none
+  order: [hour, minute]
+  hour: {shape: points, curved: false, points: [[-8.2, .3], [-4.8, 3.4], [-2.2, 5.6], [2.6, 5.4], [6, 3.7], [20, 2.5], [39.8, .1]], fill: hand, line: [ink, .4], strip: {points: [[8, .3], [36, .12]], fill: ridge}}
+  minute: {shape: points, curved: false, points: [[-7.4, .3], [-4.8, 4.2], [-2.2, 5.1], [2.6, 5.4], [5.2, 3.5], [20, 2.5], [30, 1.9], [58.8, .1]], fill: hand, line: [ridge, .4], strip: {points: [[8, .3], [54, .12]], fill: ridge}}
+  hub:
+  - {r: 2.1, fill: hand, line: [light, .5]}
+heights:
+  from: &side "europeanwatch.com 61645 photos 3 and 4 (both sides, turned about 56 degrees), scaled to the listed 10.4 mm"
+  ring: {r: 73.4, profile: [[-2.4, 24.6], [-.6, 25], [0, 25.6], [0, 30.2], [-7.2, 35]], teeth: none, fill: light, cap: bright, face: [[0, 35], [66.2, 35], [73.4, 30.2]]}
+  dial: 32
+  floor: {r: 68, at: 24.6, fill: '#c3c5c7', wall: none}
+  sunk: {r: 65.4, wall: wall}
+  glass: {r: 66, profile: [[0, 35], [-1, 35.9], [-6, 36.2]]}
+custom:
+- {after: ring, z: ring, from: *sharp, svg: '<path d="M97.7 66.8L100.0 72.2L100 67.3ZM116.7 68.7L117.5 74.5L118.8 69.8ZM134.6 75.5L133.9 81.3L136.3 77ZM150.1 86.6L147.9 92.1L151.4 88.6ZM162.2 101.4L158.7 106.1L163 103.6ZM170.1 118.8L165.5 122.5L170.2 121.2ZM173.2 137.7L167.8 140.0L172.7 140ZM171.3 156.7L165.5 157.5L170.2 158.8ZM164.5 174.6L158.7 173.9L163 176.3ZM153.4 190.1L147.9 187.9L151.4 191.4ZM138.6 202.2L133.9 198.7L136.3 203ZM121.2 210.1L117.5 205.5L118.8 210.2ZM102.3 213.2L100.0 207.8L100 212.7ZM83.3 211.3L82.5 205.5L81.2 210.2ZM65.4 204.5L66.1 198.7L63.6 203ZM49.9 193.4L52.1 187.9L48.6 191.4ZM37.8 178.6L41.3 173.9L37 176.4ZM29.9 161.2L34.5 157.5L29.8 158.8ZM26.8 142.3L32.2 140.0L27.3 140ZM28.7 123.3L34.5 122.5L29.8 121.2ZM35.5 105.4L41.3 106.1L37 103.6ZM46.6 89.9L52.1 92.1L48.6 88.6ZM61.4 77.8L66.1 81.3L63.6 77ZM78.8 69.9L82.5 74.5L81.2 69.8Z" fill="#b9bbbe" stroke="#4c4e52" stroke-width=".35" stroke-linejoin="round"/><path d="M102.3 66.8L100.0 72.2L100 67.3ZM121.2 69.9L117.5 74.5L118.8 69.8ZM138.6 77.8L133.9 81.3L136.3 77ZM153.4 89.9L147.9 92.1L151.4 88.6ZM164.5 105.4L158.7 106.1L163 103.6ZM171.3 123.3L165.5 122.5L170.2 121.2ZM173.2 142.3L167.8 140.0L172.7 140ZM170.1 161.2L165.5 157.5L170.2 158.8ZM162.2 178.6L158.7 173.9L163 176.3ZM150.1 193.4L147.9 187.9L151.4 191.4ZM134.6 204.5L133.9 198.7L136.3 203ZM116.7 211.3L117.5 205.5L118.8 210.2ZM97.7 213.2L100.0 207.8L100 212.7ZM78.8 210.1L82.5 205.5L81.2 210.2ZM61.4 202.2L66.1 198.7L63.6 203ZM46.6 190.1L52.1 187.9L48.6 191.4ZM35.5 174.6L41.3 173.9L37 176.4ZM28.7 156.7L34.5 157.5L29.8 158.8ZM26.8 137.7L32.2 140.0L27.3 140ZM29.9 118.8L34.5 122.5L29.8 121.2ZM37.8 101.4L41.3 106.1L37 103.6ZM49.9 86.6L52.1 92.1L48.6 88.6ZM65.4 75.5L66.1 81.3L63.6 77ZM83.3 68.7L82.5 74.5L81.2 69.8Z" fill="#55575c" stroke="#4c4e52" stroke-width=".35" stroke-linejoin="round"/>'}
+- {after: track, z: dial, from: *sharp, svg: '<path d="M130.6 91.9L126.5 89.5L113.1 115L113.1 115.4L113.2 115.7L113.4 115.9L114.5 116.5L114.9 116.4L115.2 116.2ZM124.3 125.6L149.1 111L146.4 106.9L123 123.6L122.8 123.8L122.7 124L122.8 124.5L123.5 125.5L123.9 125.7ZM151.9 116.5L149.6 111.9L124.6 126.1L124.3 126.4L124.2 126.7L124.3 126.9L124.9 128.2L125.3 128.4L125.7 128.3ZM128.1 138.2L156.9 136.3L156.3 131.4L127.9 135.7L127.7 135.8L127.5 136L127.4 136.4L127.5 137.7L127.8 138.1ZM156.9 142.5L156.9 137.4L128.2 138.7L128 138.8L127.8 138.9L127.6 139.4L127.6 140.8L127.9 141.1L128.2 141.2ZM128.1 141.9L127.7 142L127.5 142.2L127.5 142.5L127.3 143.8L127.5 144.2L127.9 144.4L156.3 148.8L156.9 143.8ZM154.1 157.8L126.8 148.8L126.4 148.8L126.1 149.1L125.6 150.3L125.6 150.5L125.7 150.8L126 151.1L152.4 162.4ZM151.9 163.5L125.5 151.6L125.2 151.7L125 151.8L124.8 152L124.3 153.1L124.3 153.5L124.6 153.8L149.7 168ZM124.2 154.4L123.8 154.4L123.5 154.5L122.8 155.6L122.6 156L122.7 156.3L122.9 156.5L146.2 173.3L149 169.2ZM145.5 174.4L122.3 156.9L122 156.9L121.8 157L121.6 157.2L120.8 158.2L120.8 158.6L120.9 158.9L142.3 178.2ZM114.9 163.8L114.6 163.7L114.2 163.7L113.3 164.2L113 164.6L113 165.1L128.2 189.6L132.1 187.1ZM113.4 165.7L115.3 169.8L124.3 191.6L124.8 191.3L116.2 170.2ZM97.8 187.6L94.2 187.6L93.8 191.1L97.6 191.4ZM98.7 168.2L98.5 167.7L98.1 167.5L97.2 167.5L96.9 167.6L96.7 167.9L95.9 173.9L98.4 173.9ZM103.3 168L103.1 167.6L102.6 167.5L101.5 167.6L101.3 167.7L101.1 168L101.1 173.9L104.1 173.9ZM101.1 191.5L101.1 187.6L100.5 187.6L100.4 191.5ZM102.3 191.4L106.3 191.1L105.8 187.6L102.1 187.6ZM85.3 170.9L76.7 192L81.3 193.8L89.8 166.3L89.8 165.8L89.5 165.5L88.3 165L87.9 165L87.6 165.3L86.8 167.4L87.2 166L85.1 170L73 190.2L73.4 190.4ZM86.3 164.7L86.3 164.4L86.2 164L86.1 163.8L85.5 163.4L83.6 164.1L68 187.1L72.3 189.8ZM78.4 165.2L62.9 183.3L66.8 186.3L82.5 164.5L80.1 165ZM72.8 165.1L71.1 164.8L69.2 164.4L55.8 176L58.9 179.5ZM67.5 163.8L66.9 163.6L53.1 172.4L53.5 172.9ZM52.7 171.9L55.6 169.9L65.7 163.1L64.1 162.3L62 161.1L50.1 167.6ZM57.8 157.6L47.4 161.9L49.5 166.4L61 160.4L59.3 159ZM46.9 160.6L47.5 160.3L57 156.7L55.4 154.7L54.5 153.3L45.3 156ZM51 143.9L43.2 144.5L43.8 149.3L52 147.9L51.4 145.7ZM50.7 140L50.8 137.5L51.1 135.7L43.2 135.3L43 140.3ZM51.3 134.2L51.4 133.7L43.7 131.2L43.6 131.7ZM50.7 111.3L48.5 115.6L60 120.4L61.9 119L63.8 117.9L61.1 116.5L63 117.1L53.1 107.6L52.7 108.1L61 116.5ZM77.4 103.4L72.9 89.9L72.4 90.1L76 101.5ZM65.1 94.9L79.7 111.7L81.2 115.3L82.1 115.5L81.5 113.8L83.2 115.8L85.8 116.7L85.9 116.6L86.2 116.2L86.2 115.9L86 115.7L69.1 92.1ZM78.5 87.2L74 89.3L87.3 115.2L87.5 115.4L87.7 115.5L88.2 115.5L89.3 115L89.5 114.7L89.5 114.3ZM96.7 98.6L95.8 92.4L91.8 92.9L95.1 107.1L93.8 113.3L94.4 113.2L95.7 109.5L96.4 112.4L96.6 112.8L97 113L98 112.9L98.4 112.7L98.6 112.4L96.9 99.7L98.2 92.2L97.7 92.3L96.6 97.1ZM104.2 92.4L100 92.2L100 112.1L100.2 112.6L100.4 112.7L100.6 112.8L101.9 112.9L102.2 112.7L102.4 112.3ZM109 93.1L105.1 92.5L103 112.3L103 112.6L103.1 112.8L103.3 113L103.6 113.1L104.7 113.2L105 113L105.3 112.7Z" fill="#111216"/><path d="M98.7 77.9L101.3 77.9L101.2 80.5L98.8 80.5ZM130 85.5L132.2 86.8L130.8 89.1L128.7 87.9ZM153.2 107.8L154.5 110L152.1 111.3L150.9 109.2ZM162.1 138.7L162.1 141.3L159.5 141.2L159.5 138.8ZM154.5 170L153.2 172.2L150.9 170.8L152.1 168.7ZM132.2 193.2L130 194.5L128.7 192.1L130.8 190.9ZM101.3 202.1L98.7 202.1L98.8 199.5L101.2 199.5ZM70 194.5L67.8 193.2L69.2 190.9L71.3 192.1ZM46.8 172.2L45.5 170L47.9 168.7L49.1 170.8ZM37.9 141.3L37.9 138.7L40.5 138.8L40.5 141.2ZM45.5 110L46.8 107.8L49.1 109.2L47.9 111.3ZM67.8 86.8L70 85.5L71.3 87.9L69.2 89.1Z" fill="#24262c"/>'}
+- {after: small_dials, z: dial, from: *sharp, svg: '<path d="M95.4 173.9H105L106.2 187.6H94.1Z" fill="#efede5" stroke="#8d8a80" stroke-width=".5"/><path d="M95.4 173.9L96.3 175.6M105 173.9L104 175.6M106.2 187.6L104 186M94.1 187.6L96.3 186" fill="none" stroke="#b9b6ab" stroke-width=".4"/>'}
+- {after: windows, z: dial, from: *sharp, svg: '<path d="M97.9 178.2L99 177V184.2M101.7 180.4C99.9 179.6 99.9 176.9 101.7 176.9S103.5 179.6 101.7 180.4C99.7 181.2 99.7 184.3 101.7 184.3S103.7 181.2 101.7 180.4Z" fill="none" stroke="#15171c" stroke-width=".85"/>'}
+- {after: band, z: band, from: *whole, svg: '<path d="M72 74L71 52M122 69L122.6 52M60.5 50.6Q100 47.6 139.6 50.6M74 48.8L77 32L74.6 14M122 48.8L119 40L125 14M77 32L107 35L119 40M107 35L104 14M61.6 36L77 32M119 40L138 36M62 24L76 22M122 26L137.6 24M74.6 14Q100 11 125 14L137 11M63 13L74.6 14M80 13L82 -6M106 12.4L103 -6M128 12.6L126 -6M64 1L81 -1M127 2L136 0M75 211L74.6 229.4M129 210L131 229.4M60.5 230.4Q100 232 139.6 230.4M72 231L75 249L72 268M97 231.4L95 246L98 266M126 231L123 250L127 267M75 249L95 246L123 250M62 243L74 242M124 243L138 244M62 256L73.6 257M125.4 258L137.6 257M72 268Q98 265 127 267L136 270M63 270L72 268M84 267L82 286M110 266L112 286M131 268L130 286" fill="none" stroke="#42464d" stroke-width=".9" stroke-linejoin="round"/><path d="M94.3 66V54H106.5V66ZM94.3 214V226H106.5V214Z" fill="#121316"/><path d="M94.8 72L95.2 55.6H105.8L106.2 72ZM94.8 208L95.4 224.6H105.4L106 208Z" fill="#dfe1e2" stroke="#15171c" stroke-width="1"/>'}
+back:
+  from: "europeanwatch.com 61645 photo 7 (sharp back of this very watch), turned so that the crown is on the left"
+  strap: {fold: 1.5, stitching: none}
+  items:
+  - {kind: shape, centre: [-35.8, -71.6], width: 12, height: 7, corner: 0, fill: edge, line: none}
+  - {kind: line, through: [[-42.6, -72.4], [-32, -72.4]], colour: steel, width: 2}
+  - {kind: line, through: [[-43.2, -68.6], [-55, -68.6]], colour: dark, width: .9}
+  - {kind: line, through: [[-34.6, -96], [-32.6, -101]], colour: stitch, width: 1.7}
+  - {kind: line, through: [[-32.4, -105], [-32.0, -111]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[-31.8, -115], [-31.4, -121]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[-31.2, -125], [-30.8, -131]], colour: stitch, width: 1.5}
+  - {kind: shape, centre: [35.8, -71.6], width: 12, height: 7, corner: 0, fill: edge, line: none}
+  - {kind: line, through: [[42.6, -72.4], [32, -72.4]], colour: steel, width: 2}
+  - {kind: line, through: [[43.2, -68.6], [55, -68.6]], colour: dark, width: .9}
+  - {kind: line, through: [[34.6, -96], [32.6, -101]], colour: stitch, width: 1.7}
+  - {kind: line, through: [[32.4, -105], [32.0, -111]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[31.8, -115], [31.4, -121]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[31.2, -125], [30.8, -131]], colour: stitch, width: 1.5}
+  - {kind: shape, centre: [-35.8, 71.6], width: 12, height: 7, corner: 0, fill: edge, line: none}
+  - {kind: line, through: [[-42.6, 72.4], [-32, 72.4]], colour: steel, width: 2}
+  - {kind: line, through: [[-43.2, 68.6], [-55, 68.6]], colour: dark, width: .9}
+  - {kind: line, through: [[-34.6, 96], [-32.6, 101]], colour: stitch, width: 1.7}
+  - {kind: line, through: [[-32.4, 105], [-32.0, 111]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[-31.8, 115], [-31.4, 121]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[-31.2, 125], [-30.8, 131]], colour: stitch, width: 1.5}
+  - {kind: shape, centre: [35.8, 71.6], width: 12, height: 7, corner: 0, fill: edge, line: none}
+  - {kind: line, through: [[42.6, 72.4], [32, 72.4]], colour: steel, width: 2}
+  - {kind: line, through: [[43.2, 68.6], [55, 68.6]], colour: dark, width: .9}
+  - {kind: line, through: [[34.6, 96], [32.6, 101]], colour: stitch, width: 1.7}
+  - {kind: line, through: [[32.4, 105], [32.0, 111]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[31.8, 115], [31.4, 121]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[31.2, 125], [30.8, 131]], colour: stitch, width: 1.5}
+  - {kind: line, through: [[-39.9, -57.0], [-34.8, -60.3], [-29.4, -63.1], [-23.8, -65.4], [-18.0, -67.2], [-12.1, -68.5], [-6.1, -69.3], [0.0, -69.6], [6.1, -69.3], [12.1, -68.5], [18.0, -67.2], [23.8, -65.4], [29.4, -63.1], [34.8, -60.3], [39.9, -57.0]], colour: edge, width: 3.4}
+  - {kind: line, through: [[-39.9, 57.0], [-34.8, 60.3], [-29.4, 63.1], [-23.8, 65.4], [-18.0, 67.2], [-12.1, 68.5], [-6.1, 69.3], [0.0, 69.6], [6.1, 69.3], [12.1, 68.5], [18.0, 67.2], [23.8, 65.4], [29.4, 63.1], [34.8, 60.3], [39.9, 57.0]], colour: edge, width: 3.4}
+  - {kind: shape, r: 68, fill: steel, line: [ink, 1.4]}
+  - {kind: shape, r: 66, fill: light, line: [dark, .7]}
+  - {kind: shape, r: 54.4, fill: bright, line: [dark, .6]}
+  - {kind: shape, r: 51, fill: plate, line: [ink, 1.2]}
+  - {kind: pattern, pattern: stripes, r: 50.4, step: 5.4, turn: 37, offset: 0, colour: stripe, line_width: .8}
+  - {kind: screws, size: 3.5, fill: bright, slot: ink, at: [[-51.4, -37.4, 60], [50.6, -37.6, 130], [-51, 38.4, 60], [51, 36.6, 40]]}
+  - {kind: line, through: [[-52.6, -39.6], [-50.1, -35.2]], colour: ink, width: 1}
+  - {kind: line, through: [[49.0, -35.7], [52.2, -39.5]], colour: ink, width: 1}
+  - {kind: line, through: [[-52.2, 36.2], [-49.8, 40.6]], colour: ink, width: 1}
+  - {kind: line, through: [[49.1, 35.0], [52.9, 38.2]], colour: ink, width: 1}
+  - {kind: around, r: 58.4, a0: -32, a1: 34, height: 3.6, fill: engraving}
+  - {kind: around, r: 59.4, a0: -44, a1: -39, height: 3.6, fill: engraving}
+  - {kind: around, r: 59.4, a0: 38.6, a1: 43.6, height: 3.6, fill: engraving}
+  - {kind: around, text: HORLOGER GENEVOIS, r: 60, a0: 212, a1: 145, height: 4.4, style: serif, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: 3 BAR, r: 59.6, a0: 281.4, a1: 296, height: 3.8, style: sans, weight: normal, facing: out, fill: engraving}
+  - {kind: shape, centre: [12, -25], r: 23.4, fill: dark, line: [ink, .8]}
+  - {kind: shape, centre: [10.4, -25], r: 16, fill: mid, line: [dark, 1]}
+  - {kind: shape, centre: [10.4, -25], r: 10, fill: steel, line: none}
+  - {kind: shape, points: [[13.2, -49.5], [9.7, -49.6], [6.3, -49.2], [3.0, -48.4], [-0.2, -47.1], [-3.2, -45.4], [-5.9, -43.3], [-8.2, -40.8], [-10.3, -38.0], [-11.9, -35.0], [-13.0, -31.8], [-13.8, -28.4], [-14.0, -25.0], [-13.8, -21.6], [-13.0, -18.2], [-11.9, -15.0], [-10.3, -12.0], [-8.2, -9.2], [-5.9, -6.7], [-3.2, -4.6], [-0.2, -2.9], [3.0, -1.6], [6.3, -0.8], [9.7, -0.4], [13.2, -0.5], [8.2, -6], [6.4, -9.8], [5, -13], [5.6, -16.6], [9, -20], [15, -25], [10.4, -30], [9, -33], [8.4, -37], [10.6, -41], [13.6, -44]], fill: bright, line: [ink, .8]}
+  - {kind: line, through: [[10.4, -41.2], [4.4, -40.4], [-1.2, -37], [-4.8, -31.6], [-6, -25], [-4.8, -18.4], [-1.2, -13], [6.4, -9.8]], curved: true, colour: ink, width: 1}
+  - {kind: line, through: [[0, -42.4], [-5.8, -38], [-9.2, -31.8], [-10.2, -25], [-9.2, -18.2], [-5.6, -12]], curved: true, colour: print, width: 1.9}
+  - {kind: line, through: [[4.2, -37.6], [-.6, -33.4], [-2.6, -27.4], [-2, -20.6], [2.4, -14.2]], curved: true, colour: dark, width: 1}
+  - {kind: line, through: [[4.8, -33.6], [2, -30], [1.2, -25], [2.6, -19.4]], curved: true, colour: dark, width: .9}
+  - {kind: shape, centre: [10.4, -25], r: 4.6, fill: bright, line: [ink, 1.3]}
+  - {kind: screws, size: 2.9, fill: deep, slot: ink, at: [[10.4, -25, 0]]}
+  - {kind: shape, points: [[21, -3], [27, -4], [34, -4], [41, -3.6], [46, 0], [48.6, 5], [48.6, 12], [45, 19], [40, 25], [33, 26.4], [26, 24], [20, 19], [15, 17], [11, 21], [5, 20], [0, 15], [-1.6, 9], [1, 4.4], [8, .6], [16, -.6]], curved: true, fill: deep, line: [ink, .8]}
+  - {kind: wheel, centre: [10.8, 10], r: 10, fill: gold, line: [ink, .7], teeth: 48, hub: 2}
+  - {kind: shape, centre: [10.8, 10], r: 7.4, fill: deep, line: none}
+  - {kind: line, through: [[10.8, 10], [12.4, 2.4]], colour: gold, width: 1.7}
+  - {kind: line, through: [[10.8, 10], [18.4, 8.7]], colour: gold, width: 1.7}
+  - {kind: line, through: [[10.8, 10], [13.9, 17.1]], colour: gold, width: 1.7}
+  - {kind: line, through: [[10.8, 10], [5.1, 15.3]], colour: gold, width: 1.7}
+  - {kind: line, through: [[10.8, 10], [4.0, 6.1]], colour: gold, width: 1.7}
+  - {kind: balance, centre: [32.8, 10.4], r: 12.4, width: 1.6, fill: gold, turn: 150}
+  - {kind: shape, points: [[24, -3.6], [35.6, -3], [36, 3.6], [39.6, 9.6], [45.6, 13], [46, 14.4], [40.4, 14], [41.4, 18.6], [36, 21.6], [31, 18], [25.6, 14], [24.6, 7]], fill: mid, line: [ink, .8]}
+  - {kind: shape, centre: [32.8, 10.4], r: 5.2, fill: light, line: [ink, 1.4]}
+  - {kind: line, through: [[-50, -9], [-41, -8.4], [-34, -9.2], [-28, -8], [-23, -5], [-21.4, -1], [-18, 2.4], [-13, 2.4], [-8.4, -.4], [-7.4, -6.4]], curved: true, colour: deep, width: 1.7}
+  - {kind: line, through: [[14, 21], [15, 28], [18, 35], [20.6, 42], [20.4, 46]], curved: true, colour: deep, width: 1}
+  - {kind: jewels, r: 1.2, fill: ruby, rim: bright, at: [[-13, -39.6], [-21.4, -30], [-27.6, -21.4], [-23.2, -11.2], [-14, -4.8], [-12, 5.8], [-9, 18.6], [11.8, 10], [17, 20], [32.8, 10.4]]}
+  - {kind: jewels, r: 1.9, fill: ruby, rim: bright, at: [[-28.4, 19], [-2.8, 34.4]]}
+  - {kind: screws, size: 2.4, fill: dark, slot: ink, at: [[-10.6, -45, 0], [-45, -13.6, 0], [-46, 10.4, 60], [-21.8, 39.6, 80], [15, 42.6, 80], [24.6, 30.4, 90], [35.4, -9.4, 90]]}
+  - {kind: screws, size: 3.7, fill: deep, slot: mid, at: [[-34.6, -34.6, 60], [45.4, -15.6, 0]]}
