@@ -1,6 +1,5 @@
 {
  "id": 139,
- "status": "page",
  "slug": "richard-mille-rm-011-felipe-massa",
  "brand": "Richard Mille",
  "model": "RM 011 Felipe Massa",
@@ -38,7 +37,10 @@
   {
    "name": "Case",
    "text": "Titanium barrel, about 50 mm tall and 40 mm wide. The top and bottom edges are straight and the long sides bulge. The whole case curves around the wrist.",
-   "at": null
+   "at": [
+    62,
+    82
+   ]
   },
   {
    "name": "Lugs",
@@ -48,39 +50,60 @@
   {
    "name": "Crown and buttons",
    "text": "At 3. A thick titanium crown with a wide black rubber collar next to the case. The outer end is notched.",
-   "at": null
+   "at": [
+    169,
+    142
+   ]
   },
   {
    "name": "Buttons",
    "of": "Crown and buttons",
    "text": "Two large wedge-shaped titanium buttons that lie along the side of the case. The upper one has the red words START / STOP, the lower one RESET / FLY-BACK.",
-   "at": null
+   "at": [
+    162,
+    96
+   ]
   },
   {
    "name": "Ring",
    "text": "A wide flat titanium plate with straight vertical brushed lines and a narrow polished edge. The opening for the dial is a smaller barrel with straight top and bottom.",
-   "at": null
+   "at": [
+    100,
+    206
+   ]
   },
   {
    "name": "Ring screws",
    "of": "Ring",
    "text": "Twelve dark round screws with a star-shaped recess: two at the top, two at the bottom, and four down each side. The outer four sit close to the corners.",
-   "at": null
+   "at": [
+    155.9,
+    120.8
+   ]
   },
   {
    "name": "Glass",
    "text": "Clear. Its material is not known.",
-   "at": null
+   "at": [
+    143,
+    118
+   ]
   },
   {
    "name": "Dial",
    "text": "Open. A dark grey frame, silver wheels and bridges and the dark date discs show through a clear plate.",
-   "at": null
+   "at": [
+    84,
+    121
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A small red frame between 7 and 8 with the text RM011-FM.",
-   "at": null
+   "text": "A small red frame between 7 and 8. On the watch it holds the short name of the model, in the drawing a plain bar.",
+   "at": [
+    74,
+    169.2
+   ]
   },
   {
    "name": "Minute track",
@@ -91,93 +114,141 @@
    "name": "Speed scale",
    "of": "Minute track",
    "text": "A black sloping rim around the dial with a white speed scale. It starts at 65 near the 11 and ends at 700 near the 1, with the word TACHYMETER between the 1 and the 2.",
-   "at": null
+   "at": [
+    145.4,
+    150
+   ]
   },
   {
    "name": "Hour markers",
    "text": "White outline numerals, and white glowing dots at the edge. There is no 3, 6 or 9, because the small dials stand there.",
-   "at": null
+   "at": [
+    78.6,
+    103.4
+   ]
   },
   {
    "name": "Hour numerals",
    "of": "Hour markers",
-   "text": "White outline digits, open inside: 10, 11, 12, 1, 2, 4, 5, 7 and 8. The 2, 4 and 5 lie turned to follow the edge.",
-   "at": null
+   "text": "White outline digits, open inside: 10, 11, 12, 1, 2, 4, 5, 7 and 8. All stand upright.",
+   "at": [
+    67.4,
+    160.4
+   ]
   },
   {
    "name": "Edge dots",
    "of": "Hour markers",
    "text": "Twelve round white glowing dots on the inner edge of the rim: three along the top, three along the bottom and three on each side.",
-   "at": null
+   "at": [
+    100,
+    185.4
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A broad white bar, open along the middle, with a white glowing block near its squared end and a short wide tail.",
-   "at": null
+   "at": [
+    81,
+    127
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same kind of bar, with a blunt point.",
-   "at": null
+   "at": [
+    124,
+    122.6
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "The stopwatch hand: a thin white needle from the centre with a red block at its tip and a white bar as tail.",
-   "at": null
+   "at": [
+    88,
+    162.6
+   ]
   },
   {
    "name": "Date",
    "text": "Two large digits below the 12 show the day of the month, and a small number between 4 and 5 shows the month.",
-   "at": null
+   "at": [
+    100,
+    130
+   ]
   },
   {
    "name": "Big date",
    "of": "Date",
    "text": "A wide window below the 12 with two large dark digits. The ground behind them is pale and partly see-through. A thick frame around it has slanting red and white stripes.",
-   "at": null
+   "at": [
+    107,
+    122.3
+   ]
   },
   {
    "name": "Month window",
    "of": "Date",
    "text": "A small tilted white window between 4 and 5 with one black number.",
-   "at": null
+   "at": [
+    124.6,
+    165.8
+   ]
   },
   {
    "name": "Small dials",
    "text": "Three, at 3, 6 and 9.",
-   "at": null
+   "at": [
+    75.2,
+    150
+   ]
   },
   {
    "name": "Small dial at 3",
    "of": "Small dials",
    "text": "A black ring with white lines and small numbers from 5 to 60 for the running seconds. Its hand is an open yellow arrow.",
-   "at": null
+   "at": [
+    131,
+    134
+   ]
   },
   {
    "name": "Small dial at 6",
    "of": "Small dials",
    "text": "The largest of the three. Outside numbers from 5 to 60 for minutes, inside 3, 6 and 9 for hours. A longer hand has a red tip, a shorter one a yellow tip.",
-   "at": null
+   "at": [
+    108,
+    172
+   ]
   },
   {
    "name": "Small dial at 9",
    "of": "Small dials",
    "text": "A black ring with numbers that run backwards from 60, for a 60-minute countdown. Its hand is black with a red tip.",
-   "at": null
+   "at": [
+    69,
+    134
+   ]
   },
   {
    "name": "Band",
    "text": "Black rubber, as wide as the case end and getting narrower. Wide slots run across it near the case.",
-   "at": null
+   "at": [
+    100,
+    228
+   ]
   },
   {
    "name": "Join",
    "text": "The strap starts straight at the case.",
-   "at": null
+   "at": [
+    84,
+    217
+   ]
   }
  ],
  "views": {
-  "back": "A titanium plate in the same barrel shape, held by eight star-shaped screws. The maker name stands in a sunken box at the top. At the bottom a framed box holds the reference, a number and FELIPE MASSA. Words run up the sides. A barrel-shaped window shows a dark movement and a half-round titanium rotor with open wing-shaped arms and a flower-shaped hub. From behind, the crown is on the left.",
+  "back": "A titanium plate in the same barrel shape, held by eight star-shaped screws. The maker name stands in a sunken box at the top. At the bottom a framed box holds the reference, a number and the name of the driver. In the drawing these names are plain bars. SWISS MADE and WATER RESISTANT 50M run along the sides. A barrel-shaped window shows a dark movement and a half-round titanium rotor with open wing-shaped arms and a flower-shaped hub. From behind, the crown is on the left.",
   "side": "About a third as thick as the case is tall. A curved front plate and a curved back plate lie on either side of a narrower middle, and all three bend around the wrist. The round crown end stands in the centre. The two buttons lie on either side of it, with fanned grooves in their outer faces.",
   "basis": {
    "back": "photo",
@@ -314,17 +385,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back from two tilted Phillips photos, of a titanium Le Mans version and of a black titanium version. Side from a maker photo of the crown side of the blue ceramic version.",
+  "front": "Measured on the sharp straight photo at Sotheby’s and laid over it. That photo was taken slightly from below, so the plate and the dial below it were each measured from their own middle. The numerals, the month window and the wheels were redrawn from the same photo.",
+  "views": "Back after two tilted Phillips photos, of a titanium Le Mans version and of a black titanium version. Side after a maker photo of the crown side of the blue ceramic version.",
   "facts": "Drawn watch from Sotheby’s. Sizes from WorldTempus, movement from Wrist Aficionado and Phillips. Functions from Richard Mille and Watchfinder. History from Revolution and Luxury Bazaar. The depth of 50 m is read from the back in the Phillips photo.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "No photo of the back or side of the drawn watch itself was found. Other versions with the same case were used.",
    "Sources give 40, 41, 42 and 42.7 mm for the width.",
    "Revolution says the dial at 3 counts stopwatch minutes. Watchfinder and Wrist Aficionado say it shows the running seconds, which fits the photos.",
    "The movement is called RMAC1 by the maker and 6201 by Sotheby’s.",
-   "The back says 50 m, WorldTempus says 100 m."
+   "The back says 50 m, WorldTempus says 100 m.",
+   "The bend of the case and the heights in the side views are estimates. Only the total thickness of 16.15 mm is known.",
+   "The wheels and bridges behind the hands are drawn with a few large shapes, not wheel by wheel.",
+   "The words on the back come from two other versions with the same back."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

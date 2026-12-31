@@ -1,6 +1,5 @@
 {
  "id": 144,
- "status": "page",
  "slug": "urwerk-ur-103",
  "brand": "Urwerk",
  "model": "UR-103",
@@ -36,25 +35,37 @@
   {
    "name": "Case",
    "text": "White gold, 50 mm long, 36 mm wide and 13.5 mm thick. The top and the long sides are nearly straight and the bottom edge is a shallow curve.",
-   "at": null
+   "at": [
+    146,
+    96
+   ]
   },
   {
    "name": "Front plate",
    "of": "Case",
    "text": "One large curved plate with fine grooves that run from top to bottom over its whole width.",
-   "at": null
+   "at": [
+    84,
+    130
+   ]
   },
   {
    "name": "Sides",
    "of": "Case",
    "text": "Smooth white gold with a long raised oval panel on each side.",
-   "at": null
+   "at": [
+    152.4,
+    150
+   ]
   },
   {
    "name": "Lower lip",
    "of": "Case",
    "text": "A curved strip of short grooves below the window, like the edge of a coin.",
-   "at": null
+   "at": [
+    100,
+    206.6
+   ]
   },
   {
    "name": "Lugs",
@@ -64,13 +75,19 @@
   {
    "name": "Crown and buttons",
    "text": "A thick white gold crown at the top, lying flat in a cut-out. It has broad flats and deep notches. Only its front half shows.",
-   "at": null
+   "at": [
+    100,
+    87
+   ]
   },
   {
    "name": "Crown cut-out",
    "of": "Crown and buttons",
    "text": "A step in the middle of the top edge, about 55 percent of the width. The end of the strap fills it, and a narrower notch below leaves room for the crown.",
-   "at": null
+   "at": [
+    78,
+    79
+   ]
   },
   {
    "name": "Ring",
@@ -80,39 +97,60 @@
   {
    "name": "Glass",
    "text": "Clear sapphire that fills the crescent.",
-   "at": null
+   "at": [
+    80,
+    178
+   ]
   },
   {
    "name": "Dial",
    "text": "None of the usual kind. The time shows in one window at the bottom of the front.",
-   "at": null
+   "at": [
+    58,
+    178
+   ]
   },
   {
    "name": "Window",
    "of": "Dial",
    "text": "A crescent low on the front, almost as wide as the case, with its two points turned up. The upper edge is a deep round curve and the lower edge a flat one. A smooth narrow rim follows the upper edge.",
-   "at": null
+   "at": [
+    66,
+    168.6
+   ]
   },
   {
    "name": "Hour discs",
    "of": "Dial",
    "text": "Four silver domed discs hang on a turning cross inside. Each carries three hours. One or two show in the window at a time.",
-   "at": null
+   "at": [
+    73,
+    175
+   ]
   },
   {
    "name": "Lettering",
    "text": "The word min above the 30 in small pale letters. A pale bar above it stands for the maker name, partly hidden by the disc.",
-   "at": null
+   "at": [
+    104,
+    189.6
+   ]
   },
   {
    "name": "Minute track",
    "text": "A blue-grey curved band along the bottom of the window with thin pale lines. The numbers 0, 15, 30, 45 and 60 run from right to left. A line cuts through the middle of each number.",
-   "at": null
+   "at": [
+    81,
+    195
+   ]
   },
   {
    "name": "Hour markers",
    "text": "A large dark number in a square, technical style at the edge of the hour disc, with a short line under it that points to the minutes.",
-   "at": null
+   "at": [
+    122.4,
+    182.4
+   ]
   },
   {
    "name": "Hour hand",
@@ -142,24 +180,36 @@
   {
    "name": "Band",
    "text": "Dark brown alligator leather with large scales and brown stitching along both edges. It gets clearly narrower away from the case.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Join",
    "text": "The strap meets the case in a different way at the top and at the bottom.",
-   "at": null
+   "at": [
+    134,
+    72
+   ]
   },
   {
    "name": "Upper strap join",
    "of": "Join",
    "text": "The strap has a tab that drops between the two top corners of the case.",
-   "at": null
+   "at": [
+    118,
+    76
+   ]
   },
   {
    "name": "Lower strap join",
    "of": "Join",
    "text": "The strap comes out from under the curved bottom edge. It is nearly as wide as the case and is held by a bar with a slotted screw at each end.",
-   "at": null
+   "at": [
+    132,
+    205
+   ]
   }
  ],
  "views": {
@@ -301,18 +351,20 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back and side from angled Phillips photos of the drawn watch.",
+  "front": "Measured on the photo from above at Phillips. The light grooves and the marble behind the watch made an automatic comparison impossible, so it was compared by eye on an enlarged grid.",
+  "views": "Back after one Phillips photo, turned and tilted, straightened with the four screws of the plate. Side after angled Phillips photos of the drawn watch.",
   "facts": "Checked again: sizes, number made and movement in two Phillips lots and the maker's press document. Versions from Monochrome and Watch-Wiki. Front, back and side compared with the Phillips photos.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "No straight photo of the back or the side was found, only angled ones.",
    "Sources name the movement of the first version 3.03 or UR-03.01.",
    "Phillips lists the watch as UR-103 without a version number. UR-103.01 follows from the same watch at A Collected Man.",
    "The depth to which it resists water was not found.",
    "Sources disagree on when Urwerk began: 1995 (A Collected Man) or 1997 (Phillips).",
-   "The scale looks blue-grey in the Phillips photos. The maker says the plate is coated black, so the blue may come from the glass."
+   "The scale looks blue-grey in the Phillips photos. The maker says the plate is coated black, so the blue may come from the glass.",
+   "The arch of the front in the side views is an estimate. Only the total thickness of 13.5 mm is known.",
+   "The back was measured on a tilted photo, so places there can be off by a millimetre."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }

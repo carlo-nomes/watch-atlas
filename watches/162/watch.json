@@ -1,6 +1,5 @@
 {
  "id": 162,
- "status": "page",
  "slug": "ressence-type-1",
  "brand": "Ressence",
  "model": "Type 1",
@@ -36,7 +35,10 @@
   {
    "name": "Case",
    "text": "Polished grade 5 titanium, 42 mm wide and slightly longer than wide. The sides are round, and the top and bottom narrow into soft shoulders that meet the strap.",
-   "at": null
+   "at": [
+    171,
+    140
+   ]
   },
   {
    "name": "Lugs",
@@ -56,87 +58,135 @@
   {
    "name": "Glass",
    "text": "A strongly domed sapphire glass that covers almost the whole front.",
-   "at": null
+   "at": [
+    56,
+    88
+   ]
   },
   {
    "name": "Dial",
    "text": "One large disc with three smaller discs set into it. All are dark blue, like the strap. White is used for everything you read, orange only for the weekend and one mark on the seconds disc.",
-   "at": null
+   "at": [
+    128,
+    113
+   ]
   },
   {
    "name": "Brushing",
    "of": "Dial",
    "text": "Every disc has its own circular brushing, so each catches the light at a different angle.",
-   "at": null
+   "at": [
+    112,
+    184
+   ]
   },
   {
    "name": "Main disc",
    "of": "Dial",
    "text": "A large dark blue disc inside the minute ring, brushed in circles. It turns once an hour and holds the three smaller discs.",
-   "at": null
+   "at": [
+    143,
+    176
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A small outline of a hand takes the place of the 12 on the hour ring.",
-   "at": null
+   "text": "On the watch a small outline of a hand, the emblem of the maker, takes the place of the 12 on the hour ring. In the drawing a plain oval stands there.",
+   "at": [
+    82.7,
+    125.2
+   ]
   },
   {
    "name": "Minute track",
    "text": "The fixed outer edge of the dial. White numbers 05, 10, 15 and so on to 60 stand upright, with four short white bars between each pair.",
-   "at": null
+   "at": [
+    160.6,
+    132
+   ]
   },
   {
    "name": "Hour markers",
    "text": "A ring with thin white numbers 1 to 11. It stays upright while it travels around. At ten past the hour it sits at the lower left.",
-   "at": null
+   "at": [
+    55.2,
+    154
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A white tapered pointer on the hour disc. There are no hands above the dial.",
-   "at": null
+   "at": [
+    72,
+    145.4
+   ]
   },
   {
    "name": "Hour disc",
    "of": "Hour hand",
    "text": "A plain round blue disc inside the hour ring, about a third as wide as the watch.",
-   "at": null
+   "at": [
+    86,
+    162
+   ]
   },
   {
    "name": "Minute hand",
    "text": "A white tapered bar set into the main disc. Its wide round end lies near the centre and its sharp tip points at the minute ring.",
-   "at": null
+   "at": [
+    127,
+    122.5
+   ]
   },
   {
    "name": "Seconds hand",
    "text": "A white pointer on the seconds disc. It goes around once a minute.",
-   "at": null
+   "at": [
+    91,
+    103
+   ]
   },
   {
    "name": "Seconds disc",
    "of": "Seconds hand",
    "text": "A small disc with a ring of twelve short bars, eleven white and one orange. At ten past the hour it sits near the top.",
-   "at": null
+   "at": [
+    104,
+    112
+   ]
   },
   {
    "name": "Date",
    "text": "None. A small disc shows the weekday.",
-   "at": null
+   "at": [
+    133,
+    172.4
+   ]
   },
   {
    "name": "Day disc",
    "of": "Date",
    "text": "A small disc with a ring of seven arcs, five filled white and two orange outlines for the weekend. A short white pointer shows the day. At ten past the hour it sits at the lower right.",
-   "at": null
+   "at": [
+    137,
+    164
+   ]
   },
   {
    "name": "Small dials",
    "text": "Three turning discs: hours, seconds and day of the week.",
-   "at": null
+   "at": [
+    108,
+    160
+   ]
   },
   {
    "name": "Band",
    "text": "Smooth dark blue leather, 20 mm wide, without padding. One short row of thick blue stitches closes the loop at each edge near the case.",
-   "at": null
+   "at": [
+    100,
+    40
+   ]
   },
   {
    "name": "Buckle",
@@ -147,7 +197,10 @@
   {
    "name": "Join",
    "text": "The strap goes into a slot under each end of the case. The leather fills the space between the soft shoulders.",
-   "at": null
+   "at": [
+    100,
+    64
+   ]
   }
  ],
  "views": {
@@ -283,11 +336,13 @@
    "The disc layout is drawn at one moment, as in the maker photo at about 10:10. At other times the discs sit elsewhere.",
    "The maker's own page calls the case oval, SJX calls it barrel-shaped and dealers call it round.",
    "No photo from straight beside the case was found.",
-   "It is listed as sold out by the maker. Whether it is still made was not found."
+   "It is listed as sold out by the maker. Whether it is still made was not found.",
+   "The share of the glass in the total height of 11 mm is an estimate.",
+   "The words and arrows on the back were measured on a tilted photo."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "front": "Measured on the straight maker photo and laid over it. All discs stand as on that photo.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

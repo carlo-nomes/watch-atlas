@@ -36,13 +36,13 @@ id,batch,maker,model,year,type,why,status
 135,2,Chopard,Happy Diamonds,1976,dress,Loose diamonds under glass,live
 136,2,Hublot,Classic Original,1980,luxury-sport,Gold with rubber strap,live
 137,2,Hermès,Arceau,1978,dress,"Stirrup lugs, slanted numerals",live
-138,2,MB&F,HM1,2007,high-watchmaking,Figure-eight case,page
-139,2,Richard Mille,RM 011 Felipe Massa,2007,chronograph,Flyback with big date,page
+138,2,MB&F,HM1,2007,high-watchmaking,Figure-eight case,live
+139,2,Richard Mille,RM 011 Felipe Massa,2007,chronograph,Flyback with big date,live
 140,2,Universal Genève,Compax Nina Rindt,1964,chronograph,Panda worn in the paddock,live
 141,2,Oris,Big Crown Pointer Date,1938,pilot-field,Date pointer and large crown,live
 142,2,Chanel,Première,1987,dress,Octagon like the bottle stopper,live
 143,2,Orient,Bambino,2012,dress,Domed affordable dress watch,live
-144,2,Urwerk,UR-103,2003,high-watchmaking,Wandering hour satellites,page
+144,2,Urwerk,UR-103,2003,high-watchmaking,Wandering hour satellites,live
 145,2,Rado,Captain Cook,1962,dive,"Turning anchor, inward-sloped ring",live
 146,2,Nomos,Orion,1992,dress,Domed,live
 147,2,George Daniels,Anniversary,2010,high-watchmaking,Co-axial anniversary wristwatch,live
@@ -50,7 +50,7 @@ id,batch,maker,model,year,type,why,status
 149,2,Laurent Ferrier,Galet Classic Tourbillon,2010,high-watchmaking,"Pebble case, hidden tourbillon",live
 150,2,De Bethune,DB28,2010,high-watchmaking,Floating lugs and moon sphere,live
 151,3,Greubel Forsey,Double Tourbillon 30°,2004,high-watchmaking,Inclined double tourbillon,live
-152,3,Harry Winston,Opus 3,2003,high-watchmaking,Six portholes by Vianney Halter,page
+152,3,Harry Winston,Opus 3,2003,high-watchmaking,Six portholes by Vianney Halter,live
 153,3,H. Moser & Cie,Endeavour Perpetual Calendar,2005,high-watchmaking,Simplest-looking perpetual,live
 154,3,Philippe Dufour,Duality,1996,high-watchmaking,Two balances and a differential,live
 155,3,Roger Smith,Series 2,2006,high-watchmaking,English hand-made co-axial,live
@@ -60,7 +60,7 @@ id,batch,maker,model,year,type,why,status
 159,3,Daniel Roth,Tourbillon C187,1989,high-watchmaking,Double ellipse case,live
 160,3,Gérald Genta,Gefica Safari,1984,luxury-sport,Bronze with compass,page
 161,3,Ikepod,Hemipode,1994,chronograph,Marc Newson pebble,page
-162,3,Ressence,Type 1,2012,high-watchmaking,Discs turn within discs,page
+162,3,Ressence,Type 1,2012,high-watchmaking,Discs turn within discs,live
 163,3,Jacob & Co.,Astronomia Tourbillon,2014,high-watchmaking,Four-arm orbiting display,page
 164,3,Franck Muller,Cintrée Curvex,1992,dress,Curved tonneau with Art Deco numerals,live
 165,3,Corum,Golden Bridge,1980,high-watchmaking,Baguette movement in clear case,live

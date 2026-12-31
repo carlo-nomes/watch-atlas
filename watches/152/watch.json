@@ -1,6 +1,5 @@
 {
  "id": 152,
- "status": "page",
  "slug": "harry-winston-opus-3",
  "brand": "Harry Winston",
  "model": "Opus 3",
@@ -36,35 +35,53 @@
   {
    "name": "Case",
    "text": "Square front of pink gold with four rounded corners. Beside each corner the outline steps outwards, so the middle of the left and right sides stands out.",
-   "at": null
+   "at": [
+    60,
+    95
+   ]
   },
   {
    "name": "Front plates",
    "of": "Case",
    "text": "Two flat plates, left and right, with fine upright brush lines. A thin polished edge runs around them.",
-   "at": null
+   "at": [
+    140,
+    186
+   ]
   },
   {
    "name": "Centre panel",
    "of": "Case",
    "text": "A smooth copper-brown panel between the plates, with a rounded top and bottom. It carries all lettering.",
-   "at": null
+   "at": [
+    100,
+    140
+   ]
   },
   {
    "name": "Ribs",
    "of": "Case",
    "text": "Three polished gold ribs side by side above the panel and three below. Each has a round outer end that reaches past the edge of the case, like a pillar.",
-   "at": null
+   "at": [
+    86,
+    90
+   ]
   },
   {
    "name": "Lugs",
    "text": "Four separate gold pieces, one at each corner of the strap. Each is a tall rounded block with a raised polished centre. They can swivel.",
-   "at": null
+   "at": [
+    72.9,
+    70
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A flat gear wheel with coarse teeth, lying level with the case. Only a small slice sticks out, at 3. It has one position for winding and three for setting.",
-   "at": null
+   "at": [
+    157.6,
+    140
+   ]
   },
   {
    "name": "Ring",
@@ -74,29 +91,44 @@
   {
    "name": "Glass",
    "text": "Each window has its own domed sapphire glass, which makes the number look larger. The numbers lie deep and can only be read from straight above.",
-   "at": null
+   "at": [
+    136,
+    128
+   ]
   },
   {
    "name": "Dial",
    "text": "None of the usual kind. The time and the date show as large numbers in six windows.",
-   "at": null
+   "at": [
+    145,
+    140
+   ]
   },
   {
    "name": "Windows",
    "of": "Dial",
    "text": "Six equal round windows in two rows of three. Each is about a fifth as wide as the case, with a thick polished gold rim, a dark inner line and a deep copper-coloured cone behind the glass.",
-   "at": null
+   "at": [
+    70,
+    109.6
+   ]
   },
   {
    "name": "Numbers",
    "of": "Dial",
    "text": "Thick, rounded and slightly playful, all upright. Some, such as the 0 in the photo, have a thin pale line inside.",
-   "at": null
+   "at": [
+    70,
+    122
+   ]
   },
   {
    "name": "Lettering",
    "text": "The name of the house follows the top curve of the panel in dark capitals. The name of the designer follows the bottom curve, in plainer capitals.",
-   "at": null
+   "at": [
+    100,
+    103.6
+   ]
   },
   {
    "name": "Minute track",
@@ -111,12 +143,18 @@
   {
    "name": "Hour hand",
    "text": "None. The hours are two large blue numbers on pale discs, in the upper left and the upper right window. In the photo they read 0 and 7.",
-   "at": null
+   "at": [
+    130,
+    122
+   ]
   },
   {
    "name": "Minute hand",
    "text": "None. The minutes are two large black numbers in the lower left and the lower right window. In the photo they read 1 and 6.",
-   "at": null
+   "at": [
+    70,
+    158
+   ]
   },
   {
    "name": "Seconds hand",
@@ -126,7 +164,10 @@
   {
    "name": "Date",
    "text": "Two large red numbers in the middle column, tens above and units below. In the photo they read 2 and 6.",
-   "at": null
+   "at": [
+    100,
+    122
+   ]
   },
   {
    "name": "Small dials",
@@ -136,12 +177,18 @@
   {
    "name": "Band",
    "text": "Black smooth leather with black stitching.",
-   "at": null
+   "at": [
+    100,
+    232
+   ]
   },
   {
    "name": "Join",
    "text": "The end of the strap is cut narrower, so that it fits between the lugs behind the gold ribs.",
-   "at": null
+   "at": [
+    88,
+    216
+   ]
   }
  ],
  "views": {
@@ -282,11 +329,14 @@
    "Sources disagree on the window with the countdown. The press text says the upper date window, Sotheby's and Phillips the upper left one.",
    "First deliveries: 2010 according to Sotheby's, Revolution and Quill & Pad, late 2011 according to SJX.",
    "SJX says that the final watch is larger and probably thicker than the one shown in 2003, so 13.7 mm may be too little.",
-   "Harry Winston is an American house. The watch is marked Swiss made, so Switzerland is given as the country."
+   "Harry Winston is an American house. The watch is marked Swiss made, so Switzerland is given as the country.",
+   "The heights in the side views are estimates, based on 13.7 mm in all and on angled photos.",
+   "The numbers lie deep below the glass. The drawing shows them as you see them from straight above, also in the turned views.",
+   "How the lugs are fixed below the case was seen only from behind."
   ],
-  "front": "Placeholder. The drawing is still to come.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "front": "Measured on the straight, sharp Phillips photo of number 16/25 and laid over it.",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
 }

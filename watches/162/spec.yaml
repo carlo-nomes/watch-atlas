@@ -1,0 +1,121 @@
+# Type 1 Slim Night Blue (Type 1N), titanium, 42 x 11 mm. 42 mm = 146 units.
+# Front measured on the maker's straight photo (3.25 pixels per unit). All discs stand as on that photo, at about ten past ten.
+watch: 162
+mm: 3.476
+colours: {steel: '#c4c4cc', light: '#d9d9df', bright: '#eeeef2', mid: '#a2a2ab', dark: '#74747d', plate: '#b4b3b9', dial: '#1f3b57', rim: '#1b3450', hour_ring: '#1a3049', disc: '#223f5e', seconds_ring: '#2b4a6e', line: '#122438', brush: '#26445f', print: '#f4f6f7', orange: '#e79a2c', leather: '#141d2b', leather_edge: '#0e1520', lining: '#1d2530', engraving: '#66656d', tab: '#77777d'}
+case:
+  from: &front "ressencewatches.com Type 1 Slim Night Blue, front photo (straight, 3.25 pixels per unit)"
+  kind: ends
+  fill: {top: steel, side: light, under: mid}
+  line: [ink, 1.8]
+  curved: false
+  sides: [[0.0, 73.2], [2.5, 73.18], [5.0, 73.11], [7.5, 73.02], [10.0, 72.82], [12.5, 72.41], [15.0, 71.9], [17.5, 71.39], [20.0, 70.8], [22.5, 70.13], [25.0, 69.39], [27.5, 68.55], [30.0, 67.61], [32.5, 66.59], [35.0, 65.45], [37.5, 64.21], [40.0, 62.9], [42.5, 61.51], [45.0, 60.04], [47.5, 58.51], [50.0, 56.96], [52.5, 55.38], [55.0, 53.71], [57.5, 51.89], [60.0, 49.91], [62.5, 47.85], [65.0, 45.78], [67.5, 43.66], [70.0, 41.22], [71.6, 38.4], [71.8, 35.4], [73.2, 32], [74.8, 26.6], [76.4, 20], [77.6, 13], [78.3, 6], [78.5, 0]]
+  top: [[0, 27], [78.5, 27]]
+  below: [[0, 6], [78.5, 6]]
+  slope: none
+  back: {r: 64, profile: [[-4, 0], [0, 1], [0, 2.4]], fill: plate}
+  facets: none
+  studs: none
+crowns: none
+band:
+  from: *front
+  kind: leather
+  joins: case-end
+  start: 68
+  gap: none
+  fill: {face: leather, edge: leather_edge, lining: lining}
+  line: [ink, 1.6]
+  thickness: 6
+  curve: [[68, 13], [76, 12.4], [84, 9.6], [92, 5], [102, -3.4], [112, -14.6], [124, -31], [142, -60]]
+  half: [[68, 35.6], [80, 35.8], [84.6, 34.8], [87, 35.8], [146, 35]]
+  grain: none
+  stitching: none
+dial:
+  from: *front
+  layers:
+  - {r: 70.6, fill: bright, line: [dark, .9]}
+  - {r: 67.4, fill: rim, line: [ink, .9]}
+  - {r: 57, fill: dial, line: [line, .8]}
+  patterns:
+  - {kind: rings, r: 56.6, first: 5, step: 5.2, colour: brush, line_width: .6, leave_out: [{centre: [-18.2, 12.2], r: 31.2}, {centre: [-3.2, -37], r: 17.2}, {centre: [33, 16.8], r: 17}]}
+track:
+  from: *front
+  circles: none
+  marks:
+  - {count: 60, first: 0, skip_every: 5, shape: bar, ends: round, from: 59.5, to: 64.2, width: 1.6, fill: print, line: none}
+  - {labels: [[0, "60"], [30, "05"], [60, "10"], [90, "15"], [120, "20"], [150, "25"], [180, "30"], [210, "35"], [240, "40"], [270, "45"], [300, "50"], [330, "55"]], shape: numeral, style: sans, at: 61.8, height: 5.8, width: 7.6, weight: normal, stroke: .2, facing: upright, fill: print}
+small_dials:
+  from: *front
+  list:
+  - shows: hours
+    centre: [-18.2, 12.2]
+    layers:
+    - {r: 31.2, fill: hour_ring, line: [line, .8]}
+    - {r: 21.9, fill: disc, line: [line, .8]}
+    - {r: 14, fill: disc, line: [brush, .5]}
+    - {r: 7, fill: disc, line: [brush, .5]}
+    marks:
+    - {labels: [[33.3, "1"], [63.3, "2"], [93.3, "3"], [123.3, "4"], [153.3, "5"], [183.3, "6"], [213.3, "7"], [243.3, "8"], [273.3, "9"], [303.3, "10"], [333.3, "11"]], shape: numeral, style: sans, at: 26.6, height: 6.2, width: 7.4, weight: normal, stroke: 0, facing: upright, fill: print}
+    hands:
+    - {angle: 306.2, shape: points, curved: false, points: [[-4, .9], [-3.4, 1.6], [-2, 1.7], [21, .6], [21.6, .2]], fill: print, line: none}
+    hub: none
+  - shows: seconds
+    centre: [-3.2, -37]
+    layers:
+    - {r: 17.2, fill: seconds_ring, line: [line, .7]}
+    - {r: 12.2, fill: disc, line: [line, .7]}
+    - {r: 6, fill: disc, line: [brush, .5]}
+    marks:
+    - {count: 12, first: 0, skip: [0], shape: bar, ends: round, from: 13.4, to: 16.7, width: 1.1, fill: print, line: none}
+    - {count: 1, first: 0, shape: bar, ends: round, from: 13.2, to: 16.5, width: 1.4, fill: orange, line: none}
+    hands:
+    - {angle: 270, shape: points, curved: false, points: [[-4.2, .8], [-3.4, 1.4], [-2, 1.5], [10.8, .6], [11.3, .2]], fill: print, line: none}
+    hub: none
+  - shows: day of the week
+    centre: [33, 16.8]
+    layers:
+    - {r: 17, fill: hour_ring, line: [line, .7]}
+    - {r: 11.9, fill: disc, line: [line, .7]}
+    - {r: 6, fill: disc, line: [brush, .5]}
+    marks: none
+    hands:
+    - {angle: 227, shape: points, curved: false, points: [[-4.2, .8], [-3.4, 1.4], [-2, 1.5], [10.8, .6], [11.3, .2]], fill: print, line: none}
+    hub: none
+hands:
+  from: *front
+  time: 10:09:30
+  seconds: none
+  order: [minute]
+  minute: {shape: points, curved: false, points: [[10.4, 1], [11.2, 1.8], [12.6, 1.9], [55.4, .7], [56.2, .3]], fill: print, line: none}
+  hub: none
+heights:
+  from: "ressencewatches.com flat photo (low view from the 6 o'clock end); the maker gives 11 mm in all = 38 units. The share of the glass is an estimate"
+  ring: none
+  dial: 28
+  glass: {r: 70.6, profile: [[0, 27], [-1.5, 29.6], [-6, 32.4], [-16, 35], [-34, 37.2], [-56, 38.2]]}
+custom:
+- {after: small_dials, z: dial, from: *front, svg: '<g fill="none" stroke-linecap="round"><path d="M134.31 141.86A15 15 0 0 1 144.15 146.76M145.58 148.63A15 15 0 0 1 147.85 158.89M147.18 161.68A15 15 0 0 1 140.50 169.79M138.62 170.71A15 15 0 0 1 127.87 170.90M125.96 170.04A15 15 0 0 1 119.00 162.18" stroke="#f4f6f7" stroke-width="1.8"/><path d="M118.28 159.66A15 15 0 0 1 119.76 149.76M121.68 146.96A15 15 0 0 1 130.91 141.95" stroke="#e79a2c" stroke-width="2.6"/><path d="M118.28 159.66A15 15 0 0 1 119.76 149.76M121.68 146.96A15 15 0 0 1 130.91 141.95" stroke="#1c3450" stroke-width="1.2"/></g><rect x="77.6" y="122.3" width="10.2" height="5.8" rx="2.9" fill="none" stroke="#b9c0c9" stroke-width=".9"/>'}
+- {after: band, z: band, from: *front, svg: '<path d="M62.6 54.4L73.6 55.0M62.6 225.6L73.6 225.0M137.4 54.4L126.4 55.0M137.4 225.6L126.4 225.0" fill="none" stroke="#0d1420" stroke-width="3.6" stroke-linecap="round"/><path d="M62.6 54.4L73.6 55.0M62.6 225.6L73.6 225.0M137.4 54.4L126.4 55.0M137.4 225.6L126.4 225.0" fill="none" stroke="#33438a" stroke-width="2.4" stroke-dasharray="2.2 .9"/>'}
+back:
+  from: "ressencewatches.com caseback photo (tilted, strap closed), sizes made round again"
+  strap: {fold: 14, stitching: none}
+  items:
+  - {kind: shape, r: 66, fill: steel, line: [dark, 1]}
+  - {kind: shape, r: 61.4, fill: plate, line: [dark, .9]}
+  - {kind: shape, points: [[-13.4, -64.6], [13.4, -64.6], [14.6, -63.4], [14.6, -58], [-14.6, -58], [-14.6, -63.4]], fill: tab, line: [ink, .8]}
+  - {kind: text, text: AUTOMATIC, x: 0, y: -61.2, height: 2.8, width: 23, turn: 180, style: sans, weight: normal, fill: ink}
+  - {kind: shape, points: [[-58.7, 10.3], [-59.4, 5.2], [-59.6, -0.0], [-59.4, -5.2], [-58.7, -10.3], [-57.6, -15.4], [-56.0, -20.4], [-54.0, -25.2], [-51.6, -29.8], [-48.8, -34.2], [-45.7, -38.3], [-42.1, -42.1], [-38.3, -45.7], [-34.2, -48.8], [-29.8, -51.6], [-25.2, -54.0], [-20.4, -56.0], [-15.4, -57.6], [-10.3, -58.7], [-5.2, -59.4], [0.0, -59.6], [5.2, -59.4], [10.3, -58.7], [15.4, -57.6], [20.4, -56.0], [25.2, -54.0], [29.8, -51.6], [34.2, -48.8], [38.3, -45.7], [42.1, -42.1], [45.7, -38.3], [48.8, -34.2], [51.6, -29.8], [54.0, -25.2], [56.0, -20.4], [57.6, -15.4], [58.7, -10.3], [59.4, -5.2], [59.6, -0.0], [59.4, 5.2], [58.7, 10.3], [47.7, 10.1], [48.5, 5.1], [48.8, -0.0], [48.5, -5.1], [47.7, -10.1], [46.4, -15.1], [44.6, -19.8], [42.3, -24.4], [39.5, -28.7], [36.3, -32.7], [32.7, -36.3], [28.7, -39.5], [24.4, -42.3], [19.8, -44.6], [15.1, -46.4], [10.1, -47.7], [5.1, -48.5], [0.0, -48.8], [-5.1, -48.5], [-10.1, -47.7], [-15.1, -46.4], [-19.8, -44.6], [-24.4, -42.3], [-28.7, -39.5], [-32.7, -36.3], [-36.3, -32.7], [-39.5, -28.7], [-42.3, -24.4], [-44.6, -19.8], [-46.4, -15.1], [-47.7, -10.1], [-48.5, -5.1], [-48.8, -0.0], [-48.5, 5.1], [-47.7, 10.1]], fill: steel, line: [ink, 1.1]}
+  - {kind: shape, centre: [0, -22.4], width: 18, height: 11, corner: 5.5, fill: none, line: [engraving, 1]}
+  - {kind: bar, x: 0, y: -9.2, width: 65, height: 4.6, fill: engraving}
+  - {kind: bar, x: 0, y: 20, width: 34, height: 3.6, fill: engraving}
+  - {kind: around, text: SET DAY, r: 46.4, a0: 227, a1: 207, height: 3.4, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: SET TIME, r: 47.4, a0: 191, a1: 169, height: 3.4, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: WINDING, r: 46.4, a0: 153, a1: 132, height: 3.4, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: around, text: "TURN SLOWLY WHEN SETTING AND WINDING | MADE IN SWITZERLAND", r: 58, a0: 239, a1: 121, height: 2.6, style: sans, weight: normal, facing: in, fill: engraving}
+  - {kind: line, through: [[-21.2, 47.5], [-24.4, 45.9], [-27.6, 44.1], [-30.6, 42.1], [-33.4, 39.8], [-36.1, 37.4], [-38.6, 34.8], [-41.0, 32.0], [-43.1, 29.1]], colour: engraving, width: .9}
+  - {kind: line, through: [[20.7, 47.7], [16.8, 49.2], [12.7, 50.4], [8.5, 51.3], [4.3, 51.8], [0.0, 52.0], [-4.3, 51.8], [-8.5, 51.3], [-12.7, 50.4], [-16.8, 49.2], [-20.7, 47.7]], colour: engraving, width: .9}
+  - {kind: line, through: [[21.2, 47.5], [24.4, 45.9], [27.6, 44.1], [30.6, 42.1], [33.4, 39.8], [36.1, 37.4], [38.6, 34.8], [41.0, 32.0], [43.1, 29.1]], colour: engraving, width: .9}
+  - {kind: line, through: [[-45, 26], [-38.4, 28.4]], colour: engraving, width: .9}
+  - {kind: line, through: [[45, 26], [38.4, 28.4]], colour: engraving, width: .9}
+  - {kind: line, through: [[-20.7, 47.7], [-13.8, 46.2]], colour: engraving, width: .9}
+  - {kind: line, through: [[20.7, 47.7], [13.8, 46.2]], colour: engraving, width: .9}

@@ -1,6 +1,5 @@
 {
  "id": 138,
- "status": "page",
  "slug": "mb-f-hm1",
  "brand": "MB&F",
  "model": "HM1",
@@ -36,93 +35,144 @@
   {
    "name": "Case",
    "text": "Rose gold, two circles that run into each other side by side. It is 64 mm wide, 41 mm tall and 14 mm thick, with brushed sides.",
-   "at": null
+   "at": [
+    30.5,
+    128
+   ]
   },
   {
    "name": "Lugs",
-   "text": "Four separate short rose gold lugs, two at the top and two at the bottom, near the centre of the watch and not at its ends. Each ends in a round eye with a screw from the side. From the front mainly the two lower ones show.",
-   "at": null
+   "text": "Four separate short rose gold lugs, two at the top and two at the bottom, near the centre of the watch and not at its ends. Each ends in a round eye with a screw from the side.",
+   "at": [
+    67.5,
+    190.5
+   ]
   },
   {
    "name": "Crown and buttons",
    "text": "A ribbed rose gold crown at the far right, in the middle of the height. From the front only a thin strip shows beside the frame. It sits low, towards the back.",
-   "at": null
+   "at": [
+    173.6,
+    140
+   ]
   },
   {
    "name": "Ring",
    "text": "A flat brushed rose gold rim of even width around the whole figure eight. In the middle of the top and the bottom it dips inwards to a sharp V.",
-   "at": null
+   "at": [
+    127,
+    98.6
+   ]
   },
   {
    "name": "Glass",
    "text": "One clear glass in the shape of the figure eight. A thin bright gold edge separates it from the frame.",
-   "at": null
+   "at": [
+    38,
+    150
+   ]
   },
   {
    "name": "Dial",
    "text": "Two round dark grey dials of the same size, side by side: the hours on the left and the minutes on the right.",
-   "at": null
+   "at": [
+    52,
+    157
+   ]
   },
   {
    "name": "Clear bridges",
    "of": "Dial",
    "text": "A narrow, almost invisible sapphire bar crosses each dial from top to bottom. Each is held by a rose gold screw at the top and at the bottom, four screws in all.",
-   "at": null
+   "at": [
+    68.4,
+    108.4
+   ]
   },
   {
    "name": "Dial plate",
    "of": "Dial",
    "text": "A silver-coloured brushed plate fills the space around the two dials. It shows most at the top and bottom of the middle and at the outer left and right.",
-   "at": null
+   "at": [
+    100,
+    117
+   ]
   },
   {
    "name": "Tourbillon",
    "of": "Dial",
    "text": "A round steel-coloured cage, about half as wide as one dial, in the exact middle of the watch. It overlaps both dials. A fan-shaped steel bridge with two screws holds it from above, and there is a red jewel in its centre.",
-   "at": null
+   "at": [
+    100,
+    148
+   ]
   },
   {
    "name": "Hour dial",
    "of": "Dial",
    "text": "The left circle, with a dark grey ring for the hour numerals.",
-   "at": null
+   "at": [
+    47,
+    142
+   ]
   },
   {
    "name": "Hour dial centre",
    "of": "Dial",
-   "text": "A silver disc in the middle of the hour dial with a ring of short black lines and, in black, the letters of the maker.",
-   "at": null
+   "text": "A silver disc in the middle of the hour dial with a ring of short black lines. On the watch the letters of the maker stand here in black. In the drawing a plain bar takes their place.",
+   "at": [
+    73,
+    134
+   ]
   },
   {
    "name": "Minute dial",
    "of": "Dial",
-   "text": "The right circle, the same size: a dark grey ring with pale upright numerals 05, 10 and so on to 60. The tourbillon covers the 45.",
-   "at": null
+   "text": "The right circle, the same size: a dark grey ring with pale numerals 05, 10 and so on to 60. They lean with the circle, and the lower ones are turned round so that you can read them. The tourbillon covers the 45.",
+   "at": [
+    152,
+    152
+   ]
   },
   {
    "name": "Lettering",
-   "text": "A dark curved plate under the tourbillon with two lines of small pale text: HOROLOGICAL MACHINE No1.",
-   "at": null
+   "text": "A dark curved plate under the tourbillon with two lines of small pale text. They hold the name of the watch, so in the drawing they are two plain bars.",
+   "at": [
+    100,
+    156.3
+   ]
   },
   {
    "name": "Minute track",
    "text": "On the right dial: a ring of short pale lines inside the numerals.",
-   "at": null
+   "at": [
+    131.6,
+    157.4
+   ]
   },
   {
    "name": "Hour markers",
-   "text": "On the left dial: pale, upright, slightly old-fashioned numerals 1 to 12 and a short pale line at each hour. The tourbillon covers the 3.",
-   "at": null
+   "text": "On the left dial: pale, slightly old-fashioned numerals 1 to 12 that lean with the circle, and short pale lines at each hour. The tourbillon covers the 3.",
+   "at": [
+    68.4,
+    161
+   ]
   },
   {
    "name": "Hour hand",
    "text": "A short, open rose gold hand with an arrow head. It just reaches the inner edge of the hour numerals.",
-   "at": null
+   "at": [
+    59,
+    134
+   ]
   },
   {
    "name": "Minute hand",
    "text": "The same shape and colour on the right dial, reaching the inner edge of the minute numerals. The small gauge hand sits on the same centre.",
-   "at": null
+   "at": [
+    141,
+    133
+   ]
   },
   {
    "name": "Seconds hand",
@@ -137,27 +187,39 @@
   {
    "name": "Small dials",
    "text": "Two equal round dials make up the whole watch, one for the hours and one for the minutes. The power gauge sits in the middle of the minute dial.",
-   "at": null
+   "at": [
+    112.5,
+    157
+   ]
   },
   {
    "name": "Power gauge",
    "of": "Small dials",
    "text": "A silver disc in the middle of the minute dial with a scale marked in hours, among them 50, 125 and 175, and two curved words in black below: POWER RESERVE.",
-   "at": null
+   "at": [
+    131.6,
+    149
+   ]
   },
   {
    "name": "Band",
    "text": "Tan alligator leather with large square scales and grey stitching along both edges. It is a bit less than half as wide as the case.",
-   "at": null
+   "at": [
+    100,
+    215
+   ]
   },
   {
    "name": "Join",
    "text": "The strap joins the case in the middle of its long side.",
-   "at": null
+   "at": [
+    88,
+    183
+   ]
   }
  ],
  "views": {
-  "back": "The same figure eight in rose gold, with a glass over the whole movement. Under the left half sits a gold winding rotor: an open wheel with curved blades and a silver hub with three screws. The tourbillon shows in the middle. The right half has striped silver plates with the names of the makers. A gold tab at the far right carries a screw and the number 34. Four screws sit around the rim. The words read upright when the watch is turned over from top to bottom, so in this view the crown is on the right.",
+  "back": "The same figure eight in rose gold, with a glass over the whole movement. The crown is on the left. Under the right half sits a gold winding rotor: an open wheel with four slim curved arms and a silver hub with three screws. The tourbillon shows in the middle. The left half has striped silver plates, on which the names of the makers are plain bars here. A gold tab at the far left carries a screw and the number 34. Four screws sit around the rim. The words stand upside down, because on this watch they are meant to be read after turning it over from top to bottom.",
   "side": "About 14 mm thick. A flat front frame, a thin step below it, and a tall brushed wall that curves in towards the back. Short round studs and screws sit in the wall. The lugs are separate pieces that curve downwards and end in a round eye with a six-sided screw. The crown is ribbed and sits low.",
   "basis": {
    "back": "photo",
@@ -278,16 +340,19 @@
   }
  ],
  "review": {
-  "front": "Placeholder. The drawing is still to come.",
-  "views": "Back from a nearly straight photo of the drawn watch at Phillips. Side from two angled maker photos of the rose gold watch on Master Horologer.",
+  "front": "Measured on the photo from above at Phillips and laid over it.",
+  "views": "Back after the nearly straight Phillips photo, turned half round so that 12 is at the top. Side after two angled maker photos of the rose gold watch on Master Horologer.",
   "facts": "Size, number, material and price from Phillips. Thickness, movement and materials from MB&F, Master Horologer and Antiquorum. People from Gear Patrol and SJX Watches.",
-  "by": "facts checked by a second reader",
-  "date": "2026-12-27",
+  "by": "facts checked, drawing checked and corrected by a second reader",
+  "date": "2026-12-31",
   "open": [
    "No straight photo of the side was found.",
    "Phillips says 25 were made in this form. One wiki gives 100 for all versions together. The wiki and Antiquorum give 2006 as the year, MB&F itself says 2007.",
    "Antiquorum calls it water-resistant, but no source gives a depth.",
-   "The strap in the photo is tan. Maker photos show the rose gold watch on a black strap too."
+   "The strap in the photo is tan. Maker photos show the rose gold watch on a black strap too.",
+   "The heights in the side views are estimates: the total of 14 mm is known, but no straight photo of the side was found.",
+   "The front photo was taken a little from above. The lugs at the top are hidden there and are drawn like those at the bottom.",
+   "The tourbillon and the movement on the back are drawn with a few large shapes. The real wheels are much finer."
   ],
   "page": "Note, price, reference link, story and parts compared with this watch's facts and sources, 2026-12-29."
  }
