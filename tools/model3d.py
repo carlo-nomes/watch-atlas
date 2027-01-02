@@ -231,6 +231,7 @@ def build(n):
         L_=[(f_[0][2],np.linalg.norm(newell(f_))) for G_,_,_ in p.g for f_ in G_ if newell(f_)[2]<-.999*np.linalg.norm(newell(f_))] if not getattr(p,'rec',None) else [];floor.append(min(L_) if L_ else None)
     later=[];marks=[]
     big=lambda p:sum(np.linalg.norm(newell(f_))/2 for G_,_,_ in p.g for f_ in G_ if newell(f_)[2]<-.95*np.linalg.norm(newell(f_)))>100
+    big_wall=lambda p:(lambda Q:len(Q)>0 and np.ptp(Q,0)[:2].min()>60 and abs(Q.mean(0)[:2]).max()<15)(np.array([q for G_,_,_ in p.g for f_ in G_ for q in f_],float))      # a ring or case middle around the dial
     hull=[t for p in parts if getattr(p,'rec',('solid',))[0]=='solid' and not p.views and big(p) for G_,_,_ in p.g for f_ in untwist(G_) for t in triangles(f_)]
     def shorten(p):
         """a crown or button that is thicker than the case begins at the side of the case, or its inner end would show on the back. Returns a function that moves a point out to there"""
@@ -254,6 +255,12 @@ def build(n):
             if floor[i] and any(q and j!=i and abs(q[0]-floor[i][0])<.03 and q[1]<floor[i][1] for j,q in enumerate(floor)) and low>floor[i][0]-.01:open_=True      # two floors at one height: the larger one gives way
             Q=np.array([q for G_,_,_ in p.g for f_ in G_ for q in f_],float)
             if p.views and not glass and len(Q) and np.ptp(Q,0).max()<6 and abs(Q[:,0]).min()>20:marks.append((name,p,1 if Q[0,0]>0 else -1));continue      # a hole in the side of the case
+            if open_ and not glass and not p.views and big_wall(p):                 # its edge may stick out over what lies under it: closed from below, or you look into the hollow watch there
+                C=sorted({(round(q[0],3),round(q[1],3)) for G_,_,_ in p.g for f_ in G_ for q in f_ if q[2]<low+.01},key=lambda q:math.atan2(q[1],q[0]));fill=next((hexa(c_) for _,c_,_ in p.g if c_!='none'),None)
+                A_=[math.atan2(y,x) for x,y in C]
+                if max((b-a)%(2*math.pi) for a,b in zip(A_,A_[1:]+A_[:1]))>1:C=[]                 # its lowest level is not a full turn: a case with curved ends, which has its own underside
+                for a,b in zip(C,C[1:]+C[:1]):
+                    for t in([(*a,low+.5),(*b,low+.5),(b[0]*.9,b[1]*.9,low+.5)],[(*a,low+.5),(b[0]*.9,b[1]*.9,low+.5),(a[0]*.9,a[1]*.9,low+.5)]):add(name,fill,[t if newell(t)[2]<0 else t[::-1]])
             for faces,fill,_ in p.g:
                 if open_:faces=[[(x,y,z+.5 if z<low+.01 else z) for x,y,z in f_] for f_ in faces]
                 if fill=='none':continue
