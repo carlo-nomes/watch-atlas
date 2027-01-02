@@ -17,7 +17,7 @@ let W = [], G = [], V = {}, ANAT = { chapters: [], terms: {} }, byId = {}, bySlu
 const BUNDLE = !!window.ATLAS_PACKED, fronts = {}, bundles = {};
 // every file is asked for once; a request that failed is forgotten, so that a second try really tries again
 const once = (cache, key, url, as) => (cache[key] ||= fetch(url).then((r) => { if (!r.ok) throw new Error(`${r.status} ${url}`); return r[as](); }).catch((e) => { delete cache[key]; throw e; }));
-const details = {}, turns = {};
+const details = {}, turns = {}, solids = {};
 const bundle = (w) => once(bundles, w.id, `b/${w.id}.json`, 'json');
 const front = (w) => (BUNDLE ? fronts[w.id] : `img/${w.slug}/front.svg`);
 const detail = (w) => (BUNDLE ? bundle(w).then((b) => b.w) : once(details, w.id, `data/w/${w.slug}.json`, 'json'));
@@ -130,6 +130,52 @@ function turner(stage, box, w, onView) {
   show('front');
   return { show, load };
 }
+// The same stage for a watch that has a 3D file: it turns in every direction. It starts with the front drawing too, and a browser that
+// cannot show the 3D file gets the normal turning drawing. Both give back the same two functions.
+const solid = (w) => (solids[w.id] ||= fetch(`img/${w.slug}/model.glb`).then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); }).catch((e) => { delete solids[w.id]; throw e; }));
+const LOOK = { front: [0, 0], back: [180, 0], left: [-90, 0], right: [90, 0], top: [0, -90], bottom: [0, 90] };
+let live = null;
+function turner3d(stage, box, w, onView) {
+  const range = $('input', box), hint = $('.hint', stage), off = new AbortController(), on = (el, type, fn) => el.addEventListener(type, fn, { signal: off.signal });
+  let at = [0, 0], view = 'front', drawn = null, busy = false, plan = null, run = 0, from = null;
+  const words = () => { const [y, p] = at, side = Math.round(Math.abs(y) > 90 ? 180 - Math.abs(y) : Math.abs(y)); return VIEW_NAME[view] || [Math.abs(y) > 90 ? 'Back' : 'Front', side && `turned ${side}° to the ${y > 0 ? 'right' : 'left'}`, Math.round(p) && `tilted ${Math.round(Math.abs(p))}° ${p < 0 ? 'down' : 'up'}`].filter(Boolean).join(', '); };
+  const label = () => { range.value = Math.max(-90, Math.min(90, at[0])); range.setAttribute('aria-valuetext', words()); $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view))); drawn?.canvas.setAttribute('aria-label', `Simplified 3D drawing of the ${name(w)}. ${words()}`); };
+  const put = (y, p) => { at = [((y + 540) % 360) - 180 || 0, Math.max(-90, Math.min(90, p))]; drawn?.draw(...at); };
+  const stop = () => { cancelAnimationFrame(run); run = 0; };
+  const used = () => { if (drawn) hint.remove(); else { hint.dataset.wait = 1; hint.textContent = 'Loading this view…'; load(); } };
+  const show = (k, user) => {
+    const [y, p] = LOOK[k], a = at, turn = ((y - a[0] + 540) % 360) - 180, t0 = performance.now(); stop(); view = k;
+    if (!drawn || matchMedia('(prefers-reduced-motion: reduce)').matches) put(y, p);
+    else { const step = (t) => { const q = Math.max(0, Math.min(1, (t - t0) / 420)), e = q * q * (3 - 2 * q); put(a[0] + turn * e, a[1] + (p - a[1]) * e); run = q < 1 ? requestAnimationFrame(step) : 0; }; run = requestAnimationFrame(step); }
+    const now = at; at = [y, p]; label(); at = now; if (user) used(); onView(k);
+  };
+  const free = (y, p) => { stop(); view = ''; put(y, p); label(); used(); onView(''); };
+  const load = async () => {
+    if (drawn || busy || plan) return;
+    busy = true;
+    try {
+      const [{ open3d }, file] = await Promise.all([import('./three-d.js'), solid(w)]), o = await open3d(file);
+      if (!stage.isConnected) { o.free(); return; }
+      o.canvas.setAttribute('role', 'img'); drawn = o; $('.fr img', stage).replaceWith(o.canvas); o.draw(...at); label(); live = o;
+      o.canvas.addEventListener('gone', () => stage.isConnected && instead()); if (hint.dataset.wait) hint.remove();
+    } catch (e) { if (stage.isConnected) instead(); }
+    busy = false;
+  };
+  function instead() {
+    off.abort(); stop(); const k = LOOK[view] ? view : 'front';
+    if (drawn) { const im = new Image(); im.src = front(w); im.draggable = false; im.alt = ''; drawn.canvas.replaceWith(im); }
+    Object.assign(range, { min: 0, max: 12, value: 6 }); plan = turner(stage, box, w, onView); if (k !== 'front') plan.show(k, true); plan.load();
+  }
+  Object.assign(range, { min: -90, max: 90, value: 0 });
+  on(range, 'input', () => { view = +range.value === 0 ? 'front' : ''; const v = view; free(+range.value, 0); view = v; label(); });
+  $$('[data-view]', box).forEach((b) => on(b, 'click', () => show(b.dataset.view, true)));
+  on(stage, 'pointerdown', (e) => { if (e.button) return; from = [e.clientX, e.clientY, ...at]; stage.setPointerCapture(e.pointerId); stage.classList.add('drag'); });
+  on(stage, 'pointermove', (e) => { if (!from) return; const x = e.clientX - from[0], y = e.clientY - from[1]; if (view && Math.hypot(x, y) < 5) return; free(from[2] - (Math.abs(from[3]) > 89 ? 0 : x * 0.5), from[3] - y * 0.5); });
+  const end = () => { from = null; stage.classList.remove('drag'); };
+  on(stage, 'pointerup', end); on(stage, 'pointercancel', end);
+  label();
+  return { show: (k, user) => (plan ? plan.show(k, user) : show(k, user)), load: () => (plan ? plan.load() : load()) };
+}
 const CONTROLS = `<input type="range" min="0" max="12" step="1" value="6" aria-label="Turn the watch from its left side to its right side"><div class="scale" aria-hidden="true"><span>Left side</span><span>Front</span><span>Right side</span></div><div class="views" role="group" aria-label="View">${['front', 'back', 'top', 'bottom'].map((k) => `<button data-view="${k}" aria-pressed="false">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>`;
 
 // ---------- watch page ----------
@@ -147,7 +193,7 @@ function price(w) {
   <details><summary>Checked in ${MONTH[m - 1]} ${y}</summary><p>${esc(sentence(p.covers))}${p.estimate ? ' This is an estimate.' : ''} ${p.link ? out(p.link, 'Read more') : p.state === 'none' ? '' : out(`https://www.chrono24.com/search/index.htm?dosearch=true&query=${encodeURIComponent(name(w))}`, 'See live prices')}</p></details></div>`;
 }
 // fetch a watch before it is opened: its text and front drawing, and with all also the large file that lets it turn
-const ahead = (w, all) => { if (!w) return; detail(w).catch(() => {}); if (!BUNDLE) new Image().src = front(w); if (all && !w.ph && !navigator.connection?.saveData) turnSvg(w).catch(() => {}); };
+const ahead = (w, all) => { if (!w) return; detail(w).catch(() => {}); if (!BUNDLE) new Image().src = front(w); if (all && !w.ph && !navigator.connection?.saveData) (w.d3 ? solid(w) : turnSvg(w)).catch(() => {}); };
 // for screen readers, and only when it takes a while
 let said = '';
 const say = (t) => { if (t && t === said) t += '\u00A0'; if (t) said = t; $('#busy').textContent = t; };
@@ -155,6 +201,7 @@ const say = (t) => { if (t && t === said) t += '\u00A0'; if (t) said = t; $('#bu
 function watch(slug) {
   const idx = bySlug[slug];
   if (!idx) return missing();
+  live?.free(); live = null;
   // the row of watches you came from (a search, a group, the candidates), else the Top 100 order
   const seq = state.seq && state.seq.includes(idx.id) ? state.seq : [...W].sort(sorters.rank).map((x) => x.id);
   const at = seq.indexOf(idx.id), prev = byId[seq[at - 1]], next = byId[seq[at + 1]];
@@ -169,7 +216,7 @@ function watch(slug) {
   <div class="info" aria-busy="true"><section class="prose"><h2>What makes it special</h2><div class="bars" aria-hidden="true"></div></section></div></article>`;
   document.title = `${name(idx)} · Watch Atlas`;
   fit($('.wh h1'));
-  const page = $('.wpage'), turn = idx.ph ? null : turner($('#stage'), $('#ctl'), idx, () => state.quiet?.());
+  const page = $('.wpage'), turn = idx.ph ? null : (idx.d3 ? turner3d : turner)($('#stage'), $('#ctl'), idx, () => state.quiet?.());
   if (idx.credit) photo(idx).then((u) => { const im = new Image(); im.src = u; return im.decode().then(() => { const hd = $('.wh', page); hd.style.setProperty('--ph', `url("${u}")`); hd.classList.add('hasph'); }); }).catch(() => {});
   // somebody who steps quickly through the watches does not need the large file of each one
   if (turn) setTimeout(() => page.isConnected && turn.load(), turns[idx.id] ? 0 : 120);

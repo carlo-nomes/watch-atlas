@@ -124,7 +124,7 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 .poster.ph .stage { cursor: default; }
 .stage .fr { position: absolute; left: 50%; top: 0; height: 100%; aspect-ratio: 200 / 248; transform: translateX(-50%); }
 .stage .fr > img { pointer-events: none; }
-.stage svg, .stage .fr > img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.stage svg, .stage .fr > img, .stage .fr > canvas { width: 100%; height: 100%; display: block; object-fit: cover; }
 .stage svg { overflow: visible; }
 .stage svg .v { display: none; }
 .stage svg .v.on { display: inline; }

@@ -7,12 +7,12 @@ Turn each watch, see its back and sides, tap its parts, narrow down by what you 
 
 | Folder | What it holds |
 | --- | --- |
-| `watches/NNN/` | One watch: `watch.json` (all facts), `front.svg`, `back.svg`, `model.py` (3D model), `photo.jpg` (free licence only), and the generated `sheet.svg` and `turn.svg` |
+| `watches/NNN/` | One watch: `watch.json` (all facts), `front.svg`, `back.svg`, `model.py` (3D model), `photo.jpg` (free licence only), and the generated `sheet.svg` and `turn.svg`. Five watches also have a generated `model.glb`, a 3D file |
 | `watches/kit.py` | The drawing kit that turns a model into side, top, bottom and angled views |
 | `groups/` | Lists and collections, one small file each |
 | `vocab.json` | The fixed words for traits, features and collections |
 | `site/` | Page, style and script sources, plus the anatomy drawings and `anatomy.json` (the part names and where they sit on each drawing) |
-| `tools/` | `build.py`, `check.py`, `turn.py`, `hotspots.py`, `new_watch.py`, `publish_gate.py`, the drawing rules and the briefs |
+| `tools/` | `build.py`, `check.py`, `turn.py`, `model3d.py`, `hotspots.py`, `new_watch.py`, `publish_gate.py`, the drawing rules and the briefs |
 | `docs/` | The built site. This folder goes live |
 
 The number in `watches/NNN` is fixed for life and is not the rank. Ranks live in `groups/top-100.json`.
@@ -23,6 +23,7 @@ The number in `watches/NNN` is fixed for life and is not the rank. Ranks live in
 pip install -r requirements.txt
 python tools/check.py          # quality gate, all watches
 python tools/turn.py 29 30     # turn views for these watches (all: python tools/turn.py all)
+python tools/model3d.py 1 4    # 3D files for these watches; look at every side before you commit one
 python tools/build.py          # writes docs/
 python -m http.server -d docs  # look at it on http://localhost:8000
 ```

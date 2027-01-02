@@ -12,7 +12,7 @@ def prefix(svg,p):
 INTERNAL=re.compile(r"third person|second read|\btagg?e?d?\b|has no word|the page (now|does not)|this page showed|was not checked|coordinat|drawer|overlay|vocab",re.I)
 def public(w):
     """what a visitor gets: no work notes, no status. Of the review only the points that say something about the watch itself"""
-    p={k:v for k,v in w.items() if k not in('review','status','refs','brands','placeholder')};p['uncertain']=[t for t in w.get('review',{}).get('open') or [] if not INTERNAL.search(t)]
+    p={k:v for k,v in w.items() if k not in('review','status','refs','brands','placeholder','d3')};p['uncertain']=[t for t in w.get('review',{}).get('open') or [] if not INTERNAL.search(t)]
     return p
 def main():
     clean(OUT);os.makedirs(f'{OUT}/data/w');open(f'{OUT}/.nojekyll','w').write('')
@@ -28,6 +28,8 @@ def main():
         else:shutil.copy(f'{src}/front.svg',dst)
         w['turn']=not w['placeholder'] and os.path.exists(f'{src}/turn.svg')
         if w['turn']:open(f'{dst}/turn.svg','w').write(prefix(open(f'{src}/turn.svg').read(),f'w{w["id"]}_'))
+        w['d3']=not w['placeholder'] and '--pack' not in sys.argv and os.path.exists(f'{src}/model.glb')     # a 3D file, made by tools/model3d.py
+        if w['d3']:shutil.copy(f'{src}/model.glb',dst)
         if w.get('photo'):shutil.copy(f'{src}/{w["photo"]["file"]}',f'{dst}/photo.jpg')
         W.append(w)
     by={w['id']:w for w in W};G=[]
@@ -71,7 +73,7 @@ def main():
     for w in W:
         t=w.get('traits') or {}
         hay=' '.join([w['brand'],w['model'],str(w['year']),V['type'][w['type']],w['tagline'],w['summary'],w['note'],w.get('version','')]+[str(x) for x in w['facts'].values()]+[p['name']+' '+p['text'] for p in w['parts']]+[lab(k,t.get(k)) for k in('case_shape','dial_colour','ring','markers','hands','band','movement')]+[V['features'].get(x,'') for x in t.get('features',[])]+[t.get('country','')]+w.get('identify',[]))
-        idx.append(dict(id=w['id'],slug=w['slug'],brand=w['brand'],model=w['model'],year=w['year'],y=yr(w),type=w['type'],tagline=w['tagline'],real=[w['real']['label'],w['sources'][w['real']['source']-1]['url'],*([1] if w['real'].get('probably') else [])],rank=rank.get(w['id']),**({'ph':1} if w['placeholder'] else {}),traits=t,look=[l['id'] for l in w.get('lookalikes',[])],credit=[w['photo']['by'],w['photo']['licence'],w['photo']['url']] if w.get('photo') else None,hay=hay.lower()))
+        idx.append(dict(id=w['id'],slug=w['slug'],brand=w['brand'],model=w['model'],year=w['year'],y=yr(w),type=w['type'],tagline=w['tagline'],real=[w['real']['label'],w['sources'][w['real']['source']-1]['url'],*([1] if w['real'].get('probably') else [])],rank=rank.get(w['id']),**({'ph':1} if w['placeholder'] else {}),**({'d3':1} if w['d3'] else {}),traits=t,look=[l['id'] for l in w.get('lookalikes',[])],credit=[w['photo']['by'],w['photo']['licence'],w['photo']['url']] if w.get('photo') else None,hay=hay.lower()))
         json.dump(public(w),open(f'{OUT}/data/w/{w["slug"]}.json','w'),ensure_ascii=False)
     open(f'{OUT}/data/watches.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in idx)+'\n]')
     open(f'{OUT}/data/groups.json','w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in G)+'\n]')

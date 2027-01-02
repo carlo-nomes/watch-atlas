@@ -20,6 +20,10 @@ def check(n):
         from turn import stamp
         m=re.search(r'data-src="(\w+)"',open(f'{d}/turn.svg').read(3000))
         if m and m[1]!=stamp(d):E.append(f'turn.svg is out of date: run python3 tools/turn.py {n}')
+    if os.path.exists(f'{d}/model.glb'):                               # the same for the 3D file
+        from turn import stamp
+        m=re.search(rb'"src":"(\w+)"',open(f'{d}/model.glb','rb').read(60000))
+        if not m or m[1].decode()!=stamp(d):E.append(f'model.glb is out of date: run python3 tools/model3d.py {n}, and look at every side')
     if w.get('type') not in V['type']:E.append('type not in vocab')
     t=w.get('traits') or {}
     for k in ONE:
