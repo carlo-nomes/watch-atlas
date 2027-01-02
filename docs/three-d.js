@@ -2,8 +2,8 @@
 // without perspective, so that the front lies exactly over front.svg. Loaded only for a watch that has such a file.
 const Q = 128, BOX = [200, 248], NORTH = new Float32Array([-0.4, 0.55, 0.75]);
 const VS = `#version 300 es
-layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec2 t;uniform mat3 R;uniform vec2 f;uniform float lift;out vec3 N;out vec2 T;
-void main(){vec3 q=R*(p/${Q}.);N=R*n;T=t;gl_Position=vec4(q.xy*f,-(q.z+lift)/300.,1.);}`;
+layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec2 t;uniform mat3 R;uniform vec2 f,o;uniform float lift;out vec3 N;out vec2 T;
+void main(){vec3 q=R*(p/${Q}.);N=R*n;T=t;gl_Position=vec4((q.xy-o)*f,-(q.z+lift)/300.,1.);}`;
 // colour goes to the first picture; direction and part number to the second, from which the ink lines are found
 const FS = `#version 300 es
 precision highp float;in vec3 N;in vec2 T;uniform vec4 c;uniform sampler2D s;uniform int kind;uniform float id;uniform vec3 L;layout(location=0) out vec4 a;layout(location=1) out vec4 b;
@@ -34,7 +34,7 @@ function glb(buf) {
   const n = d.getUint32(12, true), json = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 20, n)));
   return { json, at: 28 + n };
 }
-// gives { canvas, draw(yaw, pitch), free() } or fails, and then the page keeps its normal drawing
+// gives { canvas, draw(yaw, pitch, zoom, x, y), free() }, with x, y = the spot in the middle, in units of the drawing (200 x 248); or fails, and then the page keeps its normal drawing
 export async function open3d(file) {
   const canvas = document.createElement('canvas'), gl = canvas.getContext('webgl2', { alpha: true, antialias: false, depth: false });
   if (!gl) throw new Error('no WebGL 2');
@@ -81,14 +81,15 @@ export async function open3d(file) {
     });
     if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE) throw new Error('no drawing surface');
   };
-  let last = [0, 0], lost = false;
-  const draw = (yaw = last[0], pitch = last[1]) => {
-    last = [yaw, pitch];
+  let last = [0, 0, 1, 0, 0], lost = false;
+  const draw = (...to) => {
+    if (to.length) last = to;
+    const [yaw, pitch, zoom = 1, x = 0, y = 0] = last;
     if (lost) return;
     size();
     const a = yaw * Math.PI / 180, b = pitch * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b);
-    const R = [ca, sb * sa, cb * sa, 0, cb, -sb, -sa, sb * ca, cb * ca], fit = 1 - 0.05 * Math.abs(Math.sin(2 * b)), f = [2 * fit / BOX[0], 2 * fit / BOX[1]];      // columns; yaw 90 looks from 3 o'clock, pitch -90 from 12
-    const use = (o) => { gl.useProgram(o.p); gl.uniformMatrix3fv(o.u.R, false, R); gl.uniform2fv(o.u.f, f); gl.uniform1i(o.u.s, 0); gl.uniform1f(o.u.lift, 0); };
+    const R = [ca, sb * sa, cb * sa, 0, cb, -sb, -sa, sb * ca, cb * ca], fit = 1 - 0.05 * Math.abs(Math.sin(2 * b)), unit = H / BOX[1] * zoom, f = [2 * fit * unit / W, 2 * fit * unit / H];      // columns; yaw 90 looks from 3 o'clock, pitch -90 from 12
+    const use = (o) => { gl.useProgram(o.p); gl.uniformMatrix3fv(o.u.R, false, R); gl.uniform2fv(o.u.f, f); gl.uniform2f(o.u.o, x / fit, -y / fit); gl.uniform1i(o.u.s, 0); gl.uniform1f(o.u.lift, 0); };
     const put = (o, i) => { gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, i.tex || blank); gl.uniform1f(o.u.id, i.kind === 2 || i.kind === 3 ? 255 : i.id); gl.bindVertexArray(i.vao); gl.drawElements(gl.TRIANGLES, i.n, i.type, 0); };
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.viewport(0, 0, W, H); gl.drawBuffers([gl.COLOR_ATTACHMENT0, gl.COLOR_ATTACHMENT1]); gl.depthMask(true); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.disable(gl.BLEND); gl.disable(gl.CULL_FACE); use(main); gl.uniform3fv(main.u.L, NORTH);
@@ -104,7 +105,7 @@ export async function open3d(file) {
     use(main); gl.uniform3fv(main.u.L, NORTH); gl.drawBuffers([gl.COLOR_ATTACHMENT0, gl.NONE]); gl.depthMask(false); gl.enable(gl.BLEND); gl.enable(gl.CULL_FACE); go(main, [4]);
     gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, W, H); gl.disable(gl.DEPTH_TEST); gl.disable(gl.BLEND); gl.disable(gl.CULL_FACE); gl.useProgram(ink.p);
     [[A, 'A'], [B, 'B'], [D, 'D']].forEach(([t, k], i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(ink.u[k], i); });
-    gl.uniform1f(ink.u.w, Math.max(1, W / BOX[0] * 0.62)); gl.bindVertexArray(none); gl.drawArrays(gl.TRIANGLES, 0, 3);
+    gl.uniform1f(ink.u.w, Math.max(1, H / BOX[1] * 0.62 * Math.sqrt(zoom))); gl.bindVertexArray(none); gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
   const see = new ResizeObserver(() => draw()); see.observe(canvas);
   canvas.addEventListener('webglcontextlost', () => { lost = true; canvas.dispatchEvent(new Event('gone')); });

@@ -124,7 +124,14 @@ select { -webkit-appearance: none; appearance: none; background-image: linear-gr
 .poster.ph .stage { cursor: default; }
 .stage .fr { position: absolute; left: 50%; top: 0; height: 100%; aspect-ratio: 200 / 248; transform: translateX(-50%); }
 .stage .fr > img { pointer-events: none; }
-.stage svg, .stage .fr > img, .stage .fr > canvas { width: 100%; height: 100%; display: block; object-fit: cover; }
+.stage svg, .stage .fr > img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.stage > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage.zoomed { touch-action: none; }
+.zoom { position: absolute; right: 0; top: 0; display: grid; gap: var(--bar); border: solid var(--ink); border-width: 0 0 var(--bar) var(--bar); background: var(--ink); }
+.zoom button { width: 44px; height: 44px; border: 0; border-radius: 0; padding: 0; background: #fff; color: var(--ink); font: 800 24px/1 var(--face); cursor: pointer; touch-action: manipulation; }
+.zoom button:hover { background: var(--sun); }
+.zoom button[aria-disabled="true"] { color: #8b9196; background: #fff; cursor: default; }
+.zoom button:focus-visible { outline-offset: -6px; outline-color: #0b3fae; }
 .stage svg { overflow: visible; }
 .stage svg .v { display: none; }
 .stage svg .v.on { display: inline; }

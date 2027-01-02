@@ -135,20 +135,40 @@ function turner(stage, box, w, onView) {
 const solid = (w) => (solids[w.id] ||= fetch(`img/${w.slug}/model.glb`).then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); }).catch((e) => { delete solids[w.id]; throw e; }));
 const LOOK = { front: [0, 0], back: [180, 0], left: [-90, 0], right: [90, 0], top: [0, -90], bottom: [0, 90] };
 let live = null;
+const MAX = 4, clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ZOOM = '<div class="zoom" role="group" aria-label="Zoom"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button></div>';
 function turner3d(stage, box, w, onView) {
-  const range = $('input', box), hint = $('.hint', stage), off = new AbortController(), on = (el, type, fn) => el.addEventListener(type, fn, { signal: off.signal });
-  let at = [0, 0], view = 'front', drawn = null, busy = false, plan = null, run = 0, from = null;
+  const range = $('input', box), hint = $('.hint', stage), off = new AbortController(), on = (el, type, fn) => el.addEventListener(type, fn, { signal: off.signal, passive: false });
+  let at = [0, 0], zoom = 1, mid = [0, 0], view = 'front', drawn = null, busy = false, plan = null, run = 0, from = null, pair = null;
+  const fingers = new Map();
   const words = () => { const [y, p] = at, side = Math.round(Math.abs(y) > 90 ? 180 - Math.abs(y) : Math.abs(y)); return VIEW_NAME[view] || [Math.abs(y) > 90 ? 'Back' : 'Front', side && `turned ${side}° to the ${y > 0 ? 'right' : 'left'}`, Math.round(p) && `tilted ${Math.round(Math.abs(p))}° ${p < 0 ? 'down' : 'up'}`].filter(Boolean).join(', '); };
   const label = () => { range.value = Math.max(-90, Math.min(90, at[0])); range.setAttribute('aria-valuetext', words()); $$('[data-view]', box).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view))); drawn?.canvas.setAttribute('aria-label', `Simplified 3D drawing of the ${name(w)}. ${words()}`); };
-  const put = (y, p) => { at = [((y + 540) % 360) - 180 || 0, Math.max(-90, Math.min(90, p))]; drawn?.draw(...at); };
+  const put = (y, p) => { at = [((y + 540) % 360) - 180 || 0, Math.max(-90, Math.min(90, p))]; paint(); };
+  const paint = () => drawn?.draw(...at, zoom, ...mid);
   const stop = () => { cancelAnimationFrame(run); run = 0; };
   const used = () => { if (drawn) hint.remove(); else { hint.dataset.wait = 1; hint.textContent = 'Loading this view…'; load(); } };
   const show = (k, user) => {
-    const [y, p] = LOOK[k], a = at, turn = ((y - a[0] + 540) % 360) - 180, t0 = performance.now(); stop(); view = k;
-    if (!drawn || matchMedia('(prefers-reduced-motion: reduce)').matches) put(y, p);
-    else { const step = (t) => { const q = Math.max(0, Math.min(1, (t - t0) / 420)), e = q * q * (3 - 2 * q); put(a[0] + turn * e, a[1] + (p - a[1]) * e); run = q < 1 ? requestAnimationFrame(step) : 0; }; run = requestAnimationFrame(step); }
+    const [y, p] = LOOK[k], a = at, turn = ((y - a[0] + 540) % 360) - 180; stop(); view = k;
+    const z = zoom, m = mid; lens(1, [0, 0]);      // a named view always shows the whole watch
+    glide(420, (e) => { zoom = z + (1 - z) * e; mid = [m[0] * (1 - e), m[1] * (1 - e)]; put(a[0] + turn * e, a[1] + (p - a[1]) * e); });
     const now = at; at = [y, p]; label(); at = now; if (user) used(); onView(k);
   };
+  // runs step(0..1) over some time, or at once when nothing is drawn yet or the visitor wants less motion
+  function glide(ms, step) {
+    if (!drawn || matchMedia('(prefers-reduced-motion: reduce)').matches) { step(1); return; }
+    const t0 = performance.now(), next = (t) => { const q = clamp((t - t0) / ms, 0, 1); step(q * q * (3 - 2 * q)); run = q < 1 ? requestAnimationFrame(next) : 0; }; run = requestAnimationFrame(next);
+  }
+  // zoom: how large, and which spot of the drawing stands in the middle, no further than the edge of the drawing
+  const unit = () => stage.clientHeight / 248;
+  const keep = (z, m) => [[100, stage.clientWidth], [124, stage.clientHeight]].map(([half, px], i) => { const room = Math.max(0, half - px / 2 / unit() / z); return clamp(m[i], -room, room); });
+  function lens(z, m) {
+    zoom = clamp(z, 1, MAX); mid = keep(zoom, m); stage.classList.toggle('zoomed', zoom > 1);
+    $$('[data-zoom]', stage).forEach((b) => b.setAttribute('aria-disabled', String(b.dataset.zoom === 'in' ? zoom >= MAX : zoom <= 1)));
+  }
+  const spot = (x, y) => { const r = stage.getBoundingClientRect(); return [(x - r.left - r.width / 2) / unit(), (y - r.top - r.height / 2) / unit()]; };
+  const close = (z, s) => { const was = zoom, m = mid, n = clamp(z, 1, MAX); hint.remove(); onView(view); lens(n, [m[0] + s[0] * (1 / was - 1 / n), m[1] + s[1] * (1 / was - 1 / n)]); paint(); };      // what lies under s stays under s
+  const slide = (x, y) => { const m = mid; lens(zoom, [m[0] + x / unit() / zoom, m[1] + y / unit() / zoom]); paint(); return m[0] !== mid[0] || m[1] !== mid[1]; };
+  const closer = (z, s) => { stop(); const was = zoom; glide(200, (e) => close(was + (z - was) * e, s)); };
   const free = (y, p) => { stop(); view = ''; put(y, p); label(); used(); onView(''); };
   const load = async () => {
     if (drawn || busy || plan) return;
@@ -156,23 +176,44 @@ function turner3d(stage, box, w, onView) {
     try {
       const [{ open3d }, file] = await Promise.all([import('./three-d.js'), solid(w)]), o = await open3d(file);
       if (!stage.isConnected) { o.free(); return; }
-      o.canvas.setAttribute('role', 'img'); drawn = o; $('.fr img', stage).replaceWith(o.canvas); o.draw(...at); label(); live = o;
+      o.canvas.setAttribute('role', 'img'); drawn = o; $('.fr img', stage).remove(); stage.prepend(o.canvas); stage.insertAdjacentHTML('beforeend', ZOOM); lens(1, [0, 0]); paint(); label(); live = o;
+      $$('[data-zoom]', stage).forEach((b) => on(b, 'click', () => closer(zoom * (b.dataset.zoom === 'in' ? 1.6 : 1 / 1.6), [0, 0])));
       o.canvas.addEventListener('gone', () => stage.isConnected && instead()); if (hint.dataset.wait) hint.remove();
     } catch (e) { if (stage.isConnected) instead(); }
     busy = false;
   };
   function instead() {
     off.abort(); stop(); const k = LOOK[view] ? view : 'front';
-    if (drawn) { const im = new Image(); im.src = front(w); im.draggable = false; im.alt = ''; drawn.canvas.replaceWith(im); }
+    if (drawn) { const im = new Image(); im.src = front(w); im.draggable = false; im.alt = ''; drawn.canvas.remove(); $('.zoom', stage)?.remove(); stage.classList.remove('zoomed', 'drag'); $('.fr', stage).prepend(im); } if (!hint.isConnected) { delete hint.dataset.wait; hint.textContent = 'Drag to turn'; stage.append(hint); }
     Object.assign(range, { min: 0, max: 12, value: 6 }); plan = turner(stage, box, w, onView); if (k !== 'front') plan.show(k, true); plan.load();
   }
   Object.assign(range, { min: -90, max: 90, value: 0 });
   on(range, 'input', () => { view = +range.value === 0 ? 'front' : ''; const v = view; free(+range.value, 0); view = v; label(); });
   $$('[data-view]', box).forEach((b) => on(b, 'click', () => show(b.dataset.view, true)));
-  on(stage, 'pointerdown', (e) => { if (e.button) return; from = [e.clientX, e.clientY, ...at]; stage.setPointerCapture(e.pointerId); stage.classList.add('drag'); });
-  on(stage, 'pointermove', (e) => { if (!from) return; const x = e.clientX - from[0], y = e.clientY - from[1]; if (view && Math.hypot(x, y) < 5) return; free(from[2] - (Math.abs(from[3]) > 89 ? 0 : x * 0.5), from[3] - y * 0.5); });
-  const end = () => { from = null; stage.classList.remove('drag'); };
+  // one finger or the mouse turns the watch; two fingers zoom and move it
+  const pinch = () => { const [a, b] = [...fingers.values()]; return { far: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2 }; };
+  const grip = () => { from = pair = null; const f = [...fingers.values()]; if (f.length === 1) from = { x: f[0][0], y: f[0][1], at, moved: false }; else if (f.length > 1) pair = pinch(); };
+  on(stage, 'pointerdown', (e) => { if (e.button || e.target.closest('.zoom')) return; fingers.set(e.pointerId, [e.clientX, e.clientY]); grip(); stage.setPointerCapture(e.pointerId); stage.classList.add('drag'); });
+  on(stage, 'pointermove', (e) => {
+    if (!fingers.has(e.pointerId)) return;
+    fingers.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pair) { const was = pair; pair = pinch(); if (!drawn) return; stop(); slide(was.x - pair.x, was.y - pair.y); close(zoom * pair.far / was.far, spot(pair.x, pair.y)); return; }
+    const x = e.clientX - from.x, y = e.clientY - from.y; if (!from.moved && Math.hypot(x, y) < 5) return;
+    from.moved = true; free(from.at[0] - (Math.abs(from.at[1]) > 89 ? 0 : x * 0.5 / zoom), from.at[1] - y * 0.5 / zoom);
+  });
+  const end = (e) => { if (!fingers.delete(e.pointerId)) return; grip(); if (!fingers.size) stage.classList.remove('drag'); };
   on(stage, 'pointerup', end); on(stage, 'pointercancel', end);
+  on(stage, 'touchmove', (e) => { if (e.touches.length > 1 && e.cancelable) e.preventDefault(); });
+  on(stage, 'dblclick', (e) => { if (drawn && !e.target.closest('.zoom')) closer(zoom > 1 ? 1 : 2.5, spot(e.clientX, e.clientY)); });
+  // a pinch on a trackpad comes in as a wheel with Ctrl; Safari has its own events for it. Two fingers move a watch that is zoomed in, and scroll the page at its edge
+  on(stage, 'wheel', (e) => {
+    if (!drawn) return;
+    const px = e.deltaMode ? 16 : 1;
+    if (e.ctrlKey || e.metaKey) { e.preventDefault(); stop(); close(zoom * Math.exp(-clamp(e.deltaY * px, -30, 30) * 0.01), spot(e.clientX, e.clientY)); } else if (zoom > 1) { stop(); if (slide(e.deltaX * px, e.deltaY * px)) e.preventDefault(); }
+  });
+  let first = 1;
+  on(stage, 'gesturestart', (e) => { if (fingers.size) return; e.preventDefault(); first = zoom; });
+  on(stage, 'gesturechange', (e) => { if (fingers.size || !drawn) return; e.preventDefault(); stop(); close(first * e.scale, spot(e.clientX, e.clientY)); });
   label();
   return { show: (k, user) => (plan ? plan.show(k, user) : show(k, user)), load: () => (plan ? plan.load() : load()) };
 }
